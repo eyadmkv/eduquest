@@ -1,0 +1,3350 @@
+[
+  {
+    "id": "ict.sec1.u1.l1.quiz",
+    "lessonId": "ict.sec1.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What turns the readings into useful information?",
+          "ar": "ما الذي يجعل القراءات معلومات نافعة؟",
+          "arz": "إيه اللي يخلّي القراءات مفيدة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Removing labels",
+              "ar": "حذف التسميات",
+              "arz": "شيل التسميات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Hiding the numbers",
+              "ar": "إخفاء الأرقام",
+              "arz": "خبّي الأرقام"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Adding times and units",
+              "ar": "إضافة الوقت والوحدة",
+              "arz": "حطّ الوقت ووحدة القياس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The units and times let someone interpret the numbers.",
+          "ar": "تتيح الوحدة والأوقات تفسير الأرقام.",
+          "arz": "الوحدة والمواعيد بتفهمنا الأرقام دي معناها إيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u1.l2.quiz",
+    "lessonId": "ict.sec1.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should you do before sharing the recording?",
+          "ar": "ماذا تفعل قبل نشر التسجيل؟",
+          "arz": "تعمل إيه قبل مشاركة التسجيل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Post first and ask later.",
+              "ar": "انشره ثم استأذن.",
+              "arz": "نزّله الأول واسأل بعدين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ask the owner about sharing with the class.",
+              "ar": "استأذن صاحبه في عرضه على الصف.",
+              "arz": "اسأل صاحبه لو ينفع تبعته للفصل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Assume permission from receiving it.",
+              "ar": "افترض الإذن لأنك تسلّمته.",
+              "arz": "اعتبر إنك طالما استلمته يبقى ينفع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A private delivery does not authorize a wider audience.",
+          "ar": "الإرسال الخاص لا يبيح توسيع الجمهور.",
+          "arz": "كونه اتبعت لك مش معناه ينفع تبعته لناس أكتر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u2.l1.quiz",
+    "lessonId": "ict.sec1.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a total headcount usually require?",
+          "ar": "ماذا يحتاج إحصاء العدد الإجمالي عادةً؟",
+          "arz": "لو عايز تعرف العدد بس تحتاج إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A tally without names",
+              "ar": "حصر عددي بلا أسماء",
+              "arz": "عدّ من غير أسامي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Everyone’s home address",
+              "ar": "عنوان كل منزل",
+              "arz": "عنوان بيت كل واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A photo of each student",
+              "ar": "صورة كل طالب",
+              "arz": "صورة لكل طالب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A count answers the question without unnecessary identifiers.",
+          "ar": "يجيب العدد عن السؤال دون معرّفات زائدة.",
+          "arz": "العدد يجاوب السؤال من غير تفاصيل تعرّف الناس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u2.l2.quiz",
+    "lessonId": "ict.sec1.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which item chiefly distinguishes the seller’s goods?",
+          "ar": "أي عنصر يميّز سلع البائع أساسًا؟",
+          "arz": "إيه اللي وظيفته الأساسية يعرّف إن السلعة من البائع ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A page of instructions",
+              "ar": "صفحة الإرشادات",
+              "arz": "صفحة التعليمات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A new brake mechanism",
+              "ar": "آلية فرامل مبتكرة",
+              "arz": "طريقة فرامل جديدة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Brand mark",
+              "ar": "العلامة التجارية",
+              "arz": "علامة الماركة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A mark identifies the commercial source; it is not the mechanism or the manual.",
+          "ar": "تُعرّف العلامة بالمصدر التجاري، ولا تمثّل الآلية أو الدليل.",
+          "arz": "العلامة بتقول السلعة منين، مش طريقة الفرامل ولا الكتيّب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u2.l3.quiz",
+    "lessonId": "ict.sec1.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the stronger basis for permission?",
+          "ar": "ما الأساس الأقوى لإثبات الإذن؟",
+          "arz": "إيه اللي يثبت الإذن بشكل أقوى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Having many likes",
+              "ar": "كثرة الإعجابات",
+              "arz": "عليها إعجابات كتير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A license that covers the planned use",
+              "ar": "ترخيص يشمل الاستخدام المقصود",
+              "arz": "ترخيص يسمح باللي ناوي تعمله"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Appearing in a search result",
+              "ar": "الظهور ضمن نتائج البحث",
+              "arz": "الصورة ظهرت في البحث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Permission comes from terms or an applicable rule, not popularity or visibility.",
+          "ar": "مصدر الإذن شروط الترخيص أو قاعدة منطبقة، لا الشهرة أو الظهور.",
+          "arz": "الإذن من الشروط أو قاعدة تنطبق، مش عشان الحاجة منتشرة أو ظاهرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u3.l1.quiz",
+    "lessonId": "ict.sec1.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which goal fails when unauthorized people read student records?",
+          "ar": "أي هدف يتضرر عند قراءة السجلات من غير إذن؟",
+          "arz": "إيه اللي اتضر لما ناس من غير إذن قروا سجلات الطلبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Confidentiality",
+              "ar": "السرية",
+              "arz": "سرية البيانات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Availability",
+              "ar": "الإتاحة",
+              "arz": "إمكانية الوصول وقت الحاجة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Formatting",
+              "ar": "التنسيق",
+              "arz": "شكل الكتابة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Unapproved access to the contents is a loss of confidentiality.",
+          "ar": "الاطلاع غير المأذون به إخلال بسرية المحتوى.",
+          "arz": "لما حد مش مسموح له يشوف المحتوى، السرية اتكسرت."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u3.l2.quiz",
+    "lessonId": "ict.sec1.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an authorization decision?",
+          "ar": "أي قرار يتعلق بالتخويل؟",
+          "arz": "أنهي قرار بيحدّد صلاحياتك؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Whether the password matches",
+              "ar": "هل تطابق كلمة المرور؟",
+              "arz": "هل كلمة السر صح؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Whether the device proves identity",
+              "ar": "هل يؤكد الجهاز الهوية؟",
+              "arz": "هل الجهاز بيثبت إنك صاحب الحساب؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Whether a signed-in student may edit grades",
+              "ar": "هل يحق للطالب المسجّل تعديل الدرجات؟",
+              "arz": "هل الطالب بعد الدخول يقدر يغيّر الدرجات؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Editing permission is decided separately from sign-in.",
+          "ar": "يُبت في إذن التعديل بمعزل عن التحقق عند الدخول.",
+          "arz": "إذن التعديل قرار تاني غير التحقق وقت الدخول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u3.l3.quiz",
+    "lessonId": "ict.sec1.u3.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the safer verification channel?",
+          "ar": "ما القناة الأسلم للتحقق؟",
+          "arz": "أنهي طريقة أضمن عشان تتأكد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A reply asking the sender to promise",
+              "ar": "رد يطلب من المرسل أن يتعهد",
+              "arz": "تردّ على المرسل وتطلب منه يوعدك"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A known contact from school records",
+              "ar": "جهة اتصال معروفة من سجلات المدرسة",
+              "arz": "رقم معروف في سجلات المدرسة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The number in the unexpected message",
+              "ar": "الرقم داخل الرسالة المفاجئة",
+              "arz": "الرقم اللي جوا الرسالة الجديدة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Independent verification avoids relying on the source of the suspicious claim.",
+          "ar": "لا يجعل التحقق المستقل مصدر الادعاء نفسه مرجعًا للتصديق.",
+          "arz": "كده مش هتسأل نفس اللي قال الكلام إذا كان كلامه صح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u3.l4.quiz",
+    "lessonId": "ict.sec1.u3.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which key is designed to be kept secret in a public-key pair?",
+          "ar": "أي مفتاح في الزوج مصمّم ليبقى سرًّا؟",
+          "arz": "أنهي مفتاح في الزوج لازم يفضل سرّي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The private key",
+              "ar": "المفتاح الخاص",
+              "arz": "الخاص"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The public key",
+              "ar": "المفتاح العام",
+              "arz": "العام"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The file name",
+              "ar": "اسم الملف",
+              "arz": "الاسم بتاع الملف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The public half can be shared; control of the private half must be protected.",
+          "ar": "يمكن مشاركة المفتاح العام، ويجب صون التحكم في الخاص.",
+          "arz": "العام ينفع يتشارك؛ إنما الخاص تحافظ عليه وماحدش غير صاحبه يتحكم فيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u3.l5.quiz",
+    "lessonId": "ict.sec1.u3.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a valid signature by a trusted verification key support?",
+          "ar": "ماذا يؤيد التوقيع الصحيح بمفتاح تحقق موثوق؟",
+          "arz": "التوقيع الصح بمفتاح تحقق موثوق بيدعم إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Truth of all claims in the file",
+              "ar": "صدق كل ادّعاء في الملف",
+              "arz": "إن كل الكلام في الملف صح"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That the file is free of private information",
+              "ar": "خلو الملف من المعلومات الخاصة",
+              "arz": "إن الملف مافيهوش بيانات خاصة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Integrity and authenticity of the signed content",
+              "ar": "سلامة المحتوى وهوية جهة توقيعه",
+              "arz": "إن المحتوى المتوقّع ماتغيّرش ومين وقّعه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A signature links content to a signing key and can reveal tampering, not verify facts in the text.",
+          "ar": "يربط التوقيع المحتوى بمفتاح التوقيع وقد يكشف العبث، ولا يفحص حقائق النص.",
+          "arz": "التوقيع بيربط المحتوى بمفتاح التوقيع ويكشف لو اتغيّر، مش بيراجع الكلام نفسه لو صح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u4.l1.quiz",
+    "lessonId": "ict.sec1.u4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which change keeps the immediate benefit while reducing unnecessary retention?",
+          "ar": "أي تغيير يحافظ على المنفعة الفورية ويقلل الاحتفاظ الزائد؟",
+          "arz": "إيه اللي يخلّي الفايدة موجودة من غير تخزين زيادة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Stop updating arrivals.",
+              "ar": "أوقف تحديث الوصول.",
+              "arz": "بطّل تحدّث مواعيد الوصول."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keep only recent positions needed for arrivals.",
+              "ar": "احتفظ بالمواقع الحديثة اللازمة لتقدير الوصول.",
+              "arz": "خلّي بس المواقع القريبة اللي محتاجها عشان تحسب الوصول."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Store all positions forever.",
+              "ar": "خزّن كل المواقع بلا حد.",
+              "arz": "خزّن كل المواقع للأبد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The display needs current estimates, not an indefinite travel history.",
+          "ar": "تحتاج اللوحة إلى تقديرات حالية لا إلى سجل تنقّل دائم.",
+          "arz": "الشاشة محتاجة تقدير دلوقتي، مش تاريخ كل المشاوير للأبد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u5.l1.quiz",
+    "lessonId": "ict.sec1.u5.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which channel better preserves detailed directions?",
+          "ar": "أي قناة أحفظ للتوجيهات المفصلة؟",
+          "arz": "أنهي وسيلة تحفظ تفاصيل الاتجاهات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Written notice",
+              "ar": "إشعار مكتوب",
+              "arz": "إعلان مكتوب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One bell ring",
+              "ar": "رنّة واحدة",
+              "arz": "جرس مرة واحدة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A single flash",
+              "ar": "ومضة واحدة",
+              "arz": "نور يلمع مرة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A written notice can encode and preserve multiple details.",
+          "ar": "يستطيع الإشعار المكتوب تدوين تفاصيل متعددة وحفظها.",
+          "arz": "الإعلان المكتوب يشيل كذا تفصيلة والناس ترجع له."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u5.l2.quiz",
+    "lessonId": "ict.sec1.u5.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which example is asynchronous?",
+          "ar": "أي مثال غير متزامن؟",
+          "arz": "أنهي مثال الناس مش لازم تكون فيه مع بعض في نفس الوقت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Taking part in a live call",
+              "ar": "المشاركة في مكالمة مباشرة",
+              "arz": "تشارك في مكالمة شغالة دلوقتي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Speaking face-to-face",
+              "ar": "حديث مباشر وجهًا لوجه",
+              "arz": "تتكلم مع حد وش لوش"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Reading yesterday’s announcement",
+              "ar": "قراءة إعلان الأمس",
+              "arz": "تقرا إعلان إمبارح"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The reader does not need to be present when the announcement is sent.",
+          "ar": "لا يلزم حضور القارئ لحظة نشر الإعلان.",
+          "arz": "اللي بيقرا مش لازم يبقى موجود وقت ما الإعلان ينزل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u5.l3.quiz",
+    "lessonId": "ict.sec1.u5.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why send the final plan in writing?",
+          "ar": "لماذا تُرسل الخطة النهائية كتابة؟",
+          "arz": "ليه يبعتوا الخطة النهائية مكتوبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It guarantees immediate reading.",
+              "ar": "تضمن القراءة الفورية.",
+              "arz": "بتضمن الكل يقرأ فورًا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It leaves a reviewable record.",
+              "ar": "تترك سجلًّا يمكن مراجعته.",
+              "arz": "بتسيب نسخة الناس تراجعها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It makes calls impossible.",
+              "ar": "تمنع إجراء المكالمات.",
+              "arz": "بتمنع أي مكالمة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The teammate can check the written plan later without being on the call.",
+          "ar": "يستطيع الزميل مراجعة الخطة لاحقًا دون حضور المكالمة.",
+          "arz": "الزميل يقدر يراجع الخطة بعدين حتى لو ماكانش في المكالمة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u6.l1.quiz",
+    "lessonId": "ict.sec1.u6.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What feature makes the displayed reading discrete?",
+          "ar": "ما الذي يجعل القراءة المعروضة متقطعة؟",
+          "arz": "إيه اللي خلّى قراية الشاشة بقيم منفصلة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Only whole degrees are shown.",
+              "ar": "لا تظهر إلا الدرجات الصحيحة.",
+              "arz": "الشاشة بتورّي درجات كاملة بس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The air exists around it.",
+              "ar": "يوجد الهواء حوله.",
+              "arz": "فيه هوا حواليه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has a power switch.",
+              "ar": "له مفتاح تشغيل.",
+              "arz": "فيه زر تشغيل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Rounding maps a range of measurements to a single displayed value.",
+          "ar": "يحوّل التقريب مدى من القياسات إلى قيمة معروضة واحدة.",
+          "arz": "التقريب بيخلّي كذا قراءة قريبة تظهر بنفس الرقم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u6.l2.quiz",
+    "lessonId": "ict.sec1.u6.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What decimal value is binary 1101?",
+          "ar": "ما القيمة العشرية للعدد 1101 الثنائي؟",
+          "arz": "العدد الثنائي 1101 يساوي كام بالعشري؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "11",
+              "ar": "11",
+              "arz": "11"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "15",
+              "ar": "15",
+              "arz": "15"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "13",
+              "ar": "13",
+              "arz": "13"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The active places are 8, 4 and 1, which sum to 13.",
+          "ar": "الخانات الفعالة ٨ و٤ و١، ومجموعها ١٣.",
+          "arz": "الخانات اللي فيها واحد هي ٨ و٤ و١، يبقى ١٣."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u6.l3.quiz",
+    "lessonId": "ict.sec1.u6.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which hexadecimal digit matches 1100?",
+          "ar": "أي رمز سداسي عشري يقابل 1100؟",
+          "arz": "أنهي رمز أساس ١٦ يمثّل 1100؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "E",
+              "ar": "E",
+              "arz": "E"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "B",
+              "ar": "B",
+              "arz": "B"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "C",
+              "ar": "C",
+              "arz": "C"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "1100 represents 8 + 4 = 12, which is C.",
+          "ar": "يمثّل 1100 القيمة ٨ + ٤ = ١٢ ورمزها C.",
+          "arz": "1100 يعني ٨ + ٤ = ١٢، ورمزها C."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u6.l4.quiz",
+    "lessonId": "ict.sec1.u6.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A file’s text has become garbled. What should you check first?",
+          "ar": "ظهر النص مشوّهًا؛ ما الأمر الذي تفحصه أولًا؟",
+          "arz": "الكتابة ظهرت ملخبطة؛ تبص على إيه الأول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Whether the reader uses the file’s encoding",
+              "ar": "مطابقة ترميز القراءة لترميز الملف",
+              "arz": "البرنامج بيقرا بنفس ترميز الملف ولا لأ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The width of the room",
+              "ar": "عرض الغرفة",
+              "arz": "عرض الأوضة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Whether the mouse is charged",
+              "ar": "شحنة الفأرة",
+              "arz": "الماوس مشحون ولا لأ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The same byte sequence can be interpreted differently by another encoding.",
+          "ar": "قد يفسّر ترميز مختلف سلسلة البايتات ذاتها بطريقة أخرى.",
+          "arz": "نفس البايتات ممكن تتحوّل لحروف تانية لو برنامج فهمها بترميز غيره."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u6.l5.quiz",
+    "lessonId": "ict.sec1.u6.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is binary 1000 minus 1?",
+          "ar": "ما ناتج طرح 1 من 1000 في الثنائي؟",
+          "arz": "١٠٠٠ ثنائي ناقص ١ يطلع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1001",
+              "ar": "1001",
+              "arz": "1001"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0100",
+              "ar": "0100",
+              "arz": "0100"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0111",
+              "ar": "0111",
+              "arz": "0111"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Borrowing across the zero columns leaves the lower three places set; 8 − 1 = 7.",
+          "ar": "يؤدي الاستلاف عبر الأصفار إلى واحد في الخانات الثلاث الدنيا؛ ٨ ناقص ١ يساوي ٧.",
+          "arz": "بعد الاستلاف عبر الأصفار التلات خانات من اليمين تبقى واحد؛ ٨ ناقص ١ يساوي ٧."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u6.l6.quiz",
+    "lessonId": "ict.sec1.u6.l6",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "At four bits, which pattern represents −2?",
+          "ar": "أي نمط في أربع بتات يمثّل −٢؟",
+          "arz": "في ٤ بت أنهي شكل يمثّل سالب ٢؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1101",
+              "ar": "1101",
+              "arz": "1101"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1110",
+              "ar": "1110",
+              "arz": "1110"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0010",
+              "ar": "0010",
+              "arz": "0010"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Invert 0010 to 1101 and add 1 to make 1110.",
+          "ar": "اقلب 0010 إلى 1101 ثم أضف واحدًا فتحصل على 1110.",
+          "arz": "اقلب 0010 يبقى 1101 وزوّد واحد يطلع 1110."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u6.l7.quiz",
+    "lessonId": "ict.sec1.u6.l7",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If only the channel count doubles, what happens to the raw sample data size?",
+          "ar": "ما أثر مضاعفة عدد القنوات وحده في حجم بيانات العينات الخام؟",
+          "arz": "لو ضاعفت القنوات بس، حجم بيانات العينات يعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It doubles.",
+              "ar": "يتضاعف.",
+              "arz": "يبقى الضعف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It halves.",
+              "ar": "ينخفض إلى النصف.",
+              "arz": "ينزل للنص."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays the same.",
+              "ar": "يبقى ثابتًا.",
+              "arz": "يفضل زي ما هو."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The same samples are stored for each channel, so two channels need twice the data of one.",
+          "ar": "تُخزّن عينات لكل قناة، فتتطلب قناتان ضعف بيانات قناة واحدة.",
+          "arz": "كل قناة ليها عينات، فاتنين يحتاجوا ضعف بيانات قناة واحدة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u6.l8.quiz",
+    "lessonId": "ict.sec1.u6.l8",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If width and height both double, by what factor does pixel count grow?",
+          "ar": "إذا تضاعف العرض والارتفاع، فكم مثلًا يصير عدد البكسلات؟",
+          "arz": "لو ضاعفت العرض والطول، عدد البكسلات هيبقى كام ضعف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "8",
+              "ar": "8",
+              "arz": "8"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Two times as many rows times two times as many columns gives four times as many pixels.",
+          "ar": "ضعف الصفوف في ضعف الأعمدة يساوي أربعة أمثال العدد.",
+          "arz": "ضعف الصفوف في ضعف الأعمدة يخلّي البكسلات أربع أضعاف."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u6.l9.quiz",
+    "lessonId": "ict.sec1.u6.l9",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which requirement rules out lossy compression?",
+          "ar": "أي شرط يستبعد الضغط بفقد؟",
+          "arz": "أنهي شرط ماينفعش مع الضغط اللي بيفقد تفاصيل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Use less storage than raw frames where possible.",
+              "ar": "استعمال حجم أقل عند الإمكان.",
+              "arz": "توفر مساحة لو ينفع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Recover every original byte exactly.",
+              "ar": "استعادة كل بايت في الأصل دون تغيير.",
+              "arz": "ترجّع كل بايت زي ما كان بالضبط."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep a recognizable scene.",
+              "ar": "بقاء المشهد قابلًا للتعرّف.",
+              "arz": "المشهد يفضل مفهوم."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Exact recovery is the defining requirement for lossless compression.",
+          "ar": "الاستعادة المطابقة شرط الضغط دون فقد.",
+          "arz": "لو الأصل لازم يرجع بالحرف، يبقى الضغط لازم يكون من غير فقد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u6.l10.quiz",
+    "lessonId": "ict.sec1.u6.l10",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What makes a bar comparison easier to trust?",
+          "ar": "ما الذي يزيد موثوقية مقارنة الأعمدة؟",
+          "arz": "إيه اللي يخلّي مقارنة الأعمدة واضحة ومش مضللة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A shared, clearly labeled scale",
+              "ar": "مقياس مشترك واضح التسمية",
+              "arz": "مقياس واحد مكتوب بوضوح"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A different vertical scale for each bar",
+              "ar": "مقياس رأسي مستقل لكل عمود",
+              "arz": "مقياس مختلف لكل عمود"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "No units or labels",
+              "ar": "حذف الوحدات والتسميات",
+              "arz": "مفيش وحدات ولا تسميات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A common scale makes equal heights represent equal values.",
+          "ar": "يجعل المقياس المشترك الارتفاعات المتساوية تمثل قيمًا متساوية.",
+          "arz": "لما المقياس واحد، نفس الطول يعني نفس الرقم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u7.l1.quiz",
+    "lessonId": "ict.sec1.u7.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which component retains a saved recording without power?",
+          "ar": "أي مكوّن يحفظ التسجيل بعد انقطاع الطاقة؟",
+          "arz": "إيه اللي بيحتفظ بالتسجيل بعد ما الجهاز يطفي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Working memory",
+              "ar": "ذاكرة العمل",
+              "arz": "الذاكرة المؤقتة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Microphone",
+              "ar": "الميكروفون",
+              "arz": "مايك الإدخال"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Storage",
+              "ar": "وحدة التخزين",
+              "arz": "التخزين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Persistent storage keeps the file after shutdown.",
+          "ar": "يحفظ التخزين الدائم الملف بعد الإطفاء.",
+          "arz": "التخزين الدائم بيخلّي الملف موجود بعد ما تطفي الجهاز."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u7.l2.quiz",
+    "lessonId": "ict.sec1.u7.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an application task?",
+          "ar": "أي عمل يُعد مهمة تطبيق؟",
+          "arz": "أنهي حاجة دي مهمة تطبيق؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Loading a device driver",
+              "ar": "تحميل تعريف جهاز",
+              "arz": "تحمّل تعريف جهاز"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Drawing an invitation",
+              "ar": "رسم دعوة",
+              "arz": "ترسم دعوة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Scheduling processor time for all programs",
+              "ar": "جدولة وقت المعالج لكل البرامج",
+              "arz": "تقسّم وقت المعالج بين البرامج"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Drawing serves a direct user goal, unlike underlying system coordination.",
+          "ar": "يحقق الرسم غرضًا مباشرًا للمستخدم بخلاف تنسيق عمل النظام.",
+          "arz": "الرسم هو اللي المستخدم عايز يعمله، مش إدارة النظام من تحت."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u7.l3.quiz",
+    "lessonId": "ict.sec1.u7.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What are sum and carry for inputs 1 and 0?",
+          "ar": "ما المجموع والحمل للمدخلين 1 و0؟",
+          "arz": "المجموع والحمل كام لو دخلت 1 و0؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1, 0",
+              "ar": "1, 0",
+              "arz": "1, 0"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0, 1",
+              "ar": "0, 1",
+              "arz": "0, 1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1, 1",
+              "ar": "1, 1",
+              "arz": "1, 1"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The inputs differ, so XOR is 1; they are not both 1, so AND is 0.",
+          "ar": "المدخلان مختلفان فتكون «أو الحصرية» ١، وليسا كلاهما واحدًا فتكون «و» صفرًا.",
+          "arz": "المدخلين مختلفين، فـ«أو الحصرية» ١؛ ومش الاتنين ١، فـ«و» صفر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u8.l1.quiz",
+    "lessonId": "ict.sec1.u8.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which role provides the shared worksheet?",
+          "ar": "من يؤدي دور تقديم الورقة المشتركة؟",
+          "arz": "مين دوره يقدّم الورقة المشتركة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The reading tablet",
+              "ar": "الجهاز اللوحي القارئ",
+              "arz": "التابلت اللي بيقرا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The worksheet title",
+              "ar": "عنوان الورقة",
+              "arz": "اسم الورقة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "File server",
+              "ar": "خادم الملفات",
+              "arz": "السيرفر بتاع الملفات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The provider serves a resource requested by a client.",
+          "ar": "يقدم الخادم موردًا يطلبه العميل.",
+          "arz": "الخادم بيدي العميل الحاجة اللي طلبها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u8.l2.quiz",
+    "lessonId": "ict.sec1.u8.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What translates a domain name into related records?",
+          "ar": "ما النظام الذي يرد اسم النطاق إلى السجلات المرتبطة به؟",
+          "arz": "إيه اللي بيطلع السجلات من اسم النطاق؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "File compression",
+              "ar": "ضغط الملفات",
+              "arz": "تصغير حجم الملف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Domain name system",
+              "ar": "نظام أسماء النطاقات",
+              "arz": "نظام أسامي النطاقات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Screen resolution",
+              "ar": "دقة الشاشة",
+              "arz": "دقة العرض"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The name system publishes records associated with the name.",
+          "ar": "ينشر نظام الأسماء السجلات المرتبطة بالتسمية.",
+          "arz": "نظام الأسامي هو اللي بيربط الاسم بالسجلات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u8.l3.quiz",
+    "lessonId": "ict.sec1.u8.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What lets different devices interpret the same message format?",
+          "ar": "ما الذي يسمح لأجهزة مختلفة بتفسير صيغة الرسالة نفسها؟",
+          "arz": "إيه اللي يخلي أجهزة مختلفة تفهم شكل نفس الرسالة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Shared protocol rules",
+              "ar": "قواعد بروتوكول مشتركة",
+              "arz": "قواعد اتصال متفق عليها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Identical display sizes",
+              "ar": "أحجام شاشات متطابقة",
+              "arz": "شاشات قدّ بعض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Identical file names everywhere",
+              "ar": "أسماء ملفات متطابقة في كل مكان",
+              "arz": "نفس اسم الملف في كل الدنيا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A protocol defines a shared format and expected behavior.",
+          "ar": "يحدّد البروتوكول الصيغة المشتركة والسلوك المتوقع.",
+          "arz": "البروتوكول بيقول شكل الرسالة وإيه اللي الجهاز يعمله بيها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u8.l4.quiz",
+    "lessonId": "ict.sec1.u8.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where can a delivered message wait for the reader?",
+          "ar": "أين تنتظر الرسالة بعد تسليمها؟",
+          "arz": "الرسالة ممكن تستنى صاحبها فين بعد ما توصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Only in the open browser tab",
+              "ar": "في علامة تبويب مفتوحة فقط",
+              "arz": "بس في تبويب مفتوح"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In the screen pixels",
+              "ar": "في بكسلات الشاشة",
+              "arz": "في نقط الشاشة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "In the mailbox",
+              "ar": "في صندوق البريد",
+              "arz": "جوا صندوق البريد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A mailbox can hold mail independently of a current browsing session.",
+          "ar": "يحتفظ صندوق البريد بالرسالة مستقلًّا عن جلسة التصفح.",
+          "arz": "الصندوق بيحتفظ بالرسالة حتى لو المتصفح مش مفتوح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u8.l5.quiz",
+    "lessonId": "ict.sec1.u8.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What must you do to a size given in bytes before using a rate in bits per second?",
+          "ar": "ماذا تفعل بحجم مقيس بالبايت قبل استخدام معدل بالبت في الثانية؟",
+          "arz": "لو الحجم بالبايت والسرعة بالبت في الثانية تعمل إيه الأول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Leave it unchanged.",
+              "ar": "اتركه كما هو.",
+              "arz": "سيبه زي ما هو."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Multiply by 8.",
+              "ar": "اضربه في ٨.",
+              "arz": "اضرب الحجم في ٨."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Divide by 8.",
+              "ar": "اقسمه على ٨.",
+              "arz": "اقسم الحجم على ٨."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Each byte contains eight bits, so the size must be converted first.",
+          "ar": "يضم البايت ثمانية بتات، فلا بد من تحويل الوحدة أولًا.",
+          "arz": "كل بايت فيه ٨ بت، فلازم تحوّل الوحدة الأول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u9.l1.quiz",
+    "lessonId": "ict.sec1.u9.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which field best distinguishes physical copies of one title?",
+          "ar": "أي حقل أنسب لتمييز نسخ العنوان الواحد؟",
+          "arz": "أنهي خانة تفرّق أحسن بين نسخ من نفس الكتاب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Copy ID",
+              "ar": "معرّف النسخة",
+              "arz": "رقم النسخة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Title alone",
+              "ar": "العنوان وحده",
+              "arz": "اسم الكتاب لوحده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Author alone",
+              "ar": "اسم المؤلف وحده",
+              "arz": "اسم الكاتب بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A copy ID can be unique even when the title and author are shared.",
+          "ar": "قد ينفرد معرّف النسخة مع اشتراك النسخ في العنوان والمؤلف.",
+          "arz": "رقم النسخة ممكن يبقى مختلف حتى لو الاسم والكاتب واحد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u9.l2.quiz",
+    "lessonId": "ict.sec1.u9.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What links a loan to its copy in this design?",
+          "ar": "ما الذي يربط الإعارة بنسختها في التصميم؟",
+          "arz": "إيه اللي بيربط الاستعارة بالنسخة بتاعتها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The color of the heading",
+              "ar": "لون العنوان",
+              "arz": "لون العنوان المكتوب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The order of fields on screen",
+              "ar": "ترتيب الحقول المعروضة",
+              "arz": "ترتيب الخانات على الشاشة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Copy ID in the loan row",
+              "ar": "معرّف النسخة في صف الإعارة",
+              "arz": "رقم النسخة في صف الاستعارة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The matching identifier refers to the appropriate row in Copies.",
+          "ar": "يشير المعرّف المطابق إلى الصف المناسب في جدول النسخ.",
+          "arz": "نفس رقم النسخة بيشاور على الصف الصح في جدول النسخ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u9.l3.quiz",
+    "lessonId": "ict.sec1.u9.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which task is transaction processing?",
+          "ar": "أي مهمة هي معالجة معاملات؟",
+          "arz": "أنهي مهمة تسجيل معاملات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Summarize the month for a manager.",
+              "ar": "تلخيص الشهر للإدارة.",
+              "arz": "تلخّص الشهر للمدير."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Record each sale at checkout.",
+              "ar": "تسجيل كل بيع عند الدفع.",
+              "arz": "تسجّل كل بيعة وقت الحساب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Compare three future menus.",
+              "ar": "مقارنة ثلاث قوائم مستقبلية.",
+              "arz": "تقارن تلات قوائم للمستقبل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "An individual sale is a routine operation that the system records.",
+          "ar": "البيع الفردي عملية معتادة يسجلها النظام.",
+          "arz": "البيعة الواحدة عملية يومية النظام بيسجلها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u10.l1.quiz",
+    "lessonId": "ict.sec1.u10.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which variable is ordinal?",
+          "ar": "أي متغير رتبي؟",
+          "arz": "أنهي متغيّر فيه ترتيب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Small, medium, large",
+              "ar": "صغير ومتوسط وكبير",
+              "arz": "صغير ووسط وكبير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Red, green, blue",
+              "ar": "أحمر وأخضر وأزرق",
+              "arz": "ألوان أحمر وأخضر وأزرق"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Number of books",
+              "ar": "عدد الكتب",
+              "arz": "كام كتاب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The size labels are ordered without specifying numerical gaps.",
+          "ar": "تترتب تسميات الحجم دون تحديد الفواصل العددية.",
+          "arz": "الأحجام مترتبة من غير ما تقول الفرق بينهم بالأرقام."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u10.l2.quiz",
+    "lessonId": "ict.sec1.u10.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How many observations are in the first group?",
+          "ar": "كم مشاهدة تقع في الفئة الأولى؟",
+          "arz": "كام قيمة دخلت أول مجموعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The first group contains 2 and both occurrences of 3.",
+          "ar": "تضم الفئة الأولى ٢ ومرتي ظهور ٣.",
+          "arz": "أول مجموعة فيها ٢ والـ٣ مرتين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u10.l3.quiz",
+    "lessonId": "ict.sec1.u10.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If the first and third quartiles are 4 and 10, what is the interquartile range?",
+          "ar": "إذا كان الربيعان الأول والثالث ٤ و١٠، فما المدى الربيعي؟",
+          "arz": "لو الربيع الأول ٤ والتالت ١٠، المدى الربيعي كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "10",
+              "ar": "10",
+              "arz": "10"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6",
+              "ar": "6",
+              "arz": "6"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "14",
+              "ar": "14",
+              "arz": "14"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Subtract the first quartile from the third: 10 − 4 = 6.",
+          "ar": "اطرح الربيع الأول من الثالث: ١٠ − ٤ = ٦.",
+          "arz": "اطرح الربيع الأول من التالت: ١٠ ناقص ٤ يساوي ٦."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u10.l4.quiz",
+    "lessonId": "ict.sec1.u10.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which group has a larger standard deviation?",
+          "ar": "أي مجموعة أكبر انحرافًا معياريًّا؟",
+          "arz": "أنهي مجموعة انحرافها المعياري أكبر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2, 4, 6",
+              "ar": "2, 4, 6",
+              "arz": "2, 4, 6"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3, 4, 5",
+              "ar": "3, 4, 5",
+              "arz": "3, 4, 5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4, 4, 4",
+              "ar": "4, 4, 4",
+              "arz": "4, 4, 4"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Its outer values lie farther from the common mean.",
+          "ar": "تقع القيم الطرفية على مسافة أكبر من المتوسط المشترك.",
+          "arz": "الأرقام عند الطرفين أبعد عن نفس المتوسط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u10.l5.quiz",
+    "lessonId": "ict.sec1.u10.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which display fits paired temperature and humidity measurements?",
+          "ar": "أي عرض يلائم أزواج قياسات الحرارة والرطوبة؟",
+          "arz": "أنهي عرض يناسب قياس الحرارة والرطوبة كل مرة سوا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A list of headings only",
+              "ar": "قائمة عناوين فقط",
+              "arz": "ليستة عناوين بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A single pie slice",
+              "ar": "قطاع دائري واحد",
+              "arz": "حتة واحدة من دايرة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Scatterplot",
+              "ar": "مخطط تشتت",
+              "arz": "رسم نقط"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Each pair can become one point with two numerical coordinates.",
+          "ar": "يمكن تمثيل كل زوج بنقطة ذات إحداثيين عدديين.",
+          "arz": "كل زوج يبقى نقطة تحدد مكانها برقمين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u10.l6.quiz",
+    "lessonId": "ict.sec1.u10.l6",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which prediction goes farthest beyond the data?",
+          "ar": "أي تنبؤ يبتعد أكثر عن نطاق البيانات؟",
+          "arz": "أنهي توقع أبعد عن المدى اللي اتقاس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Week 4",
+              "ar": "الأسبوع ٤",
+              "arz": "أسبوع ٤"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Week 40",
+              "ar": "الأسبوع ٤٠",
+              "arz": "أسبوع ٤٠"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Week 2",
+              "ar": "الأسبوع ٢",
+              "arz": "أسبوع ٢"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Week 40 is well outside the range used to fit the line.",
+          "ar": "يقع الأسبوع ٤٠ بعيدًا خارج النطاق المستخدم لملاءمة الخط.",
+          "arz": "أسبوع ٤٠ بعيد برّه المدى اللي اتعمل منه الخط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u11.l1.quiz",
+    "lessonId": "ict.sec1.u11.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which input helps estimate litres used?",
+          "ar": "أي مدخل يساعد في تقدير اللترات المستهلكة؟",
+          "arz": "أنهي حاجة تساعد تحسب استهلكنا كام لتر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Flow per minute",
+              "ar": "معدل التدفق في الدقيقة",
+              "arz": "كام لتر بينزل في الدقيقة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Paint color",
+              "ar": "لون الطلاء",
+              "arz": "لون الدهان"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Brand name length",
+              "ar": "طول اسم العلامة",
+              "arz": "اسم الماركة طويل قد إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Flow multiplied by time estimates volume.",
+          "ar": "يقدّر حاصل ضرب التدفق في الزمن الحجم.",
+          "arz": "اضرب التدفق في الوقت يطلع لك حجم الماية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u11.l2.quiz",
+    "lessonId": "ict.sec1.u11.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which reference should be absolute in the example?",
+          "ar": "أي مرجع ينبغي أن يكون مطلقًا في المثال؟",
+          "arz": "أنهي مرجع لازم يفضل في نفس الخلية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The daily rain cell",
+              "ar": "خلية المطر اليومي",
+              "arz": "خلية المطر اللي بتتغيّر كل يوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The resulting day number",
+              "ar": "رقم اليوم الناتج",
+              "arz": "رقم اليوم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The common collection area",
+              "ar": "مساحة التجميع المشتركة",
+              "arz": "مساحة التجميع الثابتة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The same area is used in every row.",
+          "ar": "المساحة ذاتها مستخدمة في كل صف.",
+          "arz": "كل الصفوف بتستخدم نفس المساحة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u11.l3.quiz",
+    "lessonId": "ict.sec1.u11.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the estimated probability of 24 successes in 80 trials?",
+          "ar": "ما تقدير الاحتمال لـ٢٤ نجاحًا في ٨٠ تجربة؟",
+          "arz": "لو ٢٤ محاولة نجحت من ٨٠، تقدير الفرصة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "80%",
+              "ar": "80%",
+              "arz": "80%"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "30%",
+              "ar": "30%",
+              "arz": "30%"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "24%",
+              "ar": "24%",
+              "arz": "24%"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Relative frequency is successes divided by trials: 24 ÷ 80 = 0.30.",
+          "ar": "التكرار النسبي عدد النجاحات على المحاولات: ٢٤ ÷ ٨٠ = ٠٫٣٠.",
+          "arz": "قسّم عدد النجاحات على كل المحاولات: ٢٤ على ٨٠ يساوي ٠٫٣٠."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u11.l4.quiz",
+    "lessonId": "ict.sec1.u11.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "From an empty line, four arrive and one is served. How many remain?",
+          "ar": "كان الطابور خاليًا، فوصل أربعة وخُدم واحد؛ كم بقي؟",
+          "arz": "الطابور كان فاضي، جه أربعة وخلص واحد. فاضل كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Add arrivals and subtract completions: 0 + 4 − 1 = 3.",
+          "ar": "أضف القادمين واطرح من تمّت خدمتهم: ٠ + ٤ − ١ = ٣.",
+          "arz": "زوّد اللي وصلوا واطرح اللي خلصوا: صفر زائد ٤ ناقص ١ يساوي ٣."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u12.l1.quiz",
+    "lessonId": "ict.sec1.u12.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which path should the algorithm take at exactly 20 pages?",
+          "ar": "أي مسار تتبعه الخوارزمية عند ٢٠ صفحة بالضبط؟",
+          "arz": "لو العدد ٢٠ بالضبط، تمشي في أنهي طريق؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two pages remain",
+              "ar": "بقيت صفحتان",
+              "arz": "لسه صفحتين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Wait for more input",
+              "ar": "انتظار مدخل إضافي",
+              "arz": "استنى مدخل جديد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Goal met",
+              "ar": "تحقق الهدف",
+              "arz": "الهدف اتحقق"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "At least 20 includes 20 itself; test boundaries as well as typical values.",
+          "ar": "يشمل شرط «٢٠ على الأقل» القيمة ٢٠؛ اختبر الحد والقيم المعتادة.",
+          "arz": "٢٠ على الأقل تشمل ٢٠. جرّب الحد نفسه جنب الأرقام العادية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u12.l2.quiz",
+    "lessonId": "ict.sec1.u12.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the value when the condition is checked after the addition?",
+          "ar": "ما قيمة المتغير عند فحص الشرط بعد الإضافة؟",
+          "arz": "القيمة تبقى كام وإنت بتفحص الشرط بعد الزيادة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The update happens before the check, so the value at the check is 5.",
+          "ar": "يسبق التحديث الفحص، فتكون القيمة وقت الفحص ٥.",
+          "arz": "الزيادة حصلت قبل الفحص، فالقيمة دلوقتي ٥."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u12.l3.quiz",
+    "lessonId": "ict.sec1.u12.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which value is not supplied by range(4)?",
+          "ar": "أي قيمة لا يقدمها النطاق ذو الوسيط ٤؟",
+          "arz": "أنهي رقم مش هيطلع من range(4)؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0",
+              "ar": "0",
+              "arz": "0"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The stopping value is excluded; four iterations use 0 through 3.",
+          "ar": "تُستثنى قيمة التوقف؛ تستخدم التكرارات الأربعة القيم من ٠ إلى ٣.",
+          "arz": "الرقم اللي بنقف عنده مش بيتحسب. الأربع لفات من صفر لتلاتة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u12.l4.quiz",
+    "lessonId": "ict.sec1.u12.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For three items, what is the last valid nonnegative index?",
+          "ar": "ما آخر فهرس صالح غير سالب لقائمة من ثلاثة عناصر؟",
+          "arz": "مع تلات عناصر، آخر فهرس من صفر وطالع كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The three indexes are 0, 1 and 2.",
+          "ar": "الفهارس الثلاثة هي ٠ و١ و٢.",
+          "arz": "عندك تلات خانات أرقامها صفر وواحد واتنين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u12.l5.quiz",
+    "lessonId": "ict.sec1.u12.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should a function do if its result must be added to another value?",
+          "ar": "ماذا تفعل الدالة إذا كان ناتجها سيُجمع مع قيمة أخرى؟",
+          "arz": "لو هتجمع الناتج مع رقم تاني، الدالة لازم تعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ignore its inputs.",
+              "ar": "تتجاهل مدخلاتها.",
+              "arz": "تطنّش المدخلات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Return the result.",
+              "ar": "تعيد الناتج.",
+              "arz": "ترجّع النتيجة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Only display the result.",
+              "ar": "تعرض الناتج فقط.",
+              "arz": "توري النتيجة بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Returning makes the result available to the caller’s calculation.",
+          "ar": "تتيح الإعادة للحساب المستدعي استعمال القيمة.",
+          "arz": "ترجيع القيمة يخلي اللي نادى الدالة يكمّل بيها الحساب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l1.quiz",
+    "lessonId": "ict.sec1.u13.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which check supports a factual statement generated by a model?",
+          "ar": "ما الفحص الذي يسند معلومة ولّدها نموذج؟",
+          "arz": "إيه اللي يسند معلومة طلعها النموذج؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Confirm it in an independent reliable source.",
+              "ar": "تحقّق منها في مصدر موثوق مستقل.",
+              "arz": "اتأكد منها من مصدر موثوق تاني."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Count its adjectives.",
+              "ar": "عدّ الصفات في الجملة.",
+              "arz": "عدّ الكلمات اللي فيها وصف."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ask whether the tone sounds confident.",
+              "ar": "اسأل هل تبدو النبرة واثقة.",
+              "arz": "شوف أسلوبه باين واثق ولا لأ."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Independent evidence matters more than how confidently the model phrases the answer.",
+          "ar": "الدليل المستقل أهم من درجة الثقة في صياغة النموذج.",
+          "arz": "الدليل من برّه أهم من إن كلام النموذج يبان واثق."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l2.quiz",
+    "lessonId": "ict.sec1.u13.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which change belongs to presentation?",
+          "ar": "أي تعديل يتعلق بالمظهر؟",
+          "arz": "أنهي تغيير في الشكل مش في تركيب الصفحة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Add a new heading section.",
+              "ar": "أضف قسمًا بعنوان جديد.",
+              "arz": "زوّد جزء بعنوان جديد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Change the words of the page title.",
+              "ar": "بدّل كلمات عنوان الصفحة.",
+              "arz": "غيّر كلام عنوان الصفحة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Set consistent space below headings.",
+              "ar": "اجعل المسافة بعد العناوين متسقة.",
+              "arz": "خلّي المسافة بعد العناوين ثابتة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Spacing changes the presentation without changing document structure or text.",
+          "ar": "تغيّر المسافة المظهر دون المساس بالبنية أو النص.",
+          "arz": "المسافة بتغيّر الشكل من غير ما تمس التركيب ولا الكلام."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l3.quiz",
+    "lessonId": "ict.sec1.u13.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the event in this example?",
+          "ar": "ما الحدث في المثال؟",
+          "arz": "أنهي حاجة هي الحدث في المثال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The name of the file",
+              "ar": "اسم الملف",
+              "arz": "اسم الملف على الجهاز"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pressing the button",
+              "ar": "الضغط على الزر",
+              "arz": "الدوس على الزرار"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The text that becomes visible",
+              "ar": "النص الذي يظهر",
+              "arz": "الكلام اللي ظهر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The user’s press triggers the update; the text is what changes afterward.",
+          "ar": "ضغط المستخدم يطلق التحديث، والنص هو ما يتغير بعده.",
+          "arz": "دوسة المستخدم بتشغّل التغيير، والنص بيتغيّر بعدها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l4.quiz",
+    "lessonId": "ict.sec1.u13.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which check most directly tests narrow-screen usability?",
+          "ar": "أي فحص يختبر استعمال الصفحة على شاشة ضيقة مباشرة؟",
+          "arz": "إيه اللي يختبر الصفحة على شاشة ضيّقة بجد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Read it at a narrow viewport.",
+              "ar": "اقرأها في مساحة عرض ضيقة.",
+              "arz": "افتحها على مساحة عرض ضيّقة واقراها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Count lines in the source.",
+              "ar": "عدّ أسطر المصدر.",
+              "arz": "عد سطور الكود."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Change the filename.",
+              "ar": "غيّر اسم الملف.",
+              "arz": "بدّل اسم الملف."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The display condition must be tested in the rendered page.",
+          "ar": "يجب اختبار حالة العرض في الصفحة كما تظهر للقارئ.",
+          "arz": "لازم تجرب الشاشة الضيّقة على الصفحة وهي ظاهرة فعلًا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l5.quiz",
+    "lessonId": "ict.sec1.u13.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sequence tests both transitions?",
+          "ar": "أي ترتيب يختبر الانتقالين؟",
+          "arz": "أنهي تجربة بتختبر التغيير في الاتجاهين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Open the page without pressing.",
+              "ar": "افتح الصفحة دون ضغط.",
+              "arz": "افتح الصفحة من غير ما تدوس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Rename the page file.",
+              "ar": "أعد تسمية ملف الصفحة.",
+              "arz": "غيّر اسم ملف الصفحة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Press once, then press again.",
+              "ar": "اضغط مرة ثم اضغط من جديد.",
+              "arz": "دوس مرة وبعدين دوس تاني."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Two presses test both directions of the toggle.",
+          "ar": "تختبر ضغطتان التبديل في الاتجاهين.",
+          "arz": "دوس مرتين عشان تجرب الذهاب والرجوع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l6.quiz",
+    "lessonId": "ict.sec1.u13.l6",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which demonstration gives the clearest evidence of usefulness?",
+          "ar": "أي عرض أوضح في إثبات المنفعة؟",
+          "arz": "أنهي عرض يورّي الفايدة أوضح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Read the full filename.",
+              "ar": "اقرأ اسم الملف كاملًا.",
+              "arz": "اقرا اسم الملف كله."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Show a visitor finding the meeting time.",
+              "ar": "اعرض كيف يجد زائر موعد الاجتماع.",
+              "arz": "ورّي زائر بيوصل لميعاد الاجتماع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "List colors without opening the site.",
+              "ar": "اذكر الألوان دون فتح الموقع.",
+              "arz": "قول الألوان من غير ما تفتح الموقع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A completed user task shows why the site exists and whether that behavior works.",
+          "ar": "تبيّن المهمة المكتملة غرض الموقع وهل يعمل السلوك المطلوب.",
+          "arz": "لما المستخدم يخلص المهمة، بتورّي الموقع معمول ليه وبيشتغل ولا لأ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l7.quiz",
+    "lessonId": "ict.sec1.u13.l7",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which rule prevents one question from counting twice?",
+          "ar": "أي قاعدة تمنع حساب السؤال مرتين؟",
+          "arz": "أنهي قاعدة تمنع السؤال يتحسب مرتين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Accept only one scored submission per question.",
+              "ar": "اعتمد إرسالًا واحدًا محسوبًا لكل سؤال.",
+              "arz": "احسب أول إرسال بس لكل سؤال."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Add a point every time the button is pressed.",
+              "ar": "أضف نقطة عند كل ضغط.",
+              "arz": "زوّد نقطة مع كل دوسة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Skip all feedback.",
+              "ar": "احذف كل التعليقات.",
+              "arz": "شيل كل الردود التوضيحية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "One scored submission keeps the score matched to the number of questions answered.",
+          "ar": "إرسال واحد محسوب يبقي النتيجة متسقة مع عدد الأسئلة المجابة.",
+          "arz": "لما تحسب مرة واحدة لكل سؤال، النتيجة تفضل على قد عدد الأسئلة اللي اتجاوبت."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l8.quiz",
+    "lessonId": "ict.sec1.u13.l8",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which test checks handling of a missing answer?",
+          "ar": "أي اختبار يفحص غياب الإجابة؟",
+          "arz": "أنهي تجربة تفحص لو مفيش إجابة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Submit a known right answer.",
+              "ar": "أرسل إجابة معروفة الصواب.",
+              "arz": "ابعت إجابة عارف إنها صح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Change the title color.",
+              "ar": "بدّل لون العنوان.",
+              "arz": "غيّر لون العنوان."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Submit without choosing an option.",
+              "ar": "أرسل دون اختيار بديل.",
+              "arz": "دوس إرسال قبل ما تختار."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Submitting nothing reproduces the exact situation the rule should handle.",
+          "ar": "يحاكي الإرسال الخالي الحالة التي يجب أن تعالجها القاعدة.",
+          "arz": "الإرسال من غير اختيار بيجرّب بالضبط الحالة اللي القاعدة المفروض تتعامل معاها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l9.quiz",
+    "lessonId": "ict.sec1.u13.l9",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which state update ensures a hit block no longer shows?",
+          "ar": "أي تحديث يمنع ظهور القالب بعد إصابته؟",
+          "arz": "إيه التغيير اللي يخلي القالب يختفي بعد ما الكورة تخبطه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Pause without changing game state.",
+              "ar": "أوقف العرض دون تغيير الحالة.",
+              "arz": "وقّف لحظة من غير ما تغيّر حالة اللعب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mark the block as removed.",
+              "ar": "علّم القالب بأنه أزيل.",
+              "arz": "سجّل إن القالب اتشال."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Change only the title.",
+              "ar": "غيّر العنوان وحده.",
+              "arz": "غيّر العنوان بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Drawing can skip the block once game state marks it removed.",
+          "ar": "يستطيع العرض تجاهل القالب بعد تسجيل إزالته في حالة اللعب.",
+          "arz": "الرسم يسيب القالب برا أول ما الحالة تقول إنه اتشال."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l10.quiz",
+    "lessonId": "ict.sec1.u13.l10",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should the score change be on the first hit?",
+          "ar": "كم تتغير النتيجة بعد الضربة الأولى؟",
+          "arz": "النتيجة تزيد كام مع أول خبطة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0",
+              "ar": "0",
+              "arz": "0"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The award happens on removal, which has not occurred after the first hit.",
+          "ar": "تُمنح النقطة عند الإزالة، وهي لم تحدث بعد الضربة الأولى.",
+          "arz": "النقطة لما القالب يتشال، ولسه ماتشالش في أول خبطة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l11.quiz",
+    "lessonId": "ict.sec1.u13.l11",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which detail best supports the rule that play ends at zero attempts?",
+          "ar": "أي تفصيل يسند قاعدة انتهاء اللعب عند صفر محاولة؟",
+          "arz": "إيه اللي يسند إن اللعبة بتخلص لما المحاولات توصل لصفر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The game’s title font",
+              "ar": "خط عنوان اللعبة",
+              "arz": "خط اسم اللعبة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The number of slides",
+              "ar": "عدد الشرائح",
+              "arz": "كام شريحة في العرض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A test from one attempt to zero",
+              "ar": "اختبار الانتقال من محاولة واحدة إلى صفر",
+              "arz": "تجربة من محاولة واحدة لحد صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Testing the boundary from one to zero checks the stated end condition.",
+          "ar": "يختبر الانتقال من واحدة إلى صفر شرط النهاية المذكور.",
+          "arz": "التجربة من واحد لصفر بتختبر بالضبط إمتى اللعبة بتخلص."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.sec1.u13.l12.quiz",
+    "lessonId": "ict.sec1.u13.l12",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which presentation best connects a change to evidence?",
+          "ar": "أي عرض يربط التغيير بالدليل أوضح؟",
+          "arz": "أنهي عرض بيربط التغيير بتجربة واضحة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Talk only about the game title.",
+              "ar": "تحدث عن العنوان وحده.",
+              "arz": "اتكلم عن اسم اللعبة بس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Show the change and compare the test result with what you expected.",
+              "ar": "اعرض التغيير وقارن نتيجة الاختبار بالتوقع.",
+              "arz": "ورّي التغيير وقارن نتيجة التجربة باللي كنت متوقعه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Name the change without running a test.",
+              "ar": "اذكر التغيير دون إجراء اختبار.",
+              "arz": "قول التغيير من غير ما تجرّب."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The comparison gives the audience an observable basis for the claim.",
+          "ar": "تمنح المقارنة الجمهور أساسًا مشاهدًا للحكم على الادعاء.",
+          "arz": "المقارنة تدي الناس دليل يشوفوه بدل ما يصدّقوا الكلام بس."
+        }
+      }
+    ]
+  }
+]
