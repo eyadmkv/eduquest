@@ -194,9 +194,18 @@ fun SubjectDetailScreen(
     val tint = SubjectTints.forSubject(subjectId)
 
     if (state.hasError) {
-        Column(Modifier.fillMaxSize()) {
-            IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
-                Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+        // The tag proves this is the subject route's own error branch, and the label tells the
+        // learner where they are even though the content failed.
+        Column(Modifier.fillMaxSize().testTag("error-subject")) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
+                    Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                }
+                Text(
+                    stringResource(R.string.screen_subject),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
             }
             ErrorState(
                 title = stringResource(R.string.error_load_title),

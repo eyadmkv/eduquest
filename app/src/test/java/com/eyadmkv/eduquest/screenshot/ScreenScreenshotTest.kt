@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.SemanticsActions
@@ -716,29 +717,35 @@ class ScreenScreenshotTest {
     fun errorLearnArabic() = captureTabError("64-error-learn-ar", com.eyadmkv.eduquest.R.string.nav_learn)
 
     /** Failed loads on the three screens a learner reads and answers on, composed directly. */
-    private fun captureDetailError(name: String, content: @androidx.compose.runtime.Composable () -> Unit) {
+    private fun captureDetailError(
+        name: String,
+        tag: String,
+        content: @androidx.compose.runtime.Composable () -> Unit,
+    ) {
         com.eyadmkv.eduquest.core.DebugHooks.failLoads = true
         composeRule.setContent { TestTheme { content() } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.error_load_title))
+        // Each route must reach its own error branch, not merely look like another one.
+        composeRule.onNodeWithTag(tag).assertExists()
         assertEveryActionIsLabelled()
         assertEveryActionIsReachable()
         composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
     }
 
     @Test
-    fun errorSubject() = captureDetailError("65-error-subject") {
+    fun errorSubject() = captureDetailError("65-error-subject", "error-subject") {
         SubjectDetailScreen(subjectId = subjectEndingWith(":math"),
             viewModel = com.eyadmkv.eduquest.feature.learn.SubjectDetailViewModel(container),
             onBack = {}, onOpenLesson = {}, onStartPractice = {})
     }
 
     @Test
-    fun errorLesson() = captureDetailError("66-error-lesson") {
+    fun errorLesson() = captureDetailError("66-error-lesson", "error-lesson") {
         LessonScreen(lessonId = mathLesson, viewModel = LessonViewModel(container), onBack = {}, onStartPractice = {})
     }
 
     @Test
-    fun errorQuiz() = captureDetailError("67-error-quiz") {
+    fun errorQuiz() = captureDetailError("67-error-quiz", "error-quiz") {
         QuizScreen(lessonId = mathLesson, viewModel = QuizViewModel(container), onBack = {}, onFinished = {})
     }
 

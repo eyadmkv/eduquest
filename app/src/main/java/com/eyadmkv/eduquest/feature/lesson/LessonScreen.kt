@@ -27,6 +27,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -63,9 +64,16 @@ fun LessonScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
 
     when {
-        state.hasError -> Column(Modifier.fillMaxSize()) {
-            IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
-                Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+        state.hasError -> Column(Modifier.fillMaxSize().testTag("error-lesson")) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
+                    Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                }
+                Text(
+                    stringResource(R.string.screen_lesson),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
             }
             com.eyadmkv.eduquest.core.designsystem.component.ErrorState(
                 title = stringResource(R.string.error_load_title),

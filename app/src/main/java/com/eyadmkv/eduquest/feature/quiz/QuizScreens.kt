@@ -29,6 +29,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.draw.clip
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.togetherWith
@@ -87,9 +88,16 @@ fun QuizScreen(
             heights = listOf(16.dp, 140.dp, 64.dp, 64.dp, 64.dp, 64.dp),
             modifier = Modifier.fillMaxSize().padding(top = Space.xxl),
         )
-        state.hasError -> Column(Modifier.fillMaxSize()) {
-            IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
-                Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+        state.hasError -> Column(Modifier.fillMaxSize().testTag("error-quiz")) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
+                    Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                }
+                Text(
+                    stringResource(R.string.quiz_title),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
             }
             com.eyadmkv.eduquest.core.designsystem.component.ErrorState(
                 title = stringResource(R.string.error_load_title),
