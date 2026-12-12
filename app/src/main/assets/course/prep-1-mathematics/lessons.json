@@ -1,0 +1,994 @@
+[
+  {
+    "id": "math.prep1.u1.l1",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Proportion",
+      "ar": "التناسب",
+      "arz": "التناسب بين كميتين"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognize and solve a direct proportion."
+      ],
+      "ar": [
+        "تعرّف التناسب الطردي وأوجد مجهوله."
+      ],
+      "arz": [
+        "اعرف إمتى كميتين متناسبين واحسب المجهول."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A proportion says two ratios are equal. In a direct proportion, doubling one quantity doubles the other, so the ratio stays constant. To find a missing amount, compare matching quantities in the same order.",
+          "ar": "يقرر التناسب تساوي نسبتين. وفي التناسب الطردي تتضاعف الكمية الثانية بمضاعفة الأولى وتثبت النسبة. أوجد المجهول بمقارنة الكميات المتناظرة بالترتيب نفسه.",
+          "arz": "التناسب يعني نسبتين زي بعض. في التناسب الطردي لو ضاعفت حاجة التانية تتضاعف والنسبة تفضل ثابتة. عشان تجيب المجهول قارن نفس الحاجات بنفس الترتيب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A stall charges 24 pounds for 4 notebooks. At the same unit price, one costs 6 and seven cost 42. The pair 7 and 42 preserves the same relation as 4 and 24.",
+          "ar": "يبيع متجر ٤ دفاتر بـ٢٤ جنيهًا. بالسعر نفسه يكون الدفتر بـ٦ والسبعة بـ٤٢؛ فتحافظ القيمتان على نسبة ٤ إلى ٢٤.",
+          "arz": "أربع كراسات بـ٢٤ جنيه يعني الواحدة بـ٦. سبع كراسات بـ٤٢ بنفس سعر الواحدة، والنسبة محفوظة زي الأول."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Multiply 9 by the unit price 6 to obtain 54.",
+          "ar": "اضرب ٩ في سعر الوحدة ٦ فتحصل على ٥٤.",
+          "arz": "اضرب ٩ في ٦ جنيه للكراسة يطلع ٥٤."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u1.l2",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Applications of ratio and proportion",
+      "ar": "تطبيقات النسبة والتناسب",
+      "arz": "استخدامات النسبة والتناسب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply a scale factor and calculate a percentage of a quantity."
+      ],
+      "ar": [
+        "طبّق معامل مقياس الرسم واحسب نسبة مئوية من كمية."
+      ],
+      "arz": [
+        "استعمل مقياس الرسم واحسب جزء بالمية من كمية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A scale compares a drawing length with the corresponding real length in the same units. A percent compares a part with 100; 15% means 15 out of each 100, not subtracting 15 regardless of the whole.",
+          "ar": "يقارن المقياس طول الرسم بالطول الحقيقي المناظر بعد توحيد الوحدات. وتقارن النسبة المئوية جزءًا بالمئة؛ ١٥٪ تعني ١٥ من كل ١٠٠، لا طرح ١٥ مهما كان الكل.",
+          "arz": "مقياس الرسم بيقارن طول الرسمة بطول الحاجة الحقيقي بنفس الوحدة. النسبة بالمية بتقارن الجزء بمية؛ ١٥٪ معناها ١٥ من كل ١٠٠ مش تطرح ١٥ من أي رقم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "On a 1:200 drawing, 3 cm represents 600 cm, or 6 m. Separately, 15% of 60 is 9 because 60 × 15 ÷ 100 = 9.",
+          "ar": "في رسم مقياسه ١:٢٠٠ يقابل ٣ سم طولًا حقيقيًّا ٦٠٠ سم أي ٦ أمتار. و١٥٪ من ٦٠ تساوي ٩ لأن ٦٠ × ١٥ ÷ ١٠٠ = ٩.",
+          "arz": "في مقياس ١:٢٠٠، التلاتة سنتي على الورق يعني ٦٠٠ سنتي في الحقيقة، أو ٦ متر. و١٥٪ من ٦٠ تساوي ٩: اضرب في ١٥ واقسم على ١٠٠."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Five times 200 is 1000 cm, which equals 10 m.",
+          "ar": "حاصل ضرب ٥ في ٢٠٠ هو ١٠٠٠ سم، أي ١٠ أمتار.",
+          "arz": "خمسة في ٢٠٠ = ١٠٠٠ سنتي، يعني ١٠ متر."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u1.l3",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Sets and their operations",
+      "ar": "المجموعات والعمليات عليها",
+      "arz": "المجموعات وبنعمل بيها إيه؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find a union, intersection and difference."
+      ],
+      "ar": [
+        "أوجد اتحاد مجموعتين وتقاطعَهما وفرقهما."
+      ],
+      "arz": [
+        "طلّع الاتحاد والتقاطع والفرق بين مجموعتين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A set is a collection of distinct elements. An intersection keeps items in both sets. A union keeps items in either or both. The difference from the first set to the second keeps only first-set elements missing from the second.",
+          "ar": "المجموعة تجمّع من عناصر مميزة. يضم التقاطع العناصر المشتركة، والاتحاد عناصر إحدى المجموعتين أو كلتيهما، والفرق بين الأولى والثانية عناصر الأولى غير الموجودة في الثانية.",
+          "arz": "المجموعة فيها عناصر من غير تكرار. التقاطع اللي في الاتنين، والاتحاد اللي في واحدة أو الاتنين. فرق الأولى عن التانية هو اللي في الأولى ومش في التانية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If A contains 1, 3, 7 and B contains 3, 5, the intersection is just 3 and the union contains 1, 3, 5, 7. A without B contains 1 and 7.",
+          "ar": "إذا كانت عناصر أ هي ١، ٣، ٧ وعناصر ب هي ٣، ٥ فالتقاطع فيه ٣ فقط والاتحاد فيه ١، ٣، ٥، ٧. وتضم أ دون ب العددين ١ و٧.",
+          "arz": "لو أ فيها ١ و٣ و٧ وب فيها ٣ و٥، التقاطع فيه ٣ بس، والاتحاد فيه ١ و٣ و٥ و٧. اللي في أ ومش في ب هو ١ و٧."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Five is the only B element missing from A.",
+          "ar": "الخمسة هي عنصر ب الوحيد غير الموجود في أ.",
+          "arz": "٥ هي الحاجة الوحيدة اللي في ب ومش في أ."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u1.l4",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Operations on integers",
+      "ar": "العمليات على الأعداد الصحيحة",
+      "arz": "الحساب بالأعداد الصحيحة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use signs correctly when adding or multiplying integers."
+      ],
+      "ar": [
+        "استخدم الإشارات عند جمع الأعداد الصحيحة وضربها."
+      ],
+      "arz": [
+        "ظبّط الإشارة وإنت بتجمع أو تضرب أعداد صحيحة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Adding a negative moves left on a number line, while subtracting a negative moves right. Multiplying two integers of opposite signs gives a negative; with two negative factors the product is positive.",
+          "ar": "إضافة عدد سالب تحرّك يسارًا على خط الأعداد، وطرح السالب يحرّك يمينًا. حاصل ضرب عددين مختلفي الإشارة سالب، وحاصل ضرب سالبين موجب.",
+          "arz": "لما تزود سالب بتروح شمال على خط الأعداد. لو طرحت سالب بتروح يمين. ضرب إشارتين مختلفتين يطلع سالب، وسالب في سالب يطلع موجب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Start at −3 and subtract −5: move right 5 steps to 2. Separately, −3 × 5 is −15, while −3 × −5 is 15.",
+          "ar": "ابدأ عند −٣ واطرح −٥ فتحرّك خمس خطوات يمينًا إلى ٢. وحاصل −٣ × ٥ هو −١٥، وحاصل −٣ × −٥ هو ١٥.",
+          "arz": "ابدأ من سالب ٣ واطرح سالب ٥. اتحرّك خمس خانات يمين توصل ٢. وفي الضرب سالب ٣ في موجب ٥ يطلع سالب ١٥؛ لو الاتنين سالب يطلع موجب ١٥."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Subtracting −2 is adding 2, so −6 + 2 = −4.",
+          "ar": "طرح −٢ هو إضافة ٢؛ إذن −٦ + ٢ = −٤.",
+          "arz": "طرح سالب ٢ زي إضافة موجب ٢، فسالب ٦ يبقى سالب ٤."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u1.l5",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u1",
+    "sortOrder": 5,
+    "title": {
+      "en": "Operations on rational numbers",
+      "ar": "العمليات على الأعداد النسبية",
+      "arz": "الحساب بالكسور والأعداد النسبية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Add fractions using a common denominator; divide by a nonzero fraction."
+      ],
+      "ar": [
+        "اجمع الكسور بمقام مشترك واقسم على كسر غير صفري."
+      ],
+      "arz": [
+        "وحّد المقام في الجمع واقسم على كسر مش صفر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A rational number can be written as a fraction with a nonzero denominator. To add fractions, first make their denominators match. To divide by a nonzero fraction, multiply by its reciprocal instead.",
+          "ar": "يمكن كتابة العدد النسبي ككسر مقامه غير صفر. لجمع كسرين وحّد مقاميهما أولًا. وللقسمة على كسر غير صفري اضرب في مقلوبه.",
+          "arz": "العدد النسبي ينفع تكتبه ككسر مقامه مش صفر. في الجمع خلّي المقامات زي بعض. في القسمة على كسر مش صفر اقلب الكسر اللي بتقسم عليه واضرب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "One half plus one third is 3/6 + 2/6 = 5/6. One half divided by one third is one half times three, or 3/2.",
+          "ar": "النصف زائد الثلث يساوي ٣/٦ + ٢/٦ = ٥/٦. والنصف مقسومًا على الثلث يساوي النصف مضروبًا في ٣، أي ٣/٢.",
+          "arz": "نص زائد تلت يعني ٣ من ٦ زائد ٢ من ٦ يطلع ٥ من ٦. نص مقسوم على تلت يعني نص في تلاتة يطلع تلاتة على اتنين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Three quarters is six eighths, so adding one eighth gives seven eighths.",
+          "ar": "ثلاثة أرباع تساوي ستة أثمان، وبإضافة ثمن نحصل على سبعة أثمان.",
+          "arz": "تلات أرباع تساوي ستة أتْمان، زوّد تُمن يطلع سبعة أتْمان."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u1.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u2.l1",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Mathematical expressions and formulas",
+      "ar": "التعبيرات والصيغ الرياضية",
+      "arz": "التعبير والصيغة في الحساب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Build an expression and substitute values into a formula."
+      ],
+      "ar": [
+        "كوِّن تعبيرًا وعوّض بقيم في صيغة."
+      ],
+      "arz": [
+        "اكتب تعبير وعوّض بالأرقام في صيغة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An expression such as 4n + 3 gives a value after n is known. A formula states a relationship, for example P = 2l + 2w. Keep the structured order when substituting numbers.",
+          "ar": "يعطي تعبير مثل 4n + 3 قيمة بعد معرفة المتغير. وتبيّن الصيغة علاقة، مثل أن المحيط يساوي ضعفي الطول زائد ضعفي العرض. حافظ على ترتيب العمليات عند التعويض.",
+          "arz": "تعبير زي 4n + 3 تعرف قيمته لما تعرف ن. الصيغة بتقول علاقة، زي المحيط يساوي ضعف الطول زائد ضعف العرض. لما تعوّض حافظ على ترتيب الحساب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A hall charges 3 pounds per chair and 8 pounds once. The total for n chairs is 3n + 8, so 6 chairs cost 26 pounds.",
+          "ar": "قاعة تفرض ٣ جنيهات لكل كرسي و٨ جنيهات مرة واحدة. تكلفة ن من الكراسي هي 3n + 8، ولستة كراسٍ تكون ٢٦ جنيهًا.",
+          "arz": "قاعة بتاخد ٣ جنيه على الكرسي و٨ جنيه مرة واحدة. التكلفة 3n + 8، يعني ست كراسي بـ٢٦ جنيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Calculate 3 × 7 + 8, applying the fixed charge once.",
+          "ar": "احسب ٣ × ٧ + ٨ مع إضافة الرسم الثابت مرة واحدة.",
+          "arz": "تلاتة في سبعة زائد تمانية، والتمن الثابت بيتحسب مرة واحدة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u2.l2",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Linear equations",
+      "ar": "المعادلات الخطية",
+      "arz": "المعادلة الخطية البسيطة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Solve a one-variable linear equation by balancing it."
+      ],
+      "ar": [
+        "حل معادلة خطية في مجهول واحد بالموازنة."
+      ],
+      "arz": [
+        "حل معادلة خطية بمجهول واحد وخلي الناحيتين متساويين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An equation balances two expressions. Subtract or add the same quantity on both sides, and if you multiply or divide by a number make sure it is nonzero. The solution must satisfy the original equality.",
+          "ar": "تساوي المعادلة بين تعبيرين. أضف أو اطرح المقدار نفسه من الطرفين، وإذا ضربت أو قسمت في عدد فتحقق أنه غير صفر. ولا بد أن يستوفي الحل المساواة الأصلية.",
+          "arz": "المعادلة فيها ناحيتين متساويين. زوّد أو اطرح نفس الحاجة من الاتنين، ولو ضربت أو قسمت استخدم رقم مش صفر. لازم الحل يظبط في المعادلة الأصلية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "To solve 4x + 3 = 27, subtract 3 from both sides, giving 4x = 24. Divide by 4 to get x = 6, then verify 4 × 6 + 3 = 27.",
+          "ar": "لحل 4x + 3 = 27 اطرح ٣ من الطرفين لتحصل على 4x = 24. اقسم على ٤ لتحصل على x = 6. والتحقق: ٤ × ٦ + ٣ = ٢٧.",
+          "arz": "في 4x + 3 = 27 اطرح تلاتة من الناحيتين يبقى 4x = 24. اقسم على أربعة تطلع x = 6. جرّب في الأصل: أربعة في ستة زائد تلاتة يطلع ٢٧."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Add 2 to both sides and divide 15 by 3.",
+          "ar": "أضف ٢ للطرفين ثم اقسم ١٥ على ٣.",
+          "arz": "زوّد اتنين على الناحيتين يطلع ١٥، واقسم على تلاتة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u3.l1",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Organizing data",
+      "ar": "تنظيم البيانات",
+      "arz": "ترتيب البيانات في جداول ورسوم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Make a frequency table from observations."
+      ],
+      "ar": [
+        "كوِّن جدول تكرار من المشاهدات."
+      ],
+      "arz": [
+        "حوّل الأرقام لجدول تكرارات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A frequency table records how many times a value or category occurs. A tally gives one mark per observation. The sum of the frequencies should equal the number of observations.",
+          "ar": "يسجل جدول التكرار مرات ظهور القيمة أو الفئة. ضع علامة لكل مشاهدة، وتحقّق من مساواة مجموع التكرارات لعدد المشاهدات.",
+          "arz": "جدول التكرار بيقول كل قيمة ظهرت كام مرة. اعمل علامة لكل قراءة. مجموع التكرارات لازم يساوي عدد القيم اللي بدأت بيها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For pages read 2, 4, 4, 6, 6, 6, the values 2, 4, 6 occur 1, 2, 3 times respectively. The frequency sum is 6.",
+          "ar": "للقيم ٢، ٤، ٤، ٦، ٦، ٦ تظهر الأعداد ٢ و٤ و٦ مرة ومرتين وثلاثًا على الترتيب. ومجموع التكرارات ٦.",
+          "arz": "لو الصفحات ٢، ٤، ٤، ٦، ٦، ٦ يبقى الـ٢ مرة والـ٤ مرتين والـ٦ تلات مرات. المجموع ست قراءات."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "There are two observations of value 4; the value is not the frequency.",
+          "ar": "وردت القيمة ٤ مرتين؛ ولا تساوي القيمة تكرارها.",
+          "arz": "الأربعة ظهرت مرتين، مش عشان قيمتها ٤ يبقى تكرارها ٤."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u3.l2",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Arithmetic mean",
+      "ar": "الوسط الحسابي",
+      "arz": "المتوسط الحسابي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Calculate a mean from a list or frequency table."
+      ],
+      "ar": [
+        "احسب الوسط الحسابي من قائمة أو جدول تكرار."
+      ],
+      "arz": [
+        "احسب المتوسط من ليستة أو جدول تكرارات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "To find the arithmetic mean, divide the total by the number of values. From a frequency table, multiply each value by its frequency to compute its contribution to the total.",
+          "ar": "لحساب الوسط الحسابي اقسم المجموع على عدد القيم. وفي جدول التكرار اضرب كل قيمة في تكرارها لتعرف نصيبها من المجموع.",
+          "arz": "المتوسط هو مجموع القيم مقسوم على عددها. في جدول التكرار اضرب كل رقم في عدد مرات ظهوره عشان تعرف دخل في المجموع بكام."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A value of 4 appears twice and 7 appears once. The sum is 4 × 2 + 7 = 15; there are three values, so the mean is 5.",
+          "ar": "ظهرت ٤ مرتين و٧ مرة. المجموع ٤ × ٢ + ٧ = ١٥، وعدد القيم ثلاثة؛ فالوسط ٥.",
+          "arz": "الأربعة مرتين والسبعة مرة، المجموع ١٥. عندك تلات قيم، فالمتوسط خمسة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The sum is 24 and there are four values; 24 divided by 4 equals 6.",
+          "ar": "المجموع ٢٤ وعدد القيم ٤، وحاصل القسمة ٦.",
+          "arz": "مجموعهم ٢٤، اقسم على أربع قيم يطلع ٦."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u3.l3",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Pie charts",
+      "ar": "القطاعات الدائرية",
+      "arz": "تقسيم الدايرة لعرض البيانات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert a proportion into a sector angle."
+      ],
+      "ar": [
+        "حوّل نسبة إلى زاوية قطاع."
+      ],
+      "arz": [
+        "طلّع زاوية حتة في الدايرة من نسبتها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A pie chart uses 360° for the full total. To find the angle of a category, multiply its share of the total by 360°. The categories must form parts of the same whole.",
+          "ar": "يمثّل ٣٦٠° المجموع كله في المخطط الدائري. لإيجاد زاوية فئة اضرب حصتها في ٣٦٠°. ويجب أن تكون الفئات أجزاءً من كل واحد.",
+          "arz": "الدايرة كلها ٣٦٠ درجة. لو عايز زاوية فئة، اضرب نصيبها من الكل في ٣٦٠. لازم الفئات كلها أجزاء من نفس الكل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If 6 of 24 plants are herbs, the share is one quarter, so the sector angle is 90°. The other plants together occupy 270°.",
+          "ar": "إذا كان ٦ من ٢٤ نباتًا من الأعشاب، فالحصة ربع، وزاوية القطاع ٩٠°. وتشغل النباتات الأخرى مجتمعة ٢٧٠°.",
+          "arz": "لو ٦ نباتات من ٢٤ أعشاب، دول الرُّبع. زاوية الجزء ٩٠ درجة، والباقي كله ٢٧٠."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Divide the 360° circle into three equal sectors: 360° ÷ 3 = 120°.",
+          "ar": "اقسم ٣٦٠° على ثلاثة قطاعات متساوية لتحصل على ١٢٠°.",
+          "arz": "اقسم ٣٦٠ درجة على ٣ يطلع الجزء ١٢٠ درجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u4.l1",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Types of angles and relations between angles",
+      "ar": "أنواع الزوايا والعلاقات بين الزوايا",
+      "arz": "أنواع الزوايا وعلاقتها ببعض"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify complementary, supplementary and vertically opposite angles."
+      ],
+      "ar": [
+        "ميّز الزوايا المتتامة والمتكاملة والمتقابلة بالرأس."
+      ],
+      "arz": [
+        "فرّق الزوايا اللي مجموعها ٩٠ أو ١٨٠ واللي قصاد بعض عند الرأس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An acute angle is less than 90°, a right angle is 90°, and an obtuse angle is between 90° and 180°. Complementary angles add to 90°; supplementary angles add to 180°. Vertical angles formed by intersecting lines are equal.",
+          "ar": "الحادة أقل من ٩٠°، والقائمة ٩٠°، والمنفرجة أكبر من ٩٠° وأقل من ١٨٠°. مجموع المتتامتين ٩٠°، والمتكاملتين ١٨٠°. وتكون الزوايا المتقابلة بالرأس متساوية.",
+          "arz": "الحادة أقل من ٩٠ درجة، والقائمة ٩٠، والمنفرجة أكبر من ٩٠ وأقل من ١٨٠. المتتامتين مجموعهم ٩٠ والمتكاملتين ١٨٠. والزاويتين اللي قصاد بعض عند تقاطع خطين قدّ بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two adjacent angles on a straight line add to 180°. If one is 68°, the other is 112°, an obtuse angle.",
+          "ar": "مجموع زاويتين متجاورتين على خط مستقيم ١٨٠°. إذا كانت إحداهما ٦٨° فالأخرى ١١٢° وهي منفرجة.",
+          "arz": "زاويتين جنب بعض على خط مستقيم مجموعهم ١٨٠. لو واحدة ٦٨، التانية ١١٢، يعني منفرجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Complementary angles make 90°, so subtract 37° from 90°.",
+          "ar": "مجموع المتتامتين ٩٠°؛ اطرح ٣٧° من ٩٠°.",
+          "arz": "المتتامتين يكملوا ٩٠، اطرح منها ٣٧ يطلع ٥٣."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u4.l2",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Parallelism",
+      "ar": "التوازي",
+      "arz": "خطّين متوازيين وقاطع"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use a transversal to identify pairs of equal or supplementary angles."
+      ],
+      "ar": [
+        "استعمل القاطع لتحديد أزواج زوايا متساوية أو متكاملة."
+      ],
+      "arz": [
+        "لما قاطع يعدّي على متوازيين، اعرف الزوايا اللي قد بعض واللي يكملوا ١٨٠."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "When a transversal crosses two parallel lines, corresponding angles are equal, and alternate interior angles are equal. Interior angles on the same side of the transversal add to 180°.",
+          "ar": "عندما يقطع مستقيم مستقيمين متوازيين تتساوى الزوايا المتناظرة والمتبادلة داخليًّا. ومجموع الزاويتين الداخليتين على جهة القاطع نفسها ١٨٠°.",
+          "arz": "لما خط يقطع خطين متوازيين، الزوايا المتناظرة قد بعض والمتبادلة جوّه قد بعض. الزوايا الداخلية على نفس ناحية القاطع مجموعهم ١٨٠."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If an interior angle is 72°, its alternate interior angle is also 72°. The interior angle on the same side of the transversal at the other crossing is 108°.",
+          "ar": "إذا كانت زاوية داخلية ٧٢° فالمتبادلة معها ٧٢° أيضًا. وفي التقاطع الآخر تكون الداخلية الواقعة على جهة القاطع نفسها ١٠٨°.",
+          "arz": "لو زاوية جوّه ٧٢، اللي متبادلة معاها ٧٢ كمان. الزاوية الداخلية عند التقاطع التاني وعلى نفس ناحية القاطع تبقى ١٠٨."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Corresponding angles formed across parallel lines have equal measures.",
+          "ar": "تتساوى الزوايا المتناظرة المتولدة عن قاطع لمتوازيين.",
+          "arz": "الزوايا المتناظرة على خطّين متوازيين بتبقى قد بعض."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u4.l3",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u4",
+    "sortOrder": 3,
+    "title": {
+      "en": "Triangle",
+      "ar": "المثلث",
+      "arz": "زوايا المثلث"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find a missing interior or exterior triangle angle."
+      ],
+      "ar": [
+        "أوجد قياس زاوية داخلية أو خارجية مجهولة في مثلث."
+      ],
+      "arz": [
+        "طلّع زاوية ناقصة جوّه المثلث أو برّاه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The interior angles of a triangle add to 180°. An exterior angle formed by extending a side makes a straight angle with the adjacent interior angle, so it equals the sum of the two remote interior angles.",
+          "ar": "مجموع زوايا المثلث الداخلية ١٨٠°. وتكوّن الزاوية الخارجية الناتجة من مد ضلع زاوية مستقيمة مع الداخلية المجاورة؛ لذا تساوي مجموع الداخليتين البعيدتين.",
+          "arz": "زوايا المثلث من جوّه مجموعها ١٨٠. لو مدّيت ضلع، الزاوية الخارجية تكمل الداخلية اللي جنبها لـ١٨٠؛ عشان كده بتساوي مجموع الزاويتين الداخليتين التانيين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If two interior angles measure 40° and 65°, the third is 75°. The exterior adjacent to 75° is 105°, matching 40° + 65°.",
+          "ar": "إذا كانت زاويتان ٤٠° و٦٥°، فالثالثة ٧٥°. والخارجية المجاورة لها ١٠٥°، وهي مجموع ٤٠° و٦٥°.",
+          "arz": "لو جوّه زاويتين ٤٠ و٦٥، التالتة ٧٥. الخارجية اللي جنبها ١٠٥، زي لما تجمع ٤٠ و٦٥."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Their sum is 90°, so 180° − 90° leaves 90°.",
+          "ar": "مجموعهما ٩٠°، و١٨٠° ناقص ٩٠° يترك ٩٠°.",
+          "arz": "الاتنين مجموعهم ٩٠، يتبقى ٩٠ من ١٨٠."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u4.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u4.l4",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u4",
+    "sortOrder": 4,
+    "title": {
+      "en": "Quadrilaterals",
+      "ar": "الأشكال الرباعية",
+      "arz": "الأشكال اللي ليها أربع أضلاع"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify quadrilaterals and use their angle sum."
+      ],
+      "ar": [
+        "صنّف الأشكال الرباعية واستعمل مجموع زواياها."
+      ],
+      "arz": [
+        "فرّق الأشكال الرباعية واحسب من مجموع زواياها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A quadrilateral has four sides. A diagonal splits an ordinary convex quadrilateral into two triangles, so the interior angles total 360°. A rectangle has four right angles; a square has those four right angles and four equal sides.",
+          "ar": "للشكل الرباعي أربعة أضلاع. ويقسم القطر الرباعي المحدب إلى مثلثين، فمجموع الزوايا الداخلية ٣٦٠°. للمستطيل أربع زوايا قائمة، ويزيد المربع عليها تساوي الأضلاع الأربعة.",
+          "arz": "الرباعي له أربعة أضلاع. قطر في رباعي محدّب يقسّمه مثلثين، فالزوايا ٣٦٠. المستطيل أربع زوايا قائمة، والمربع كمان أضلاعه الأربعة قد بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A four-sided figure has angles 75°, 95° and 110° at three corners. Their sum is 280°, so the remaining angle is 80°.",
+          "ar": "في رباعي توجد زوايا ٧٥° و٩٥° و١١٠° عند ثلاثة رؤوس. مجموعها ٢٨٠° فتكون الباقية ٨٠°.",
+          "arz": "شكل رباعي فيه ٧٥ و٩٥ و١١٠. مجموع التلاتة ٢٨٠، فالرابعة ٨٠ درجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Equal sides and right angles together give the square’s defining conditions.",
+          "ar": "يحقق تساوي الأضلاع وقيام الزوايا شروط المربع المميّزة.",
+          "arz": "المربع لازم أضلاعه قد بعض وزواياه قائمة في نفس الوقت."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u4.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u4.l5",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u4",
+    "sortOrder": 5,
+    "title": {
+      "en": "Polygons",
+      "ar": "المضلعات",
+      "arz": "الأشكال المضلّعة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find the interior angle sum of a convex polygon."
+      ],
+      "ar": [
+        "أوجد مجموع الزوايا الداخلية لمضلع محدّب."
+      ],
+      "arz": [
+        "احسب مجموع زوايا مضلع محدّب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A polygon is a closed figure with straight sides. From one vertex of a convex n-sided polygon you can draw diagonals that form n − 2 triangles. Their interior angles add to 180° × (n − 2).",
+          "ar": "المضلّع شكل مغلق بأضلاع مستقيمة. ومن رأس واحد لمضلع محدّب ذي ن أضلاع ترسم أقطارًا تكوّن ن ناقص ٢ من المثلثات. مجموع الزوايا هو ١٨٠° في عددها.",
+          "arz": "المضلع شكل مقفول وأضلاعه مستقيمة. من رأس واحد في مضلع محدّب له ن أضلاع، الأقطار تقسّمه لن ناقص ٢ مثلث. اضرب العدد في ١٨٠."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A pentagon decomposes into three triangles and has interior angle sum 540°. If it is regular, its five equal interior angles each measure 108°.",
+          "ar": "ينقسم الخماسي إلى ثلاثة مثلثات، فمجموع زواياه ٥٤٠°. وإذا كان منتظمًا كان قياس كل من زواياه الخمس ١٠٨°.",
+          "arz": "الخماسي يتقسّم تلات مثلثات، يبقى مجموع الزوايا ٥٤٠. لو منتظم، اقسم على خمسة تلاقي كل زاوية ١٠٨."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Six sides give four triangles, and 4 × 180° = 720°.",
+          "ar": "ستة أضلاع تعطينا أربعة مثلثات، و٤ × ١٨٠° = ٧٢٠°.",
+          "arz": "ست أضلاع تشيل منهم اتنين يبقى أربع مثلثات؛ أربعة في ١٨٠ يطلع ٧٢٠."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u4.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.u4.l6",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.u4",
+    "sortOrder": 6,
+    "title": {
+      "en": "Coordinates",
+      "ar": "الإحداثيات",
+      "arz": "الإحداثيات على المستوى"
+    },
+    "learningObjectives": {
+      "en": [
+        "Plot and reflect a point on a coordinate plane."
+      ],
+      "ar": [
+        "مثّل نقطة واعكسها في المستوى الإحداثي."
+      ],
+      "arz": [
+        "حط نقطة واعمل انعكاس ليها على شبكة الإحداثيات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An ordered pair gives horizontal position first, then vertical position. A reflection across the horizontal axis keeps the horizontal coordinate and changes the sign of the vertical one.",
+          "ar": "يعطي الزوج المرتب الموضع الأفقي ثم الرأسي. والانعكاس حول المحور الأفقي يبقي الإحداثي الأفقي ويعكس إشارة الرأسي.",
+          "arz": "الزوج المرتب أول رقم أفقي والتاني رأسي. لو عكست النقطة حوالين المحور الأفقي، الرقم الأفقي يفضل، والرأسي يغيّر إشارته."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Plot (−3, 2) by moving three units left and two up. Its reflection across the horizontal axis is (−3, −2), which is the same distance below the axis.",
+          "ar": "مثّل (−3, 2) بالتحرك ثلاث وحدات يسارًا واثنتين إلى أعلى. وانعكاسها حول المحور الأفقي (−3, −2)، على المسافة نفسها أسفل المحور.",
+          "arz": "عشان تحط (−3, 2)، اتحرك تلاتة شمال واتنين فوق. لو عكستها حوالين المحور الأفقي تبقى (−3, −2) على نفس البُعد بس تحت."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Keep the horizontal coordinate 4 and change −1 to 1.",
+          "ar": "أبقِ الإحداثي الأفقي ٤ وبدّل −١ إلى ١.",
+          "arz": "سيب الـ٤ زي ما هي وخلّي سالب ١ تبقى موجب ١."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep1.u4.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

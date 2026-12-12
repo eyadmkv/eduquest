@@ -1,0 +1,866 @@
+[
+  {
+    "id": "math.prep1.u1.l1.quiz",
+    "lessonId": "math.prep1.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "At this price, what do nine notebooks cost?",
+          "ar": "كم ثمن تسعة دفاتر بالسعر نفسه؟",
+          "arz": "تسع كراسات يكلفوا كام بنفس السعر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "54",
+              "ar": "54",
+              "arz": "54"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "48",
+              "ar": "48",
+              "arz": "48"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "60",
+              "ar": "60",
+              "arz": "60"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Multiply 9 by the unit price 6 to obtain 54.",
+          "ar": "اضرب ٩ في سعر الوحدة ٦ فتحصل على ٥٤.",
+          "arz": "اضرب ٩ في ٦ جنيه للكراسة يطلع ٥٤."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u1.l2.quiz",
+    "lessonId": "math.prep1.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "At 1:200, what real length does 5 cm represent?",
+          "ar": "ما الطول الحقيقي الذي يمثله ٥ سم في مقياس ١:٢٠٠؟",
+          "arz": "خمسة سنتي على رسم ١:٢٠٠ يمثلوا كام في الحقيقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1 m",
+              "ar": "متر واحد",
+              "arz": "متر بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "100 m",
+              "ar": "١٠٠ متر",
+              "arz": "مية متر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "10 m",
+              "ar": "١٠ أمتار",
+              "arz": "١٠ متر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Five times 200 is 1000 cm, which equals 10 m.",
+          "ar": "حاصل ضرب ٥ في ٢٠٠ هو ١٠٠٠ سم، أي ١٠ أمتار.",
+          "arz": "خمسة في ٢٠٠ = ١٠٠٠ سنتي، يعني ١٠ متر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u1.l3.quiz",
+    "lessonId": "math.prep1.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is in B but not A?",
+          "ar": "ما الموجود في ب دون أ؟",
+          "arz": "إيه اللي في ب ومش في أ؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "7",
+              "ar": "7",
+              "arz": "7"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Five is the only B element missing from A.",
+          "ar": "الخمسة هي عنصر ب الوحيد غير الموجود في أ.",
+          "arz": "٥ هي الحاجة الوحيدة اللي في ب ومش في أ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u1.l4.quiz",
+    "lessonId": "math.prep1.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is −6 − (−2)?",
+          "ar": "ما ناتج −٦ − (−٢)؟",
+          "arz": "سالب ٦ ناقص سالب ٢ يطلع كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "−4",
+              "ar": "−4",
+              "arz": "−4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "−8",
+              "ar": "−8",
+              "arz": "−8"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Subtracting −2 is adding 2, so −6 + 2 = −4.",
+          "ar": "طرح −٢ هو إضافة ٢؛ إذن −٦ + ٢ = −٤.",
+          "arz": "طرح سالب ٢ زي إضافة موجب ٢، فسالب ٦ يبقى سالب ٤."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u1.l5.quiz",
+    "lessonId": "math.prep1.u1.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is 3/4 + 1/8?",
+          "ar": "ما ناتج ٣/٤ + ١/٨؟",
+          "arz": "تلات أرباع وزُمن يطلعوا كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4/12",
+              "ar": "4/12",
+              "arz": "4/12"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "4/8",
+              "ar": "4/8",
+              "arz": "4/8"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "7/8",
+              "ar": "7/8",
+              "arz": "7/8"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Three quarters is six eighths, so adding one eighth gives seven eighths.",
+          "ar": "ثلاثة أرباع تساوي ستة أثمان، وبإضافة ثمن نحصل على سبعة أثمان.",
+          "arz": "تلات أرباع تساوي ستة أتْمان، زوّد تُمن يطلع سبعة أتْمان."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u2.l1.quiz",
+    "lessonId": "math.prep1.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What total does the formula give for 7 chairs?",
+          "ar": "ما إجمالي ثمن سبعة كراسٍ وفق الصيغة؟",
+          "arz": "سبع كراسي يطلعوا بكام حسب الصيغة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "77",
+              "ar": "77",
+              "arz": "77"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "29",
+              "ar": "29",
+              "arz": "29"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "21",
+              "ar": "21",
+              "arz": "21"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Calculate 3 × 7 + 8, applying the fixed charge once.",
+          "ar": "احسب ٣ × ٧ + ٨ مع إضافة الرسم الثابت مرة واحدة.",
+          "arz": "تلاتة في سبعة زائد تمانية، والتمن الثابت بيتحسب مرة واحدة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u2.l2.quiz",
+    "lessonId": "math.prep1.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the solution of 3x − 2 = 13?",
+          "ar": "ما حل 3x − 2 = 13؟",
+          "arz": "إيه حل 3x − 2 = 13؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "11/3",
+              "ar": "11/3",
+              "arz": "11/3"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "15",
+              "ar": "15",
+              "arz": "15"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Add 2 to both sides and divide 15 by 3.",
+          "ar": "أضف ٢ للطرفين ثم اقسم ١٥ على ٣.",
+          "arz": "زوّد اتنين على الناحيتين يطلع ١٥، واقسم على تلاتة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u3.l1.quiz",
+    "lessonId": "math.prep1.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How often does 4 occur?",
+          "ar": "كم تكرار العدد ٤؟",
+          "arz": "الـ٤ اتكررت كام مرة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6",
+              "ar": "6",
+              "arz": "6"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "There are two observations of value 4; the value is not the frequency.",
+          "ar": "وردت القيمة ٤ مرتين؛ ولا تساوي القيمة تكرارها.",
+          "arz": "الأربعة ظهرت مرتين، مش عشان قيمتها ٤ يبقى تكرارها ٤."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u3.l2.quiz",
+    "lessonId": "math.prep1.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the mean of 3, 5, 7 and 9?",
+          "ar": "ما الوسط الحسابي لـ٣، ٥، ٧ و٩؟",
+          "arz": "متوسط ٣ و٥ و٧ و٩ كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6",
+              "ar": "6",
+              "arz": "6"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "24",
+              "ar": "24",
+              "arz": "24"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The sum is 24 and there are four values; 24 divided by 4 equals 6.",
+          "ar": "المجموع ٢٤ وعدد القيم ٤، وحاصل القسمة ٦.",
+          "arz": "مجموعهم ٢٤، اقسم على أربع قيم يطلع ٦."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u3.l3.quiz",
+    "lessonId": "math.prep1.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What angle represents one third of the total?",
+          "ar": "ما زاوية القطاع الذي يمثّل ثلث المجموع؟",
+          "arz": "تلت الدايرة كام درجة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "120°",
+              "ar": "120°",
+              "arz": "120°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "90°",
+              "ar": "90°",
+              "arz": "90°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "60°",
+              "ar": "60°",
+              "arz": "60°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Divide the 360° circle into three equal sectors: 360° ÷ 3 = 120°.",
+          "ar": "اقسم ٣٦٠° على ثلاثة قطاعات متساوية لتحصل على ١٢٠°.",
+          "arz": "اقسم ٣٦٠ درجة على ٣ يطلع الجزء ١٢٠ درجة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u4.l1.quiz",
+    "lessonId": "math.prep1.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the complement of a 37° angle?",
+          "ar": "ما قياس الزاوية المتممة لـ٣٧°؟",
+          "arz": "زاوية ٣٧ تحتاج كام عشان يبقوا ٩٠؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "143°",
+              "ar": "143°",
+              "arz": "143°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "37°",
+              "ar": "37°",
+              "arz": "37°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "53°",
+              "ar": "53°",
+              "arz": "53°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Complementary angles make 90°, so subtract 37° from 90°.",
+          "ar": "مجموع المتتامتين ٩٠°؛ اطرح ٣٧° من ٩٠°.",
+          "arz": "المتتامتين يكملوا ٩٠، اطرح منها ٣٧ يطلع ٥٣."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u4.l2.quiz",
+    "lessonId": "math.prep1.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When one corresponding angle is 64°, what is the other?",
+          "ar": "إذا كانت إحدى زاويتين متناظرتين ٦٤°، فما قياس الأخرى؟",
+          "arz": "لو زاوية ٦٤ والمناظرة ليها على متوازيين، التانية كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "26°",
+              "ar": "26°",
+              "arz": "26°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "64°",
+              "ar": "64°",
+              "arz": "64°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "116°",
+              "ar": "116°",
+              "arz": "116°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Corresponding angles formed across parallel lines have equal measures.",
+          "ar": "تتساوى الزوايا المتناظرة المتولدة عن قاطع لمتوازيين.",
+          "arz": "الزوايا المتناظرة على خطّين متوازيين بتبقى قد بعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u4.l3.quiz",
+    "lessonId": "math.prep1.u4.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the third angle if the other two are 55° and 35°?",
+          "ar": "ما قياس الثالثة إذا كانت الزاويتان الأخريان ٥٥° و٣٥°؟",
+          "arz": "لو زاويتين في مثلث ٥٥ و٣٥، التالتة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "90°",
+              "ar": "90°",
+              "arz": "90°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "100°",
+              "ar": "100°",
+              "arz": "100°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "70°",
+              "ar": "70°",
+              "arz": "70°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Their sum is 90°, so 180° − 90° leaves 90°.",
+          "ar": "مجموعهما ٩٠°، و١٨٠° ناقص ٩٠° يترك ٩٠°.",
+          "arz": "الاتنين مجموعهم ٩٠، يتبقى ٩٠ من ١٨٠."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u4.l4.quiz",
+    "lessonId": "math.prep1.u4.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which describes every square?",
+          "ar": "أي وصف ينطبق على كل مربع؟",
+          "arz": "أنهي وصف صح لأي مربع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Four equal sides with no right angles",
+              "ar": "أضلاع متساوية بلا زوايا قائمة",
+              "arz": "أضلاع قد بعض ومفيش زاوية قائمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Only one pair of parallel sides",
+              "ar": "زوج واحد فقط من الأضلاع المتوازية",
+              "arz": "زوج واحد بس من الأضلاع المتوازية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Four equal sides and four right angles",
+              "ar": "أربعة أضلاع متساوية وأربع زوايا قائمة",
+              "arz": "أربع أضلاع قد بعض وأربع زوايا قائمة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Equal sides and right angles together give the square’s defining conditions.",
+          "ar": "يحقق تساوي الأضلاع وقيام الزوايا شروط المربع المميّزة.",
+          "arz": "المربع لازم أضلاعه قد بعض وزواياه قائمة في نفس الوقت."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u4.l5.quiz",
+    "lessonId": "math.prep1.u4.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the interior angle sum of a convex hexagon?",
+          "ar": "ما مجموع زوايا سداسي محدّب؟",
+          "arz": "مجموع زوايا مضلع سداسي محدب كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1080°",
+              "ar": "1080°",
+              "arz": "1080°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "720°",
+              "ar": "720°",
+              "arz": "720°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "540°",
+              "ar": "540°",
+              "arz": "540°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Six sides give four triangles, and 4 × 180° = 720°.",
+          "ar": "ستة أضلاع تعطينا أربعة مثلثات، و٤ × ١٨٠° = ٧٢٠°.",
+          "arz": "ست أضلاع تشيل منهم اتنين يبقى أربع مثلثات؛ أربعة في ١٨٠ يطلع ٧٢٠."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.u4.l6.quiz",
+    "lessonId": "math.prep1.u4.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the reflection of (4, −1) across the horizontal axis?",
+          "ar": "ما انعكاس (4, −1) حول المحور الأفقي؟",
+          "arz": "انعكاس (4, −1) حوالين المحور الأفقي يبقى إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(4, 1)",
+              "ar": "(4, 1)",
+              "arz": "(4, 1)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "(−4, −1)",
+              "ar": "(−4, −1)",
+              "arz": "(−4, −1)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(−4, 1)",
+              "ar": "(−4, 1)",
+              "arz": "(−4, 1)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Keep the horizontal coordinate 4 and change −1 to 1.",
+          "ar": "أبقِ الإحداثي الأفقي ٤ وبدّل −١ إلى ١.",
+          "arz": "سيب الـ٤ زي ما هي وخلّي سالب ١ تبقى موجب ١."
+        }
+      }
+    ]
+  }
+]
