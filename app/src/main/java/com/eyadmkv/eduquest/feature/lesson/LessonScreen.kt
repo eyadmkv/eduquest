@@ -34,6 +34,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -137,8 +138,18 @@ fun LessonScreen(
                     }
                     Spacer(Modifier.height(Space.sm))
                     Row(horizontalArrangement = Arrangement.spacedBy(Space.md)) {
+                        // The number is pluralised in the learner's language and then printed in
+                        // that language's digits: five minutes is 5 min, ٥ دقائق, or ٥ دقائق.
+                        val minutes = (lesson.estimatedDurationSeconds / 60).coerceAtLeast(1)
                         MetaLabel(
-                            stringResource(R.string.lesson_read_time, "${lesson.estimatedDurationSeconds / 60}"),
+                            stringResource(
+                                R.string.lesson_read_time,
+                                pluralStringResource(
+                                    R.plurals.plurals_minutes,
+                                    minutes,
+                                    com.eyadmkv.eduquest.core.localization.Digits.of(minutes, state.contentLocale),
+                                ),
+                            ),
                             icon = AppIcons.Info,
                         )
                         if (state.completed) {

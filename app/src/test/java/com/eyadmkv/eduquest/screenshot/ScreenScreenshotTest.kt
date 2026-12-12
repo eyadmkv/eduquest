@@ -347,7 +347,7 @@ class ScreenScreenshotTest {
     }
 
     @Test
-    @Config(sdk = [34], qualifiers = "b+arz-rEG-w411dp-h891dp-xxhdpi")
+    @Config(sdk = [34], qualifiers = "b+arz+EG-w411dp-h891dp-xxhdpi")
     fun lessonEgyptianArabic() {
         val vm = LessonViewModel(container)
         composeRule.setContent {

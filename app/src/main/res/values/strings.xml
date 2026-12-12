@@ -88,7 +88,7 @@
     <string name="subject_mascot_placeholder">%1$s mascot</string>
 
     <!-- Lesson -->
-    <string name="lesson_read_time">%1$s min read</string>
+    <string name="lesson_read_time">%1$s read</string>
     <string name="lesson_objectives">What you will learn</string>
     <string name="lesson_block_tip">Tip</string>
     <string name="lesson_block_warning">Careful</string>
@@ -297,8 +297,8 @@
         <item quantity="other">%1$d days</item>
     </plurals>
     <plurals name="plurals_minutes">
-        <item quantity="one">%1$d min</item>
-        <item quantity="other">%1$d min</item>
+        <item quantity="one">%1$s min</item>
+        <item quantity="other">%1$s min</item>
     </plurals>
     <string name="about_title">About</string>
     <string name="about_settings_subtitle">Who made this, and what it is</string>

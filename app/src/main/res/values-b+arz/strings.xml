@@ -84,7 +84,7 @@
     <string name="subject_empty_lessons">المادة دي ملهاش دروس لسه.</string>
     <string name="subject_mascot_placeholder">تميمة %1$s</string>
 
-    <string name="lesson_read_time">قراية %1$s دقيقة</string>
+    <string name="lesson_read_time">قراءة %1$s</string>
     <string name="lesson_objectives">هتتعلم إيه</string>
     <string name="lesson_block_tip">نصيحة</string>
     <string name="lesson_block_warning">خد بالك</string>
@@ -328,12 +328,12 @@
         <item quantity="other">%1$d يوم</item>
     </plurals>
     <plurals name="plurals_minutes">
-        <item quantity="zero">%1$d دقيقة</item>
+        <item quantity="zero">%1$s دقيقة</item>
         <item quantity="one">دقيقة واحدة</item>
         <item quantity="two">دقيقتين</item>
-        <item quantity="few">%1$d دقايق</item>
-        <item quantity="many">%1$d دقيقة</item>
-        <item quantity="other">%1$d دقيقة</item>
+        <item quantity="few">%1$s دقايق</item>
+        <item quantity="many">%1$s دقيقة</item>
+        <item quantity="other">%1$s دقيقة</item>
     </plurals>
     <string name="about_title">عن التطبيق</string>
     <string name="about_settings_subtitle">مين عمله، وهو إيه</string>
