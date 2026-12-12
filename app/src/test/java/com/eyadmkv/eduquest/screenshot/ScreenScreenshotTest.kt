@@ -1212,6 +1212,12 @@ class ScreenScreenshotTest {
             // The stat labels can be below the fold at a large font scale, so the wait is on the
             // screen title and the label is scrolled to before it is captured.
             waitForText(app.getString(com.eyadmkv.eduquest.R.string.progress_title))
+            // The title can be on screen while the body is still loading, so the scrollable is
+            // waited for before it is used. Indexing straight into the list made this fail on CI
+            // with an empty list while it passed locally.
+            composeRule.waitUntil(15_000) {
+                composeRule.onAllNodes(hasScrollAction()).fetchSemanticsNodes().isNotEmpty()
+            }
             composeRule.onAllNodes(hasScrollAction())[0]
                 .performScrollToNode(hasText(app.getString(com.eyadmkv.eduquest.R.string.stat_questions_answered)))
             capture("16-progress-large-text-$scale")

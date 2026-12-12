@@ -183,6 +183,37 @@ rather than in a string review.
   separate.
 - **Owner / approver:** Product owner.
 
+### D-020 — A timed challenge unlocks at ten reviewed questions in its topic
+- **Status:** Accepted
+- **Date:** 2026-12-12
+- **Context:** FR-024 asks for timed challenges but does not say when one becomes available. A
+  challenge that draws ten questions cannot open on a pool of eight, because the draw could never
+  fill it.
+- **Options considered:** Unlock at a smaller number and allow short draws; unlock at exactly the
+  draw size; unlock at a multiple of the draw size.
+- **Decision:** A timed challenge opens when its topic has ten reviewed questions, which is the
+  size of the draw. When the pool is larger than ten, the questions drawn vary between attempts
+  rather than repeating the same ten.
+- **Consequences:** The unlock count and the draw size are the same number and must change
+  together; a test asserts the challenge cannot open below the draw size. The locked screen states
+  the reviewed count and the number needed.
+- **Owner / approver:** Product owner.
+
+### D-021 — Topic mastery opens after the topic's lessons
+- **Status:** Accepted
+- **Date:** 2026-12-12
+- **Context:** FR-025 asks for topic or chapter mastery challenges "when enough reviewed questions
+  exist" but leaves the gate open. Mastery has to mean something the learner can reach on purpose.
+- **Options considered:** Gate mastery on a reviewed-question count like the timed challenge; gate
+  it on finishing the topic's lessons; gate it on both.
+- **Decision:** Mastery opens once every lesson in the topic is finished, so the challenge draws on
+  the whole topic rather than on whichever lessons happen to be done. The locked screen lists the
+  topic's lessons and marks the ones left.
+- **Consequences:** Mastery and timed challenges need different gates and different locked screens,
+  which is why they look different in the mockups. The lesson list becomes part of the mastery
+  entry state.
+- **Owner / approver:** Product owner.
+
 ## Decision record template
 
 ### D-XXX — Short decision title
