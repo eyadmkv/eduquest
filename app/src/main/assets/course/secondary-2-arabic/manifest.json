@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary2.arabic.2026",
+  "packVersion": "1.1.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.baccalaureate-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "secondary",
+  "gradeIds": [
+    "secondary-2"
+  ],
+  "subjectIds": [
+    "arabic"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Arabic - Grade 11",
+    "ar": "اللغة العربية - الصف الثاني الثانوي",
+    "arz": "اللغة العربية - تانية ثانوي"
+  },
+  "notes": "Original teaching written for EDUQUEST. The six units and seventeen lesson titles follow the contents pages of the Ministry of Education's 2026/2027 Arabic textbook for Grade 11, Parts 1 and 2, read directly from the official PDFs. One lesson printed in Part 2, unit 4 lesson 3, is titled only 'a poetic text' with no title of its own in the book, so it is not included here rather than given an invented title. The set texts themselves are not reproduced; each lesson teaches the reading, writing, language and rhetoric skills its unit works on, with examples written by EDUQUEST. Not approved by the Ministry of Education, not aligned with any curriculum authority, and not yet reviewed by a teacher. Rights not confirmed."
+}

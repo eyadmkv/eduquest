@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary2.physics.2026",
+  "packVersion": "1.1.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.baccalaureate-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "secondary",
+  "gradeIds": [
+    "secondary-2"
+  ],
+  "subjectIds": [
+    "physics"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Physics - Grade 11",
+    "ar": "الفيزياء - الصف الثاني الثانوي",
+    "arz": "الفيزياء - تانية ثانوي"
+  },
+  "notes": "Original teaching written for EDUQUEST. The seven units follow the chapter lists of the Ministry of Education's 2026/2027 Physics textbook for Grade 11, Parts 1 and 2, read directly from the official PDFs. Part 1: mechanics, and oscillatory motion and waves. Part 2: gases and heat, electrostatics, electric current and circuits, magnetism and electromagnetic induction, and the quantum nature of light and matter. Part 2 chapter titles were taken from the running heads inside the book rather than its contents page, which lists only four chapters and omits the fifth. Lesson titles inside each chapter are EDUQUEST's own subdivision, written because the book's numbered sections are not themselves lesson titles. Not approved by the Ministry of Education, not aligned with any curriculum authority, and not yet reviewed by a teacher. Rights not confirmed."
+}

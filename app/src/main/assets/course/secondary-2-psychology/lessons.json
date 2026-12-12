@@ -1,0 +1,836 @@
+[
+  {
+    "id": "psychology.sec2.u1.l1",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "From philosophy to the laboratory: how psychology began",
+      "ar": "من الفلسفة إلى المعمل: كيف نشأ علم النفس؟",
+      "arz": "من الفلسفة للمعمل: علم النفس بدأ إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what changed when psychology became an experimental science.",
+        "Name the early schools and what each one insisted on studying.",
+        "Say why introspection was abandoned as a main method."
+      ],
+      "ar": [
+        "بيان ما تغيّر حين صار علم النفس علمًا تجريبيًّا.",
+        "تسمية المدارس المبكرة وما أصرّت كل منها على دراسته.",
+        "بيان سبب التخلي عن الاستبطان طريقةً رئيسة."
+      ],
+      "arz": [
+        "توضّح إيه اللي اتغيّر لما علم النفس بقى علم تجريبي.",
+        "تسمّي المدارس الأولى وكل واحدة أصرّت تدرس إيه.",
+        "تقول ليه الاستبطان اتساب كطريقة أساسية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "For centuries the questions psychology asks were asked by philosophers, and they were answered by argument. What changed in the late nineteenth century was not the questions but the method: a laboratory, controlled conditions, measurement and published results that others could repeat. Wilhelm Wundt's laboratory in Leipzig in 1879 is the usual marker, because it turned the study of the mind into something that could be done by more than one person in the same way.",
+          "ar": "لقرون طرح الفلاسفة أسئلة علم النفس نفسها، وكانوا يجيبون عنها بالحجة. والذي تغيّر في أواخر القرن التاسع عشر ليس الأسئلة بل الطريقة: معمل وظروف مضبوطة وقياس ونتائج منشورة يستطيع غيرهم تكرارها. ومعمل فيلهلم فونت في لايبزيج سنة 1879 هو العلامة المعتادة، لأنه حوّل دراسة العقل إلى شيء يستطيع أكثر من شخص أن يفعله بالطريقة نفسها.",
+          "arz": "لقرون الفلاسفة طرحوا نفس أسئلة علم النفس، وكانوا بيجاوبوا بالحجة. اللي اتغيّر في آخر القرن التسعتاشر مش الأسئلة، الطريقة: معمل وظروف مضبوطة وقياس ونتايج منشورة غيرهم يقدر يكررها. ومعمل فيلهلم فونت في لايبزيج سنة 1879 هو العلامة المعتادة، لأنه حوّل دراسة العقل لحاجة أكتر من واحد يقدر يعملها بنفس الطريقة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The first school, structuralism, tried to break experience into its elements using introspection: a trained person reports what they experience while doing a task. Functionalism asked a different question, what a mental process is for, and why it survived. Then behaviourism rejected introspection entirely, arguing that only observable behaviour is public and checkable, and that a science cannot be built on reports nobody else can see. Cognitive psychology later returned to inner processes, but with experiments and measures rather than self-report alone.",
+          "ar": "حاولت المدرسة الأولى، البنيوية، تفكيك الخبرة إلى عناصرها بالاستبطان: شخص مدرَّب يصف ما يخبره أثناء أداء مهمة. وسألت الوظيفية سؤالًا آخر: ما فائدة العملية العقلية، ولماذا بقيت. ثم رفضت المدرسة السلوكية الاستبطان كليًّا، بحجة أن السلوك الملاحظ وحده علني وقابل للفحص، وأن العلم لا يُبنى على تقارير لا يراها أحد غير صاحبها. ثم عاد علم النفس المعرفي إلى العمليات الداخلية، لكن بتجارب وقياسات لا بتقرير الذات وحده.",
+          "arz": "المدرسة الأولى، البنيوية، حاولت تفكيك الخبرة لعناصرها بالاستبطان: واحد متدرب بيوصف اللي بيحس بيه وهو بيعمل مهمة. والوظيفية سألت سؤال تاني: العملية العقلية فايدتها إيه، وليه فضلت. وبعدها المدرسة السلوكية رفضت الاستبطان خالص، بحجة إن السلوك الملاحظ بس هو العلني اللي ممكن يتحقق منه، والعلم مايتبنيش على كلام محدش غير صاحبه بيشوفه. وبعدين علم النفس المعرفي رجع للعمليات الداخلية، بس بتجارب وقياسات مش بكلام الشخص عن نفسه بس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The exam sentence for this lesson: psychology became a science when it adopted a method, not when it changed its subject. Any answer that says 'it separated from philosophy' without naming observation, measurement and repeatability is missing the point.",
+          "ar": "جملة الامتحان لهذا الدرس: صار علم النفس علمًا حين تبنّى طريقة، لا حين غيّر موضوعه. وأي إجابة تقول «انفصل عن الفلسفة» دون تسمية الملاحظة والقياس وإمكان التكرار فقدت المقصود.",
+          "arz": "جملة الامتحان للدرس ده: علم النفس بقى علم لما خد طريقة، مش لما غيّر موضوعه. وأي إجابة تقول «انفصل عن الفلسفة» من غير ما تسمّي الملاحظة والقياس والتكرار تبقى ضيّعت المقصود."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Two habits from this history are still worth having. First, ask of any claim how it could be checked by someone else. Second, do not confuse a description with an explanation: 'he became quiet' describes, while 'he became quiet because the task threatened his sense of competence' explains and can be tested. Most weak answers in this subject fail at the second habit.",
+          "ar": "عادتان من هذا التاريخ ما تزالان نافعتين. الأولى أن تسأل عن أي دعوى كيف يمكن لغيرك فحصها. والثانية ألا تخلط الوصف بالتفسير: فقول «صمت» يصف، وقول «صمت لأن المهمة هددت إحساسه بالكفاءة» يفسر ويمكن اختباره. ومعظم الإجابات الضعيفة في هذه المادة تفشل في العادة الثانية.",
+          "arz": "عادتين من التاريخ ده لسه نافعين. الأولى تسأل عن أي كلام إزاي غيرك يفحصه. والتانية ماتخلطش الوصف بالتفسير: «سكت» بيوصف، و«سكت لأن المهمة هددت إحساسه بالكفاءة» بيفسّر وممكن نختبره. ومعظم الإجابات الضعيفة في المادة دي بتفشل في العادة التانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u1.l2",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "You are not just a reaction: the secret of stimulus and response",
+      "ar": "أنت لست مجرد رد فعل: سر المثير والاستجابة",
+      "arz": "إنت مش مجرد رد فعل: سر المثير والاستجابة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain the stimulus-response unit and give an example from daily life.",
+        "Describe classical and operant conditioning and how they differ.",
+        "Argue why a response is not a simple mirror of a stimulus."
+      ],
+      "ar": [
+        "تفسير وحدة المثير والاستجابة وإعطاء مثال من الحياة اليومية.",
+        "وصف الإشراط الكلاسيكي والإجرائي والفرق بينهما.",
+        "الدفاع عن أن الاستجابة ليست انعكاسًا بسيطًا للمثير."
+      ],
+      "arz": [
+        "تفسّر وحدة المثير والاستجابة وتدي مثال من الحياة اليومية.",
+        "توصف الإشراط الكلاسيكي والإجرائي والفرق بينهم.",
+        "تدافع إن الاستجابة مش انعكاس بسيط للمثير."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A stimulus is a change the organism can detect; a response is what it does about it. Some pairs are built in, like blinking when something approaches the eye. Most are learned. Pavlov showed the learned kind: a neutral signal repeatedly paired with food comes to produce the response by itself, which is classical conditioning, and the response is involuntary and automatic.",
+          "ar": "المثير تغيّر يستطيع الكائن ملاحظته، والاستجابة ما يفعله بشأنه. وبعض الأزواج فطرية، كإغلاق العين عند اقتراب شيء منها، ومعظمها متعلَّم. وقد بيّن بافلوف النوع المتعلَّم: إشارة محايدة تُقرن بالطعام مرارًا تصبح هي نفسها منتجة للاستجابة، وهذا هو الإشراط الكلاسيكي، واستجابته لا إرادية وتلقائية.",
+          "arz": "المثير تغيير الكائن يقدر يلاحظه، والاستجابة اللي بيعمله بخصوصه. وفيه أزواج فطرية، زي قفل العين لما حاجة تقرب منها، وأغلبها متعلم. وبافلوف وضّح النوع المتعلم: إشارة محايدة بتتقارن بالأكل مرات بقت هي نفسها بتطلّع الاستجابة، وده الإشراط الكلاسيكي، واستجابته لا إرادية وتلقائية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Operant conditioning is the other kind: behaviour changes because of what follows it. A behaviour that is reinforced increases; one that is punished or ignored decreases. The difference from Pavlov is who acts first. In classical conditioning the stimulus comes first and the response follows it; in operant conditioning the behaviour comes first and the consequence decides whether it repeats.",
+          "ar": "الإشراط الإجرائي هو النوع الآخر: يتغيّر السلوك بسبب ما يليه. فالسلوك المعزَّز يزداد، والمعاقَب أو المتجاهَل يقل. والفرق عن بافلوف في من يبدأ. ففي الكلاسيكي يأتي المثير أولًا وتتبعه الاستجابة، وفي الإجرائي يأتي السلوك أولًا ويقرر ما يليه تكراره.",
+          "arz": "الإشراط الإجرائي هو النوع التاني: السلوك بيتغيّر بسبب اللي بيحصل بعده. السلوك المعزَّز بيزيد، والمعاقَب أو المتجاهَل بيقل. والفرق عن بافلوف في مين بيبدأ. في الكلاسيكي المثير بييجي الأول والاستجابة بتتبعه، وفي الإجرائي السلوك بييجي الأول واللي بعده بيقرر يتكرر ولا لأ."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The title's claim is the important idea: between a stimulus and your response there is interpretation. Two students hear the same comment from a teacher; one hears help and the other hears humiliation, and they respond differently. Any answer that stops at 'the stimulus caused the response' has described a laboratory, not a person.",
+          "ar": "دعوى العنوان هي الفكرة المهمة: بين المثير واستجابتك تفسير. فطالبان يسمعان تعليقًا واحدًا من المعلم، فيسمعه أحدهما عونًا والآخر إهانة، فيختلفان في الاستجابة. وأي إجابة تقف عند «المثير أحدث الاستجابة» فقد وصفت معملًا لا إنسانًا.",
+          "arz": "دعوى العنوان هي الفكرة المهمة: بين المثير واستجابتك تفسير. طالبين بيسمعوا نفس تعليق المدرس، واحد بيسمعه مساعدة والتاني بيسمعه إهانة، فبيختلفوا في الاستجابة. وأي إجابة تقف عند «المثير عمل الاستجابة» تبقى وصفت معمل مش إنسان."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "This has a practical use. If your reaction to a situation is unhelpful, changing the stimulus is one route, changing the consequence is another, and changing the interpretation is the third and usually the cheapest. A student who fails a test and reads it as proof of stupidity will avoid studying; one who reads it as information about which topic is weak will study that topic.",
+          "ar": "ولهذا استخدام عملي. فإن كان رد فعلك على موقف غير نافع فتغيير المثير طريق، وتغيير النتيجة طريق آخر، وتغيير التفسير هو الثالث وعادةً الأرخص. فالطالب الذي يفشل في اختبار ويقرأه دليلًا على الغباء سيتجنب المذاكرة، والذي يقرأه معلومة عن موضوع ضعيف سيدرس ذلك الموضوع.",
+          "arz": "ولده استخدام عملي. لو رد فعلك على موقف مش نافع، تغيير المثير طريق، وتغيير النتيجة طريق تاني، وتغيير التفسير هو التالت وعادةً الأرخص. الطالب اللي بيفشل في امتحان ويقراه دليل على الغباء هيتجنب المذاكرة، واللي بيقراه معلومة عن موضوع ضعيف هيدرس الموضوع ده."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u1.l3",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Psychology in your life: more than you imagine",
+      "ar": "علم النفس في حياتك: أكثر مما تتخيل",
+      "arz": "علم النفس في حياتك: أكتر مما تتخيل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name four fields where psychology is applied and the question each answers.",
+        "Explain why a psychological finding usually has limits on where it applies.",
+        "Give one change you could make to your own study routine from this lesson."
+      ],
+      "ar": [
+        "تسمية أربعة مجالات يُطبَّق فيها علم النفس والسؤال الذي يجيب عنه كل منها.",
+        "تفسير وجود حدود لتطبيق نتائج علم النفس.",
+        "اقتراح تغيير واحد في روتين المذاكرة مستفاد من الدرس."
+      ],
+      "arz": [
+        "تسمّي أربع مجالات بيتطبق فيها علم النفس والسؤال اللي كل واحد بيجاوب عليه.",
+        "تفسّر ليه نتايج علم النفس ليها حدود في التطبيق.",
+        "تقترح تغيير واحد في روتين مذاكرتك من الدرس ده."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Psychology is applied wherever behaviour happens. In education it asks how memory works, so study time is spent where it lasts. In health it asks why people stop taking a treatment they know they need. In work it asks what makes a task motivating or exhausting. In sport it asks how attention holds under pressure. In marketing it asks what a person notices. In each case the question is about behaviour, and the method is observation and measurement.",
+          "ar": "يُطبَّق علم النفس حيث يحدث السلوك. ففي التعليم يسأل كيف تعمل الذاكرة، لتصرف وقت المذاكرة حيث يبقى. وفي الصحة يسأل لماذا يتوقف الناس عن علاج يعرفون حاجتهم إليه. وفي العمل يسأل ما الذي يجعل المهمة باعثة على الحماس أو منهكة. وفي الرياضة يسأل كيف يثبت الانتباه تحت الضغط. وفي التسويق يسأل ما الذي يلاحظه الإنسان. والسؤال في كل حالة عن السلوك، والطريقة هي الملاحظة والقياس.",
+          "arz": "علم النفس بيتطبق في أي مكان فيه سلوك. في التعليم بيسأل الذاكرة بتشتغل إزاي، عشان وقت المذاكرة يتصرف فين بيفضل. وفي الصحة بيسأل ليه الناس بتوقف دوا هما عارفين إنهم محتاجينه. وفي الشغل بيسأل إيه اللي بيخلّي المهمة محمّسة أو منهكة. وفي الرياضة بيسأل الانتباه بيثبت إزاي تحت الضغط. وفي التسويق بيسأل الشخص بيلاحظ إيه. والسؤال في كل حالة عن السلوك، والطريقة الملاحظة والقياس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A finding comes with conditions. A result measured on first-year university students in one country may not transfer to school pupils in another, and a result about short-term memory may say nothing about long-term habits. That is why the correct exam sentence is 'the study shows X under these conditions', not 'psychology proves X'. Generalising past the conditions is the most common misuse of this subject.",
+          "ar": "تأتي النتيجة بشروط. فنتيجة قيست على طلاب جامعيين في سنة أولى في بلد ما قد لا تنتقل إلى تلاميذ مدرسة في بلد آخر، ونتيجة عن الذاكرة قصيرة المدى قد لا تقول شيئًا عن العادات طويلة المدى. ولهذا فالجملة الامتحانية الصحيحة هي «تُظهر الدراسة كذا في هذه الظروف» لا «يثبت علم النفس كذا». وتعميم النتائج خارج ظروفها أكثر سوء استخدام لهذه المادة.",
+          "arz": "النتيجة بتيجي بشروط. نتيجة اتقاست على طلبة جامعة سنة أولى في بلد معين ممكن ماتنتقلش لتلاميذ مدرسة في بلد تاني، ونتيجة عن الذاكرة قصيرة المدى ممكن ماتقولش حاجة عن العادات طويلة المدى. وعشان كده الجملة الامتحانية الصح «الدراسة بتوضّح كذا في الظروف دي» مش «علم النفس بيثبت كذا». وتعميم النتايج برّه ظروفها أكتر سوء استخدام للمادة دي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "One practical application worth memorising: study that tests you beats study that only rereads. Reading a page again feels productive and leaves a weak trace; closing the book and writing what you remember feels harder and leaves a strong one. If you take one thing from this subject into your own week, take that.",
+          "ar": "تطبيق عملي يستحق الحفظ: المذاكرة التي تختبرك أفضل من التي تعيد القراءة فقط. فإعادة قراءة صفحة تبدو مثمرة وتترك أثرًا ضعيفًا، وإغلاق الكتاب وكتابة ما تتذكره يبدو أصعب ويترك أثرًا قويًّا. وإن أخذت شيئًا واحدًا من هذه المادة إلى أسبوعك فخذه.",
+          "arz": "تطبيق عملي يستاهل يتحفظ: المذاكرة اللي بتختبرك أحسن من اللي بتعيد القراية بس. قراية صفحة تاني بتبان مثمرة وبتسيب أثر ضعيف، وقفل الكتاب وكتابة اللي فاكره بيبان أصعب وبيسيب أثر قوي. ولو خدت حاجة واحدة من المادة دي لأسبوعك خدها."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u1.l4",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "How a psychologist thinks",
+      "ar": "كيف يفكر عالم النفس؟",
+      "arz": "عالم النفس بيفكر إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Turn a question into a testable hypothesis with named variables.",
+        "Explain why correlation does not prove causation.",
+        "Name two ethical requirements of research with people."
+      ],
+      "ar": [
+        "تحويل سؤال إلى فرض قابل للاختبار بمتغيرات مسمّاة.",
+        "تفسير أن الارتباط لا يثبت السببية.",
+        "تسمية مطلبين أخلاقيين للبحث مع البشر."
+      ],
+      "arz": [
+        "تحوّل سؤال لفرض ممكن نختبره بمتغيرات مسمّاة.",
+        "تفسّر إن الارتباط مايثبتش السببية.",
+        "تسمّي مطلبين أخلاقيين للبحث مع البشر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A hypothesis is a statement specific enough to fail. 'Sleep affects study' is too vague to test; 'students who sleep seven hours or more recall more words than those who sleep less' names the variable being changed (sleep), the variable being measured (recall), and the comparison. The independent variable is what the researcher manipulates, the dependent variable is what is measured, and the control group is what makes the comparison meaningful.",
+          "ar": "الفرض قول محدد بما يكفي ليفشل. فقول «النوم يؤثر في المذاكرة» غامض أكثر من أن يُختبر، أما «الطلاب الذين ينامون سبع ساعات أو أكثر يسترجعون كلمات أكثر من الذين ينامون أقل» فيسمّي المتغير المتغيّر (النوم) والمتغير المقاس (الاسترجاع) والمقارنة. فالمتغير المستقل ما يتحكم فيه الباحث، والتابع ما يُقاس، والمجموعة الضابطة ما يجعل المقارنة ذات معنى.",
+          "arz": "الفرض كلام محدد كفاية إنه يفشل. «النوم بيأثر في المذاكرة» غامض أكتر من إنه يتختبر، أما «الطلاب اللي بيناموا سبع ساعات أو أكتر بيسترجعوا كلمات أكتر من اللي بيناموا أقل» فبيسمّي المتغير المتغيّر (النوم) والمتغير المقاس (الاسترجاع) والمقارنة. المتغير المستقل اللي الباحث بيتحكم فيه، والتابع اللي بيتقاس، والمجموعة الضابطة اللي بتخلّي المقارنة ليها معنى."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Correlation is the trap. Two things can rise together without one causing the other: ice-cream sales and drowning both rise in summer, because a third factor, heat, drives both. So a correlation between phone use and low marks does not tell you which way the effect runs, or whether a third factor such as late sleep explains both. Only a design that controls the alternatives supports a causal claim.",
+          "ar": "الارتباط هو الفخ. فقد يرتفع أمران معًا دون أن يسبب أحدهما الآخر: فمبيعات المثلجات والغرق يرتفعان صيفًا، لأن عاملًا ثالثًا هو الحرارة يدفع الاثنين. فوجود ارتباط بين استخدام الهاتف وضعف الدرجات لا يخبرك باتجاه الأثر، ولا إن كان عامل ثالث كالسهر يفسر الاثنين. ولا يدعم الدعوى السببية إلا تصميم يضبط البدائل.",
+          "arz": "الارتباط هو الفخ. حاجتين ممكن يعلا مع بعض من غير ما واحد يسبب التاني: مبيعات الآيس كريم والغرق بيعلا في الصيف، لأن عامل تالت هو الحرارة بيدفع الاتنين. فوجود ارتباط بين استخدام الموبايل وضعف الدرجات مايقولكش الأثر في أي اتجاه، ولا إن عامل تالت زي السهر بيفسّر الاتنين. ومفيش حاجة بتدعم كلام السببية غير تصميم بيتحكم في البدائل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Ethics in this subject is not a formality: consent, confidentiality, the right to withdraw, and not deceiving participants about something that could harm them. In an exam, one sentence naming two of those earns the mark that 'he should be ethical' does not.",
+          "ar": "الأخلاقيات في هذه المادة ليست شكليات: الموافقة، والسرية، وحق الانسحاب، وعدم خداع المشاركين في أمر قد يضرهم. وفي الامتحان تكسب جملة واحدة تسمّي اثنين منها الدرجة التي لا تكسبها عبارة «يجب أن يكون أخلاقيًّا».",
+          "arz": "الأخلاقيات في المادة دي مش شكليات: الموافقة، والسرية، وحق الانسحاب، وعدم خداع المشاركين في حاجة ممكن تضرهم. وفي الامتحان جملة واحدة بتسمّي اتنين منهم بتجيب الدرجة اللي مابيجيبهاش «لازم يكون أخلاقي»."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u2.l1",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "How behaviour begins: biological and cognitive bases",
+      "ar": "كيف يبدأ السلوك؟ (الأسس البيولوجية والمعرفية)",
+      "arz": "السلوك بيبدأ إزاي؟ (الأسس البيولوجية والمعرفية)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe how a neuron sends a signal and what a neurotransmitter does.",
+        "Explain what brain imaging adds that behaviour alone cannot show.",
+        "Separate the biological contribution from the environmental one in one example."
+      ],
+      "ar": [
+        "وصف كيفية إرسال العصبون للإشارة ودور الناقل العصبي.",
+        "بيان ما تضيفه تصوير الدماغ مما لا يظهره السلوك وحده.",
+        "الفصل بين الأثر البيولوجي والبيئي في مثال واحد."
+      ],
+      "arz": [
+        "توصف العصبون بيبعت الإشارة إزاي ودور الناقل العصبي.",
+        "تقول تصوير الدماغ بيضيف إيه اللي السلوك لوحده مايبينهوش.",
+        "تفرّق بين الأثر البيولوجي والبيئي في مثال واحد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Behaviour has a biological base. A neuron receives signals at its dendrites, and if the input passes a threshold it fires an electrical impulse along its axon. At the end it releases a neurotransmitter into the gap to the next neuron, and that chemical either excites or inhibits it. Everything you do is carried by this machinery, which is why sleep, hunger, illness and substances change behaviour.",
+          "ar": "للسلوك أساس بيولوجي. يستقبل العصبون الإشارات في زوائده، وإذا تجاوز الدخل حدًّا معينًا أطلق نبضة كهربائية على امتداد محوره، ثم يفرز عند طرفه ناقلًا عصبيًّا في الفجوة إلى العصبون التالي، وهذا الناقل إما يهيّجه أو يثبطه. وكل ما تفعله تحمله هذه الآلية، ولهذا يغيّر النوم والجوع والمرض والمواد السلوك.",
+          "arz": "للسلوك أساس بيولوجي. العصبون بيستقبل الإشارات في زوائده، ولو الدخل عدّى حد معين بيطلق نبضة كهربائية على طول محوره، وبعدين بيفرز في طرفه ناقل عصبي في الفجوة للعصبون اللي بعده، والناقل ده إما بيهيّجه أو بيثبطه. وكل اللي بتعمله شايلاه الآلية دي، وعشان كده النوم والجوع والمرض والمواد بيغيّروا السلوك."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The cognitive base is the other half. The brain does not receive the world, it constructs a version of it: attention decides what enters, memory decides what it is compared with, and expectation decides what you think you saw. That is why two witnesses to one event describe it differently without either lying, and why a tired student reads the same paragraph three times without taking it in.",
+          "ar": "الأساس المعرفي هو النصف الآخر. فالدماغ لا يستقبل العالم بل يبني منه نسخة: فالانتباه يحدد ما يدخل، والذاكرة تحدد ما يُقارن به، والتوقع يحدد ما تظن أنك رأيته. ولهذا يصف شاهدان حدثًا واحدًا بشكل مختلف دون أن يكذب أحدهما، ولهذا يقرأ طالب متعب الفقرة نفسها ثلاث مرات دون أن يستوعبها.",
+          "arz": "الأساس المعرفي هو النص التاني. الدماغ ما بيستقبلش الدنيا، هو بيبني منها نسخة: الانتباه بيحدد اللي بيدخل، والذاكرة بتحدد اللي بيتقارن بيه، والتوقع بيحدد اللي بتفتكر إنك شفته. وعشان كده شاهدين لحدث واحد بيوصفوه مختلف من غير ما واحد فيهم يكدب، وعشان كده طالب تعبان بيقرا نفس الفقرة تلات مرات من غير ما يستوعبها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Never answer 'nature or nurture' with one word. The examinable sentence is that biology sets the range and environment decides where inside it a person lands: height has a genetic range, and nutrition decides where in that range a given child ends up. The same shape of answer works for attention, temperament and language.",
+          "ar": "لا تجب عن «الطبع أم التطبع» بكلمة واحدة. والجملة الامتحانية أن البيولوجيا تحدد المدى والبيئة تحدد الموضع داخله: فللطول مدى وراثي، والتغذية تحدد أين ينتهي طفل بعينه داخل ذلك المدى. والشكل نفسه من الإجابة يصلح للانتباه والمزاج واللغة.",
+          "arz": "ماتجاوبش على «الطبع ولا التطبع» بكلمة واحدة. الجملة الامتحانية إن البيولوجيا بتحدد المدى والبيئة بتحدد المكان جواه: للطول مدى وراثي، والتغذية بتحدد الطفل بيوصل فين جوه المدى ده. ونفس شكل الإجابة ينفع للانتباه والمزاج واللغة."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u2.l2",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Why I see things my way: attention and perception",
+      "ar": "لماذا أرى الأشياء بطريقتي؟ (أسرار الانتباه والإدراك)",
+      "arz": "ليه بشوف الحاجات بطريقتي؟ (أسرار الانتباه والإدراك)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish selective attention from divided attention.",
+        "Explain top-down and bottom-up processing with one example each.",
+        "Use perceptual constancy to explain why a known object looks stable."
+      ],
+      "ar": [
+        "التمييز بين الانتباه الانتقائي والانتباه الموزع.",
+        "تفسير المعالجة من أعلى إلى أسفل ومن أسفل إلى أعلى بمثال لكل منهما.",
+        "استخدام ثبات الإدراك لتفسير استقرار الأشياء المعروفة في النظر."
+      ],
+      "arz": [
+        "تفرّق بين الانتباه الانتقائي والموزع.",
+        "تفسّر المعالجة من فوق لتحت ومن تحت لفوق بمثال لكل واحدة.",
+        "تستخدم ثبات الإدراك تفسّر ليه الحاجات المعروفة بتبان ثابتة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Attention is a filter with a limited capacity. Selective attention keeps one stream and suppresses others, which is why you can follow one conversation in a noisy room. Divided attention tries to run two demanding tasks at once, and it works only when one of them is automatic. Driving while talking is the standard example: the two tasks compete for the same limited resource.",
+          "ar": "الانتباه مرشح ذو سعة محدودة. فـالانتباه الانتقائي يبقي تيارًا ويكبت غيره، ولهذا تستطيع متابعة محادثة في غرفة صاخبة. والانتباه الموزع يحاول تشغيل مهمتين مرهقتين معًا، ولا ينجح إلا إذا كانت إحداهما تلقائية. والقيادة أثناء الكلام هي المثال المعتاد: فالمهمتان تتنافسان على المورد المحدود نفسه.",
+          "arz": "الانتباه مرشح سعته محدودة. الانتباه الانتقائي بيخلّي تيار وبيكبس غيره، وعشان كده تقدر تتابع كلام في أوضة فيها دوشة. والانتباه الموزع بيحاول يشغّل مهمتين صعبين مع بعض، ومابينجحش غير لو واحدة منهم تلقائية. السواقة وانت بتتكلم هي المثال المعتاد: المهمتين بيتنافسوا على نفس المورد المحدود."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Perception runs in two directions. Bottom-up processing builds the percept from the features of the stimulus: edges, colours, movement. Top-down processing uses knowledge and expectation to interpret what arrived. Perceptual constancy is the clearest product: a door seen at an angle projects a different shape onto the eye, and you still see a rectangle, because your brain corrects for the angle.",
+          "ar": "يسير الإدراك في اتجاهين. فالمعالجة من أسفل إلى أعلى تبني المدرَك من سمات المثير: الحدود والألوان والحركة. والمعالجة من أعلى إلى أسفل تستخدم المعرفة والتوقع لتفسير ما وصل. وثبات الإدراك أوضح نتاج لذلك: فالباب المرئي بزاوية يُسقط شكلًا مختلفًا على العين، ومع ذلك تراه مستطيلًا، لأن الدماغ يصحح الزاوية.",
+          "arz": "الإدراك بيمشي في اتجاهين. المعالجة من تحت لفوق بتبني المدرَك من سمات المثير: الحدود والألوان والحركة. والمعالجة من فوق لتحت بتستخدم المعرفة والتوقع تفسّر اللي وصل. وثبات الإدراك أوضح نتيجة: الباب اللي بتشوفه بزاوية بيرمي شكل مختلف على العين، وبرضه بتشوفه مستطيل، لأن الدماغ بيصلّح الزاوية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The practical consequence is uncomfortable: you see what you expect more than you think. That is why a proofreader misses their own error, why a tired driver sees the road they expect, and why an exam answer written from memory of the idea loses marks for what the question actually asked.",
+          "ar": "النتيجة العملية غير مريحة: ترى ما تتوقعه أكثر مما تظن. ولهذا يفوّت المدقق خطأه، ويرى السائق المتعب الطريق الذي يتوقعه، وتفقد إجابة امتحانية مكتوبة من ذاكرة الفكرة درجاتٍ بسبب ما سأل عنه السؤال فعلًا.",
+          "arz": "النتيجة العملية مش مريحة: بتشوف اللي بتتوقعه أكتر مما بتفتكر. وعشان كده المدقق بيفوّت غلطته، والسواق التعبان بيشوف الطريق اللي بيتوقعه، وإجابة امتحان مكتوبة من ذاكرة الفكرة بتضيّع درجات بسبب اللي السؤال سأل عنه فعلًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u2.l3",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "How we learn and keep information",
+      "ar": "كيف نتعلم ونحتفظ بالمعلومات؟",
+      "arz": "بنتعلم وبنحفظ المعلومات إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the three operations of memory and what can fail in each.",
+        "Explain spacing and retrieval practice as consequences of how memory works.",
+        "Distinguish decay from interference as causes of forgetting."
+      ],
+      "ar": [
+        "تسمية عمليات الذاكرة الثلاث وما قد يفشل في كل منها.",
+        "تفسير التوزيع والاسترجاع كنتيجة لطريقة عمل الذاكرة.",
+        "التمييز بين التلاشي والتداخل كسببين للنسيان."
+      ],
+      "arz": [
+        "تسمّي تلات عمليات للذاكرة وإيه اللي ممكن يفشل في كل واحدة.",
+        "تفسّر التوزيع والاسترجاع كنتاج لطريقة شغل الذاكرة.",
+        "تفرّق بين التلاشي والتداخل كسببين للنسيان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Memory has three operations: encoding, getting information in; storage, keeping it; and retrieval, getting it back out. Most students blame storage when the failure is in retrieval or in encoding. Reading a page without attention encodes almost nothing, so the failure happened at the start and no amount of rereading fixes it. This is why 'I studied but forgot' usually means 'I read but never encoded'.",
+          "ar": "للذاكرة ثلاث عمليات: الترميز، أي إدخال المعلومة، والتخزين، أي حفظها، والاسترجاع، أي إخراجها. ويعزو معظم الطلاب الفشل إلى التخزين وهو في الاسترجاع أو الترميز. فقراءة صفحة دون انتباه ترمّز تقريبًا لا شيء، فالخلل وقع في البداية ولا تصلحه إعادة القراءة. ولهذا يعني «ذاكرت لكن نسيت» عادةً «قرأت ولم أرمّز».",
+          "arz": "الذاكرة ليها تلات عمليات: الترميز، يعني إدخال المعلومة، والتخزين، يعني حفظها، والاسترجاع، يعني إخراجها. ومعظم الطلبة بيحطوا الفشل على التخزين وهو في الاسترجاع أو الترميز. قراية صفحة من غير انتباه بترمّز تقريبًا ولا حاجة، فالخلل حصل في الأول وإعادة القراية مابتصلحهوش. وعشان كده «ذاكرت ونسيت» معناها عادةً «قريت وماعملتش ترميز»."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two findings follow from this. Spacing: the same total study time spread over days produces more retention than one long session, because each return requires retrieval. Retrieval practice: testing yourself produces more than rereading, because pulling information out strengthens the path to it. Forgetting also has two different causes: decay over time, and interference, where similar material competes, which is why studying two similar topics back to back is harder than separating them.",
+          "ar": "نتيجتان تتبعان ذلك. التوزيع: إجمالي وقت المذاكرة نفسه موزعًا على أيام ينتج احتفاظًا أكثر من جلسة واحدة طويلة، لأن كل عودة تتطلب استرجاعًا. والاسترجاع: اختبار نفسك ينتج أكثر من إعادة القراءة، لأن إخراج المعلومة يقوّي الطريق إليها. وللنسيان سببان مختلفان: التلاشي مع الوقت، والتداخل حيث تتنافس المادة المتشابهة، ولهذا يصعب دراسة موضوعين متشابهين متتاليين أكثر من فصلهما.",
+          "arz": "نتيجتين بيتبعوا ده. التوزيع: نفس إجمالي وقت المذاكرة موزّع على أيام بيطلّع احتفاظ أكتر من جلسة واحدة طويلة، لأن كل رجعة بتحتاج استرجاع. والاسترجاع: إنك تختبر نفسك بيطلّع أكتر من إعادة القراية، لأن إخراج المعلومة بيقوّي الطريق ليها. والنسيان ليه سببين مختلفين: التلاشي مع الوقت، والتداخل لما المادة المتشابهة تتنافس، وعشان كده دراسة موضوعين متشابهين ورا بعض أصعب من فصلهم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "If an exam question asks how to remember better, answer with a mechanism, not with effort. 'Space the sessions because each return forces retrieval, and test yourself because retrieval strengthens the path' is an answer; 'study harder and sleep well' is advice anyone could give without the lesson.",
+          "ar": "إذا سأل الامتحان كيف تتذكر أفضل فأجب بآلية لا بمجهود. فقول «وزّع الجلسات لأن كل عودة تفرض استرجاعًا، واختبر نفسك لأن الاسترجاع يقوّي الطريق» إجابة، وقول «ذاكر أكثر ونم جيدًا» نصيحة يعطيها أي أحد دون الدرس.",
+          "arz": "لو الامتحان سأل تتذكر أحسن إزاي جاوب بآلية مش بمجهود. «وزّع الجلسات لأن كل رجعة بتفرض استرجاع، واختبر نفسك لأن الاسترجاع بيقوّي الطريق» إجابة، و«ذاكر أكتر ونام كويس» نصيحة أي حد يقولها من غير الدرس."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u2.l4",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "How we think and decide",
+      "ar": "كيف نفكر ونتخذ قراراتنا؟",
+      "arz": "بنفكر وبناخد قراراتنا إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a fast intuitive judgement from a slow deliberate one.",
+        "Name two heuristics and the error each produces.",
+        "Explain confirmation bias with an example from studying."
+      ],
+      "ar": [
+        "التمييز بين الحكم الحدسي السريع والحكم المتأني البطيء.",
+        "تسمية استراتيجيتين اختصاريتين والخطأ الذي تنتجه كل منهما.",
+        "تفسير تحيّز التأكيد بمثال من المذاكرة."
+      ],
+      "arz": [
+        "تفرّق بين الحكم الحدسي السريع والحكم المتأني البطيء.",
+        "تسمّي استراتيجيتين مختصرة والغلطة اللي كل واحدة بتطلعها.",
+        "تفسّر تحيّز التأكيد بمثال من المذاكرة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Thinking uses two speeds. The fast one is automatic, effortless and usually right for familiar situations: catching a ball, reading a familiar word. The slow one is deliberate and costly, and it is what a hard problem requires. Most errors happen when a fast judgement is accepted for a question that needed the slow one, which is exactly what happens under time pressure in an exam.",
+          "ar": "للتفكير سرعتان. السرعة الأولى تلقائية غير مرهقة وعادةً صحيحة في المواقف المألوفة: التقاط كرة أو قراءة كلمة مألوفة. والثانية متأنية ومكلفة، وهي ما يتطلبه سؤال صعب. ومعظم الأخطاء تحدث حين يُقبل حكم سريع في سؤال كان يحتاج الحكم المتأني، وهو بالضبط ما يحدث تحت ضغط الوقت في الامتحان.",
+          "arz": "للتفكير سرعتين. الأولى تلقائية ومش مرهقة وعادةً صح في المواقف المألوفة: تلتقط كورة أو تقرا كلمة مألوفة. والتانية متأنية وغالية، وهي اللي السؤال الصعب محتاجها. وأغلب الغلطات بتحصل لما حكم سريع يتقبل في سؤال كان محتاج الحكم المتأني، وده بالظبط اللي بيحصل تحت ضغط الوقت في الامتحان."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "When the slow system is unavailable, we use shortcuts. The availability heuristic judges how likely something is by how easily examples come to mind, so a rare event that is heavily reported feels common. The representativeness heuristic judges by resemblance to a stereotype, so a quiet student is judged less likely to be a leader. Confirmation bias is the third: we look for evidence that supports what we already believe and notice disconfirming evidence less.",
+          "ar": "حين لا يتوفر النظام البطيء نستخدم اختصارات. فاستراتيجية التوافر تحكم على احتمال الشيء بسهولة حضور أمثلته، فحدث نادر يُنشر بكثافة يبدو شائعًا. واستراتيجية التمثيل تحكم بالشبه بنمط، فيُحكم على طالب هادئ بأنه أقل احتمالًا للقيادة. وتحيّز التأكيد هو الثالث: نبحث عن دليل يدعم ما نعتقده أصلًا ونلاحظ الدليل المناقض أقل.",
+          "arz": "لما النظام البطيء مايتوفرش بنستخدم اختصارات. استراتيجية التوافر بتحكم على احتمال الحاجة بسهولة حضور أمثلتها، فحدث نادر بيتنشر كتير بيبان شايع. واستراتيجية التمثيل بتحكم بالشبه بنمط، فطالب هادي بيتحكم عليه إنه أقل احتمال للقيادة. وتحيّز التأكيد هو التالت: بندور على دليل بيدعم اللي إحنا مقتنعين بيه وبنلاحظ الدليل المناقض أقل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Confirmation bias in studying looks like this: you revise the topics you already understand because they feel productive, and skip the one that feels uncomfortable. The cure is a written check: list the topics, mark your confidence honestly, and start with the lowest mark, not the highest.",
+          "ar": "يبدو تحيّز التأكيد في المذاكرة هكذا: تراجع الموضوعات التي تفهمها أصلًا لأنها تبدو مثمرة، وتتجاوز الموضوع الذي يبدو غير مريح. والعلاج فحص مكتوب: اكتب الموضوعات، وضع ثقتك بصدق، وابدأ بأدنى درجة لا بأعلاها.",
+          "arz": "تحيّز التأكيد في المذاكرة بيبان كده: بتراجع المواضيع اللي فاهمها أصلًا لأنها بتبان مثمرة، وبتسيب الموضوع اللي بيبان مش مريح. والعلاج فحص مكتوب: اكتب المواضيع، وحط ثقتك بصدق، وابدأ بأقل درجة مش بأعلاها."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u3.l1",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "From childhood to adolescence: how I change",
+      "ar": "من الطفولة إلى المراهقة: كيف أتغير؟",
+      "arz": "من الطفولة للمراهقة: بتغيّر إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the kinds of change that happen in adolescence and give one of each.",
+        "Explain why the same change affects two people differently.",
+        "Separate a change in ability from a change in interest."
+      ],
+      "ar": [
+        "تسمية أنواع التغيّر في المراهقة وإعطاء مثال لكل نوع.",
+        "تفسير اختلاف أثر التغيّر نفسه بين شخصين.",
+        "الفصل بين تغيّر القدرة وتغيّر الاهتمام."
+      ],
+      "arz": [
+        "تسمّي أنواع التغيّر في المراهقة وتدي مثال لكل نوع.",
+        "تفسّر ليه نفس التغيّر بيأثر في شخصين مختلف.",
+        "تفرّق بين تغيّر القدرة وتغيّر الاهتمام."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Adolescence is a period of change in three layers at once. Physical change is fast and visible, and it usually arrives before the person is ready for the attention it brings. Cognitive change moves thinking from concrete to abstract: a young adolescent reasons about what is in front of them, an older one can reason about possibilities and about their own reasoning. Social change moves the centre of gravity from the family to peers, which is normal and not a rejection.",
+          "ar": "المراهقة فترة تغيّر في ثلاث طبقات معًا. فالتغيّر الجسدي سريع وظاهر، ويأتي عادةً قبل أن يكون الشخص مستعدًّا للانتباه الذي يجلبه. والتغيّر المعرفي ينقل التفكير من المحسوس إلى المجرد: فالمراهق الأصغر يستدل على ما أمامه، والأكبر يستطيع الاستدلال على الاحتمالات وعلى تفكيره نفسه. والتغيّر الاجتماعي ينقل مركز الثقل من الأسرة إلى الرفاق، وهذا طبيعي وليس رفضًا.",
+          "arz": "المراهقة فترة تغيير في تلات طبقات مع بعض. التغيير الجسدي سريع وباين، وبييجي عادةً قبل ما الشخص يكون مستعد للانتباه اللي بيجيبه. والتغيير المعرفي بينقل التفكير من المحسوس للمجرد: المراهق الأصغر بيستدل على اللي قدامه، والأكبر يقدر يستدل على الاحتمالات وعلى تفكيره نفسه. والتغيير الاجتماعي بينقل مركز الثقل من الأسرة للرفاق، وده طبيعي مش رفض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The same change lands differently because it meets a different context. A physical growth spurt that arrives early can bring confidence in sport and discomfort in a classroom, depending on what the environment rewards. That is why developmental psychology describes ranges and sequences rather than one timetable, and why comparing yourself to a classmate of the same age tells you almost nothing.",
+          "ar": "يقع التغيّر نفسه بشكل مختلف لأنه يلقى سياقًا مختلفًا. فطفرة النمو المبكرة قد تجلب ثقة في الرياضة وانزعاجًا في الفصل، بحسب ما تكافئه البيئة. ولهذا يصف علم نفس النمو مديات وتسلسلات لا جدولًا واحدًا، ولهذا فمقارنة نفسك بزميل في العمر نفسه لا تخبرك تقريبًا بشيء.",
+          "arz": "نفس التغيير بيقع بشكل مختلف لأنه بيلاقي سياق مختلف. طفرة النمو المبكرة ممكن تجيب ثقة في الرياضة وانزعاج في الفصل، حسب اللي البيئة بتكافئه. وعشان كده علم نفس النمو بيوصف مديات وتسلسلات مش جدول واحد، وعشان كده مقارنة نفسك بزميل في نفس العمر ماتقولكش تقريبًا حاجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an answer, separate ability from interest. 'He stopped drawing' can mean the ability did not develop, the interest moved elsewhere, or the environment stopped rewarding it. Naming which one you mean is what turns an observation into a psychological statement.",
+          "ar": "افصل في إجابتك بين القدرة والاهتمام. فقول «توقف عن الرسم» قد يعني أن القدرة لم تنمُ، أو أن الاهتمام انتقل، أو أن البيئة توقفت عن مكافأته. وتسمية ما تعنيه هو ما يحول الملاحظة إلى قول نفسي.",
+          "arz": "افصل في إجابتك بين القدرة والاهتمام. «بطّل يرسم» ممكن يعني القدرة مانمتش، أو الاهتمام انتقل، أو البيئة بطّلت تكافئه. وتسمية اللي تقصده هي اللي بتحوّل الملاحظة لكلام نفسي."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u3.l2",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Adolescence and identity: who am I?",
+      "ar": "المراهقة وتكوين الهوية (من أنا؟)",
+      "arz": "المراهقة وتكوين الهوية (أنا مين؟)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain identity as a task rather than a fact.",
+        "Describe exploration and commitment as the two parts of forming an identity.",
+        "Give one social condition that makes identity work harder."
+      ],
+      "ar": [
+        "تفسير الهوية كمهمة لا كواقعة.",
+        "وصف الاستكشاف والالتزام كجزأي تكوين الهوية.",
+        "ذكر ظرف اجتماعي واحد يجعل عمل الهوية أصعب."
+      ],
+      "arz": [
+        "تفسّر الهوية كمهمة مش حقيقة.",
+        "توصف الاستكشاف والالتزام كجزئين لتكوين الهوية.",
+        "تذكر ظرف اجتماعي واحد بيخلّي شغل الهوية أصعب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Identity is the answer to 'who am I' that you can hold across situations. It is built, not discovered ready-made, and it is built from two movements: exploration, trying options and taking them seriously enough to learn from, and commitment, choosing one and accepting its consequences. A person who explores without committing stays in a comfortable postponement; one who commits without exploring inherits someone else's answer.",
+          "ar": "الهوية جواب «من أنا» الذي تستطيع حمله عبر المواقف. وهي تُبنى ولا تُكتشف جاهزة، وتُبنى من حركتين: الاستكشاف، أي تجربة خيارات وأخذها بجدية تكفي للتعلم منها، والالتزام، أي اختيار خيار وقبول نتائجه. ومن يستكشف دون أن يلتزم يبقى في تأجيل مريح، ومن يلتزم دون استكشاف يرث جواب غيره.",
+          "arz": "الهوية جواب «أنا مين» اللي تقدر تشيله عبر المواقف. وهي بتتبني مش بتتكتشف جاهزة، وبتتبني من حركتين: الاستكشاف، يعني تجرّب خيارات وتاخدها بجدية تكفي تتعلم منها، والالتزام، يعني تختار خيار وتقبل نتايجه. واللي بيستكشف من غير ما يلتزم بيفضل في تأجيل مريح، واللي بيلتزم من غير استكشاف بيورث جواب حد تاني."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The social conditions matter. A young person needs a space where trying and failing is survivable, adults who are available without taking over, and at least one area where they can be competent. Where those are missing, identity work does not disappear; it moves into something narrower, such as an online identity with no consequences, or a single label that explains everything and forbids change.",
+          "ar": "الظروف الاجتماعية مهمة. فالشاب يحتاج مساحة يكون فيها الخطأ قابلًا للنجاة، وبالغين متاحين دون أن يستولوا على القرار، ومجالًا واحدًا على الأقل يكون فيه كفؤًا. وحين تغيب هذه لا يختفي عمل الهوية، بل ينتقل إلى شيء أضيق، كهوية رقمية بلا نتائج، أو وسم واحد يفسر كل شيء ويمنع التغيّر.",
+          "arz": "الظروف الاجتماعية مهمة. الشاب محتاج مساحة الغلط فيها ممكن النجاة منه، وبالغين موجودين من غير ما يستولوا على القرار، ومجال واحد على الأقل يبقى فيه كفء. ولما دول يغيبوا عمل الهوية مايختفيش، بيتنقل لحاجة أضيق، كهوية رقمية من غير نتايج، أو وسم واحد بيفسّر كل حاجة وبيمنع التغيّر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A useful exam distinction: identity is not the same as personality, and it is not a final decision. 'I am someone who studies consistently' is an identity claim you can test and revise; 'I am bad at maths' is a label that ends the test before it starts. The first leaves room for evidence, the second closes it.",
+          "ar": "تمييز امتحاني نافع: الهوية ليست الشخصية، وليست قرارًا نهائيًّا. فقول «أنا شخص يذاكر بانتظام» دعوى هوية يمكن اختبارها ومراجعتها، وقول «أنا فاشل في الرياضيات» وسم ينهي الاختبار قبل أن يبدأ. فالأول يتيح مجالًا للدليل والثاني يغلقه.",
+          "arz": "تمييز امتحاني نافع: الهوية مش الشخصية، ومش قرار نهائي. «أنا شخص بيذاكر بانتظام» دعوى هوية ممكن نختبرها ونراجعها، و«أنا فاشل في الرياضة» وسم بينهي الاختبار قبل ما يبدأ. الأول بيسيب مجال للدليل والتاني بيقفله."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u3.l3",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Emotions and their regulation: how do I understand my feelings?",
+      "ar": "الانفعالات وتنظيمها (كيف أفهم مشاعري؟)",
+      "arz": "الانفعالات وتنظيمها (أفهم مشاعري إزاي؟)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the components of an emotion and show how they can disagree.",
+        "Compare reappraisal with suppression as regulation strategies.",
+        "Explain why naming an emotion can change what you do next."
+      ],
+      "ar": [
+        "تسمية مكونات الانفعال وبيان إمكان اختلافها.",
+        "المقارنة بين إعادة التقييم والكبت كاستراتيجيتي تنظيم.",
+        "تفسير كيف يغيّر تسمية الانفعال ما تفعله بعدها."
+      ],
+      "arz": [
+        "تسمّي مكونات الانفعال وتوضّح إمكان اختلافها.",
+        "تقارن بين إعادة التقييم والكبت كاستراتيجيتين للتنظيم.",
+        "تفسّر تسمية الانفعال بتغيّر اللي بتعمله بعدها إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An emotion has components that can disagree: a bodily change (heart rate), a thought (this is dangerous), an expression and an action tendency. That is why a person can feel fear physically and report calm verbally, and why 'how do you feel' is a harder question than it looks. An emotion is not one thing you either have or do not; it is a pattern you can read part by part.",
+          "ar": "للانفعال مكونات قد تختلف: تغيّر جسدي (سرعة القلب)، وفكرة (هذا خطر)، وتعبير، ونزعة إلى الفعل. ولهذا قد يشعر الشخص بالخوف جسديًّا ويقول إنه هادئ لفظيًّا، ولهذا فسؤال «كيف تشعر» أصعب مما يبدو. والانفعال ليس شيئًا واحدًا تملكه أو لا تملكه، بل نمط يمكن قراءته جزءًا جزءًا.",
+          "arz": "للانفعال مكونات ممكن تختلف: تغيير جسدي (سرعة القلب)، وفكرة (ده خطر)، وتعبير، وميل للفعل. وعشان كده الشخص ممكن يحس الخوف في جسمه ويقول إنه هادي بكلامه، وعشان كده سؤال «حاسس بإيه» أصعب مما بيبان. والانفعال مش حاجة واحدة عندك أو مش عندك، ده نمط ممكن تقراه جزء جزء."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Regulation has better and worse routes. Reappraisal changes the interpretation before the emotion runs: 'this is a hard test, not a verdict on me'. Suppression blocks the expression while the bodily response continues, and it usually costs attention and leaves the feeling intact. That is why the useful advice is not 'control your emotions' but 'change the reading before the reaction completes'.",
+          "ar": "للتنظيم طرق أفضل وأسوأ. فإعادة التقييم تغيّر التفسير قبل أن يجري الانفعال: «هذا اختبار صعب لا حكم عليّ». والكبت يحجب التعبير بينما تستمر الاستجابة الجسدية، ويكلّف عادةً انتباهًا ويترك الشعور كما هو. ولهذا فالنصيحة النافعة ليست «اضبط انفعالاتك» بل «غيّر القراءة قبل أن تكتمل الاستجابة».",
+          "arz": "للتنظيم طرق أحسن وأوحش. إعادة التقييم بتغيّر التفسير قبل ما الانفعال يجري: «ده امتحان صعب مش حكم عليّا». والكبت بيحجب التعبير والاستجابة الجسدية مستمرة، وبيكلّف عادةً انتباه وبيسيب الإحساس زي ما هو. وعشان كده النصيحة النافعة مش «اضبط انفعالاتك» لكن «غيّر القراية قبل ما الاستجابة تكتمل»."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Naming is a technique with a mechanism: putting a feeling into words forces the slow system to process it, which reduces its automatic grip. 'I am angry because I was not listened to' is more useful than 'I am angry', because it identifies what would change the situation.",
+          "ar": "التسمية تقنية لها آلية: فصياغة الشعور بالكلمات تفرض على النظام البطيء معالجته، فتقّلل قبضته التلقائية. وقول «أنا غاضب لأني لم أُسمع» أنفع من «أنا غاضب»، لأنه يحدد ما قد يغيّر الموقف.",
+          "arz": "التسمية تقنية ليها آلية: صياغة الإحساس بالكلام بتفرض على النظام البطيء يعالجه، فبتقلل قبضته التلقائية. و«أنا غضبان لأن محدش سمعني» أنفع من «أنا غضبان»، لأنه بيحدد اللي ممكن يغيّر الموقف."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.sec2.u3.l4",
+    "subjectId": "psychology",
+    "gradeId": "secondary-2",
+    "unitId": "psychology.sec2.u3",
+    "sortOrder": 4,
+    "title": {
+      "en": "Life skills and psychological adjustment",
+      "ar": "مهارات الحياة والتكيف النفسي",
+      "arz": "مهارات الحياة والتكيف النفسي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish problem-focused from emotion-focused coping and when each fits.",
+        "Name three factors that support resilience.",
+        "Say when a difficulty needs professional help rather than self-help."
+      ],
+      "ar": [
+        "التمييز بين المواجهة المركزة على المشكلة والمركزة على الانفعال ومتى تناسب كل منهما.",
+        "تسمية ثلاثة عوامل تدعم المرونة النفسية.",
+        "بيان متى تحتاج الصعوبة مساعدة متخصصة لا مجهودًا ذاتيًّا."
+      ],
+      "arz": [
+        "تفرّق بين المواجهة المركزة على المشكلة والمركزة على الانفعال وإمتى تناسب كل واحدة.",
+        "تسمّي تلات عوامل بتدعم المرونة النفسية.",
+        "تقول إمتى الصعوبة محتاجة مساعدة متخصصة مش مجهود شخصي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Coping comes in two kinds. Problem-focused coping changes the situation: making a study plan, asking for an extension, removing a distraction. Emotion-focused coping changes the response to a situation that cannot be changed: accepting a loss, calming down before a decision. The mistake is using one where the other belongs, such as trying to feel better about a fixable problem instead of fixing it.",
+          "ar": "المواجهة نوعان. فالمواجهة المركزة على المشكلة تغيّر الموقف: وضع خطة مذاكرة، أو طلب تمديد، أو إزالة مشتت. والمواجهة المركزة على الانفعال تغيّر الاستجابة لموقف لا يمكن تغييره: تقبّل خسارة، أو الهدوء قبل قرار. والخطأ أن تُستخدم إحداهما حيث تنتمي الأخرى، كأن تحاول الشعور بأفضل حال تجاه مشكلة قابلة للحل بدل حلّها.",
+          "arz": "المواجهة نوعين. المواجهة المركزة على المشكلة بتغيّر الموقف: خطة مذاكرة، أو تطلب تمديد، أو تشيل مشتت. والمركزة على الانفعال بتغيّر الاستجابة لموقف مش ممكن يتغيّر: تقبّل خسارة، أو تهدى قبل قرار. والغلطة إنك تستخدم واحدة في مكان التانية، زي إنك تحاول تحس أحسن ناحية مشكلة قابلة للحل بدل ما تحلها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Resilience is not toughness. It rests on ordinary conditions: at least one reliable relationship, a sense of competence in something, and sleep and routine that keep the body steady. Those three are not inspirational; they are the conditions under which a person can recover, and they are the first things lost when a week goes badly.",
+          "ar": "المرونة ليست صلابة. إنها تقوم على شروط عادية: علاقة واحدة موثوقة على الأقل، وإحساس بالكفاءة في شيء ما، ونوم وروتين يحفظان استقرار الجسد. وهذه الثلاثة ليست كلامًا تحفيزيًّا، بل الشروط التي يستطيع الشخص التعافي فيها، وهي أول ما يُفقد حين يسوء الأسبوع.",
+          "arz": "المرونة مش صلابة. هي قايمة على شروط عادية: علاقة واحدة موثوقة على الأقل، وإحساس بالكفاءة في حاجة، ونوم وروتين بيحفظوا استقرار الجسم. والتلاتة دول مش كلام تحفيزي، دول الشروط اللي الشخص يقدر يتعافى فيها، وهما أول حاجة بتضيع لما الأسبوع يوحش."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Know the line for seeking help: a difficulty that lasts weeks, that stops you functioning (sleep, study, eating, leaving the house), or that comes with thoughts of harming yourself is not a study-skills problem. Saying that plainly is a mark-earning answer, and it is also true outside the exam.",
+          "ar": "اعرف الحد الذي عنده تُطلب المساعدة: صعوبة تستمر أسابيع، أو تمنعك من أداء وظائفك (النوم أو الدراسة أو الأكل أو الخروج من البيت)، أو تصحبها أفكار بإيذاء نفسك، ليست مشكلة مهارات مذاكرة. وقول ذلك صريحًا إجابة تستحق الدرجة، وهو صحيح خارج الامتحان أيضًا.",
+          "arz": "اعرف الحد اللي عنده تطلب مساعدة: صعوبة بتكمل أسابيع، أو بتمنعك تعمل وظايفك (النوم أو المذاكرة أو الأكل أو الخروج من البيت)، أو معاها أفكار بإيذاء نفسك، دي مش مشكلة مهارات مذاكرة. وقول ده صريح إجابة تستاهل الدرجة، وهو صح برّه الامتحان كمان."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.sec2.u3.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

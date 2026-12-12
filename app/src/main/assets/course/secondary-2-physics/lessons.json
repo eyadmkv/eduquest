@@ -1,0 +1,990 @@
+[
+  {
+    "id": "physics.sec2.u1.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Force and motion: Newton's three laws",
+      "ar": "القوة والحركة: قوانين نيوتن الثلاثة",
+      "arz": "القوة والحركة: قوانين نيوتن التلاتة"
+    },
+    "learningObjectives": {
+      "en": [
+        "State each of Newton's three laws and give a physical situation for each.",
+        "Draw a free-body diagram and apply F = ma along one axis.",
+        "Distinguish mass from weight and identify the reaction pair to a given force."
+      ],
+      "ar": [
+        "نص كل قانون من قوانين نيوتن وإعطاء موقف فيزيائي لكل منها.",
+        "رسم مخطط القوى المؤثرة وتطبيق F = ma على محور واحد.",
+        "التمييز بين الكتلة والوزن وتحديد زوج رد الفعل لقوة معطاة."
+      ],
+      "arz": [
+        "تقول كل قانون من قوانين نيوتن وتدي موقف فيزيائي لكل واحد.",
+        "ترسم مخطط القوى وتطبّق F = ma على محور واحد.",
+        "تفرّق بين الكتلة والوزن وتحدد زوج رد الفعل لأي قوة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Newton's first law says a body keeps its velocity unless a net force acts on it. Standing still and moving at constant velocity are the same state physically, and both need zero net force. That is why a passenger continues forward when a bus brakes: no forward force acted on the passenger, so the passenger kept the motion they had.",
+          "ar": "ينص قانون نيوتن الأول على أن الجسم يحتفظ بسرعته ما لم تؤثر عليه قوة محصلة. فالسكون والحركة بسرعة ثابتة حالتان متماثلتان فيزيائيًّا، وكلتاهما تحتاج قوة محصلة صفرًا. ولهذا يستمر الراكب إلى الأمام عند فرملة الحافلة: لم تؤثر عليه قوة إلى الأمام، فاحتفظ بالحركة التي كانت له.",
+          "arz": "قانون نيوتن الأول بيقول إن الجسم بيحافظ على سرعته إلا لو أثّرت عليه قوة محصلة. فالوقوف والحركة بسرعة ثابتة حالتين زي بعض فيزيائيًا، والاتنين محتاجين قوة محصلة صفر. وعشان كده الراكب بيكمل لقدام لما الأتوبيس يفرمل: مفيش قوة أثّرت عليه لقدام، فحافظ على الحركة اللي كانت معاه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The second law is the working equation: the net force equals mass times acceleration, F = ma, measured along one chosen direction. A 4 kg body under a net 20 N accelerates at 5 m/s². The third law says forces come in pairs acting on two different bodies: if the earth pulls a book down, the book pulls the earth up with the same magnitude. The pair never cancels, because the two forces are on different objects.",
+          "ar": "القانون الثاني هو معادلة العمل: القوة المحصلة تساوي الكتلة في العجلة، F = ma، مقيسة في اتجاه واحد مختار. فجسم كتلته 4 kg تحت قوة محصلة 20 N يتعجل 5 m/s². والقانون الثالث يقول إن القوى تأتي أزواجًا تؤثر على جسمين مختلفين: فإذا جذبت الأرض كتابًا لأسفل جذب الكتاب الأرض لأعلى بالقدر نفسه. والزوج لا يتلاشى أبدًا، لأن القوتين على جسمين مختلفين.",
+          "arz": "القانون التاني هو معادلة الشغل: القوة المحصلة بتساوي الكتلة في العجلة، F = ma، ومقيسة في اتجاه واحد مختار. جسم كتلته 4 kg تحت قوة محصلة 20 N بيتعجل 5 m/s². والقانون التالت بيقول إن القوى بتيجي أزواج بتأثر على جسمين مختلفين: لو الأرض جذبت كتاب لتحت، الكتاب بيجذب الأرض لفوق بنفس المقدار. والزوج عمره ما يلغي نفسه، لأن القوتين على جسمين مختلفين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Draw the free-body diagram before you write any equation, and mark the direction you will call positive. Every force that appears in the diagram belongs in the sum; every force that does not appear does not. Most lost marks in mechanics come from a missing weight or a normal force drawn in the wrong place.",
+          "ar": "ارسم مخطط القوى قبل أن تكتب أي معادلة، وحدد الاتجاه الذي ستعتبره موجبًا. فكل قوة تظهر في المخطط تدخل في المجموع، وكل قوة لا تظهر لا تدخل. ومعظم الدرجات المفقودة في الميكانيكا تأتي من وزن ناقص أو قوة عمودية في موضع خطأ.",
+          "arz": "ارسم مخطط القوى قبل ما تكتب أي معادلة، وحدد الاتجاه اللي هتعتبره موجب. كل قوة في المخطط بتدخل في المجموع، وكل قوة مش موجودة مابتخلش. وأغلب الدرجات اللي بتضيع في الميكانيكا بتيجي من وزن ناقص أو قوة عمودية في مكان غلط."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Mass is the quantity of matter and does not change with place; weight is the gravitational force on that mass and does change, W = mg. On the earth g is about 9.8 m/s², so a 60 kg student weighs about 588 N. In an elevator accelerating upward, the normal force on the student is larger than the weight, because the net upward force must be positive; that is the reading a scale would show.",
+          "ar": "الكتلة مقدار المادة ولا تتغيّر بتغيّر المكان؛ أما الوزن فهو قوة الجذب المؤثرة في تلك الكتلة ويتغيّر، W = mg. وعلى الأرض تساوي g نحو 9.8 m/s²، فيكون وزن طالب كتلته 60 kg نحو 588 N. وفي مصعد يتعجل لأعلى تكون القوة العمودية على الطالب أكبر من وزنه، لأن القوة المحصلة لأعلى يجب أن تكون موجبة؛ وهذا ما يقرؤه الميزان.",
+          "arz": "الكتلة مقدار المادة ومابتتغيّرش بتغيّر المكان؛ أما الوزن فهو قوة الجذب على الكتلة دي وبيتغيّر، W = mg. على الأرض g حوالي 9.8 m/s²، فطالب كتلته 60 kg وزنه حوالي 588 N. وفي أسانسير بيتعجل لفوق القوة العمودية على الطالب أكبر من وزنه، لأن القوة المحصلة لفوق لازم تكون موجبة؛ وده اللي الميزان بيقراه."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.u1.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Work, energy and momentum",
+      "ar": "الشغل والطاقة وكمية الحركة",
+      "arz": "الشغل والطاقة وكمية الحركة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Calculate work and kinetic energy and relate them by the work-energy idea.",
+        "Apply conservation of mechanical energy to a falling or sliding body.",
+        "Use impulse and momentum to explain a collision or a cushioning effect."
+      ],
+      "ar": [
+        "حساب الشغل وطاقة الحركة والربط بينهما بفكرة الشغل والطاقة.",
+        "تطبيق حفظ الطاقة الميكانيكية على جسم يسقط أو ينزلق.",
+        "استخدام الدفع وكمية الحركة لتفسير تصادم أو أثر التوسيد."
+      ],
+      "arz": [
+        "تحسب الشغل وطاقة الحركة وتربطهم بفكرة الشغل والطاقة.",
+        "تطبّق حفظ الطاقة الميكانيكية على جسم بيقع أو بيتزحلق.",
+        "تستخدم الدفع وكمية الحركة تفسّر تصادم أو أثر التوسيد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Work is force times the displacement in the direction of the force, W = F·d·cos(angle). A force perpendicular to the motion does no work, which is why carrying a bag horizontally does no work against gravity however tiring it feels. Energy is the capacity to do work, and kinetic energy is half the mass times the square of the speed.",
+          "ar": "الشغل هو القوة في الإزاحة في اتجاه القوة، W = F·d·cos(الزاوية). فالقوة العمودية على الحركة لا تبذل شغلًا، ولهذا لا يبذل حمل الحقيبة أفقيًّا شغلًا ضد الجاذبية مهما كان متعبًا. والطاقة هي القدرة على بذل الشغل، وطاقة الحركة هي نصف الكتلة في مربع السرعة.",
+          "arz": "الشغل هو القوة في الإزاحة في اتجاه القوة، W = F·d·cos(الزاوية). القوة العمودية على الحركة مابتبذلش شغل، وعشان كده شيل شنطة أفقي مابيبذلش شغل ضد الجاذبية مهما كان متعب. والطاقة هي القدرة على بذل الشغل، وطاقة الحركة هي نص الكتلة في مربع السرعة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The work-energy idea says the net work done on a body equals its change in kinetic energy. A 2 kg body moving at 3 m/s has 9 J of kinetic energy, and stopping it takes 9 J of work. When only gravity acts, mechanical energy is conserved: a body dropped from a height h reaches the ground with speed equal to the square root of 2gh, whatever its mass.",
+          "ar": "تقول فكرة الشغل والطاقة إن الشغل المحصل على جسم يساوي تغيّر طاقة حركته. فجسم كتلته 2 kg يتحرك بسرعة 3 m/s له طاقة حركة 9 J، وإيقافه يحتاج شغلًا مقداره 9 J. وعندما تؤثر الجاذبية وحدها تُحفظ الطاقة الميكانيكية: فالجسم الساقط من ارتفاع h يصل الأرض بسرعة تساوي جذر 2gh أيًّا كانت كتلته.",
+          "arz": "فكرة الشغل والطاقة بتقول إن الشغل المحصل على جسم بيساوي تغيّر طاقة حركته. جسم كتلته 2 kg بيتحرك بسرعة 3 m/s عنده طاقة حركة 9 J، وإيقافه محتاج شغل 9 J. ولما الجاذبية لوحدها بتأثر الطاقة الميكانيكية بتتحفظ: الجسم اللي بيقع من ارتفاع h بيوصل الأرض بسرعة جذر 2gh مهما كانت كتلته."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Momentum is mass times velocity, and impulse is force times the time it acts: impulse equals the change in momentum. The same change of momentum spread over a longer time needs a smaller force, which is the whole physics of airbags, helmets and bending your knees when you land.",
+          "ar": "كمية الحركة هي الكتلة في السرعة، والدفع هو القوة في زمن تأثيرها: والدفع يساوي تغيّر كمية الحركة. وتغيّر كمية الحركة نفسه موزعًا على زمن أطول يحتاج قوة أصغر، وهذه هي فيزياء الوسائد الهوائية والخوذ وثني الركبتين عند الهبوط.",
+          "arz": "كمية الحركة هي الكتلة في السرعة، والدفع هو القوة في زمن تأثيرها: والدفع بيساوي تغيّر كمية الحركة. ونفس التغيّر موزّع على وقت أطول محتاج قوة أصغر، ودي فيزياء الوسادة الهوائية والخوذة وثني الرُكب لما تنزل."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "In an exam, choose the tool before you calculate. If the question gives forces and distances, use work and energy. If it gives times and asks about the force during a collision, use impulse and momentum. If it gives only speeds and heights and no time, energy conservation is almost always the shortest route, because it skips the intermediate motion entirely.",
+          "ar": "في الامتحان اختر الأداة قبل أن تحسب. فإن أعطتك المسألة قوى ومسافات فاستخدم الشغل والطاقة. وإن أعطتك أزمنة وسألت عن القوة أثناء تصادم فاستخدم الدفع وكمية الحركة. وإن أعطتك سرعات وارتفاعات فقط دون زمن فحفظ الطاقة هو الطريق الأقصر في معظم الحالات، لأنه يتجاوز الحركة الوسيطة كلها.",
+          "arz": "في الامتحان اختار الأداة قبل ما تحسب. لو المسألة أدّتك قوى ومسافات استخدم الشغل والطاقة. ولو أدّتك أزمنة وسألت عن القوة في تصادم استخدم الدفع وكمية الحركة. ولو أدّتك سرعات وارتفاعات بس من غير زمن فحفظ الطاقة هو أقصر طريق في معظم الحالات، لأنه بيتخطى الحركة الوسيطة كلها."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.u2.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Simple harmonic motion",
+      "ar": "الحركة التوافقية البسيطة",
+      "arz": "الحركة التوافقية البسيطة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the conditions for simple harmonic motion.",
+        "Relate period to mass and to the spring constant.",
+        "Read amplitude, period and frequency from a displacement-time graph."
+      ],
+      "ar": [
+        "وصف شروط الحركة التوافقية البسيطة.",
+        "ربط الزمن الدوري بالكتلة وبثابت النابض.",
+        "قراءة السعة والزمن الدوري والتردد من منحنى الإزاحة والزمن."
+      ],
+      "arz": [
+        "توصف شروط الحركة التوافقية البسيطة.",
+        "تربط الزمن الدوري بالكتلة وبثابت النابض.",
+        "تقرا السعة والزمن الدوري والتردد من منحنى الإزاحة والزمن."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Simple harmonic motion happens when the restoring force is proportional to the displacement and directed back towards the equilibrium position: F = -kx. The minus sign is the whole idea. A mass on a spring and a pendulum at small angles both satisfy it, and both produce the same shape of motion: displacement, velocity and acceleration all vary sinusoidally, with acceleration greatest at the ends and zero at the middle.",
+          "ar": "تحدث الحركة التوافقية البسيطة عندما تكون قوة الإرجاع متناسبة مع الإزاحة وموجهة نحو موضع الاتزان: F = -kx. والإشارة السالبة هي الفكرة كلها. فكتلة على نابض وبندول بزوايا صغيرة يحققان ذلك، وينتجان الشكل نفسه من الحركة: الإزاحة والسرعة والعجلة تتغيّر جيبيًّا، والعجلة أكبر عند الطرفين وصفر في الوسط.",
+          "arz": "الحركة التوافقية البسيطة بتحصل لما قوة الإرجاع تبقى متناسبة مع الإزاحة ومتجهة ناحية موضع الاتزان: F = -kx. والإشارة السالبة هي الفكرة كلها. كتلة على نابض وبندول بزوايا صغيرة بيحققوا ده، وبيطلعوا نفس شكل الحركة: الإزاحة والسرعة والعجلة بتتغيّر جيبيًا، والعجلة أكبر عند الطرفين وصفر في النص."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The period of a mass on a spring is T = 2π times the square root of (m/k), so it grows with mass and shrinks with a stiffer spring, and it does not depend on the amplitude. The period of a pendulum is T = 2π times the square root of (L/g), so it depends on length and on g and not on the mass of the bob. Both results are what make clocks possible.",
+          "ar": "الزمن الدوري لكتلة على نابض T = 2π في جذر (m/k)، فهو يزيد بزيادة الكتلة ويقل بنابض أصلب، ولا يعتمد على السعة. والزمن الدوري للبندول T = 2π في جذر (L/g)، فهو يعتمد على الطول وعلى g ولا يعتمد على كتلة الثقل. وهاتان النتيجتان هما ما يجعل الساعات ممكنة.",
+          "arz": "الزمن الدوري لكتلة على نابض T = 2π في جذر (m/k)، فهو بيزيد بزيادة الكتلة وبيقل بنابض أصلب، ومابيعتمدش على السعة. والزمن الدوري للبندول T = 2π في جذر (L/g)، فهو بيعتمد على الطول وعلى g ومابيعتمدش على كتلة الثقل. والنتيجتين دول هما اللي بيخلّوا الساعات ممكنة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Read graphs before formulas. One full cycle on a displacement-time graph is one period, the height from the middle to a peak is the amplitude, and frequency is one divided by the period. A graph question is usually testing whether you can identify those three, not whether you can substitute numbers.",
+          "ar": "اقرأ المنحنيات قبل القوانين. فالدورة الكاملة على منحنى الإزاحة والزمن هي الزمن الدوري، والارتفاع من الوسط إلى القمة هو السعة، والتردد هو مقلوب الزمن الدوري. وسؤال المنحنى عادةً يختبر قدرتك على تحديد الثلاثة لا على التعويض العددي.",
+          "arz": "اقرا المنحنيات قبل القوانين. الدورة الكاملة على منحنى الإزاحة والزمن هي الزمن الدوري، والارتفاع من النص للقمة هو السعة، والتردد مقلوب الزمن الدوري. وسؤال المنحنى عادةً بيختبر إنك تحدد التلاتة مش إنك تعوّض أرقام."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "The commonest error is thinking that a larger amplitude means a longer period. It does not: pulling a spring further makes the motion bigger and faster at the same time, so the cycle takes the same time. The second error is forgetting that the acceleration is maximum where the velocity is zero, which is the opposite of uniform circular motion intuition.",
+          "ar": "أشهر خطأ أن تعتقد أن سعة أكبر تعني زمنًا دوريًّا أطول. وهذا غير صحيح: فشد النابض أكثر يجعل الحركة أكبر وأسرع في الوقت نفسه، فتستغرق الدورة الزمن نفسه. والخطأ الثاني نسيان أن العجلة أقصى ما تكون حيث تكون السرعة صفرًا، وهو عكس الحدس المستمد من الحركة الدائرية المنتظمة.",
+          "arz": "أشهر غلطة إنك تفتكر إن سعة أكبر معناها زمن دوري أطول. وده غلط: شد النابض أكتر بيخلّي الحركة أكبر وأسرع في نفس الوقت، فالدورة بتاخد نفس الوقت. والغلطة التانية نسيان إن العجلة أقصى حاجة عندها لما السرعة تبقى صفر، وده عكس الحدس اللي جاي من الحركة الدائرية المنتظمة."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.u2.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Waves: speed, frequency and superposition",
+      "ar": "الموجات: السرعة والتردد والتراكب",
+      "arz": "الموجات: السرعة والتردد والتراكب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the wave equation to link speed, frequency and wavelength.",
+        "Distinguish transverse from longitudinal waves with an example of each.",
+        "Explain what happens when two waves meet, and what changes a wave's speed."
+      ],
+      "ar": [
+        "استخدام معادلة الموجة للربط بين السرعة والتردد والطول الموجي.",
+        "التمييز بين الموجة المستعرضة والطولية بمثال لكل منهما.",
+        "تفسير ما يحدث عند التقاء موجتين وما يغيّر سرعة الموجة."
+      ],
+      "arz": [
+        "تستخدم معادلة الموجة تربط السرعة والتردد والطول الموجي.",
+        "تفرّق بين الموجة المستعرضة والطولية بمثال لكل واحدة.",
+        "تفسّر بيحصل إيه لما موجتين يتقابلوا وإيه اللي بيغيّر سرعة الموجة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A wave carries energy without carrying matter. One full oscillation per second is a frequency of 1 Hz, the distance between two successive crests is the wavelength, and the three are tied by v = f times lambda. A sound wave of 50 Hz with a wavelength of 2 m therefore travels at 100 m/s, and if the frequency doubles in the same medium the wavelength halves, because the speed is set by the medium.",
+          "ar": "تحمل الموجة الطاقة ولا تحمل المادة. والذبذبة الكاملة في الثانية ترددها 1 Hz، والمسافة بين قمتين متتاليتين هي الطول الموجي، والثلاثة مرتبطة بـ v = f × λ. فموجة صوتية ترددها 50 Hz وطولها الموجي 2 m تسير بسرعة 100 m/s، وإذا تضاعف التردد في الوسط نفسه انخفض الطول الموجي إلى النصف، لأن السرعة يحددها الوسط.",
+          "arz": "الموجة بتحمل الطاقة ومابتحملش المادة. الذبذبة الكاملة في الثانية ترددها 1 Hz، والمسافة بين قمتين ورا بعض هي الطول الموجي، والتلاتة مرتبطين بـ v = f × λ. موجة صوت ترددها 50 Hz وطولها الموجي 2 m بتمشي بسرعة 100 m/s، ولو التردد اتضاعف في نفس الوسط الطول الموجي بيبقى النص، لأن السرعة الوسط هو اللي بيحددها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In a transverse wave the oscillation is perpendicular to the direction of travel, as on a rope or in light. In a longitudinal wave it is along the direction of travel, as in sound, where the air alternates between compressions and rarefactions. When two waves meet, their displacements add: two crests make a bigger crest, a crest and a trough cancel. That is superposition, and it is why noise-cancelling headphones can work at all.",
+          "ar": "في الموجة المستعرضة يكون الاهتزاز عموديًّا على اتجاه الانتشار، كما في الحبل أو الضوء. وفي الموجة الطولية يكون في اتجاه الانتشار نفسه، كما في الصوت حيث يتناوب الهواء بين تضاغطات وتخلخلات. وعند التقاء موجتين تُجمع إزاحتهما: فقمتان تصنعان قمة أكبر، وقمة وقاع تتلاشيان. وهذا هو التراكب، وهو سبب إمكان عمل سماعات إلغاء الضوضاء.",
+          "arz": "في الموجة المستعرضة الاهتزاز عمودي على اتجاه الانتشار، زي الحبل أو الضوء. وفي الموجة الطولية الاهتزاز في نفس اتجاه الانتشار، زي الصوت اللي الهوا فيه بيتناوب بين تضاغطات وتخلخلات. ولما موجتين يتقابلوا إزاحتهم بتتجمع: قمتين بيعملوا قمة أكبر، وقمة وقاع بيلغوا بعض. وده التراكب، وهو سبب إن سماعات إلغاء الضوضاء ممكن تشتغل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Speed belongs to the medium, frequency belongs to the source. Moving from air to water, sound keeps its frequency and changes both speed and wavelength. Almost every wave question that looks confusing becomes simple once you decide which quantity is fixed by the source.",
+          "ar": "السرعة ملك الوسط، والتردد ملك المصدر. فبالانتقال من الهواء إلى الماء يحتفظ الصوت بتردده ويتغيّر كلٌّ من سرعته وطوله الموجي. ومعظم أسئلة الموجات التي تبدو مربكة تصبح بسيطة حين تحدد أي مقدار يثبته المصدر.",
+          "arz": "السرعة ملك الوسط، والتردد ملك المصدر. لما الصوت ينتقل من هوا لمية بيحافظ على تردده وبيتغيّر الاتنين: السرعة والطول الموجي. وأغلب أسئلة الموجات اللي بتبان ملخبطة بتبقى بسيطة لما تحدد أنهي مقدار المصدر مثبته."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Reflection keeps the speed and reverses the direction; refraction at a boundary changes the speed and bends the wave. In an exam, write the direction of the displacement for a named particle on a transverse wave, and the direction of the compression for a longitudinal one. Naming the oscillation direction is the fastest way to answer the classification questions correctly.",
+          "ar": "الانعكاس يحفظ السرعة ويعكس الاتجاه؛ والانكسار عند حد فاصل يغيّر السرعة ويحرف الموجة. وفي الامتحان اكتب اتجاه الإزاحة لجسيم معيّن على موجة مستعرضة، واتجاه التضاغط في موجة طولية. وتسمية اتجاه الاهتزاز أسرع طريق للإجابة الصحيحة عن أسئلة التصنيف.",
+          "arz": "الانعكاس بيحافظ على السرعة وبيعكس الاتجاه؛ والانكسار عند حد فاصل بيغيّر السرعة ويحرف الموجة. وفي الامتحان اكتب اتجاه الإزاحة لجسيم معين على موجة مستعرضة، واتجاه التضاغط في موجة طولية. وتسمية اتجاه الاهتزاز أسرع طريق للإجابة الصح في أسئلة التصنيف."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.c1.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.c1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Boyle-Charles law and the ideal gas equation",
+      "ar": "قانون بويل-شارل ومعادلة الحالة للغاز المثالي",
+      "arz": "قانون بويل-شارل ومعادلة الحالة للغاز المثالي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply the combined gas law to a fixed amount of gas.",
+        "Use the ideal gas equation with consistent units.",
+        "Explain why the absolute temperature must be used."
+      ],
+      "ar": [
+        "تطبيق قانون الغاز المجمع على كمية ثابتة من الغاز.",
+        "استخدام معادلة الغاز المثالي بوحدات متسقة.",
+        "تفسير وجوب استخدام درجة الحرارة المطلقة."
+      ],
+      "arz": [
+        "تطبّق قانون الغاز المجمع على كمية ثابتة من غاز.",
+        "تستخدم معادلة الغاز المثالي بوحدات متسقة.",
+        "تفسّر ليه لازم نستخدم درجة الحرارة المطلقة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Boyle's law fixes the temperature and says pressure and volume are inversely proportional; Charles's law fixes the pressure and says volume is proportional to absolute temperature. Written together they give one statement for a fixed amount of gas: P1V1 over T1 equals P2V2 over T2. The combined form is worth learning instead of three separate laws, because any question that holds one quantity constant is solved by cancelling it out.",
+          "ar": "يثبّت قانون بويل درجة الحرارة ويقول إن الضغط والحجم متناسبان عكسيًّا؛ ويثبّت قانون شارل الضغط ويقول إن الحجم يتناسب طرديًّا مع درجة الحرارة المطلقة. وكتابتهما معًا تعطي قولًا واحدًا لكمية ثابتة من الغاز: P1V1 على T1 يساوي P2V2 على T2. والصورة المجمعة تستحق التعلم بدل ثلاثة قوانين منفصلة، لأن أي سؤال يثبّت مقدارًا واحدًا يُحل بالاختصار.",
+          "arz": "قانون بويل بيثبّت الحرارة وبيقول إن الضغط والحجم متناسبين عكسي؛ وقانون شارل بيثبّت الضغط وبيقول إن الحجم متناسب طردي مع درجة الحرارة المطلقة. وكتابتهم مع بعض بتدي قول واحد لكمية ثابتة من غاز: P1V1 على T1 يساوي P2V2 على T2. والصورة المجمعة تستاهل تتعلم بدل تلات قوانين منفصلة، لأن أي سؤال بيثبّت مقدار واحد بيتحل بالاختصار."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For an amount that can change, the equation is PV equals nRT, with n the number of moles and R about 8.314 when pressure is in pascals and volume in cubic metres. Temperature must be absolute in both forms, because the laws are proportions and a Celsius scale starts at an arbitrary point: a gas at 0 degrees Celsius has not lost all its thermal energy, while 0 kelvin means it has. Using Celsius in a ratio produces an answer that is confidently wrong.",
+          "ar": "ولكمية قابلة للتغيّر تكون المعادلة PV = nRT، حيث n عدد المولات وR نحو 8.314 عندما يكون الضغط بالباسكال والحجم بالمتر المكعب. ويجب أن تكون الحرارة مطلقة في الصورتين، لأن القوانين تناسبات ومقياس المئوية يبدأ من نقطة اعتبارية: فغاز عند صفر مئوية لم يفقد كل طاقته الحرارية، بينما صفر كلفن يعني أنه فقدها. واستخدام المئوية في نسبة ينتج إجابة خاطئة بثقة.",
+          "arz": "ولكمية بتتغير المعادلة PV = nRT، حيث n عدد المولات و R حوالي 8.314 لما الضغط بالباسكال والحجم بالمتر المكعب. والحرارة لازم تكون مطلقة في الصورتين، لأن القوانين تناسبات ومقياس المئوية بيبدأ من نقطة اعتبارية: غاز عند صفر مئوية مافقدش كل طاقته الحرارية، بينما صفر كلفن معناه إنه فقدها. واستخدام المئوية في نسبة بيطلّع إجابة غلط بثقة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Write the three known quantities with their units before touching the equation, and convert the odd one out. A question that gives 200 kPa, 500 cubic centimetres and 27 degrees Celsius is testing unit discipline more than physics: convert to pascals, cubic metres and kelvin, then substitute.",
+          "ar": "اكتب المقادير الثلاثة المعلومة بوحداتها قبل أن تمس المعادلة، وحوّل الشاذ منها. فالسؤال الذي يعطي 200 kPa و500 سنتيمتر مكعب و27 درجة مئوية يختبر انضباط الوحدات أكثر من الفيزياء: حوّل إلى باسكال ومتر مكعب وكلفن ثم عوّض.",
+          "arz": "اكتب التلات مقادير المعلومة بوحداتهم قبل ما تلمس المعادلة، وحوّل الشاذ منهم. السؤال اللي بيدي 200 kPa و 500 سنتيمتر مكعب و 27 درجة مئوية بيختبر انضباط الوحدات أكتر من الفيزياء: حوّل لباسكال ومتر مكعب وكلفن وبعدين عوّض."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.c1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.c1.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.c1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Internal energy and molar heat capacity",
+      "ar": "الطاقة الداخلية للغاز والسعة الحرارية المولية",
+      "arz": "الطاقة الداخلية للغاز والسعة الحرارية المولية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what internal energy of an ideal gas depends on.",
+        "Distinguish molar heat capacity at constant volume from that at constant pressure.",
+        "Use Q = n C ΔT for a gas heated at constant volume."
+      ],
+      "ar": [
+        "بيان ما تعتمد عليه الطاقة الداخلية للغاز المثالي.",
+        "التمييز بين السعة الحرارية المولية عند ثبات الحجم وعند ثبات الضغط.",
+        "استخدام Q = n C ΔT لغاز يُسخَّن بثبات الحجم."
+      ],
+      "arz": [
+        "توضّح الطاقة الداخلية للغاز المثالي بتعتمد على إيه.",
+        "تفرّق بين السعة الحرارية المولية عند ثبات الحجم وعند ثبات الضغط.",
+        "تستخدم Q = n C ΔT لغاز بيتسخّن بثبات الحجم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The internal energy of an ideal gas is the total kinetic energy of its molecules, and since temperature is a measure of average molecular kinetic energy, internal energy depends on temperature alone. It does not depend on pressure or volume: a gas at 300 kelvin has the same internal energy whether it is compressed into a small cylinder or spread through a large one. That single sentence answers a whole family of exam questions.",
+          "ar": "الطاقة الداخلية للغاز المثالي هي مجموع طاقة الحركة لجزيئاته، وبما أن درجة الحرارة مقياس لمتوسط طاقة الحركة الجزيئية فإن الطاقة الداخلية تعتمد على درجة الحرارة وحدها. ولا تعتمد على الضغط أو الحجم: فغاز عند 300 كلفن له الطاقة الداخلية نفسها سواء ضُغط في أسطوانة صغيرة أو وُزّع في حجم كبير. وهذه الجملة الواحدة تجيب عن عائلة كاملة من أسئلة الامتحان.",
+          "arz": "الطاقة الداخلية للغاز المثالي هي مجموع طاقة الحركة لجزيئاته، وبما إن درجة الحرارة مقياس لمتوسط طاقة الحركة الجزيئية فالطاقة الداخلية بتعتمد على درجة الحرارة لوحدها. ومابتعتمدش على الضغط أو الحجم: غاز عند 300 كلفن طاقته الداخلية هي هي سواء اتنضغط في أسطوانة صغيرة أو اتوزّع في حجم كبير. والجملة الواحدة دي بتجاوب على عيلة كاملة من أسئلة الامتحان."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Heat capacity describes how much energy raises the temperature. At constant volume no work is done, so all the heat goes into internal energy, and for a monatomic ideal gas the molar heat capacity at constant volume is one and a half times R. At constant pressure the gas also expands and does work, so the heat needed is larger: the molar heat capacity at constant pressure equals the constant-volume value plus R.",
+          "ar": "تصف السعة الحرارية مقدار الطاقة التي ترفع درجة الحرارة. فعند ثبات الحجم لا يُبذل شغل، فتذهب الحرارة كلها إلى الطاقة الداخلية، والسعة الحرارية المولية عند ثبات الحجم لغاز مثالي أحادي الذرة تساوي واحدًا ونصف في R. وعند ثبات الضغط يتمدد الغاز ويبذل شغلًا أيضًا، فالحرارة اللازمة أكبر: والسعة الحرارية المولية عند ثبات الضغط تساوي نظيرتها عند ثبات الحجم زائد R.",
+          "arz": "السعة الحرارية بتوصف قد إيه الطاقة اللي بترفع درجة الحرارة. عند ثبات الحجم مفيش شغل بيتبذل، فالحرارة كلها بتروح للطاقة الداخلية، والسعة الحرارية المولية عند ثبات الحجم لغاز مثالي أحادي الذرة تساوي واحد ونص في R. وعند ثبات الضغط الغاز بيتمدد وبيبذل شغل كمان، فالحرارة اللازمة أكبر: والسعة الحرارية المولية عند ثبات الضغط بتساوي نظيرتها عند ثبات الحجم زائد R."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The relation between the two heat capacities is the answer to 'why is the second one bigger': the difference is the work of expansion. Say that in words before writing Cp equals Cv plus R, because the sentence is what shows you understand where the R came from.",
+          "ar": "العلاقة بين السعتين الحراريتين هي إجابة سؤال «لماذا الثانية أكبر»: الفرق هو شغل التمدد. قل ذلك بالكلمات قبل أن تكتب Cp = Cv + R، لأن الجملة هي ما يبيّن أنك فهمت من أين جاءت R.",
+          "arz": "العلاقة بين السعتين الحراريتين هي إجابة سؤال «ليه التانية أكبر»: الفرق هو شغل التمدد. قول ده بالكلام قبل ما تكتب Cp = Cv + R، لأن الجملة هي اللي بتوضّح إنك فهمت R جاية منين."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.c1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.c2.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.c2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Coulomb's law and the electric field",
+      "ar": "قانون كولوم والمجال الكهربائي",
+      "arz": "قانون كولوم والمجال الكهربائي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply Coulomb's law and describe how the force changes with distance and charge.",
+        "Define electric field strength and give its unit.",
+        "Explain what field lines represent."
+      ],
+      "ar": [
+        "تطبيق قانون كولوم ووصف تغيّر القوة بالمسافة والشحنة.",
+        "تعريف شدة المجال الكهربائي وذكر وحدتها.",
+        "تفسير ما تمثله خطوط المجال."
+      ],
+      "arz": [
+        "تطبّق قانون كولوم وتوصف القوة بتتغيّر إزاي بالمسافة والشحنة.",
+        "تعرّف شدة المجال الكهربائي وتقول وحدتها.",
+        "تفسّر خطوط المجال بتمثل إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Coulomb's law says the force between two point charges is proportional to the product of the charges and inversely proportional to the square of the distance between them: F equals k q1 q2 over r squared. Because the distance is squared, doubling it quarters the force, and halving it makes the force four times larger. That inverse square is the most examined feature of the law, and it is the reason electric forces are strong at short range and almost absent at long range.",
+          "ar": "يقول قانون كولوم إن القوة بين شحنتين نقطيتين تتناسب طرديًّا مع حاصل ضرب الشحنتين وعكسيًّا مع مربع المسافة بينهما: F = k q1 q2 على r². ولأن المسافة مربعة، فإن مضاعفتها تربّع القوة إلى الربع، وتنصيفها يضاعف القوة أربع مرات. وهذا التربيع العكسي هو أكثر ما يُختبر في القانون، وهو سبب كون القوى الكهربائية قوية على المدى القصير ومعدومة تقريبًا على المدى الطويل.",
+          "arz": "قانون كولوم بيقول إن القوة بين شحنتين نقطيتين بتتناسب طردي مع حاصل ضرب الشحنتين وعكسي مع مربع المسافة بينهم: F = k q1 q2 على r². ولأن المسافة مربعة، مضاعفتها بتربّع القوة للربع، وتنصيفها بتضاعف القوة أربع مرات. والتربيع العكسي ده أكتر حاجة بتتختبر في القانون، وهو سبب إن القوى الكهربائية قوية على المدى القصير ومعدومة تقريبًا على المدى الطويل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The electric field is the force per unit charge that a charge would feel at a point: E equals F over q, measured in newtons per coulomb. Field lines are a picture of that field: their direction is the direction a positive charge would be pushed, their density shows where the field is strong, and they never cross, because a point cannot have two directions of force. Around a positive charge they point outward, and around a negative charge they point inward.",
+          "ar": "المجال الكهربائي هو القوة على وحدة الشحنة التي ستشعر بها شحنة عند نقطة: E = F على q، ويُقاس بالنيوتن لكل كولوم. وخطوط المجال صورة لذلك المجال: اتجاهها هو الاتجاه الذي تُدفع إليه شحنة موجبة، وكثافتها تبيّن أين يكون المجال قويًّا، ولا تتقاطع أبدًا، لأن النقطة لا يمكن أن يكون لها اتجاهان للقوة. وهي تشير خارجًا حول شحنة موجبة وداخلًا حول سالبة.",
+          "arz": "المجال الكهربائي هو القوة على وحدة الشحنة اللي شحنة هتحسها عند نقطة: E = F على q، وبيتقاس بالنيوتن لكل كولوم. وخطوط المجال صورة للمجال ده: اتجاهها الاتجاه اللي شحنة موجبة بتتدفع فيه، وكثافتها بتوضّح المجال قوي فين، وعمرها ماتتقاطع، لأن النقطة مينفعش يكون ليها اتجاهين للقوة. وهي بتشير لبرّه حول شحنة موجبة ولجوه حول سالبة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Sign discipline answers half the questions in this chapter. Coulomb's law gives the magnitude, and the direction comes from the signs: like charges repel, unlike attract. Write the magnitude first and then state the direction in words; a negative answer with no direction is a lost mark.",
+          "ar": "انضباط الإشارات يجيب عن نصف أسئلة هذا الفصل. فقانون كولوم يعطي المقدار، والاتجاه يأتي من الإشارتين: المتشابهتان تتنافران والمختلفتان تتجاذبان. اكتب المقدار أولًا ثم اذكر الاتجاه بالكلمات؛ فإجابة سالبة بلا اتجاه درجة ضائعة.",
+          "arz": "انضباط الإشارات بيجاوب على نص أسئلة الفصل ده. قانون كولوم بيدي المقدار، والاتجاه بييجي من الإشارتين: المتشابهين بيتنافروا والمختلفين بيتجاذبوا. اكتب المقدار الأول وبعدين اذكر الاتجاه بالكلام؛ إجابة سالبة من غير اتجاه درجة ضايعة."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.c2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.c2.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.c2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Electric potential and capacitors",
+      "ar": "الجهد الكهربائي والمكثفات",
+      "arz": "الجهد الكهربائي والمكثفات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Define potential difference as work per unit charge.",
+        "Relate charge, capacitance and potential difference.",
+        "Compute the energy stored in a charged capacitor."
+      ],
+      "ar": [
+        "تعريف فرق الجهد كشغل على وحدة الشحنة.",
+        "الربط بين الشحنة والسعة وفرق الجهد.",
+        "حساب الطاقة المخزونة في مكثف مشحون."
+      ],
+      "arz": [
+        "تعرّف فرق الجهد كشغل على وحدة شحنة.",
+        "تربط الشحنة والسعة وفرق الجهد.",
+        "تحسب الطاقة المخزونة في مكثف مشحون."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Potential difference is the work done per unit charge to move a charge between two points: V equals W over q, measured in volts, which is joules per coulomb. It is a property of the field and the two points, not of the charge you move, which is why a battery has a fixed voltage whatever you connect to it. One volt means one joule of energy transferred for every coulomb that passes.",
+          "ar": "فرق الجهد هو الشغل المبذول على وحدة الشحنة لنقل شحنة بين نقطتين: V = W على q، ويُقاس بالفولت أي جول لكل كولوم. وهو خاصية للمجال وللنقطتين لا للشحنة التي تنقلها، ولهذا لبطارية جهد ثابت أيًّا كان ما توصل به. وفولت واحد يعني انتقال جول واحد من الطاقة لكل كولوم يمر.",
+          "arz": "فرق الجهد هو الشغل المبذول على وحدة الشحنة عشان تنقل شحنة بين نقطتين: V = W على q، وبيتقاس بالفولت يعني جول لكل كولوم. وهو خاصية للمجال وللنقطتين مش للشحنة اللي بتنقلها، وعشان كده البطارية جهدها ثابت أي كان اللي بتوصله بيها. وفولت واحد معناه انتقال جول من الطاقة لكل كولوم بيعدّي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A capacitor stores charge on two plates separated by an insulator, and the relation is Q equals C times V, where C is the capacitance in farads. Doubling the voltage doubles the charge, not the capacitance, because capacitance is fixed by the geometry: plate area and separation. The energy stored is one half C V squared, which is why high-voltage capacitors are dangerous even when their capacitance is small.",
+          "ar": "يخزّن المكثف شحنة على لوحين يفصلهما عازل، والعلاقة Q = C × V، حيث C السعة بالفاراد. ومضاعفة الجهد تضاعف الشحنة لا السعة، لأن السعة تحددها الهندسة: مساحة اللوحين والمسافة بينهما. والطاقة المخزونة نصف C V²، ولهذا تكون المكثفات عالية الجهد خطرة حتى إن كانت سعتها صغيرة.",
+          "arz": "المكثف بيخزّن شحنة على لوحين بيفصلهم عازل، والعلاقة Q = C × V، حيث C السعة بالفاراد. ومضاعفة الجهد بتضاعف الشحنة مش السعة، لأن السعة بتحددها الهندسة: مساحة اللوحين والمسافة بينهم. والطاقة المخزونة نص C V²، وعشان كده المكثفات عالية الجهد خطرة حتى لو سعتها صغيرة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Keep potential and potential energy apart in your writing. Potential is per unit charge and belongs to the field; potential energy belongs to the charge placed in it. An answer that says 'the voltage of the charge' has merged the two, and that confusion reappears in every circuit question later in the book.",
+          "ar": "افصل الجهد عن طاقة الوضع في كتابتك. فالجهد على وحدة الشحنة وينتمي إلى المجال، وطاقة الوضع تنتمي إلى الشحنة الموضوعة فيه. والإجابة التي تقول «جهد الشحنة» دمجت الاثنين، وهذا الالتباس يعود في كل سؤال دائرة لاحق في الكتاب.",
+          "arz": "افصل الجهد عن طاقة الوضع في كتابتك. الجهد على وحدة الشحنة وبيخص المجال، وطاقة الوضع بتخص الشحنة الموضوعة فيه. والإجابة اللي بتقول «جهد الشحنة» دمجت الاتنين، والالتباس ده بيرجع في كل سؤال دايرة بعد كده في الكتاب."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.c2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.c3.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.c3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Ohm's law and resistance",
+      "ar": "قانون أوم والمقاومة",
+      "arz": "قانون أوم والمقاومة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply V = IR and identify the conditions under which it holds.",
+        "Explain how length, area and material change a wire's resistance.",
+        "Distinguish an ohmic conductor from a non-ohmic one."
+      ],
+      "ar": [
+        "تطبيق V = IR وتحديد الشروط التي يصلح فيها.",
+        "تفسير أثر الطول والمساحة والمادة في مقاومة سلك.",
+        "التمييز بين موصل أومي وآخر غير أومي."
+      ],
+      "arz": [
+        "تطبّق V = IR وتحدد الشروط اللي بيصلح فيها.",
+        "تفسّر أثر الطول والمساحة والمادة في مقاومة سلك.",
+        "تفرّق بين موصل أومي وغير أومي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Ohm's law says the potential difference across a conductor is proportional to the current through it, at constant temperature: V equals I times R. The condition is the part students drop. A lamp filament heats as current rises, its resistance rises with it, and the graph of V against I stops being a straight line, so the lamp is non-ohmic even though the same equation can still be used to compute the resistance at any one point.",
+          "ar": "يقول قانون أوم إن فرق الجهد على موصل يتناسب طرديًّا مع التيار المار فيه عند ثبات درجة الحرارة: V = I × R. والشرط هو ما يهمله الطلاب. ففتيل المصباح يسخن بارتفاع التيار وترتفع مقاومته معه، فيتوقف منحنى V مع I عن كونه خطًّا مستقيمًا، فيكون المصباح غير أومي رغم إمكان استخدام المعادلة نفسها لحساب المقاومة عند أي نقطة.",
+          "arz": "قانون أوم بيقول إن فرق الجهد على موصل بيتناسب طردي مع التيار اللي بيمر فيه عند ثبات الحرارة: V = I × R. والشرط هو اللي الطلبة بتسيبه. فتيلة المصباح بتسخن بارتفاع التيار ومقاومتها بتعلى معاه، فمنحنى V مع I بيبطّل خط مستقيم، فالمصباح بيبقى غير أومي رغم إن نفس المعادلة تقدر تحسب المقاومة عند أي نقطة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The resistance of a wire depends on three things: it increases with length because the current crosses more obstacles, it decreases with cross-sectional area because a wider wire gives the current more paths, and it depends on the material through its resistivity. Written as R equals rho L over A, that sentence becomes an equation. Heating a metal increases its resistance, which is the basis of resistance thermometers.",
+          "ar": "تعتمد مقاومة السلك على ثلاثة أمور: تزداد بالطول لأن التيار يعبر عوائق أكثر، وتقل بمساحة المقطع لأن السلك الأوسع يمنح التيار مسارات أكثر، وتعتمد على المادة عبر مقاوميتها النوعية. وكتابة ذلك في صورة R = ρ L على A تحوّل الجملة إلى معادلة. وتسخين المعدن يزيد مقاومته، وهو أساس الترمومترات المقاومة.",
+          "arz": "مقاومة السلك بتعتمد على تلات حاجات: بتزيد بالطول لأن التيار بيعدّي عوائق أكتر، وبتقل بمساحة المقطع لأن السلك الأوسع بيدي التيار مسارات أكتر، وبتعتمد على المادة عن طريق المقاومية النوعية. وكتابة ده في صورة R = ρ L على A بتحوّل الجملة لمعادلة. وتسخين المعدن بيزوّد مقاومته، وهو أساس الترمومترات المقاومة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Before substituting into V = IR, check which two quantities the question actually gives and whether the temperature is fixed. A question that mentions a filament heating is warning you that the resistance is not constant, and substituting a single R is the mistake it is designed to catch.",
+          "ar": "قبل التعويض في V = IR تحقق من المقدارين اللذين يعطيهما السؤال فعلًا ومن ثبات درجة الحرارة. فالسؤال الذي يذكر تسخين فتيل ينبّهك إلى أن المقاومة غير ثابتة، والتعويض بمقاومة واحدة هو الخطأ الذي صُمّم لكشفه.",
+          "arz": "قبل التعويض في V = IR اتأكد من المقدارين اللي السؤال بيديهم فعلًا ومن ثبات الحرارة. السؤال اللي بيذكر تسخين فتيلة بينبهك إن المقاومة مش ثابتة، والتعويض بمقاومة واحدة هو الغلط اللي السؤال معمول يكشفه."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.c3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.c3.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.c3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Series and parallel circuits, and electrical power",
+      "ar": "دوائر التوالي والتوازي والقدرة الكهربائية",
+      "arz": "دواير التوالي والتوازي والقدرة الكهربائية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compute the total resistance of resistors in series and in parallel.",
+        "Explain how current and voltage divide in each arrangement.",
+        "Use the three forms of the power equation."
+      ],
+      "ar": [
+        "حساب المقاومة الكلية للمقاومات في التوالي والتوازي.",
+        "تفسير كيفية تقسيم التيار والجهد في كل ترتيب.",
+        "استخدام الصور الثلاث لمعادلة القدرة."
+      ],
+      "arz": [
+        "تحسب المقاومة الكلية للمقاومات في التوالي والتوازي.",
+        "تفسّر التيار والجهد بيتقسموا إزاي في كل ترتيب.",
+        "تستخدم التلات صور لمعادلة القدرة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In series, components sit on one path, so the same current passes through each and the voltages add. Total resistance is the sum, which is why adding a resistor in series always increases the total. In parallel, components sit on separate branches, so the same voltage is across each and the currents add; total resistance is found from one over R total equals the sum of one over each resistance, and the result is always smaller than the smallest branch.",
+          "ar": "في التوالي تقع المكونات على مسار واحد، فيمر التيار نفسه في كل منها وتُجمع الجهود. والمقاومة الكلية هي المجموع، ولهذا فإن إضافة مقاومة على التوالي تزيد الكلية دائمًا. وفي التوازي تقع المكونات على فروع منفصلة، فيكون الجهد نفسه على كل منها وتُجمع التيارات؛ وتُوجد المقاومة الكلية من واحد على المقاومة الكلية يساوي مجموع واحد على كل مقاومة، والناتج أصغر دائمًا من أصغر فرع.",
+          "arz": "في التوالي المكونات على مسار واحد، فالتيار نفسه بيمر في كل واحدة والجهود بتتجمع. والمقاومة الكلية هي المجموع، وعشان كده إضافة مقاومة على التوالي بتزوّد الكلية دايمًا. وفي التوازي المكونات على فروع منفصلة، فالجهد نفسه على كل واحدة والتيارات بتتجمع؛ والمقاومة الكلية بتتطلع من واحد على المقاومة الكلية يساوي مجموع واحد على كل مقاومة، والناتج أصغر دايمًا من أصغر فرع."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Electrical power is the rate of energy transfer, and the three forms of the equation are the same statement in different clothes: P equals V times I, P equals I squared R, and P equals V squared over R. Which one you use depends on what the question keeps constant. In series the current is common, so I squared R is convenient; in parallel the voltage is common, so V squared over R is.",
+          "ar": "القدرة الكهربائية معدل نقل الطاقة، والصور الثلاث للمعادلة قول واحد بثياب مختلفة: P = V × I، وP = I²R، وP = V² على R. وأيها تستخدم يعتمد على ما يبقيه السؤال ثابتًا. ففي التوالي التيار مشترك، فتناسبك I²R؛ وفي التوازي الجهد مشترك، فتناسبك V² على R.",
+          "arz": "القدرة الكهربائية معدل نقل الطاقة، والتلات صور للمعادلة قول واحد بلبس مختلف: P = V × I، و P = I²R، و P = V² على R. وأنهي واحدة تستخدم بيعتمد على اللي السؤال بيثبّته. في التوالي التيار مشترك، فتناسبك I²R؛ وفي التوازي الجهد مشترك، فتناسبك V² على R."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Draw the circuit before calculating anything, and mark which quantities are shared. Nearly every wrong answer in this chapter comes from applying a series rule to a parallel branch, and the drawing is what prevents it: shared current means series, shared voltage means parallel.",
+          "ar": "ارسم الدائرة قبل أن تحسب أي شيء، وحدد المقادير المشتركة. فمعظم الإجابات الخاطئة في هذا الفصل تأتي من تطبيق قاعدة توالي على فرع توازٍ، والرسم هو ما يمنع ذلك: التيار المشترك يعني تواليًا، والجهد المشترك يعني توازيًا.",
+          "arz": "ارسم الدايرة قبل ما تحسب أي حاجة، وحدد المقادير المشتركة. أغلب الإجابات الغلط في الفصل ده بتيجي من تطبيق قاعدة توالي على فرع توازي، والرسم هو اللي بيمنع كده: التيار المشترك يعني توالي، والجهد المشترك يعني توازي."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.c3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.c4.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.c4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Magnetic field and the force on a current-carrying wire",
+      "ar": "المجال المغناطيسي والقوة على سلك يحمل تيارًا",
+      "arz": "المجال المغناطيسي والقوة على سلك شايل تيار"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the magnetic field produced by a straight current-carrying wire.",
+        "Apply F = B I L sin θ and identify when the force is zero.",
+        "Use the left-hand rule to find the direction of the force."
+      ],
+      "ar": [
+        "وصف المجال المغناطيسي الناتج عن سلك مستقيم يحمل تيارًا.",
+        "تطبيق F = B I L جا θ وتحديد متى تكون القوة صفرًا.",
+        "استخدام قاعدة اليد اليسرى لإيجاد اتجاه القوة."
+      ],
+      "arz": [
+        "توصف المجال المغناطيسي الناتج عن سلك مستقيم شايل تيار.",
+        "تطبّق F = B I L جا θ وتحدد إمتى القوة بتساوي صفر.",
+        "تستخدم قاعدة اليد الشمال تطلع اتجاه القوة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A current-carrying wire creates a magnetic field around itself, in circles whose direction is given by the right-hand grip rule: point the thumb along the current, and the fingers curl in the direction of the field. Reverse the current and the field reverses. That field is why two parallel wires carrying current in the same direction attract each other, which is not what students expect from charges alone.",
+          "ar": "ينشئ سلك يحمل تيارًا مجالًا مغناطيسيًا حوله، في دوائر يعطي اتجاهها قاعدة القبضة باليد اليمنى: وجّه الإبهام مع التيار، فتلتف الأصابع في اتجاه المجال. واعكس التيار ينعكس المجال. وهذا المجال هو سبب تجاذب سلكين متوازيين يحملان تيارًا في الاتجاه نفسه، وهو ما لا يتوقعه الطلاب من الشحنات وحدها.",
+          "arz": "سلك شايل تيار بيعمل حوله مجال مغناطيسي، في دواير اتجاهها بيتحدد بقاعدة القبضة باليد اليمين: وجّه الإبهام مع التيار فالأصابع بتلف في اتجاه المجال. ولو عكست التيار المجال بيتعكس. والمجال ده سبب تجاذب سلكين متوازيين شايلين تيار في نفس الاتجاه، وده اللي الطلبة مايتوقعوهوش من الشحنات لوحدها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A wire in an external magnetic field feels a force given by F equals B I L sine theta, where theta is the angle between the wire and the field. Two consequences follow and both are examined: the force is maximum when the wire is perpendicular to the field and zero when it is parallel, and the direction is given by Fleming's left-hand rule, with the first finger on the field, the second on the current and the thumb showing the force. This force is the working principle of every electric motor.",
+          "ar": "يشعر سلك في مجال مغناطيسي خارجي بقوة تعطى بـ F = B I L جا θ، حيث θ الزاوية بين السلك والمجال. وتتبع نتيجتان وكلتاهما تُختبر: القوة عظمى حين يكون السلك عموديًّا على المجال وصفر حين يكون موازيًا له، والاتجاه تعطيه قاعدة فلمنج لليد اليسرى، بالإصبع الأول على المجال والثاني على التيار والإبهام يبيّن القوة. وهذه القوة هي مبدأ عمل كل محرك كهربائي.",
+          "arz": "السلك في مجال مغناطيسي خارجي بيحس بقوة بتتعطى بـ F = B I L جا θ، حيث θ الزاوية بين السلك والمجال. ونتيجتين بيتبعوا والاتنين بيتختبروا: القوة عظمى لما السلك عمودي على المجال وصفر لما يكون موازي، والاتجاه بتديه قاعدة فلمنج لليد الشمال، بالإصبع الأول على المجال والتاني على التيار والإبهام بيوضّح القوة. والقوة دي مبدأ شغل كل موتور كهربائي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Write the angle before substituting. A question that gives the wire parallel to the field expects zero, not a small number, and a question that gives it perpendicular expects the maximum. The sine is what carries that distinction, and dropping it is the commonest error in this chapter.",
+          "ar": "اكتب الزاوية قبل التعويض. فالسؤال الذي يعطي السلك موازيًا للمجال يتوقع صفرًا لا عددًا صغيرًا، والذي يعطيه عموديًّا يتوقع القيمة العظمى. والجيب هو ما يحمل هذا التمييز، وإسقاطه أشهر خطأ في هذا الفصل.",
+          "arz": "اكتب الزاوية قبل التعويض. السؤال اللي بيدي السلك موازي للمجال بيتوقع صفر مش رقم صغير، واللي بيديه عمودي بيتوقع القيمة العظمى. والجيب هو اللي شايل التمييز ده، وإسقاطه أشهر غلط في الفصل ده."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.c4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.c4.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.c4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Electromagnetic induction",
+      "ar": "الحث الكهرومغناطيسي",
+      "arz": "الحث الكهرومغناطيسي"
+    },
+    "learningObjectives": {
+      "en": [
+        "State Faraday's law and what the induced emf depends on.",
+        "Use Lenz's law to state the direction of the induced current.",
+        "Explain how a generator and a transformer use induction."
+      ],
+      "ar": [
+        "نص قانون فاراداي وبيان ما يعتمد عليه الجهد المستحث.",
+        "استخدام قانون لينز لتحديد اتجاه التيار المستحث.",
+        "تفسير كيف يستخدم المولد والمحول الحث."
+      ],
+      "arz": [
+        "تقول قانون فاراداي وتوضّح الجهد المستحث بيعتمد على إيه.",
+        "تستخدم قانون لينز تحدد اتجاه التيار المستحث.",
+        "تفسّر المولد والمحول بيستخدموا الحث إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Faraday's law says an emf is induced in a conductor whenever the magnetic flux through it changes, and the size of that emf is proportional to the rate of change, not to the amount of flux. That is why a magnet moved quickly produces a larger emf than the same magnet moved slowly, and why a coil at rest in a steady field produces nothing at all. Four ways to change the flux follow from the definition: change the field strength, the area, the angle, or all of them by moving the coil.",
+          "ar": "يقول قانون فاراداي إنه يُستحث جهد في موصل كلما تغيّر الفيض المغناطيسي المار به، وأن مقدار ذلك الجهد يتناسب مع معدل التغيّر لا مع مقدار الفيض. ولهذا ينتج مغناطيس يُحرَّك سريعًا جهدًا أكبر من المغناطيس نفسه يُحرَّك ببطء، ولهذا لا ينتج ملف ساكن في مجال ثابت شيئًا. وتتبع من التعريف أربع طرق لتغيير الفيض: تغيير شدة المجال أو المساحة أو الزاوية، أو كلها بتحريك الملف.",
+          "arz": "قانون فاراداي بيقول إنه بيتستحث جهد في موصل كل ما الفيض المغناطيسي اللي بيعدّي بيه يتغيّر، ومقدار الجهد ده بيتناسب مع معدل التغيّر مش مع مقدار الفيض. وعشان كده مغناطيس بيتحرك بسرعة بينتج جهد أكبر من نفس المغناطيس بيتحرك ببطء، وعشان كده ملف ساكن في مجال ثابت مابينتجش حاجة. وبتتبع من التعريف أربع طرق لتغيير الفيض: تغيّر شدة المجال أو المساحة أو الزاوية، أو كلهم بتحريك الملف."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Lenz's law gives the direction: the induced current flows so as to oppose the change that produced it. Push a magnet towards a coil and the coil's face becomes the same pole, pushing back; pull it away and the face reverses to hold on. The law is not a curiosity, it is conservation of energy in disguise: if the induced current helped the change, you would get energy for nothing.",
+          "ar": "يعطي قانون لينز الاتجاه: يسري التيار المستحث بحيث يعارض التغيّر الذي أنتجه. فادفع مغناطيسًا نحو ملف يصبح وجه الملف القطب نفسه فيدفعه، واسحبه بعيدًا ينعكس الوجه ليمسك به. والقانون ليس غرابة بل حفظ الطاقة متنكرًا: فلو ساعد التيار المستحث التغيّر لحصلت على طاقة بلا مقابل.",
+          "arz": "قانون لينز بيدي الاتجاه: التيار المستحث بيمشي بحيث يعارض التغيّر اللي عمله. فلو دفعت مغناطيس ناحية ملف، وش الملف بيبقى نفس القطب فبيدفعه، ولو سحبته بعيد الوش بيتعكس عشان يمسك بيه. والقانون مش غرابة، ده حفظ الطاقة متخفي: لو التيار المستحث ساعد التغيّر كنت هتاخد طاقة ببلاش."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A transformer works by induction and only with alternating current, because a steady current gives a steady flux and a steady flux induces nothing. That single condition answers most transformer questions, and it is the reason a transformer cannot be used to change a direct voltage.",
+          "ar": "يعمل المحول بالحث ولا يعمل إلا بالتيار المتردد، لأن التيار الثابت يعطي فيضًا ثابتًا والفيض الثابت لا يستحث شيئًا. وهذا الشرط الواحد يجيب عن معظم أسئلة المحول، وهو سبب عدم إمكان استخدامه لتغيير جهد مستمر.",
+          "arz": "المحول بيشتغل بالحث ومابيشتغلش غير بالتيار المتردد، لأن التيار الثابت بيدي فيض ثابت والفيض الثابت مايستحثش حاجة. والشرط الواحد ده بيجاوب على أغلب أسئلة المحول، وهو سبب إن المحول ماينفعش يغيّر جهد مستمر."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.c4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.c5.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.c5",
+    "sortOrder": 1,
+    "title": {
+      "en": "The photon and the photoelectric effect",
+      "ar": "الفوتون والظاهرة الكهروضوئية",
+      "arz": "الفوتون والظاهرة الكهروضوئية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compute photon energy from E = h f.",
+        "Explain why light below the threshold frequency ejects no electrons, however intense.",
+        "Use the idea of work function to find the maximum kinetic energy of emitted electrons."
+      ],
+      "ar": [
+        "حساب طاقة الفوتون من E = h f.",
+        "تفسير لماذا لا يُحرّر ضوء أقل من التردد الحرج إلكترونات أيًّا كانت شدته.",
+        "استخدام فكرة دالة الشغل لإيجاد أكبر طاقة حركة للإلكترونات المتحررة."
+      ],
+      "arz": [
+        "تحسب طاقة الفوتون من E = h f.",
+        "تفسّر ليه الضوء اللي أقل من التردد الحرج مابيحرّرش إلكترونات مهما كانت شدته.",
+        "تستخدم فكرة دالة الشغل تطلع أكبر طاقة حركة للإلكترونات المتحررة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Light carries energy in discrete packets called photons, each with energy E equals h f, where h is Planck's constant and f the frequency. That single equation explains what the wave model cannot. Brighter light means more photons, not more energetic ones, so increasing intensity raises how many electrons leave but not how fast each one leaves. Raising the frequency raises each photon's energy, and only that can free an electron from a metal that holds it too tightly.",
+          "ar": "يحمل الضوء طاقته في حزم منفصلة تسمى الفوتونات، طاقة كل منها E = h f، حيث h ثابت بلانك وf التردد. وهذه المعادلة وحدها تفسر ما لا يفسره النموذج الموجي. فالضوء الأشد يعني فوتونات أكثر لا أكثر طاقة، فزيادة الشدة ترفع عدد الإلكترونات المتحررة لا سرعة كل منها. أما رفع التردد فيرفع طاقة كل فوتون، وهو وحده القادر على تحرير إلكترون من معدن يمسكه بقوة.",
+          "arz": "الضوء بيحمل طاقته في حزم منفصلة اسمها الفوتونات، طاقة كل واحدة E = h f، حيث h ثابت بلانك و f التردد. والمعادلة دي لوحدها بتفسّر اللي النموذج الموجي مايفسّروش. الضوء الأشد معناه فوتونات أكتر مش طاقة أكتر، فزيادة الشدة بترفع عدد الإلكترونات المتحررة مش سرعة كل واحدة. أما رفع التردد بيرفع طاقة كل فوتون، وهو لوحده اللي يقدر يحرّر إلكترون من معدن ماسكه بقوة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Every metal has a work function, the minimum energy needed to pull an electron out of its surface. Light below the threshold frequency gives photons with less energy than that, so no electron can escape at any intensity, and the metal simply warms. Above the threshold, the surplus energy becomes kinetic energy, and the maximum is h f minus the work function. This is the photoelectric effect, and it is the evidence that forced physics to accept the photon.",
+          "ar": "لكل معدن دالة شغل، وهي أقل طاقة لازمة لانتزاع إلكترون من سطحه. والضوء الأقل من التردد الحرج يعطي فوتونات طاقتها أقل من ذلك، فلا يستطيع إلكترون الهروب أيًّا كانت الشدة، ويسخن المعدن فقط. وفوق التردد الحرج تصبح الطاقة الفائضة طاقة حركة، وأقصاها h f ناقص دالة الشغل. وهذه هي الظاهرة الكهروضوئية، وهي الدليل الذي فرض على الفيزياء قبول الفوتون.",
+          "arz": "لكل معدن دالة شغل، يعني أقل طاقة لازمة لانتزاع إلكترون من سطحه. والضوء اللي أقل من التردد الحرج بيدي فوتونات طاقتها أقل من كده، فمفيش إلكترون يقدر يهرب مهما كانت الشدة، والمعدن بيسخن بس. وفوق التردد الحرج الطاقة الزيادة بتبقى طاقة حركة، وأقصاها h f ناقص دالة الشغل. ودي الظاهرة الكهروضوئية، وهي الدليل اللي فرض على الفيزياء تقبل الفوتون."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The usual mistake is to write that brighter light gives faster electrons. It gives more electrons. Speed, and therefore kinetic energy, is set by the frequency and the work function alone, and an answer that mixes the two has the effect's central lesson backwards.",
+          "ar": "الخطأ المعتاد أن تكتب إن الضوء الأشد يعطي إلكترونات أسرع. إنه يعطي إلكترونات أكثر. أما السرعة، ومن ثم طاقة الحركة، فيحددها التردد ودالة الشغل وحدهما، والإجابة التي تخلط الاثنين تقلب درس الظاهرة الأساسي.",
+          "arz": "الغلط المعتاد إنك تكتب إن الضوء الأشد بيدي إلكترونات أسرع. هو بيدي إلكترونات أكتر. أما السرعة، وبالتالي طاقة الحركة، فبيحددها التردد ودالة الشغل بس، والإجابة اللي بتخلط الاتنين بتقلب درس الظاهرة الأساسي."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.c5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.c5.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.c5",
+    "sortOrder": 2,
+    "title": {
+      "en": "Quantised energy levels and line spectra",
+      "ar": "مستويات الطاقة المجزأة وأطياف الخطوط",
+      "arz": "مستويات الطاقة المجزأة وأطياف الخطوط"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what a quantised energy level means for an atom.",
+        "Relate the energy of an emitted photon to the gap between levels.",
+        "Use line spectra as evidence for discrete energy levels."
+      ],
+      "ar": [
+        "تفسير معنى المستوى المجزأ للطاقة في الذرة.",
+        "ربط طاقة الفوتون المنبعث بالفرق بين المستويين.",
+        "استخدام أطياف الخطوط دليلًا على تجزؤ مستويات الطاقة."
+      ],
+      "arz": [
+        "تفسّر معنى مستوى الطاقة المجزأ في الذرة.",
+        "تربط طاقة الفوتون المنبعث بالفرق بين المستويين.",
+        "تستخدم أطياف الخطوط دليل على تجزؤ مستويات الطاقة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An atom's electrons can occupy only certain energy levels, not any value in between. An electron at a higher level drops to a lower one by emitting the difference as a single photon, so h f equals the gap between the two levels. Because the gaps are fixed, the emitted frequencies are fixed too, and the spectrum of a gas is a set of sharp lines rather than a continuous band. Each element has its own set, which is how astronomers read the composition of a star without visiting it.",
+          "ar": "لا تشغل إلكترونات الذرة إلا مستويات طاقة معينة، لا أي قيمة بينها. وينزل الإلكترون من مستوى أعلى إلى أدنى بإصدار الفرق فوتونًا واحدًا، فيكون h f مساويًا للفرق بين المستويين. ولأن الفروق ثابتة تكون الترددات المنبعثة ثابتة أيضًا، ويكون طيف الغاز مجموعة خطوط حادة لا حزمة متصلة. ولكل عنصر مجموعته، وبهذا يقرأ الفلكيون تركيب نجم دون زيارته.",
+          "arz": "إلكترونات الذرة مابتشغلش غير مستويات طاقة معينة، مش أي قيمة بينهم. والإلكترون بينزل من مستوى أعلى لأدنى بإصدار الفرق فوتون واحد، فبيبقى h f مساوي الفرق بين المستويين. ولأن الفروق ثابتة فالترددات المنبعثة ثابتة كمان، وطيف الغاز بيبقى مجموعة خطوط حادة مش حزمة متصلة. ولكل عنصر مجموعته، وبكده الفلكيين بيقروا تركيب نجم من غير زيارة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Absorption works the same way backwards. Pass white light through a cool gas and the atoms take out exactly the photons whose energy matches a gap, leaving dark lines at the same frequencies where the hot gas would have shown bright ones. Emission and absorption spectra of the same element are mirror images, and that symmetry is the strongest single argument that the levels are real and discrete.",
+          "ar": "ويعمل الامتصاص بالطريقة نفسها معكوسًا. مرّر ضوءًا أبيض في غاز بارد فتأخذ الذرات الفوتونات التي توافق طاقتها فرقًا بين مستويين فقط، تاركة خطوطًا داكنة عند الترددات نفسها التي كان الغاز الساخن يظهرها مضيئة. وطيفا الانبعاث والامتصاص للعنصر نفسه صورتان متقابلتان، وهذا التماثل أقوى حجة منفردة على أن المستويات حقيقية ومجزأة.",
+          "arz": "والامتصاص بيشتغل بنفس الطريقة بالعكس. مرّر ضوء أبيض في غاز بارد فالذرات بتاخد الفوتونات اللي طاقتها بتوافق فرق بين مستويين بس، وبتسيب خطوط غامقة عند نفس الترددات اللي الغاز السخن كان بيظهرها مضيئة. وطيفي الانبعاث والامتصاص لنفس العنصر صورتين متقابلتين، والتماثل ده أقوى حجة لوحده إن المستويات حقيقية ومجزأة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "If a question asks for a frequency, find the energy gap first and then divide by h. Going the other way, a photon whose energy matches no gap simply passes through the gas, which is exactly why some lines are missing from an absorption spectrum and present in another element's.",
+          "ar": "إذا طلب السؤال ترددًا فأوجد فرق الطاقة أولًا ثم اقسم على h. وفي الاتجاه العكسي، يمر الفوتون الذي لا توافق طاقته أي فرق عبر الغاز، ولهذا تغيب بعض الخطوط من طيف امتصاص وتظهر في طيف عنصر آخر.",
+          "arz": "لو السؤال طلب تردد، طلّع فرق الطاقة الأول وبعدين اقسم على h. وفي الاتجاه العكسي، الفوتون اللي طاقته ماتوافقش أي فرق بيعدّي من الغاز، وعشان كده بعض الخطوط بتغيب من طيف امتصاص وبتظهر في طيف عنصر تاني."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.c5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

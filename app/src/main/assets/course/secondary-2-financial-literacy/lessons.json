@@ -1,0 +1,1498 @@
+[
+  {
+    "id": "finance.sec2.u1.l1",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "The role of money",
+      "ar": "دور النقود",
+      "arz": "دور النقود"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain the problems that barter creates.",
+        "List the functions of money and give an example of each.",
+        "Describe the properties a good form of money must have."
+      ],
+      "ar": [
+        "تفسير المشكلات التي يخلقها المقايضة.",
+        "ذكر وظائف النقود مع مثال لكل وظيفة.",
+        "وصف الخواص التي يجب أن تتوفر في صورة جيدة للنقود."
+      ],
+      "arz": [
+        "تفسّر المشاكل اللي المقايضة بتعملها.",
+        "تذكر وظايف النقود ومعاها مثال لكل وظيفة.",
+        "توصف الخواص اللي لازم تكون في صورة كويسة للنقود."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Before money, people exchanged goods directly, and that arrangement, called barter, has two problems that grow with every extra trader. Each side must want exactly what the other has, which is called the double coincidence of wants, and there is no common measure for saying that a sack of wheat is worth three chairs. Money solves both at once. It is anything generally accepted as payment, and it works because everyone believes the next person will accept it too, which is why a currency's stability depends on trust as much as on the government that issues it.",
+          "ar": "قبل النقود كان الناس يتبادلون السلع مباشرة، وهذا الترتيب المسمى المقايضة فيه مشكلتان تكبران مع كل تاجر جديد. فكل طرف يجب أن يريد بالضبط ما لدى الآخر، وهذا ما يسمى التوافق المزدوج للحاجات، ولا يوجد مقياس مشترك للقول إن كيس القمح يساوي ثلاثة كراسي. والنقود تحل المشكلتين معًا. فهي كل ما يُقبل عمومًا وسيلة للدفع، وتعمل لأن الجميع يثق في أن الشخص التالي سيقبلها أيضًا، ولهذا يعتمد استقرار العملة على الثقة بقدر ما يعتمد على الحكومة التي تصدرها.",
+          "arz": "قبل النقود الناس كانوا بيتبادلوا السلع على طول، والترتيب ده اللي اسمه المقايضة فيه مشكلتين بيكبروا مع كل تاجر جديد. كل طرف لازم يكون عايز بالظبط اللي عند التاني، وده اللي بنسميه التوافق المزدوج للحاجات، ومفيش مقياس مشترك تقول بيه إن شكارة القمح بتساوي تلات كراسي. والنقود بتحل المشكلتين مع بعض. فهي أي حاجة بتتقبل عمومًا وسيلة دفع، وبتشتغل لأن الكل واثق إن اللي بعده هيقبلها كمان، وعشان كده استقرار العملة بيعتمد على الثقة قد ما بيعتمد على الحكومة اللي بتصدرها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Money does four jobs, and every exam question about it is one of them. As a medium of exchange it settles a purchase without a swap. As a unit of account it lets prices, costs and debts be written in one measure. As a store of value it carries purchasing power from today to tomorrow, which inflation erodes. As a standard of deferred payment it lets a debt be agreed now and settled later. To do these jobs well a currency should be durable, portable, divisible, hard to counterfeit and reasonably scarce, and the move from coins to banknotes to mobile wallets has changed the form while keeping those requirements.",
+          "ar": "تؤدي النقود أربع وظائف، وكل سؤال عنها هو واحدة منها. فوسيلة التبادل تسوّي الشراء دون مقايضة. ومقياس القيمة يتيح كتابة الأسعار والتكاليف والديون بمقياس واحد. ومخزن القيمة ينقل القوة الشرائية من اليوم إلى الغد، وهي التي يبليها التضخم. ومعيار الدفع الآجل يتيح الاتفاق على دين الآن وتسويته لاحقًا. ولأداء هذه الوظائف جيدًا يجب أن تكون العملة معمرة وسهلة الحمل وقابلة للتجزئة وصعبة التزييف ونادرة نسبيًّا، وقد غيّر الانتقال من العملات المعدنية إلى الأوراق إلى المحافظ الإلكترونية الشكل وبقيت هذه الشروط.",
+          "arz": "النقود بتعمل أربع وظايف، وأي سؤال عنها هو واحدة منهم. وسيلة التبادل بتسوّي الشراء من غير مقايضة. ومقياس القيمة بيخلي الأسعار والتكاليف والديون تتكتب بمقياس واحد. ومخزن القيمة بينقل القوة الشرائية من النهارده لبكرة، ودي اللي التضخم بياكلها. ومعيار الدفع الآجل بيخلي الدين يتفق عليه دلوقتي ويتسدد بعدين. وعشان تشتغل الوظايف دي كويس، العملة لازم تكون معمرة وسهلة الحمل وقابلة للتجزئة وصعب تتزيّف ونادرة نسبيًا، والانتقال من العملات المعدنية للأوراق للمحافظ الإلكترونية غيّر الشكل وساب الشروط دي زي ما هي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When a question describes a situation and asks which function of money it shows, name the function and quote the part of the situation that proves it. A shop writing prices in pounds is a unit of account; a person keeping savings for next year is a store of value. The word 'money' in the question is never the answer.",
+          "ar": "حين يصف السؤال موقفًا ويسأل عن وظيفة النقود التي يظهرها، سمِّ الوظيفة واقتبس من الموقف ما يثبتها. فمتجر يكتب الأسعار بالجنيه يمارس مقياس القيمة؛ وشخص يحتفظ بمدخرات للعام القادم يمارس مخزن القيمة. وكلمة «نقود» في السؤال ليست الإجابة أبدًا.",
+          "arz": "لما السؤال يوصف موقف ويسأل عن وظيفة النقود اللي بيظهرها، سمّي الوظيفة واقتبس من الموقف اللي يثبتها. محل بيكتب الأسعار بالجنيه ده مقياس القيمة؛ وشخص بيحوش مدخرات للسنة الجاية ده مخزن القيمة. وكلمة «نقود» في السؤال عمرها ما تكون الإجابة."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u1.l2",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "The role of finance in society",
+      "ar": "دور التمويل في المجتمع",
+      "arz": "دور التمويل في المجتمع"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how saving becomes investment through financial institutions.",
+        "Distinguish a bank's two main roles for households and firms.",
+        "Describe what financial inclusion means and why it matters."
+      ],
+      "ar": [
+        "تفسير كيف يتحول الادخار إلى استثمار عبر المؤسسات المالية.",
+        "التمييز بين الدورين الرئيسين للبنك تجاه الأسر والشركات.",
+        "وصف معنى الشمول المالي وأهميته."
+      ],
+      "arz": [
+        "تفسّر الادخار بيتحول لاستثمار إزاي عن طريق المؤسسات المالية.",
+        "تفرّق بين الدورين الأساسيين للبنك تجاه الأسر والشركات.",
+        "توصف الشمول المالي معناه وإيه أهميته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Finance is the machinery that moves money from the people who have more than they need today to the people who need more than they have today. A household that saves part of its income is not investing directly; it deposits the money, and the bank lends a large part of it to a firm that will build a workshop. The saver earns a return for waiting, the borrower pays for using someone else's money, and the difference between the two rates is how the bank pays its costs and earns a profit. Without that channel, savings sit idle and projects that need capital never start.",
+          "ar": "التمويل هو الآلية التي تنقل النقود من الذين لديهم أكثر مما يحتاجون اليوم إلى الذين يحتاجون أكثر مما لديهم اليوم. فالأسر التي تدخر جزءًا من دخلها لا تستثمر مباشرة؛ بل تودع النقود، ويقرض البنك جزءًا كبيرًا منها لشركة ستبني ورشة. ويكسب المدخر عائدًا مقابل الانتظار، ويدفع المقترض مقابل استخدام نقود غيره، والفرق بين المعدلين هو ما يدفع به البنك تكاليفه ويحقق ربحه. وبدون هذه القناة تبقى المدخرات راكدة ولا تبدأ مشروعات تحتاج رأس مال.",
+          "arz": "التمويل هو الماكينة اللي بتنقل الفلوس من اللي عندهم أكتر من احتياجهم النهارده للي محتاجين أكتر من اللي عندهم النهارده. الأسرة اللي بتحوش جزء من دخلها مش بتستثمر على طول؛ هي بتودع الفلوس، والبنك بيقرض جزء كبير منها لشركة هتبني ورشة. المدخر بيكسب عائد مقابل إنه استنى، والمقترض بيدفع مقابل استخدام فلوس حد تاني، والفرق بين المعدلين هو اللي البنك بيدفع بيه تكاليفه ويطلع ربحه. ومن غير القناة دي المدخرات بتفضل راكدة والمشروعات اللي محتاجة راس مال مابتبدأش."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A bank therefore does two jobs at once, and confusing them is the commonest mistake in this unit. It takes deposits, which it must repay on demand or at a stated date, and it makes loans, which carry risk because the borrower may not repay. That is why a bank is regulated, why deposits are protected up to a limit, and why the interest on a loan is higher than the interest on a deposit. Finance also includes insurance, which spreads a large loss across many people, and payment systems, which let value move without cash. Financial inclusion means households and small firms having real access to these services rather than only cash and informal credit.",
+          "ar": "ولذلك يؤدي البنك وظيفتين معًا، والخلط بينهما أشهر خطأ في هذه الوحدة. فهو يتلقى الودائع التي يجب أن يردها عند الطلب أو في تاريخ محدد، ويمنح القروض التي تحمل خطر عدم السداد. ولهذا يُنظَّم البنك، وتُحمى الودائع حتى حد معين، ولهذا يكون عائد القرض أعلى من عائد الوديعة. ويشمل التمويل أيضًا التأمين الذي يوزع خسارة كبيرة على كثيرين، وأنظمة الدفع التي تنقل القيمة دون نقد. والشمول المالي يعني أن يكون للأسر والشركات الصغيرة وصول حقيقي إلى هذه الخدمات لا إلى النقد والائتمان غير الرسمي وحدهما.",
+          "arz": "وعشان كده البنك بيعمل وظيفتين مع بعض، والخلط بينهم أشهر غلط في الوحدة دي. هو بياخد ودائع لازم يرجّعها عند الطلب أو في تاريخ محدد، وبيدي قروض فيها خطر إن العميل مايسددش. وعشان كده البنك بيتنظّم، والودائع بتتحمي لحد معين، وعشان كده عائد القرض أعلى من عائد الوديعة. والتمويل كمان فيه التأمين اللي بيوزّع خسارة كبيرة على ناس كتير، وأنظمة الدفع اللي بتنقل القيمة من غير كاش. والشمول المالي معناه إن الأسر والشركات الصغيرة يكون ليها وصول حقيقي للخدمات دي مش للكاش والائتمان غير الرسمي بس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two questions come up again and again. 'Why is the loan rate higher than the deposit rate?' is answered by risk and by the bank's costs, not by greed. 'Why does saving help the economy?' is answered by the channel from saving to lending to investment, not by the saver's own benefit. Answer the question that was asked.",
+          "ar": "يتكرر سؤالان. «لماذا عائد القرض أعلى من عائد الوديعة؟» يُجاب عنه بالمخاطرة وتكاليف البنك لا بالطمع. و«لماذا يفيد الادخار الاقتصاد؟» يُجاب عنه بالقناة من الادخار إلى الإقراض إلى الاستثمار لا بمنفعة المدخر. أجب عن السؤال المطروح.",
+          "arz": "فيه سؤالين بيتكرروا. «ليه عائد القرض أعلى من عائد الوديعة؟» الجواب بالمخاطرة وتكاليف البنك مش بالطمع. و«ليه الادخار بيفيد الاقتصاد؟» الجواب بالقناة من الادخار للإقراض للاستثمار مش بمنفعة المدخر. جاوب على السؤال اللي اتسأل."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u1.l3",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "The infrastructure of an economy",
+      "ar": "البنية الأساسية للاقتصاد",
+      "arz": "البنية الأساسية للاقتصاد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish physical infrastructure from financial infrastructure.",
+        "Explain how infrastructure lowers the cost of doing business.",
+        "Give examples of institutions that make markets work."
+      ],
+      "ar": [
+        "التمييز بين البنية الأساسية المادية والمالية.",
+        "تفسير كيف تخفض البنية الأساسية تكلفة العمل.",
+        "إعطاء أمثلة لمؤسسات تجعل الأسواق تعمل."
+      ],
+      "arz": [
+        "تفرّق بين البنية الأساسية المادية والمالية.",
+        "تفسّر البنية الأساسية بتقلل تكلفة الشغل إزاي.",
+        "تدي أمثلة لمؤسسات بتخلي الأسواق تشتغل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An economy runs on things built before anyone trades in it. Physical infrastructure is the roads, ports, power lines, water networks and internet cables a business needs before it can produce anything. Financial infrastructure is the accounts, payment networks, credit registries and insurance that let value move and let risk be measured. Institutional infrastructure is the less visible layer: enforceable contracts, a functioning court, reliable weights and measures, and a central bank that keeps the currency stable. All three raise or lower the cost of every transaction in the country, which is why two firms with identical products can face very different costs.",
+          "ar": "يقوم الاقتصاد على أشياء تُبنى قبل أن يتاجر فيه أحد. فالبنية الأساسية المادية هي الطرق والمرافئ وخطوط الكهرباء وشبكات المياه وكابلات الإنترنت التي يحتاجها النشاط قبل أن ينتج شيئًا. والبنية الأساسية المالية هي الحسابات وشبكات الدفع وسجلات الائتمان والتأمين التي تتيح انتقال القيمة وقياس المخاطرة. والبنية المؤسسية هي الطبقة الأقل ظهورًا: العقود القابلة للتنفيذ ومحكمة عاملة وأوزان ومقاييس موثوقة وبنك مركزي يحفظ استقرار العملة. والثلاث جميعًا ترفع أو تخفض تكلفة كل معاملة في البلد، ولهذا تواجه شركتان بمنتجين متطابقين تكاليف شديدة الاختلاف.",
+          "arz": "الاقتصاد ماشي على حاجات بتتبني قبل ما حد يتاجر فيه. البنية الأساسية المادية هي الطرق والمرافئ وخطوط الكهربا وشبكات الماية وكابلات الإنترنت اللي الشغل محتاجها قبل ما ينتج حاجة. والبنية الأساسية المالية هي الحسابات وشبكات الدفع وسجلات الائتمان والتأمين اللي بتخلي القيمة تتحرك والمخاطرة تتقاس. والبنية المؤسسية هي الطبقة الأقل ظهور: عقود بيتنفذ عليها فعلاً ومحكمة شغالة وأوزان ومقاييس موثوقة وبنك مركزي بيحافظ على استقرار العملة. والتلاتة بيرفعوا أو بيقللوا تكلفة كل معاملة في البلد، وعشان كده شركتين بنفس المنتج بيواجهوا تكاليف مختلفة جدًا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The practical consequence is that infrastructure shows up in a firm's costs even though the firm did not build it. A workshop that must run its own generator pays more per unit than one connected to a stable grid; a trader who must be paid in cash loses sales to one whose customers can pay by transfer. Egypt's expansion of instant payment apps and card acceptance is financial infrastructure, and it changes which businesses can sell to whom. When you analyse a business, ask which of the three layers it depends on and what happens to its costs if that layer fails.",
+          "ar": "والنتيجة العملية أن البنية الأساسية تظهر في تكاليف الشركة رغم أنها لم تبنها. فالورشة التي يجب أن تشغّل مولدًا خاصًّا تدفع للوحدة أكثر من ورشة موصولة بشبكة مستقرة؛ والتاجر الذي يجب أن يُدفع له نقدًا يخسر مبيعات لصالح من يستطيع عملاؤه الدفع بالتحويل. وتوسّع مصر في تطبيقات الدفع الفوري وقبول البطاقات هو بنية أساسية مالية، وهو يغيّر من يستطيع البيع لمن. وحين تحلل نشاطًا، اسأل عن أي طبقة من الثلاث يعتمد عليها وماذا يحدث لتكاليفه إذا تعطلت.",
+          "arz": "النتيجة العملية إن البنية الأساسية بتبان في تكاليف الشركة رغم إن الشركة مابنتهاهاش. الورشة اللي لازم تشغّل مولد خاص بتدفع للوحدة أكتر من ورشة موصولة بشبكة مستقرة؛ والتاجر اللي لازم يتدفع له كاش بيخسر مبيعات لصالح اللي عملاؤه بيدفعوا تحويل. وتوسّع مصر في تطبيقات الدفع الفوري وقبول البطاقات ده بنية أساسية مالية، وبيغيّر مين يقدر يبيع لمين. ولما تحلّل نشاط، اسأل عن أنهي طبقة من التلاتة بيعتمد عليها وإيه اللي يحصل لتكاليفه لو الطبقة دي وقفت."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an exam, do not answer 'infrastructure' as one word. Say which layer you mean and give the mechanism: better roads lower transport cost per unit, which lowers the price a firm can charge. The mechanism is what earns the mark.",
+          "ar": "في الامتحان لا تجب بكلمة «بنية أساسية» وحدها. قل أي طبقة تقصد واذكر الآلية: طرق أفضل تخفض تكلفة النقل للوحدة، وهذا يخفض السعر الذي تستطيع الشركة تقاضيه. والآلية هي ما يعطي الدرجة.",
+          "arz": "في الامتحان ماتجاوبش بكلمة «بنية أساسية» لوحدها. قول أنهي طبقة تقصد واذكر الآلية: طرق أحسن بتقلل تكلفة النقل للوحدة، وده بيقلل السعر اللي الشركة تقدر تاخده. والآلية هي اللي بتدي الدرجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u1.l4",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Understanding zakat",
+      "ar": "فهم الزكاة",
+      "arz": "فهم الزكاة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain zakat as a wealth-based obligation rather than an income tax.",
+        "Describe what nisab and the lunar year condition mean for when zakat is due.",
+        "Explain the economic effect zakat is intended to have."
+      ],
+      "ar": [
+        "تفسير الزكاة كالتزام على الثروة لا ضريبة على الدخل.",
+        "وصف معنى النصاب وشرط الحول لاستحقاق الزكاة.",
+        "تفسير الأثر الاقتصادي المقصود للزكاة."
+      ],
+      "arz": [
+        "تفسّر الزكاة كالتزام على الثروة مش ضريبة على الدخل.",
+        "توصف معنى النصاب وشرط الحول لاستحقاق الزكاة.",
+        "تفسّر الأثر الاقتصادي المقصود من الزكاة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Zakat is one of the five pillars of Islam and, in financial terms, it is an annual obligation calculated on wealth that has been held for a full lunar year and has reached a minimum threshold called nisab. Two features separate it from an income tax. It is charged on the stock of qualifying wealth, not on the flow of income, so savings and trade goods count while a salary that is spent does not. And it is due only above the threshold, so a person whose wealth stays below nisab owes nothing. For money and most trade goods the rate is one quarter of a tenth, 2.5 per cent, and the amount is then distributed to the categories of recipients the book sets out.",
+          "ar": "الزكاة أحد أركان الإسلام الخمسة، وهي ماليًّا التزام سنوي يُحسب على ثروة حِيزت حولًا قمريًّا كاملًا وبلغت حدًّا أدنى يسمى النصاب. وتميزان يفصلانها عن ضريبة الدخل. فهي تُفرض على رصيد الثروة المستحقة لا على تدفق الدخل، فالمدخرات وعروض التجارة تُحسب بينما الراتب الذي يُنفق لا يُحسب. وهي لا تجب إلا فوق النصاب، فمن بقيت ثروته دون النصاب لا شيء عليه. وفي النقود وأكثر عروض التجارة المعدل ربع العشر، أي 2.5 في المائة، ثم تُوزع على أصناف المستحقين التي يبينها الكتاب.",
+          "arz": "الزكاة ركن من أركان الإسلام الخمسة، وهي ماليًا التزام سنوي بيتحسب على ثروة قعدت حول قمري كامل ووصلت لحد أدنى اسمه النصاب. وفيه فرقين بيفصلوها عن ضريبة الدخل. هي بتتفرض على رصيد الثروة مش على تدفق الدخل، فالمدخرات وعروض التجارة بتتحسب بينما الراتب اللي بيتصرف مايتحسبش. وهي مابتجبش غير فوق النصاب، فاللي ثروته تحت النصاب ماعليهوش حاجة. وفي الفلوس وأغلب عروض التجارة المعدل ربع العشر، يعني 2.5 في المية، وبعد كده المبلغ بيتوزع على أصناف المستحقين اللي الكتاب بيوضحها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The purpose stated for zakat is both moral and economic. It purifies wealth by acknowledging that part of it belongs to others, and it moves resources from those whose wealth exceeds their needs to those who cannot meet theirs, which is a direct transfer rather than a promise of future help. That is why the obligation falls on wealth that has been idle for a year rather than on a single good month: the target is accumulated surplus. The specific rules of who pays, what is counted and who receives are matters of religious law, and this lesson explains the concept; the detailed rulings belong to the book's zakat material and to qualified scholars.",
+          "ar": "الغرض المذكور للزكاة أخلاقي واقتصادي معًا. فهي تطهّر المال بإقرار أن جزءًا منه لغيره، وتنقل الموارد من الذين تجاوزت ثروتهم حاجاتهم إلى الذين لا يستطيعون سد حاجاتهم، وهو تحويل مباشر لا وعد بمساعدة مستقبلية. ولهذا يقع الالتزام على ثروة ظلت سنة لا على شهر واحد جيد: فالهدف هو الفائض المتراكم. أما تفصيل من يدفع وما يُحسب ومن يتلقى فمسائل في الفقه، وهذا الدرس يشرح المفهوم؛ والتفصيلات الفقهية مكانها مادة الزكاة في الكتاب وأهل العلم المؤهلون.",
+          "arz": "الغرض المذكور للزكاة أخلاقي واقتصادي مع بعض. فهي بتطهّر المال بإقرار إن جزء منه لغيره، وبتنقل الموارد من اللي ثروتهم زادت عن احتياجهم للي مايقدروش يسدوا احتياجهم، وده تحويل مباشر مش وعد بمساعدة بعدين. وعشان كده الالتزام بيقع على ثروة قعدت سنة مش على شهر واحد كويس: الهدف هو الفايض المتراكم. أما تفصيل مين بيدفع وإيه اللي بيتحسب ومين بياخد فدي مسايل في الفقه، والدرس ده بيشرح المفهوم؛ والتفصيلات الفقهية مكانها مادة الزكاة في الكتاب وأهل العلم المؤهلين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In a finance answer, treat zakat as a system with a base, a threshold, a rate and a purpose, and keep the arithmetic to what the question gives. Do not extend the lesson into personal rulings on someone's situation: the book's zakat material and qualified scholars answer those, and a wrong ruling is not a small error.",
+          "ar": "في إجابة مالية تعامل مع الزكاة كنظام له وعاء وحد أدنى ومعدل وغرض، واقتصر في الحساب على ما يعطيه السؤال. ولا توسّع الدرس إلى فتاوى شخصية في حالة إنسان: فمادة الزكاة في الكتاب وأهل العلم المؤهلون يجيبون عنها، والخطأ في الحكم ليس خطأً صغيرًا.",
+          "arz": "في إجابة مالية خُد الزكاة كنظام ليه وعاء وحد أدنى ومعدل وغرض، واقتصر في الحساب على اللي السؤال بيديه. وماتوسّعش الدرس لفتاوى شخصية في حالة حد: مادة الزكاة في الكتاب وأهل العلم المؤهلين بيجاوبوا عنها، والغلط في الحكم مش غلط صغير."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u2.l1",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "What is a firm?",
+      "ar": "ما المنشأة؟",
+      "arz": "المنشأة إيه؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Define a firm and state what it does that a household does not.",
+        "Compare the main legal forms of business and their liability.",
+        "Explain why firms grow and what limits them."
+      ],
+      "ar": [
+        "تعريف المنشأة وبيان ما تفعله مما لا تفعله الأسرة.",
+        "مقارنة الأشكال القانونية الرئيسة للأعمال ومسؤولية كل منها.",
+        "تفسير لماذا تنمو الشركات وما يحدّها."
+      ],
+      "arz": [
+        "تعرّف المنشأة وتقول بتعمل إيه اللي الأسرة مابتعملوش.",
+        "تقارن الأشكال القانونية الأساسية للأعمال ومسؤولية كل واحد.",
+        "تفسّر الشركات بتكبر ليه وإيه اللي بيحدها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A firm is an organisation that buys or hires inputs and combines them to sell a product or service at a price above its cost. That sentence carries the three things every firm must get right: what it sells, to whom, and whether the price covers the cost. Firms exist because combining people and machines produces more than the same people working alone, through division of labour and by spreading fixed costs over more units. A household consumes; a firm produces in order to sell, and the difference between the two is the whole subject.",
+          "ar": "المنشأة تنظيم يشتري المدخلات أو يستأجرها ويجمعها ليبيع منتجًا أو خدمة بسعر أعلى من تكلفته. وتحمل هذه الجملة ثلاثة أمور يجب أن يضبطها كل نشاط: ماذا يبيع، ولمن، وهل يغطي السعر التكلفة. وتوجد المنشآت لأن جمع الناس والآلات ينتج أكثر مما ينتجه هؤلاء الناس وحدهم، بتقسيم العمل وبتوزيع التكاليف الثابتة على وحدات أكثر. فالأسرة تستهلك، والمنشأة تنتج لتبيع، والفرق بينهما هو الموضوع كله.",
+          "arz": "المنشأة تنظيم بيشتري أو بيستأجر مدخلات وبيجمعها عشان يبيع منتج أو خدمة بسعر أعلى من تكلفته. والجملة دي شايلة تلات حاجات كل نشاط لازم يظبطهم: بيبيع إيه، ولمين، والسعر بيغطي التكلفة ولا لأ. والمنشآت موجودة لأن جمع الناس والماكينات بينتج أكتر من نفس الناس لوحدهم، بتقسيم الشغل وبتوزيع التكاليف الثابتة على وحدات أكتر. الأسرة بتستهلك، والمنشأة بتنتج عشان تبيع، والفرق بينهم هو الموضوع كله."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The legal form decides who carries the risk. A sole proprietorship is owned by one person who keeps all the profit and is personally liable for all the debts. A partnership divides ownership and usually liability among partners. A limited liability company is a separate legal person: the owners' loss is limited to what they invested, which is why larger ventures take that form and why lenders ask for accounts. Around these forms sits the informal sector, where businesses trade without registration; it is common in Egypt, it avoids compliance costs, and it also cuts the firm off from bank credit, insurance and enforceable contracts.",
+          "ar": "يحدد الشكل القانوني من يحمل المخاطرة. فالملكية الفردية يملكها شخص واحد يحتفظ بكل ربح ويسأل شخصيًّا عن كل الديون. والشركة التضامنية تقسم الملكية والمسؤولية عادة بين الشركاء. أما شركة المسؤولية المحدودة فشخص قانوني مستقل: خسارة المالكين محدودة بما استثمروه، ولهذا تتخذها المشروعات الكبرى ولهذا يطلب المقرضون حساباتها. وحول هذه الأشكال يوجد القطاع غير الرسمي حيث يعمل النشاط دون تسجيل؛ وهو شائع في مصر ويتجنب تكاليف الالتزام، لكنه يقطع عن المنشأة الائتمان البنكي والتأمين والعقود القابلة للتنفيذ.",
+          "arz": "الشكل القانوني بيحدد مين بيحمل المخاطرة. الملكية الفردية بيملكها شخص واحد بياخد كل الربح وبيسأل شخصيًا عن كل الديون. والشركة التضامنية بتقسم الملكية والمسؤولية عادة بين الشركاء. أما شركة المسؤولية المحدودة فشخص قانوني مستقل: خسارة المالكين محدودة باللي استثمروه، وعشان كده المشروعات الكبيرة بتاخد الشكل ده وعشان كده المقرضين بيطلبوا حساباتها. وحوالين الأشكال دي فيه القطاع غير الرسمي اللي النشاط فيه بيعمل من غير تسجيل؛ وهو منتشر في مصر وبيتجنب تكاليف الالتزام، بس بيقطع المنشأة عن الائتمان البنكي والتأمين والعقود اللي بيتنفذ عليها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A question about business forms is really a question about liability. Say who bears the loss if the business fails, then say what that does to the owner's willingness to invest and to a lender's willingness to lend. The form's name alone is worth little.",
+          "ar": "السؤال عن أشكال الأعمال هو في الحقيقة سؤال عن المسؤولية. قل من يحمل الخسارة إذا فشل النشاط، ثم قل ماذا يفعل ذلك باستعداد المالك للاستثمار واستعداد المقرض للإقراض. واسم الشكل وحده لا يساوي كثيرًا.",
+          "arz": "السؤال عن أشكال الأعمال هو في الحقيقة سؤال عن المسؤولية. قول مين بيحمل الخسارة لو النشاط فشل، وبعدين قول ده بيعمل إيه في استعداد المالك للاستثمار واستعداد المقرض للإقراض. واسم الشكل لوحده مايساويش كتير."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u2.l2",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Business operations and the economy",
+      "ar": "عمليات الأعمال والاقتصاد",
+      "arz": "عمليات الأعمال والاقتصاد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the input, process and output chain of a business.",
+        "Explain how firms, households and government depend on one another.",
+        "Identify where value is added along a supply chain."
+      ],
+      "ar": [
+        "وصف سلسلة المدخلات والعمليات والمخرجات في النشاط.",
+        "تفسير كيف تعتمد المنشآت والأسر والحكومة بعضها على بعض.",
+        "تحديد مواضع إضافة القيمة على طول سلسلة التوريد."
+      ],
+      "arz": [
+        "توصف سلسلة المدخلات والعمليات والمخرجات في النشاط.",
+        "تفسّر المنشآت والأسر والحكومة بيعتمدوا على بعض إزاي.",
+        "تحدد مواضع إضافة القيمة على طول سلسلة التوريد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Every business, from a kiosk to a factory, runs the same chain. Inputs are what goes in: materials, labour, equipment, energy, a licence. The process is what changes them: baking, assembling, transporting, serving. Outputs are what comes out: a product or a service sold at a price. Value added is the difference between what the output sells for and the cost of the inputs bought from outside, and it is the number that pays wages, rent, interest and profit. A firm that cannot add value on this chain does not survive, however busy it looks.",
+          "ar": "كل نشاط من الكشك إلى المصنع يمشي على السلسلة نفسها. المدخلات هي ما يدخل: المواد والعمل والمعدات والطاقة والترخيص. والعمليات هي ما يغيّرها: الخبز والتجميع والنقل والخدمة. والمخرجات هي ما يخرج: منتج أو خدمة تُباع بسعر. والقيمة المضافة هي الفرق بين ما يُباع به المخرج وتكلفة المدخلات المشتراة من الخارج، وهي الرقم الذي يدفع الأجور والإيجار والفوائد والربح. والنشاط الذي لا يستطيع إضافة قيمة على هذه السلسلة لا يبقى، مهما بدا مشغولًا.",
+          "arz": "أي نشاط من الكشك للمصنع ماشي على نفس السلسلة. المدخلات هي اللي بيدخل: مواد وشغل ومعدات وطاقة وترخيص. والعمليات هي اللي بتغيّرها: الخبز والتجميع والنقل والخدمة. والمخرجات هي اللي بيخرج: منتج أو خدمة بتتباع بسعر. والقيمة المضافة هي الفرق بين سعر بيع المخرج وتكلفة المدخلات المشتراة من بره، وهي الرقم اللي بيدفع الأجور والإيجار والفوائد والربح. والنشاط اللي مايعرفش يضيف قيمة على السلسلة دي مايبقاش، مهما بان مشغول."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The three groups in an economy are tied in a loop. Households supply labour and capital and receive wages, rent and profit; they spend that income on goods and services, which is the revenue of firms. Firms pay taxes to government, and government spends on infrastructure, education and transfers, and also buys from firms. A shock anywhere travels the loop: if households cut spending, firms earn less, they buy fewer inputs and may cut jobs, and the households' income falls further. That is why one firm's problem can become a regional slowdown, and why economists watch household spending as a leading signal.",
+          "ar": "المجموعات الثلاث في الاقتصاد مرتبطة في حلقة. فالأسر تعرض العمل ورأس المال وتتلقى الأجور والإيجار والربح؛ وتنفق ذلك الدخل على السلع والخدمات، وهو إيراد المنشآت. وتدفع المنشآت ضرائب للحكومة، وتنفق الحكومة على البنية الأساسية والتعليم والتحويلات، وتشتري أيضًا من المنشآت. والصدمة في أي موضع تسري في الحلقة: فإن قلّ إنفاق الأسر قلّت أرباح المنشآت، فتشترى مدخلات أقل وربما تسرّح عمالًا، فينخفض دخل الأسر أكثر. ولهذا تصبح مشكلة نشاط واحد تباطؤًا إقليميًّا، ولهذا يراقب الاقتصاديون إنفاق الأسر كمؤشر مبكر.",
+          "arz": "التلات مجموعات في الاقتصاد مربوطين في حلقة. الأسر بتعرض الشغل وراس المال وبتاخد أجور وإيجار وربح؛ وبتصرف الدخل ده على السلع والخدمات، وده إيراد المنشآت. والمنشآت بتدفع ضرايب للحكومة، والحكومة بتصرف على البنية الأساسية والتعليم والتحويلات، وبتشتري كمان من المنشآت. والصدمة في أي مكان بتسري في الحلقة: لو إنفاق الأسر قل، أرباح المنشآت بتقل، فبتشتري مدخلات أقل ويمكن تسرّح عمال، فدخل الأسر بيقل أكتر. وعشان كده مشكلة نشاط واحد بتتحول لتباطؤ في المنطقة، وعشان كده الاقتصاديين بيراقبوا إنفاق الأسر كمؤشر مبكر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In a question that asks where value is added, follow the product and name the step that changes it, not the step that merely moves it. A trader who stores and resells adds convenience and availability; a workshop that cuts and assembles adds a product. Saying which is which is the answer.",
+          "ar": "في سؤال يسأل أين تُضاف القيمة، تتبّع المنتج وسمِّ الخطوة التي تغيّره لا التي تنقله فقط. فالتاجر الذي يخزن ويعيد البيع يضيف سهولة وتوافرًا؛ والورشة التي تقطع وتجمع تضيف منتجًا. والتمييز بينهما هو الإجابة.",
+          "arz": "في سؤال بيسأل القيمة بتتضاف فين، امشي ورا المنتج وسمّي الخطوة اللي بتغيّره مش اللي بتنقله بس. التاجر اللي بيخزن ويعيد البيع بيضيف سهولة وتوافر؛ والورشة اللي بتقطع وتجمع بتضيف منتج. والتمييز بينهم هو الإجابة."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u2.l3",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Income, expenses and economic behaviour",
+      "ar": "الدخل والنفقات والسلوك الاقتصادي",
+      "arz": "الدخل والنفقات والسلوك الاقتصادي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify income as earned or unearned and expenses as fixed or variable.",
+        "Explain how needs and wants are separated in a spending decision.",
+        "Describe how inflation changes the purchasing power of a fixed income."
+      ],
+      "ar": [
+        "تصنيف الدخل إلى مكتسب وغير مكتسب والنفقات إلى ثابتة ومتغيرة.",
+        "تفسير كيفية الفصل بين الحاجات والرغبات في قرار إنفاق.",
+        "وصف كيف يغيّر التضخم القوة الشرائية لدخل ثابت."
+      ],
+      "arz": [
+        "تصنّف الدخل مكتسب وغير مكتسب والمصاريف ثابتة ومتغيرة.",
+        "تفسّر الفصل بين الحاجات والرغبات في قرار إنفاق.",
+        "توصف التضخم بيغيّر القوة الشرائية لدخل ثابت إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Income is either earned or unearned. Earned income comes from work: a wage, a salary, a fee for a service. Unearned income comes from assets you already own: rent from property, a dividend from shares, interest on a deposit. The distinction matters because earned income stops when you cannot work, while unearned income depends on an asset continuing to perform, which carries its own risks. Expenses split the same way. Fixed expenses stay roughly the same each month, such as rent or a phone plan; variable expenses move with use, such as food, transport and electricity.",
+          "ar": "الدخل إما مكتسب أو غير مكتسب. فالمكتسب يأتي من العمل: أجر أو راتب أو مقابل خدمة. وغير المكتسب يأتي من أصول تملكها بالفعل: إيجار عقار أو توزيعات أرباح من أسهم أو عائد وديعة. والتمييز مهم لأن الدخل المكتسب يتوقف حين لا تستطيع العمل، أما غير المكتسب فيعتمد على استمرار الأصل في الأداء وله مخاطره. وتنقسم النفقات بالطريقة نفسها. فالثابتة تبقى متقاربة كل شهر كالإيجار أو خطة الهاتف؛ والمتغيرة تتحرك مع الاستخدام كالطعام والنقل والكهرباء.",
+          "arz": "الدخل إما مكتسب أو غير مكتسب. المكتسب بييجي من الشغل: أجر أو راتب أو مقابل خدمة. وغير المكتسب بييجي من أصول ملكك أصلاً: إيجار عقار أو توزيعات أرباح من أسهم أو عائد وديعة. والفرق مهم لأن الدخل المكتسب بيقف لما ماتقدرش تشتغل، أما غير المكتسب فبيعتمد على إن الأصل يفضل شغال وليه مخاطره. والمصاريف بتتقسم بنفس الطريقة. الثابتة بتفضل قريبة كل شهر زي الإيجار أو خطة الموبايل؛ والمتغيرة بتتحرك مع الاستخدام زي الأكل والمواصلات والكهربا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Spending decisions are shaped by more than arithmetic, which is why this topic sits in a finance course and not a maths course. A need is something whose absence harms you, and a want is something that improves comfort; the line between them moves with circumstances, and advertising, comparison with others and the timing of an offer all push spending upward. Recognising the pressure is the first defence, and a written budget is the second, because a written plan makes the trade-off visible before the money is gone. Inflation is the third factor: a fixed income buys less each year, so a plan that ignores price rises quietly fails even when nothing else changes.",
+          "ar": "تتشكل قرارات الإنفاق بأكثر من الحساب، ولهذا يقع هذا الموضوع في مقرر مالي لا في مقرر رياضيات. فالحاجة ما يضرّ غيابها، والرغبة ما يحسّن الراحة؛ والحد بينهما يتحرك بالظروف، والإعلان والمقارنة بالآخرين وتوقيت العرض كلها تدفع الإنفاق إلى أعلى. وإدراك هذا الضغط هو الدفاع الأول، والميزانية المكتوبة هي الثاني، لأن الخطة المكتوبة تُظهر المقايضة قبل أن تذهب النقود. والتضخم هو العامل الثالث: فالدخل الثابت يشتري أقل كل عام، وخطة تتجاهل ارتفاع الأسعار تفشل بهدوء حتى لو لم يتغير شيء آخر.",
+          "arz": "قرارات الإنفاق بتتشكل بأكتر من الحساب، وعشان كده الموضوع ده في مقرر مالي مش في مقرر رياضة. الحاجة هي اللي غيابها بيضرّك، والرغبة هي اللي بتحسّن الراحة؛ والحد بينهم بيتحرك بالظروف، والإعلان والمقارنة بالناس وتوقيت العرض كلهم بيدفعوا الإنفاق لفوق. وإدراك الضغط ده هو الدفاع الأول، والميزانية المكتوبة هي التاني، لأن الخطة المكتوبة بتوضّح المقايضة قبل ما الفلوس تروح. والتضخم هو العامل التالت: الدخل الثابت بيشتري أقل كل سنة، وخطة بتتجاهل غلو الأسعار بتفشل بهدوء حتى لو مفيش حاجة تانية اتغيرت."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When a question gives a monthly income and a list of expenses, classify every item before adding anything. Fixed and variable behave differently under pressure: in a bad month you can cut a variable expense this week, while a fixed one needs a decision and a notice period. That difference is usually the point of the question.",
+          "ar": "حين يعطي السؤال دخلًا شهريًّا وقائمة نفقات، صنّف كل بند قبل أن تجمع شيئًا. فالثابت والمتغير يتصرفان بشكل مختلف تحت الضغط: في شهر صعب يمكنك خفض نفقة متغيرة هذا الأسبوع، أما الثابتة فتحتاج قرارًا ومدة إشعار. وهذا الفرق هو عادة مقصد السؤال.",
+          "arz": "لما السؤال يدي دخل شهري وقايمة مصاريف، صنّف كل بند قبل ما تجمع أي حاجة. الثابت والمتغير بيتصرفوا بشكل مختلف تحت الضغط: في شهر صعب تقدر تقلل مصروف متغير الأسبوع ده، أما الثابت فمحتاج قرار ومدة إشعار. والفرق ده عادة هو مقصد السؤال."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u2.l4",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "Expansion: research a company you know",
+      "ar": "توسع: ابحث عن شركة تعرفها",
+      "arz": "توسع: ابحث عن شركة تعرفها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply the input, process and output chain to a real company.",
+        "Identify a company's customers, revenue sources and main costs from public information.",
+        "Present findings in a short written profile with sources."
+      ],
+      "ar": [
+        "تطبيق سلسلة المدخلات والعمليات والمخرجات على شركة حقيقية.",
+        "تحديد عملاء الشركة ومصادر إيرادها وتكاليفها الرئيسة من معلومات متاحة للجمهور.",
+        "عرض النتائج في ملف قصير مكتوب مع ذكر المصادر."
+      ],
+      "arz": [
+        "تطبّق سلسلة المدخلات والعمليات والمخرجات على شركة حقيقية.",
+        "تحدد عملاء الشركة ومصادر إيرادها وتكاليفها الأساسية من معلومات متاحة للناس.",
+        "تعرض النتايج في ملف قصير مكتوب مع المصادر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "This is an activity lesson, not a reading lesson: the work is yours to do and there is no single correct answer. Choose a company you already know, ideally one you buy from, so that you can observe it directly. Then answer six questions in writing. What does it sell? Who are its customers? Where do its inputs come from? What does its process change? What are its biggest costs? Who are its competitors? Use the shop itself, its published prices, its own website and news reports, and write down where each fact came from.",
+          "ar": "هذا درس نشاط لا درس قراءة: العمل لك ولا توجد إجابة صحيحة واحدة. اختر شركة تعرفها، ويفضل شركة تشتري منها لتلاحظها مباشرة. ثم أجب كتابة عن ستة أسئلة. ماذا تبيع؟ من عملاؤها؟ من أين تأتي مدخلاتها؟ ماذا تغيّر عملياتها؟ ما أكبر تكاليفها؟ من منافسوها؟ استخدم المتجر نفسه وأسعاره المعلنة وموقعه وتقارير الأخبار، واكتب مصدر كل معلومة.",
+          "arz": "الدرس ده درس نشاط مش درس قراءة: الشغل شغلك ومفيش إجابة صحيحة واحدة. اختار شركة تعرفها، ويفضل واحدة بتشتري منها عشان تلاحظها على طول. وبعدين جاوب كتابة على ست أسئلة. بتبيع إيه؟ مين عملاؤها؟ مدخلاتها بتيجي منين؟ عملياتها بتغيّر إيه؟ أكبر تكاليفها إيه؟ مين منافسيها؟ استخدم المحل نفسه وأسعاره المعلنة وموقعه وتقارير الأخبار، واكتب مصدر كل معلومة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A strong profile is one page and answers with evidence rather than adjectives. Instead of writing that a company is 'popular', write what you saw: how many branches, what the price of one product is, which payment methods it accepts. If you cannot find a number, say so plainly and say what you would need to find it, because knowing what you could not verify is part of the skill. Finish with two sentences of your own judgement: what this company does better than its competitors, and what could hurt it next year.",
+          "ar": "الملف القوي صفحة واحدة ويجيب بالدليل لا بالصفات. فبدلًا من كتابة أن شركة «شائعة»، اكتب ما رأيته: كم فرعًا، وما سعر منتج واحد، وأي طرق دفع تقبل. وإذا لم تجد رقمًا فقل ذلك صريحًا وقل ما تحتاج لمعرفته، فمعرفة ما لم تستطع التحقق منه جزء من المهارة. واختم بجملتين من حكمك: ما تفعله هذه الشركة أفضل من منافسيها، وما قد يضرها العام القادم.",
+          "arz": "الملف القوي صفحة واحدة وبيجاوب بالدليل مش بالصفات. بدل ما تكتب إن شركة «مشهورة»، اكتب اللي شفته: كام فرع، وسعر منتج واحد كام، وبتقبل أنهي طرق دفع. ولو مالقيتش رقم قول كده بصراحة وقول محتاج تعرف إيه، لأن معرفة اللي ماتحققش منه جزء من المهارة. واختم بجملتين من حكمك: الشركة دي بتعمل إيه أحسن من منافسيها، وإيه اللي ممكن يضرها السنة الجاية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Judgement needs a reason attached. 'The company is doing well' is not a finding. 'Revenue per branch is rising while it opens no new branches' is a finding, and it lets a reader disagree with you for a stated reason, which is what a good analysis allows.",
+          "ar": "الحكم يحتاج سببًا ملتصقًا به. «الشركة في حال جيدة» ليس نتيجة. أما «الإيراد لكل فرع يرتفع دون فتح فروع جديدة» فنتيجة، وتتيح للقارئ أن يخالفك لسبب مذكور، وهذا ما يتيحه التحليل الجيد.",
+          "arz": "الحكم محتاج سبب ملزوق فيه. «الشركة ماشية كويس» مش نتيجة. أما «إيراد الفرع بيعلى من غير فتح فروع جديدة» فنتيجة، وبتخلي القاري يقدر يخالفك لسبب مذكور، وده اللي التحليل الكويس بيسمح بيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u3.l1",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Budgeting and allocating resources",
+      "ar": "الموازنة وتخصيص الموارد",
+      "arz": "الموازنة وتخصيص الموارد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Build a simple monthly budget from income and expense items.",
+        "Explain opportunity cost using a real spending decision.",
+        "Describe what a budget does when income is irregular."
+      ],
+      "ar": [
+        "إعداد موازنة شهرية بسيطة من بنود الدخل والنفقات.",
+        "تفسير تكلفة الفرصة البديلة بقرار إنفاق واقعي.",
+        "وصف ما تفعله الموازنة عندما يكون الدخل غير منتظم."
+      ],
+      "arz": [
+        "تعمل موازنة شهرية بسيطة من بنود الدخل والمصاريف.",
+        "تفسّر تكلفة الفرصة البديلة بقرار إنفاق حقيقي.",
+        "توصف الموازنة بتعمل إيه لما الدخل يبقى غير منتظم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A budget is a written plan for one period, usually a month, that sets expected income against expected expenses and decides in advance what happens to the difference. Its value is not the arithmetic. It is that every pound is assigned before it arrives, so the decision about whether to buy something happens once, calmly, instead of many times in the moment. A budget has three possible endings: surplus, which can be saved or used to repay debt; balance, where income equals expenses; and deficit, which must be funded from savings or borrowing and cannot continue indefinitely.",
+          "ar": "الموازنة خطة مكتوبة لفترة واحدة، شهر عادة، تقابل الدخل المتوقع بالنفقات المتوقعة وتقرر مسبقًا ما يحدث للفرق. وقيمتها ليست في الحساب، بل في أن كل جنيه يُخصص قبل أن يصل، فيحدث القرار بشأن الشراء مرة واحدة بهدوء بدل مرات كثيرة في اللحظة. وللموازنة ثلاث نهايات محتملة: فائض يمكن ادخاره أو سداد دين به؛ وتوازن حيث يتساوى الدخل والنفقات؛ وعجز يجب تمويله من مدخرات أو اقتراض ولا يستمر إلى ما لا نهاية.",
+          "arz": "الموازنة خطة مكتوبة لفترة واحدة، شهر عادة، بتحط الدخل المتوقع قصاد المصاريف المتوقعة وبتقرر قبلها إيه اللي يحصل للفرق. وقيمتها مش في الحساب، بل في إن كل جنيه بيتخصص قبل ما يوصل، فالقرار في الشراء بيحصل مرة واحدة بهدوء بدل مرات كتير في اللحظة. والموازنة ليها تلات نهايات: فايض ينفع تحوشه أو تسدد بيه دين؛ وتوازن لما الدخل يساوي المصاريف؛ وعجز لازم تموّله من مدخرات أو اقتراض ومايستمرش لآخر الدنيا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Every spending choice has an opportunity cost: the best thing you gave up to make it. If a monthly subscription costs the same as two weeks of transport, then keeping the subscription is a decision to give up the transport, whether or not you thought of it that way. Writing the alternative next to the expense makes the trade visible. The same logic handles irregular income, which is normal for a freelancer or a seasonal business: budget on a low estimate of income rather than a good month, keep a buffer for the months that fall short, and treat a strong month as the source of that buffer rather than as permission to spend.",
+          "ar": "لكل خيار إنفاق تكلفة فرصة بديلة: أفضل ما تخليت عنه لتحقيقه. فإذا كان اشتراك شهري يساوي أجر أسبوعين من المواصلات، فإن الإبقاء على الاشتراك قرار بالتخلي عن المواصلات، سواء فكرت في الأمر كذلك أم لا. وكتابة البديل بجانب النفقة تجعل المقايضة مرئية. والمنطق نفسه يعالج الدخل غير المنتظم، وهو أمر طبيعي للمستقل أو للنشاط الموسمي: ضع الموازنة على تقدير منخفض للدخل لا على شهر جيد، واحتفظ باحتياطي للأشهر التي تقصر، واعتبر الشهر القوي مصدرًا لذلك الاحتياطي لا إذنًا بالإنفاق.",
+          "arz": "كل اختيار إنفاق ليه تكلفة فرصة بديلة: أحسن حاجة سبتها عشان تعمله. لو اشتراك شهري بيساوي أجرة أسبوعين مواصلات، فإبقاء الاشتراك قرار إنك تسيب المواصلات، سواء فكرت كده ولا لأ. وكتابة البديل جنب المصروف بتخلي المقايضة باينة. ونفس المنطق بيحل الدخل غير المنتظم، وده طبيعي للمستقل أو للنشاط الموسمي: حط الموازنة على تقدير واطي للدخل مش على شهر كويس، وسيب احتياطي للأشهر اللي بتقص، واعتبر الشهر القوي مصدر للاحتياطي ده مش إذن تصرف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an exam, a budget question usually hides one of three traps: an annual cost that must be divided by twelve, an expense that appears only twice a year, and a deficit that the question expects you to name rather than hide. Read the period of every figure before you add it.",
+          "ar": "في الامتحان يخفي سؤال الموازنة عادة أحد ثلاثة أفخاخ: تكلفة سنوية يجب قسمتها على اثني عشر، ونفقة تظهر مرتين في السنة فقط، وعجز يتوقع السؤال أن تسميه لا أن تخفيه. اقرأ فترة كل رقم قبل أن تجمعه.",
+          "arz": "في الامتحان سؤال الموازنة عادة بيخبي واحد من تلات فخاخ: تكلفة سنوية لازم تتقسم على اتناشر، ومصروف بيظهر مرتين في السنة بس، وعجز السؤال بيتوقع إنك تسميه مش تخبيه. اقرأ فترة كل رقم قبل ما تجمعه."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u3.l2",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Saving, stability and planning for the future",
+      "ar": "الادخار والاستقرار والتخطيط للمستقبل",
+      "arz": "الادخار والاستقرار والتخطيط للمستقبل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish saving from investing and state the purpose of each.",
+        "Explain why an emergency fund comes before other goals.",
+        "Describe how compound growth and inflation work against each other."
+      ],
+      "ar": [
+        "التمييز بين الادخار والاستثمار وبيان غرض كل منهما.",
+        "تفسير لماذا يأتي صندوق الطوارئ قبل الأهداف الأخرى.",
+        "وصف كيف يعمل النمو المتراكم والتضخم ضد بعضهما."
+      ],
+      "arz": [
+        "تفرّق بين الادخار والاستثمار وتقول غرض كل واحد.",
+        "تفسّر ليه صندوق الطوارئ بييجي قبل الأهداف التانية.",
+        "توصف النمو المتراكم والتضخم بيشتغلوا ضد بعض إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Saving means setting money aside and keeping it safe; investing means putting money into something that can grow and can also fall. Saving buys certainty, investing buys growth, and a household needs both in that order. The first goal is an emergency fund covering a few months of essential expenses, held where it can be reached quickly, because without it the only way to pay for a sudden repair or a lost job is borrowing at a high cost. Goals then sort themselves by time: a purchase within a year belongs in savings, while money not needed for many years can accept the ups and downs of an investment.",
+          "ar": "الادخار يعني تجنيب النقود والحفاظ عليها آمنة؛ والاستثمار يعني وضعها في شيء قد ينمو وقد ينخفض أيضًا. فالادخار يشتري اليقين والاستثمار يشتري النمو، والأسرة تحتاج الاثنين بهذا الترتيب. والهدف الأول صندوق طوارئ يغطي بضعة أشهر من النفقات الأساسية، محفوظ حيث يمكن الوصول إليه سريعًا، لأنه بدونه لا سبيل لدفع إصلاح مفاجئ أو مواجهة فقد عمل إلا الاقتراض بتكلفة عالية. ثم ترتب الأهداف نفسها بالزمن: شراء خلال سنة مكانه الادخار، أما مال لا تحتاجه سنوات فكثيرة فيمكنه تحمل صعود الاستثمار وهبوطه.",
+          "arz": "الادخار معناه تحوّش فلوس وتحافظ عليها آمنة؛ والاستثمار معناه تحطها في حاجة ممكن تنمو وممكن تنزل كمان. الادخار بيشتري اليقين والاستثمار بيشتري النمو، والأسرة محتاجة الاتنين بالترتيب ده. والهدف الأول صندوق طوارئ بيغطي كام شهر من المصاريف الأساسية، محفوظ في مكان توصل له بسرعة، لأنه من غيره مفيش طريقة تدفع إصلاح مفاجئ أو تواجه فقد شغل غير الاقتراض بتكلفة عالية. وبعدين الأهداف بترتب نفسها بالزمن: شراء في خلال سنة مكانه الادخار، أما فلوس مش محتاجها لسنين فتقدر تستحمل طلوع الاستثمار ونزوله."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two forces then pull in opposite directions, and both compound. Compound growth means a return is earned on earlier returns, so a small regular amount becomes a large sum over a long period, and time matters more than the size of each deposit in the early years. Inflation works the other way: prices rise, so money left in cash loses purchasing power even though its number never changes. The practical rule that follows is that any saving plan should be compared with inflation, and that a long horizon is what makes growth able to outrun it.",
+          "ar": "ثم تجذب قوتان في اتجاهين متعاكسين، وكلتاهما تتراكم. فالنمو المتراكم يعني كسب عائد على العوائد السابقة، فيصبح مبلغ صغير منتظم مبلغًا كبيرًا على مدى طويل، والزمن أهم من حجم كل إيداع في السنوات الأولى. والتضخم يعمل في الاتجاه المعاكس: فالأسعار ترتفع، فالنقود المتروكة نقدًا تفقد قوتها الشرائية وإن لم يتغير رقمها. والقاعدة العملية التالية أن أي خطة ادخار يجب مقارنتها بالتضخم، وأن الأفق الطويل هو ما يمكّن النمو من تجاوزه.",
+          "arz": "وبعدين فيه قوتين بيشدوا في اتجاهين متعاكسين، والاتنين بيتراكموا. النمو المتراكم معناه كسب عائد على العوائد اللي قبله، فمبلغ صغير منتظم بيبقى مبلغ كبير على مدى طويل، والزمن أهم من حجم كل إيداع في السنين الأولى. والتضخم بيمشي في العكس: الأسعار بتعلى، فالفلوس اللي سايبها كاش بتفقد قوتها الشرائية حتى لو رقمها ماتغيرش. والقاعدة العملية اللي بتتبع إن أي خطة ادخار لازم تتقارن بالتضخم، وإن الأفق الطويل هو اللي بيخلي النمو يقدر يسبقه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In a calculation, always state the rate and the period in the same units before comparing. A 12 per cent annual rate is not comparable with a 12 per cent monthly one, and most wrong answers in this topic come from mixing the two, not from the arithmetic itself.",
+          "ar": "في أي حساب، اذكر المعدل والفترة بالوحدات نفسها قبل المقارنة. فمعدل 12 في المائة سنويًّا لا يُقارن بمعدل 12 في المائة شهريًّا، ومعظم الإجابات الخاطئة في هذا الموضوع تأتي من خلط الاثنين لا من الحساب نفسه.",
+          "arz": "في أي حساب، اذكر المعدل والفترة بنفس الوحدات قبل المقارنة. معدل 12 في المية في السنة مايتقارنش بمعدل 12 في المية في الشهر، وأغلب الإجابات الغلط في الموضوع ده بتيجي من خلط الاتنين مش من الحساب نفسه."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u3.l3",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Contracts, terms and financial responsibility",
+      "ar": "العقود والشروط والمسئولية المالية",
+      "arz": "العقود والشروط والمسئولية المالية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify the parts of a contract that carry financial risk.",
+        "Explain what a late payment fee and an installment plan really commit you to.",
+        "Describe why a record of repayment matters before you borrow."
+      ],
+      "ar": [
+        "تحديد أجزاء العقد التي تحمل مخاطرة مالية.",
+        "تفسير ما يُلزمك به فعلًا رسم التأخير وخطة التقسيط.",
+        "وصف سبب أهمية سجل السداد قبل الاقتراض."
+      ],
+      "arz": [
+        "تحدد أجزاء العقد اللي فيها مخاطرة مالية.",
+        "تفسّر رسم التأخير وخطة التقسيط بيلزمك بإيه فعلًا.",
+        "توصف ليه سجل السداد مهم قبل ما تقترض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A contract is an exchange of promises that the law can enforce, and in personal finance the promise is usually to pay. Four parts decide how much risk you are taking: the total amount, the schedule of payments, the cost of being late, and the conditions for ending the agreement early. A price written as a monthly installment hides the total, so the first thing to do with any installment offer is multiply the payment by the number of payments and compare that total with the cash price. The difference is the cost of buying on credit, and it is a real cost even when it is not called interest.",
+          "ar": "العقد تبادل وعود يمكن للقانون تنفيذها، والوعد في التمويل الشخصي هو عادة وعد بالدفع. وأربعة أجزاء تحدد حجم المخاطرة التي تتحملها: المبلغ الإجمالي، وجدول الدفعات، وتكلفة التأخير، وشروط الإنهاء المبكر. فالسعر المكتوب كقسط شهري يخفي الإجمالي، وأول ما تفعله مع أي عرض تقسيط أن تضرب القسط في عدد الأقساط وتقارن ذلك الإجمالي بسعر الدفع النقدي. والفرق هو تكلفة الشراء بالآجل، وهي تكلفة حقيقية ولو لم تسمَّ فائدة.",
+          "arz": "العقد تبادل وعود القانون بيقدر ينفذها، والوعد في التمويل الشخصي هو عادة وعد بالدفع. وأربع أجزاء بتحدد قد إيه المخاطرة اللي بتتحملها: المبلغ الإجمالي، وجدول الدفعات، وتكلفة التأخير، وشروط الإنهاء المبكر. السعر المكتوب كقسط شهري بيخبي الإجمالي، فأول حاجة تعملها مع أي عرض تقسيط إنك تضرب القسط في عدد الأقساط وتقارن الإجمالي ده بسعر الكاش. والفرق هو تكلفة الشراء بالآجل، وهي تكلفة حقيقية حتى لو ماتسمّتش فايدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two clauses cause most of the trouble. A late payment fee plus a penalty interest rate can turn a small delay into a large addition, and it compounds while you are not looking. A clause that lets the lender change the rate or the terms unilaterally shifts risk onto you after you have signed. Before borrowing, also understand that the lender will look at your record of past repayments, so a phone bill paid late is not a private matter: it is data about you. Read the four parts, ask for the total in writing, and keep a copy of what you signed.",
+          "ar": "بندان يسببان معظم المتاعب. فرسم التأخير مع فائدة التأخير قد يحوّل تأخيرًا صغيرًا إلى إضافة كبيرة، وهي تتراكم وأنت لا تنتبه. والبند الذي يتيح للمقرض تغيير المعدل أو الشروط من طرف واحد ينقل المخاطرة إليك بعد التوقيع. وقبل الاقتراض افهم أيضًا أن المقرض سينظر في سجلك في السداد السابق، ففاتورة هاتف مدفوعة متأخرة ليست أمرًا خاصًّا: إنها بيانات عنك. اقرأ الأجزاء الأربعة واطلب الإجمالي كتابةً واحتفظ بنسخة مما وقّعته.",
+          "arz": "بندين بيسببوا معظم المشاكل. رسم التأخير مع فايدة التأخير ممكن يحوّلوا تأخير صغير لإضافة كبيرة، وهي بتتراكم وانت مش واخد بالك. والبند اللي بيسمح للمقرض يغيّر المعدل أو الشروط من طرف واحد بينقل المخاطرة عليك بعد التوقيع. وقبل ما تقترض افهم كمان إن المقرض هينظر في سجلك في السداد قبل كده، ففاتورة موبايل متأخرة مش حاجة خاصة: دي بيانات عنك. اقرأ الأربع أجزاء واطلب الإجمالي كتابة واحتفظ بنسخة من اللي وقّعته."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Never sign because the monthly figure fits. Convert the offer to a total, compare it with the cash price, and add any fees the contract names. If a seller refuses to put the total in writing, that refusal is information about the offer.",
+          "ar": "لا توقّع أبدًا لأن المبلغ الشهري مناسب. حوّل العرض إلى إجمالي وقارنه بسعر الدفع النقدي وأضف أي رسوم يذكرها العقد. وإذا رفض البائع كتابة الإجمالي، فهذا الرفض معلومة عن العرض.",
+          "arz": "عمرك ماتوقّع عشان المبلغ الشهري مناسب. حوّل العرض لإجمالي وقارنه بسعر الكاش وزوّد أي رسوم العقد بيذكرها. ولو البايع رفض يكتب الإجمالي، فالرفض ده معلومة عن العرض."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u3.l4",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u3",
+    "sortOrder": 4,
+    "title": {
+      "en": "Expansion: a spreadsheet to manage spending",
+      "ar": "توسع: جدول بيانات لإدارة المصروف",
+      "arz": "توسع: جدول بيانات لإدارة المصروف"
+    },
+    "learningObjectives": {
+      "en": [
+        "Build a one-month spending tracker with categories and totals.",
+        "Use simple formulas to total and average spending by category.",
+        "Interpret the result and name one change the data supports."
+      ],
+      "ar": [
+        "بناء متتبع للمصروف لشهر واحد بفئات ومجاميع.",
+        "استخدام معادلات بسيطة لجمع المصروف وحساب متوسطه لكل فئة.",
+        "تفسير النتيجة وتسمية تغيير واحد يدعمه البيانات."
+      ],
+      "arz": [
+        "تعمل متتبع للمصروف لشهر واحد بفئات ومجاميع.",
+        "تستخدم معادلات بسيطة تجمع المصروف وتحسب متوسطه لكل فئة.",
+        "تفسّر النتيجة وتسمّي تغيير واحد البيانات بتدعمه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "This activity produces a working tool, not an essay. Open a spreadsheet and make four columns: date, description, category, amount. Record every payment for one month, including small ones, because the small ones are usually where the surprise is. Then add a second sheet with one row per category and a formula that totals that category from the first sheet. If your spreadsheet supports it, use SUMIF for the totals and AVERAGEIF for the monthly average, and a cell that compares total spending with your income.",
+          "ar": "ينتج هذا النشاط أداة عمل لا مقالًا. افتح جدول بيانات واعمل أربعة أعمدة: التاريخ والوصف والفئة والمبلغ. وسجّل كل دفعة لشهر واحد بما فيها الصغيرة، لأن الصغيرة هي عادة موضع المفاجأة. ثم أضف ورقة ثانية فيها صف لكل فئة ومعادلة تجمع تلك الفئة من الورقة الأولى. وإذا كان جدولك يدعم ذلك فاستخدم SUMIF للمجاميع وAVERAGEIF للمتوسط الشهري، وخانة تقارن إجمالي المصروف بدخلك.",
+          "arz": "النشاط ده بيطلع أداة شغل مش مقال. افتح شيت واعمل أربع أعمدة: التاريخ والوصف والفئة والمبلغ. وسجّل كل دفعة لشهر واحد بما فيها الصغيرة، لأن الصغيرة هي عادة مكان المفاجأة. وبعدين ضيف ورقة تانية فيها صف لكل فئة ومعادلة بتجمع الفئة دي من الورقة الأولى. ولو الشيت بتاعك بيدعم كده استخدم SUMIF للمجاميع و AVERAGEIF للمتوسط الشهري، وخانة بتقارن إجمالي المصروف بدخلك."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The output that earns credit is the reading of the table, not the table. Write three sentences: which category took the largest share, which category varied most from week to week, and one change you could make next month with a number attached to it. 'Spending on transport was 22 per cent of the month and two thirds of it fell in the last week' supports a decision. 'I should spend less' does not. Keep the file: a second month recorded the same way turns a snapshot into a trend, and the trend is where the useful information is.",
+          "ar": "المخرج الذي يستحق التقدير هو قراءة الجدول لا الجدول. اكتب ثلاث جمل: أي فئة أخذت أكبر نصيب، وأي فئة تذبذبت أكثر من أسبوع لآخر، وتغيير واحد يمكن أن تفعله الشهر القادم وله رقم. فقول «كان المصروف على المواصلات 22 في المائة من الشهر وثلثاه في الأسبوع الأخير» يدعم قرارًا. أما «يجب أن أنفق أقل» فلا. واحتفظ بالملف: فشهر ثانٍ مسجل بالطريقة نفسها يحوّل اللقطة إلى اتجاه، والاتجاه هو موضع المعلومة المفيدة.",
+          "arz": "المخرج اللي يستحق التقدير هو قراية الجدول مش الجدول. اكتب تلات جمل: أنهي فئة خدت أكبر نصيب، وأنهي فئة اتذبذبت أكتر من أسبوع للتاني، وتغيير واحد تعمله الشهر الجاي وليه رقم. جملة «المصروف على المواصلات كان 22 في المية من الشهر وتلتينه في الأسبوع الأخير» بتدعم قرار. أما «لازم أصرف أقل» فمابتديش حاجة. واحتفظ بالملف: شهر تاني متسجل بنفس الطريقة بيحوّل اللقطة لاتجاه، والاتجاه هو مكان المعلومة المفيدة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two habits make the tracker survive. Record the payment when it happens, not at the end of the month from memory, and give each category a fixed list of names so that 'food' does not become 'food', 'groceries' and 'eating' in three rows. A tracker that is abandoned in week two teaches nothing.",
+          "ar": "عادتان تُبقِيان المتتبع حيًّا. سجّل الدفعة حين تحدث لا في نهاية الشهر من الذاكرة، وأعطِ كل فئة قائمة أسماء ثابتة حتى لا يصبح «الطعام» ثلاثة صفوف: «طعام» و«بقالة» و«أكل». فالمتتبع الذي يُهمل في الأسبوع الثاني لا يعلّم شيئًا.",
+          "arz": "عادتين بيخلّوا المتتبع عايش. سجّل الدفعة وقت ما تحصل مش آخر الشهر من الذاكرة، وادي كل فئة قايمة أسماء ثابتة عشان «الأكل» مايبقاش تلات صفوف: «أكل» و«بقالة» و«أكل بره». المتتبع اللي بيتساب في الأسبوع التاني مايعلمش حاجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u3.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u4.l1",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "What is entrepreneurship?",
+      "ar": "ما ريادة الأعمال؟",
+      "arz": "ريادة الأعمال إيه؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Define entrepreneurship and the mindset it requires.",
+        "Name the parties in an entrepreneurial ecosystem and what each provides.",
+        "Explain the social impact of a new venture."
+      ],
+      "ar": [
+        "تعريف ريادة الأعمال والعقلية التي تتطلبها.",
+        "ذكر أطراف منظومة ريادة الأعمال وما يقدمه كل طرف.",
+        "تفسير الأثر الاجتماعي لمشروع جديد."
+      ],
+      "arz": [
+        "تعرّف ريادة الأعمال والعقلية اللي بتطلبها.",
+        "تذكر أطراف منظومة ريادة الأعمال وكل واحد بيقدم إيه.",
+        "تفسّر الأثر الاجتماعي لمشروع جديد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Entrepreneurship is the act of spotting a problem people will pay to have solved, assembling the resources to solve it, and accepting the risk that it may not work. The three parts travel together: an idea without resources stays an idea, and resources without a real problem produce a product nobody buys. The mindset that follows is not optimism but tolerance for uncertainty: an entrepreneur acts on incomplete information, tests cheaply, and changes course when the test says the first guess was wrong.",
+          "ar": "ريادة الأعمال هي اكتشاف مشكلة يقبل الناس الدفع لحلها، وتجميع الموارد لحلها، وقبول خطر ألا تنجح. والأجزاء الثلاثة تسير معًا: فالفكرة بلا موارد تبقى فكرة، والموارد بلا مشكلة حقيقية تنتج منتجًا لا يشتريه أحد. والعقلية التي تتبع ذلك ليست التفاؤل بل تحمل عدم اليقين: فالرائد يتصرف بمعلومات ناقصة ويختبر بتكلفة منخفضة ويغيّر مساره حين يقول الاختبار إن التقدير الأول خاطئ.",
+          "arz": "ريادة الأعمال هي إنك تلاقي مشكلة الناس مستعدة تدفع عشان تتحل، وتجمع الموارد اللي تحلها، وتقبل المخاطرة إنها ممكن ماتنجحش. والتلات أجزاء بيمشوا مع بعض: الفكرة من غير موارد بتفضل فكرة، والموارد من غير مشكلة حقيقية بتطلع منتج محدش بيشتريه. والعقلية اللي بتتبع مش تفاؤل، هي استحمال عدم اليقين: الرايد بيتصرف بمعلومات ناقصة، وبيختبر بتكلفة واطية، وبيغيّر طريقه لما الاختبار يقول إن التقدير الأول غلط."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "No entrepreneur works alone, and the ecosystem is the part students tend to skip. Finance comes from savings, family, investors or a lender. Knowledge comes from mentors, incubators and universities. Rules come from government, through registration, taxes and licences, which is why a simpler process produces more new firms. Customers are the party that matters most, because they decide whether the venture exists. A venture also has a social impact that is not captured by its profit: it employs people, it may train them, and it may make a product available to a group that was previously excluded.",
+          "ar": "لا يعمل رائد الأعمال وحده، والمنظومة هي الجزء الذي يغفله الطلاب عادة. فالتمويل يأتي من المدخرات أو الأسرة أو المستثمرين أو المقرض. والمعرفة تأتي من المرشدين والحاضنات والجامعات. والقواعد تأتي من الحكومة عبر التسجيل والضرائب والتراخيص، ولهذا تنتج الإجراءات الأبسط شركات جديدة أكثر. والعملاء هو الطرف الأهم، لأنهم يقررون وجود المشروع من عدمه. وللمشروع أيضًا أثر اجتماعي لا يعبر عنه ربحه: فهو يوظف الناس وربما يدربهم، وربما يجعل منتجًا متاحًا لفئة كانت مستبعدة.",
+          "arz": "مفيش رايد بيشتغل لوحده، والمنظومة هي الجزء اللي الطلبة بتسيبه عادة. التمويل بييجي من المدخرات أو العيلة أو المستثمرين أو المقرض. والمعرفة بتيجي من المرشدين والحاضنات والجامعات. والقواعد بتيجي من الحكومة عن طريق التسجيل والضرايب والتراخيص، وعشان كده الإجراءات الأسهل بتطلع شركات جديدة أكتر. والعملاء هو الطرف الأهم، لأنهم بيقرروا المشروع موجود ولا لأ. وللمشروع كمان أثر اجتماعي مش ربحه اللي بيعبّر عنه: بيوظف ناس ويمكن يدربهم، ويمكن يخلي منتج متاح لفئة كانت مستبعدة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A question about the ecosystem usually asks you to choose the party you need and explain the support. Name one party, say exactly what it provides, and connect it to the venture's next step. Listing five parties without the support each gives earns almost nothing.",
+          "ar": "سؤال المنظومة يطلب عادة أن تختار الطرف الذي تحتاجه وتشرح الدعم. سمِّ طرفًا واحدًا وقل بالضبط ما يقدمه واربطه بالخطوة التالية للمشروع. أما سرد خمسة أطراف دون الدعم الذي يقدمه كل منها فلا يعطي شيئًا تقريبًا.",
+          "arz": "سؤال المنظومة عادة بيطلب منك تختار الطرف اللي محتاجه وتشرح الدعم. سمّي طرف واحد وقول بالظبط بيقدم إيه واربطه بالخطوة الجاية للمشروع. أما سرد خمس أطراف من غير الدعم اللي كل واحد بيقدمه فمابيديش حاجة تقريبًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u4.l2",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Business models and revenue structures",
+      "ar": "نماذج العمل وهياكل الإيراد",
+      "arz": "نماذج العمل وهياكل الإيراد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what a business model describes.",
+        "Compare common revenue models and the risks of each.",
+        "Apply the model to a small venture and say which revenue source fits."
+      ],
+      "ar": [
+        "تفسير ما يصفه نموذج العمل.",
+        "مقارنة نماذج الإيراد الشائعة ومخاطر كل منها.",
+        "تطبيق النموذج على مشروع صغير وبيان مصدر الإيراد الملائم."
+      ],
+      "arz": [
+        "تفسّر نموذج العمل بيوصف إيه.",
+        "تقارن نماذج الإيراد المنتشرة ومخاطر كل واحد.",
+        "تطبّق النموذج على مشروع صغير وتقول مصدر الإيراد المناسب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A business model answers four questions in one page: who the customer is, what value the venture gives them, how it reaches them, and how the money comes in. The fourth question is the revenue model, and it decides the shape of everything else. Selling a product earns a margin on each unit. A subscription earns a smaller amount repeatedly and depends on keeping customers. A commission earns a share of a transaction someone else completes. Advertising earns from attention rather than from the user. Each has a different risk, so choosing one is a strategic decision, not a detail.",
+          "ar": "يجيب نموذج العمل عن أربعة أسئلة في صفحة واحدة: من العميل، وما القيمة التي يقدمها له المشروع، وكيف يصل إليه، وكيف تأتي النقود. والسؤال الرابع هو نموذج الإيراد، وهو يحدد شكل كل شيء آخر. فبيع المنتج يكسب هامشًا على كل وحدة. والاشتراك يكسب مبلغًا أصغر متكررًا ويعتمد على الاحتفاظ بالعملاء. والعمولة تكسب نصيبًا من معاملة ينجزها غيرك. والإعلان يكسب من الانتباه لا من المستخدم. ولكل نموذج خطر مختلف، فاختيار أحدها قرار استراتيجي لا تفصيل.",
+          "arz": "نموذج العمل بيجاوب على أربع أسئلة في صفحة واحدة: مين العميل، والمشروع بيديه إيه، وبيوصله إزاي، والفلوس بتيجي إزاي. والسؤال الرابع هو نموذج الإيراد، وهو بيحدد شكل كل حاجة تانية. بيع المنتج بيكسب هامش على كل وحدة. والاشتراك بيكسب مبلغ أصغر متكرر وبيعتمد على الاحتفاظ بالعملاء. والعمولة بتكسب نصيب من معاملة حد تاني بينفذها. والإعلان بيكسب من الانتباه مش من المستخدم. وكل واحد ليه خطر مختلف، فاختيار واحد منهم قرار استراتيجي مش تفصيلة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The risks differ in ways that are easy to state and easy to miss. A product sale depends on each unit covering its own cost, so a loss-making unit sold in volume loses more. A subscription looks stable but a high rate of customers leaving quietly cancels the growth. A commission model depends on someone else's volume, and an advertising model depends on an audience you must keep growing. For a small venture in Egypt the practical question is often which model the customer can actually pay through, because a model that needs a card in a cash market will not collect.",
+          "ar": "تختلف المخاطر بطرق يسهل ذكرها ويسهل إغفالها. فبيع المنتج يعتمد على أن تغطي كل وحدة تكلفتها، فالوحدة الخاسرة المباعة بكميات تخسر أكثر. والاشتراك يبدو مستقرًّا لكن ارتفاع معدل انصراف العملاء بهدوء يلغي النمو. ونموذج العمولة يعتمد على حجم شخص آخر، ونموذج الإعلان يعتمد على جمهور يجب أن يظل ينمو. ولمشروع صغير في مصر يكون السؤال العملي عادة أي نموذج يستطيع العميل الدفع عبره فعلًا، لأن نموذجًا يحتاج بطاقة في سوق نقدي لن يحصّل.",
+          "arz": "المخاطر بتختلف بطرق سهلة تقولها وسهلة تسيبها. بيع المنتج بيعتمد على إن كل وحدة تغطي تكلفتها، فالوحدة الخسرانة المتباعة بكميات بتخسر أكتر. والاشتراك بيبان مستقر بس زيادة نسبة العملاء اللي بيسيبوا بهدوء بتلغي النمو. ونموذج العمولة بيعتمد على حجم حد تاني، ونموذج الإعلان بيعتمد على جمهور لازم يفضل يكبر. ولمشروع صغير في مصر السؤال العملي عادة أنهي نموذج العميل يقدر يدفع بيه فعلًا، لأن نموذج محتاج كارت في سوق كاش مش هيحصّل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When a question gives you a venture and asks for a suitable revenue model, the answer must name the model, say why it fits that customer, and name its main risk. A model with no risk named is only half chosen.",
+          "ar": "حين يعطيك السؤال مشروعًا ويسأل عن نموذج إيراد ملائم، فالإجابة يجب أن تسمي النموذج وتقول لماذا يناسب ذلك العميل وتذكر خطره الرئيس. والنموذج الذي لا يُذكر خطره لم يُختر إلا نصف اختيار.",
+          "arz": "لما السؤال يدي مشروع ويسأل عن نموذج إيراد مناسب، الإجابة لازم تسمّي النموذج وتقول ليه يناسب العميل ده وتذكر خطره الأساسي. والنموذج اللي خطره مش مذكور مااتختارش غير نص اختيار."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u4.l3",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u4",
+    "sortOrder": 3,
+    "title": {
+      "en": "Costs, profit and reinvestment",
+      "ar": "التكاليف والأرباح وإعادة الاستثمار",
+      "arz": "التكاليف والأرباح وإعادة الاستثمار"
+    },
+    "learningObjectives": {
+      "en": [
+        "Separate fixed costs from variable costs and compute contribution per unit.",
+        "Calculate a break-even quantity from given figures.",
+        "Distinguish profit from cash and explain reinvestment."
+      ],
+      "ar": [
+        "الفصل بين التكاليف الثابتة والمتغيرة وحساب المساهمة للوحدة.",
+        "حساب كمية التعادل من أرقام معطاة.",
+        "التمييز بين الربح والنقد وتفسير إعادة الاستثمار."
+      ],
+      "arz": [
+        "تفرّق بين التكاليف الثابتة والمتغيرة وتحسب المساهمة للوحدة.",
+        "تحسب كمية التعادل من أرقام معطاة.",
+        "تفرّق بين الربح والكاش وتفسّر إعادة الاستثمار."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Costs split into two kinds that behave differently. Fixed costs do not change with the number of units sold: rent, a licence, a salaried manager. Variable costs rise with each unit: materials, packaging, delivery. Subtract the variable cost per unit from the price and you have the contribution, the amount each sale gives towards paying the fixed costs. Divide the fixed costs by the contribution and you have the break-even quantity, the number of units at which the venture neither gains nor loses. Every unit beyond that adds profit; every unit short of it adds loss.",
+          "ar": "تنقسم التكاليف إلى نوعين يتصرفان بشكل مختلف. فالثابتة لا تتغير بعدد الوحدات المباعة: الإيجار والترخيص ومدير بأجر. والمتغيرة تزيد مع كل وحدة: المواد والتغليف والتوصيل. واطرح التكلفة المتغيرة للوحدة من السعر لتحصل على المساهمة، وهي ما تقدمه كل بيعة نحو تغطية التكاليف الثابتة. واقسم التكاليف الثابتة على المساهمة لتحصل على كمية التعادل، أي عدد الوحدات الذي لا يربح عنده المشروع ولا يخسر. وكل وحدة فوق ذلك تضيف ربحًا، وكل وحدة دونه تضيف خسارة.",
+          "arz": "التكاليف بتتقسم لنوعين بيتصرفوا بشكل مختلف. الثابتة مابتتغيرش بعدد الوحدات المتباعة: الإيجار والترخيص ومدير بأجر. والمتغيرة بتزيد مع كل وحدة: المواد والتغليف والتوصيل. اطرح التكلفة المتغيرة للوحدة من السعر تطلع المساهمة، وهي اللي كل بيعة بتقدمه ناحية تغطية التكاليف الثابتة. واقسم التكاليف الثابتة على المساهمة تطلع كمية التعادل، يعني عدد الوحدات اللي المشروع مابيربحش عنده ومابيخسرش. وكل وحدة فوق كده بتضيف ربح، وكل وحدة تحتها بتضيف خسارة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Profit and cash are not the same number, and a venture can fail while showing a profit. A sale on credit is recorded as revenue now, but the money arrives later; if the rent and wages fall due before the customer pays, the business runs out of cash even though its accounts look healthy. Reinvestment is the decision to put part of the profit back into the venture, buying equipment, stock or training, instead of taking it out. Early on, reinvestment usually buys growth that a distribution of profit cannot, but it also increases the amount at risk if the market turns.",
+          "ar": "الربح والنقد ليسا الرقم نفسه، وقد يفشل مشروع وهو يُظهر ربحًا. فبيعة بالأجل تُسجل إيرادًا الآن، لكن النقود تصل لاحقًا؛ وإذا حلّ الإيجار والأجور قبل أن يدفع العميل نفد النقد رغم أن الحسابات تبدو سليمة. وإعادة الاستثمار هي قرار إعادة جزء من الربح إلى المشروع لشراء معدات أو مخزون أو تدريب بدلًا من سحبه. وفي البداية تشتري إعادة الاستثمار عادة نموًّا لا يشتريه توزيع الربح، لكنها تزيد المبلغ المعرض للخطر إذا انقلب السوق.",
+          "arz": "الربح والكاش مش نفس الرقم، ومشروع ممكن يفشل وهو بيوري ربح. البيعة بالأجل بتتسجل إيراد دلوقتي، بس الفلوس بتوصل بعدين؛ ولو الإيجار والأجور حلت قبل ما العميل يدفع، الكاش بيخلص رغم إن الحسابات باينة سليمة. وإعادة الاستثمار هي قرار إرجاع جزء من الربح للمشروع لشراء معدات أو مخزون أو تدريب بدل ما تسحبه. وفي الأول إعادة الاستثمار بتشتري عادة نمو مش بيشتريه توزيع الربح، بس بترفع المبلغ المعرض للخطر لو السوق اتقلب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In a break-even question, check which figure is per unit and which is total before dividing. The most common error is dividing total fixed costs by a total variable cost instead of by the per-unit contribution. Write the contribution on its own line and the division becomes obvious.",
+          "ar": "في سؤال التعادل تحقق من أي رقم للوحدة وأي رقم إجمالي قبل القسمة. وأشهر خطأ قسمة إجمالي التكاليف الثابتة على تكلفة متغيرة إجمالية بدل المساهمة للوحدة. اكتب المساهمة في سطر مستقل تصبح القسمة واضحة.",
+          "arz": "في سؤال التعادل اتأكد أنهي رقم للوحدة وأنهي إجمالي قبل القسمة. وأشهر غلط قسمة إجمالي التكاليف الثابتة على تكلفة متغيرة إجمالية بدل المساهمة للوحدة. اكتب المساهمة في سطر لوحدها والقسمة بتبان."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u4.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u4.l4",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u4",
+    "sortOrder": 4,
+    "title": {
+      "en": "Expansion: write a business plan",
+      "ar": "توسع: أنشئ خطة عمل",
+      "arz": "توسع: أنشئ خطة عمل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write a one-page plan with problem, customer, offer and revenue.",
+        "Estimate fixed and variable costs and a break-even quantity.",
+        "Name the main risk and a first test that costs little."
+      ],
+      "ar": [
+        "كتابة خطة من صفحة واحدة تشمل المشكلة والعميل والعرض والإيراد.",
+        "تقدير التكاليف الثابتة والمتغيرة وكمية التعادل.",
+        "ذكر الخطر الرئيس واختبار أول منخفض التكلفة."
+      ],
+      "arz": [
+        "تكتب خطة من صفحة واحدة فيها المشكلة والعميل والعرض والإيراد.",
+        "تقدّر التكاليف الثابتة والمتغيرة وكمية التعادل.",
+        "تذكر الخطر الأساسي واختبار أول بتكلفة واطية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "This activity asks for one page, not a document. Write eight short sections. The problem, in one sentence, from the customer's point of view. The customer, described specifically enough that you could find ten of them. The offer and why it beats what they do now. The revenue model. The fixed costs per month and the variable cost per unit, with where each figure came from. The price and the break-even quantity that follows from them. The main risk. And the first test: the cheapest experiment that would tell you whether the customer will actually pay.",
+          "ar": "يطلب هذا النشاط صفحة واحدة لا مستندًا. اكتب ثمانية أقسام قصيرة. المشكلة في جملة واحدة من وجهة نظر العميل. والعميل بوصف محدد يكفي لتجد عشرة منه. والعرض ولماذا يتفوق على ما يفعلونه الآن. ونموذج الإيراد. والتكاليف الثابتة شهريًّا والتكلفة المتغيرة للوحدة مع مصدر كل رقم. والسعر وكمية التعادل التي تتبع منهما. والخطر الرئيس. والاختبار الأول: أرخص تجربة تخبرك هل سيدفع العميل فعلًا.",
+          "arz": "النشاط ده بيطلب صفحة واحدة مش مستند. اكتب تمن أقسام قصيرة. المشكلة في جملة واحدة من وجهة نظر العميل. والعميل بوصف محدد يكفي إنك تلاقي عشرة منه. والعرض وليه أحسن من اللي بيعملوه دلوقتي. ونموذج الإيراد. والتكاليف الثابتة شهريًا والتكلفة المتغيرة للوحدة مع مصدر كل رقم. والسعر وكمية التعادل اللي بتتبع منهم. والخطر الأساسي. والاختبار الأول: أرخص تجربة تقولك العميل هيدفع فعلًا ولا لأ."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two sections decide whether the plan is worth reading. The customer section must be specific: 'students in my school who buy coffee before the first class' can be counted, while 'young people' cannot. The test section must be cheap and decisive: pre-orders, a single market stall, a message to twenty potential customers, a prototype made by hand. A plan that ends with 'then we will open three branches' has skipped the only question that matters, which is whether the first customer pays.",
+          "ar": "قسمان يقرران هل الخطة تستحق القراءة. قسم العميل يجب أن يكون محددًا: «طلاب مدرستي الذين يشترون القهوة قبل الحصة الأولى» يمكن عدّهم، أما «الشباب» فلا. وقسم الاختبار يجب أن يكون رخيصًا وحاسمًا: طلبات مسبقة، أو كشك واحد في سوق، أو رسالة إلى عشرين عميلًا محتملًا، أو نموذج مصنوع باليد. والخطة التي تنتهي بـ«ثم نفتح ثلاثة فروع» تكون قد تخطت السؤال الوحيد المهم: هل يدفع العميل الأول.",
+          "arz": "قسمين بيقرروا إذا كانت الخطة تستاهل القراية. قسم العميل لازم يكون محدد: «طلبة مدرستي اللي بيشتروا قهوة قبل الحصة الأولى» دول ينفع تعدّهم، أما «الشباب» فلا. وقسم الاختبار لازم يكون رخيص وحاسم: طلبات مقدمة، أو كشك واحد في سوق، أو رسالة لعشرين عميل محتمل، أو نموذج معمول بإيد. والخطة اللي بتخلص بـ«بعدين نفتح تلات فروع» بتكون عدّت السؤال الوحيد المهم: العميل الأول هيدفع ولا لأ."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Numbers in the plan need a source, even if the source is your own count at the shop. Write 'price seen at three shops, 25 to 30' rather than 'price 28'. A reader who can check your figure can trust the plan, and an invented figure that looks precise is the fastest way to lose that trust.",
+          "ar": "تحتاج أرقام الخطة إلى مصدر، حتى لو كان المصدر عدّك أنت في المتجر. اكتب «السعر كما رأيته في ثلاثة متاجر، من 25 إلى 30» لا «السعر 28». فالقارئ الذي يستطيع التحقق من رقمك يثق بالخطة، والرقم المختلق الذي يبدو دقيقًا أسرع طريق لفقدان تلك الثقة.",
+          "arz": "أرقام الخطة محتاجة مصدر، حتى لو المصدر عدّك انت في المحل. اكتب «السعر اللي شفته في تلات محلات، من 25 لـ 30» مش «السعر 28». القاري اللي يقدر يتأكد من رقمك بيثق في الخطة، والرقم المختلق اللي بيبان دقيق أسرع طريق تفقد بيه الثقة دي."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u4.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u5.l1",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "What is investing?",
+      "ar": "ما الاستثمار؟",
+      "arz": "الاستثمار إيه؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish investing from saving and from speculation.",
+        "Explain the link between risk and expected return.",
+        "Describe how time horizon and liquidity shape an investment choice."
+      ],
+      "ar": [
+        "التمييز بين الاستثمار والادخار والمضاربة.",
+        "تفسير العلاقة بين المخاطرة والعائد المتوقع.",
+        "وصف كيف يشكل الأفق الزمني والسيولة اختيار الاستثمار."
+      ],
+      "arz": [
+        "تفرّق بين الاستثمار والادخار والمضاربة.",
+        "تفسّر العلاقة بين المخاطرة والعائد المتوقع.",
+        "توصف الأفق الزمني والسيولة بيشكلوا اختيار الاستثمار إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Investing is committing money to an asset in the expectation that it produces income, rises in value, or both, over a period long enough for the outcome to be judged. It differs from saving in purpose: saving preserves money you will need soon, investing accepts fluctuation in exchange for growth. It differs from speculation in method: a speculator bets on a short-term price movement, while an investor holds a claim on something that produces value. The three are legitimate, but they are not interchangeable, and mixing them is how people lose money they needed.",
+          "ar": "الاستثمار هو تخصيص المال لأصل على أمل أن ينتج دخلًا أو ترتفع قيمته أو الاثنين معًا، خلال مدة طويلة بما يكفي للحكم على النتيجة. وهو يختلف عن الادخار في الغرض: فالادخار يحفظ مالًا ستحتاجه قريبًا، والاستثمار يقبل التقلب مقابل النمو. ويختلف عن المضاربة في الأسلوب: فالمضارب يراهن على حركة سعرية قصيرة، والمستثمر يحمل حقًّا في شيء ينتج قيمة. والثلاثة مشروعة لكنها ليست متبادلة، والخلط بينها هو كيف يفقد الناس مالًا كانوا يحتاجونه.",
+          "arz": "الاستثمار هو إنك تحط فلوس في أصل على أمل إنه ينتج دخل أو قيمته تعلى أو الاتنين مع بعض، خلال مدة طويلة كفاية تحكم على النتيجة. وهو مختلف عن الادخار في الغرض: الادخار بيحفظ فلوس هتحتاجها قريب، والاستثمار بيقبل التقلب مقابل النمو. ومختلف عن المضاربة في الطريقة: المضارب بيراهن على حركة سعر قصيرة، والمستثمر شايل حق في حاجة بتنتج قيمة. والتلاتة مشروعين بس مش بدايل لبعض، والخلط بينهم هو اللي بيخلي الناس تخسر فلوس كانت محتاجاها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Risk and expected return are linked, and the link is a trade, not a promise. An asset that might pay more must also be able to lose more, or nobody would hold the safer one; a return advertised as high with no possibility of loss should make you ask who is carrying the risk instead. Two further facts shape every choice. The time horizon decides how much fluctuation you can survive, because a fall only becomes a loss if you must sell during it. Liquidity decides how quickly you can get your money back, and an asset that is hard to sell usually offers something in exchange for that difficulty.",
+          "ar": "المخاطرة والعائد المتوقع مرتبطان، والرابط مقايضة لا وعد. فالأصل الذي قد يدفع أكثر يجب أن يستطيع أيضًا أن يخسر أكثر، وإلا لما حمل أحد الأصل الأكثر أمانًا؛ والعائد المعلن مرتفعًا دون احتمال خسارة يجب أن يدفعك للسؤال من يحمل المخاطرة بدلًا منك. وحقيقتان أخريان تشكلان كل اختيار. الأفق الزمني يحدد مقدار التقلب الذي تستطيع تحمله، لأن الهبوط لا يصبح خسارة إلا إذا اضطررت للبيع خلاله. والسيولة تحدد سرعة استعادة مالك، والأصل الصعب البيع يقدم عادة شيئًا مقابل تلك الصعوبة.",
+          "arz": "المخاطرة والعائد المتوقع مرتبطين، والرابط مقايضة مش وعد. الأصل اللي ممكن يدفع أكتر لازم يقدر كمان يخسر أكتر، وإلا مكنش حد حمل الأصل الأأمن؛ والعائد المعلن عالي من غير احتمال خسارة لازم يخليك تسأل مين شايل المخاطرة بدالك. وفيه حقيقتين كمان بيشكلوا كل اختيار. الأفق الزمني بيحدد قد إيه تقلب تقدر تستحمله، لأن النزول مايبقاش خسارة غير لو اضطرت تبيع فيه. والسيولة بتحدد سرعة رجوع فلوسك، والأصل الصعب بيعه بيدي عادة حاجة مقابل الصعوبة دي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "This unit teaches how investing works; it does not tell anyone what to buy. Any product promising a high return with no risk, or pressing you to decide today, is describing something other than investing. In an exam answer, name the risk the investor is accepting and how the horizon affects it.",
+          "ar": "هذه الوحدة تشرح كيف يعمل الاستثمار ولا تخبر أحدًا بما يشتري. وأي منتج يوعد بعائد مرتفع بلا مخاطرة أو يضغط عليك لتقرر اليوم فإنه يصف شيئًا غير الاستثمار. وفي إجابة الامتحان سمِّ المخاطرة التي يقبلها المستثمر وكيف يؤثر الأفق الزمني فيها.",
+          "arz": "الوحدة دي بتشرح الاستثمار بيشتغل إزاي ومابتقولش لحد يشتري إيه. أي منتج بيوعد بعائد عالي من غير مخاطرة أو بيضغط عليك تقرر النهارده فده بيوصف حاجة غير الاستثمار. وفي إجابة الامتحان سمّي المخاطرة اللي المستثمر بيقبلها وإزاي الأفق الزمني بيأثر فيها."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u5.l2",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "What are shares?",
+      "ar": "ما الأسهم؟",
+      "arz": "الأسهم إيه؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what owning a share entitles an investor to.",
+        "Distinguish a dividend from a capital gain.",
+        "Describe what moves a share price and why a single share is risky."
+      ],
+      "ar": [
+        "تفسير ما يمنحه امتلاك السهم للمستثمر.",
+        "التمييز بين التوزيعات النقدية والربح الرأسمالي.",
+        "وصف ما يحرك سعر السهم ولماذا يكون السهم الواحد مخاطرة."
+      ],
+      "arz": [
+        "تفسّر امتلاك السهم بيدي للمستثمر إيه.",
+        "تفرّق بين التوزيعات والربح الرأسمالي.",
+        "توصف السعر بيتحرك بإيه وليه سهم واحد مخاطرة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A share is a unit of ownership in a company. The holder is a part-owner with a claim on a fraction of the profits and, in most companies, a vote at the general meeting. The return arrives in two ways. A dividend is a part of the profit the company decides to distribute; a capital gain is the increase in the share's price between buying and selling. A company may also keep its profit and reinvest it, which is not a return today but may raise the value of the share, so a shareholder can earn while receiving no cash at all.",
+          "ar": "السهم وحدة ملكية في شركة. وحامله شريك يملك حقًّا في جزء من الأرباح، وفي معظم الشركات صوتًا في الجمعية العامة. ويأتي العائد بطريقتين. فالتوزيع النقدي جزء من الربح تقرر الشركة توزيعه؛ والربح الرأسمالي ارتفاع سعر السهم بين الشراء والبيع. وقد تحتفظ الشركة بربحها وتعيد استثماره، وهذا ليس عائدًا اليوم لكنه قد يرفع قيمة السهم، فقد يكسب المساهم دون أن يستلم نقدًا إطلاقًا.",
+          "arz": "السهم وحدة ملكية في شركة. وحامله شريك ليه حق في جزء من الأرباح، وفي أغلب الشركات صوت في الجمعية العامة. والعائد بييجي بطريقتين. التوزيع النقدي جزء من الربح الشركة بتقرر توزيعه؛ والربح الرأسمالي ارتفاع سعر السهم بين الشراء والبيع. والشركة ممكن تحتفظ بربحها وتعيد استثماره، وده مش عائد النهارده بس ممكن يرفع قيمة السهم، فالمساهم ممكن يكسب وهو مابياخدش كاش خالص."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A share price moves because buyers and sellers change their view of the company's future profit. News about the business, the industry, interest rates and the wider market all feed that view, and the price is what the last trade agreed, not a verdict on the company's worth. That is why one share is a risky holding: its price depends on one company's decisions, and a single bad year can halve it. Shares trade on an exchange, and in Egypt that is the Egyptian Exchange; a listed price is information, not a recommendation.",
+          "ar": "يتحرك سعر السهم لأن المشترين والبائعين يغيّرون نظرتهم إلى أرباح الشركة المستقبلية. وأخبار النشاط والقطاع وأسعار الفائدة والسوق عمومًا تغذي تلك النظرة، والسعر هو ما اتفق عليه آخر تداول لا حكم على قيمة الشركة. ولهذا يكون السهم الواحد حيازة عالية المخاطرة: فسعره يعتمد على قرارات شركة واحدة، وسنة سيئة واحدة قد تخفضه إلى النصف. وتتداول الأسهم في بورصة، وهي في مصر البورصة المصرية؛ والسعر المدرج معلومة لا توصية.",
+          "arz": "سعر السهم بيتحرك لأن المشترين والبايعين بيغيّروا نظرتهم لأرباح الشركة المستقبلية. وأخبار الشغل والقطاع وفوايد البنوك والسوق عمومًا بتغذي النظرة دي، والسعر هو اللي آخر تداول اتفق عليه مش حكم على قيمة الشركة. وعشان كده السهم الواحد حيازة عالية المخاطرة: سعره بيعتمد على قرارات شركة واحدة، وسنة وحشة واحدة ممكن تنزّله النص. والأسهم بتتداول في بورصة، وهي في مصر البورصة المصرية؛ والسعر المدرج معلومة مش توصية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Do not confuse a company's profit with the shareholder's return. A profitable company that reinvests everything pays no dividend, so the shareholder's gain exists only on paper until the share is sold. Questions often test exactly that distinction.",
+          "ar": "لا تخلط بين ربح الشركة وعائد المساهم. فالشركة المربحة التي تعيد استثمار كل شيء لا توزع شيئًا، فمكسب المساهم موجود على الورق فقط حتى يُباع السهم. والأسئلة تختبر هذا التمييز بالضبط في كثير من الأحيان.",
+          "arz": "ماتخلطش بين ربح الشركة وعائد المساهم. الشركة المربحة اللي بتعيد استثمار كل حاجة مابتوزعش حاجة، فمكسب المساهم موجود على الورق بس لحد ما السهم يتباع. والأسئلة بتختبر التمييز ده بالظبط كتير."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u5.l3",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u5",
+    "sortOrder": 3,
+    "title": {
+      "en": "Diversification and evaluating a company",
+      "ar": "التنويع وتقييم الشركة",
+      "arz": "التنويع وتقييم الشركة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how diversification reduces risk without removing it.",
+        "Name the figures used to judge a company's health.",
+        "Explain why a low price is not the same as a good investment."
+      ],
+      "ar": [
+        "تفسير كيف يقلل التنويع المخاطرة دون أن يزيلها.",
+        "ذكر الأرقام المستخدمة للحكم على سلامة الشركة.",
+        "تفسير لماذا لا يكون السعر المنخفض استثمارًا جيدًا بالضرورة."
+      ],
+      "arz": [
+        "تفسّر التنويع بيقلل المخاطرة من غير ما يشيلها إزاي.",
+        "تذكر الأرقام اللي بيتحكم بيها على سلامة الشركة.",
+        "تفسّر ليه السعر الواطي مش معناه استثمار كويس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Diversification means spreading money across different assets so that one failure cannot take everything. It works because the risks of different companies are not identical: when one falls, another may hold or rise. What it removes is company-specific risk, the risk attached to one business. What it cannot remove is market risk, the risk that affects nearly everything at once, such as a recession or a sharp rise in interest rates. A pooled fund or an index fund is simply a ready-made way to diversify with a small amount of money, because the fund holds many assets and the investor holds a share of the fund.",
+          "ar": "التنويع يعني توزيع المال على أصول مختلفة حتى لا يأخذ فشل واحد كل شيء. وهو يعمل لأن مخاطر الشركات المختلفة ليست متطابقة: فعندما تهبط إحداها قد تصمد أخرى أو ترتفع. وما يزيله هو المخاطرة الخاصة بالشركة، أي المخاطرة المرتبطة بنشاط واحد. وما لا يستطيع إزالته هو مخاطرة السوق، أي المخاطرة التي تصيب كل شيء معًا كالكساد أو الارتفاع الحاد في أسعار الفائدة. والصندوق المجمع أو صندوق المؤشر مجرد طريقة جاهزة للتنويع بمبلغ صغير، لأن الصندوق يحمل أصولًا كثيرة والمساهم يحمل حصة من الصندوق.",
+          "arz": "التنويع معناه توزيع الفلوس على أصول مختلفة عشان فشل واحد ماياخدش كل حاجة. وهو بيشتغل لأن مخاطر الشركات المختلفة مش زي بعض: لما واحدة تنزل التانية ممكن تصمد أو تعلى. واللي بيشيله هو المخاطرة الخاصة بالشركة، يعني المخاطرة المرتبطة بشغل واحد. واللي مايقدرش يشيله هي مخاطرة السوق، يعني المخاطرة اللي بتحصل لكل حاجة مع بعض زي الكساد أو الطلعة الجامدة في فايدة البنوك. والصندوق المجمع أو صندوق المؤشر مجرد طريقة جاهزة للتنويع بمبلغ صغير، لأن الصندوق شايل أصول كتير والمساهم شايل حصة من الصندوق."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Judging a company takes four numbers and one question. Revenue shows whether it is growing. The profit margin shows how much of each pound of sales it keeps. Debt shows how much it depends on borrowed money, which matters most when rates rise. Cash from operations shows whether the profit is actually arriving. The question is whether it has an advantage competitors cannot copy easily, because that is what protects the margin in future years. A low share price by itself proves nothing: a price is low relative to something, and if earnings are falling the price may be low for good reason.",
+          "ar": "الحكم على شركة يحتاج أربعة أرقام وسؤالًا واحدًا. فالإيراد يبيّن هل تنمو. وهامش الربح يبيّن كم تحتفظ من كل جنيه مبيعات. والدين يبيّن اعتمادها على المال المقترض، وهو ما يهم أكثر عند ارتفاع الفائدة. والنقد من التشغيل يبيّن هل الربح يصل فعلًا. والسؤال هو هل لديها ميزة لا يستطيع المنافسون تقليدها بسهولة، لأنها ما يحمي الهامش في السنوات القادمة. أما سعر السهم المنخفض وحده فلا يثبت شيئًا: فالسعر منخفض بالنسبة لشيء، وإذا كانت الأرباح تنخفض فقد يكون السعر منخفضًا لسبب.",
+          "arz": "الحكم على شركة محتاج أربع أرقام وسؤال واحد. الإيراد بيوضّح بتنمو ولا لأ. وهامش الربح بيوضّح بتفضل من كل جنيه مبيعات قد إيه. والدين بيوضّح اعتمادها على الفلوس المقترضة، وده يهم أكتر لما الفايدة تعلى. والكاش من التشغيل بيوضّح الربح بيوصل فعلًا ولا لأ. والسؤال هو عندها ميزة المنافسين مايقدروش يقلدوها بسهولة ولا لأ، لأنها اللي بتحمي الهامش في السنين الجاية. أما سعر السهم الواطي لوحده فمابيثبتش حاجة: السعر واطي بالنسبة لحاجة، ولو الأرباح بتقل يمكن السعر واطي لسبب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An evaluation question wants a comparison, not an adjective. 'The company is strong' is not an evaluation. 'Revenue rose 20 per cent while the margin held at 12 per cent and debt fell' is, because each part can be checked and challenged.",
+          "ar": "سؤال التقييم يريد مقارنة لا صفة. «الشركة قوية» ليس تقييمًا. أما «ارتفع الإيراد 20 في المائة بينما ثبت الهامش عند 12 في المائة وانخفض الدين» فتقييم، لأن كل جزء منه يمكن التحقق منه ومناقشته.",
+          "arz": "سؤال التقييم عايز مقارنة مش صفة. «الشركة قوية» مش تقييم. أما «الإيراد زاد 20 في المية والهامش ثبت على 12 في المية والدين قل» فتقييم، لأن كل جزء فيه ينفع تتأكد منه وتناقشه."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u5.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u5.l4",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u5",
+    "sortOrder": 4,
+    "title": {
+      "en": "Expansion: invest in your company",
+      "ar": "توسع: استثمر في شركتك",
+      "arz": "توسع: استثمر في شركتك"
+    },
+    "learningObjectives": {
+      "en": [
+        "Allocate a hypothetical sum across companies with a written reason for each choice.",
+        "Record the allocation and review it later against the reasons given.",
+        "Explain why the exercise is not investment advice."
+      ],
+      "ar": [
+        "توزيع مبلغ افتراضي على شركات مع سبب مكتوب لكل اختيار.",
+        "تسجيل التوزيع ومراجعته لاحقًا مقابل الأسباب المذكورة.",
+        "تفسير لماذا هذا النشاط ليس نصيحة استثمارية."
+      ],
+      "arz": [
+        "توزيع مبلغ افتِراضي على شركات مع سبب مكتوب لكل اختيار.",
+        "تسجيل التوزيع ومراجعته بعدين مقابل الأسباب اللي كتبتها.",
+        "تفسّر ليه النشاط ده مش نصيحة استثمارية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "This is a classroom exercise with imaginary money. Choose a hypothetical sum, for example 10000 units, and divide it between three companies you can research: one you know well, one in a different industry, and one you would normally avoid. For each, write two sentences before you allocate anything: what it sells, and the reason you are giving it that share. Write the reasons down before the numbers, because a reason invented after a price moves is not a reason.",
+          "ar": "هذا نشاط صفي بمال خيالي. اختر مبلغًا افتراضيًّا، عشرة آلاف وحدة مثلًا، ووزعه على ثلاث شركات تستطيع البحث فيها: واحدة تعرفها جيدًا، وواحدة في قطاع مختلف، وواحدة كنت ستتجنبها عادة. واكتب لكل منها جملتين قبل أن توزع أي شيء: ماذا تبيع، ولماذا تعطيها هذا النصيب. واكتب الأسباب قبل الأرقام، لأن سببًا يُختلق بعد حركة سعر ليس سببًا.",
+          "arz": "ده نشاط في الفصل بفلوس خيالية. اختار مبلغ افتِراضي، عشرة آلاف وحدة مثلًا، ووزعه على تلات شركات تقدر تبحث فيها: واحدة تعرفها كويس، وواحدة في قطاع مختلف، وواحدة كنت هتتجنبها عادة. واكتب لكل واحدة جملتين قبل ما توزع أي حاجة: بتبيع إيه، وليه بتديها النصيب ده. واكتب الأسباب قبل الأرقام، لأن سبب مختلق بعد ما السعر يتحرك مش سبب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Then follow the three for a month and write what happened, in one short table: the price at the start, the price at the end, and whether your original reason still holds. The lesson is in the third column, not the second. A price that rose for a reason you did not foresee is a lesson about your reasoning, and a price that fell while the reason still holds is a test of whether you meant the reason at all. No real money is involved, and nothing in this exercise is a recommendation to buy anything.",
+          "ar": "ثم تابع الثلاثة شهرًا واكتب ما حدث في جدول قصير: السعر في البداية والسعر في النهاية وهل ما زال سببك الأول قائمًا. والدرس في العمود الثالث لا الثاني. فسعر ارتفع لسبب لم تتوقعه درس عن استدلالك، وسعر انخفض والسبب ما زال قائمًا اختبار لصدق السبب. ولا مال حقيقي في النشاط، ولا شيء فيه توصية بشراء أي شيء.",
+          "arz": "وبعدين تابع التلاتة شهر واكتب اللي حصل في جدول قصير: السعر في الأول والسعر في الآخر وهل سببك الأول لسه قايم. والدرس في العمود التالت مش التاني. سعر طلع لسبب مكنتش متوقعه درس في استدلالك، وسعر نزل والسبب لسه قايم اختبار لصدق السبب. ومفيش فلوس حقيقية في النشاط، ومفيش فيه حاجة توصية بشراء أي حاجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Write the reason before you look at the chart. Looking first and explaining afterwards is how almost every investor, including professionals, convinces themselves of a story that fits a price they have already seen.",
+          "ar": "اكتب السبب قبل أن تنظر إلى الرسم البياني. فالنظر أولًا والشرح بعده هو كيف يقنع كل مستثمر تقريبًا، بمن فيهم المحترفون، نفسه بقصة تناسب سعرًا رآه بالفعل.",
+          "arz": "اكتب السبب قبل ما تبص على الشارت. البص الأول والشرح بعده هو إزاي كل مستثمر تقريبًا، حتى المحترفين، بيقنع نفسه بقصة تناسب سعر شافه خلاص."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u5.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u6.l1",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "AI companies and their business models",
+      "ar": "شركات الذكاء الاصطناعي ونماذج عملها",
+      "arz": "شركات الذكاء الاصطناعي ونماذج عملها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the main ways AI companies earn revenue.",
+        "Explain why computing power is a dominant cost.",
+        "Explain why a model's unit economics decide whether it survives."
+      ],
+      "ar": [
+        "وصف الطرق الرئيسة التي تكسب بها شركات الذكاء الاصطناعي.",
+        "تفسير لماذا تكون القدرة الحسابية تكلفة مسيطرة.",
+        "تفسير لماذا يحدد اقتصاد الوحدة للنموذج بقاءه."
+      ],
+      "arz": [
+        "توصف الطرق الأساسية اللي شركات الذكاء الاصطناعي بتكسب بيها.",
+        "تفسّر ليه القدرة الحسابية تكلفة مسيطرة.",
+        "تفسّر ليه اقتصاد الوحدة للنموذج بيحدد بقاءه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "AI companies sell intelligence as a service, and their revenue models are familiar shapes applied to an unfamiliar product. A subscription charges each user a monthly fee for access. Usage-based pricing charges per request, per token or per minute of processing, which matches cost to consumption. Enterprise contracts sell a licence and support to an organisation, often with data protection terms and a fixed volume. Some companies embed the model in another product and earn a share, and advertising-funded assistants earn from attention instead. Most large providers use several at once, because the same model can be sold to an individual and to a bank.",
+          "ar": "تبيع شركات الذكاء الاصطناعي الذكاء كخدمة، ونماذج إيرادها أشكال مألوفة مطبقة على منتج غير مألوف. فالاشتراك يحصل من كل مستخدم رسمًا شهريًّا مقابل الوصول. والتسعير بحسب الاستخدام يحصل لكل طلب أو لكل وحدة معالجة أو لكل دقيقة، وهو يطابق التكلفة بالاستهلاك. وعقود المؤسسات تبيع ترخيصًا ودعمًا لمنظمة، غالبًا مع شروط لحماية البيانات وحجم ثابت. وبعض الشركات تدمج النموذج في منتج آخر وتكسب نصيبًا، والمساعدات الممولة بالإعلان تكسب من الانتباه بدلًا من ذلك. وأكثر المزودين الكبار يستخدمون عدة نماذج معًا، لأن النموذج نفسه يمكن بيعه لفرد ولبنك.",
+          "arz": "شركات الذكاء الاصطناعي بتبيع الذكاء كخدمة، ونماذج إيرادها أشكال مألوفة مطبقة على منتج مش مألوف. الاشتراك بياخد من كل مستخدم رسم شهري مقابل الوصول. والتسعير حسب الاستخدام بياخد لكل طلب أو لكل وحدة معالجة أو لكل دقيقة، وده بيطابق التكلفة بالاستهلاك. وعقود المؤسسات بتبيع ترخيص ودعم لمنظمة، غالبًا مع شروط حماية بيانات وحجم ثابت. وفيه شركات بتدمج النموذج في منتج تاني وبتكسب نصيب، والمساعدات الممولة بالإعلان بتكسب من الانتباه بدل كده. وأغلب المزودين الكبار بيستخدموا كذا نموذج مع بعض، لأن نفس النموذج ينفع يتباع لفرد ولبنك."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The cost side is where AI companies differ from software companies. Traditional software costs almost nothing to serve one more user, but every AI request consumes computing power, and that power is bought, housed and cooled. Training a large model adds a very large one-off cost in hardware, data and specialist staff. So the decisive number is unit economics: what one request costs to serve against what the customer pays for it. A company whose average request costs more than its price can grow quickly and lose money faster, which is why usage-based pricing and efficiency work are so common in this industry.",
+          "ar": "جانب التكلفة هو ما يميز شركات الذكاء الاصطناعي عن شركات البرمجيات. فالبرمجيات التقليدية لا تكلف تقريبًا شيئًا لخدمة مستخدم إضافي، لكن كل طلب ذكاء اصطناعي يستهلك قدرة حسابية، وتلك القدرة تُشترى وتُسكن وتُبرد. وتدريب نموذج كبير يضيف تكلفة لمرة واحدة ضخمة في العتاد والبيانات والعاملين المتخصصين. فالرقم الحاسم هو اقتصاد الوحدة: تكلفة خدمة الطلب الواحد مقابل ما يدفعه العميل. والشركة التي تكلف خدمة طلبها المتوسط أكثر من سعره قد تنمو سريعًا وتخسر أسرع، ولهذا يشيع التسعير بحسب الاستخدام وعمل الكفاءة في هذه الصناعة.",
+          "arz": "جانب التكلفة هو اللي بيميّز شركات الذكاء الاصطناعي عن شركات البرمجيات. البرمجيات التقليدية ماتكلفش تقريبًا حاجة عشان تخدم مستخدم زيادة، بس كل طلب ذكاء اصطناعي بيستهلك قدرة حسابية، والقدرة دي بتتشترى وبتتحط في مكان وبتتبرّد. وتدريب نموذج كبير بيضيف تكلفة مرة واحدة ضخمة في العتاد والبيانات والعاملين المتخصصين. فالرقم الحاسم هو اقتصاد الوحدة: تكلفة خدمة الطلب الواحد قصاد اللي العميل بيدفعه. والشركة اللي خدمة طلبها المتوسط بتكلفها أكتر من سعره ممكن تنمو بسرعة وتخسر أسرع، وعشان كده التسعير حسب الاستخدام وشغل الكفاءة منتشرين في الصناعة دي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When a question compares AI companies with ordinary software companies, the answer is the marginal cost of one more user. Software's is near zero; an AI service's is not. Everything else, including pricing design and the pressure to become more efficient, follows from that one difference.",
+          "ar": "حين يقارن السؤال شركات الذكاء الاصطناعي بشركات البرمجيات العادية، فالجواب هو التكلفة الحدية لمستخدم إضافي. فهي قريبة من الصفر في البرمجيات وليست كذلك في خدمة الذكاء الاصطناعي. وكل ما عدا ذلك، ومنه تصميم التسعير والضغط نحو كفاءة أعلى، يتبع من هذا الفرق الواحد.",
+          "arz": "لما السؤال يقارن شركات الذكاء الاصطناعي بشركات البرمجيات العادية، الجواب هو التكلفة الحدية لمستخدم زيادة. في البرمجيات قريبة من الصفر وفي خدمة الذكاء الاصطناعي مش كده. وكل الباقي، ومنه تصميم التسعير والضغط ناحية كفاءة أعلى، بيتبع من الفرق الواحد ده."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "finance.sec2.u6.l2",
+    "subjectId": "financial-literacy",
+    "gradeId": "secondary-2",
+    "unitId": "finance.sec2.u6",
+    "sortOrder": 2,
+    "title": {
+      "en": "The impact of AI and staying aware",
+      "ar": "أثر الذكاء الاصطناعي والوعي به",
+      "arz": "أثر الذكاء الاصطناعي والوعي بيه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how AI changes tasks and how that differs from replacing whole jobs.",
+        "Recognise the financial risks of AI-generated fraud and impersonation.",
+        "State how to verify AI-produced financial information before acting on it."
+      ],
+      "ar": [
+        "تفسير كيف يغيّر الذكاء الاصطناعي المهام وكيف يختلف ذلك عن استبدال الوظائف كاملة.",
+        "التعرف على المخاطر المالية للاحتيال والانتحال المولَّد بالذكاء الاصطناعي.",
+        "بيان كيفية التحقق من المعلومات المالية المنتجة بالذكاء الاصطناعي قبل التصرف بناءً عليها."
+      ],
+      "arz": [
+        "تفسّر الذكاء الاصطناعي بيغيّر المهام وإزاي ده مختلف عن استبدال الوظايف كلها.",
+        "تتعرف على المخاطر المالية للاحتيال والانتحال المتولّد بالذكاء الاصطناعي.",
+        "تقول إزاي تتأكد من المعلومات المالية اللي طلعت من الذكاء الاصطناعي قبل ما تتصرف عليها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "AI is best understood as changing tasks rather than deleting jobs, at least at first. A task is a unit of work: drafting a letter, summarising a report, translating a page, sorting receipts. Those tasks become faster, and the job that contained them changes shape. Some roles shrink, new roles appear around supervising and checking the output, and the value of a person's judgement rises because producing the first draft is no longer the bottleneck. For a student the practical implication is that the ability to check, correct and take responsibility for AI output is worth more than the ability to prompt it.",
+          "ar": "يفهم الذكاء الاصطناعي على الأفضل بأنه يغيّر المهام لا يحذف الوظائف، على الأقل في البداية. فالمهمة وحدة عمل: صياغة خطاب أو تلخيص تقرير أو ترجمة صفحة أو فرز إيصالات. وهذه المهام تصبح أسرع، وتتغير الوظيفة التي تحتويها. فتقل بعض الأدوار وتظهر أدوار جديدة حول الإشراف على المخرجات وفحصها، وترتفع قيمة حكم الإنسان لأن إنتاج المسودة الأولى لم يبق عنق الزجاجة. والأثر العملي للطالب أن القدرة على فحص مخرجات الذكاء الاصطناعي وتصحيحها وتحمل المسؤولية عنها أغلى من القدرة على مخاطبته.",
+          "arz": "الذكاء الاصطناعي أفهمه على الأفضل إنه بيغيّر المهام مش بيشيل الوظايف، على الأقل في الأول. المهمة وحدة شغل: صياغة خطاب أو تلخيص تقرير أو ترجمة صفحة أو فرز إيصالات. والمهام دي بتبقى أسرع، والوظيفة اللي فيها بتتغير شكلها. بعض الأدوار بتقل وأدوار جديدة بتظهر حوالين الإشراف على المخرجات وفحصها، وقيمة حكم الإنسان بتعلى لأن عمل المسودة الأولى مابقاش عنق الزجاجة. والأثر العملي للطالب إن القدرة على فحص مخرجات الذكاء الاصطناعي وتصحيحها وتحمّل المسؤولية عنها أغلى من القدرة على مخاطبته."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The financial risk is the part that costs money quickly. A voice or video can now be synthesised convincingly, so a call that sounds like a relative or a manager asking for an urgent transfer is no longer proof of anything. A message can imitate a bank's design and language, and an AI assistant can produce a confident, precise-looking financial figure that is simply wrong. The defence is procedural rather than heroic: verify any payment request through a channel you already trust, never the one the request arrived on; treat urgency and secrecy as warning signs; and check every number from an AI tool against a primary source before it reaches a decision.",
+          "ar": "المخاطرة المالية هي الجزء الذي يكلف مالًا سريعًا. فالصوت أو الصورة يمكن تصنيعهما الآن بإقناع، فالمكالمة التي تبدو كقريب أو مدير يطلب تحويلًا عاجلًا لم تعد دليلًا على شيء. والرسالة يمكنها تقليد تصميم بنك ولغته، ومساعد الذكاء الاصطناعي يمكنه إنتاج رقم مالي واثق المظهر ودقيق الشكل وهو خاطئ ببساطة. والدفاع إجرائي لا بطولي: تحقق من أي طلب دفع عبر قناة تثق بها أصلًا لا عبر القناة التي وصل عليها الطلب؛ واعتبر الاستعجال والسرية علامتي تحذير؛ وتحقق من كل رقم من أداة ذكاء اصطناعي مقابل مصدر أساسي قبل أن يصل إلى قرار.",
+          "arz": "المخاطرة المالية هي الجزء اللي بيكلّف فلوس بسرعة. الصوت أو الفيديو بقى ينفع يتصنعوا بإقناع، فالمكالمة اللي بتبان من قريب أو مدير بيطلب تحويل عاجل مابقيتش دليل على حاجة. والرسالة ممكن تقلّد تصميم بنك ولغته، ومساعد الذكاء الاصطناعي ممكن يطلع رقم مالي واثق الشكل ودقيق المنظر وهو غلط ببساطة. والدفاع إجرائي مش بطولي: اتأكد من أي طلب دفع عن طريق قناة واثق فيها أصلاً مش القناة اللي الطلب وصل عليها؛ واعتبر الاستعجال والسرية علامتين تحذير؛ واتأكد من كل رقم من أداة ذكاء اصطناعي قصاد مصدر أساسي قبل ما يوصل لقرار."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Urgency is the mechanism, not the accident. A genuine institution will accept a callback on its published number and will not ask you to keep a payment secret. If a request fails either test, stop and verify; no legitimate financial request is harmed by a five-minute check.",
+          "ar": "الاستعجال هو الآلية لا العَرَض. فالمؤسسة الحقيقية تقبل معاودة الاتصال على رقمها المنشور ولا تطلب منك إبقاء الدفع سرًّا. وإذا فشل الطلب في أي من الاختبارين فتوقف وتحقق؛ فما من طلب مالي مشروع يتضرر من تحقق من خمس دقائق.",
+          "arz": "الاستعجال هو الآلية مش العَرَض. المؤسسة الحقيقية بتقبل إنك تعاود الاتصال على رقمها المنشور ومابتطلبش منك تخلي الدفع سر. ولو الطلب فشل في أي اختبار من الاتنين فاتوقف واتأكد؛ مفيش طلب مالي مشروع بيتضرر من تحقق خمس دقايق."
+        }
+      }
+    ],
+    "quizIds": [
+      "finance.sec2.u6.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

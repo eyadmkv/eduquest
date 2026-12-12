@@ -1,0 +1,3610 @@
+[
+  {
+    "id": "finance.sec2.u1.l1.quiz",
+    "lessonId": "finance.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which problem of barter is solved by money acting as a medium of exchange?",
+          "ar": "أي مشكلة من مشكلات المقايضة تحلها النقود بوصفها وسيلة تبادل؟",
+          "arz": "أنهي مشكلة من مشاكل المقايضة النقود بتحلها بوصفها وسيلة تبادل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The double coincidence of wants",
+              "ar": "التوافق المزدوج للحاجات",
+              "arz": "التوافق المزدوج للحاجات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Inflation",
+              "ar": "التضخم",
+              "arz": "التضخم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Taxation",
+              "ar": "الضرائب",
+              "arz": "الضرايب"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Unemployment",
+              "ar": "البطالة",
+              "arz": "البطالة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Money lets each side sell for money and buy what it wants separately, so the two wants no longer have to match.",
+          "ar": "تتيح النقود لكل طرف أن يبيع مقابل نقود ويشتري ما يريد منفصلًا، فلا يلزم تطابق الحاجتين.",
+          "arz": "النقود بتخلي كل طرف يبيع مقابل فلوس ويشتري اللي عايزه لوحده، فالحاجتين مابقوش لازم يتطابقوا."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A government issues a currency that wears out within a year. Which property of good money is missing?",
+          "ar": "تصدر حكومة عملة تتلف خلال عام. أي خاصية من خواص النقود الجيدة غائبة؟",
+          "arz": "حكومة بتصدر عملة بتتلف في سنة. أنهي خاصية من خواص النقود الكويسة ناقصة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Divisibility",
+              "ar": "قابلية التجزئة",
+              "arz": "قابلية التجزئة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Durability",
+              "ar": "المعمرية",
+              "arz": "المعمرية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Portability",
+              "ar": "سهولة الحمل",
+              "arz": "سهولة الحمل"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Scarcity",
+              "ar": "الندرة",
+              "arz": "الندرة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Money must survive handling and time, so wearing out quickly fails durability, and with it the store of value function.",
+          "ar": "يجب أن تصمد النقود للاستخدام والزمن، فتلفها السريع يخالف المعمرية ومعها وظيفة مخزن القيمة.",
+          "arz": "النقود لازم تصمد للاستخدام والزمن، فتلفها السريع بيخالف المعمرية ومعاها وظيفة مخزن القيمة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A price list written entirely in Egyptian pounds shows money working as what?",
+          "ar": "قائمة أسعار مكتوبة كلها بالجنيه المصري تُظهر النقود تعمل كـماذا؟",
+          "arz": "قايمة أسعار مكتوبة كلها بالجنيه المصري بتبيّن النقود بتشتغل كإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A store of value",
+              "ar": "مخزن قيمة",
+              "arz": "مخزن قيمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A unit of account",
+              "ar": "مقياس للقيمة",
+              "arz": "مقياس للقيمة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A standard of deferred payment",
+              "ar": "معيار للدفع الآجل",
+              "arz": "معيار للدفع الآجل"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A medium of exchange",
+              "ar": "وسيلة تبادل",
+              "arz": "وسيلة تبادل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Prices expressed in one measure is the unit of account. No exchange happens in a price list, so it is not a medium of exchange.",
+          "ar": "التعبير عن الأسعار بمقياس واحد هو مقياس القيمة. ولا يتم تبادل في قائمة أسعار، فهي ليست وسيلة تبادل.",
+          "arz": "التعبير عن الأسعار بمقياس واحد هو مقياس القيمة. ومفيش تبادل بيحصل في قايمة أسعار، فهي مش وسيلة تبادل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u1.l2.quiz",
+    "lessonId": "finance.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the main link between a household's savings and a firm's investment?",
+          "ar": "ما الرابط الرئيس بين مدخرات الأسرة واستثمار الشركة؟",
+          "arz": "الرابط الأساسي بين مدخرات الأسرة واستثمار الشركة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Taxes",
+              "ar": "الضرائب",
+              "arz": "الضرايب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Financial institutions that lend deposits",
+              "ar": "المؤسسات المالية التي تقرض الودائع",
+              "arz": "المؤسسات المالية اللي بتقرض الودائع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Inflation",
+              "ar": "التضخم",
+              "arz": "التضخم"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Barter",
+              "ar": "المقايضة",
+              "arz": "المقايضة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Banks and similar institutions collect savings and lend them on, which is what turns a deposit into a funded project.",
+          "ar": "تجمع البنوك وما يشبهها المدخرات وتقرضها، وهذا ما يحول الوديعة إلى مشروع ممول.",
+          "arz": "البنوك واللي زيها بتجمع المدخرات وبتقرضها، وده اللي بيحوّل الوديعة لمشروع ممول."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is interest on a loan higher than interest on a deposit?",
+          "ar": "لماذا عائد القرض أعلى من عائد الوديعة؟",
+          "arz": "ليه عائد القرض أعلى من عائد الوديعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because borrowers are richer.",
+              "ar": "لأن المقترضين أغنى.",
+              "arz": "لأن المقترضين أغنى."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because lending carries default risk and the bank has costs to cover.",
+              "ar": "لأن الإقراض يحمل خطر التعثر وللبنك تكاليف يغطيها.",
+              "arz": "لأن الإقراض فيه خطر تعثر والبنك عنده تكاليف يغطيها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because deposits are illegal.",
+              "ar": "لأن الودائع غير قانونية.",
+              "arz": "لأن الودائع غير قانونية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because the government forbids equal rates.",
+              "ar": "لأن الحكومة تمنع تساوي المعدلين.",
+              "arz": "لأن الحكومة بتمنع تساوي المعدلين."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The spread covers the risk that some loans are not repaid and the bank's operating costs, and leaves its profit.",
+          "ar": "يغطي الفرق خطر عدم سداد بعض القروض وتكاليف تشغيل البنك، ويترك ربحه.",
+          "arz": "الفرق بيغطي خطر إن بعض القروض ماتتسددش وتكاليف تشغيل البنك، وبيسيب ربحه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does financial inclusion mean?",
+          "ar": "ماذا يعني الشمول المالي؟",
+          "arz": "الشمول المالي معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That everyone owns shares.",
+              "ar": "أن يملك الجميع أسهمًا.",
+              "arz": "إن الكل يملك أسهم."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That households and small firms have real access to financial services.",
+              "ar": "أن يكون للأسر والشركات الصغيرة وصول حقيقي إلى الخدمات المالية.",
+              "arz": "إن الأسر والشركات الصغيرة يكون ليها وصول حقيقي للخدمات المالية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That banks charge no fees.",
+              "ar": "أن البنوك لا تتقاضى رسومًا.",
+              "arz": "إن البنوك ماتاخدش رسوم."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "That all saving is done in cash.",
+              "ar": "أن يتم كل الادخار نقدًا.",
+              "arz": "إن كل الادخار يبقى كاش."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Inclusion is about access and use of accounts, credit, insurance and payments, not about owning any particular asset.",
+          "ar": "الشمول يتعلق بالوصول إلى الحسابات والائتمان والتأمين والمدفوعات واستخدامها، لا بامتلاك أصل بعينه.",
+          "arz": "الشمول بيتعلق بالوصول للحسابات والائتمان والتأمين والمدفوعات واستخدامها، مش بامتلاك أصل معين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u1.l3.quiz",
+    "lessonId": "finance.sec2.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is financial infrastructure rather than physical infrastructure?",
+          "ar": "أي مما يلي بنية أساسية مالية لا مادية؟",
+          "arz": "أنهي من دول بنية أساسية مالية مش مادية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A highway",
+              "ar": "طريق سريع",
+              "arz": "طريق سريع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A payment network between banks",
+              "ar": "شبكة مدفوعات بين البنوك",
+              "arz": "شبكة مدفوعات بين البنوك"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A power station",
+              "ar": "محطة كهرباء",
+              "arz": "محطة كهربا"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A port",
+              "ar": "ميناء",
+              "arz": "ميناء"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Payment networks move value and are part of the financial layer. Roads, ports and power are physical.",
+          "ar": "شبكات الدفع تنقل القيمة وهي من الطبقة المالية. أما الطرق والمرافئ والكهرباء فمادية.",
+          "arz": "شبكات الدفع بتنقل القيمة وهي من الطبقة المالية. أما الطرق والمرافئ والكهربا فمادية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does reliable electricity reduce a firm's costs?",
+          "ar": "كيف تخفض الكهرباء الموثوقة تكاليف الشركة؟",
+          "arz": "الكهربا الموثوقة بتقلل تكاليف الشركة إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It removes the need for a private generator and its fuel and repair costs.",
+              "ar": "لأنها تلغي الحاجة إلى مولد خاص ووقوده وتكاليف إصلاحه.",
+              "arz": "لأنها بتلغي الحاجة لمولد خاص ووقوده وتكاليف إصلاحه."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It raises the price of the product.",
+              "ar": "لأنها ترفع سعر المنتج.",
+              "arz": "لأنها بترفع سعر المنتج."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It reduces the number of customers.",
+              "ar": "لأنها تقلل عدد العملاء.",
+              "arz": "لأنها بتقلل عدد العملاء."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It removes the need for accounts.",
+              "ar": "لأنها تلغي الحاجة إلى الحسابات.",
+              "arz": "لأنها بتلغي الحاجة للحسابات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A stable grid removes an extra cost the firm would otherwise carry, so its cost per unit falls.",
+          "ar": "الشبكة المستقرة تنزع تكلفة إضافية كانت الشركة ستحملها، فتنخفض تكلفتها للوحدة.",
+          "arz": "الشبكة المستقرة بتشيل تكلفة زيادة كانت الشركة هتحملها، فبتقل تكلفتها للوحدة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Enforceable contracts and a working court are examples of what?",
+          "ar": "العقود القابلة للتنفيذ والمحكمة العاملة أمثلة على ماذا؟",
+          "arz": "العقود اللي بيتنفذ عليها فعلاً والمحكمة الشغالة أمثلة على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Physical infrastructure",
+              "ar": "بنية أساسية مادية",
+              "arz": "بنية أساسية مادية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Institutional infrastructure",
+              "ar": "بنية مؤسسية",
+              "arz": "بنية مؤسسية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Financial inclusion",
+              "ar": "شمول مالي",
+              "arz": "شمول مالي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Inflation",
+              "ar": "تضخم",
+              "arz": "تضخم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "They are the rules and institutions that make agreements reliable, which is the institutional layer.",
+          "ar": "هي القواعد والمؤسسات التي تجعل الاتفاقات موثوقة، وهي الطبقة المؤسسية.",
+          "arz": "دي القواعد والمؤسسات اللي بتخلي الاتفاقات موثوقة، وهي الطبقة المؤسسية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u1.l4.quiz",
+    "lessonId": "finance.sec2.u1.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Zakat is charged on which of the following?",
+          "ar": "على أي مما يلي تجب الزكاة؟",
+          "arz": "على أنهي حاجة من دول بتجب الزكاة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A salary that is spent during the month",
+              "ar": "راتب يُنفق خلال الشهر",
+              "arz": "راتب بيتصرف خلال الشهر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Wealth held for a full lunar year above the threshold",
+              "ar": "ثروة حِيزت حولًا قمريًّا كاملًا وفوق النصاب",
+              "arz": "ثروة قعدت حول قمري كامل وفوق النصاب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Every purchase made",
+              "ar": "كل عملية شراء",
+              "arz": "كل عملية شراء"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Income before any expenses",
+              "ar": "الدخل قبل أي مصروفات",
+              "arz": "الدخل قبل أي مصاريف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Zakat is due on qualifying wealth that has been held a lunar year and exceeds nisab, not on income that is spent.",
+          "ar": "تجب الزكاة على الثروة المستحقة التي حِيزت حولًا قمريًّا وزادت على النصاب، لا على دخل يُنفق.",
+          "arz": "الزكاة بتجب على الثروة المستحقة اللي قعدت حول قمري وزادت على النصاب، مش على دخل بيتصرف."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does nisab mean?",
+          "ar": "ما معنى النصاب؟",
+          "arz": "معنى النصاب إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The rate of zakat",
+              "ar": "معدل الزكاة",
+              "arz": "معدل الزكاة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The minimum amount of wealth at which zakat becomes due",
+              "ar": "الحد الأدنى من الثروة الذي تجب عنده الزكاة",
+              "arz": "الحد الأدنى من الثروة اللي بتجب عنده الزكاة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The list of recipients",
+              "ar": "قائمة المستحقين",
+              "arz": "قايمة المستحقين"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The lunar year",
+              "ar": "الحول القمري",
+              "arz": "الحول القمري"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Nisab is the threshold. Below it no zakat is due, whatever the wealth's form.",
+          "ar": "النصاب هو الحد الفاصل. ودونه لا تجب الزكاة أيًّا كان شكل الثروة.",
+          "arz": "النصاب هو الحد الفاصل. وتحته مفيش زكاة أي كان شكل الثروة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which economic effect is zakat intended to produce?",
+          "ar": "أي أثر اقتصادي تستهدفه الزكاة؟",
+          "arz": "أنهي أثر اقتصادي الزكاة مستهدفاه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Raising prices",
+              "ar": "رفع الأسعار",
+              "arz": "رفع الأسعار"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Moving resources from surplus wealth to those in need",
+              "ar": "نقل الموارد من الثروة الفائضة إلى المحتاجين",
+              "arz": "نقل الموارد من الثروة الفايضة للمحتاجين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Increasing imports",
+              "ar": "زيادة الواردات",
+              "arz": "زيادة الواردات"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Reducing the money supply",
+              "ar": "تقليل المعروض النقدي",
+              "arz": "تقليل المعروض النقدي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It is a direct transfer from accumulated surplus to those who cannot meet their needs.",
+          "ar": "إنها تحويل مباشر من الفائض المتراكم إلى من لا يستطيعون سد حاجاتهم.",
+          "arz": "هي تحويل مباشر من الفايض المتراكم للي مايقدروش يسدوا احتياجهم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u2.l1.quiz",
+    "lessonId": "finance.sec2.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the main advantage of a limited liability company?",
+          "ar": "ما الميزة الرئيسة لشركة المسؤولية المحدودة؟",
+          "arz": "الميزة الأساسية لشركة المسؤولية المحدودة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Owners' losses are limited to what they invested.",
+              "ar": "خسارة المالكين محدودة بما استثمروه.",
+              "arz": "خسارة المالكين محدودة باللي استثمروه."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It pays no taxes.",
+              "ar": "لا تدفع ضرائب.",
+              "arz": "مابتدفعش ضرايب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It needs no accounts.",
+              "ar": "لا تحتاج حسابات.",
+              "arz": "مابتحتاجش حسابات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It cannot borrow.",
+              "ar": "لا تستطيع الاقتراض.",
+              "arz": "مابتقدرش تقترض."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Separate legal personality caps the owner's loss at the investment, which is what makes larger ventures possible.",
+          "ar": "الشخصية القانونية المستقلة تحدّ خسارة المالك عند حدود استثماره، وهذا ما يجعل المشروعات الأكبر ممكنة.",
+          "arz": "الشخصية القانونية المستقلة بتحصر خسارة المالك في حدود استثماره، وده اللي بيخلي المشروعات الكبيرة ممكنة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a cost of staying in the informal sector?",
+          "ar": "أي مما يلي تكلفة للبقاء في القطاع غير الرسمي؟",
+          "arz": "أنهي حاجة من دول تكلفة للبقاء في القطاع غير الرسمي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Paying more tax",
+              "ar": "دفع ضرائب أكثر",
+              "arz": "دفع ضرايب أكتر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Losing access to bank credit and enforceable contracts",
+              "ar": "فقدان الوصول إلى الائتمان البنكي والعقود القابلة للتنفيذ",
+              "arz": "فقدان الوصول للائتمان البنكي والعقود اللي بيتنفذ عليها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Higher wages",
+              "ar": "أجور أعلى",
+              "arz": "أجور أعلى"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "More customers",
+              "ar": "عملاء أكثر",
+              "arz": "عملاء أكتر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Avoiding registration also avoids the records and legal standing that credit, insurance and contracts require.",
+          "ar": "تجنب التسجيل يتجنب أيضًا السجلات والصفة القانونية التي تتطلبها الائتمان والتأمين والعقود.",
+          "arz": "تجنب التسجيل بيتجنب كمان السجلات والصفة القانونية اللي الائتمان والتأمين والعقود محتاجينها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can a firm produce more cheaply per unit than individuals working alone?",
+          "ar": "لماذا تنتج المنشأة بتكلفة أقل للوحدة من أفراد يعملون وحدهم؟",
+          "arz": "ليه المنشأة بتنتج أرخص للوحدة من أفراد بيشتغلوا لوحدهم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it charges higher prices.",
+              "ar": "لأنها تتقاضى أسعارًا أعلى.",
+              "arz": "لأنها بتاخد أسعار أعلى."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because of division of labour and spreading fixed costs over more units.",
+              "ar": "بسبب تقسيم العمل وتوزيع التكاليف الثابتة على وحدات أكثر.",
+              "arz": "بسبب تقسيم الشغل وتوزيع التكاليف الثابتة على وحدات أكتر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it has no costs.",
+              "ar": "لأنها بلا تكاليف.",
+              "arz": "لأنها من غير تكاليف."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it employs no workers.",
+              "ar": "لأنها لا تستخدم عمالًا.",
+              "arz": "لأنها مابتستخدمش عمال."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Specialisation raises output per worker and fixed costs such as rent fall per unit as volume grows.",
+          "ar": "التخصص يرفع الناتج لكل عامل، والتكاليف الثابتة كالإيجار تنخفض للوحدة مع نمو الحجم.",
+          "arz": "التخصص بيرفع الناتج لكل عامل، والتكاليف الثابتة زي الإيجار بتقل للوحدة مع نمو الحجم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u2.l2.quiz",
+    "lessonId": "finance.sec2.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is value added?",
+          "ar": "ما القيمة المضافة؟",
+          "arz": "القيمة المضافة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The price of the product",
+              "ar": "سعر المنتج",
+              "arz": "سعر المنتج"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The difference between the output's selling price and the cost of outside inputs",
+              "ar": "الفرق بين سعر بيع المخرج وتكلفة المدخلات الخارجية",
+              "arz": "الفرق بين سعر بيع المخرج وتكلفة المدخلات الخارجية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The firm's total costs",
+              "ar": "إجمالي تكاليف الشركة",
+              "arz": "إجمالي تكاليف الشركة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The tax paid",
+              "ar": "الضريبة المدفوعة",
+              "arz": "الضريبة المدفوعة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Value added is what the firm itself contributes, and it is the pot that pays wages, rent, interest and profit.",
+          "ar": "القيمة المضافة هي ما تضيفه الشركة نفسها، وهي الوعاء الذي يدفع الأجور والإيجار والفوائد والربح.",
+          "arz": "القيمة المضافة هي اللي الشركة نفسها بتضيفه، وهي الوعاء اللي بيدفع الأجور والإيجار والفوائد والربح."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Households cut their spending sharply. What happens in the loop?",
+          "ar": "خفضت الأسر إنفاقها بشدة. ماذا يحدث في الحلقة؟",
+          "arz": "الأسر قللت إنفاقها بشدة. بيحصل إيه في الحلقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Firms' revenue rises.",
+              "ar": "يرتفع إيراد المنشآت.",
+              "arz": "إيراد المنشآت بيعلى."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Firms' revenue falls, so they buy fewer inputs and may cut jobs.",
+              "ar": "ينخفض إيراد المنشآت فتشتري مدخلات أقل وربما تسرّح عمالًا.",
+              "arz": "إيراد المنشآت بيقل فبتشتري مدخلات أقل ويمكن تسرّح عمال."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Nothing changes.",
+              "ar": "لا شيء يتغير.",
+              "arz": "مفيش حاجة بتتغير."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Taxes disappear.",
+              "ar": "تختفي الضرائب.",
+              "arz": "الضرايب بتختفي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Household spending is firms' revenue, so a fall in spending reduces output and employment, which reduces income again.",
+          "ar": "إنفاق الأسر هو إيراد المنشآت، فانخفاضه يقلل الإنتاج والتوظيف، فيقل الدخل مرة أخرى.",
+          "arz": "إنفاق الأسر هو إيراد المنشآت، فقلته بتقلل الإنتاج والتوظيف، فالدخل بيقل تاني."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is an input rather than an output for a bakery?",
+          "ar": "أي مما يلي مدخل لا مخرج للمخبز؟",
+          "arz": "أنهي حاجة من دول مدخل مش مخرج للمخبز؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bread sold to customers",
+              "ar": "خبز يُباع للعملاء",
+              "arz": "عيش بيتباع للعملاء"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Flour and electricity",
+              "ar": "الدقيق والكهرباء",
+              "arz": "الدقيق والكهربا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The price list",
+              "ar": "قائمة الأسعار",
+              "arz": "قايمة الأسعار"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A delivery to a restaurant",
+              "ar": "تسليم لمطعم",
+              "arz": "تسليم لمطعم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Flour and electricity go into the process. Bread and deliveries come out of it.",
+          "ar": "الدقيق والكهرباء يدخلان العملية. والخبز والتسليمات تخرج منها.",
+          "arz": "الدقيق والكهربا بيدخلوا العملية. والعيش والتسليمات بيخرجوا منها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u2.l3.quiz",
+    "lessonId": "finance.sec2.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is unearned income?",
+          "ar": "أي مما يلي دخل غير مكتسب؟",
+          "arz": "أنهي حاجة من دول دخل غير مكتسب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A monthly salary",
+              "ar": "راتب شهري",
+              "arz": "راتب شهري"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Rent received from an apartment you own",
+              "ar": "إيجار تستلمه عن شقة تملكها",
+              "arz": "إيجار بتاخده عن شقة بتملكها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A fee for teaching a class",
+              "ar": "مقابل تدريس حصة",
+              "arz": "مقابل تدريس حصة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Overtime pay",
+              "ar": "أجر عمل إضافي",
+              "arz": "أجر شغل زيادة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Unearned income comes from an asset you own rather than from your work.",
+          "ar": "الدخل غير المكتسب يأتي من أصل تملكه لا من عملك.",
+          "arz": "الدخل غير المكتسب بييجي من أصل بتملكه مش من شغلك."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which expense is fixed?",
+          "ar": "أي نفقة ثابتة؟",
+          "arz": "أنهي مصروف ثابت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Groceries",
+              "ar": "مشتريات الطعام",
+              "arz": "مشتريات الأكل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Monthly rent",
+              "ar": "الإيجار الشهري",
+              "arz": "الإيجار الشهري"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Taxi fares",
+              "ar": "أجرة التاكسي",
+              "arz": "أجرة التاكسي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Electricity bill",
+              "ar": "فاتورة الكهرباء",
+              "arz": "فاتورة الكهربا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Rent is the same whether you use the flat more or less. The others vary with use.",
+          "ar": "الإيجار واحد سواء استخدمت الشقة أكثر أو أقل. أما البقية فتتغير بالاستخدام.",
+          "arz": "الإيجار واحد سواء استخدمت الشقة أكتر أو أقل. أما الباقي فبيتغير بالاستخدام."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A salary stays the same while prices rise by 15 per cent. What happens?",
+          "ar": "يبقى الراتب ثابتًا بينما ترتفع الأسعار 15 في المائة. ماذا يحدث؟",
+          "arz": "الراتب ثابت والأسعار بتعلى 15 في المية. بيحصل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Purchasing power rises.",
+              "ar": "ترتفع القوة الشرائية.",
+              "arz": "القوة الشرائية بتعلى."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Purchasing power falls.",
+              "ar": "تنخفض القوة الشرائية.",
+              "arz": "القوة الشرائية بتقل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Purchasing power is unchanged.",
+              "ar": "القوة الشرائية لا تتغير.",
+              "arz": "القوة الشرائية زي ما هي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Prices fall later automatically.",
+              "ar": "تنخفض الأسعار لاحقًا تلقائيًّا.",
+              "arz": "الأسعار بتقل بعدين لوحدها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The same money buys fewer goods, so real income has fallen even though the number on the payslip has not.",
+          "ar": "النقود نفسها تشتري سلعًا أقل، فالدخل الحقيقي انخفض وإن لم يتغير الرقم في قسيمة الراتب.",
+          "arz": "نفس الفلوس بتشتري سلع أقل، فالدخل الحقيقي قل حتى لو الرقم في القسيمة ماتغيرش."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u2.l4.quiz",
+    "lessonId": "finance.sec2.u2.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In this activity, what should you do when a number you need is not published?",
+          "ar": "في هذا النشاط، ماذا تفعل إذا لم يكن الرقم الذي تحتاجه منشورًا؟",
+          "arz": "في النشاط ده، تعمل إيه لو الرقم اللي محتاجه مش منشور؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Estimate it and present it as fact.",
+              "ar": "تقدّره وتعرضه كحقيقة.",
+              "arz": "تقدّره وتعرضه كحقيقة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Say it is unavailable and state what you would need to find it.",
+              "ar": "تقول إنه غير متاح وتذكر ما تحتاجه لإيجاده.",
+              "arz": "تقول إنه مش متاح وتذكر محتاج إيه تلاقيه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Leave the whole profile out.",
+              "ar": "تحذف الملف كله.",
+              "arz": "تشيل الملف كله."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Copy a number from another company.",
+              "ar": "تنقل رقمًا من شركة أخرى.",
+              "arz": "تنقل رقم من شركة تانية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Declaring what could not be verified is part of the skill, and inventing a figure destroys the whole profile's credibility.",
+          "ar": "الإفصاح عما تعذر التحقق منه جزء من المهارة، واختلاق رقم يهدم مصداقية الملف كله.",
+          "arz": "الإفصاح عن اللي ماتحققش منه جزء من المهارة، واختلاق رقم بيهد مصداقية الملف كله."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of the six questions asks about the process rather than the inputs?",
+          "ar": "أي من الأسئلة الستة يسأل عن العمليات لا عن المدخلات؟",
+          "arz": "أنهي سؤال من الستة بيسأل عن العمليات مش عن المدخلات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Who are its customers?",
+              "ar": "من عملاؤها؟",
+              "arz": "مين عملاؤها؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Where do its inputs come from?",
+              "ar": "من أين تأتي مدخلاتها؟",
+              "arz": "مدخلاتها بتيجي منين؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "What does its process change?",
+              "ar": "ماذا تغيّر عملياتها؟",
+              "arz": "عملياتها بتغيّر إيه؟"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Who are its competitors?",
+              "ar": "من منافسوها؟",
+              "arz": "مين منافسيها؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The process is the step that transforms inputs into outputs, so that question targets the transformation itself.",
+          "ar": "العمليات هي الخطوة التي تحول المدخلات إلى مخرجات، فذلك السؤال يستهدف التحويل نفسه.",
+          "arz": "العمليات هي الخطوة اللي بتحول المدخلات لمخرجات، فالسؤال ده بيستهدف التحويل نفسه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What makes a judgement in the profile useful?",
+          "ar": "ما الذي يجعل الحكم في الملف مفيدًا؟",
+          "arz": "إيه اللي بيخلي الحكم في الملف مفيد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Using strong adjectives",
+              "ar": "استخدام صفات قوية",
+              "arz": "استخدام صفات قوية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Attaching the evidence it rests on",
+              "ar": "إرفاق الدليل الذي يستند إليه",
+              "arz": "إرفاق الدليل اللي بيستند عليه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Being longer than one page",
+              "ar": "أن يكون أطول من صفحة",
+              "arz": "إنه يبقى أطول من صفحة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Avoiding any numbers",
+              "ar": "تجنب أي أرقام",
+              "arz": "تجنب أي أرقام"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A judgement with stated evidence can be examined and disagreed with, which is what makes it analysis rather than opinion.",
+          "ar": "الحكم المصحوب بدليل مذكور يمكن فحصه ومخالفته، وهذا ما يجعله تحليلًا لا رأيًا.",
+          "arz": "الحكم اللي معاه دليل مذكور ينفع تفحصه وتخالفه، وده اللي بيخليه تحليل مش رأي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u3.l1.quiz",
+    "lessonId": "finance.sec2.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Income is 6000 and expenses are 5400 in a month. What is the position?",
+          "ar": "الدخل 6000 والنفقات 5400 في شهر. ما الوضع؟",
+          "arz": "الدخل 6000 والمصاريف 5400 في شهر. الوضع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A deficit of 600",
+              "ar": "عجز 600",
+              "arz": "عجز 600"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A surplus of 600",
+              "ar": "فائض 600",
+              "arz": "فايض 600"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Balanced",
+              "ar": "متوازن",
+              "arz": "متوازن"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A deficit of 11400",
+              "ar": "عجز 11400",
+              "arz": "عجز 11400"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Income exceeds expenses by 600, which is a surplus that can be saved or used to repay debt.",
+          "ar": "الدخل يزيد على النفقات بـ600، وهو فائض يمكن ادخاره أو سداد دين به.",
+          "arz": "الدخل بيزيد على المصاريف بـ 600، وده فايض ينفع تحوشه أو تسدد بيه دين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the opportunity cost of a purchase?",
+          "ar": "ما تكلفة الفرصة البديلة لعملية شراء؟",
+          "arz": "تكلفة الفرصة البديلة لعملية شراء إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The price you paid",
+              "ar": "السعر الذي دفعته",
+              "arz": "السعر اللي دفعته"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The best alternative you gave up",
+              "ar": "أفضل بديل تخليت عنه",
+              "arz": "أحسن بديل سيبته"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The tax on the item",
+              "ar": "الضريبة على السلعة",
+              "arz": "الضريبة على السلعة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The delivery fee",
+              "ar": "رسوم التوصيل",
+              "arz": "رسوم التوصيل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Opportunity cost is what the same money could otherwise have done, not the amount spent.",
+          "ar": "تكلفة الفرصة البديلة هي ما كانت النقود نفسها ستفعله بدلًا من ذلك، لا المبلغ المنفق.",
+          "arz": "تكلفة الفرصة البديلة هي اللي كانت نفس الفلوس هتعمله بدل كده، مش المبلغ اللي اتصرف."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How should someone with irregular income budget?",
+          "ar": "كيف يوازن من له دخل غير منتظم؟",
+          "arz": "اللي دخله غير منتظم يوازن إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "On the best month's income",
+              "ar": "على دخل أفضل شهر",
+              "arz": "على دخل أحسن شهر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "On a low estimate with a buffer for short months",
+              "ar": "على تقدير منخفض مع احتياطي للأشهر القصيرة",
+              "arz": "على تقدير واطي مع احتياطي للأشهر اللي بتقص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Without any plan",
+              "ar": "بلا أي خطة",
+              "arz": "من غير أي خطة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Only on annual figures",
+              "ar": "على الأرقام السنوية وحدها",
+              "arz": "على الأرقام السنوية بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A low estimate keeps the plan honest in bad months, and the buffer absorbs the shortfall instead of forcing borrowing.",
+          "ar": "التقدير المنخفض يبقي الخطة صادقة في الأشهر السيئة، ويستوعب الاحتياطي النقص بدل إجبار الاقتراض.",
+          "arz": "التقدير الواطي بيخلي الخطة صادقة في الأشهر الوحشة، والاحتياطي بيستوعب النقص بدل ما يفرض الاقتراض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u3.l2.quiz",
+    "lessonId": "finance.sec2.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the main purpose of an emergency fund?",
+          "ar": "ما الغرض الرئيس لصندوق الطوارئ؟",
+          "arz": "الغرض الأساسي لصندوق الطوارئ إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To earn the highest possible return",
+              "ar": "تحقيق أعلى عائد ممكن",
+              "arz": "تحقيق أعلى عائد ممكن"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To cover essential expenses without borrowing",
+              "ar": "تغطية النفقات الأساسية دون اقتراض",
+              "arz": "تغطية المصاريف الأساسية من غير اقتراض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To buy shares quickly",
+              "ar": "شراء الأسهم بسرعة",
+              "arz": "شراء الأسهم بسرعة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "To replace a budget",
+              "ar": "استبدال الموازنة",
+              "arz": "استبدال الموازنة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Its job is access and safety in a bad month, which is why it is held where it can be reached quickly rather than for maximum growth.",
+          "ar": "وظيفته الوصول والأمان في شهر سيئ، ولهذا يُحفظ حيث يمكن الوصول إليه سريعًا لا لأقصى نمو.",
+          "arz": "وظيفته الوصول والأمان في شهر وحش، وعشان كده بيتحفظ في مكان توصل له بسرعة مش لأقصى نمو."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Money is kept in cash for five years while prices rise. What happens to its purchasing power?",
+          "ar": "يُحتفظ بالنقود نقدًا خمس سنوات بينما ترتفع الأسعار. ماذا يحدث لقوتها الشرائية؟",
+          "arz": "الفلوس محفوظة كاش خمس سنين والأسعار بتعلى. قوتها الشرائية بيحصل فيها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It rises",
+              "ar": "ترتفع",
+              "arz": "بتعلى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It falls",
+              "ar": "تنخفض",
+              "arz": "بتقل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays the same",
+              "ar": "تبقى كما هي",
+              "arz": "بتفضل زي ما هي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It doubles",
+              "ar": "تتضاعف",
+              "arz": "بتتضاعف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The number of pounds is unchanged but each pound buys less, so purchasing power falls.",
+          "ar": "عدد الجنيهات لم يتغير لكن كل جنيه يشتري أقل، فتنخفض القوة الشرائية.",
+          "arz": "عدد الجنيهات ماتغيرش بس كل جنيه بيشتري أقل، فالقوة الشرائية بتقل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does starting early matter for compound growth?",
+          "ar": "لماذا يهم البدء المبكر في النمو المتراكم؟",
+          "arz": "ليه البداية المبكرة بتهم في النمو المتراكم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because rates are always higher for young people",
+              "ar": "لأن المعدلات دائمًا أعلى للشباب",
+              "arz": "لأن المعدلات دايمًا أعلى للشباب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because returns begin earning returns for more years",
+              "ar": "لأن العوائد تبدأ في كسب عوائد لسنوات أكثر",
+              "arz": "لأن العوائد بتبدأ تكسب عوائد لسنين أكتر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because inflation stops",
+              "ar": "لأن التضخم يتوقف",
+              "arz": "لأن التضخم بيقف"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because deposits are tax free",
+              "ar": "لأن الودائع معفاة من الضرائب",
+              "arz": "لأن الودائع معفية من الضرايب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Each year's return joins the balance and earns too, so extra years multiply the effect more than extra deposits do.",
+          "ar": "عائد كل سنة ينضم إلى الرصيد ويكسب بدوره، فالسنوات الإضافية تضاعف الأثر أكثر من الإيداعات الإضافية.",
+          "arz": "عائد كل سنة بينضم للرصيد وبيكسب بدوره، فالسنين الزيادة بتضاعف الأثر أكتر من الإيداعات الزيادة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u3.l3.quiz",
+    "lessonId": "finance.sec2.u3.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An offer is 500 per month for 12 months for an item that costs 5200 cash. What is the cost of buying on credit?",
+          "ar": "عرض بـ500 شهريًّا لمدة 12 شهرًا لسلعة سعرها النقدي 5200. ما تكلفة الشراء بالآجل؟",
+          "arz": "عرض بـ 500 في الشهر لمدة 12 شهر لسلعة سعرها كاش 5200. تكلفة الشراء بالآجل كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Zero",
+              "ar": "صفر",
+              "arz": "صفر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "800",
+              "ar": "800",
+              "arz": "800"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "500",
+              "ar": "500",
+              "arz": "500"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "5200",
+              "ar": "5200",
+              "arz": "5200"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Twelve payments total 6000, which is 800 more than the cash price. That difference is the real cost of the credit.",
+          "ar": "مجموع الدفعات الاثنتي عشرة 6000، أي 800 أكثر من السعر النقدي. وهذا الفرق هو التكلفة الحقيقية للآجل.",
+          "arz": "مجموع الدفعات الاتناشر 6000، يعني 800 أكتر من سعر الكاش. والفرق ده هو التكلفة الحقيقية للآجل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which contract term most increases your risk after signing?",
+          "ar": "أي شرط في العقد يزيد مخاطرتك أكثر بعد التوقيع؟",
+          "arz": "أنهي شرط في العقد بيزوّد مخاطرتك أكتر بعد التوقيع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A fixed total amount",
+              "ar": "مبلغ إجمالي ثابت",
+              "arz": "مبلغ إجمالي ثابت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A clause allowing the lender to change the rate unilaterally",
+              "ar": "بند يتيح للمقرض تغيير المعدل من طرف واحد",
+              "arz": "بند بيسمح للمقرض يغيّر المعدل من طرف واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A stated payment date",
+              "ar": "تاريخ سداد محدد",
+              "arz": "تاريخ سداد محدد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A copy for each side",
+              "ar": "نسخة لكل طرف",
+              "arz": "نسخة لكل طرف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A unilateral change clause moves risk to you after signature, because your obligation can grow while your income does not.",
+          "ar": "بند التغيير من طرف واحد ينقل المخاطرة إليك بعد التوقيع، لأن التزامك قد يزيد بينما دخلك لا يزيد.",
+          "arz": "بند التغيير من طرف واحد بينقل المخاطرة عليك بعد التوقيع، لأن التزامك ممكن يزيد ودخلك مايزيدش."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a late-paid phone bill matter later?",
+          "ar": "لماذا تهم فاتورة هاتف مدفوعة متأخرة لاحقًا؟",
+          "arz": "ليه فاتورة موبايل اتأخر دفعها بتهم بعدين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It does not matter at all",
+              "ar": "لا تهم إطلاقًا",
+              "arz": "مابتهمش خالص"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It becomes part of the record lenders review",
+              "ar": "تصبح جزءًا من السجل الذي يراجعه المقرضون",
+              "arz": "بتبقى جزء من السجل اللي المقرضين بيراجعوه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It cancels all contracts",
+              "ar": "تلغي كل العقود",
+              "arz": "بتلغي كل العقود"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It raises your salary",
+              "ar": "ترفع راتبك",
+              "arz": "بترفع راتبك"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Repayment history is the evidence a lender uses, so small late payments shape future access and cost.",
+          "ar": "سجل السداد هو الدليل الذي يستخدمه المقرض، فتأخيرات صغيرة تشكل إمكانية الاقتراض مستقبلًا وتكلفته.",
+          "arz": "سجل السداد هو الدليل اللي المقرض بيستخدمه، فتأخيرات صغيرة بتشكل إمكانية الاقتراض بعدين وتكلفته."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u3.l4.quiz",
+    "lessonId": "finance.sec2.u3.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which column set is the minimum for the tracker in this activity?",
+          "ar": "أي مجموعة أعمدة هي الحد الأدنى للمتتبع في هذا النشاط؟",
+          "arz": "أنهي مجموعة أعمدة هي الحد الأدنى للمتتبع في النشاط ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Date, description, category, amount",
+              "ar": "التاريخ، الوصف، الفئة، المبلغ",
+              "arz": "التاريخ، الوصف، الفئة، المبلغ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Name, address, phone",
+              "ar": "الاسم، العنوان، الهاتف",
+              "arz": "الاسم، العنوان، الموبايل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Income only",
+              "ar": "الدخل فقط",
+              "arz": "الدخل بس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Bank, branch, signature",
+              "ar": "البنك، الفرع، التوقيع",
+              "arz": "البنك، الفرع، التوقيع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Those four let you total by category and review by date, which is what the second sheet needs.",
+          "ar": "هذه الأربعة تتيح الجمع حسب الفئة والمراجعة حسب التاريخ، وهو ما تحتاجه الورقة الثانية.",
+          "arz": "الأربعة دول بيخلوك تجمع حسب الفئة وتراجع حسب التاريخ، وده اللي الورقة التانية محتاجاه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is a usable reading of the data?",
+          "ar": "أي جملة قراءة قابلة للاستخدام للبيانات؟",
+          "arz": "أنهي جملة قراية قابلة للاستخدام للبيانات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I spend too much.",
+              "ar": "أنفق كثيرًا.",
+              "arz": "بصرف كتير."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Transport was 22 per cent of the month, two thirds of it in the last week.",
+              "ar": "المواصلات 22 في المائة من الشهر وثلثاها في الأسبوع الأخير.",
+              "arz": "المواصلات 22 في المية من الشهر وتلتينها في الأسبوع الأخير."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Money is difficult.",
+              "ar": "المال صعب.",
+              "arz": "الفلوس صعبة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "I should earn more.",
+              "ar": "يجب أن أكسب أكثر.",
+              "arz": "لازم أكسب أكتر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A reading names a category, a share and a pattern, which is what a decision can be built on.",
+          "ar": "القراءة تسمي فئة ونصيبًا ونمطًا، وهذا ما يمكن بناء قرار عليه.",
+          "arz": "القراية بتسمّي فئة ونصيب ونمط، وده اللي ينفع تبني عليه قرار."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why keep the tracker for a second month?",
+          "ar": "لماذا تحتفظ بالمتتبع لشهر ثانٍ؟",
+          "arz": "ليه تحتفظ بالمتتبع لشهر تاني؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To double the number of rows",
+              "ar": "لمضاعفة عدد الصفوف",
+              "arz": "عشان تضاعف عدد الصفوف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because a trend is more informative than a single month",
+              "ar": "لأن الاتجاه أكثر إفادة من شهر واحد",
+              "arz": "لأن الاتجاه بيفيد أكتر من شهر واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because formulas stop working after a month",
+              "ar": "لأن المعادلات تتوقف بعد شهر",
+              "arz": "لأن المعادلات بتقف بعد شهر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "To avoid budgeting",
+              "ar": "لتجنب الموازنة",
+              "arz": "عشان تتجنب الموازنة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One month shows what happened; two months begin to show what repeats, which is what a plan can act on.",
+          "ar": "شهر واحد يبيّن ما حدث؛ وشهران يبدآن في إظهار ما يتكرر، وهذا ما يمكن للخطة أن تتعامل معه.",
+          "arz": "شهر واحد بيوضّح اللي حصل؛ وشهرين بيبدأوا يوضّحوا اللي بيتكرر، وده اللي الخطة تقدر تتعامل معاه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u4.l1.quiz",
+    "lessonId": "finance.sec2.u4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What are the three parts of entrepreneurship?",
+          "ar": "ما الأجزاء الثلاثة لريادة الأعمال؟",
+          "arz": "التلات أجزاء لريادة الأعمال إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An idea, resources and acceptance of risk",
+              "ar": "فكرة وموارد وقبول للمخاطرة",
+              "arz": "فكرة وموارد وقبول للمخاطرة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A loan, a licence and a shop",
+              "ar": "قرض وترخيص ومحل",
+              "arz": "قرض وترخيص ومحل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Advertising, discounts and staff",
+              "ar": "إعلان وخصومات وعمال",
+              "arz": "إعلان وخصومات وعمال"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Tax, insurance and savings",
+              "ar": "ضريبة وتأمين ومدخرات",
+              "arz": "ضريبة وتأمين ومدخرات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Spotting a payable problem, gathering what is needed to solve it, and carrying the risk that it fails.",
+          "ar": "اكتشاف مشكلة قابلة للدفع، وجمع ما يلزم لحلها، وتحمل خطر فشلها.",
+          "arz": "اكتشاف مشكلة تستاهل الدفع، وجمع اللي يلزم لحلها، وتحمّل خطر فشلها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which party decides whether a venture continues to exist?",
+          "ar": "أي طرف يقرر استمرار المشروع في الوجود؟",
+          "arz": "أنهي طرف بيقرر المشروع يكمل ولا لأ؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mentors",
+              "ar": "المرشدون",
+              "arz": "المرشدين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Customers",
+              "ar": "العملاء",
+              "arz": "العملاء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Incubators",
+              "ar": "الحاضنات",
+              "arz": "الحاضنات"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Universities",
+              "ar": "الجامعات",
+              "arz": "الجامعات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Revenue comes from customers, so their decision to pay is what keeps the venture alive. The others help it.",
+          "ar": "الإيراد يأتي من العملاء، فقرارهم بالدفع هو ما يبقي المشروع حيًّا. أما الآخرون فيساعدونه.",
+          "arz": "الإيراد بييجي من العملاء، فقرارهم بالدفع هو اللي بيخلي المشروع عايش. أما الباقيين فبيساعدوه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a social impact of a new venture rather than a financial one?",
+          "ar": "أي مما يلي أثر اجتماعي لمشروع جديد لا مالي؟",
+          "arz": "أنهي حاجة من دول أثر اجتماعي لمشروع جديد مش مالي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its monthly revenue",
+              "ar": "إيراده الشهري",
+              "arz": "إيراده الشهري"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The jobs and skills it creates locally",
+              "ar": "الوظائف والمهارات التي يخلقها محليًّا",
+              "arz": "الوظايف والمهارات اللي بيخلقها محليًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its bank balance",
+              "ar": "رصيده البنكي",
+              "arz": "رصيده البنكي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Its tax filing",
+              "ar": "إقراره الضريبي",
+              "arz": "إقراره الضريبي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Employment, skills and access for excluded groups are social effects, distinct from the venture's own profit.",
+          "ar": "التوظيف والمهارات وإتاحة المنتج لفئات مستبعدة آثار اجتماعية، تختلف عن ربح المشروع نفسه.",
+          "arz": "التوظيف والمهارات وإتاحة المنتج لفئات مستبعدة آثار اجتماعية، مختلفة عن ربح المشروع نفسه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u4.l2.quiz",
+    "lessonId": "finance.sec2.u4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is a revenue model?",
+          "ar": "أي مما يلي نموذج إيراد؟",
+          "arz": "أنهي حاجة من دول نموذج إيراد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A monthly subscription",
+              "ar": "اشتراك شهري",
+              "arz": "اشتراك شهري"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A shop location",
+              "ar": "موقع محل",
+              "arz": "مكان محل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A logo",
+              "ar": "شعار",
+              "arz": "شعار"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A supplier list",
+              "ar": "قائمة موردين",
+              "arz": "قايمة موردين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A revenue model describes how money comes in. Location, logo and suppliers belong to other parts of the model.",
+          "ar": "نموذج الإيراد يصف كيف تأتي النقود. أما الموقع والشعار والموردون فتنتمي إلى أجزاء أخرى من النموذج.",
+          "arz": "نموذج الإيراد بيوصف الفلوس بتيجي إزاي. أما المكان والشعار والموردين فبتنتمي لأجزاء تانية من النموذج."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the main risk of a commission-based model?",
+          "ar": "ما الخطر الرئيس لنموذج العمولة؟",
+          "arz": "الخطر الأساسي لنموذج العمولة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It depends on transaction volume controlled by others.",
+              "ar": "يعتمد على حجم معاملات يتحكم فيه آخرون.",
+              "arz": "بيعتمد على حجم معاملات ناس تانية بتتحكم فيه."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It always loses money per unit.",
+              "ar": "يخسر دائمًا في كل وحدة.",
+              "arz": "بيخسر دايمًا في كل وحدة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It cannot use the internet.",
+              "ar": "لا يستطيع استخدام الإنترنت.",
+              "arz": "مايعرفش يستخدم الإنترنت."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It requires no customers.",
+              "ar": "لا يحتاج عملاء.",
+              "arz": "مابيحتاجش عملاء."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The venture earns a share of someone else's sales, so its income moves with a volume it does not set.",
+          "ar": "يكسب المشروع نصيبًا من مبيعات غيره، فيتحرك دخله مع حجم لا يحدده هو.",
+          "arz": "المشروع بيكسب نصيب من مبيعات حد تاني، فدخله بيتحرك مع حجم مش هو اللي بيحدده."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A venture sells one product at a loss per unit. What happens if sales double?",
+          "ar": "مشروع يبيع منتجًا بخسارة في كل وحدة. ماذا يحدث إذا تضاعفت المبيعات؟",
+          "arz": "مشروع بيبيع منتج بخسارة في كل وحدة. لو المبيعات اتضاعفت بيحصل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Losses double",
+              "ar": "تتضاعف الخسائر",
+              "arz": "الخساير بتتضاعف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Losses disappear",
+              "ar": "تختفي الخسائر",
+              "arz": "الخساير بتختفي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Nothing changes",
+              "ar": "لا شيء يتغير",
+              "arz": "مفيش حاجة بتتغير"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Profit appears",
+              "ar": "يظهر ربح",
+              "arz": "ربح بيظهر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A negative margin per unit scales with volume. Volume only helps once each unit covers its own cost.",
+          "ar": "الهامش السالب للوحدة يتضاعف مع الحجم. والحجم لا يفيد إلا بعد أن تغطي كل وحدة تكلفتها.",
+          "arz": "الهامش السالب للوحدة بيتضاعف مع الحجم. والحجم مايفيدش غير لما كل وحدة تغطي تكلفتها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u4.l3.quiz",
+    "lessonId": "finance.sec2.u4.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Fixed costs are 1000, price per unit is 10 and variable cost per unit is 6. What is the break-even quantity?",
+          "ar": "التكاليف الثابتة 1000 وسعر الوحدة 10 والتكلفة المتغيرة للوحدة 6. ما كمية التعادل؟",
+          "arz": "التكاليف الثابتة 1000 وسعر الوحدة 10 والتكلفة المتغيرة للوحدة 6. كمية التعادل كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "100 units",
+              "ar": "100 وحدة",
+              "arz": "100 وحدة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "250 units",
+              "ar": "250 وحدة",
+              "arz": "250 وحدة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "167 units",
+              "ar": "167 وحدة",
+              "arz": "167 وحدة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "400 units",
+              "ar": "400 وحدة",
+              "arz": "400 وحدة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Contribution is 4 per unit, and 1000 divided by 4 is 250 units.",
+          "ar": "المساهمة 4 للوحدة، و1000 على 4 تساوي 250 وحدة.",
+          "arz": "المساهمة 4 للوحدة، و 1000 على 4 بتساوي 250 وحدة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A venture records a profit but runs out of cash. What is the most likely cause?",
+          "ar": "يسجل مشروع ربحًا لكن النقد ينفد. ما السبب الأرجح؟",
+          "arz": "مشروع بيسجل ربح بس الكاش بيخلص. السبب الأرجح إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its customers pay on credit after its own bills fall due",
+              "ar": "عملاؤه يدفعون بالأجل بعد حلول فواتيره",
+              "arz": "عملاؤه بيدفعوا بالأجل بعد ما فواتيره تحل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It has no fixed costs",
+              "ar": "ليس له تكاليف ثابتة",
+              "arz": "مفيهوش تكاليف ثابتة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its contribution is too high",
+              "ar": "مساهمته مرتفعة جدًّا",
+              "arz": "مساهمته عالية جدًا"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It has too much cash",
+              "ar": "لديه نقد أكثر من اللازم",
+              "arz": "عنده كاش أكتر من اللازم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Revenue is recorded when the sale happens, but the cash arrives later, so timing can empty the account.",
+          "ar": "يُسجل الإيراد عند البيع، لكن النقد يصل لاحقًا، فالتوقيت قد يفرغ الحساب.",
+          "arz": "الإيراد بيتسجل وقت البيع، بس الكاش بيوصل بعدين، فالتوقيت ممكن يفضّي الحساب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does reinvestment mean?",
+          "ar": "ماذا تعني إعادة الاستثمار؟",
+          "arz": "إعادة الاستثمار معناها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Taking all profit out each month",
+              "ar": "سحب كل الربح كل شهر",
+              "arz": "سحب كل الربح كل شهر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Putting part of the profit back into the venture",
+              "ar": "إعادة جزء من الربح إلى المشروع",
+              "arz": "إرجاع جزء من الربح للمشروع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Borrowing more money",
+              "ar": "اقتراض مزيد من المال",
+              "arz": "اقتراض فلوس أكتر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Raising prices",
+              "ar": "رفع الأسعار",
+              "arz": "رفع الأسعار"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It converts profit into capacity, stock or skills, which is how a young venture grows.",
+          "ar": "تحوّل الربح إلى طاقة إنتاجية أو مخزون أو مهارات، وهكذا ينمو المشروع الفتي.",
+          "arz": "بتحوّل الربح لطاقة إنتاج أو مخزون أو مهارات، وكده المشروع الصغير بيكبر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u4.l4.quiz",
+    "lessonId": "finance.sec2.u4.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which customer description is usable in a plan?",
+          "ar": "أي وصف للعميل يصلح في خطة؟",
+          "arz": "أنهي وصف للعميل ينفع في خطة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Everyone",
+              "ar": "الجميع",
+              "arz": "الكل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Young people",
+              "ar": "الشباب",
+              "arz": "الشباب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Students at my school who buy coffee before the first class",
+              "ar": "طلاب مدرستي الذين يشتروا القهوة قبل الحصة الأولى",
+              "arz": "طلبة مدرستي اللي بيشتروا قهوة قبل الحصة الأولى"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The market",
+              "ar": "السوق",
+              "arz": "السوق"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A usable description can be counted and found. The others cannot be tested.",
+          "ar": "الوصف الصالح يمكن عده وإيجاده. أما البقية فلا يمكن اختبارها.",
+          "arz": "الوصف اللي ينفع ينفع تعدّه وتلاقيه. أما الباقي فماينفعش تختبره."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should the first test of a venture be?",
+          "ar": "ما الذي يجب أن يكون أول اختبار للمشروع؟",
+          "arz": "أول اختبار للمشروع لازم يكون إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Opening three branches",
+              "ar": "فتح ثلاثة فروع",
+              "arz": "فتح تلات فروع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The cheapest experiment that shows whether customers pay",
+              "ar": "أرخص تجربة تُظهر هل يدفع العملاء",
+              "arz": "أرخص تجربة توضّح العملاء بيدفعوا ولا لأ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Hiring a full team",
+              "ar": "تعيين فريق كامل",
+              "arz": "تعيين فريق كامل"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A large advertising campaign",
+              "ar": "حملة إعلانية كبيرة",
+              "arz": "حملة إعلانات كبيرة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A cheap decisive test answers the central question before money is committed at scale.",
+          "ar": "الاختبار الرخيص الحاسم يجيب عن السؤال المحوري قبل الالتزام بمال كبير.",
+          "arz": "الاختبار الرخيص الحاسم بيجاوب على السؤال المحوري قبل ما تلتزم بفلوس كبيرة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why give a range and a source for a price in the plan?",
+          "ar": "لماذا تذكر نطاقًا ومصدرًا للسعر في الخطة؟",
+          "arz": "ليه تذكر مدى ومصدر للسعر في الخطة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To make the plan longer",
+              "ar": "لجعل الخطة أطول",
+              "arz": "عشان الخطة تبقى أطول"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "So a reader can check it and trust the rest",
+              "ar": "ليتمكن القارئ من التحقق منه والثقة بالباقي",
+              "arz": "عشان القاري يقدر يتأكد منه ويثق في الباقي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To avoid giving a price",
+              "ar": "لتجنب إعطاء سعر",
+              "arz": "عشان تتجنب تدّي سعر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because ranges are always cheaper",
+              "ar": "لأن النطاقات دائمًا أرخص",
+              "arz": "لأن المديات دايمًا أرخص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A checkable figure supports the plan's credibility; a precise invented one destroys it.",
+          "ar": "الرقم القابل للتحقق يدعم مصداقية الخطة، والرقم المختلق الدقيق يهدمها.",
+          "arz": "الرقم اللي ينفع تتأكد منه بيدعم مصداقية الخطة، والرقم المختلق الدقيق بيهدها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u5.l1.quiz",
+    "lessonId": "finance.sec2.u5.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the essential difference between saving and investing?",
+          "ar": "ما الفرق الجوهري بين الادخار والاستثمار؟",
+          "arz": "الفرق الجوهري بين الادخار والاستثمار إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Saving accepts fluctuation; investing does not.",
+              "ar": "الادخار يقبل التقلب والاستثمار لا.",
+              "arz": "الادخار بيقبل التقلب والاستثمار لأ."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Saving preserves money needed soon; investing accepts fluctuation for growth.",
+              "ar": "الادخار يحفظ مالًا تحتاجه قريبًا والاستثمار يقبل التقلب مقابل النمو.",
+              "arz": "الادخار بيحفظ فلوس هتحتاجها قريب والاستثمار بيقبل التقلب مقابل النمو."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Saving earns no interest ever.",
+              "ar": "الادخار لا يكسب فائدة أبدًا.",
+              "arz": "الادخار مايكسبش فايدة عمره."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Investing is illegal without a bank.",
+              "ar": "الاستثمار غير قانوني دون بنك.",
+              "arz": "الاستثمار مش قانوني من غير بنك."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Purpose separates them: near-term money must be preserved, longer-term money can accept fluctuation to grow.",
+          "ar": "الغرض يفصلهما: مال المدى القريب يجب حفظه، ومال المدى الأطول يمكنه قبول التقلب لينمو.",
+          "arz": "الغرض بيفصلهم: فلوس المدى القريب لازم تتحفظ، وفلوس المدى الأطول تقدر تقبل التقلب عشان تنمو."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An offer promises a high return with no possibility of loss. What should you conclude?",
+          "ar": "عرض يوعد بعائد مرتفع بلا احتمال خسارة. ماذا تستنتج؟",
+          "arz": "عرض بيوعد بعائد عالي من غير احتمال خسارة. تستنتج إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is the best investment available.",
+              "ar": "إنه أفضل استثمار متاح.",
+              "arz": "ده أحسن استثمار متاح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The risk is being carried by someone else, and the offer needs scrutiny.",
+              "ar": "إن المخاطرة يحملها شخص آخر وأن العرض يحتاج تمحيصًا.",
+              "arz": "المخاطرة شايلها حد تاني والعرض محتاج تمحيص."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Risk and return are unrelated.",
+              "ar": "إن المخاطرة والعائد غير مرتبطين.",
+              "arz": "المخاطرة والعائد مش مرتبطين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Losses never happen.",
+              "ar": "إن الخسائر لا تحدث أبدًا.",
+              "arz": "الخساير مابتحصلش عمرها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A high expected return without risk is not a free lunch; either the risk is hidden or someone else bears it, and either way it warrants care.",
+          "ar": "عائد مرتفع متوقع بلا مخاطرة ليس وجبة مجانية؛ فإما أن المخاطرة مخفية أو يحملها غيرك، وكلاهما يستدعي الحذر.",
+          "arz": "عائد عالي متوقع من غير مخاطرة مش وجبة مجانية؛ يا المخاطرة مخفية يا حد تاني شايلها، والاتنين بيستدعوا الحذر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a short time horizon make a volatile investment unsuitable?",
+          "ar": "لماذا يجعل الأفق الزمني القصير استثمارًا متقلبًا غير ملائم؟",
+          "arz": "ليه الأفق الزمني القصير بيخلي استثمار متقلب مش مناسب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because volatility is illegal short term.",
+              "ar": "لأن التقلب غير قانوني على المدى القصير.",
+              "arz": "لأن التقلب مش قانوني على المدى القصير."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because a fall becomes a loss if you must sell during it.",
+              "ar": "لأن الهبوط يصبح خسارة إذا اضطررت للبيع خلاله.",
+              "arz": "لأن النزول بيبقى خسارة لو اضطرت تبيع فيه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because returns are fixed.",
+              "ar": "لأن العوائد ثابتة.",
+              "arz": "لأن العوائد ثابتة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because liquidity is always high.",
+              "ar": "لأن السيولة دائمًا مرتفعة.",
+              "arz": "لأن السيولة دايمًا عالية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Holding through a fall allows recovery; being forced to sell turns a temporary fall into a realised loss.",
+          "ar": "الاستمرار في الاحتفاظ خلال الهبوط يتيح التعافي، أما الإجبار على البيع فيحوّل هبوطًا مؤقتًا إلى خسارة محققة.",
+          "arz": "الاستمرار في الاحتفاظ خلال النزول بيسمح بالتعافي، أما الإجبار على البيع فبيحوّل نزول مؤقت لخسارة محققة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u5.l2.quiz",
+    "lessonId": "finance.sec2.u5.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a share represent?",
+          "ar": "ماذا يمثل السهم؟",
+          "arz": "السهم بيمثل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A loan to the company",
+              "ar": "قرضًا للشركة",
+              "arz": "قرض للشركة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A unit of ownership in the company",
+              "ar": "وحدة ملكية في الشركة",
+              "arz": "وحدة ملكية في الشركة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A guaranteed fixed return",
+              "ar": "عائدًا ثابتًا مضمونًا",
+              "arz": "عائد ثابت مضمون"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A bank deposit",
+              "ar": "وديعة بنكية",
+              "arz": "وديعة بنكية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A share is equity, not debt: the holder owns a fraction and shares the risk of the business.",
+          "ar": "السهم ملكية لا دين: حامله يملك جزءًا ويشارك في مخاطرة النشاط.",
+          "arz": "السهم ملكية مش دين: حامله بيملك جزء وبيشارك في مخاطرة الشغل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A company earns a profit and reinvests all of it. What does the shareholder receive now?",
+          "ar": "تحقق شركة ربحًا وتعيد استثماره كله. ماذا يستلم المساهم الآن؟",
+          "arz": "شركة كسبت ربح وبتعيد استثماره كله. المساهم بياخد إيه دلوقتي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A dividend",
+              "ar": "توزيعات نقدية",
+              "arz": "توزيعات نقدية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Nothing in cash, though the share may gain value",
+              "ar": "لا شيء نقدًا، وإن كان السهم قد ترتفع قيمته",
+              "arz": "مفيش كاش، بس السهم ممكن قيمته تعلى"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A fixed interest payment",
+              "ar": "دفعة فائدة ثابتة",
+              "arz": "دفعة فايدة ثابتة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A refund of capital",
+              "ar": "رد لرأس المال",
+              "arz": "رد لراس المال"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "No distribution means no dividend; the gain exists as a higher share price only when sold.",
+          "ar": "لا توزيع يعني لا توزيعات نقدية؛ والمكسب يوجد في صورة سعر سهم أعلى عند البيع فقط.",
+          "arz": "مفيش توزيع يعني مفيش توزيعات؛ والمكسب موجود في صورة سعر سهم أعلى وقت البيع بس."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is holding a single company's share riskier than holding many?",
+          "ar": "لماذا يكون الاحتفاظ بسهم شركة واحدة أكثر مخاطرة من الاحتفاظ بأسهم كثيرة؟",
+          "arz": "ليه الاحتفاظ بسهم شركة واحدة أخطر من الاحتفاظ بأسهم كتير؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because single shares pay no dividends",
+              "ar": "لأن الأسهم المفردة لا توزع",
+              "arz": "لأن الأسهم المفردة مابتوزعش"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the outcome depends on one company's decisions",
+              "ar": "لأن النتيجة تعتمد على قرارات شركة واحدة",
+              "arz": "لأن النتيجة بتعتمد على قرارات شركة واحدة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because exchanges forbid single holdings",
+              "ar": "لأن البورصات تمنع الحيازات المفردة",
+              "arz": "لأن البورصات بتمنع الحيازات المفردة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because prices never change",
+              "ar": "لأن الأسعار لا تتغير أبدًا",
+              "arz": "لأن الأسعار مابتتغيرش عمرها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Concentration puts all the outcome on one set of decisions, while spreading it reduces the effect of any single failure.",
+          "ar": "التركيز يضع النتيجة كلها على مجموعة قرارات واحدة، أما التوزيع فيقلل أثر أي فشل منفرد.",
+          "arz": "التركيز بيحط النتيجة كلها على مجموعة قرارات واحدة، أما التوزيع فبيقلل أثر أي فشل لوحده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u5.l3.quiz",
+    "lessonId": "finance.sec2.u5.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What kind of risk does diversification reduce?",
+          "ar": "أي نوع من المخاطرة يقلله التنويع؟",
+          "arz": "أنهي نوع مخاطرة التنويع بيقلله؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Market risk affecting everything",
+              "ar": "مخاطرة السوق التي تصيب كل شيء",
+              "arz": "مخاطرة السوق اللي بتصيب كل حاجة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Company-specific risk",
+              "ar": "المخاطرة الخاصة بالشركة",
+              "arz": "المخاطرة الخاصة بالشركة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Inflation",
+              "ar": "التضخم",
+              "arz": "التضخم"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Currency risk entirely",
+              "ar": "مخاطرة العملة بالكامل",
+              "arz": "مخاطرة العملة بالكامل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Spreading holdings cancels out individual failures but not a shock that hits the whole market at once.",
+          "ar": "توزيع الحيازات يلغي حالات الفشل الفردية لا الصدمة التي تصيب السوق كله معًا.",
+          "arz": "توزيع الحيازات بيلغي حالات الفشل الفردية مش الصدمة اللي بتصيب السوق كله مع بعض."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which figure best shows whether reported profit is arriving as money?",
+          "ar": "أي رقم يبيّن أفضل هل الربح المعلن يصل في صورة نقود؟",
+          "arz": "أنهي رقم بيوضّح أحسن الربح المعلن بيوصل كاش ولا لأ؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Revenue",
+              "ar": "الإيراد",
+              "arz": "الإيراد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cash from operations",
+              "ar": "النقد من التشغيل",
+              "arz": "الكاش من التشغيل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The share price",
+              "ar": "سعر السهم",
+              "arz": "سعر السهم"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The number of employees",
+              "ar": "عدد العاملين",
+              "arz": "عدد العاملين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Cash from operations shows collection, which profit on paper does not guarantee.",
+          "ar": "النقد من التشغيل يبيّن التحصيل، وهو ما لا يضمنه الربح على الورق.",
+          "arz": "الكاش من التشغيل بيوضّح التحصيل، وده اللي الربح على الورق مايضمنهوش."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A share price falls sharply. What does that alone tell you?",
+          "ar": "ينخفض سعر سهم بشدة. ماذا يخبرك ذلك وحده؟",
+          "arz": "سعر سهم نزل جامد. ده لوحده بيقولك إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The company is now a bargain",
+              "ar": "إن الشركة صفقة رابحة الآن",
+              "arz": "إن الشركة بقت صفقة رابحة دلوقتي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Nothing conclusive; the reason for the fall must be examined",
+              "ar": "لا شيء قاطع؛ يجب فحص سبب الانخفاض",
+              "arz": "مفيش حاجة قاطعة؛ لازم تفحص سبب النزول"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The company has no debt",
+              "ar": "إن الشركة بلا ديون",
+              "arz": "إن الشركة من غير ديون"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Dividends will rise",
+              "ar": "إن التوزيعات سترتفع",
+              "arz": "إن التوزيعات هتعلى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A price is meaningful only against earnings and prospects, so the cause of the fall is the information.",
+          "ar": "السعر لا معنى له إلا مقابل الأرباح والآفاق، فسبب الانخفاض هو المعلومة.",
+          "arz": "السعر ملهوش معنى غير قصاد الأرباح والآفاق، فسبب النزول هو المعلومة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u5.l4.quiz",
+    "lessonId": "finance.sec2.u5.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When should the reasons for an allocation be written?",
+          "ar": "متى يجب كتابة أسباب التوزيع؟",
+          "arz": "إمتى لازم تكتب أسباب التوزيع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "After the prices change",
+              "ar": "بعد تغير الأسعار",
+              "arz": "بعد ما الأسعار تتغير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Before any allocation or price check",
+              "ar": "قبل أي توزيع أو مراجعة سعر",
+              "arz": "قبل أي توزيع أو مراجعة سعر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Only if the price rises",
+              "ar": "فقط إذا ارتفع السعر",
+              "arz": "بس لو السعر علا"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "At the end of the month",
+              "ar": "في نهاية الشهر",
+              "arz": "آخر الشهر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A reason written before the price is evidence of reasoning; one written after is a story fitted to the outcome.",
+          "ar": "السبب المكتوب قبل السعر دليل على الاستدلال، والمكتوب بعده قصة مفصلة على النتيجة.",
+          "arz": "السبب المكتوب قبل السعر دليل على الاستدلال، والمكتوب بعده قصة متفصلة على النتيجة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the review table, which column carries the real lesson?",
+          "ar": "في جدول المراجعة، أي عمود يحمل الدرس الحقيقي؟",
+          "arz": "في جدول المراجعة، أنهي عمود فيه الدرس الحقيقي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The starting price",
+              "ar": "سعر البداية",
+              "arz": "سعر البداية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The ending price",
+              "ar": "سعر النهاية",
+              "arz": "سعر النهاية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Whether the original reason still holds",
+              "ar": "هل السبب الأول ما زال قائمًا",
+              "arz": "السبب الأول لسه قايم ولا لأ"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The company's name",
+              "ar": "اسم الشركة",
+              "arz": "اسم الشركة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The price is an outcome; testing the reason is what improves the reasoning next time.",
+          "ar": "السعر نتيجة؛ واختبار السبب هو ما يحسّن الاستدلال في المرة القادمة.",
+          "arz": "السعر نتيجة؛ واختبار السبب هو اللي بيحسّن الاستدلال المرة الجاية."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the status of this activity?",
+          "ar": "ما صفة هذا النشاط؟",
+          "arz": "النشاط ده صفته إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Investment advice",
+              "ar": "نصيحة استثمارية",
+              "arz": "نصيحة استثمارية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A classroom exercise with imaginary money",
+              "ar": "نشاط صفي بمال خيالي",
+              "arz": "نشاط في الفصل بفلوس خيالية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A savings account",
+              "ar": "حساب توفير",
+              "arz": "حساب توفير"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A guarantee of profit",
+              "ar": "ضمان للربح",
+              "arz": "ضمان للربح"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "No money changes hands and nothing in it recommends a purchase; its purpose is practising reasoning.",
+          "ar": "لا مال ينتقل ولا شيء فيه يوصي بشراء؛ غرضه التمرن على الاستدلال.",
+          "arz": "مفيش فلوس بتنتقل ومفيش فيه حاجة بتوصي بشراء؛ غرضه التمرين على الاستدلال."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u6.l1.quiz",
+    "lessonId": "finance.sec2.u6.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is usage-based pricing in AI services?",
+          "ar": "ما التسعير بحسب الاستخدام في خدمات الذكاء الاصطناعي؟",
+          "arz": "التسعير حسب الاستخدام في خدمات الذكاء الاصطناعي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A fixed monthly fee for everyone",
+              "ar": "رسم شهري ثابت للجميع",
+              "arz": "رسم شهري ثابت للكل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Charging per request, token or minute",
+              "ar": "التقاضي لكل طلب أو وحدة معالجة أو دقيقة",
+              "arz": "التحصيل لكل طلب أو وحدة معالجة أو دقيقة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A one-off purchase",
+              "ar": "شراء لمرة واحدة",
+              "arz": "شراء مرة واحدة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Free access forever",
+              "ar": "وصول مجاني للأبد",
+              "arz": "وصول مجاني للأبد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It ties the price to consumption, which matches the cost structure of an AI service.",
+          "ar": "إنه يربط السعر بالاستهلاك، وهذا يطابق هيكل تكلفة خدمة الذكاء الاصطناعي.",
+          "arz": "بيربط السعر بالاستهلاك، وده بيطابق هيكل تكلفة خدمة الذكاء الاصطناعي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is computing power a dominant cost for AI companies?",
+          "ar": "لماذا تكون القدرة الحسابية تكلفة مسيطرة لشركات الذكاء الاصطناعي؟",
+          "arz": "ليه القدرة الحسابية تكلفة مسيطرة لشركات الذكاء الاصطناعي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because every request consumes it and training needs a large amount",
+              "ar": "لأن كل طلب يستهلكها والتدريب يحتاج قدرًا كبيرًا منها",
+              "arz": "لأن كل طلب بيستهلكها والتدريب محتاج قدر كبير منها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it is free",
+              "ar": "لأنها مجانية",
+              "arz": "لأنها مجانية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it is only needed once",
+              "ar": "لأنها مطلوبة مرة واحدة فقط",
+              "arz": "لأنها مطلوبة مرة واحدة بس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because users bring their own",
+              "ar": "لأن المستخدمين يجلبونها معهم",
+              "arz": "لأن المستخدمين بيجيبوها معاهم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Serving each request and training each model both consume purchased, housed and cooled computing capacity.",
+          "ar": "خدمة كل طلب وتدريب كل نموذج تستهلكان قدرة حسابية مشتراة ومسكَّنة ومبردة.",
+          "arz": "خدمة كل طلب وتدريب كل نموذج بيستهلكوا قدرة حسابية مشتراة وموضوعة ومبرّدة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does unit economics mean here?",
+          "ar": "ماذا يعني اقتصاد الوحدة هنا؟",
+          "arz": "اقتصاد الوحدة معناه إيه هنا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Total revenue of the company",
+              "ar": "إجمالي إيراد الشركة",
+              "arz": "إجمالي إيراد الشركة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The cost of serving one request against the price charged for it",
+              "ar": "تكلفة خدمة الطلب الواحد مقابل سعره",
+              "arz": "تكلفة خدمة الطلب الواحد قصاد سعره"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The number of employees",
+              "ar": "عدد العاملين",
+              "arz": "عدد العاملين"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The age of the company",
+              "ar": "عمر الشركة",
+              "arz": "عمر الشركة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It is the per-unit relationship between cost and price, and a negative one gets worse as volume grows.",
+          "ar": "إنه العلاقة للوحدة بين التكلفة والسعر، والعلاقة السالبة تسوء مع نمو الحجم.",
+          "arz": "هي العلاقة للوحدة بين التكلفة والسعر، والعلاقة السالبة بتسوء مع نمو الحجم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "finance.sec2.u6.l2.quiz",
+    "lessonId": "finance.sec2.u6.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which describes AI's first effect on work?",
+          "ar": "أي مما يلي يصف أول أثر للذكاء الاصطناعي على العمل؟",
+          "arz": "أنهي حاجة بتوصف أول أثر للذكاء الاصطناعي على الشغل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It deletes whole jobs immediately",
+              "ar": "يحذف وظائف كاملة فورًا",
+              "arz": "بيشيل وظايف كاملة على طول"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It changes tasks within jobs",
+              "ar": "يغيّر المهام داخل الوظائف",
+              "arz": "بيغيّر المهام جوّه الوظايف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has no effect",
+              "ar": "لا أثر له",
+              "arz": "مفيش له أثر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It only affects factories",
+              "ar": "يؤثر في المصانع فقط",
+              "arz": "بيأثر في المصانع بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Tasks are automated first, and the job changes shape around the remaining and new tasks.",
+          "ar": "المهام تُؤتمت أولًا، وتتغير الوظيفة حول المهام المتبقية والجديدة.",
+          "arz": "المهام بتتأتمت الأول، والوظيفة بتتغير حوالين المهام الباقية والجديدة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A call that sounds like your manager asks for an urgent transfer and asks you to keep it quiet. What do you do?",
+          "ar": "مكالمة تبدو كمديرك تطلب تحويلًا عاجلًا وتطلب منك إبقاءه سرًّا. ماذا تفعل؟",
+          "arz": "مكالمة بتبان من مديرك بتطلب تحويل عاجل وبتقولك تخليه سر. تعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Transfer immediately to be safe",
+              "ar": "تحوّل فورًا للاحتياط",
+              "arz": "تحوّل على طول للاحتياط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Stop and verify through a channel you already trust",
+              "ar": "تتوقف وتتحقق عبر قناة تثق بها أصلًا",
+              "arz": "توقف وتتأكد عن طريق قناة واثق فيها أصلاً"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Reply asking for a written request on the same channel",
+              "ar": "ترد بطلب مكتوب على القناة نفسها",
+              "arz": "ترد وتطلب طلب مكتوب على نفس القناة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Ask a friend what they think",
+              "ar": "تسأل صديقًا برأيه",
+              "arz": "تسأل صاحبك رأيه إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Urgency plus secrecy plus an unusual channel are the pattern of impersonation fraud, so the check must use a separate trusted channel.",
+          "ar": "الاستعجال مع السرية مع قناة غير معتادة نمط احتيال انتحال، فالتحقق يجب أن يستخدم قناة موثوقة منفصلة.",
+          "arz": "الاستعجال مع السرية مع قناة غير معتادة نمط احتيال انتحال، فالتحقق لازم يستخدم قناة موثوقة منفصلة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An AI assistant gives a precise-looking figure for a company's profit. What should you do before using it?",
+          "ar": "يعطي مساعد ذكاء اصطناعي رقمًا دقيق المظهر لأرباح شركة. ماذا تفعل قبل استخدامه؟",
+          "arz": "مساعد ذكاء اصطناعي بيدي رقم دقيق المنظر لأرباح شركة. تعمل إيه قبل ما تستخدمه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Use it because it looks precise",
+              "ar": "تستخدمه لأنه يبدو دقيقًا",
+              "arz": "تستخدمه لأنه بيبان دقيق"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Check it against a primary source such as the company's report",
+              "ar": "تتحقق منه مقابل مصدر أساسي كتقرير الشركة",
+              "arz": "تتأكد منه قصاد مصدر أساسي زي تقرير الشركة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Round it and use it",
+              "ar": "تقرّبه وتستخدمه",
+              "arz": "تقرّبه وتستخدمه"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Ask the same assistant again",
+              "ar": "تسأل المساعد نفسه مرة أخرى",
+              "arz": "تسأل نفس المساعد تاني"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Fluency is not accuracy. A figure that will drive a decision must come from a source that owns the fact.",
+          "ar": "الطلاقة ليست الدقة. فالرقم الذي سيقود قرارًا يجب أن يأتي من مصدر يملك الحقيقة.",
+          "arz": "الطلاقة مش الدقة. الرقم اللي هيقود قرار لازم ييجي من مصدر بيملك الحقيقة."
+        }
+      }
+    ]
+  }
+]

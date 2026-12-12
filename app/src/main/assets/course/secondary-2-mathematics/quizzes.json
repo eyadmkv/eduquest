@@ -1,0 +1,2626 @@
+[
+  {
+    "id": "math.sec2.u1.l1.quiz",
+    "lessonId": "math.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the correct first step in proving directly that if n is odd then n squared is odd?",
+          "ar": "ما الخطوة الأولى الصحيحة في البرهان المباشر على أن مربع العدد الفردي فردي؟",
+          "arz": "إيه أول خطوة صح في البرهان المباشر إن مربع الفردي فردي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Assume n squared is even.",
+              "ar": "افترض أن n² زوجي.",
+              "arz": "افترض إن n² زوجي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Write n = 2k + 1 for some integer k.",
+              "ar": "اكتب n = 2k + 1 لعدد صحيح k.",
+              "arz": "اكتب n = 2k + 1 لعدد صحيح k."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Test n = 3 and n = 5.",
+              "ar": "اختبر n = 3 و n = 5.",
+              "arz": "جرّب n = 3 و n = 5."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Assume n = 2k.",
+              "ar": "افترض أن n = 2k.",
+              "arz": "افترض إن n = 2k."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A direct proof begins from the hypothesis. 'n is odd' means n = 2k + 1 by definition, and the rest follows by algebra.",
+          "ar": "البرهان المباشر يبدأ من الفرض. و«n فردي» تعني بحسب التعريف n = 2k + 1، والباقي يتبع جبريًّا.",
+          "arz": "البرهان المباشر بيبدأ من الفرض. و«n فردي» معناها بحسب التعريف n = 2k + 1، والباقي بيتبع جبريًا."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which single statement refutes 'every prime number is odd'?",
+          "ar": "أي عبارة واحدة تنقض «كل عدد أولي فردي»؟",
+          "arz": "أنهي عبارة واحدة تنقض «كل عدد أولي فردي»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 is prime and odd.",
+              "ar": "٣ أولي وفردي.",
+              "arz": "٣ أولي وفردي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2 is prime and even.",
+              "ar": "٢ أولي وزوجي.",
+              "arz": "٢ أولي وزوجي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "9 is odd and not prime.",
+              "ar": "٩ فردي وغير أولي.",
+              "arz": "٩ فردي ومش أولي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "All primes are greater than 1.",
+              "ar": "كل الأعداد الأولية أكبر من ١.",
+              "arz": "كل الأعداد الأولية أكبر من ١."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One counterexample is enough to refute a universal statement, and 2 is the only even prime, so it does the job.",
+          "ar": "مثال مضاد واحد يكفي لنقض عبارة كلية، والعدد 2 هو الأولي الزوجي الوحيد، فهو يكفي.",
+          "arz": "مثال مضاد واحد بيكفي لنقض عبارة كلية، والعدد 2 هو الأولي الزوجي الوحيد، فهو بيكفي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does a proof by contradiction that root 2 is irrational begin?",
+          "ar": "كيف يبدأ البرهان بالتناقض على أن جذر 2 عدد غير نسبي؟",
+          "arz": "برهان التناقض إن جذر 2 غير نسبي بيبدأ إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Assume root 2 is irrational.",
+              "ar": "افترض أن جذر 2 غير نسبي.",
+              "arz": "افترض إن جذر 2 غير نسبي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Assume root 2 = a/b where a and b are integers with no common factor.",
+              "ar": "افترض أن جذر 2 = a/b حيث a و b عددان صحيحان لا عامل مشترك بينهما.",
+              "arz": "افترض إن جذر 2 = a/b حيث a و b عددين صحيحين مفيش عامل مشترك بينهم."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Calculate root 2 on a calculator.",
+              "ar": "احسب جذر 2 بالآلة الحاسبة.",
+              "arz": "احسب جذر 2 بالآلة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Show that root 2 is about 1.414.",
+              "ar": "بيّن أن جذر 2 يقارب 1.414.",
+              "arz": "وضّح إن جذر 2 حوالي 1.414."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The proof assumes the opposite of the claim, in the strongest form: a fraction in lowest terms. The contradiction comes from showing that a and b must share a factor.",
+          "ar": "يفترض البرهان نقيض الدعوى في أقوى صورها: كسر في أبسط صورة. ويأتي التناقض من إثبات أن a و b لا بد أن يشتركا في عامل.",
+          "arz": "البرهان بيفترض عكس الدعوى في أقوى صورة: كسر في أبسط صورة. والتناقض بييجي من إثبات إن a و b لازم يشتركوا في عامل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u1.l2.quiz",
+    "lessonId": "math.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement is false and needs a counterexample?",
+          "ar": "أي العبارات الآتية خاطئة وتحتاج مثالًا مضادًّا؟",
+          "arz": "أنهي عبارة غلط ومحتاجة مثال مضاد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The sum of two even integers is even.",
+              "ar": "مجموع عددين زوجيين زوجي.",
+              "arz": "مجموع عددين زوجيين زوجي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The sum of two odd integers is odd.",
+              "ar": "مجموع عددين فرديين فردي.",
+              "arz": "مجموع عددين فرديين فردي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The product of two odd integers is odd.",
+              "ar": "حاصل ضرب عددين فرديين فردي.",
+              "arz": "حاصل ضرب عددين فرديين فردي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The product of two even integers is even.",
+              "ar": "حاصل ضرب عددين زوجيين زوجي.",
+              "arz": "حاصل ضرب عددين زوجيين زوجي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "3 + 5 = 8, which is even. The other three are true and provable by writing each integer in the form 2k or 2k + 1.",
+          "ar": "٣ + ٥ = ٨ وهو زوجي. والثلاث الأخرى صحيحة ويمكن إثباتها بكتابة كل عدد على الصورة 2k أو 2k + 1.",
+          "arz": "٣ + ٥ = ٨ وهو زوجي. والتلاتة التانيين صح وممكن نثبتهم بكتابة كل عدد على صورة 2k أو 2k + 1."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How do you prove that n squared plus n is even for every integer n?",
+          "ar": "كيف تثبت أن n² + n زوجي لكل عدد صحيح n؟",
+          "arz": "إزاي تثبت إن n² + n زوجي لكل عدد صحيح n؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Test n = 1, 2 and 3.",
+              "ar": "اختبر n = 1 و2 و3.",
+              "arz": "تجرّب n = 1 و 2 و 3."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Factorise to n(n + 1) and use cases: n even or n odd.",
+              "ar": "حلّل إلى n(n + 1) واستخدم الحالات: n زوجي أو فردي.",
+              "arz": "تحلّل لـ n(n + 1) وتستخدم الحالات: n زوجي أو فردي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Assume the statement is false and stop there.",
+              "ar": "افترض أن العبارة خاطئة وتوقف عند ذلك.",
+              "arz": "تفترض العبارة غلط وتقف عند كده."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Draw a graph of the expression.",
+              "ar": "ارسم تمثيلًا بيانيًّا للمقدار.",
+              "arz": "ترسم التمثيل البياني للمقدار."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The factorised form exposes the structure: one of any two consecutive integers is even. Cases then cover every integer without gaps.",
+          "ar": "الصورة المحللة تكشف البنية: أحد أي عددين متتاليين زوجي. والحالات بعد ذلك تغطي كل الأعداد دون ثغرات.",
+          "arz": "الصورة المحللة بتكشف البنية: واحد من أي عددين ورا بعض زوجي. والحالات بعد كده بتغطي كل الأعداد من غير ثغرات."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the counterexample to 'if x squared equals 9 then x equals 3'?",
+          "ar": "ما المثال المضاد لـ«إذا كان x² = 9 فإن x = 3»؟",
+          "arz": "إيه المثال المضاد لـ«لو x² = 9 يبقى x = 3»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "x = 9",
+              "ar": "x = 9",
+              "arz": "x = 9"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x = -3",
+              "ar": "x = -3",
+              "arz": "x = -3"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "x = 0",
+              "ar": "x = 0",
+              "arz": "x = 0"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "x = 81",
+              "ar": "x = 81",
+              "arz": "x = 81"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "(-3) squared = 9, so the hypothesis holds while the conclusion fails. The implication would need to read x = 3 or x = -3.",
+          "ar": "(-3)² = 9، فالفرض يتحقق والنتيجة لا تتحقق. وكان يلزم أن تكون النتيجة x = 3 أو x = -3.",
+          "arz": "(-3)² = 9، فالفرض بيتحقق والنتيجة ماتتحققش. وكان لازم النتيجة تكون x = 3 أو x = -3."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u2.l1.quiz",
+    "lessonId": "math.sec2.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the arithmetic sequence 5, 8, 11, ..., what is the 10th term?",
+          "ar": "في المتتابعة الحسابية 5، 8، 11، ... ما الحد العاشر؟",
+          "arz": "في المتتابعة الحسابية 5، 8، 11، ... إيه الحد العاشر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "29",
+              "ar": "29",
+              "arz": "29"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "30",
+              "ar": "30",
+              "arz": "30"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "32",
+              "ar": "32",
+              "arz": "32"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "35",
+              "ar": "35",
+              "arz": "35"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "a = 5 and d = 3, so a_10 = 5 + 9 × 3 = 32. Choosing 35 means adding d ten times instead of nine.",
+          "ar": "a = 5 و d = 3، إذن a_10 = 5 + 9 × 3 = 32. واختيار 35 يعني إضافة d عشر مرات بدل تسع.",
+          "arz": "a = 5 و d = 3، يبقى a_10 = 5 + 9 × 3 = 32. واختيار 35 معناه إنك ضفت d عشر مرات بدل تسع."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the sum of the integers from 1 to 100?",
+          "ar": "ما مجموع الأعداد الصحيحة من 1 إلى 100؟",
+          "arz": "إيه مجموع الأعداد الصحيحة من 1 لـ 100؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5000",
+              "ar": "5000",
+              "arz": "5000"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5050",
+              "ar": "5050",
+              "arz": "5050"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "5500",
+              "ar": "5500",
+              "arz": "5500"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "10100",
+              "ar": "10100",
+              "arz": "10100"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "S_100 = (100/2)(1 + 100) = 50 × 101 = 5050.",
+          "ar": "S_100 = (100/2)(1 + 100) = 50 × 101 = 5050.",
+          "arz": "S_100 = (100/2)(1 + 100) = 50 × 101 = 5050."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sequence is arithmetic?",
+          "ar": "أي المتتابعات الآتية حسابية؟",
+          "arz": "أنهي متتابعة من دول حسابية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2, 4, 8, 16",
+              "ar": "2، 4، 8، 16",
+              "arz": "2، 4، 8، 16"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3, 7, 11, 15",
+              "ar": "3، 7، 11، 15",
+              "arz": "3، 7، 11، 15"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1, 4, 9, 16",
+              "ar": "1، 4، 9، 16",
+              "arz": "1، 4، 9، 16"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1, 1, 2, 3",
+              "ar": "1، 1، 2، 3",
+              "arz": "1، 1، 2، 3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The differences are all 4. The first is geometric with ratio 2, the third has differences 3, 5, 7, and the fourth has differences 0, 1, 1.",
+          "ar": "الفروق كلها 4. الأولى هندسية بأساس 2، والثالثة فروقها 3 و5 و7، والرابعة فروقها 0 و1 و1.",
+          "arz": "الفروق كلها 4. الأولى هندسية بأساس 2، والتالتة فروقها 3 و 5 و 7، والرابعة فروقها 0 و 1 و 1."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u2.l2.quiz",
+    "lessonId": "math.sec2.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the 6th term of 3, 6, 12, 24, ...?",
+          "ar": "ما الحد السادس في 3، 6، 12، 24، ...؟",
+          "arz": "إيه الحد السادس في 3، 6، 12، 24، ...؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "48",
+              "ar": "48",
+              "arz": "48"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "96",
+              "ar": "96",
+              "arz": "96"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "192",
+              "ar": "192",
+              "arz": "192"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "63",
+              "ar": "63",
+              "arz": "63"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "a = 3 and r = 2, so a_6 = 3 × 2^5 = 96. The value 48 is the fifth term, which is the usual slip.",
+          "ar": "a = 3 و r = 2، إذن a_6 = 3 × 2^5 = 96. والقيمة 48 هي الحد الخامس، وهو الخطأ المعتاد.",
+          "arz": "a = 3 و r = 2، يبقى a_6 = 3 × 2^5 = 96. والقيمة 48 هي الحد الخامس، ودي الغلطة المعتادة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the sum to infinity of 8, 4, 2, 1, ...?",
+          "ar": "ما مجموع 8، 4، 2، 1، ... إلى ما لا نهاية؟",
+          "arz": "إيه مجموع 8، 4، 2، 1، ... لما لا نهاية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12",
+              "ar": "12",
+              "arz": "12"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "16",
+              "ar": "16",
+              "arz": "16"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "24",
+              "ar": "24",
+              "arz": "24"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It has no sum.",
+              "ar": "ليس له مجموع.",
+              "arz": "مالوش مجموع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "a = 8 and r = 0.5, and the absolute value of r is less than 1, so S = 8/(1 - 0.5) = 16.",
+          "ar": "a = 8 و r = 0.5، والقيمة المطلقة لـ r أقل من 1، إذن S = 8/(1 - 0.5) = 16.",
+          "arz": "a = 8 و r = 0.5، والقيمة المطلقة لـ r أقل من 1، يبقى S = 8/(1 - 0.5) = 16."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sequence is geometric?",
+          "ar": "أي المتتابعات الآتية هندسية؟",
+          "arz": "أنهي متتابعة من دول هندسية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2, 5, 8, 11",
+              "ar": "2، 5، 8، 11",
+              "arz": "2، 5، 8، 11"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5, -10, 20, -40",
+              "ar": "5، -10، 20، -40",
+              "arz": "5، -10، 20، -40"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1, 1/2, 1/3, 1/4",
+              "ar": "1، 1/2، 1/3، 1/4",
+              "arz": "1، 1/2، 1/3، 1/4"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1, 2, 4, 7",
+              "ar": "1، 2، 4، 7",
+              "arz": "1، 2، 4، 7"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Each term is the previous one multiplied by -2. The first is arithmetic, the third has no constant ratio, and the fourth has differences 1, 2, 3.",
+          "ar": "كل حد هو السابق مضروبًا في -2. الأولى حسابية، والثالثة لا نسبة ثابتة لها، والرابعة فروقها 1 و2 و3.",
+          "arz": "كل حد هو اللي قبله مضروب في -2. الأولى حسابية، والتالتة ملهاش نسبة ثابتة، والرابعة فروقها 1 و 2 و 3."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u3.l1.quiz",
+    "lessonId": "math.sec2.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is i raised to the power 4?",
+          "ar": "ما قيمة i أس 4؟",
+          "arz": "إيه قيمة i أس 4؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "-1",
+              "ar": "-1",
+              "arz": "-1"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "i",
+              "ar": "i",
+              "arz": "i"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "-i",
+              "ar": "-i",
+              "arz": "-i"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "i² = -1, so i⁴ = (i²)² = 1. Powers of i repeat every four steps.",
+          "ar": "i² = -1، إذن i⁴ = (i²)² = 1. وقوى i تتكرر كل أربع خطوات.",
+          "arz": "i² = -1، يبقى i⁴ = (i²)² = 1. وقوى i بتتكرر كل أربع خطوات."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is (3 + 2i) + (1 - 5i)?",
+          "ar": "ما ناتج (3 + 2i) + (1 - 5i)؟",
+          "arz": "إيه ناتج (3 + 2i) + (1 - 5i)؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4 - 3i",
+              "ar": "4 - 3i",
+              "arz": "4 - 3i"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2 + 7i",
+              "ar": "2 + 7i",
+              "arz": "2 + 7i"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4 + 7i",
+              "ar": "4 + 7i",
+              "arz": "4 + 7i"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "3 - 3i",
+              "ar": "3 - 3i",
+              "arz": "3 - 3i"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Real parts add: 3 + 1 = 4. Imaginary parts add: 2 - 5 = -3. The result is 4 - 3i.",
+          "ar": "الجزء الحقيقي: 3 + 1 = 4. والجزء التخيلي: 2 - 5 = -3. فالناتج 4 - 3i.",
+          "arz": "الجزء الحقيقي: 3 + 1 = 4. والجزء التخيلي: 2 - 5 = -3. يبقى الناتج 4 - 3i."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is (2 + 3i)(2 - 3i)?",
+          "ar": "ما ناتج (2 + 3i)(2 - 3i)؟",
+          "arz": "إيه ناتج (2 + 3i)(2 - 3i)؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4 - 9i",
+              "ar": "4 - 9i",
+              "arz": "4 - 9i"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "13",
+              "ar": "13",
+              "arz": "13"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "-5",
+              "ar": "-5",
+              "arz": "-5"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "4 + 9i",
+              "ar": "4 + 9i",
+              "arz": "4 + 9i"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A number times its conjugate is a² + b², here 4 + 9 = 13, which is real. That is exactly why the conjugate is used for division.",
+          "ar": "حاصل ضرب العدد في مرافقه a² + b²، وهنا 4 + 9 = 13، وهو حقيقي. ولهذا بالضبط يُستخدم المرافق في القسمة.",
+          "arz": "حاصل ضرب العدد في مرافقه a² + b²، وهنا 4 + 9 = 13، وهو حقيقي. وعشان كده بالظبط المرافق بيتستخدم في القسمة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u3.l2.quiz",
+    "lessonId": "math.sec2.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the modulus of 3 - 4i?",
+          "ar": "ما مقياس العدد 3 - 4i؟",
+          "arz": "إيه مقياس العدد 3 - 4i؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "7",
+              "ar": "7",
+              "arz": "7"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "25",
+              "ar": "25",
+              "arz": "25"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The modulus is the square root of (9 + 16) = 5. The value 25 is the square of the modulus, a common slip.",
+          "ar": "المقياس هو جذر (9 + 16) = 5. والقيمة 25 هي مربع المقياس، وهو خطأ شائع.",
+          "arz": "المقياس هو جذر (9 + 16) = 5. والقيمة 25 هي مربع المقياس، ودي غلطة شايعة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What are the roots of x² + 9 = 0?",
+          "ar": "ما جذرا المعادلة x² + 9 = 0؟",
+          "arz": "إيه جذري المعادلة x² + 9 = 0؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 and -3",
+              "ar": "3 و -3",
+              "arz": "3 و -3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3i and -3i",
+              "ar": "3i و -3i",
+              "arz": "3i و -3i"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "9i and -9i",
+              "ar": "9i و -9i",
+              "arz": "9i و -9i"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "No roots",
+              "ar": "لا جذور",
+              "arz": "مفيش جذور"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "x² = -9, so x = ±3i. A negative discriminant gives a conjugate pair, not 'no roots'.",
+          "ar": "x² = -9، إذن x = ±3i. والمميز السالب يعطي جذرين مترافقين لا «لا جذور».",
+          "arz": "x² = -9، يبقى x = ±3i. والمميز السالب بيدي جذرين مترافقين مش «مفيش جذور»."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For 2x² - 7x + 3 = 0, what are the sum and the product of the roots?",
+          "ar": "في المعادلة 2x² - 7x + 3 = 0، ما مجموع الجذرين وحاصل ضربهما؟",
+          "arz": "في المعادلة 2x² - 7x + 3 = 0، إيه مجموع الجذرين وحاصل ضربهم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Sum 7, product 3",
+              "ar": "المجموع 7، الحاصل 3",
+              "arz": "المجموع 7، الحاصل 3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Sum 7/2, product 3/2",
+              "ar": "المجموع 7/2، الحاصل 3/2",
+              "arz": "المجموع 7/2، الحاصل 3/2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Sum -7/2, product 3/2",
+              "ar": "المجموع -7/2، الحاصل 3/2",
+              "arz": "المجموع -7/2، الحاصل 3/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Sum 3/2, product 7/2",
+              "ar": "المجموع 3/2، الحاصل 7/2",
+              "arz": "المجموع 3/2، الحاصل 7/2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The sum is -b/a = 7/2 and the product is c/a = 3/2. Dropping the a is the mistake the first option makes.",
+          "ar": "المجموع -b/a = 7/2 والحاصل c/a = 3/2. وإسقاط a هو الخطأ الذي يقع فيه الاختيار الأول.",
+          "arz": "المجموع -b/a = 7/2 والحاصل c/a = 3/2. وإسقاط a هو الغلطة اللي بيقع فيها الاختيار الأول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.ch4.l1.quiz",
+    "lessonId": "math.sec2.ch4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the distance between (0, 0) and (3, 4)?",
+          "ar": "ما المسافة بين (0، 0) و(3، 4)؟",
+          "arz": "المسافة بين (0، 0) و (3، 4) كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "7",
+              "ar": "7",
+              "arz": "7"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "25",
+              "ar": "25",
+              "arz": "25"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "12",
+              "ar": "12",
+              "arz": "12"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The square root of (9 + 16) is 5. The value 25 is the square of the distance, which is the usual slip.",
+          "ar": "جذر (9 + 16) يساوي 5. والقيمة 25 هي مربع المسافة، وهو الخطأ المعتاد.",
+          "arz": "جذر (9 + 16) بيساوي 5. والقيمة 25 هي مربع المسافة، وهي الغلطة المعتادة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the midpoint of (2, 4) and (6, 8)?",
+          "ar": "ما منتصف (2، 4) و(6، 8)؟",
+          "arz": "منتصف (2، 4) و (6، 8) كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(8, 12)",
+              "ar": "(8، 12)",
+              "arz": "(8، 12)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "(4, 6)",
+              "ar": "(4، 6)",
+              "arz": "(4، 6)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(2, 2)",
+              "ar": "(2، 2)",
+              "arz": "(2، 2)"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "(3, 5)",
+              "ar": "(3، 5)",
+              "arz": "(3، 5)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The midpoint averages each coordinate: (2+6)/2 = 4 and (4+8)/2 = 6. Adding without halving gives (8, 12).",
+          "ar": "المنتصف هو متوسط كل إحداثي: (2+6)/2 = 4 و(4+8)/2 = 6. والجمع دون تنصيف يعطي (8، 12).",
+          "arz": "المنتصف هو متوسط كل إحداثي: (2+6)/2 = 4 و (4+8)/2 = 6. والجمع من غير تنصيف بيدي (8، 12)."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A line has slope 2. What is the slope of a line perpendicular to it?",
+          "ar": "ميل مستقيم 2. ما ميل مستقيم عمودي عليه؟",
+          "arz": "ميل مستقيم 2. ميل المستقيم العمودي عليه كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "-2",
+              "ar": "-2",
+              "arz": "-2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1/2",
+              "ar": "1/2",
+              "arz": "1/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "-1/2",
+              "ar": "-1/2",
+              "arz": "-1/2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": {
+          "en": "Perpendicular slopes multiply to -1, so the slope is -1 divided by 2. The value 1/2 would be perpendicular to -2, not to 2.",
+          "ar": "حاصل ضرب ميلَي المستقيمين المتعامدين -1، فالميل هو -1 على 2. أما 1/2 فتكون عمودية على -2 لا على 2.",
+          "arz": "حاصل ضرب ميلين متعامدين -1، فالميل -1 على 2. أما 1/2 فبتكون عمودية على -2 مش على 2."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.ch4.l2.quiz",
+    "lessonId": "math.sec2.ch4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the centre of the circle (x - 3) squared + (y + 1) squared = 25?",
+          "ar": "ما مركز الدائرة (x - 3)² + (y + 1)² = 25؟",
+          "arz": "مركز الدايرة (x - 3)² + (y + 1)² = 25 كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(3, 1)",
+              "ar": "(3، 1)",
+              "arz": "(3، 1)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "(3, -1)",
+              "ar": "(3، -1)",
+              "arz": "(3، -1)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(-3, 1)",
+              "ar": "(-3، 1)",
+              "arz": "(-3، 1)"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "(-3, -1)",
+              "ar": "(-3، -1)",
+              "arz": "(-3، -1)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The centre is (3, -1) because the numbers are subtracted from x and y, so the sign flips. The 25 gives a radius of 5, not 25.",
+          "ar": "المركز (3، -1) لأن الرقمين مطروحان من x وy، فتتغير الإشارة. و25 تعطي نصف قطر 5 لا 25.",
+          "arz": "المركز (3، -1) لأن الرقمين مطروحين من x و y، فالإشارة بتتغير. و 25 بتدي نصف قطر 5 مش 25."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pair of facts proves a triangle is right-angled using coordinates?",
+          "ar": "أي زوج من الحقائق يثبت أن مثلثًا قائم الزاوية بالإحداثيات؟",
+          "arz": "أنهي زوج حقايق بيثبت إن مثلث قايم الزاوية بالإحداثيات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two slopes are equal.",
+              "ar": "ميلان متساويان.",
+              "arz": "ميلين متساويين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Two slopes multiply to -1, or the squares of two sides sum to the square of the third.",
+              "ar": "ميلان حاصل ضربهما -1، أو مربعا ضلعين يساويان مربع الثالث.",
+              "arz": "ميلين حاصل ضربهم -1، أو مربعين ضلعين بيساووا مربع التالت."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The midpoint of one side is found.",
+              "ar": "إيجاد منتصف ضلع.",
+              "arz": "تطلع منتصف ضلع."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The circle passes through all three vertices.",
+              "ar": "مرور الدائرة بالرؤوس الثلاثة.",
+              "arz": "الدايرة بتعدّي بالرؤوس التلاتة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Perpendicular slopes and the converse of Pythagoras are the two coordinate tests for a right angle.",
+          "ar": "الميلان المتعامدان وعكس فيثاغورس هما الاختباران الإحداثيان للزاوية القائمة.",
+          "arz": "الميلين المتعامدين وعكس فيثاغورس هما الاختبارين الإحداثيين للزاوية القايمة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A line passes through (1, 2) with slope 3. Which equation is correct?",
+          "ar": "يمر مستقيم بالنقطة (1، 2) وميله 3. أي معادلة صحيحة؟",
+          "arz": "مستقيم بيعدّي بـ(1، 2) وميله 3. أنهي معادلة صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "y - 2 = 3(x - 1)",
+              "ar": "y - 2 = 3(x - 1)",
+              "arz": "y - 2 = 3(x - 1)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "y + 2 = 3(x + 1)",
+              "ar": "y + 2 = 3(x + 1)",
+              "arz": "y + 2 = 3(x + 1)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "y = 3x + 2",
+              "ar": "y = 3x + 2",
+              "arz": "y = 3x + 2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "y - 1 = 3(x - 2)",
+              "ar": "y - 1 = 3(x - 2)",
+              "arz": "y - 1 = 3(x - 2)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Point-slope form subtracts the point's coordinates: y minus 2 equals 3 times (x minus 1). Swapping the coordinates gives the fourth option, which does not pass through the point.",
+          "ar": "صيغة النقطة والميل تطرح إحداثيي النقطة: y ناقص 2 يساوي 3 في (x ناقص 1). وتبديل الإحداثيين يعطي الخيار الرابع، وهو لا يمر بالنقطة.",
+          "arz": "صيغة النقطة والميل بتطرح إحداثيين النقطة: y ناقص 2 يساوي 3 في (x ناقص 1). وتبديل الإحداثيين بيدي الاختيار الرابع، وهو ما بيعدّيش بالنقطة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u4.l1.quiz",
+    "lessonId": "math.sec2.u4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is 90 degrees in radians?",
+          "ar": "ما قيمة 90 درجة بالراديان؟",
+          "arz": "90 درجة بالراديان كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "π/6",
+              "ar": "π/6",
+              "arz": "π/6"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "π/4",
+              "ar": "π/4",
+              "arz": "π/4"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "π/2",
+              "ar": "π/2",
+              "arz": "π/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "π",
+              "ar": "π",
+              "arz": "π"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "180 degrees is π, so 90 is half of that, π/2. π/6 is 30 and π/4 is 45.",
+          "ar": "180 درجة تساوي π، إذن 90 نصفها أي π/2. وπ/6 هي 30 وπ/4 هي 45.",
+          "arz": "180 درجة تساوي π، يبقى 90 نصها يعني π/2. و π/6 هي 30 و π/4 هي 45."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is sine 30 degrees?",
+          "ar": "ما قيمة جا 30 درجة؟",
+          "arz": "جا 30 درجة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1/2",
+              "ar": "1/2",
+              "arz": "1/2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "√2/2",
+              "ar": "√2/2",
+              "arz": "√2/2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "√3/2",
+              "ar": "√3/2",
+              "arz": "√3/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The standard values rise with the angle: 1/2, then √2/2, then √3/2. Cosine gives the same list in reverse.",
+          "ar": "القيم القياسية تزيد مع الزاوية: 1/2 ثم √2/2 ثم √3/2، ويعطي جيب التمام القائمة نفسها بترتيب معاكس.",
+          "arz": "القيم القياسية بتزيد مع الزاوية: 1/2 وبعدين √2/2 وبعدين √3/2، وجتا بيدي نفس القايمة بترتيب معاكس."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If sine of an angle is 0.6 and the angle is in the first quadrant, what is its cosine?",
+          "ar": "إذا كان جا زاوية 0.6 والزاوية في الربع الأول، فما جتاها؟",
+          "arz": "لو جا زاوية 0.6 والزاوية في الربع الأول، جتاها كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.4",
+              "ar": "0.4",
+              "arz": "0.4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.8",
+              "ar": "0.8",
+              "arz": "0.8"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.64",
+              "ar": "0.64",
+              "arz": "0.64"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1.6",
+              "ar": "1.6",
+              "arz": "1.6"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "From sine squared plus cosine squared equals one: cosine squared = 1 - 0.36 = 0.64, so cosine = 0.8, positive in the first quadrant.",
+          "ar": "من المتطابقة: جتا² = 1 - 0.36 = 0.64، إذن جتا = 0.8، وموجبة في الربع الأول.",
+          "arz": "من المتطابقة: جتا² = 1 - 0.36 = 0.64، يبقى جتا = 0.8، وموجبة في الربع الأول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u4.l2.quiz",
+    "lessonId": "math.sec2.u4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the period of y = sin(2x)?",
+          "ar": "ما الزمن الدوري لـ y = جا(2x)؟",
+          "arz": "الزمن الدوري لـ y = جا(2x) كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2π",
+              "ar": "2π",
+              "arz": "2π"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "π",
+              "ar": "π",
+              "arz": "π"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "π/2",
+              "ar": "π/2",
+              "arz": "π/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "4π",
+              "ar": "4π",
+              "arz": "4π"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The period is 2π divided by B, here 2, which gives π. Doubling B halves the period.",
+          "ar": "الزمن الدوري 2π على B، وهنا B = 2، فيكون π. ومضاعفة B تنصّف الزمن الدوري.",
+          "arz": "الزمن الدوري 2π على B، وهنا B = 2، فيبقى π. ومضاعفة B بتنصّف الزمن الدوري."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the amplitude of y = 3 sin x?",
+          "ar": "ما سعة y = 3 جا x؟",
+          "arz": "سعة y = 3 جا x كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6",
+              "ar": "6",
+              "arz": "6"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2π",
+              "ar": "2π",
+              "arz": "2π"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1/3",
+              "ar": "1/3",
+              "arz": "1/3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Amplitude is the absolute value of the coefficient A, which is 3. The 6 would be peak to trough.",
+          "ar": "السعة هي القيمة المطلقة للمعامل A، وهي 3. أما 6 فهي المسافة من قمة إلى قاع.",
+          "arz": "السعة هي القيمة المطلقة للمعامل A، وهي 3. أما 6 فهي المسافة من قمة لقاع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the period of the tangent function?",
+          "ar": "ما الزمن الدوري لدالة الظل؟",
+          "arz": "الزمن الدوري لدالة الظل كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2π",
+              "ar": "2π",
+              "arz": "2π"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "π",
+              "ar": "π",
+              "arz": "π"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "π/2",
+              "ar": "π/2",
+              "arz": "π/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It has none.",
+              "ar": "ليس لها زمن دوري.",
+              "arz": "ملهاش زمن دوري."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Tangent repeats after half a turn, so its period is π, unlike sine and cosine at 2π.",
+          "ar": "الظل يتكرر بعد نصف دورة، فزمنه الدوري π، بخلاف الجيب وجيب التمام 2π.",
+          "arz": "الظل بيتكرر بعد نص دورة، فزمنه الدوري π، بخلاف جا وجتا 2π."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u5.l1.quiz",
+    "lessonId": "math.sec2.u5.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is 2 to the 3 times 2 to the 4?",
+          "ar": "ما ناتج 2 أس 3 × 2 أس 4؟",
+          "arz": "2 أس 3 × 2 أس 4 = كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2 to the 12",
+              "ar": "2 أس 12",
+              "arz": "2 أس 12"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2 to the 7",
+              "ar": "2 أس 7",
+              "arz": "2 أس 7"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4 to the 7",
+              "ar": "4 أس 7",
+              "arz": "4 أس 7"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "2 to the 1",
+              "ar": "2 أس 1",
+              "arz": "2 أس 1"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Multiplying powers of the same base adds the exponents: 3 + 4 = 7, so the answer is 2 to the 7, which is 128. Multiplying the exponents would be the error.",
+          "ar": "ضرب القوى للأساس نفسه يجمع الأسس: 3 + 4 = 7، فالناتج 2 أس 7 أي 128. وضرب الأسس هو الخطأ.",
+          "arz": "ضرب القوى لنفس الأساس بيجمع الأسس: 3 + 4 = 7، فالناتج 2 أس 7 يعني 128. وضرب الأسس هو الغلط."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an exponential function?",
+          "ar": "أي الدوال الآتية أسية؟",
+          "arz": "أنهي دالة من دول أسية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "y = x squared",
+              "ar": "y = x²",
+              "arz": "y = x²"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "y = 2 to the x",
+              "ar": "y = 2 أس x",
+              "arz": "y = 2 أس x"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "y = 2x",
+              "ar": "y = 2x",
+              "arz": "y = 2x"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "y = x/2",
+              "ar": "y = x/2",
+              "arz": "y = x/2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The variable is in the exponent. x squared is a power function and 2x is linear, which is the distinction this lesson tests.",
+          "ar": "المتغير في الأس. أما x² فدالة قوة و2x خطية، وهذا هو التمييز الذي يختبره الدرس.",
+          "arz": "المتغير في الأس. أما x² فدالة قوة و 2x خطية، وده التمييز اللي الدرس بيختبره."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Solve 3 to the x equals 81.",
+          "ar": "حل 3 أس x = 81.",
+          "arz": "حل 3 أس x = 81."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "x = 3",
+              "ar": "x = 3",
+              "arz": "x = 3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x = 4",
+              "ar": "x = 4",
+              "arz": "x = 4"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "x = 27",
+              "ar": "x = 27",
+              "arz": "x = 27"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "x = 81/3",
+              "ar": "x = 81/3",
+              "arz": "x = 81/3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "81 is 3 to the 4, so the exponents are equal and x is 4. Dividing 81 by 3 treats an exponential like a linear equation.",
+          "ar": "81 هي 3 أس 4، فالأسسان متساويان وx = 4. أما قسمة 81 على 3 فتعامل الأسية كأنها خطية.",
+          "arz": "81 هي 3 أس 4، فالأسين متساويين و x = 4. أما قسمة 81 على 3 فبتعامل الأسية كأنها خطية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u5.l2.quiz",
+    "lessonId": "math.sec2.u5.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is log base 2 of 32?",
+          "ar": "ما قيمة لوغاريتم 32 للأساس 2؟",
+          "arz": "لوغاريتم 32 للأساس 2 كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "16",
+              "ar": "16",
+              "arz": "16"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "6",
+              "ar": "6",
+              "arz": "6"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "2 to the 5 is 32, so the logarithm is 5. The answer 16 comes from halving 32, which is not what a logarithm does.",
+          "ar": "2 أس 5 تساوي 32، فاللوغاريتم 5. أما 16 فمن تنصيف 32، وهو ليس عمل اللوغاريتم.",
+          "arz": "2 أس 5 تساوي 32، فاللوغاريتم 5. أما 16 فمن تنصيف 32، وده مش شغل اللوغاريتم."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is log of a product equal to?",
+          "ar": "ما يساويه لوغاريتم حاصل الضرب؟",
+          "arz": "لوغاريتم الضرب بيساوي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The product of the logarithms.",
+              "ar": "حاصل ضرب اللوغاريتمين.",
+              "arz": "حاصل ضرب اللوغاريتمين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The sum of the logarithms.",
+              "ar": "مجموع اللوغاريتمين.",
+              "arz": "مجموع اللوغاريتمين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The difference of the logarithms.",
+              "ar": "فرق اللوغاريتمين.",
+              "arz": "فرق اللوغاريتمين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The logarithm of the sum.",
+              "ar": "لوغاريتم المجموع.",
+              "arz": "لوغاريتم المجموع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Because multiplying powers adds exponents, the log of a product is the sum of the logs. This is the law that turns multiplication into addition.",
+          "ar": "لأن ضرب القوى يجمع الأسس فلوغاريتم الضرب مجموع اللوغاريتمات. وهذا القانون هو ما يحوّل الضرب إلى جمع.",
+          "arz": "لأن ضرب القوى بيجمع الأسس فلوغاريتم الضرب مجموع اللوغاريتمات. والقانون ده هو اللي بيحوّل الضرب لجمع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which condition must a logarithmic base satisfy?",
+          "ar": "أي شرط يجب أن يحققه أساس اللوغاريتم؟",
+          "arz": "أنهي شرط لازم يحققه أساس اللوغاريتم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Positive and not equal to 1.",
+              "ar": "موجب ولا يساوي 1.",
+              "arz": "موجب ومش بيساوي 1."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Any real number.",
+              "ar": "أي عدد حقيقي.",
+              "arz": "أي عدد حقيقي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Negative.",
+              "ar": "سالب.",
+              "arz": "سالب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Equal to 1.",
+              "ar": "يساوي 1.",
+              "arz": "بيساوي 1."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A negative base gives no real logarithm for many arguments, and a base of 1 gives the same value for every argument, so neither works.",
+          "ar": "الأساس السالب لا يعطي لوغاريتمًا حقيقيًّا لكثير من الحجج، والأساس 1 يعطي القيمة نفسها لكل حجة، فلا يصلح أي منهما.",
+          "arz": "الأساس السالب مابيديش لوغاريتم حقيقي لحجات كتير، والأساس 1 بيدي نفس القيمة لكل حجة، فمفيش واحد منهم ينفع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u6.l1.quiz",
+    "lessonId": "math.sec2.u6.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of x cubed?",
+          "ar": "ما مشتقة x³؟",
+          "arz": "مشتقة x³ كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3x squared",
+              "ar": "3x²",
+              "arz": "3x²"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x squared",
+              "ar": "x²",
+              "arz": "x²"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3x",
+              "ar": "3x",
+              "arz": "3x"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "x to the 4 over 4",
+              "ar": "x⁴/4",
+              "arz": "x⁴/4"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The power rule brings the exponent down and reduces it by one: 3x squared. Dividing by the new exponent is integration, not differentiation.",
+          "ar": "قانون القوة ينزل بالأس ويقلله واحدًا: 3x². أما القسمة على الأس الجديد فهي تكامل لا اشتقاق.",
+          "arz": "قانون القوة بينزّل الأس ويقلله واحد: 3x². أما القسمة على الأس الجديد فدي تكامل مش اشتقاق."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of 5x squared minus 2x?",
+          "ar": "ما مشتقة 5x² - 2x؟",
+          "arz": "مشتقة 5x² - 2x كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "10x - 2",
+              "ar": "10x - 2",
+              "arz": "10x - 2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5x - 2",
+              "ar": "5x - 2",
+              "arz": "5x - 2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "10x",
+              "ar": "10x",
+              "arz": "10x"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "10x squared - 2",
+              "ar": "10x² - 2",
+              "arz": "10x² - 2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Differentiate term by term: 5x squared gives 10x, and minus 2x gives minus 2. Forgetting the constant term's derivative is the usual slip.",
+          "ar": "اشتق حدًّا حدًّا: 5x² تعطي 10x، و-2x تعطي -2. ونسيان مشتقة الحد الثابت هو الخطأ المعتاد.",
+          "arz": "اشتق حد حد: 5x² بتدي 10x، و -2x بتدي -2. ونسيان مشتقة الحد الثابت هو الغلطة المعتادة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A derivative of distance with respect to time gives what?",
+          "ar": "مشتقة المسافة بالنسبة للزمن تعطي ماذا؟",
+          "arz": "مشتقة المسافة بالنسبة للزمن بتدي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Speed",
+              "ar": "السرعة",
+              "arz": "السرعة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Distance",
+              "ar": "المسافة",
+              "arz": "المسافة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Time",
+              "ar": "الزمن",
+              "arz": "الزمن"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Area",
+              "ar": "المساحة",
+              "arz": "المساحة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative is a rate of change of the quantity with respect to the variable, so distance over time is speed.",
+          "ar": "المشتقة معدل تغيّر المقدار بالنسبة للمتغير، فالمسافة بالنسبة للزمن سرعة.",
+          "arz": "المشتقة معدل تغيير المقدار بالنسبة للمتغير، فالمسافة بالنسبة للزمن سرعة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u6.l2.quiz",
+    "lessonId": "math.sec2.u6.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A function has a positive derivative on an interval. What is it doing there?",
+          "ar": "لدالة مشتقة موجبة على فترة. ماذا تفعل فيها؟",
+          "arz": "دالة مشتقتها موجبة على فترة. بتعمل إيه فيها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Increasing",
+              "ar": "تتزايد",
+              "arz": "بتزيد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Decreasing",
+              "ar": "تتناقص",
+              "arz": "بتقل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Constant",
+              "ar": "ثابتة",
+              "arz": "ثابتة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Undefined",
+              "ar": "غير معرّفة",
+              "arz": "مش معرّفة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A positive derivative means the function rises as x increases, which is the definition of increasing on that interval.",
+          "ar": "المشتقة الموجبة تعني أن الدالة ترتفع بزيادة x، وهو تعريف التزايد على تلك الفترة.",
+          "arz": "المشتقة الموجبة معناها الدالة بتعلى بزيادة x، وده تعريف التزايد على الفترة دي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where can a maximum or minimum occur?",
+          "ar": "أين يمكن أن توجد قيمة عظمى أو صغرى؟",
+          "arz": "القيمة العظمى أو الصغرى بتيجي فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Where the function is zero.",
+              "ar": "حيث تكون الدالة صفرًا.",
+              "arz": "حيث الدالة بتساوي صفر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Where the derivative is zero.",
+              "ar": "حيث تكون المشتقة صفرًا.",
+              "arz": "حيث المشتقة بتساوي صفر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Where x is zero.",
+              "ar": "حيث x تساوي صفرًا.",
+              "arz": "حيث x بتساوي صفر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "At the ends only.",
+              "ar": "عند الطرفين فقط.",
+              "arz": "عند الطرفين بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A horizontal tangent marks a turning point. The value of the function there is irrelevant to whether it turns.",
+          "ar": "المماس الأفقي يعلن نقطة تحوّل، وقيمة الدالة هناك لا علاقة لها بكونها تنعطف.",
+          "arz": "المماس الأفقي بيعلن نقطة تحول، وقيمة الدالة هناك ملهاش علاقة بإنها بتتحول."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a definite integral of a rate represent?",
+          "ar": "ماذا يمثل التكامل المحدد لمعدل؟",
+          "arz": "التكامل المحدد لمعدل بيمثل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The total accumulated change.",
+              "ar": "التغيّر الكلي المتراكم.",
+              "arz": "التغيير الكلي المتراكم."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The instantaneous value.",
+              "ar": "القيمة اللحظية.",
+              "arz": "القيمة اللحظية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The slope at a point.",
+              "ar": "الميل عند نقطة.",
+              "arz": "الميل عند نقطة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The maximum value.",
+              "ar": "القيمة العظمى.",
+              "arz": "القيمة العظمى."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Integration accumulates a rate over an interval, giving a total: distance from speed, change from a rate of change.",
+          "ar": "التكامل يراكم معدلًا على فترة فيعطي مجموعًا: مسافة من سرعة، وتغيّرًا من معدل تغيّر.",
+          "arz": "التكامل بيراكم معدل على فترة فبيدي مجموع: مسافة من سرعة، وتغيير من معدل تغيير."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u7.l1.quiz",
+    "lessonId": "math.sec2.u7.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a continuous random variable?",
+          "ar": "أي مما يأتي متغير عشوائي متصل؟",
+          "arz": "أنهي واحد متغير عشوائي متصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The number of students absent.",
+              "ar": "عدد الطلاب الغائبين.",
+              "arz": "عدد الطلبة الغايبين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The waiting time for a bus.",
+              "ar": "زمن انتظار الحافلة.",
+              "arz": "وقت انتظار الأتوبيس."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The result of a die roll.",
+              "ar": "نتيجة رمي حجر.",
+              "arz": "نتيجة رمي حجر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The number of heads in ten tosses.",
+              "ar": "عدد مرات الصورة في عشر رميات.",
+              "arz": "عدد مرات الصورة في عشر رميات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Time falls anywhere in a range, so it is measured rather than counted. The other three are counted and can be listed.",
+          "ar": "الزمن يقع في أي موضع من مدى، فهو يُقاس لا يُعد. والثلاثة الأخرى تُعد ويمكن حصرها.",
+          "arz": "الوقت بيقع في أي مكان من مدى، فهو بيتقاس مش بيتعد. والتلاتة التانية بتتعد وممكن تتحصر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A distribution gives 0.2, 0.3 and 0.4. What is wrong?",
+          "ar": "يعطي توزيع 0.2 و0.3 و0.4. ما الخطأ؟",
+          "arz": "توزيع بيدي 0.2 و 0.3 و 0.4. إيه الغلط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nothing.",
+              "ar": "لا شيء.",
+              "arz": "مفيش حاجة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The probabilities must add to 1, and they add to 0.9.",
+              "ar": "يجب أن يكون مجموع الاحتمالات 1، ومجموعها 0.9.",
+              "arz": "مجموع الاحتمالات لازم يكون 1، ومجموعهم 0.9."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One probability is negative.",
+              "ar": "أحد الاحتمالات سالب.",
+              "arz": "احتمال فيهم سالب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "There are too many values.",
+              "ar": "القيم أكثر من اللازم.",
+              "arz": "القيم أكتر من اللازم."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A total below 1 means a value or probability is missing, so the distribution is incomplete.",
+          "ar": "مجموع أقل من 1 يعني قيمة أو احتمالًا ناقصًا، فالتوزيع غير مكتمل.",
+          "arz": "مجموع أقل من 1 معناه قيمة أو احتمال ناقص، فالتوزيع مش مكتمل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How do you find the probability of at least one success?",
+          "ar": "كيف تجد احتمال نجاح واحد على الأقل؟",
+          "arz": "تطلع احتمال نجاح واحد على الأقل إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Add all the probabilities.",
+              "ar": "بجمع كل الاحتمالات.",
+              "arz": "بجمع كل الاحتمالات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1 minus the probability of none.",
+              "ar": "1 ناقص احتمال ألا يحدث شيء.",
+              "arz": "1 ناقص احتمال إن مفيش حاجة تحصل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Multiply all the probabilities.",
+              "ar": "بضرب كل الاحتمالات.",
+              "arz": "بضرب كل الاحتمالات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Divide by the number of outcomes.",
+              "ar": "بالقسمة على عدد النتائج.",
+              "arz": "بالقسمة على عدد النتايج."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The complement rule: everything except the case of no success, which is usually easier to compute.",
+          "ar": "قاعدة المتمم: كل شيء إلا حالة عدم النجاح، وهي عادةً أسهل في الحساب.",
+          "arz": "قاعدة المتمم: كل حاجة إلا حالة عدم النجاح، وهي عادةً أسهل في الحساب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u7.l2.quiz",
+    "lessonId": "math.sec2.u7.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A variable takes 1, 2, 3 with probabilities 0.2, 0.5, 0.3. What is the expected value?",
+          "ar": "متغير يأخذ 1 و2 و3 باحتمالات 0.2 و0.5 و0.3. ما القيمة المتوقعة؟",
+          "arz": "متغير بياخد 1 و 2 و 3 باحتمالات 0.2 و 0.5 و 0.3. القيمة المتوقعة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2.1",
+              "ar": "2.1",
+              "arz": "2.1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2.5",
+              "ar": "2.5",
+              "arz": "2.5"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "1(0.2) + 2(0.5) + 3(0.3) = 0.2 + 1.0 + 0.9 = 2.1. The value 2 would be a simple average, ignoring the probabilities.",
+          "ar": "1(0.2) + 2(0.5) + 3(0.3) = 0.2 + 1.0 + 0.9 = 2.1. أما 2 فمتوسط بسيط يتجاهل الاحتمالات.",
+          "arz": "1(0.2) + 2(0.5) + 3(0.3) = 0.2 + 1.0 + 0.9 = 2.1. أما 2 فمتوسط بسيط بيتجاهل الاحتمالات."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The expected value of a die is 3.5. What does that mean?",
+          "ar": "القيمة المتوقعة لحجر النرد 3.5. ماذا يعني ذلك؟",
+          "arz": "القيمة المتوقعة لحجر النرد 3.5. ده معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The most likely result is 3.5.",
+              "ar": "النتيجة الأرجح 3.5.",
+              "arz": "النتيجة الأرجح 3.5."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The average of many rolls approaches 3.5.",
+              "ar": "متوسط رميات كثيرة يقترب من 3.5.",
+              "arz": "متوسط رميات كتير بيقرب من 3.5."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The die is unfair.",
+              "ar": "الحجر غير عادل.",
+              "arz": "الحجر مش عادل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "3.5 will appear in one roll.",
+              "ar": "ستظهر 3.5 في رمية واحدة.",
+              "arz": "3.5 هتظهر في رمية واحدة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "An expectation is a long-run average and need not be a possible outcome. 3.5 is not a face of the die.",
+          "ar": "التوقع متوسط طويل المدى وليس بالضرورة نتيجة ممكنة. فـ3.5 ليست وجهًا من أوجه الحجر.",
+          "arz": "التوقع متوسط طويل المدى ومش بالضرورة نتيجة ممكنة. فـ 3.5 مش وجه من أوجه الحجر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two options have the same expected value. What does variance add?",
+          "ar": "بديلان لهما القيمة المتوقعة نفسها. ماذا يضيف التباين؟",
+          "arz": "بديلين ليهم نفس القيمة المتوقعة. التباين بيضيف إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A better average.",
+              "ar": "متوسطًا أفضل.",
+              "arz": "متوسط أحسن."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "How far results can spread from that average.",
+              "ar": "مدى تباعد النتائج عن ذلك المتوسط.",
+              "arz": "قد إيه النتايج ممكن تتباعد عن المتوسط ده."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The most likely value.",
+              "ar": "القيمة الأرجح.",
+              "arz": "القيمة الأرجح."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nothing useful.",
+              "ar": "لا شيء مفيدًا.",
+              "arz": "ولا حاجة مفيدة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The expectation gives the centre and the variance gives the spread, and a decision usually needs both.",
+          "ar": "التوقع يعطي المركز والتباين يعطي الانتشار، والقرار يحتاج الاثنين عادةً.",
+          "arz": "التوقع بيدي المركز والتباين بيدي الانتشار، والقرار محتاج الاتنين عادةً."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,777 @@
+[
+  {
+    "id": "chemistry.sec2.u1.l1",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Pressure units and the gas laws",
+      "ar": "وحدات الضغط وقوانين الغازات",
+      "arz": "وحدات الضغط وقوانين الغازات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert between the common pressure units.",
+        "Apply Boyle's law and Charles's law to a fixed amount of gas.",
+        "Use the ideal gas equation with consistent units."
+      ],
+      "ar": [
+        "التحويل بين وحدات الضغط الشائعة.",
+        "تطبيق قانون بويل وقانون شارل على كمية ثابتة من الغاز.",
+        "استخدام معادلة الغاز المثالي بوحدات متسقة."
+      ],
+      "arz": [
+        "تحوّل بين وحدات الضغط الشائعة.",
+        "تطبّق قانون بويل وقانون شارل على كمية ثابتة من غاز.",
+        "تستخدم معادلة الغاز المثالي بوحدات متسقة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Gas pressure is force per unit area, and the units you meet are the atmosphere, the millimetre of mercury and the pascal. One atmosphere is 760 mmHg, which is about 101.3 kPa, and 1 kPa is 1000 Pa. Every gas calculation begins with one habit: write the pressure in one unit and the volume in one unit before you touch a formula, because the commonest error in this chapter is mixing atm with mmHg.",
+          "ar": "ضغط الغاز هو القوة على وحدة المساحة، والوحدات التي تقابلها هي الضغط الجوي ومليمتر الزئبق والباسكال. والضغط الجوي الواحد 760 mmHg أي نحو 101.3 kPa، والكيلوباسكال 1000 باسكال. وكل حساب في الغازات يبدأ بعادة واحدة: اكتب الضغط بوحدة واحدة والحجم بوحدة واحدة قبل أن تمس أي قانون، لأن أشهر خطأ في هذا الفصل خلط الضغط الجوي بمليمتر الزئبق.",
+          "arz": "ضغط الغاز هو القوة على وحدة المساحة، والوحدات اللي هتقابلها هي الضغط الجوي ومليمتر الزئبق والباسكال. الضغط الجوي الواحد 760 mmHg يعني حوالي 101.3 kPa، والكيلوباسكال 1000 باسكال. وكل حساب في الغازات بيبدأ بعادة واحدة: اكتب الضغط بوحدة واحدة والحجم بوحدة واحدة قبل ما تلمس أي قانون، لأن أشهر غلطة في الفصل ده خلط الضغط الجوي بمليمتر الزئبق."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "At constant temperature, pressure and volume are inversely proportional: P1V1 = P2V2, which is Boyle's law. So 2 litres at 1 atm compressed to 4 atm occupy 0.5 litres. At constant pressure, volume is proportional to absolute temperature: V1/T1 = V2/T2, which is Charles's law, and the temperature must be in kelvin, where T = t + 273.",
+          "ar": "عند ثبات درجة الحرارة يتناسب الضغط والحجم تناسبًا عكسيًّا: P1V1 = P2V2، وهو قانون بويل. فحجم 2 لتر عند ضغط جوي واحد يُضغط إلى 4 ضغوط جوية فيصبح 0.5 لتر. وعند ثبات الضغط يتناسب الحجم طرديًّا مع درجة الحرارة المطلقة: V1/T1 = V2/T2، وهو قانون شارل، ويجب أن تكون الحرارة بالكلفن حيث T = t + 273.",
+          "arz": "عند ثبات درجة الحرارة الضغط والحجم بيتناسبوا عكسي: P1V1 = P2V2، وده قانون بويل. فحجم 2 لتر عند ضغط جوي واحد لو اتنضغط لـ 4 ضغوط جوية بيبقى 0.5 لتر. وعند ثبات الضغط الحجم بيتناسب طردي مع درجة الحرارة المطلقة: V1/T1 = V2/T2، وده قانون شارل، ولازم الحرارة تكون بالكلفن حيث T = t + 273."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The three laws are one law in disguise. P1V1/T1 = P2V2/T2 holds for a fixed amount of gas, and setting one quantity constant gives Boyle, Charles or Gay-Lussac's law. Learn the combined form and you cannot pick the wrong law under pressure.",
+          "ar": "القوانين الثلاثة قانون واحد في صورة أخرى. فـP1V1/T1 = P2V2/T2 يصلح لكمية ثابتة من الغاز، وتثبيت أحد المقادير يعطي قانون بويل أو شارل أو جاي لوساك. تعلّم الصورة المجمعة فلا تختار القانون الخطأ تحت ضغط الامتحان.",
+          "arz": "القوانين التلاتة قانون واحد في صورة تانية. P1V1/T1 = P2V2/T2 بيصلح لكمية ثابتة من غاز، وتثبيت أي مقدار بيدي قانون بويل أو شارل أو جاي لوساك. اتعلم الصورة المجمعة فما تختارش القانون الغلط في الامتحان."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "For an ideal gas, PV = nRT with R = 8.314 J/(mol·K) when the pressure is in pascals and the volume in cubic metres. Real gases approach this behaviour at low pressure and high temperature, and deviate near condensation. A question that gives you mass instead of moles is asking you to divide by the molar mass first; that single step is where most marks are lost.",
+          "ar": "للغاز المثالي PV = nRT حيث R = 8.314 J/(mol·K) عندما يكون الضغط بالباسكال والحجم بالمتر المكعب. وتقترب الغازات الحقيقية من هذا السلوك عند الضغط المنخفض والحرارة المرتفعة، وتنحرف قرب التكاثف. والسؤال الذي يعطيك كتلة بدل المولات يطلب منك القسمة على الكتلة المولية أولًا؛ وهذه الخطوة الواحدة هي حيث تُفقد معظم الدرجات.",
+          "arz": "للغاز المثالي PV = nRT حيث R = 8.314 J/(mol·K) لما الضغط بالباسكال والحجم بالمتر المكعب. والغازات الحقيقية بتقرب من السلوك ده عند الضغط الواطي والحرارة العالية، وبتنحرف قرب التكاثف. والسؤال اللي بيديك كتلة بدل مولات بيطلب منك تقسم على الكتلة المولية الأول؛ والخطوة الواحدة دي هي اللي فيها بتضيع معظم الدرجات."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.u1.l2",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Vapour pressure and boiling",
+      "ar": "ضغط البخار والغليان",
+      "arz": "ضغط البخار والغليان"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain vapour pressure as a dynamic equilibrium between liquid and vapour.",
+        "Describe how vapour pressure changes with temperature.",
+        "State the condition for boiling and predict how external pressure shifts the boiling point."
+      ],
+      "ar": [
+        "تفسير ضغط البخار كاتزان ديناميكي بين السائل والبخار.",
+        "وصف تغيّر ضغط البخار بتغيّر درجة الحرارة.",
+        "ذكر شرط الغليان والتنبؤ بأثر الضغط الخارجي على درجة الغليان."
+      ],
+      "arz": [
+        "تفسّر ضغط البخار كاتزان ديناميكي بين السائل والبخار.",
+        "توصف تغيّر ضغط البخار مع درجة الحرارة.",
+        "تقول شرط الغليان وتتوقع أثر الضغط الخارجي على درجة الغليان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In a closed container some molecules leave the liquid surface and some return. When the two rates become equal the pressure of the vapour above the liquid stops changing, and that steady value is the vapour pressure at that temperature. It is a dynamic equilibrium, not a stopping of motion: molecules keep crossing the surface in both directions at the same rate.",
+          "ar": "في وعاء مغلق تغادر بعض الجزيئات سطح السائل وبعضها يعود إليه. وعندما يتساوى المعدلان يتوقف ضغط البخار فوق السائل عن التغيّر، وتلك القيمة الثابتة هي ضغط البخار عند تلك الدرجة. وهو اتزان ديناميكي لا توقف للحركة: فالجزيئات تستمر في عبور السطح في الاتجاهين بالمعدل نفسه.",
+          "arz": "في وعاء مقفول بعض الجزيئات بتسيب سطح السائل وبعضها بيرجع. ولما المعدلين يتساووا ضغط البخار فوق السائل بيبطّل يتغيّر، والقيمة الثابتة دي هي ضغط البخار عند الدرجة دي. وهو اتزان ديناميكي مش توقف للحركة: الجزيئات بتفضل تعدّي السطح في الاتجاهين بنفس المعدل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Vapour pressure rises with temperature, because more molecules have enough energy to escape. A liquid boils when its vapour pressure equals the external pressure on its surface. At sea level that happens for water at 100 degrees Celsius, but on a mountain where the air pressure is lower the same water boils at a lower temperature, and in a pressure cooker the raised pressure pushes the boiling point up and cooks food faster.",
+          "ar": "يرتفع ضغط البخار بارتفاع درجة الحرارة، لأن عددًا أكبر من الجزيئات يملك طاقة كافية للتحرر. ويغلي السائل عندما يتساوى ضغط بخاره مع الضغط الخارجي على سطحه. فعند سطح البحر يحدث ذلك للماء عند 100 درجة مئوية، أما على جبل حيث ضغط الهواء أقل فيغلي الماء نفسه عند درجة أدنى، وفي حلة الضغط يرفع الضغطُ المتزايد درجةَ الغليان فينضج الطعام أسرع.",
+          "arz": "ضغط البخار بيرتفع مع ارتفاع الحرارة، لأن جزيئات أكتر بيبقى عندها طاقة تكفي تهرب. والسائل بيغلي لما ضغط بخاره يتساوى مع الضغط الخارجي على سطحه. عند سطح البحر ده بيحصل للمية عند 100 درجة، أما على جبل الضغط أقل فالمية نفسها بتغلي عند درجة أقل، وفي حلة الضغط الضغط الزيادة بيرفع درجة الغليان فالطبخ بيبقى أسرع."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two liquids in the same conditions: the one with the weaker intermolecular forces has the higher vapour pressure and the lower boiling point. That single sentence answers most comparison questions about ethanol, water and ether, and it is worth memorising as a rule rather than as three facts.",
+          "ar": "سائلان في الظروف نفسها: الذي قوى التجاذب بين جزيئاته أضعف له ضغط بخار أعلى ودرجة غليان أدنى. وهذه الجملة الواحدة تجيب عن معظم أسئلة المقارنة بين الإيثانول والماء والإيثر، وتستحق الحفظ قاعدةً لا ثلاث معلومات.",
+          "arz": "سائلين في نفس الظروف: اللي قوى التجاذب بين جزيئاته أضعف عنده ضغط بخار أعلى ودرجة غليان أقل. والجملة الواحدة دي بتجاوب على أغلب أسئلة المقارنة بين الإيثانول والمية والإيثر، وتستاهل تتحفظ قاعدة مش تلات معلومات."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Do not confuse vapour pressure with the total pressure inside the container. If a container holds air and vapour together, the total pressure is the sum of the two partial pressures. A question that says 'the pressure in the vessel is 900 mmHg' and asks for the vapour pressure is asking you to subtract the air, and that subtraction is the point of the question.",
+          "ar": "لا تخلط ضغط البخار بالضغط الكلي داخل الوعاء. فإذا احتوى الوعاء هواءً وبخارًا معًا كان الضغط الكلي مجموع الضغطين الجزئيين. والسؤال الذي يقول «الضغط في الوعاء 900 mmHg» ويطلب ضغط البخار يطلب منك طرح ضغط الهواء، وهذا الطرح هو مقصود السؤال.",
+          "arz": "ماتخلطش ضغط البخار بالضغط الكلي جوه الوعاء. لو الوعاء فيه هوا وبخار مع بعض، الضغط الكلي مجموع الضغطين الجزئيين. والسؤال اللي بيقول «الضغط في الوعاء 900 mmHg» وبيطلب ضغط البخار، بيطلب منك تطرح ضغط الهوا، والطرح ده هو مقصود السؤال."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.u1.l3",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Phase diagrams and liquid-vapour equilibrium",
+      "ar": "منحنيات الحالة والاتزان بين السائل والبخار",
+      "arz": "منحنيات الحالة والاتزان بين السائل والبخار"
+    },
+    "learningObjectives": {
+      "en": [
+        "Read a phase diagram: axes, regions, curves and the triple point.",
+        "Predict the state of a substance from a point on the diagram.",
+        "Explain what the vapour pressure curve and the boiling point mean on the same diagram."
+      ],
+      "ar": [
+        "قراءة منحنى الحالة: المحوران والمناطق والمنحنيات والنقطة الثلاثية.",
+        "التنبؤ بحالة المادة من نقطة على المنحنى.",
+        "تفسير معنى منحنى ضغط البخار ودرجة الغليان على المنحنى نفسه."
+      ],
+      "arz": [
+        "تقرا منحنى الحالة: المحورين والمناطق والمنحنيات والنقطة الثلاثية.",
+        "تتوقع حالة المادة من نقطة على المنحنى.",
+        "تفسّر معنى منحنى ضغط البخار ودرجة الغليان على نفس المنحنى."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A phase diagram plots pressure against temperature for one pure substance. The plane is divided into three regions, solid, liquid and gas, and the boundaries tell you where two phases coexist. The curve between liquid and gas is the vapour pressure curve, so the whole of the previous lesson is one line on this diagram.",
+          "ar": "يرسم منحنى الحالة الضغط مقابل درجة الحرارة لمادة نقية واحدة. وينقسم المستوى إلى ثلاث مناطق: صلبة وسائلة وغازية، وتخبرك الحدود بأين تتعايش طوران. والمنحنى بين السائل والغاز هو منحنى ضغط البخار، فدرس المرحلة السابقة كله خط واحد على هذا المنحنى.",
+          "arz": "منحنى الحالة بيرسم الضغط مقابل درجة الحرارة لمادة نقية واحدة. والمستوى بينقسم لتلات مناطق: صلبة وسائلة وغازية، والحدود بتقولك فين طورين بيتعايشوا. والمنحنى اللي بين السائل والغاز هو منحنى ضغط البخار، فدرس المرحلة اللي فاتت كله خط واحد على المنحنى ده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The three curves meet at the triple point, the only pressure and temperature at which all three phases coexist. The liquid-gas curve ends at the critical point, beyond which the liquid and gas are no longer distinguishable. Reading a diagram is a matter of locating a point: above the liquid-gas curve at a given temperature the substance is liquid, below it, it is gas.",
+          "ar": "تلتقي المنحنيات الثلاثة عند النقطة الثلاثية، وهي الضغط والحرارة الوحيدان اللذان تتعايش عندهما الأطوار الثلاثة. وينتهي منحنى السائل والغاز عند النقطة الحرجة التي لا يمكن بعدها التمييز بين السائل والغاز. وقراءة المنحنى مسألة تحديد موضع نقطة: فوق منحنى السائل والغاز عند درجة معينة تكون المادة سائلة، وتحته تكون غازًا.",
+          "arz": "المنحنيات التلاتة بتتقابل عند النقطة الثلاثية، وهي الضغط والحرارة الوحيدين اللي الأطوار التلاتة بتتعايش عندهم. ومنحنى السائل والغاز بينتهي عند النقطة الحرجة اللي بعدها مفيش تمييز بين السائل والغاز. وقراءة المنحنى مسألة تحدد موضع نقطة: فوق منحنى السائل والغاز عند درجة معينة المادة سائلة، وتحته غاز."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an exam, answer diagram questions in three moves: name the region the point falls in, name the curve nearest to it, and then say what the position on that curve means physically. 'It is in the liquid region, below the critical point, so it can be boiled by lowering the pressure' is a complete answer; 'it is liquid' is half of one.",
+          "ar": "في الامتحان أجب عن أسئلة المنحنى بثلاث حركات: سمِّ المنطقة التي تقع فيها النقطة، ثم سمِّ أقرب منحنى إليها، ثم قل ما يعنيه الموضع على ذلك المنحنى فيزيائيًّا. فقول «النقطة في منطقة السائل تحت النقطة الحرجة، فيمكن غليها بخفض الضغط» إجابة كاملة، وقول «إنها سائلة» نصف إجابة.",
+          "arz": "في الامتحان جاوب على أسئلة المنحنى بتلات حركات: سمّي المنطقة اللي النقطة فيها، وبعدين سمّي أقرب منحنى ليها، وبعدين قول الموضع على المنحنى معناه إيه فيزيائيًا. «النقطة في منطقة السائل تحت النقطة الحرجة، فممكن تغليها بخفض الضغط» إجابة كاملة، و«هي سائلة» نص إجابة."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Equilibrium between liquid and vapour is not the same as the two phases being mixed. At equilibrium the rates of evaporation and condensation are equal and the amounts stop changing, but both processes continue. That is why a sealed bottle of a volatile liquid does not keep losing volume: it reaches its vapour pressure and stays there, as long as the temperature does not change.",
+          "ar": "الاتزان بين السائل والبخار ليس اختلاط الطورين. فعند الاتزان يتساوى معدلا التبخر والتكاثف وتتوقف الكميات عن التغيّر، لكن العمليتين تستمران. ولهذا لا تفقد زجاجة مغلقة من سائل متطاير حجمها باستمرار: فهي تبلغ ضغط بخارها وتبقى عليه ما لم تتغيّر درجة الحرارة.",
+          "arz": "الاتزان بين السائل والبخار مش اختلاط الطورين. عند الاتزان معدل التبخر ومعدل التكاثف بيتساووا والكميات بتبطّل تتغيّر، بس العمليتين بيكملوا. وعشان كده زجاجة مقفولة فيها سائل متطاير مابتقلّش حجمها باستمرار: بتوصل لضغط بخارها وبتفضل عليه إلا لو الحرارة اتغيّرت."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.c3.l1",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.c3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Hydrogen, the noble gases and the halogens",
+      "ar": "الهيدروجين والغازات النبيلة والهالوجينات",
+      "arz": "الهيدروجين والغازات النبيلة والهالوجينات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe hydrogen's isotopes and two of its industrial uses.",
+        "Explain why the noble gases are unreactive.",
+        "Use the halogen reactivity trend to predict displacement reactions and identify halide ions."
+      ],
+      "ar": [
+        "وصف نظائر الهيدروجين واستخدامين صناعيين له.",
+        "تفسير خمول الغازات النبيلة.",
+        "استخدام اتجاه نشاط الهالوجينات للتنبؤ بتفاعلات الإحلال والتعرف على أيونات الهاليد."
+      ],
+      "arz": [
+        "توصف نظاير الهيدروجين واستخدامين صناعيين له.",
+        "تفسّر خمول الغازات النبيلة.",
+        "تستخدم اتجاه نشاط الهالوجينات تتوقع تفاعلات الإحلال وتتعرف على أيونات الهاليد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Hydrogen is the lightest element and the most abundant in the universe. On Earth it is found combined, in water and in hydrocarbons, not free. Its three isotopes differ only in the number of neutrons: protium has none, deuterium has one and tritium has two. Hydrogen burns in oxygen to give water, and industry uses it as a reducing agent. A fuel cell combines it with oxygen to produce electrical energy with water as the only product, which is why it is studied as a clean fuel. The noble gases of Group 18 have complete outer shells, so they neither gain nor lose electrons readily. They exist as single atoms rather than molecules, and their uses follow from that inertness: helium in balloons and in cooling, argon as a shield in welding, neon in lamps.",
+          "ar": "الهيدروجين أخف العناصر وأكثرها وفرة في الكون. وهو على الأرض يوجد متحدًا في الماء والهيدروكربونات لا حرًّا. وتختلف نظائره الثلاثة في عدد النيوترونات فقط: البروتيوم بلا نيوترونات، والديوتيريوم بنيوترون واحد، والتريتيوم بنيوترونين. ويحترق الهيدروجين في الأكسجين ليعطي الماء، وتستخدمه الصناعة عامل اختزال. وتجمع خلية الوقود بينه وبين الأكسجين لتنتج طاقة كهربائية والماء وحده ناتجًا، ولهذا يُدرس وقودًا نظيفًا. أما الغازات النبيلة في المجموعة 18 فلها أغلفة خارجية مكتملة، فلا تفقد إلكترونات ولا تكتسبها بسهولة. وهي توجد ذرات منفردة لا جزيئات، واستخداماتها تتبع خمولها: الهيليوم في البالونات والتبريد، والأرجون درعًا في اللحام، والنيون في المصابيح.",
+          "arz": "الهيدروجين أخف العناصر وأكترها وفرة في الكون. وهو على الأرض موجود متحد في الماية والهيدروكربونات مش حر. ونظايره التلاتة بتختلف في عدد النيوترونات بس: البروتيوم من غير نيوترونات، والديوتيريوم بنيوترون واحد، والتريتيوم بنيوترونين. والهيدروجين بيحترق في الأكسجين ويدي ماية، والصناعة بتستخدمه عامل اختزال. وخلية الوقود بتجمع بينه وبين الأكسجين عشان تطلع طاقة كهربائية والماية لوحدها ناتج، وعشان كده بيتدرس وقود نضيف. أما الغازات النبيلة في المجموعة 18 فغلافها الخارجي كامل، فمش بتفقد إلكترونات ولا بتكتسبها بسهولة. وموجودة ذرات لوحدها مش جزيئات، واستخداماتها بتيجي من خمولها: الهيليوم في البالونات والتبريد، والأرجون درع في اللحام، والنيون في اللمبات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The halogens of Group 17 are diatomic and very reactive, and their reactivity falls going down the group: fluorine first, then chlorine, bromine and iodine. The trend comes from size. As the atoms get larger the outer shell lies further from the nucleus and a shared pair of electrons is held less tightly, so the element attracts an incoming electron less strongly. That order predicts displacement. Chlorine added to a solution of bromide ions takes the electrons and leaves bromine behind, so the solution darkens, while bromine cannot displace chloride. Silver nitrate solution then separates the halides by colour: silver chloride white, silver bromide cream and silver iodide yellow.",
+          "ar": "الهالوجينات في المجموعة 17 جزيئات ثنائية الذرة شديدة النشاط، ويقل نشاطها بالنزول في المجموعة: الفلور أولًا ثم الكلور فالبروم فالآيود. ويأتي هذا الاتجاه من الحجم. فكلما كبرت الذرة بعد الغلاف الخارجي عن النواة ثبت زوج الإلكترونات المشترك أقل، فتجذب الذرة الإلكترون الوارد أضعف. وهذا الترتيب يتنبأ بالإحلال. فالكلور المضاف إلى محلول أيونات البروميد يأخذ الإلكترونات ويترك البروم، فيغمق المحلول، بينما لا يستطيع البروم إحلال الكلوريد. ثم يفصل محلول نترات الفضة الهاليدات باللون: كلوريد الفضة أبيض وبروميدها كريمي وآيوديدها أصفر.",
+          "arz": "الهالوجينات في المجموعة 17 جزيئات تانية ذرة وشديدة النشاط، ونشاطها بيقل وانت نازل في المجموعة: الفلور الأول وبعده الكلور فالبروم فالآيود. والاتجاه ده بييجي من الحجم. كل ما الذرة كبرت الغلاف الخارجي بيبعد عن النواة وزوج الإلكترونات المشترك بيتثبت أقل، فالعنصر بيجذب الإلكترون اللي بييجي أضعف. والترتيب ده بيتنبأ بالإحلال. الكلور اللي بيتضاف لمحلول أيونات البروميد بياخد الإلكترونات ويسيب البروم، فالمحلول بيغمق، بينما البروم مابيقدرش يحل الكلوريد. وبعد كده محلول نترات الفضة بيفصل الهاليدات باللون: كلوريد الفضة أبيض وبروميدها كريمي وآيوديدها أصفر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A question that says 'explain the trend' wants a reason from atomic structure, not a restatement of the order. 'Iodine is less reactive than chlorine because' has to continue with the size of the atom, the distance of the outer shell from the nucleus and how tightly the electrons are held. Repeating the order scores nothing.",
+          "ar": "السؤال الذي يقول «فسّر الاتجاه» يريد سببًا من التركيب الذري لا إعادة ترتيب العناصر. فعبارة «الآيود أقل نشاطًا من الكلور لأن» يجب أن تكمل بحجم الذرة وبعد الغلاف الخارجي عن النواة ومدى إحكام الإمساك بالإلكترونات. أما تكرار الترتيب فلا يعطي درجة.",
+          "arz": "السؤال اللي بيقول «فسّر الاتجاه» عايز سبب من التركيب الذري مش ترتيب العناصر من تاني. جملة «الآيود أقل نشاط من الكلور لأن» لازم تكمل بحجم الذرة وبعد الغلاف الخارجي عن النواة وقد إيه الإلكترونات متمسكة. أما تكرار الترتيب فمابيديش درجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.c3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.c3.l2",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.c3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Oxygen, sulfur, nitrogen, phosphorus, carbon and silicon",
+      "ar": "الأكسجين والكبريت والنيتروجين والفوسفور والكربون والسيليكون",
+      "arz": "الأكسجين والكبريت والنيتروجين والفوسفور والكربون والسيليكون"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain allotropy using oxygen and carbon as examples.",
+        "Relate the properties of diamond, graphite and silicon to their structures.",
+        "Describe how sulfur and nitrogen oxides form and why they matter environmentally."
+      ],
+      "ar": [
+        "تفسير التأصل بمثالَي الأكسجين والكربون.",
+        "ربط خواص الماس والجرافيت والسيليكون بتراكيبها.",
+        "وصف تكوّن أكاسيد الكبريت والنيتروجين وأثرها البيئي."
+      ],
+      "arz": [
+        "تفسّر التأصل بمثالين الأكسجين والكربون.",
+        "تربط خواص الماس والجرافيت والسيليكون بتركيبهم.",
+        "توصف تكوّن أكاسيد الكبريت والنيتروجين وأثرها على البيئة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "These elements matter here because of the compounds they form with oxygen and hydrogen. Oxygen exists as O2 and as ozone O3, two allotropes of the same element that differ in how the atoms are arranged and therefore in their properties. Ozone in the upper atmosphere absorbs ultraviolet radiation that would otherwise reach the surface. Sulfur forms S8 rings, burns to sulfur dioxide, and that dioxide dissolves in water to give an acidic solution and begins the chain that produces acid rain. Nitrogen gas is unreactive because its two atoms are joined by a triple bond that takes a large amount of energy to break, which is why nitrogen must be converted industrially to ammonia in the Haber process before it can serve as a fertilizer.",
+          "ar": "تهم هذه العناصر هنا بسبب مركباتها مع الأكسجين والهيدروجين. يوجد الأكسجين في صورة O2 وفي صورة الأوزون O3، وهما صورتان تأصليتان للعنصر نفسه تختلفان في ترتيب الذرات ومن ثم في الخواص. وأوزون الطبقات العليا يمتص الأشعة فوق البنفسجية التي كانت ستبلغ السطح. ويكوّن الكبريت حلقات S8 ويحترق إلى ثاني أكسيد الكبريت، وهذا الأكسيد يذوب في الماء فيعطي محلولًا حمضيًّا ويبدأ السلسلة التي تنتج المطر الحمضي. وغاز النيتروجين خامل لأن ذرتيه مرتبطتان برابطة ثلاثية تحتاج طاقة كبيرة لكسرها، ولهذا يجب تحويل النيتروجين صناعيًّا إلى أمونيا في عملية هابر قبل أن يصلح سمادًا.",
+          "arz": "العناصر دي مهمة هنا بسبب مركباتها مع الأكسجين والهيدروجين. الأكسجين موجود في صورة O2 وفي صورة الأوزون O3، ودول صورتين تأصليتين لنفس العنصر بيختلفوا في ترتيب الذرات وبالتالي في الخواص. وأوزون الطبقات العليا بيمتص الأشعة فوق البنفسجية اللي كانت هتوصل للسطح. والكبريت بيكوّن حلقات S8 وبيحترق لثاني أكسيد الكبريت، والأكسيد ده بيذوب في الماية ويدي محلول حمضي ويبدأ السلسلة اللي بتطلع المطر الحمضي. وغاز النيتروجين خامل لأن ذرتيه مربوطين برابطة تلاتية محتاجة طاقة كبيرة تتكسر، وعشان كده لازم النيتروجين يتحول صناعي لأمونيا في عملية هابر قبل ما يبقى سماد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Carbon and silicon show what structure does to properties. Diamond and graphite are both pure carbon, yet in diamond each atom is bonded to four others in a rigid three-dimensional network, so it is extremely hard and does not conduct electricity. In graphite each atom is bonded to three others in layers, and the fourth electron of every atom is free to move between the layers, so graphite conducts and the layers slide over one another, which is why it lubricates and why a pencil writes. Silicon has the same network structure as diamond, which makes it a semiconductor rather than a conductor, and its dioxide is the basis of glass and of the silicates in cement.",
+          "ar": "يبيّن الكربون والسيليكون ما يفعله التركيب بالخواص. فالماس والجرافيت كربون نقيّان، لكن في الماس ترتبط كل ذرة بأربع ذرات في شبكة ثلاثية الأبعاد صلبة، فهو شديد الصلادة ولا يوصل الكهرباء. وفي الجرافيت ترتبط كل ذرة بثلاث في طبقات، والإلكترون الرابع لكل ذرة حر الحركة بين الطبقات، فالجرافيت يوصل وتنزلق طبقاته على بعضها، ولهذا يُزلق ولهذا يكتب القلم الرصاص. وللسيليكون التركيب الشبكي نفسه الذي للماس، فيكون شبه موصل لا موصلًا، وثاني أكسيده أساس الزجاج والسيليكات في الأسمنت.",
+          "arz": "الكربون والسيليكون بيوضّحوا التركيب بيعمل إيه في الخواص. الماس والجرافيت كربون نقي، بس في الماس كل ذرة مربوطة بأربع ذرات في شبكة تلاتية الأبعاد صلبة، فهو شديد الصلادة ومابيوصلش كهربا. وفي الجرافيت كل ذرة مربوطة بتلات في طبقات، والإلكترون الرابع لكل ذرة حر الحركة بين الطبقات، فالجرافيت بيوصل وطبقاته بتتزحلق على بعض، وعشان كده بيزيّت والرصاص بيكتب. والسيليكون ليه نفس التركيب الشبكي بتاع الماس، فبيبقى شبه موصل مش موصل، وثاني أكسيده أساس الزجاج والسيليكات في الأسمنت."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An allotrope question is a structure question. Say how the atoms are arranged and bonded, then derive the property from that. 'Graphite conducts because it is carbon' earns nothing; 'because the fourth electron of each carbon atom is delocalised between the layers' earns the mark.",
+          "ar": "سؤال التأصل سؤال تركيب. اذكر كيف ترتبط الذرات وتترتب ثم استخرج الخاصية من ذلك. فعبارة «الجرافيت يوصل لأنه كربون» لا تعطي درجة، أما «لأن الإلكترون الرابع لكل ذرة كربون حر بين الطبقات» فتعطي الدرجة.",
+          "arz": "سؤال التأصل سؤال تركيب. اذكر الذرات مرتبطة ومترتبة إزاي وبعدين طلّع الخاصية من كده. جملة «الجرافيت بيوصل لأنه كربون» مابتديش درجة، أما «لأن الإلكترون الرابع لكل ذرة كربون حر بين الطبقات» فبتدي الدرجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.c3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.c3.l3",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.c3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Metals: reactivity, transition elements and precipitation reactions",
+      "ar": "الفلزات: النشاط والعناصر الانتقالية وتفاعلات الترسيب",
+      "arz": "الفلزات: النشاط والعناصر الانتقالية وتفاعلات الترسيب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe how the reactivity of Group 1 and Group 2 metals changes down the group.",
+        "Give the properties that mark out transition elements.",
+        "Use precipitation reactions to identify and separate metal ions."
+      ],
+      "ar": [
+        "وصف تغيّر نشاط فلزات المجموعتين 1 و2 بالنزول في المجموعة.",
+        "ذكر الخواص التي تميز العناصر الانتقالية.",
+        "استخدام تفاعلات الترسيب للتعرف على أيونات الفلزات وفصلها."
+      ],
+      "arz": [
+        "توصف نشاط فلزات المجموعتين 1 و 2 بيتغيّر إزاي وانت نازل في المجموعة.",
+        "تذكر الخواص اللي بتميّز العناصر الانتقالية.",
+        "تستخدم تفاعلات الترسيب تتعرف على أيونات الفلزات وتفصلها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Group 1 metals lose their single outer electron very easily, so they react vigorously with water to give a hydroxide and hydrogen, and their reactivity increases down the group as the outer electron moves further from the nucleus. Group 2 metals lose two electrons, so they are less reactive than Group 1 and form 2+ ions, but they follow the same trend downward. Calcium and magnesium are the two that matter most in daily life: calcium in bones and in cement, magnesium in alloys that must stay light.",
+          "ar": "تفقد فلزات المجموعة 1 إلكترونها الخارجي الوحيد بسهولة شديدة، فتتفاعل بعنف مع الماء لتعطي هيدروكسيدًا وهيدروجينًا، ويزيد نشاطها بالنزول في المجموعة لابتعاد الإلكترون الخارجي عن النواة. وتفقد فلزات المجموعة 2 إلكترونين، فهي أقل نشاطًا من المجموعة 1 وتكوّن أيونات 2+، لكنها تتبع الاتجاه نفسه بالنزول. والكالسيوم والماغنسيوم أهمهما في الحياة اليومية: الكالسيوم في العظام وفي الأسمنت، والماغنسيوم في السبائك التي يجب أن تبقى خفيفة.",
+          "arz": "فلزات المجموعة 1 بتفقد إلكترونها الخارجي الوحيد بسهولة شديدة، فبتتفاعل بعنف مع الماية وتدي هيدروكسيد وهيدروجين، ونشاطها بيزيد وانت نازل في المجموعة لأن الإلكترون الخارجي بيبعد عن النواة. وفلزات المجموعة 2 بتفقد إلكترونين، فهي أقل نشاط من المجموعة 1 وبتكوّن أيونات 2+، بس بتمشي على نفس الاتجاه بالنزول. والكالسيوم والماغنسيوم أهمهم في الحياة اليومية: الكالسيوم في العضم وفي الأسمنت، والماغنسيوم في السبائك اللي لازم تفضل خفيفة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Transition elements, the block in the middle of the periodic table, are a block whose properties are best learned as a set. They form ions with more than one oxidation state, so iron can be 2+ or 3+, copper 1+ or 2+ and manganese several. Their compounds are coloured, they often catalyse reactions, and they form complex ions. Iron catalyses the Haber process and is the metal of steel; copper conducts and resists corrosion, so it carries wiring and water pipes; silver and gold resist corrosion almost completely, which is why they are used in jewellery and in electrical contacts.",
+          "ar": "والعناصر الانتقالية، وهي الكتلة الوسطى في الجدول الدوري، كتلة يُتعلم خواصها مجموعةً. فهي تكوّن أيونات بأكثر من حالة تأكسد، فيكون الحديد 2+ أو 3+، والنحاس 1+ أو 2+، والمنجنيز عدة حالات. ومركباتها ملونة، وهي كثيرًا ما تحفّز التفاعلات، وتكوّن أيونات معقدة. والحديد يحفّز عملية هابر وهو فلز الصلب؛ والنحاس يوصل الكهرباء ويقاوم التآكل فيحمل الأسلاك ومواسير الماء؛ والفضة والذهب يقاومان التآكل تمامًا تقريبًا، ولهذا يُستخدمان في الحلي وفي التوصيلات الكهربائية.",
+          "arz": "والعناصر الانتقالية، وهي الكتلة اللي في نص الجدول الدوري، كتلة تتعلم خواصها مع بعض. فهي بتكوّن أيونات بأكتر من حالة تأكسد، فالحديد 2+ أو 3+، والنحاس 1+ أو 2+، والمنجنيز كذا حالة. ومركباتها ملونة، وكتير بتعمل حفز للتفاعلات، وبتكوّن أيونات معقدة. والحديد بيحفّز عملية هابر وهو فلز الصلب؛ والنحاس بيوصل الكهربا ويقاوم التآكل فبيشيل الأسلاك ومواسير الماية؛ والفضة والذهب بيقاوموا التآكل تمام تقريبًا، وعشان كده بيتستخدموا في الحلي وفي التوصيلات الكهربائية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Precipitation is a separation tool as well as a test. If two metal ions form insoluble salts with different reagents, add the reagent that precipitates only one, filter it off, then treat the filtrate for the second. A written answer should name the reagent, the precipitate, the colour and the order of addition, because the order is what makes the separation work.",
+          "ar": "الترسيب أداة فصل كما هو اختبار. فإذا كوّن أيونا فلز أملاحًا غير ذائبة مع كواشف مختلفة، أضف الكاشف الذي يرسّب أحدهما فقط ورشّحه ثم عالج الراشح للثاني. والإجابة المكتوبة يجب أن تذكر الكاشف والراسب واللون وترتيب الإضافة، لأن الترتيب هو ما يجعل الفصل ينجح.",
+          "arz": "الترسيب أداة فصل زي ما هو اختبار. لو أيونين فلز بيكوّنوا أملاح مش ذايبة مع كواشف مختلفة، ضيف الكاشف اللي بيرسّب واحد بس ورشّحه وبعدين عالج الراشح للتاني. والإجابة المكتوبة لازم تذكر الكاشف والراسب واللون وترتيب الإضافة، لأن الترتيب هو اللي بيخلّي الفصل ينجح."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.c3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.c4.l1",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.c4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Covalent bonding and structural formulae",
+      "ar": "الروابط التساهمية والصيغ البنائية",
+      "arz": "الروابط التساهمية والصيغ البنائية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why carbon forms four covalent bonds and can bond to itself.",
+        "Draw and interpret structural formulae.",
+        "Distinguish isomers from members of a homologous series."
+      ],
+      "ar": [
+        "تفسير تكوين الكربون أربع روابط تساهمية وقدرته على الارتباط بنفسه.",
+        "رسم الصيغ البنائية وتفسيرها.",
+        "التمييز بين المتشكلات وأفراد السلسلة المتجانسة."
+      ],
+      "arz": [
+        "تفسّر الكربون بيكوّن أربع روابط تساهمية ويقدر يترابط بنفسه.",
+        "ترسم الصيغ البنائية وتفسّرها.",
+        "تفرّق بين المتشكلات وأفراد السلسلة المتجانسة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Organic chemistry is the chemistry of carbon compounds, and it is a whole subject because carbon does two things other elements rarely do. It has four electrons in its outer shell, so it forms four covalent bonds, and it bonds to other carbon atoms in chains, branches and rings of almost unlimited length. Each shared pair of electrons is a single bond; sharing two pairs gives a double bond and three a triple bond. Nothing in the bonding is special to carbon, but the combination of four bonds and self-linking produces millions of compounds from one element.",
+          "ar": "الكيمياء العضوية كيمياء مركبات الكربون، وهي علم قائم بذاته لأن الكربون يفعل أمرين يندر أن تفعلهما العناصر الأخرى. فله أربعة إلكترونات في غلافه الخارجي، فيكوّن أربع روابط تساهمية، ويرتبط بذرات كربون أخرى في سلاسل وفروع وحلقات بطول شبه غير محدود. وكل زوج إلكترونات مشترك رابطة مفردة؛ ومشاركة زوجين تعطي رابطة مزدوجة وثلاثة تعطي رابطة ثلاثية. وليس في الروابط ما يخص الكربون وحده، لكن اجتماع أربع روابط مع الترابط الذاتي ينتج ملايين المركبات من عنصر واحد.",
+          "arz": "الكيمياء العضوية كيمياء مركبات الكربون، وهي علم قائم بذاته لأن الكربون بيعمل حاجتين نادرة عند العناصر التانية. عنده أربع إلكترونات في غلافه الخارجي، فبيكوّن أربع روابط تساهمية، وبيرتبط بذرات كربون تانية في سلاسل وفروع وحلقات بطول شبه غير محدود. وكل زوج إلكترونات مشترك رابطة مفردة؛ ومشاركة زوجين بتدي رابطة مزدوجة وتلاتة بتدي رابطة تلاتية. ومفيش في الروابط حاجة خاصة بالكربون لوحده، بس اجتماع أربع روابط مع الترابط الذاتي بينتج ملايين المركبات من عنصر واحد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A structural formula shows which atom is bonded to which, and it is the working language of this chapter: C4H10 written flat hides that butane and 2-methylpropane are different substances with the same molecular formula. Compounds that share a molecular formula but differ in arrangement are isomers, and they differ in properties because their shapes differ. A homologous series is the opposite idea: a family such as the alkanes, each member differing from the next by one CH2 group, sharing a general formula and reacting in the same way.",
+          "ar": "تُبيّن الصيغة البنائية أي ذرة مرتبطة بأي، وهي لغة العمل في هذا الفصل: فكتابة C4H10 مسطحة تخفي أن البيوتان و2-ميثيل بروبان مادتان مختلفتان بالصيغة الجزيئية نفسها. والمركبات التي تشترك في الصيغة الجزيئية وتختلف في الترتيب هي المتشكلات، وتختلف في الخواص لأن أشكالها تختلف. والسلسلة المتجانسة فكرة معاكسة: عائلة كالألكانات يختلف كل فرد فيها عن التالي بمجموعة CH2، وتشترك في صيغة عامة وتتفاعل بالطريقة نفسها.",
+          "arz": "الصيغة البنائية بتوضّح أنهي ذرة مربوطة بأنهي، وهي لغة الشغل في الفصل ده: كتابة C4H10 مسطحة بتخبي إن البيوتان و 2-ميثيل بروبان مادتين مختلفتين بنفس الصيغة الجزيئية. والمركبات اللي بتشترك في الصيغة الجزيئية وبتختلف في الترتيب هي المتشكلات، وبتختلف في الخواص لأن أشكالها مختلفة. والسلسلة المتجانسة فكرة بالعكس: عيلة زي الألكانات كل فرد فيها بيختلف عن اللي بعده بمجموعة CH2، وبيتشتركوا في صيغة عامة وبيتفاعلوا بنفس الطريقة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Before naming or drawing anything, count the bonds on every carbon. A carbon with five bonds or two is a drawing error, not a chemistry question, and most lost marks in organic questions are lost there rather than in the chemistry.",
+          "ar": "قبل تسمية أي شيء أو رسمه، عُدّ الروابط على كل ذرة كربون. فذرة كربون بخمس روابط أو برابطتين خطأ في الرسم لا سؤال كيمياء، ومعظم الدرجات الضائعة في أسئلة العضوية تُفقد هناك لا في الكيمياء.",
+          "arz": "قبل ما تسمّي أي حاجة أو ترسمها، عُد الروابط على كل ذرة كربون. ذرة كربون بخمس روابط أو برابطتين دي غلطة رسم مش سؤال كيميا، وأغلب الدرجات الضايعة في أسئلة العضوية بتضيع هناك مش في الكيميا."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.c4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.c4.l2",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.c4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Hydrocarbons: alkanes, alkenes, alkynes and aromatic compounds",
+      "ar": "الهيدروكربونات: الألكانات والألكينات والألكاينات والمركبات الأروماتية",
+      "arz": "الهيدروكربونات: الألكانات والألكينات والألكاينات والمركبات الأروماتية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Give the general formula and main reaction type of each hydrocarbon family.",
+        "Use bromine water to distinguish saturated from unsaturated compounds.",
+        "Explain why benzene undergoes substitution rather than addition."
+      ],
+      "ar": [
+        "ذكر الصيغة العامة ونوع التفاعل الرئيس لكل عائلة هيدروكربونية.",
+        "استخدام ماء البروم للتمييز بين المركبات المشبعة وغير المشبعة.",
+        "تفسير لماذا يخضع البنزين للإحلال لا للإضافة."
+      ],
+      "arz": [
+        "تذكر الصيغة العامة ونوع التفاعل الرئيس لكل عيلة هيدروكربونية.",
+        "تستخدم ماية البروم تفرّق بين المركبات المشبعة وغير المشبعة.",
+        "تفسّر البنزين بيخضع للإحلال مش للإضافة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Hydrocarbons contain only carbon and hydrogen, and they are grouped by the bonds between carbons. Alkanes have only single bonds, follow CnH2n+2, and are saturated: they react by substitution, in which an atom of a halogen replaces a hydrogen under ultraviolet light, and by combustion. Alkenes contain one double bond and follow CnH2n, alkynes one triple bond and follow CnH2n-2. Both are unsaturated and react by addition, in which atoms add across the multiple bond and it becomes single. That difference is the whole basis of the laboratory test: bromine water is decolourised by an alkene or alkyne and not by an alkane.",
+          "ar": "تحتوي الهيدروكربونات على الكربون والهيدروجين فقط، وتُصنَّف حسب الروابط بين ذرات الكربون. فالألكانات ذات روابط مفردة فقط، وتتبع CnH2n+2، وهي مشبعة: تتفاعل بالإحلال، وفيه تحل ذرة من الهالوجين محل ذرة هيدروجين في ضوء فوق بنفسجي، وبالاحتراق. والألكينات فيها رابطة مزدوجة واحدة وتتبع CnH2n، والألكاينات رابطة ثلاثية وتتبع CnH2n-2. وكلتاهما غير مشبعة وتتفاعل بالإضافة، وفيه تنضم ذرات إلى الرابطة المتعددة فتصبح مفردة. وهذا الفرق هو أساس اختبار المعمل كله: ماء البروم يزول لونه مع الألكين أو الألكاين ولا يزول مع الألكان.",
+          "arz": "الهيدروكربونات فيها كربون وهيدروجين بس، وبتتصنف حسب الروابط بين ذرات الكربون. الألكانات روابطها مفردة بس، وبتتبع CnH2n+2، وهي مشبعة: بتتفاعل بالإحلال، وفيه ذرة هالوجين بتحل محل ذرة هيدروجين في ضوء فوق بنفسجي، وبالاحتراق. والألكينات فيها رابطة مزدوجة واحدة وبتتبع CnH2n، والألكاينات رابطة تلاتية وبتتبع CnH2n-2. والاتنين غير مشبعين وبيتفاعلوا بالإضافة، وفيه ذرات بتنضم للرابطة المتعددة فتبقى مفردة. والفرق ده هو أساس اختبار المعمل كله: ماية البروم لونها بيروح مع الألكين أو الألكاين ومايروحش مع الألكان."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Aromatic hydrocarbons such as benzene look unsaturated, because the formula C6H6 suggests three double bonds, but they do not behave like alkenes. The six electrons of the ring are delocalised around the whole ring rather than fixed in three separate double bonds, which makes the molecule unusually stable, and it is that stability which costs energy to break. So benzene does not decolourise bromine water and does not undergo addition readily; it undergoes substitution instead, replacing a hydrogen and keeping the ring intact. Exam questions often ask you to predict the reaction from the structure, and the answer follows from the delocalisation, not from counting double bonds.",
+          "ar": "المركبات الأروماتية كالبنزين تبدو غير مشبعة، لأن الصيغة C6H6 توحي بثلاث روابط مزدوجة، لكنها لا تتصرف كالألكينات. فالإلكترونات الستة في الحلقة حرة الحركة حول الحلقة كلها لا مثبتة في ثلاث روابط مزدوجة منفصلة، وهذا يجعل الجزيء مستقرًّا استقرارًا غير عادي، وهذا الاستقرار هو ما يحتاج طاقة لكسرها. ولهذا لا يزيل البنزين لون ماء البروم ولا يخضع للإضافة بسهولة؛ بل يخضع للإحلال، فيستبدل هيدروجينًا ويبقي الحلقة سليمة. وكثيرًا ما تطلب الأسئلة التنبؤ بالتفاعل من التركيب، والجواب يتبع من الحرية الإلكترونية لا من عدّ الروابط المزدوجة.",
+          "arz": "المركبات الأروماتية زي البنزين بتبان غير مشبعة، لأن الصيغة C6H6 بتوحي بتلات روابط مزدوجة، بس هي مابتعاملش زي الألكينات. الإلكترونات الستة في الحلقة حرة الحركة حول الحلقة كلها مش مثبتة في تلات روابط مزدوجة منفصلة، وده بيخلي الجزيء مستقر استقرار غريب، والاستقرار ده هو اللي محتاج طاقة عشان يتكسر. وعشان كده البنزين مابيشيلش لون ماية البروم ومابيخضعش للإضافة بسهولة؛ بالعكس بيخضع للإحلال، فبيستبدل هيدروجين ويسيب الحلقة سليمة. والأسئلة كتير بتطلب تتوقع التفاعل من التركيب، والجواب بييجي من الحرية الإلكترونية مش من عد الروابط المزدوجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Learn each family as three facts that always travel together: general formula, bond type, reaction type. Nearly every hydrocarbon question is answerable from those three, and an answer that names the family without its reaction type is only half an answer.",
+          "ar": "تعلّم كل عائلة كثلاث حقائق تسير معًا دائمًا: الصيغة العامة ونوع الرابطة ونوع التفاعل. فمعظم أسئلة الهيدروكربونات يمكن حلها من هذه الثلاث، والإجابة التي تسمي العائلة دون نوع تفاعلها نصف إجابة.",
+          "arz": "اتعلم كل عيلة كتلات حقائق بيمشوا مع بعض دايمًا: الصيغة العامة ونوع الرابطة ونوع التفاعل. وأغلب أسئلة الهيدروكربونات بتتحل من التلاتة دول، والإجابة اللي بتسمي العيلة من غير نوع تفاعلها نص إجابة."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.c4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.c4.l3",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.c4",
+    "sortOrder": 3,
+    "title": {
+      "en": "Alcohols, ethers, aldehydes and ketones",
+      "ar": "الكحولات والإيثرات والألدهيدات والكيتونات",
+      "arz": "الكحولات والإيثرات والألدهيدات والكيتونات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the hydroxyl group and the properties it gives an alcohol.",
+        "Explain the difference between an aldehyde and a ketone and how to tell them apart.",
+        "Outline the oxidation of a primary alcohol."
+      ],
+      "ar": [
+        "وصف مجموعة الهيدروكسيل والخواص التي تمنحها للكحول.",
+        "تفسير الفرق بين الألدهيد والكيتون وكيفية التمييز بينهما.",
+        "تلخيص تأكسد الكحول الأولي."
+      ],
+      "arz": [
+        "توصف مجموعة الهيدروكسيل والخواص اللي بتديها للكحول.",
+        "تفسّر الفرق بين الألدهيد والكيتون وإزاي تفرّق بينهم.",
+        "تلخّص تأكسد الكحول الأولي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An alcohol carries the hydroxyl group OH on a carbon chain, and that group dominates its behaviour. Hydrogen bonding between the OH groups of neighbouring molecules raises the boiling point far above that of the alkane of the same size, and the same bonding makes small alcohols mix freely with water. Ethanol is made by fermenting sugars with yeast, or industrially by adding water to ethene, and it is used as a solvent, a fuel and a disinfectant. Ethers also have an oxygen between two carbon groups but no OH, so they cannot hydrogen bond to each other; they are volatile, low-boiling and comparatively unreactive, which is why they served as solvents and anaesthetics.",
+          "ar": "يحمل الكحول مجموعة الهيدروكسيل OH على سلسلة كربونية، وهذه المجموعة تتحكم في سلوكه. فالترابط الهيدروجيني بين مجموعات OH في الجزيئات المجاورة يرفع درجة الغليان فوق درجة غليان الألكان المماثل في الحجم، والترابط نفسه يجعل الكحولات الصغيرة تمتزج بالماء بحرية. ويُصنع الإيثانول بتخمير السكريات بالخميرة، أو صناعيًّا بإضافة الماء إلى الإيثين، ويُستخدم مذيبًا ووقودًا ومطهرًا. والإيثرات تحتوي أيضًا أكسجينًا بين مجموعتين كربونيتين لكن بلا OH، فلا يمكنها الترابط الهيدروجيني بين جزيئاتها؛ وهي متطايرة منخفضة الغليان قليلة النشاط نسبيًّا، ولهذا استُخدمت مذيبات ومخدرات.",
+          "arz": "الكحول شايل مجموعة الهيدروكسيل OH على سلسلة كربونية، والمجموعة دي هي اللي بتحكم في سلوكه. الترابط الهيدروجيني بين مجموعات OH في الجزيئات اللي جنبه بيرفع درجة الغليان فوق درجة غليان الألكان اللي في نفس الحجم، ونفس الترابط بيخلي الكحولات الصغيرة تمتزج بالماية بسهولة. والإيثانول بيتعمل بتخمير السكريات بالخميرة، أو صناعي بإضافة الماية للإيثين، وبيتستخدم مذيب ووقود ومطهر. والإيثرات فيها كمان أكسجين بين مجموعتين كربونيتين بس من غير OH، فمابتعرفش تعمل ترابط هيدروجيني بين جزيئاتها؛ وهي متطايرة ودرجة غليانها واطية وقليلة النشاط نسبيًا، وعشان كده استُخدمت مذيبات ومخدرات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Aldehydes and ketones both contain the carbonyl group C=O, and the difference is where it sits. In an aldehyde the carbonyl carbon is at the end of the chain and still carries a hydrogen; in a ketone it lies between two carbon groups. That small structural difference is the basis of a practical test: mild oxidising agents such as Tollens' reagent or Fehling's solution oxidise an aldehyde and give a visible result, a silver mirror or a red precipitate, but leave a ketone unchanged. A primary alcohol oxidised carefully gives an aldehyde, and oxidised further gives a carboxylic acid; a secondary alcohol gives a ketone.",
+          "ar": "يحتوي الألدهيد والكيتون كلاهما على مجموعة الكربونيل C=O، والفرق في موضعها. ففي الألدهيد تكون ذرة كربون الكربونيل في نهاية السلسلة ولا تزال تحمل هيدروجينًا؛ وفي الكيتون تقع بين مجموعتين كربونيتين. وهذا الفرق التركيبي الصغير أساس اختبار عملي: عوامل أكسدة معتدلة ككاشف تولنز أو محلول فهلنج تؤكسد الألدهيد وتعطي نتيجة مرئية، مرآة فضية أو راسبًا أحمر، وتترك الكيتون كما هو. والكحول الأولي المؤكسد بعناية يعطي ألدهيدًا، وبأكسدة أعمق يعطي حمضًا كربوكسيليًّا؛ والكحول الثانوي يعطي كيتونًا.",
+          "arz": "الألدهيد والكيتون الاتنين فيهم مجموعة الكربونيل C=O، والفرق في مكانها. في الألدهيد كربون الكربونيل في آخر السلسلة ولسه شايل هيدروجين؛ وفي الكيتون بيقع بين مجموعتين كربونيتين. والفرق التركيبي الصغير ده أساس اختبار عملي: عوامل أكسدة معتدلة زي كاشف تولنز أو محلول فهلنج بتأكسد الألدهيد وبتدي نتيجة باينة، مراية فضية أو راسب أحمر، وبتسيب الكيتون زي ما هو. والكحول الأولي لو اتأكسد بحرص بيدي ألدهيد، ولو الأكسدة زادت بيدي حمض كربوكسيلي؛ والكحول الثانوي بيدي كيتون."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When a question asks how to distinguish two compounds, it wants a named reagent and two different observations. 'They smell different' or 'one of them reacts' is not a chemical answer. Write the reagent, what you see with the first compound and what you see with the second.",
+          "ar": "حين يسأل السؤال كيف تميز مركبين، فهو يريد كاشفًا مسمى وملاحظتين مختلفتين. فقول «رائحتهما مختلفة» أو «أحدهما يتفاعل» ليس إجابة كيميائية. اكتب الكاشف وما تراه مع المركب الأول وما تراه مع الثاني.",
+          "arz": "لما السؤال يسأل تفرّق بين مركبين إزاي، هو عايز كاشف باسمه وملاحظتين مختلفتين. كلام «ريحتهم مختلفة» أو «واحد منهم بيتفاعل» مش إجابة كيميا. اكتب الكاشف وبتشوف إيه مع المركب الأول وبتشوف إيه مع التاني."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.c4.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.c4.l4",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.c4",
+    "sortOrder": 4,
+    "title": {
+      "en": "Carboxylic acids, esters, fats and oils, and soap",
+      "ar": "الأحماض الكربوكسيلية والإسترات والدهون والزيوت والصابون",
+      "arz": "الأحماض الكربوكسيلية والإسترات والدهون والزيوت والصابون"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the carboxyl group and the reaction of an acid with an alcohol.",
+        "Explain what saponification produces and how soap removes grease.",
+        "Distinguish fats from oils by their state and their origin."
+      ],
+      "ar": [
+        "وصف مجموعة الكربوكسيل وتفاعل الحمض مع الكحول.",
+        "تفسير ما ينتج عن التصبن وكيف يزيل الصابون الدهون.",
+        "التمييز بين الدهون والزيوت بالحالة والمصدر."
+      ],
+      "arz": [
+        "توصف مجموعة الكربوكسيل وتفاعل الحمض مع الكحول.",
+        "تفسّر التصبن بينتج إيه والصابون بيشيل الدهون إزاي.",
+        "تفرّق بين الدهون والزيوت بالحالة والمصدر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A carboxylic acid carries the carboxyl group COOH, which makes it acidic, gives it a sour taste and lets it react with an alcohol. The reaction with an alcohol is esterification: the acid and the alcohol join, water is eliminated and an ester is formed, with a little acid catalyst and heat. Esters are the pleasant-smelling compounds behind the aroma of fruit, and they are used as flavourings, perfumes and solvents. The reaction matters beyond the laboratory because it is the same one that builds fats and oils: those are esters of glycerol with three long fatty acid chains, solid when the chains are saturated and liquid when they contain double bonds.",
+          "ar": "يحمل الحمض الكربوكسيلي مجموعة الكربوكسيل COOH، وهي تجعله حمضيًّا وتضفي عليه طعمًا حامضًا وتتيح له التفاعل مع الكحول. والتفاعل مع الكحول هو الأسترة: يتحد الحمض والكحول ويُطرد ماء ويتكون إستر، بوجود قليل من حمض كحفاز ومع التسخين. والإسترات مركبات طيبة الرائحة تقف وراء رائحة الفاكهة، وتُستخدم منكهات وعطورًا ومذيبات. والتفاعل يهم خارج المعمل لأنه التفاعل نفسه الذي يبني الدهون والزيوت: فهي إسترات للجليسرول مع ثلاث سلاسل طويلة من الأحماض الدهنية، صلبة إذا كانت السلاسل مشبعة وسائلة إذا احتوت روابط مزدوجة.",
+          "arz": "الحمض الكربوكسيلي شايل مجموعة الكربوكسيل COOH، وهي اللي بتخليه حمضي وبتدي له طعم حمضي وبتخليه يتفاعل مع الكحول. والتفاعل مع الكحول هو الأسترة: الحمض والكحول بيتحدوا، وماية بتتطرد، وإستر بيتكون، بوجود شوية حمض كحفاز ومع التسخين. والإسترات مركبات ريحتها حلوة وهي وراء ريحة الفاكهة، وبتتستخدم منكهات وعطور ومذيبات. والتفاعل مهم بره المعمل لأنه نفس التفاعل اللي بيبني الدهون والزيوت: دي إسترات للجليسرول مع تلات سلاسل طويلة من الأحماض الدهنية، صلبة لو السلاسل مشبعة وسايلة لو فيها روابط مزدوجة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Boiling a fat or oil with sodium hydroxide is saponification, and it breaks the ester bonds to give glycerol and the sodium salts of the fatty acids, which are soap. Soap works because each molecule has two ends with opposite preferences: a long hydrocarbon tail that dissolves in grease and a charged head that dissolves in water. In water the molecules gather into clusters with the tails inward around a droplet of grease and the heads outward facing the water, so the grease is lifted off the fabric and carried away in the rinse. Hard water reduces the effect because its calcium and magnesium ions form an insoluble scum with the soap.",
+          "ar": "غلي الدهن أو الزيت مع هيدروكسيد الصوديوم هو التصبن، وهو يكسر روابط الإستر ليعطي جليسرول وأملاح الصوديوم للأحماض الدهنية، وهي الصابون. ويعمل الصابون لأن لكل جزيء طرفين متعاكسي الميول: ذيل هيدروكربوني طويل يذوب في الدهن ورأس مشحون يذوب في الماء. وفي الماء تتجمع الجزيئات في عناقيد نحو الداخل بذيولها حول قطرة دهن وبرؤوسها نحو الخارج في مواجهة الماء، فيُرفع الدهن عن القماش ويُحمل في ماء الشطف. ويقلل الماء العسر الأثر لأن أيونات الكالسيوم والماغنسيوم فيه تكوّن مع الصابون راسبًا غير ذائب.",
+          "arz": "غلي الدهن أو الزيت مع هيدروكسيد الصوديوم هو التصبن، وهو بيكسر روابط الإستر ويدي جليسرول وأملاح الصوديوم للأحماض الدهنية، وهي الصابون. والصابون بيشتغل لأن كل جزيء ليه طرفين ميولهم متعاكسة: ديل هيدروكربوني طويل بيذوب في الدهن وراس مشحون بيذوب في الماية. وفي الماية الجزيئات بتتجمع في عناقيد بديولها لجوه حوالين قطرة دهن وبروسها لبرّه في وش الماية، فالدهن بيترفع عن القماش وبيتشال في ماية الشطف. والماية العسرة بتقلل الأثر لأن أيونات الكالسيوم والماغنسيوم فيها بتكوّن مع الصابون راسب مش ذايب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Esterification is written as acid plus alcohol gives ester plus water. Students lose marks by forgetting the water, which is the whole point of the reaction: the OH of the acid and the H of the alcohol leave together. Balance that in the equation and the rest of the question usually follows.",
+          "ar": "تُكتب الأسترة هكذا: حمض زائد كحول يعطي إسترًا زائد ماء. ويفقد الطلاب درجات بنسيان الماء، وهو جوهر التفاعل: فمجموعة OH من الحمض وذرة H من الكحول تخرجان معًا. وازن ذلك في المعادلة يتبع باقي السؤال عادة.",
+          "arz": "الأسترة بتتكتب كده: حمض زائد كحول بيدي إستر زائد ماية. والطلبة بتفقد درجات لما تنسى الماية، وهي جوهر التفاعل: مجموعة OH من الحمض وذرة H من الكحول بيخرجوا مع بعض. وازن ده في المعادلة والباقي في السؤال بيتبع عادة."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.c4.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.c4.l5",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.c4",
+    "sortOrder": 5,
+    "title": {
+      "en": "Phenols, aromatic amines and separating aromatic compounds",
+      "ar": "الفينولات والأمينات الأروماتية وفصل المركبات الأروماتية",
+      "arz": "الفينولات والأمينات الأروماتية وفصل المركبات الأروماتية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why phenol is more acidic than an alcohol.",
+        "Explain why an aromatic amine is a weaker base than an aliphatic amine.",
+        "Choose a separation method for a mixture of aromatic compounds."
+      ],
+      "ar": [
+        "تفسير لماذا الفينول أكثر حمضية من الكحول.",
+        "تفسير لماذا الأمين الأروماتي أضعف قاعدة من الأمين الأليفاتي.",
+        "اختيار طريقة فصل لمخلوط من مركبات أروماتية."
+      ],
+      "arz": [
+        "تفسّر ليه الفينول أكتر حمضية من الكحول.",
+        "تفسّر ليه الأمين الأروماتي أضعف قاعدة من الأمين الأليفاتي.",
+        "تختار طريقة فصل لمخلوط من مركبات أروماتية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A phenol has an OH group attached directly to the aromatic ring, and that position changes its chemistry. When phenol loses a proton the negative charge on the resulting ion is spread into the ring by delocalisation, which makes the ion more stable than an alkoxide ion from an alcohol, and a more stable product means a stronger acid. So phenol reacts with sodium hydroxide, while an alcohol does not, but phenol is still too weak to release carbon dioxide from a carbonate, which is how it is distinguished from a carboxylic acid. Aromatic amines are the mirror case: the lone pair on the nitrogen is partly drawn into the ring, so it is less available to accept a proton and the amine is a weaker base than an aliphatic amine.",
+          "ar": "يحتوي الفينول على مجموعة OH مرتبطة مباشرة بالحلقة الأروماتية، وهذا الموضع يغيّر كيمياءه. فعندما يفقد الفينول بروتونًا تنتشر الشحنة السالبة في الأيون الناتج داخل الحلقة بالحرية الإلكترونية، فيصبح الأيون أكثر استقرارًا من أيون الألكوكسيد الناتج من الكحول، والناتج الأكثر استقرارًا يعني حمضًا أقوى. ولهذا يتفاعل الفينول مع هيدروكسيد الصوديوم ولا يتفاعل الكحول، لكن الفينول ما زال أضعف من أن يحرر ثاني أكسيد الكربون من كربونات، وبهذا يميز عن الحمض الكربوكسيلي. والأمينات الأروماتية هي الحالة المعاكسة: فزوج الإلكترونات غير المشترك على النيتروجين يُجذب جزئيًّا إلى الحلقة، فيقل توفره لقبول بروتون ويكون الأمين أضعف قاعدة من الأمين الأليفاتي.",
+          "arz": "الفينول فيه مجموعة OH مربوطة على طول بالحلقة الأروماتية، والمكان ده بيغيّر كيمياها. لما الفينول يفقد بروتون، الشحنة السالبة في الأيون الناتج بتنتشر في الحلقة بالحرية الإلكترونية، فالأيون بيبقى أكتر استقرار من أيون الألكوكسيد اللي بييجي من الكحول، والناتج الأكتر استقرار معناه حمض أقوى. وعشان كده الفينول بيتفاعل مع هيدروكسيد الصوديوم والكحول مابيتفاعلش، بس الفينول لسه أضعف من إنه يحرر ثاني أكسيد الكربون من كربونات، وبكده بيتفرّق عن الحمض الكربوكسيلي. والأمينات الأروماتية هي الحالة بالعكس: زوج الإلكترونات الحرة على النيتروجين بيتجذب جزء منه للحلقة، فبيقل توفره لقبول بروتون والأمين بيبقى أضعف قاعدة من الأمين الأليفاتي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two aromatic compounds that differ only slightly are separated by whichever physical property differs most between them. Liquids with different boiling points are separated by fractional distillation, which is the usual route for the hydrocarbons of petroleum. A solid that is much more soluble in hot solvent than in cold is purified by recrystallisation. A compound that prefers one solvent to another is pulled out by solvent extraction, and mixtures of coloured or closely similar compounds are separated by chromatography, in which the components travel at different speeds over a stationary phase. Choosing the method is part of the answer: name the property you are using, not only the technique.",
+          "ar": "يُفصل المركبان الأروماتيان اللذان يختلفان اختلافًا طفيفًا بالخاصية الفيزيائية التي يختلفان فيها أكثر. فالسوائل ذات درجات الغليان المختلفة تُفصل بالتقطير التجزيئي، وهو الطريق المعتاد لهيدروكربونات البترول. والمادة الصلبة الأكثر ذوبانًا في المذيب الساخن منها في البارد تُنقّى بإعادة التبلور. والمركب الذي يفضل مذيبًا على آخر يُستخلص بالمذيب، ومخاليط المركبات الملونة أو المتشابهة جدًّا تُفصل بالكروماتوجرافيا، وفيها تنتقل المكونات بسرعات مختلفة على طور ثابت. واختيار الطريقة جزء من الإجابة: اذكر الخاصية التي تستخدمها لا اسم التقنية وحده.",
+          "arz": "المركبين الأروماتيين اللي بيختلفوا اختلاف بسيط بيتفصلوا بالخاصية الفيزيائية اللي بيختلفوا فيها أكتر. السوائل اللي درجات غليانها مختلفة بتتفصل بالتقطير التجزيئي، وده الطريق المعتاد لهيدروكربونات البترول. والمادة الصلبة اللي بتذوب أكتر بكتير في المذيب السخن منها في البارد بتتنقى بإعادة التبلور. والمركب اللي بيفضل مذيب على التاني بيستخلص بالمذيب، ومخاليط المركبات الملونة أو المتشابهة جدًا بتتفصل بالكروماتوجرافيا، وفيها المكونات بتنتقل بسرعات مختلفة على طور ثابت. واختيار الطريقة جزء من الإجابة: اذكر الخاصية اللي بتستخدمها مش اسم التقنية بس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Acid strength questions are answered by comparing the stability of the ions the two compounds would form, never by comparing the atoms that lose the proton. Say what stabilises the ion and the mark follows. The same reasoning in reverse answers the base strength of the aromatic amines.",
+          "ar": "تُجاب أسئلة قوة الحمض بمقارنة استقرار الأيونين اللذين يكونهما المركبان، لا بمقارنة الذرتين اللتين تفقدان البروتون. اذكر ما يستقر الأيون وتأتي الدرجة. والاستدلال نفسه معكوسًا يجيب عن قوة قاعدة الأمينات الأروماتية.",
+          "arz": "أسئلة قوة الحمض بتتجاب بمقارنة استقرار الأيونين اللي المركبين بيكوّنوهم، مش بمقارنة الذرتين اللي بيفقدوا البروتون. اذكر إيه اللي بيستقر الأيون والدرجة بتيجي. ونفس الاستدلال بالعكس بيجاوب على قوة قاعدة الأمينات الأروماتية."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.c4.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary2.psychology.2026",
+  "packVersion": "1.0.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.baccalaureate-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "secondary",
+  "gradeIds": [
+    "secondary-2"
+  ],
+  "subjectIds": [
+    "psychology"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Psychology - Grade 11",
+    "ar": "علم النفس - الصف الثاني الثانوي",
+    "arz": "علم النفس - تانية ثانوي"
+  },
+  "notes": "Original teaching written for EDUQUEST. The three units and their twelve lesson titles follow the contents page of the Ministry of Education's 2026/2027 Psychology textbook for Grade 11, Part 1, read directly from the official PDF. The book's own lesson subtitles are used as the lesson titles. Not approved by the Ministry of Education, not aligned with any curriculum authority, and not yet reviewed by a teacher. Rights not confirmed."
+}

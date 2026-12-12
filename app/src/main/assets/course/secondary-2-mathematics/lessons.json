@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "math.sec2.u1.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Direct proof and proof by contradiction",
+      "ar": "البرهان المباشر والبرهان بالتناقض",
+      "arz": "البرهان المباشر والبرهان بالتناقض"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write a direct proof from a definition, step by step.",
+        "Use proof by contradiction correctly, including the assumption it starts from.",
+        "Say what a proof establishes that examples cannot."
+      ],
+      "ar": [
+        "كتابة برهان مباشر انطلاقًا من التعريف خطوة بخطوة.",
+        "استخدام البرهان بالتناقض استخدامًا صحيحًا مع افتراضه الذي يبدأ به.",
+        "بيان ما يثبته البرهان ولا تستطيعه الأمثلة."
+      ],
+      "arz": [
+        "تكتب برهان مباشر من التعريف خطوة بخطوة.",
+        "تستخدم البرهان بالتناقض صح، مع الافتراض اللي بيبدأ بيه.",
+        "تقول البرهان بيثبت إيه والأمثلة مش بتقدر تثبته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An integer n is even when n = 2k for some integer k, and odd when n = 2k + 1. Those are definitions, and a proof is only a chain of statements each of which follows from the definitions, from what was given, or from a result already proved. Nothing else is allowed in, and that is why a proof settles a question that ten examples cannot.",
+          "ar": "العدد الصحيح n يكون زوجيًّا إذا كان n = 2k لعدد صحيح k، وفرديًّا إذا كان n = 2k + 1. هذان تعريفان، والبرهان ليس إلا سلسلة عبارات كل منها ينتج من التعريفات أو من المعطى أو من نتيجة سبق إثباتها. ولا يُسمح بدخول شيء آخر، ولهذا يحسم البرهان سؤالًا لا تحسمه عشرة أمثلة.",
+          "arz": "العدد الصحيح n يبقى زوجي لو n = 2k لعدد صحيح k، وفردي لو n = 2k + 1. دول تعريفين، والبرهان مش أكتر من سلسلة عبارات كل واحدة بتنتج من التعريفات أو من المعطى أو من نتيجة اتثبتت قبل كده. ومفيش حاجة تانية مسموح بيها تدخل، وعشان كده البرهان بيحسم سؤال عشرة أمثلة مش بتحسمه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Direct proof: to prove 'if n is odd then n squared is odd', assume the hypothesis and reach the conclusion. Let n = 2k + 1. Then n squared = (2k + 1) squared = 4k squared + 4k + 1 = 2(2k squared + 2k) + 1. Since 2k squared + 2k is an integer, n squared has the form 2m + 1, so n squared is odd. Every step is justified: expanding, factorising, then matching the definition again.",
+          "ar": "البرهان المباشر: لإثبات «إذا كان n فرديًّا فإن مربعه فردي»، افترض الفرض وصولًا إلى النتيجة. ليكن n = 2k + 1، فإن مربع n = (2k + 1)² = 4k² + 4k + 1 = 2(2k² + 2k) + 1. ولأن 2k² + 2k عدد صحيح فإن n² على الصورة 2m + 1، أي أنه فردي. كل خطوة مبرَّرة: فك القوس، ثم التحليل، ثم مطابقة التعريف مرة أخرى.",
+          "arz": "البرهان المباشر: عشان تثبت «لو n فردي يبقى مربعه فردي»، افترض الفرض ووصل للنتيجة. خلّي n = 2k + 1، يبقى n² = (2k + 1)² = 4k² + 4k + 1 = 2(2k² + 2k) + 1. وبما إن 2k² + 2k عدد صحيح، يبقى n² على صورة 2m + 1، يعني فردي. كل خطوة مبرَّرة: فك القوس، وبعدين التحليل، وبعدين مطابقة التعريف تاني."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Proof by contradiction starts by assuming the opposite of what you want to prove, then shows that the assumption forces something impossible. To prove that the square root of 2 is not rational, assume it equals a/b in lowest terms, derive that a and b are both even, and conclude that the fraction was not in lowest terms after all.",
+          "ar": "البرهان بالتناقض يبدأ بافتراض نقيض ما تريد إثباته، ثم يبيّن أن الافتراض يفرض شيئًا مستحيلًا. فلإثبات أن جذر 2 ليس عددًا نسبيًّا، افترض أنه يساوي a/b في أبسط صورة، ثم استنتج أن a وb زوجيان، فتبيّن أن الكسر لم يكن في أبسط صورة.",
+          "arz": "البرهان بالتناقض بيبدأ بافتراض عكس اللي عايز تثبته، وبعدين يوضّح إن الافتراض بيجبرك على حاجة مستحيلة. عشان تثبت إن جذر 2 مش عدد نسبي، افترض إنه بيساوي a/b في أبسط صورة، وبعدين استنتج إن a و b الاتنين زوجيين، فتبيّن إن الكسر مكانش في أبسط صورة."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Two errors cost the most marks. The first is starting a contradiction proof by assuming what you want to prove, which proves nothing. The second is using an example as a step: 'n = 3 gives 9, which is odd, so it is true'. An example can only refute a universal statement; it can never establish one, because the next integer might behave differently.",
+          "ar": "خطآن يكلّفان أكبر عدد من الدرجات. الأول أن تبدأ برهان التناقض بافتراض ما تريد إثباته، وهذا لا يثبت شيئًا. والثاني أن تستخدم مثالًا خطوةً في البرهان: «عند n = 3 يكون الناتج 9 وهو فردي، إذن العبارة صحيحة». فالمثال لا يستطيع إلا أن ينقض عبارة كلية، ولا يستطيع إثباتها أبدًا، لأن العدد التالي قد يسلك سلوكًا مختلفًا.",
+          "arz": "فيه غلطتين بيكلّفوا أكبر عدد درجات. الأولى إنك تبدأ برهان التناقض بافتراض اللي عايز تثبته، وده مايثبتش حاجة. والتانية إنك تستخدم مثال كخطوة في البرهان: «عند n = 3 الناتج 9 وهو فردي، يبقى العبارة صح». المثال مايقدرش غير ينقض عبارة كلية، وعمره مايثبتها، لأن العدد اللي بعده ممكن يتصرف غير كده."
+        }
+      },
+      {
+        "id": "b5",
+        "type": "callout",
+        "tone": "warning",
+        "body": {
+          "en": "In an exam, write the assumption in words before you use symbols. A sentence like 'suppose, for contradiction, that there exist integers a and b with no common factor and a/b equal to the square root of 2' is worth writing; it is the step markers look for.",
+          "ar": "في الامتحان اكتب الافتراض بالكلمات قبل أن تستخدم الرموز. فجملة مثل «افترض جدلًا وجود عددين صحيحين a وb لا عامل مشترك بينهما و a/b يساوي جذر 2» تستحق أن تُكتب؛ فهي الخطوة التي يبحث عنها المصحح.",
+          "arz": "في الامتحان اكتب الافتراض بالكلام قبل ما تستخدم الرموز. جملة زي «افترض جدلًا إن فيه عددين صحيحين a و b مفيش عامل مشترك بينهم و a/b بيساوي جذر 2» تستاهل تتكتب؛ دي الخطوة اللي المصحح بيدور عليها."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u1.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Counterexamples and proofs by cases",
+      "ar": "الأمثلة المضادة والبرهان بالحالات",
+      "arz": "الأمثلة المضادة والبرهان بالحالات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Refute a universal statement with one counterexample.",
+        "Prove a statement about integers by splitting into cases.",
+        "Decide when a statement needs proof and when one case settles it."
+      ],
+      "ar": [
+        "نقض عبارة كلية بمثال مضاد واحد.",
+        "إثبات عبارة عن الأعداد الصحيحة بتقسيمها إلى حالات.",
+        "تحديد متى تحتاج العبارة برهانًا ومتى تحسمها حالة واحدة."
+      ],
+      "arz": [
+        "تنقض عبارة كلية بمثال مضاد واحد.",
+        "تثبت عبارة عن الأعداد الصحيحة بتقسيمها حالات.",
+        "تحدد إمتى العبارة محتاجة برهان وإمتى حالة واحدة بتحسمها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A statement of the form 'for all integers n, P(n)' is destroyed by one integer for which P fails, and that integer is called a counterexample. 'For all n, n squared plus n is even' survives every test you can run, so testing is not enough; but 'if x squared equals 9 then x equals 3' dies immediately at x = -3. Knowing which kind of statement you are looking at decides your strategy.",
+          "ar": "العبارة على الصورة «لكل عدد صحيح n، P(n)» تنقضها قيمة واحدة تفشل عندها P، وتسمى مثالًا مضادًّا. فالعبارة «لكل n، فإن n² + n زوجي» تصمد أمام كل اختبار تجريه، فالاختبار لا يكفي؛ أما «إذا كان x² = 9 فإن x = 3» فتنقضها x = -3 فورًا. ومعرفة نوع العبارة تحدد استراتيجيتك.",
+          "arz": "العبارة على صورة «لكل عدد صحيح n، P(n)» بتتكسر بقيمة واحدة P بتفشل عندها، ودي بتتسمّى مثال مضاد. «لكل n، n² + n زوجي» بتصمد في كل اختبار تعمله، فالاختبار مش كفاية؛ أما «لو x² = 9 يبقى x = 3» فبتنقضها x = -3 على طول. ومعرفة نوع العبارة بتحدد استراتيجيتك."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Proof by cases: n² + n = n(n + 1), a product of two consecutive integers. Either n is even, so n = 2k and the product carries the factor 2, or n is odd, so n + 1 = 2k + 2 is even and the product again carries the factor 2. The two cases cover every integer, so the statement is proved. The cases must be exhaustive and each must be argued, not assumed.",
+          "ar": "البرهان بالحالات: n² + n = n(n + 1)، وهو حاصل ضرب عددين صحيحين متتاليين. فإما أن يكون n زوجيًّا، فيكون n = 2k ويحمل الحاصل العامل 2، وإما أن يكون فرديًّا، فيكون n + 1 = 2k + 2 زوجيًّا ويحمل الحاصل العامل 2 أيضًا. والحالتان تغطيان كل الأعداد الصحيحة، فتُثبت العبارة. ويجب أن تكون الحالات شاملة وأن يُستدل لكل منها لا أن تُفترض.",
+          "arz": "البرهان بالحالات: n² + n = n(n + 1)، وده حاصل ضرب عددين صحيحين ورا بعض. يا إما n زوجي، يبقى n = 2k والحاصل فيه العامل 2، يا إما n فردي، يبقى n + 1 = 2k + 2 زوجي والحاصل برضه فيه العامل 2. والحالتين بيغطوا كل الأعداد الصحيحة، فالعبارة بتتثبت. ولازم الحالات تكون شاملة وكل واحدة فيها استدلال مش افتراض."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Before you write a counterexample, read the quantifier. 'For all' needs one failure to die. 'There exists' needs one example to live. Most lost marks in this chapter come from proving an existential statement by cases, or refuting a universal one with a diagram.",
+          "ar": "قبل أن تكتب مثالًا مضادًّا اقرأ أداة الكم. فـ«لكل» تحتاج فشلًا واحدًا لتنقض، و«يوجد» تحتاج مثالًا واحدًا لتصدق. ومعظم الدرجات المفقودة في هذا الفصل تأتي من إثبات عبارة وجودية بالحالات، أو نقض عبارة كلية برسم.",
+          "arz": "قبل ما تكتب مثال مضاد اقرأ أداة الكم. «لكل» محتاجة فشل واحد تتنقض، و«يوجد» محتاجة مثال واحد تصدق. وأغلب الدرجات اللي بتضيع في الفصل ده بتيجي من إثبات عبارة وجودية بالحالات، أو نقض عبارة كلية برسمة."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A useful property to carry forward: divisibility statements are best handled by writing the definition out. 'a divides b' means b = a·m for some integer m. So 'if 3 divides n then 3 divides n squared' becomes: n = 3m, hence n² = 9m² = 3(3m²), so 3 divides n². The same move works for parity, for multiples, and for remainders.",
+          "ar": "خاصية مفيدة تحملها معك: عبارات القابلية للقسمة يعالجها أفضلَ معالجةٍ كتابةُ التعريف. فـ«a يقسم b» تعني b = a·m لعدد صحيح m. ولذلك تصبح «إذا كان 3 يقسم n فإن 3 يقسم n²» كالآتي: n = 3m، ومنه n² = 9m² = 3(3m²)، أي أن 3 يقسم n². والحركة نفسها تصلح للزوجية وللمضاعفات وللبواقي.",
+          "arz": "خاصية مفيدة تاخدها معاك: كلام القسمة أحسن حاجة تتعامل بيه هي إنك تكتب التعريف. «a يقسم b» معناها b = a·m لعدد صحيح m. فعشان كده «لو 3 بيقسم n يبقى 3 بيقسم n²» بتبقى كده: n = 3m، ومنه n² = 9m² = 3(3m²)، يعني 3 بيقسم n². ونفس الحركة تنفع للزوجية وللمضاعفات وللبواقي."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u2.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Arithmetic sequences",
+      "ar": "المتتابعة الحسابية",
+      "arz": "المتتابعة الحسابية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognise an arithmetic sequence and find its common difference.",
+        "Use the nth term formula to find any term.",
+        "Use the sum formula for the first n terms."
+      ],
+      "ar": [
+        "التعرف على المتتابعة الحسابية وإيجاد أساسها.",
+        "استخدام قانون الحد العام لإيجاد أي حد.",
+        "استخدام قانون مجموع أول n حدًا."
+      ],
+      "arz": [
+        "تتعرف على المتتابعة الحسابية وتطلع أساسها.",
+        "تستخدم قانون الحد العام تطلع أي حد.",
+        "تستخدم قانون مجموع أول n حد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An arithmetic sequence adds the same number at every step. That number is the common difference d, and it can be negative. From the first term a the terms are a, a + d, a + 2d and so on, so the nth term is a_n = a + (n - 1)d. The (n - 1) is the part students lose: you add d once to reach the second term, not n times.",
+          "ar": "المتتابعة الحسابية تضيف العدد نفسه في كل خطوة. وهذا العدد هو الأساس d، وقد يكون سالبًا. فمن الحد الأول a تكون الحدود a وa + d وa + 2d وهكذا، فيكون الحد العام a_n = a + (n - 1)d. والجزء (n - 1) هو ما يفقده الطلاب: فأنت تضيف d مرة واحدة للوصول إلى الحد الثاني لا n مرة.",
+          "arz": "المتتابعة الحسابية بتضيف نفس العدد في كل خطوة. والعدد ده هو الأساس d، وممكن يكون سالب. فمن الحد الأول a الحدود بتبقى a و a + d و a + 2d وهكذا، فيبقى الحد العام a_n = a + (n - 1)d. والجزء (n - 1) هو اللي الطلبة بيضيّعوه: إنت بتضيف d مرة واحدة عشان توصل للحد التاني مش n مرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Worked example: for 5, 8, 11, 14, ... we have a = 5 and d = 3, so a_10 = 5 + 9 × 3 = 32. The sum of the first n terms is S_n = (n/2)(2a + (n - 1)d), which is the same as (n/2)(first term + last term). For n = 20: S_20 = 10 × (10 + 57) = 670. Check one term by hand, and the formula on a small case, before you trust either.",
+          "ar": "مثال محلول: في 5، 8، 11، 14، ... لدينا a = 5 وd = 3، إذن a_10 = 5 + 9 × 3 = 32. ومجموع أول n حدًا هو S_n = (n/2)(2a + (n - 1)d)، وهو نفسه (n/2)(الحد الأول + الحد الأخير). وعند n = 20: S_20 = 10 × (10 + 57) = 670. تحقق من حد واحد يدويًّا ومن القانون بحالة صغيرة قبل أن تثق بأي منهما.",
+          "arz": "مثال محلول: في 5، 8، 11، 14، ... عندنا a = 5 و d = 3، يبقى a_10 = 5 + 9 × 3 = 32. ومجموع أول n حد هو S_n = (n/2)(2a + (n - 1)d)، وهو نفسه (n/2)(الحد الأول + الحد الأخير). وعند n = 20: S_20 = 10 × (10 + 57) = 670. اتأكد من حد واحد بإيدك ومن القانون بحالة صغيرة قبل ما تثق في أي منهم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two unknowns, a and d, need two facts. When a problem gives you two terms, write each as a + (n - 1)d and subtract: the difference of the equations gives d immediately, and a follows from either one.",
+          "ar": "مجهولان، a و d، يحتاجان معلومتين. فإذا أعطتك المسألة حدين فاكتب كلًّا منهما a + (n - 1)d ثم اطرح: يعطيك فرق المعادلتين d فورًا، ويتبع a من أي منهما.",
+          "arz": "مجهولين، a و d، محتاجين معلومتين. لو المسألة أدّتك حدين، اكتب كل واحد a + (n - 1)d وبعدين اطرح: فرق المعادلتين بيديك d على طول، و a بييجي من أي واحدة فيهم."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Sequences are not only about term numbers; they model real situations. A saving plan that puts 200 pounds in the first month and 50 more each month is arithmetic with a = 200 and d = 50, and the sum formula answers 'how much after a year?' exactly. Writing the model down usually earns more marks than the arithmetic that follows it.",
+          "ar": "المتتابعات ليست عن أرقام الحدود فقط، بل تصف مواقف واقعية. فخطة ادخار تضع 200 جنيه في الشهر الأول و50 زيادة كل شهر هي متتابعة حسابية فيها a = 200 وd = 50، وقانون المجموع يجيب عن سؤال «كم بعد سنة؟» بدقة. وكتابة النموذج عادةً تستحق درجات أكثر من الحساب الذي يليه.",
+          "arz": "المتتابعات مش عن أرقام الحدود بس، هي بتوصف مواقف حقيقية. خطة توفير بتحط 200 جنيه في الشهر الأول و50 زيادة كل شهر، دي متتابعة حسابية فيها a = 200 و d = 50، وقانون المجموع بيجاوب على «كام بعد سنة؟» بدقة. وكتابة النموذج عادةً بتجيب درجات أكتر من الحساب اللي بعده."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u2.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Geometric sequences",
+      "ar": "المتتابعة الهندسية",
+      "arz": "المتتابعة الهندسية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognise a geometric sequence and find its common ratio.",
+        "Use the nth term and the sum of a finite geometric series.",
+        "Decide when an infinite geometric series has a sum."
+      ],
+      "ar": [
+        "التعرف على المتتابعة الهندسية وإيجاد أساسها.",
+        "استخدام الحد العام ومجموع المتسلسلة الهندسية المنتهية.",
+        "تحديد متى يكون للمتسلسلة الهندسية اللانهائية مجموع."
+      ],
+      "arz": [
+        "تتعرف على المتتابعة الهندسية وتطلع أساسها.",
+        "تستخدم الحد العام ومجموع المتسلسلة الهندسية المحدودة.",
+        "تحدد إمتى المتسلسلة الهندسية اللانهائية يكون ليها مجموع."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A geometric sequence multiplies by the same number at every step. That number is the ratio r, and the nth term is a_n = a·r^(n-1). For 3, 6, 12, 24, ... we have a = 3 and r = 2, so a_6 = 3 × 2^5 = 96. If r lies between 0 and 1 the terms shrink; if r is negative they alternate in sign; if r is 1 the sequence is constant and not growing at all.",
+          "ar": "المتتابعة الهندسية تضرب في العدد نفسه في كل خطوة. وهذا العدد هو الأساس r، والحد العام a_n = a·r^(n-1). ففي 3، 6، 12، 24، ... لدينا a = 3 وr = 2، إذن a_6 = 3 × 2^5 = 96. وإذا كان r بين 0 و1 صغرت الحدود، وإذا كان سالبًا تبادلت الإشارة، وإذا كان 1 كانت المتتابعة ثابتة ولم تنم أصلًا.",
+          "arz": "المتتابعة الهندسية بتضرب في نفس العدد في كل خطوة. والعدد ده هو الأساس r، والحد العام a_n = a·r^(n-1). في 3، 6، 12، 24، ... عندنا a = 3 و r = 2، يبقى a_6 = 3 × 2^5 = 96. ولو r بين 0 و 1 الحدود بتصغر، ولو سالب الإشارة بتتبادل، ولو 1 المتتابعة ثابتة ومش بتنمو خالص."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The sum of the first n terms is S_n = a(r^n - 1)/(r - 1) for r not equal to 1. For 3, 6, 12, ... with n = 5: S_5 = 3(2^5 - 1)/(2 - 1) = 3 × 31 = 93. Check it by adding the terms: 3 + 6 + 12 + 24 + 48 = 93. That check takes fifteen seconds and catches the commonest error, using n instead of n - 1 in the exponent.",
+          "ar": "مجموع أول n حدًا هو S_n = a(r^n - 1)/(r - 1) بشرط ألا يساوي r الواحد. ففي 3، 6، 12، ... عند n = 5: S_5 = 3(2^5 - 1)/(2 - 1) = 3 × 31 = 93. تحقق بالجمع: 3 + 6 + 12 + 24 + 48 = 93. وهذا التحقق يستغرق خمس عشرة ثانية ويكشف أشهر خطأ، وهو استخدام n بدل n - 1 في الأس.",
+          "arz": "مجموع أول n حد هو S_n = a(r^n - 1)/(r - 1) بشرط إن r مايساويش 1. في 3، 6، 12، ... عند n = 5: S_5 = 3(2^5 - 1)/(2 - 1) = 3 × 31 = 93. اتأكد بالجمع: 3 + 6 + 12 + 24 + 48 = 93. والتحقق ده بياخد خمستاشر ثانية وبيكشف أشهر غلطة، وهي إنك تستخدم n بدل n - 1 في الأس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An infinite geometric series has a finite sum only when the absolute value of r is less than 1, and then S = a/(1 - r). For 8, 4, 2, ... the sum is 8/(1 - 0.5) = 16. If the absolute value of r is 1 or more the terms do not shrink, the sum grows without bound, and the formula does not apply.",
+          "ar": "للمتسلسلة الهندسية اللانهائية مجموع منتهٍ فقط إذا كانت القيمة المطلقة لـ r أقل من 1، وعندها S = a/(1 - r). ففي 8، 4، 2، ... يكون المجموع 8/(1 - 0.5) = 16. أما إذا كانت القيمة المطلقة لـ r تساوي 1 أو تزيد فلا تصغر الحدود، وينمو المجموع بلا حد، ولا ينطبق القانون.",
+          "arz": "المتسلسلة الهندسية اللانهائية ليها مجموع منتهي بس لو القيمة المطلقة لـ r أقل من 1، وساعتها S = a/(1 - r). في 8، 4، 2، ... المجموع 8/(1 - 0.5) = 16. أما لو القيمة المطلقة لـ r واحد أو أكتر فالحدود مابتصرش، والمجموع بيكبر من غير حد، والقانون ماينفعش."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Compare the two families before you answer any question. Arithmetic grows by adding, so it grows in a straight line; geometric grows by multiplying, so it can explode or settle. In an exam the fastest first move is to subtract consecutive terms: a constant difference means arithmetic, a constant ratio means geometric, and neither means the question is about something else.",
+          "ar": "قارن العائلتين قبل أن تجيب عن أي سؤال. فالحسابية تنمو بالجمع، فتنمو في خط مستقيم؛ والهندسية تنمو بالضرب، فقد تنفجر أو تستقر. وفي الامتحان أسرع خطوة أولى أن تطرح الحدود المتتالية: فرق ثابت يعني حسابية، ونسبة ثابتة يعني هندسية، ولا هذا ولا ذاك يعني أن السؤال عن شيء آخر.",
+          "arz": "قارن العيلتين قبل ما تجاوب على أي سؤال. الحسابية بتنمو بالجمع، فبتنمو في خط مستقيم؛ والهندسية بتنمو بالضرب، فممكن تنفجر أو تستقر. وفي الامتحان أسرع خطوة أولى إنك تطرح الحدود اللي ورا بعض: فرق ثابت يبقى حسابية، ونسبة ثابتة يبقى هندسية، ومفيش واحد منهم يبقى السؤال عن حاجة تانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u3.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Complex numbers: algebraic form and operations",
+      "ar": "الأعداد المركبة: الصورة الجبرية والعمليات",
+      "arz": "الأعداد المركبة: الصورة الجبرية والعمليات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write a complex number in algebraic form and identify its real and imaginary parts.",
+        "Add, subtract and multiply complex numbers.",
+        "Use the conjugate to divide and to simplify powers of i."
+      ],
+      "ar": [
+        "كتابة العدد المركب في صورته الجبرية وتحديد جزئه الحقيقي والتخيلي.",
+        "جمع الأعداد المركبة وطرحها وضربها.",
+        "استخدام المرافق للقسمة ولتبسيط قوى i."
+      ],
+      "arz": [
+        "تكتب العدد المركب في صورته الجبرية وتحدد جزئه الحقيقي والتخيلي.",
+        "تجمع وتطرح وتضرب أعداد مركبة.",
+        "تستخدم المرافق للقسمة ولتبسيط قوى i."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The equation x² = -1 has no real solution, because the square of a real number is never negative. So we define a new number i with i² = -1, and a complex number is written a + bi where a and b are real. The real part is a, the imaginary part is b, and equality means both parts are equal. Nothing more mysterious is happening: it is a pair of real numbers with a rule for multiplication.",
+          "ar": "المعادلة x² = -1 ليس لها حل حقيقي، لأن مربع العدد الحقيقي لا يكون سالبًا أبدًا. فنتعرف عددًا جديدًا i بحيث i² = -1، ويُكتب العدد المركب a + bi حيث a وb عددان حقيقيان. الجزء الحقيقي هو a، والتخيلي هو b، والمساواة تعني تساوي الجزأين. ولا شيء أغرب من ذلك: إنه زوج من الأعداد الحقيقية مع قاعدة للضرب.",
+          "arz": "المعادلة x² = -1 ملهاش حل حقيقي، لأن مربع العدد الحقيقي عمره ما يبقى سالب. فبنعرّف عدد جديد i بحيث i² = -1، والعدد المركب بيتكتب a + bi حيث a و b عددين حقيقيين. الجزء الحقيقي هو a، والتخيلي هو b، والمساواة معناها الجزأين متساويين. ومفيش حاجة أغرب من كده: ده زوج أعداد حقيقية مع قاعدة للضرب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Addition and subtraction work part by part: (3 + 2i) + (1 - 5i) = 4 - 3i. Multiplication is the ordinary expansion with i² replaced by -1: (2 + 3i)(4 - i) = 8 - 2i + 12i - 3i² = 8 + 10i + 3 = 11 + 10i. Powers of i cycle with period four: i, -1, -i, 1, then repeat, so to simplify i^37 divide 37 by 4, take the remainder 1, and the answer is i.",
+          "ar": "الجمع والطرح جزءًا بجزء: (3 + 2i) + (1 - 5i) = 4 - 3i. والضرب هو فك عادي مع استبدال i² بـ -1: (2 + 3i)(4 - i) = 8 - 2i + 12i - 3i² = 8 + 10i + 3 = 11 + 10i. وقوى i تتكرر بدورة رباعية: i، -1، -i، 1 ثم تعود، فتبسيط i^37 يكون بقسمة 37 على 4 وأخذ الباقي 1، فيكون الناتج i.",
+          "arz": "الجمع والطرح جزء بجزء: (3 + 2i) + (1 - 5i) = 4 - 3i. والضرب فك عادي مع استبدال i² بـ -1: (2 + 3i)(4 - i) = 8 - 2i + 12i - 3i² = 8 + 10i + 3 = 11 + 10i. وقوى i بتتكرر بدورة رباعية: i، -1، -i، 1 وبعدين تعيد، فتبسيط i^37 بقسمة 37 على 4 وخد الباقي 1، يبقى الناتج i."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The conjugate of a + bi is a - bi, and their product is always real: (a + bi)(a - bi) = a² + b². That is why division works: multiply numerator and denominator by the conjugate of the denominator, and the denominator becomes a real number you can divide by.",
+          "ar": "مرافق a + bi هو a - bi، وحاصل ضربهما حقيقي دائمًا: (a + bi)(a - bi) = a² + b². ولهذا تعمل القسمة: اضرب البسط والمقام في مرافق المقام، فيصبح المقام عددًا حقيقيًّا يمكن القسمة عليه.",
+          "arz": "مرافق a + bi هو a - bi، وحاصل ضربهم حقيقي دايمًا: (a + bi)(a - bi) = a² + b². وعشان كده القسمة بتشتغل: اضرب البسط والمقام في مرافق المقام، فيبقى المقام عدد حقيقي تقدر تقسم عليه."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Worked division: (1 + 2i)/(3 - i). Multiply above and below by 3 + i: the denominator becomes 9 + 1 = 10, and the numerator becomes 3 + i + 6i + 2i² = 1 + 7i. So the result is (1 + 7i)/10 = 0.1 + 0.7i. Write the denominator first every time; most errors in this topic are a sign lost while expanding the numerator.",
+          "ar": "قسمة محلولة: (1 + 2i)/(3 - i). اضرب البسط والمقام في 3 + i: يصبح المقام 9 + 1 = 10، والبسط 3 + i + 6i + 2i² = 1 + 7i. فالناتج (1 + 7i)/10 = 0.1 + 0.7i. اكتب المقام أولًا في كل مرة؛ فمعظم أخطاء هذا الموضوع إشارة تُفقد أثناء فك البسط.",
+          "arz": "قسمة محلولة: (1 + 2i)/(3 - i). اضرب فوق وتحت في 3 + i: المقام يبقى 9 + 1 = 10، والبسط يبقى 3 + i + 6i + 2i² = 1 + 7i. يبقى الناتج (1 + 7i)/10 = 0.1 + 0.7i. اكتب المقام الأول كل مرة؛ لأن معظم غلطات الموضوع ده إشارة بتضيع وانت بتفك البسط."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u3.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Modulus, argument and quadratic equations",
+      "ar": "المقياس والسعة والمعادلة التربيعية",
+      "arz": "المقياس والسعة والمعادلة التربيعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find the modulus of a complex number and interpret it geometrically.",
+        "Relate the roots of a quadratic to its coefficients.",
+        "Solve a quadratic equation with a negative discriminant."
+      ],
+      "ar": [
+        "إيجاد مقياس العدد المركب وتفسيره هندسيًّا.",
+        "ربط جذري المعادلة التربيعية بمعامليها.",
+        "حل معادلة تربيعية مميزها سالب."
+      ],
+      "arz": [
+        "تطلع مقياس العدد المركب وتفسّره هندسيًا.",
+        "تربط جذري المعادلة التربيعية بمعامليها.",
+        "تحل معادلة تربيعية مميزها سالب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The modulus of a + bi is its distance from the origin on the plane: |a + bi| = the square root of (a² + b²). So |3 + 4i| = 5 and |3 - 4i| = 5 as well, because the sign does not change a distance. The argument is the angle the segment makes with the positive real axis, and together modulus and argument give the polar form, which is the form that makes multiplication and division easy.",
+          "ar": "مقياس a + bi هو بعده عن نقطة الأصل في المستوى: |a + bi| = جذر (a² + b²). فـ|3 + 4i| = 5 و|3 - 4i| = 5 أيضًا، لأن الإشارة لا تغيّر المسافة. والسعة هي الزاوية التي يصنعها القطاع مع المحور الحقيقي الموجب، ويعطينا المقياس والسعة معًا الصورة القطبية، وهي الصورة التي تسهّل الضرب والقسمة.",
+          "arz": "مقياس a + bi هو بعده عن نقطة الأصل في المستوى: |a + bi| = جذر (a² + b²). فـ|3 + 4i| = 5 و|3 - 4i| = 5 برضه، لأن الإشارة مابتغيّرش المسافة. والسعة هي الزاوية اللي بيعملها القطاع مع المحور الحقيقي الموجب، والمقياس والسعة مع بعض بيدونا الصورة القطبية، وهي اللي بتسهّل الضرب والقسمة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For a quadratic ax² + bx + c = 0, the sum of the roots is -b/a and the product is c/a. Those two relations let you answer questions about roots without solving: if a quadratic has roots 2 and 3, it can be written x² - 5x + 6 = 0. They also let you build an equation from information about its roots, which is a standard exam task.",
+          "ar": "في المعادلة التربيعية ax² + bx + c = 0 يكون مجموع الجذرين -b/a وحاصل ضربهما c/a. وهاتان العلاقتان تتيحان الإجابة عن أسئلة في الجذور دون حل: فإذا كان جذرا معادلة 2 و3 أمكن كتابتها x² - 5x + 6 = 0. وتتيحان أيضًا بناء معادلة من معلومات عن جذريها، وهي مهمة امتحانية معتادة.",
+          "arz": "في المعادلة التربيعية ax² + bx + c = 0 مجموع الجذرين -b/a وحاصل ضربهم c/a. والعلاقتين دول بيخلّوك تجاوب على أسئلة في الجذور من غير ما تحل: لو جذري معادلة 2 و 3، تبقى تتكتب x² - 5x + 6 = 0. وكمان بيخلّوك تبني معادلة من معلومات عن جذريها، ودي مهمة امتحانية معتادة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When the discriminant b² - 4ac is negative, the two roots are a conjugate pair: they have the same real part and opposite imaginary parts. For x² + 9 = 0 the roots are 3i and -3i, and for x² + 2x + 5 = 0 they are -1 + 2i and -1 - 2i.",
+          "ar": "حين يكون المميز b² - 4ac سالبًا يكون الجذران مترافقين: لهما الجزء الحقيقي نفسه وجزءان تخيليان متعاكسان. فجذرا x² + 9 = 0 هما 3i و-3i، وجذرا x² + 2x + 5 = 0 هما -1 + 2i و-1 - 2i.",
+          "arz": "لما المميز b² - 4ac يبقى سالب، الجذرين بيبقوا مترافقين: نفس الجزء الحقيقي وجزأين تخيليين متعاكسين. جذري x² + 9 = 0 هما 3i و -3i، وجذري x² + 2x + 5 = 0 هما -1 + 2i و -1 - 2i."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Do not confuse the modulus with the discriminant. The modulus is a property of a complex number; the discriminant decides whether a quadratic's roots are real or complex. A student who writes |z| = b² - 4ac has merged two different ideas, and that single slip usually costs the whole question.",
+          "ar": "لا تخلط بين المقياس والمميز. فالمقياس خاصية لعدد مركب، والمميز يحدد هل جذور المعادلة حقيقية أم مركبة. والطالب الذي يكتب |z| = b² - 4ac قد دمج فكرتين مختلفتين، وهذا الخطأ الواحد عادةً يكلّف السؤال كله.",
+          "arz": "ماتخلطش بين المقياس والمميز. المقياس خاصية لعدد مركب، والمميز بيحدد هل جذور المعادلة حقيقية ولا مركبة. والطالب اللي بيكتب |z| = b² - 4ac دمج فكرتين مختلفتين، والغلطة الواحدة دي عادةً بتكلّف السؤال كله."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.ch4.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.ch4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Coordinate geometry: distance, midpoint and slope",
+      "ar": "أساسيات الهندسة الإحداثية: المسافة والمنتصف والميل",
+      "arz": "أساسيات الهندسة الإحداثية: المسافة والمنتصف والميل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the distance and midpoint formulas between two points.",
+        "Find a point that divides a segment in a given ratio.",
+        "Read slope as a rate of change and connect it to the graph."
+      ],
+      "ar": [
+        "استخدام قانوني المسافة والمنتصف بين نقطتين.",
+        "إيجاد نقطة تقسم قطعة مستقيمة بنسبة معطاة.",
+        "قراءة الميل كمعدل تغيّر وربطه بالرسم."
+      ],
+      "arz": [
+        "تستخدم قانوني المسافة والمنتصف بين نقطتين.",
+        "تطلع نقطة بتقسم قطعة مستقيمة بنسبة معطاة.",
+        "تقرا الميل كمعدل تغيير وتربطه بالرسم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Coordinate geometry turns a picture into arithmetic. The distance between two points comes from the Pythagorean theorem applied to the horizontal and vertical gaps: the square root of the sum of the squares of the differences in x and y. The midpoint is simply the average of the coordinates, because the middle of a segment is halfway in each direction separately. Neither formula needs to be memorised as a shape if you can see the right triangle under it.",
+          "ar": "تحوّل الهندسة الإحداثية الصورة إلى حساب. فالمسافة بين نقطتين تأتي من نظرية فيثاغورس مطبقة على الفرقين الأفقي والرأسي: جذر مجموع مربعي الفرقين في x وy. والمنتصف هو متوسط الإحداثيين ببساطة، لأن منتصف القطعة يقع في المنتصف في كل اتجاه على حدة. ولا يحتاج أي من القانونين إلى حفظ شكله إن كنت ترى المثلث القائم تحته.",
+          "arz": "الهندسة الإحداثية بتحوّل الرسمة لحساب. المسافة بين نقطتين بتيجي من نظرية فيثاغورس على الفرقين الأفقي والرأسي: جذر مجموع مربعي الفرقين في x و y. والمنتصف هو متوسط الإحداثيين ببساطة، لأن نص القطعة في النص في كل اتجاه لوحده. ومفيش قانون منهم محتاج تحفظ شكله لو شايف المثلث القايم تحته."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A point dividing a segment in the ratio m to n sits closer to the second endpoint when m is smaller, and its coordinates are the weighted averages with the weights swapped against the distances. Slope is the vertical change over the horizontal change, and it is the same number whether you measure it left to right or right to left, which is why it identifies a direction. Two facts do most of the work in this chapter: parallel lines have equal slopes, and perpendicular lines have slopes whose product is -1.",
+          "ar": "النقطة التي تقسم قطعة بنسبة m إلى n تقع أقرب إلى الطرف الثاني حين تكون m أصغر، وإحداثياها متوسطان مرجحان بميزانين معكوسين مقابل المسافتين. والميل هو التغيّر الرأسي على التغيّر الأفقي، وهو الرقم نفسه سواء قسته من اليسار إلى اليمين أو العكس، ولهذا يعرّف اتجاهًا. وحقيقتان تؤديان معظم العمل في هذا الفصل: المستقيمان المتوازيان ميلاهما متساويان، والمتعامدان ميلاهما حاصل ضربهما -1.",
+          "arz": "النقطة اللي بتقسم قطعة بنسبة m لـ n بتقع أقرب للطرف التاني لما m تبقى أصغر، وإحداثياها متوسطين مرجحين بميزانين معكوسين قصاد المسافتين. والميل هو التغيّر الرأسي على الأفقي، وهو نفس الرقم سواء قسته من الشمال لليمين ولا العكس، وعشان كده بيعرّف اتجاه. وحقيقتين بيأدوا معظم الشغل في الفصل ده: المستقيمين المتوازيين ميلهم متساوي، والمتعامدين حاصل ضرب ميلهم -1."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Check the sign of a slope against the picture before you write anything else. A line falling to the right has a negative slope, a vertical line has no finite slope, and a horizontal line has zero. Most lost marks in coordinate geometry are not algebraic, they are a sign or a vertical line treated as if it had a slope.",
+          "ar": "افحص إشارة الميل مقابل الرسم قبل أن تكتب أي شيء. فالمستقيم الهابط إلى اليمين ميله سالب، والرأسي لا ميل منتهٍ له، والأفقي ميله صفر. ومعظم الدرجات المفقودة في الهندسة الإحداثية ليست جبرية، بل إشارة أو مستقيم رأسي عُومل كأن له ميلًا.",
+          "arz": "افحص إشارة الميل قصاد الرسم قبل ما تكتب أي حاجة. المستقيم الهابط لليمين ميله سالب، والرأسي ملهوش ميل منتهي، والأفقي ميله صفر. وأغلب الدرجات اللي بتضيع في الهندسة الإحداثية مش جبرية، دي إشارة أو مستقيم رأسي اتعامل كأن ليه ميل."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.ch4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.ch4.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.ch4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Lines, triangles and circles in the plane",
+      "ar": "المستقيمات والمثلثات والدوائر في المستوى",
+      "arz": "المستقيمات والمثلثات والدوائر في المستوى"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write the equation of a line from a point and a slope, or from two points.",
+        "Find the centre and radius of a circle from its equation.",
+        "Use coordinates to prove a property of a triangle."
+      ],
+      "ar": [
+        "كتابة معادلة مستقيم من نقطة وميل أو من نقطتين.",
+        "إيجاد مركز الدائرة ونصف قطرها من معادلتها.",
+        "استخدام الإحداثيات لإثبات خاصية في مثلث."
+      ],
+      "arz": [
+        "تكتب معادلة مستقيم من نقطة وميل أو من نقطتين.",
+        "تطلع مركز الدايرة ونصف قطرها من معادلتها.",
+        "تستخدم الإحداثيات تثبت خاصية في مثلث."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A line is fixed by a point and a direction, so its equation is built from those two: y minus y1 equals the slope times (x minus x1). From two points you first compute the slope, then use either point. A circle is fixed by a centre and a radius, and its standard equation is (x minus a) squared plus (y minus b) squared equals r squared, where (a, b) is the centre. Reading that equation backwards is a standard question: the numbers subtracted from x and y give the centre with opposite signs, and the constant on the right is the square of the radius, not the radius.",
+          "ar": "يُحدَّد المستقيم بنقطة واتجاه، فتُبنى معادلته منهما: y ناقص y1 يساوي الميل في (x ناقص x1). ومن نقطتين تحسب الميل أولًا ثم تستخدم أيًّا منهما. وتُحدَّد الدائرة بمركز ونصف قطر، ومعادلتها القياسية (x ناقص a)² + (y ناقص b)² = r²، حيث (a، b) المركز. وقراءة تلك المعادلة بالعكس سؤال معتاد: الرقمان المطروحان من x وy يعطيان المركز بإشارتين معاكستين، والثابت على اليمين مربع نصف القطر لا نصف القطر.",
+          "arz": "المستقيم بيتحدد بنقطة واتجاه، فمعادلته بتتبني منهم: y ناقص y1 يساوي الميل في (x ناقص x1). ومن نقطتين بتحسب الميل الأول وبعدين تستخدم أي واحدة منهم. والدايرة بتتحدد بمركز ونصف قطر، ومعادلتها القياسية (x ناقص a)² + (y ناقص b)² = r²، حيث (a، b) المركز. وقراية المعادلة بالعكس سؤال معتاد: الرقمين المطروحين من x و y بيدوا المركز بإشارتين معاكستين، والثابت على اليمين مربع نصف القطر مش نصف القطر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Coordinates let you prove geometry without drawing it, and that is the point of the chapter. To show a triangle is right-angled, compute the three slopes and find a pair whose product is -1, or use the distance formula and the converse of Pythagoras. To show it is isosceles, show two side lengths are equal. To find where two lines meet, solve their equations together. Each of those is a two-line answer once the definition is chosen, and the marks are for choosing the definition.",
+          "ar": "تتيح الإحداثيات إثبات الهندسة دون رسمها، وهذا مقصود الفصل. فلتُبيّن أن مثلثًا قائم الزاوية احسب الميول الثلاثة وابحث عن زوج حاصل ضربه -1، أو استخدم قانون المسافة وعكس فيثاغورس. ولتبيّن أنه متساوي الساقين بيّن تساوي طولين. ولإيجاد نقطة تقاطع مستقيمين حل معادلتيهما معًا. وكل منها إجابة من سطرين بعد اختيار التعريف، والدرجات على اختيار التعريف.",
+          "arz": "الإحداثيات بتخليك تثبت الهندسة من غير ما ترسمها، وده مقصود الفصل. عشان تبيّن إن مثلث قايم الزاوية احسب الميول التلاتة ودوّر على زوج حاصل ضربه -1، أو استخدم قانون المسافة وعكس فيثاغورس. وعشان تبيّن إنه متساوي الساقين بيّن تساوي طولين. وعشان تلاقي نقطة تقاطع مستقيمين حل معادلتين مع بعض. وكل واحدة فيهم إجابة من سطرين بعد اختيار التعريف، والدرجات على اختيار التعريف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Write the circle equation in standard form before answering anything about it, and complete the square if the equation arrives expanded. A circle given as x squared plus y squared plus 6x minus 4y equals 3 has centre (-3, 2) and radius 4, and getting that wrong makes every later part wrong too.",
+          "ar": "اكتب معادلة الدائرة في صورتها القياسية قبل الإجابة عن أي شيء يخصها، وأكمل المربع إن وصلت المعادلة منشورة. فدائرة معادلتها x² + y² + 6x - 4y = 3 مركزها (-3، 2) ونصف قطرها 4، والخطأ فيها يجعل كل جزء تالٍ خاطئًا.",
+          "arz": "اكتب معادلة الدايرة في صورتها القياسية قبل ما تجاوب على أي حاجة عنها، وكمّل المربع لو المعادلة جات منشورة. دايرة معادلتها x² + y² + 6x - 4y = 3 مركزها (-3، 2) ونصف قطرها 4، والغلط فيها بيخلّي كل جزء بعدها غلط."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.ch4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u4.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Angles, radians and the trigonometric ratios",
+      "ar": "الزوايا والقياس الدائري والنسب المثلثية",
+      "arz": "الزوايا والقياس الدائري والنسب المثلثية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert between degrees and radians.",
+        "Read sine and cosine from the unit circle for the standard angles.",
+        "Use the identity sine squared plus cosine squared equals one."
+      ],
+      "ar": [
+        "التحويل بين الدرجات والراديان.",
+        "قراءة الجيب وجيب التمام من الدائرة الوحدة للزوايا القياسية.",
+        "استخدام المتطابقة جا² + جتا² = 1."
+      ],
+      "arz": [
+        "تحوّل بين الدرجات والراديان.",
+        "تقرا الجيب وجيب التمام من دايرة الوحدة للزوايا القياسية.",
+        "تستخدم المتطابقة جا² + جتا² = 1."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A radian measures an angle by the arc it cuts on a circle of radius one, so a full turn is 2π radians and a half turn is π. That gives the only conversion you need: 180 degrees equals π radians, and every other conversion is a proportion. Thirty degrees is π/6, forty-five is π/4, sixty is π/3, ninety is π/2. In this chapter the calculator must be in the mode the question uses, and mixing degrees with radians is the error that costs the most.",
+          "ar": "يقيس الراديان الزاوية بالقوس الذي تقطعه على دائرة نصف قطرها واحد، فالدورة الكاملة 2π راديان ونصف الدورة π. ومن ذلك التحويل الوحيد الذي تحتاجه: 180 درجة تساوي π راديان، وكل تحويل آخر تناسب. فثلاثون درجة π/6، وخمس وأربعون π/4، وستون π/3، وتسعون π/2. وفي هذا الفصل يجب أن تكون الآلة على الوضع الذي يستخدمه السؤال، وخلط الدرجات بالراديان هو الخطأ الأغلى.",
+          "arz": "الراديان بيقيس الزاوية بالقوس اللي بتقطعه على دايرة نصف قطرها واحد، فالدورة الكاملة 2π راديان ونص الدورة π. ومن ده التحويل الوحيد اللي محتاجه: 180 درجة تساوي π راديان، وكل تحويل تاني تناسب. تلاتين درجة π/6، وخمسة وأربعين π/4، وستين π/3، وتسعين π/2. وفي الفصل ده الآلة لازم تكون على الوضع اللي السؤال بيستخدمه، وخلط الدرجات بالراديان هو أغلى غلطة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "On the unit circle, the cosine of an angle is the x-coordinate of the point and the sine is the y-coordinate, which is why both stay between -1 and 1 and why the signs change by quadrant. For the standard angles: sine 30 is one half, sine 45 is root two over two, sine 60 is root three over two, and cosine runs the same values in reverse order. From the coordinates comes the identity sine squared plus cosine squared equals one, which holds for every angle and turns many questions into simple substitution.",
+          "ar": "على الدائرة الوحدة، جيب تمام الزاوية هو الإحداثي السيني للنقطة والجيب هو الإحداثي الصادي، ولهذا يبقى كلاهما بين -1 و1 وتتغيّر الإشارات بحسب الربع. وللزوايا القياسية: جا 30 نصف، وجا 45 جذر 2 على 2، وجا 60 جذر 3 على 2، وجتا يأخذ القيم نفسها بترتيب معاكس. ومن الإحداثيات تأتي المتطابقة جا² + جتا² = 1، وهي صحيحة لكل زاوية وتحوّل أسئلة كثيرة إلى تعويض بسيط.",
+          "arz": "على دايرة الوحدة، جتا الزاوية هو الإحداثي السيني للنقطة وجا هو الإحداثي الصادي، وعشان كده الاتنين بيفضلوا بين -1 و 1 والإشارات بتتغيّر حسب الربع. للزوايا القياسية: جا 30 نص، وجا 45 جذر 2 على 2، وجا 60 جذر 3 على 2، وجتا بياخد نفس القيم بترتيب معاكس. ومن الإحداثيات بتيجي المتطابقة جا² + جتا² = 1، وهي صح لكل زاوية وبتحوّل أسئلة كتير لتعويض بسيط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Three checks that catch most errors in this chapter: the answer for sine or cosine must lie between -1 and 1; the sign must match the quadrant; and a result in radians should be a multiple of π when the input was a standard angle. If your answer for sine 60 comes out larger than 1, the calculator was in the wrong mode.",
+          "ar": "ثلاثة فحوص تكشف معظم أخطاء هذا الفصل: أن تكون إجابة الجيب أو جيب التمام بين -1 و1، وأن تطابق الإشارة الربع، وأن تكون النتيجة بالراديان مضاعفًا لـ π حين كان المدخل زاوية قياسية. فإن جاءت إجابتك لـ جا 60 أكبر من 1 فالآلة كانت على الوضع الخطأ.",
+          "arz": "تلات فحوص بيكشفوا معظم غلطات الفصل ده: الإجابة بتاعة جا أو جتا لازم تكون بين -1 و 1، والإشارة لازم تطابق الربع، والنتيجة بالراديان لازم تكون مضاعف لـ π لما المدخل زاوية قياسية. لو إجابتك لـ جا 60 طلعت أكبر من 1 تبقى الآلة على الوضع الغلط."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u4.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Graphs of trigonometric functions",
+      "ar": "التمثيل البياني للدوال المثلثية",
+      "arz": "التمثيل البياني للدوال المثلثية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find the amplitude and period of a sine or cosine graph.",
+        "Sketch y = A sin(Bx) and describe the effect of A and B.",
+        "State the period of the tangent function and why it differs."
+      ],
+      "ar": [
+        "إيجاد السعة والزمن الدوري لمنحنى الجيب أو جيب التمام.",
+        "رسم y = A جا(Bx) ووصف أثر A وB.",
+        "ذكر الزمن الدوري لدالة الظل وسبب اختلافه."
+      ],
+      "arz": [
+        "تطلع السعة والزمن الدوري لمنحنى جا أو جتا.",
+        "ترسم y = A جا(Bx) وتوصف أثر A و B.",
+        "تقول الزمن الدوري لدالة الظل وسبب اختلافه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The sine and cosine curves repeat every 2π radians, so their period is 2π before any change. Writing the function as y = A sin(Bx) separates the two effects: A sets the amplitude, the distance from the middle line to a peak, so amplitude is the absolute value of A and never negative; B sets how many cycles fit into the standard interval, so the period becomes 2π divided by B. Doubling B halves the period and makes the curve twice as crowded.",
+          "ar": "يتكرر منحنى الجيب وجيب التمام كل 2π راديان، فزمنهما الدوري 2π قبل أي تغيير. وكتابة الدالة y = A جا(Bx) تفصل الأثرين: A تحدد السعة، وهي البعد من الخط الأوسط إلى القمة، فالسعة هي القيمة المطلقة لـ A ولا تكون سالبة؛ وB تحدد عدد الدورات التي تدخل في الفترة القياسية، فيصبح الزمن الدوري 2π على B. ومضاعفة B تنصّف الزمن الدوري وتجعل المنحنى أكثر ازدحامًا بالضعف.",
+          "arz": "منحنى جا وجتا بيتكرر كل 2π راديان، فزمنهم الدوري 2π قبل أي تغيير. وكتابة الدالة y = A جا(Bx) بتفصل الأثرين: A بتحدد السعة، يعني البعد من الخط الأوسط للقمة، فالسعة هي القيمة المطلقة لـ A وعمرها ماتبقى سالبة؛ و B بتحدد عدد الدورات اللي تدخل في الفترة القياسية، فالزمن الدوري بيبقى 2π على B. ومضاعفة B بتنصّف الزمن الدوري وبتخلّي المنحنى مزحوم الضعف."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Tangent is different and students lose marks by treating it like the others. Its period is π, not 2π, because the curve repeats after half a turn, and it has vertical asymptotes where cosine is zero, at π/2 and its repetitions. So a question about the period of tan(2x) gives π/2, and a question about where the graph is undefined expects those asymptote values rather than a range.",
+          "ar": "الظل مختلف، ويخسر الطلاب درجات بمعاملته كغيره. فزمنه الدوري π لا 2π، لأن المنحنى يتكرر بعد نصف دورة، وله أعراض رأسية حيث يكون جيب التمام صفرًا، عند π/2 وتكراراتها. فسؤال عن الزمن الدوري لـ ظا(2x) جوابه π/2، وسؤال عن أين يكون المنحنى غير معرّف يتوقع تلك القيم لا مدى.",
+          "arz": "الظل مختلف، والطلبة بيخسروا درجات بمعاملته زي غيره. زمنه الدوري π مش 2π، لأن المنحنى بيتكرر بعد نص دورة، وليه أعراض رأسية حيث جتا بتساوي صفر، عند π/2 وتكراراتها. فسؤال عن الزمن الدوري لـ ظا(2x) جوابه π/2، وسؤال عن المنحنى غير معرّف فين بيتوقع القيم دي مش مدى."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Read the graph, then the equation. On a given sketch, measure the height from the middle line to a peak for the amplitude, and the distance between two consecutive peaks for the period; then solve for A and B. Doing it in that order catches the case where the graph is shifted, which a formula-first approach usually misses.",
+          "ar": "اقرأ المنحنى ثم المعادلة. فعلى رسم معطى، قس الارتفاع من الخط الأوسط إلى قمة للسعة، والمسافة بين قمتين متتاليتين للزمن الدوري، ثم حل لإيجاد A وB. وهذا الترتيب يكشف حالة إزاحة المنحنى التي يفوّتها عادةً من يبدأ بالصيغة.",
+          "arz": "اقرا المنحنى وبعدين المعادلة. على رسم معطى، قيس الارتفاع من الخط الأوسط للقمة للسعة، والمسافة بين قمتين ورا بعض للزمن الدوري، وبعدين حل لـ A و B. والترتيب ده بيكشف حالة إزاحة المنحنى اللي بيفوّتها عادةً اللي بيبدأ بالصيغة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u5.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "Exponents and the exponential function",
+      "ar": "الأسس والدالة الأسية",
+      "arz": "الأسس والدالة الأسية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply the laws of exponents, including zero and negative powers.",
+        "Distinguish a power function from an exponential function.",
+        "Solve a simple exponential equation by matching bases."
+      ],
+      "ar": [
+        "تطبيق قوانين الأسس، بما فيها الأس الصفري والسالب.",
+        "التمييز بين دالة القوة والدالة الأسية.",
+        "حل معادلة أسية بسيطة بتوحيد الأساس."
+      ],
+      "arz": [
+        "تطبّق قوانين الأسس، ومنها الأس الصفري والسالب.",
+        "تفرّق بين دالة القوة والدالة الأسية.",
+        "تحل معادلة أسية بسيطة بتوحيد الأساس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The laws of exponents come from counting factors. Multiplying a to the m by a to the n gives a to the m plus n, because you are joining two lists of factors; dividing subtracts the powers; a power raised to a power multiplies them. Two consequences look like rules but are just consistency: a to the zero is 1 because a to the n divided by a to the n must be 1, and a to the minus n is 1 over a to the n for the same reason.",
+          "ar": "تأتي قوانين الأسس من عد العوامل. فضرب a أس m في a أس n يعطي a أس m + n لأنك تضم قائمتين من العوامل؛ والقسمة تطرح الأسس؛ وأس مرفوع لأس يضربهما. ونتيجتان تبدوان قاعدتين وهما اتساق فقط: a أس صفر تساوي 1 لأن a أس n على a أس n يجب أن تساوي 1، وa أس سالب n تساوي 1 على a أس n للسبب نفسه.",
+          "arz": "قوانين الأسس بتيجي من عد العوامل. ضرب a أس m في a أس n بيدي a أس m + n لأنك بتضم قايمتين من العوامل؛ والقسمة بتطرح الأسس؛ وأس مرفوع لأس بيضربهم. ونتيجتين بيبانوا قاعدتين وهما اتساق بس: a أس صفر بتساوي 1 لأن a أس n على a أس n لازم تساوي 1، و a أس سالب n بتساوي 1 على a أس n لنفس السبب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The exponential function has the variable in the exponent: f(x) = 2 to the x, not x squared. That single position changes everything. A power function grows by a factor that keeps increasing, while an exponential doubles at a fixed rate, which is why it overtakes any power eventually and why it models growth with a constant percentage. If the base is between 0 and 1 the function decreases instead, which is decay.",
+          "ar": "في الدالة الأسية يكون المتغير في الأس: f(x) = 2 أس x لا x تربيع. وهذا الموضع الواحد يغيّر كل شيء. فدالة القوة تنمو بمعامل يتزايد، والأسية تتضاعف بمعدل ثابت، ولهذا تتجاوز أي قوة في النهاية، ولهذا تُستخدم لنمذجة النمو بنسبة مئوية ثابتة. وإذا كان الأساس بين 0 و1 كانت الدالة متناقصة، وهذا هو التلاشي.",
+          "arz": "في الدالة الأسية المتغير في الأس: f(x) = 2 أس x مش x تربيع. والموضع الواحد ده بيغيّر كل حاجة. دالة القوة بتنمو بمعامل بيتزايد، والأسية بتتضاعف بمعدل ثابت، وعشان كده بتعدّي أي قوة في الآخر، وعشان كده بتستخدم لنمذجة النمو بنسبة مئوية ثابتة. ولو الأساس بين 0 و 1 الدالة بتبقى متناقصة، وده التلاشي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "To solve an exponential equation, make both sides a power of the same base: 3 to the x equals 81 becomes 3 to the x equals 3 to the 4, so x is 4. When the bases cannot be matched, logarithms are the tool, which is the next lesson. Never take a root or a division as a shortcut on an exponential equation; it almost always loses a solution.",
+          "ar": "لحل معادلة أسية اجعل الطرفين قوة للأساس نفسه: 3 أس x تساوي 81 تصبح 3 أس x تساوي 3 أس 4، إذن x = 4. وحين يتعذر توحيد الأساس فاللوغاريتمات هي الأداة، وهو درس المرحلة التالية. ولا تتخذ جذرًا أو قسمة طريقًا مختصرًا في معادلة أسية، فذلك يفقد حلًّا في معظم الحالات.",
+          "arz": "لحل معادلة أسية خلّي الطرفين قوة لنفس الأساس: 3 أس x تساوي 81 بتبقى 3 أس x تساوي 3 أس 4، يبقى x = 4. ولما الأساس مايتوحدش فاللوغاريتمات هي الأداة، وهو درس المرحلة اللي بعدها. وماتاخدش جذر أو قسمة طريق مختصر في معادلة أسية، لأن ده بيفقد حل في أغلب الحالات."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u5.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "Logarithms: definition, laws and equations",
+      "ar": "اللوغاريتمات: التعريف والقوانين والمعادلات",
+      "arz": "اللوغاريتمات: التعريف والقوانين والمعادلات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert between exponential and logarithmic form.",
+        "Apply the product, quotient and power laws of logarithms.",
+        "Solve an exponential equation using logarithms."
+      ],
+      "ar": [
+        "التحويل بين الصورة الأسية واللوغاريتمية.",
+        "تطبيق قوانين الضرب والقسمة والقوة في اللوغاريتمات.",
+        "حل معادلة أسية باستخدام اللوغاريتمات."
+      ],
+      "arz": [
+        "تحوّل بين الصورة الأسية واللوغاريتمية.",
+        "تطبّق قوانين الضرب والقسمة والقوة في اللوغاريتمات.",
+        "تحل معادلة أسية باللوغاريتمات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A logarithm is an exponent written from the other side. The statement log base a of b equals c means exactly that a to the c equals b, and nothing more. So log base 2 of 32 is 5 because 2 to the 5 is 32, and log base 10 of 100 is 2. Reading the definition this way prevents most errors in the chapter, because every logarithm question can be turned back into a power question.",
+          "ar": "اللوغاريتم أس مكتوب من الجهة الأخرى. فالقول لوغاريتم b للأساس a يساوي c يعني بالضبط أن a أس c تساوي b، ولا شيء أكثر. فلوغاريتم 32 للأساس 2 يساوي 5 لأن 2 أس 5 تساوي 32، ولوغاريتم 100 للأساس 10 يساوي 2. وقراءة التعريف هكذا تمنع معظم أخطاء الفصل، لأن كل سؤال لوغاريتمي يمكن ردّه إلى سؤال قوة.",
+          "arz": "اللوغاريتم أس مكتوب من الناحية التانية. «لوغاريتم b للأساس a يساوي c» معناها بالظبط إن a أس c تساوي b، ومفيش أكتر. فلوغاريتم 32 للأساس 2 يساوي 5 لأن 2 أس 5 تساوي 32، ولوغاريتم 100 للأساس 10 يساوي 2. وقراية التعريف كده بتمنع معظم غلطات الفصل، لأن كل سؤال لوغاريتمي ممكن يترد لسؤال قوة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The laws follow from the exponent laws, which is why they are worth deriving rather than memorising: the log of a product is the sum of the logs, the log of a quotient is the difference, and the log of a power brings the exponent down as a multiplier. That last law is the whole reason logarithms solve exponential equations: 2 to the x equals 20 becomes x times log 2 equals log 20, so x is log 20 divided by log 2.",
+          "ar": "تتبع القوانين من قوانين الأسس، ولهذا تستحق الاستنتاج لا الحفظ: فلوغاريتم حاصل الضرب مجموع اللوغاريتمات، ولوغاريتم القسمة فرقها، ولوغاريتم القوة ينزل بالأس مضروبًا. وهذا القانون الأخير هو سبب حل اللوغاريتمات للمعادلات الأسية كله: 2 أس x تساوي 20 تصبح x في لو 2 تساوي لو 20، إذن x هي لو 20 على لو 2.",
+          "arz": "القوانين بتتبع من قوانين الأسس، وعشان كده تستاهل الاستنتاج مش الحفظ: لوغاريتم الضرب مجموع اللوغاريتمات، ولوغاريتم القسمة فرقهم، ولوغاريتم القوة بينزّل الأس مضروب. والقانون الأخير ده هو سبب حل اللوغاريتمات للمعادلات الأسية كله: 2 أس x تساوي 20 بتبقى x في لو 2 تساوي لو 20، يبقى x هي لو 20 على لو 2."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two conditions that carry marks and are usually forgotten: the base must be positive and not equal to 1, and the argument must be positive. A question that asks for the domain of a logarithmic expression is asking you to solve an inequality, not to draw a graph, and 'x greater than zero' alone is not always the answer.",
+          "ar": "شرطان يحملان درجات ويُنسيان عادةً: أن يكون الأساس موجبًا ولا يساوي 1، وأن تكون الحجة موجبة. فالسؤال الذي يطلب مجال مقدار لوغاريتمي يطلب حل متباينة لا رسم منحنى، و«x أكبر من صفر» وحدها ليست الإجابة دائمًا.",
+          "arz": "شرطين بيحملوا درجات وبيتنسوا عادةً: الأساس موجب ومش بيساوي 1، والحجة موجبة. والسؤال اللي بيطلب مجال مقدار لوغاريتمي بيطلب حل متباينة مش رسم منحنى، و«x أكبر من صفر» لوحدها مش الإجابة دايمًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u6.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "Limits and derivatives",
+      "ar": "النهايات والمشتقات",
+      "arz": "النهايات والمشتقات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain a limit as the value a function approaches, not the value it takes.",
+        "Differentiate a polynomial using the power rule.",
+        "Read a derivative as a rate of change and as the slope of a tangent."
+      ],
+      "ar": [
+        "تفسير النهاية كالقيمة التي تقترب منها الدالة لا التي تأخذها.",
+        "اشتقاق كثيرة حدود بقانون القوة.",
+        "قراءة المشتقة كمعدل تغيّر وكميل للمماس."
+      ],
+      "arz": [
+        "تفسّر النهاية كالقيمة اللي الدالة بتقرب منها مش اللي بتاخدها.",
+        "تشتق كثيرة حدود بقانون القوة.",
+        "تقرا المشتقة كمعدل تغيير وكميل للمماس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A limit describes where a function is heading. As x approaches 2, the function x squared approaches 4, and that is true even if the function is undefined exactly at 2. This is why the limit is not the same as substitution: substitution gives the answer when the function is well behaved, and the limit tells you what to do when it is not. A derivative is then a limit: the limit of the average rate of change as the interval shrinks to nothing, which is the slope of the tangent at that point.",
+          "ar": "تصف النهاية إلى أين تتجه الدالة. فحين تقترب x من 2 تقترب الدالة x² من 4، ويصح ذلك حتى إن كانت الدالة غير معرّفة عند 2 بالضبط. ولهذا فالنهاية ليست التعويض نفسه: فالتعويض يعطي الإجابة حين تكون الدالة حسنة السلوك، والنهاية تخبرك بما تفعل حين لا تكون كذلك. والمشتقة بعد ذلك نهاية: نهاية متوسط معدل التغيّر حين تقصر الفترة إلى الصفر، وهي ميل المماس عند تلك النقطة.",
+          "arz": "النهاية بتوصف الدالة رايحة فين. لما x تقرب من 2 الدالة x² بتقرب من 4، وده صح حتى لو الدالة مش معرّفة عند 2 بالظبط. وعشان كده النهاية مش التعويض نفسه: التعويض بيدي الإجابة لما الدالة تكون كويسة السلوك، والنهاية بتقولك تعمل إيه لما ماتكونش. والمشتقة بعد كده نهاية: نهاية متوسط معدل التغيّر لما الفترة تقصر للصفر، وهي ميل المماس عند النقطة دي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For polynomials the rule is mechanical: the derivative of x to the n is n times x to the n minus 1, a constant multiplies through, and a sum differentiates term by term. So the derivative of 5x cubed minus 2x is 15x squared minus 2, and the derivative of a constant is zero because a constant does not change. Those three facts are enough for every polynomial question in this chapter.",
+          "ar": "لكثيرات الحدود القاعدة آلية: مشتقة x أس n هي n في x أس n ناقص 1، والثابت يمر بالضرب، والمجموع يُشتق حدًّا حدًّا. فمشتقة 5x³ ناقص 2x هي 15x² ناقص 2، ومشتقة الثابت صفر لأن الثابت لا يتغيّر. وهذه الحقائق الثلاث تكفي لكل سؤال عن كثيرات الحدود في هذا الفصل.",
+          "arz": "لكثيرات الحدود القاعدة آلية: مشتقة x أس n هي n في x أس n ناقص 1، والثابت بيعدّي بالضرب، والمجموع بيتشتق حد حد. فمشتقة 5x³ ناقص 2x هي 15x² ناقص 2، ومشتقة الثابت صفر لأن الثابت مابيتغيّرش. والتلات حقايق دول كفاية لكل سؤال عن كثيرات الحدود في الفصل ده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two habits worth building now. Write the exponent before you subtract one from it, so a term like x becomes 1 rather than disappearing. And check units in a rate question: a derivative of a distance with respect to time is a speed, so the answer must be in the right unit, which catches errors that look algebraically fine.",
+          "ar": "عادتان تستحقان البناء الآن. اكتب الأس قبل أن تطرح منه واحدًا، فيصبح حد مثل x مساويًا 1 لا مختفيًا. وافحص الوحدات في سؤال المعدل: فمشتقة مسافة بالنسبة للزمن سرعة، فيجب أن تكون الإجابة بالوحدة الصحيحة، وهذا يكشف أخطاء تبدو سليمة جبريًّا.",
+          "arz": "عادتين يستاهلوا البناء دلوقتي. اكتب الأس قبل ما تطرح منه واحد، فحد زي x بيبقى 1 مش بيختفي. وافحص الوحدات في سؤال المعدل: مشتقة مسافة بالنسبة للزمن سرعة، فلازم الإجابة تكون بالوحدة الصح، وده بيكشف غلطات بتبان سليمة جبريًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u6.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u6",
+    "sortOrder": 2,
+    "title": {
+      "en": "Applications: shape of a curve and the definite integral",
+      "ar": "التطبيقات: شكل المنحنى والتكامل المحدد",
+      "arz": "التطبيقات: شكل المنحنى والتكامل المحدد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the sign of the derivative to find where a function rises and falls.",
+        "Locate a maximum or minimum from the derivative.",
+        "Evaluate a simple definite integral and read it as an area."
+      ],
+      "ar": [
+        "استخدام إشارة المشتقة لتحديد أين تتزايد الدالة وتتناقص.",
+        "تحديد القيمة العظمى أو الصغرى من المشتقة.",
+        "حساب تكامل محدد بسيط وقراءته كمساحة."
+      ],
+      "arz": [
+        "تستخدم إشارة المشتقة تحدد الدالة بتزيد وتنقص فين.",
+        "تحدد القيمة العظمى أو الصغرى من المشتقة.",
+        "تحسب تكامل محدد بسيط وتقراه كمساحة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The derivative tells you the shape of the curve. Where it is positive the function is increasing, where it is negative it is decreasing, and where it is zero the curve has a horizontal tangent, which is a candidate for a maximum or a minimum. Setting the derivative to zero and solving gives the candidate points; the sign on each side decides which one it is. This is why the chapter teaches the derivative before the graph, and not the other way round.",
+          "ar": "تخبرك المشتقة بشكل المنحنى. فحيث تكون موجبة تتزايد الدالة، وحيث تكون سالبة تتناقص، وحيث تكون صفرًا يكون للمنحنى مماس أفقي، وهو مرشح لأن يكون قيمة عظمى أو صغرى. ومساواة المشتقة بالصفر وحلّها تعطي النقاط المرشحة، والإشارة على كل جانب تحدد أيها هو. ولهذا يعلّم الفصل المشتقة قبل المنحنى لا العكس.",
+          "arz": "المشتقة بتقولك شكل المنحنى. لما تكون موجبة الدالة بتزيد، ولما تكون سالبة بتقل، ولما تكون صفر يبقى للمنحنى مماس أفقي، وده مرشح يبقى قيمة عظمى أو صغرى. ومساواة المشتقة بالصفر وحلها بتدي النقاط المرشحة، والإشارة على كل ناحية بتحدد أي واحدة فيهم. وعشان كده الفصل بيعلّم المشتقة قبل المنحنى مش العكس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The definite integral reverses differentiation: the integral of x to the n is x to the n plus 1 over n plus 1, and a definite integral is evaluated at the upper limit minus the lower one. Its meaning is an area under the curve between two values, which is why it answers questions about totals: total distance from a speed graph, total change from a rate. A constant of integration belongs to the indefinite integral, not to the definite one, and adding it there is a common error.",
+          "ar": "يعكس التكامل المحدد الاشتقاق: فتكامل x أس n هو x أس n + 1 على n + 1، ويُحسب التكامل المحدد عند الحد الأعلى ناقص الأدنى. ومعناه المساحة تحت المنحنى بين قيمتين، ولهذا يجيب عن أسئلة المجاميع: المسافة الكلية من منحنى سرعة، والتغيّر الكلي من معدل. وثابت التكامل ينتمي للتكامل غير المحدد لا المحدد، وإضافته هناك خطأ شائع.",
+          "arz": "التكامل المحدد بيعكس الاشتقاق: تكامل x أس n هو x أس n + 1 على n + 1، والتكامل المحدد بيتحسب عند الحد الأعلى ناقص الأدنى. ومعناه المساحة تحت المنحنى بين قيمتين، وعشان كده بيجاوب على أسئلة المجاميع: المسافة الكلية من منحنى سرعة، والتغيّر الكلي من معدل. وثابت التكامل بيخص التكامل غير المحدد مش المحدد، وإضافته هناك غلطة شايعة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an optimisation question, answer in four steps and number them: the function to be optimised, its derivative, the value where the derivative is zero, and the reason that value is a maximum or minimum. Examiners give marks for the reasoning, not only for the number, and the fourth step is the one most often left out.",
+          "ar": "في سؤال الأمثلة العظمى والصغرى أجب بأربع خطوات ورقّمها: الدالة المطلوب تحسينها، ومشتقتها، والقيمة التي تنعدم عندها المشتقة، وسبب كون تلك القيمة عظمى أو صغرى. فالمصحح يمنح درجات للاستدلال لا للرقم فقط، والخطوة الرابعة هي الأكثر تركًا.",
+          "arz": "في سؤال الأمثلة العظمى والصغرى جاوب بأربع خطوات ورقّمهم: الدالة المطلوب تحسينها، ومشتقتها، والقيمة اللي المشتقة بتنعدم عندها، وسبب إن القيمة دي عظمى أو صغرى. المصحح بيدي درجات للاستدلال مش للرقم بس، والخطوة الرابعة هي الأكتر ترك."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u6.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u7.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u7",
+    "sortOrder": 1,
+    "title": {
+      "en": "The random variable and its distribution",
+      "ar": "المتغير العشوائي وتوزيعه",
+      "arz": "المتغير العشوائي وتوزيعه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Define a random variable and distinguish discrete from continuous.",
+        "Read a probability distribution and check that it is valid.",
+        "Compute a simple probability from a distribution."
+      ],
+      "ar": [
+        "تعريف المتغير العشوائي والتمييز بين المنفصل والمتصل.",
+        "قراءة توزيع احتمالي والتحقق من صحته.",
+        "حساب احتمال بسيط من توزيع."
+      ],
+      "arz": [
+        "تعرّف المتغير العشوائي وتفرّق بين المنفصل والمتصل.",
+        "تقرا توزيع احتمالي وتتأكد إنه صحيح.",
+        "تحسب احتمال بسيط من توزيع."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A random variable is a rule that gives a number to each outcome of an experiment. Rolling a die gives the numbers 1 to 6, and the number of heads in three coin tosses gives 0 to 3. It is discrete when its possible values can be listed, and continuous when they fall anywhere in a range, such as a measured height or waiting time. The distinction matters because the two are handled with different tools: sums for one, areas for the other.",
+          "ar": "المتغير العشوائي قاعدة تعطي رقمًا لكل نتيجة من نتائج تجربة. فرمي حجر يعطي الأرقام من 1 إلى 6، وعدد مرات ظهور الصورة في ثلاث رميات يعطي 0 إلى 3. وهو منفصل حين يمكن حصر قيمه المحتملة، ومتصل حين تقع في أي موضع من مدى، كطول مقيس أو زمن انتظار. والتمييز مهم لأن كليهما يعالج بأدوات مختلفة: مجاميع لأحدهما ومساحات للآخر.",
+          "arz": "المتغير العشوائي قاعدة بتدي رقم لكل نتيجة من نتائج تجربة. رمي حجر بيدي الأرقام من 1 لـ 6، وعدد مرات ظهور الصورة في تلات رميات بيدي 0 لـ 3. وهو منفصل لما قيمه المحتملة تتحصر، ومتصل لما تقع في أي مكان من مدى، زي طول مقيس أو وقت انتظار. والتمييز مهم لأن كل واحد بيتعالج بأدوات مختلفة: مجاميع لواحد ومساحات للتاني."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A probability distribution lists each value with its probability, and it must satisfy two conditions: every probability lies between 0 and 1, and they add to exactly 1, because something must happen. So a table with probabilities 0.2, 0.3 and 0.4 is invalid: the missing 0.1 means either a value was left out or a probability was miscalculated. Checking the total is the fastest way to catch an error before it propagates through the rest of the question.",
+          "ar": "يسرد التوزيع الاحتمالي كل قيمة مع احتمالها، ويجب أن يحقق شرطين: أن يقع كل احتمال بين 0 و1، وأن يكون مجموعها 1 بالضبط، لأن شيئًا لا بد أن يحدث. فجدول باحتمالات 0.2 و0.3 و0.4 غير صحيح: الناقص 0.1 يعني إما أن قيمة أُغفلت أو أن احتمالًا حُسب خطأً. وفحص المجموع أسرع طريق لكشف الخطأ قبل أن يتسرب إلى بقية السؤال.",
+          "arz": "التوزيع الاحتمالي بيسرد كل قيمة مع احتمالها، ولازم يحقق شرطين: كل احتمال بين 0 و 1، ومجموعهم 1 بالظبط، لأن حاجة لازم تحصل. فجدول باحتمالات 0.2 و 0.3 و 0.4 مش صح: الناقص 0.1 معناه يا قيمة اتسابت يا احتمال اتحسب غلط. وفحص المجموع أسرع طريق تكشف بيه الغلط قبل ما يتسرب لباقي السؤال."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When a question says 'at least one', compute the opposite and subtract from 1. The probability of at least one success is 1 minus the probability of none, and that single move saves more time in this chapter than any other.",
+          "ar": "حين يقول السؤال «على الأقل واحد» احسب النقيض واطرحه من 1. فاحتمال نجاح واحد على الأقل هو 1 ناقص احتمال ألا يحدث شيء، وهذه الحركة الواحدة توفّر في هذا الفصل وقتًا أكثر من أي حركة أخرى.",
+          "arz": "لما السؤال يقول «على الأقل واحد» احسب العكس واطرحه من 1. احتمال نجاح واحد على الأقل هو 1 ناقص احتمال إن مفيش حاجة تحصل، والحركة الواحدة دي بتوفّر في الفصل ده وقت أكتر من أي حركة تانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u7.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u7.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u7",
+    "sortOrder": 2,
+    "title": {
+      "en": "Distribution and variance: expected value",
+      "ar": "التوزيع والتباين: القيمة المتوقعة",
+      "arz": "التوزيع والتباين: القيمة المتوقعة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compute the expected value of a discrete random variable.",
+        "Interpret an expected value correctly, including when it is not a possible outcome.",
+        "Explain what variance adds that the expected value does not."
+      ],
+      "ar": [
+        "حساب القيمة المتوقعة لمتغير عشوائي منفصل.",
+        "تفسير القيمة المتوقعة تفسيرًا صحيحًا، ومنه حين لا تكون نتيجة ممكنة.",
+        "بيان ما يضيفه التباين ولا تعطيه القيمة المتوقعة."
+      ],
+      "arz": [
+        "تحسب القيمة المتوقعة لمتغير عشوائي منفصل.",
+        "تفسّر القيمة المتوقعة صح، ومنها لما ماتكونش نتيجة ممكنة.",
+        "تقول التباين بيضيف إيه والقيمة المتوقعة مابتديش."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The expected value is the weighted average of the values, weighted by their probabilities: multiply each value by its probability and add. For a die it is 3.5, which is not a face of the die and is not a contradiction: an expectation is a long-run average over many trials, not a prediction of one trial. Reading it as 'the most likely value' is the single most common mistake in this chapter.",
+          "ar": "القيمة المتوقعة هي المتوسط المرجح للقيم بأوزان احتمالاتها: اضرب كل قيمة في احتمالها واجمع. ولحجر النرد هي 3.5، وهي ليست وجهًا من أوجهه وليست تناقضًا: فالتوقع متوسط طويل المدى على تجارب كثيرة لا تنبؤ بتجربة واحدة. وقراءتها بأنها «القيمة الأرجح» أشهر خطأ في هذا الفصل.",
+          "arz": "القيمة المتوقعة هي المتوسط المرجح للقيم بأوزان احتمالاتها: اضرب كل قيمة في احتمالها واجمع. ولحجر النرد هي 3.5، وهي مش وجه من أوجهه ومش تناقض: التوقع متوسط طويل المدى على تجارب كتير مش تنبؤ بتجربة واحدة. وقرايتها كـ«القيمة الأرجح» أشهر غلطة في الفصل ده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Variance measures how far the values spread around that average. Two games can have the same expected gain and completely different variance, one paying a little often and the other rarely paying a lot, and a sensible choice between them depends on what the person can survive. That is why the chapter teaches the two together: the expected value says what happens on average, and the variance says how much the actual result can differ from it.",
+          "ar": "يقيس التباين مدى تباعد القيم حول ذلك المتوسط. فلاعبان قد يكون لهما التوقع نفسه وتباين مختلف تمامًا، أحدهما يدفع قليلًا كثيرًا والآخر يدفع كثيرًا نادرًا، والاختيار السليم بينهما يعتمد على ما يستطيع الشخص تحمّله. ولهذا يعلّم الفصل الاثنين معًا: فالقيمة المتوقعة تخبرك بما يحدث في المتوسط، والتباين يخبرك بمدى اختلاف النتيجة الفعلية عنه.",
+          "arz": "التباين بيقيس قد إيه القيم متباعدة حول المتوسط ده. لعبتين ممكن يكون ليهم نفس التوقع وتباين مختلف خالص، واحدة بتدفع قليل كتير والتانية بتدفع كتير نادر، والاختيار السليم بينهم بيعتمد على اللي الشخص يقدر يستحمله. وعشان كده الفصل بيعلّم الاتنين مع بعض: القيمة المتوقعة بتقولك بيحصل إيه في المتوسط، والتباين بيقولك النتيجة الفعلية ممكن تختلف عنه قد إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In a question about a decision, compute the expected value for each option, then say which one has the better expectation and which one has the risk the decision-maker can bear. Two lines, and both are marked; a single number is only half the answer.",
+          "ar": "في سؤال عن قرار احسب القيمة المتوقعة لكل بديل، ثم قل أيهما أفضل توقعًا وأيهما يحمل المخاطرة التي يستطيع متخذ القرار تحمّلها. سطران وكلاهما يستحق الدرجة؛ والرقم وحده نصف إجابة.",
+          "arz": "في سؤال عن قرار احسب القيمة المتوقعة لكل بديل، وبعدين قول مين أحسن توقع ومين شايل المخاطرة اللي صاحب القرار يقدر يستحملها. سطرين والاتنين بيتحسبوا؛ والرقم لوحده نص إجابة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u7.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

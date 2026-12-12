@@ -1,0 +1,1806 @@
+[
+  {
+    "id": "chemistry.sec2.u1.l1.quiz",
+    "lessonId": "chemistry.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "One atmosphere is closest to which pressure?",
+          "ar": "الضغط الجوي الواحد أقرب إلى أي ضغط؟",
+          "arz": "الضغط الجوي الواحد أقرب لأنهي ضغط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "101.3 kPa",
+              "ar": "101.3 kPa",
+              "arz": "101.3 kPa"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "760 kPa",
+              "ar": "760 kPa",
+              "arz": "760 kPa"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1 kPa",
+              "ar": "1 kPa",
+              "arz": "1 kPa"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "101.3 Pa",
+              "ar": "101.3 Pa",
+              "arz": "101.3 Pa"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "1 atm = 760 mmHg = 101.3 kPa = 101325 Pa. The other options confuse the numerical value with the unit.",
+          "ar": "1 atm = 760 mmHg = 101.3 kPa = 101325 Pa. والاختيارات الأخرى تخلط القيمة العددية بالوحدة.",
+          "arz": "1 atm = 760 mmHg = 101.3 kPa = 101325 Pa. والاختيارات التانية بتخلط القيمة العددية بالوحدة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A gas occupies 2 L at 1 atm. At constant temperature, what volume does it occupy at 4 atm?",
+          "ar": "يشغل غاز 2 لتر عند ضغط جوي واحد. ما حجمه عند 4 ضغوط جوية بثبات الحرارة؟",
+          "arz": "غاز بيشغل 2 لتر عند ضغط جوي واحد. إيه حجمه عند 4 ضغوط جوية بثبات الحرارة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "8 L",
+              "ar": "8 L",
+              "arz": "8 L"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2 L",
+              "ar": "2 L",
+              "arz": "2 L"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.5 L",
+              "ar": "0.5 L",
+              "arz": "0.5 L"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "4 L",
+              "ar": "4 L",
+              "arz": "4 L"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "P1V1 = P2V2 gives 1 × 2 = 4 × V2, so V2 = 0.5 L. Pressure up means volume down, so 8 L is the wrong direction.",
+          "ar": "P1V1 = P2V2 يعطي 1 × 2 = 4 × V2، إذن V2 = 0.5 لتر. وارتفاع الضغط يعني انخفاض الحجم، فـ8 لتر اتجاه خاطئ.",
+          "arz": "P1V1 = P2V2 بيدي 1 × 2 = 4 × V2، يبقى V2 = 0.5 لتر. وارتفاع الضغط معناه انخفاض الحجم، فـ 8 لتر اتجاه غلط."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In Charles's law, the temperature must be measured in which unit?",
+          "ar": "في قانون شارل يجب قياس درجة الحرارة بأي وحدة؟",
+          "arz": "في قانون شارل الحرارة لازم تتقاس بأنهي وحدة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Celsius",
+              "ar": "المئوية",
+              "arz": "المئوية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Kelvin",
+              "ar": "الكلفن",
+              "arz": "الكلفن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Fahrenheit",
+              "ar": "الفهرنهايت",
+              "arz": "الفهرنهايت"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Any unit",
+              "ar": "أي وحدة",
+              "arz": "أي وحدة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The law is a proportion, so the scale must start at absolute zero. Using Celsius makes the ratio meaningless and gives a wrong volume.",
+          "ar": "القانون تناسب، فيجب أن يبدأ المقياس من الصفر المطلق. واستخدام المئوية يجعل النسبة بلا معنى ويعطي حجمًا خاطئًا.",
+          "arz": "القانون تناسب، فلازم المقياس يبدأ من الصفر المطلق. واستخدام المئوية بيخلّي النسبة بلا معنى وبيدي حجم غلط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.u1.l2.quiz",
+    "lessonId": "chemistry.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When does a liquid boil?",
+          "ar": "متى يغلي السائل؟",
+          "arz": "إمتى السائل بيغلي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When its vapour pressure equals the external pressure.",
+              "ar": "عندما يتساوى ضغط بخاره مع الضغط الخارجي.",
+              "arz": "لما ضغط بخاره يتساوى مع الضغط الخارجي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When its temperature reaches 100 degrees.",
+              "ar": "عندما تبلغ حرارته 100 درجة.",
+              "arz": "لما حرارته توصل 100 درجة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When all its molecules evaporate at once.",
+              "ar": "عندما تتبخر كل جزيئاته دفعة واحدة.",
+              "arz": "لما كل جزيئاته تتبخر مرة واحدة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "When the container is open.",
+              "ar": "عندما يكون الوعاء مفتوحًا.",
+              "arz": "لما الوعاء يبقى مفتوح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Boiling is the condition where vapour pressure equals external pressure. 100 degrees is only the value at standard pressure, not the definition.",
+          "ar": "الغليان هو الحالة التي يتساوى فيها ضغط البخار مع الضغط الخارجي. أما 100 درجة فهي القيمة عند الضغط القياسي لا التعريف.",
+          "arz": "الغليان هو الحالة اللي ضغط البخار فيها بيساوي الضغط الخارجي. أما 100 درجة فدي القيمة عند الضغط القياسي مش التعريف."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens to the boiling point of water at high altitude?",
+          "ar": "ماذا يحدث لدرجة غليان الماء على ارتفاع عالٍ؟",
+          "arz": "بيحصل إيه لدرجة غليان المية على ارتفاع عالي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It rises.",
+              "ar": "ترتفع.",
+              "arz": "بتعلى."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It falls.",
+              "ar": "تنخفض.",
+              "arz": "بتنزل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays 100 degrees.",
+              "ar": "تبقى 100 درجة.",
+              "arz": "بتفضل 100 درجة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It cannot be measured.",
+              "ar": "لا يمكن قياسها.",
+              "arz": "مش ممكن تتقاس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Lower air pressure means the vapour pressure reaches the external pressure at a lower temperature, so water boils below 100 degrees.",
+          "ar": "انخفاض ضغط الهواء يعني أن ضغط البخار يبلغ الضغط الخارجي عند درجة أقل، فيغلي الماء دون 100 درجة.",
+          "arz": "انخفاض ضغط الهوا معناه إن ضغط البخار بيوصل للضغط الخارجي عند درجة أقل، فالمية بتغلي تحت 100 درجة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two liquids at the same temperature, one with stronger intermolecular forces. Which has the lower vapour pressure?",
+          "ar": "سائلان عند درجة الحرارة نفسها، أحدهما قوى التجاذب بين جزيئاته أقوى. أيهما ضغط بخاره أقل؟",
+          "arz": "سائلين عند نفس درجة الحرارة، واحد قوى التجاذب بين جزيئاته أقوى. مين ضغط بخاره أقل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The one with stronger forces.",
+              "ar": "الذي قواه أقوى.",
+              "arz": "اللي قواه أقوى."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The one with weaker forces.",
+              "ar": "الذي قواه أضعف.",
+              "arz": "اللي قواه أضعف."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They are equal.",
+              "ar": "متساويان.",
+              "arz": "متساويين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It depends on the volume only.",
+              "ar": "يعتمد على الحجم فقط.",
+              "arz": "بيعتمد على الحجم بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Stronger forces hold molecules in the liquid, so fewer escape and the vapour pressure is lower, which also means a higher boiling point.",
+          "ar": "القوى الأقوى تحبس الجزيئات في السائل، فيتحرر عدد أقل ويقل ضغط البخار، وهو ما يعني أيضًا درجة غليان أعلى.",
+          "arz": "القوى الأقوى بتحبس الجزيئات في السائل، فبيتحرر عدد أقل وضغط البخار بيقل، وده كمان معناه درجة غليان أعلى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.u1.l3.quiz",
+    "lessonId": "chemistry.sec2.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the triple point show?",
+          "ar": "ماذا توضح النقطة الثلاثية؟",
+          "arz": "النقطة الثلاثية بتوضّح إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Where the solid melts.",
+              "ar": "حيث ينصهر الصلب.",
+              "arz": "فين الصلب بيسيح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The only pressure and temperature where all three phases coexist.",
+              "ar": "الضغط والحرارة الوحيدان اللذان تتعايش عندهما الأطوار الثلاثة.",
+              "arz": "الضغط والحرارة الوحيدين اللي التلات أطوار بتتعايش عندهم."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The highest temperature a liquid can reach.",
+              "ar": "أعلى درجة حرارة يمكن أن يبلغها السائل.",
+              "arz": "أعلى درجة حرارة السائل يقدر يوصلها."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The point where gas becomes solid only.",
+              "ar": "النقطة التي يتحول فيها الغاز إلى صلب فقط.",
+              "arz": "النقطة اللي الغاز بيتحول فيها لصلب بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It is the meeting point of the three curves, and it is unique for each substance.",
+          "ar": "إنها نقطة التقاء المنحنيات الثلاثة، وهي وحيدة لكل مادة.",
+          "arz": "هي نقطة التقاء المنحنيات التلاتة، وهي وحيدة لكل مادة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "On a phase diagram, the curve between liquid and gas represents what?",
+          "ar": "على منحنى الحالة، ماذا يمثل المنحنى بين السائل والغاز؟",
+          "arz": "على منحنى الحالة، المنحنى اللي بين السائل والغاز بيمثل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The vapour pressure curve.",
+              "ar": "منحنى ضغط البخار.",
+              "arz": "منحنى ضغط البخار."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The melting curve.",
+              "ar": "منحنى الانصهار.",
+              "arz": "منحنى الانصهار."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The critical point.",
+              "ar": "النقطة الحرجة.",
+              "arz": "النقطة الحرجة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The triple point.",
+              "ar": "النقطة الثلاثية.",
+              "arz": "النقطة الثلاثية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Every point on that curve is a boiling point at the corresponding pressure, so the curve is the vapour pressure curve read the other way round.",
+          "ar": "كل نقطة على ذلك المنحنى درجة غليان عند الضغط المقابل، فالمنحنى هو منحنى ضغط البخار مقروءًا في الاتجاه الآخر.",
+          "arz": "كل نقطة على المنحنى ده درجة غليان عند الضغط المقابل، فالمنحنى هو منحنى ضغط البخار مقروء في الاتجاه التاني."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A sample sits at a temperature above its boiling point for the applied pressure. What is its state?",
+          "ar": "عينة عند درجة حرارة أعلى من درجة غليانها للضغط المؤثر. ما حالتها؟",
+          "arz": "عينة عند درجة أعلى من درجة غليانها للضغط المؤثر. حالتها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Solid",
+              "ar": "صلبة",
+              "arz": "صلبة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Liquid",
+              "ar": "سائلة",
+              "arz": "سائلة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Gas",
+              "ar": "غازية",
+              "arz": "غازية"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A mixture of solid and liquid",
+              "ar": "خليط من صلب وسائل",
+              "arz": "خليط من صلب وسائل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Above the boiling temperature the vapour pressure exceeds the applied pressure, so the stable phase is gas.",
+          "ar": "فوق درجة الغليان يتجاوز ضغط البخار الضغط المؤثر، فالطور المستقر غازي.",
+          "arz": "فوق درجة الغليان ضغط البخار بيزيد على الضغط المؤثر، فالطور المستقر غازي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.c3.l1.quiz",
+    "lessonId": "chemistry.sec2.c3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which halogen will displace bromide ions from a solution of bromides?",
+          "ar": "أي هالوجين يحل أيونات البروميد من محلول البروميدات؟",
+          "arz": "أنهي هالوجين بيحل أيونات البروميد من محلول البروميدات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Chlorine",
+              "ar": "الكلور",
+              "arz": "الكلور"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Bromine",
+              "ar": "البروم",
+              "arz": "البروم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Iodine",
+              "ar": "الآيود",
+              "arz": "الآيود"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Argon",
+              "ar": "الأرجون",
+              "arz": "الأرجون"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A halogen displaces the halide of any element below it in the group. Chlorine is above bromine, so it displaces it; bromine and iodine are below and cannot.",
+          "ar": "يحل الهالوجين محل هاليد أي عنصر أسفل منه في المجموعة. والكلور أعلى من البروم فيحل محله، أما البروم والآيود فأسفل منه ولا يستطيعان.",
+          "arz": "الهالوجين بيحل محل هاليد أي عنصر تحته في المجموعة. والكلور فوق البروم فبيحل محله، أما البروم والآيود فتحته ومايقدروش."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Silver nitrate solution gives a cream precipitate. Which halide ion is present?",
+          "ar": "يعطي محلول نترات الفضة راسبًا كريميًّا. أي أيون هاليد موجود؟",
+          "arz": "محلول نترات الفضة بيدي راسب كريمي. أنهي أيون هاليد موجود؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Chloride",
+              "ar": "الكلوريد",
+              "arz": "الكلوريد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Bromide",
+              "ar": "البروميد",
+              "arz": "البروميد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Iodide",
+              "ar": "الآيوديد",
+              "arz": "الآيوديد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Sulfate",
+              "ar": "الكبريتات",
+              "arz": "الكبريتات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The colours run white for chloride, cream for bromide and yellow for iodide. Cream is bromide.",
+          "ar": "الألوان أبيض للكلوريد وكريمي للبروميد وأصفر للآيوديد. والكريمي هو البروميد.",
+          "arz": "الألوان أبيض للكلوريد وكريمي للبروميد وأصفر للآيوديد. والكريمي هو البروميد."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why are the noble gases almost completely unreactive?",
+          "ar": "لماذا تكون الغازات النبيلة خاملة تقريبًا تمامًا؟",
+          "arz": "ليه الغازات النبيلة خاملة تقريبًا خالص؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They have complete outer electron shells.",
+              "ar": "لأن أغلفتها الإلكترونية الخارجية مكتملة.",
+              "arz": "لأن أغلفتها الإلكترونية الخارجية كاملة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They are very heavy.",
+              "ar": "لأنها ثقيلة جدًّا.",
+              "arz": "لأنها تقيلة جدًا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They have no electrons.",
+              "ar": "لأنها بلا إلكترونات.",
+              "arz": "لأنها من غير إلكترونات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "They are radioactive.",
+              "ar": "لأنها مشعة.",
+              "arz": "لأنها مشعة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A full outer shell means no tendency to gain or lose electrons, which is what reactivity usually requires.",
+          "ar": "الغلاف الخارجي المكتمل يعني عدم وجود ميل لاكتساب الإلكترونات ولا فقدها، وهذا ما يتطلبه النشاط عادة.",
+          "arz": "الغلاف الخارجي الكامل معناه مفيش ميل لاكتساب الإلكترونات ولا فقدها، وده اللي النشاط عادة بيحتاجه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.c3.l2.quiz",
+    "lessonId": "chemistry.sec2.c3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does graphite conduct electricity while diamond does not?",
+          "ar": "لماذا يوصل الجرافيت الكهرباء بينما لا يوصلها الماس؟",
+          "arz": "ليه الجرافيت بيوصل الكهربا بينما الماس مابيوصلهاش؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Graphite is a metal.",
+              "ar": "لأن الجرافيت فلز.",
+              "arz": "لأن الجرافيت فلز."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Each carbon atom in graphite has a delocalised fourth electron between layers.",
+              "ar": "لأن لكل ذرة كربون في الجرافيت إلكترونًا رابعًا حرًّا بين الطبقات.",
+              "arz": "لأن كل ذرة كربون في الجرافيت ليها إلكترون رابع حر بين الطبقات."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Diamond has no electrons.",
+              "ar": "لأن الماس بلا إلكترونات.",
+              "arz": "لأن الماس من غير إلكترونات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Graphite is a gas.",
+              "ar": "لأن الجرافيت غاز.",
+              "arz": "لأن الجرافيت غاز."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "In diamond all four outer electrons are locked in sigma bonds, so there are no mobile charges. In graphite one electron per atom is free.",
+          "ar": "في الماس تُحبَس الإلكترونات الخارجية الأربعة كلها في روابط، فلا توجد شحنات حرة. أما في الجرافيت فإلكترون واحد لكل ذرة حر.",
+          "arz": "في الماس الإلكترونات الخارجية الأربعة كلها محبوسة في روابط، فمفيش شحنات حرة. أما في الجرافيت فإلكترون واحد لكل ذرة حر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Oxygen and ozone are best described as what?",
+          "ar": "الأكسجين والأوزون يوصفان بأنهما ماذا؟",
+          "arz": "الأكسجين والأوزون بيتوصفوا بأنهم إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Isotopes of oxygen",
+              "ar": "نظائر للأكسجين",
+              "arz": "نظاير للأكسجين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Allotropes of oxygen",
+              "ar": "صورتان تأصليتان للأكسجين",
+              "arz": "صورتين تأصليتين للأكسجين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Compounds of oxygen",
+              "ar": "مركبان للأكسجين",
+              "arz": "مركبين للأكسجين"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Mixtures",
+              "ar": "خليطان",
+              "arz": "خليطين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Both contain only oxygen atoms but differ in arrangement, which is the definition of allotropes. Isotopes differ in neutrons, not arrangement.",
+          "ar": "كلاهما يحتوي ذرات أكسجين فقط لكن يختلفان في الترتيب، وهذا تعريف التأصل. أما النظائر فتختلف في النيوترونات لا في الترتيب.",
+          "arz": "الاتنين فيهم ذرات أكسجين بس بيختلفوا في الترتيب، وده تعريف التأصل. أما النظاير فبتختلف في النيوترونات مش في الترتيب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Nitrogen gas is unreactive mainly because of what?",
+          "ar": "غاز النيتروجين خامل أساسًا بسبب ماذا؟",
+          "arz": "غاز النيتروجين خامل أساسًا بسبب إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its triple bond requires a large amount of energy to break.",
+              "ar": "لأن رابطته الثلاثية تحتاج طاقة كبيرة لكسرها.",
+              "arz": "لأن رابطته التلاتية محتاجة طاقة كبيرة تتكسر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is heavier than air.",
+              "ar": "لأنه أثقل من الهواء.",
+              "arz": "لأنه أتقل من الهوا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has no electrons.",
+              "ar": "لأنه بلا إلكترونات.",
+              "arz": "لأنه من غير إلكترونات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It is a noble gas.",
+              "ar": "لأنه غاز نبيل.",
+              "arz": "لأنه غاز نبيل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The N-N triple bond is one of the strongest known, so nitrogen needs high energy conditions, as in the Haber process, to react.",
+          "ar": "رابطة النيتروجين الثلاثية من أقوى الروابط المعروفة، فيحتاج النيتروجين ظروفًا عالية الطاقة ليتفاعل كما في عملية هابر.",
+          "arz": "رابطة النيتروجين التلاتية من أقوى الروابط المعروفة، فالنيتروجين محتاج ظروف عالية الطاقة يتفاعل زي عملية هابر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.c3.l3.quiz",
+    "lessonId": "chemistry.sec2.c3.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which property is characteristic of transition elements?",
+          "ar": "أي خصيصة تميز العناصر الانتقالية؟",
+          "arz": "أنهي خصيصة بتميّز العناصر الانتقالية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They form ions in more than one oxidation state.",
+              "ar": "تكوّن أيونات بأكثر من حالة تأكسد.",
+              "arz": "بتكوّن أيونات بأكتر من حالة تأكسد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They all react violently with water.",
+              "ar": "كلها تتفاعل بعنف مع الماء.",
+              "arz": "كلها بتتفاعل بعنف مع الماية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They are all gases.",
+              "ar": "كلها غازات.",
+              "arz": "كلها غازات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "They never form coloured compounds.",
+              "ar": "لا تكوّن مركبات ملونة أبدًا.",
+              "arz": "عمرها مابتكوّنش مركبات ملونة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Variable oxidation states, coloured compounds, catalytic activity and complex formation are the marks of the transition block.",
+          "ar": "تعدد حالات التأكسد والمركبات الملونة والنشاط الحفزي وتكوين المعقدات علامات على كتلة العناصر الانتقالية.",
+          "arz": "تعدد حالات التأكسد والمركبات الملونة والنشاط الحفزي وتكوين المعقدات علامات على كتلة العناصر الانتقالية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Sodium is added to water. What is produced?",
+          "ar": "يُضاف الصوديوم إلى الماء. ماذا ينتج؟",
+          "arz": "الصوديوم بيتضاف لماية. بيطلع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Sodium hydroxide and hydrogen",
+              "ar": "هيدروكسيد الصوديوم وهيدروجين",
+              "arz": "هيدروكسيد الصوديوم وهيدروجين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Sodium oxide only",
+              "ar": "أكسيد الصوديوم فقط",
+              "arz": "أكسيد الصوديوم بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Sodium chloride",
+              "ar": "كلوريد الصوديوم",
+              "arz": "كلوريد الصوديوم"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nothing happens",
+              "ar": "لا يحدث شيء",
+              "arz": "مفيش حاجة بتحصل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The metal loses its outer electron to water, giving hydrogen gas and a strongly alkaline hydroxide solution.",
+          "ar": "يفقد الفلز إلكترونه الخارجي للماء، فينتج هيدروجين ومحلول هيدروكسيد شديد القلوية.",
+          "arz": "الفلز بيفقد إلكترونه الخارجي للماية، فبيطلع هيدروجين ومحلول هيدروكسيد قوي القلوية."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A reagent precipitates one metal ion from a mixture but not the other. What is the next step to obtain the second ion?",
+          "ar": "كاشف يرسّب أحد أيوني فلزين في مخلوط ولا يرسّب الآخر. ما الخطوة التالية للحصول على الأيون الثاني؟",
+          "arz": "كاشف بيرسّب أيون فلز في خليط ومابيرسّبش التاني. الخطوة اللي بعدها عشان تجيب الأيون التاني إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Filter off the precipitate and treat the filtrate.",
+              "ar": "رشّح الراسب وعالج الراشح.",
+              "arz": "رشّح الراسب وعالج الراشح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Add more of the same reagent until both precipitate.",
+              "ar": "أضف مزيدًا من الكاشف نفسه حتى يترسب الاثنان.",
+              "arz": "ضيف كمان من نفس الكاشف لحد ما الاتنين يترسبوا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Boil the mixture.",
+              "ar": "اغلِ المخلوط.",
+              "arz": "اغلي الخليط."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Add water.",
+              "ar": "أضف ماء.",
+              "arz": "ضيف ماية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Separation by precipitation is sequential: remove the first precipitate by filtration, then treat what remains.",
+          "ar": "الفصل بالترسيب متتابع: أزل الراسب الأول بالترشيح ثم عالج ما تبقى.",
+          "arz": "الفصل بالترسيب متتابع: شيل الراسب الأول بالترشيح وبعدين عالج اللي فاضل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.c4.l1.quiz",
+    "lessonId": "chemistry.sec2.c4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can carbon form so many compounds?",
+          "ar": "لماذا يكوّن الكربون هذا العدد الكبير من المركبات؟",
+          "arz": "ليه الكربون بيكوّن العدد الكبير ده من المركبات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It forms four covalent bonds and bonds to itself in chains and rings.",
+              "ar": "لأنه يكوّن أربع روابط تساهمية ويرتبط بنفسه في سلاسل وحلقات.",
+              "arz": "لأنه بيكوّن أربع روابط تساهمية وبيرتبط بنفسه في سلاسل وحلقات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is a metal.",
+              "ar": "لأنه فلز.",
+              "arz": "لأنه فلز."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has eight outer electrons.",
+              "ar": "لأن له ثمانية إلكترونات خارجية.",
+              "arz": "لأنه ليه تمنية إلكترونات خارجية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It forms ionic bonds easily.",
+              "ar": "لأنه يكوّن روابط أيونية بسهولة.",
+              "arz": "لأنه بيكوّن روابط أيونية بسهولة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Four bonds plus the ability to link carbon to carbon gives an enormous range of skeletons.",
+          "ar": "أربع روابط مع القدرة على ربط الكربون بالكربون تعطي مدًى هائلًا من الهياكل.",
+          "arz": "أربع روابط مع القدرة على ربط الكربون بالكربون بتدي مدى هائل من الهياكل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two compounds have the formula C4H10 but different structures. What are they called?",
+          "ar": "مركبان صيغتهما C4H10 وتركيبهما مختلف. ماذا يسميان؟",
+          "arz": "مركبين صيغتهم C4H10 وتركيبهم مختلف. اسمهم إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Isotopes",
+              "ar": "نظائر",
+              "arz": "نظاير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Isomers",
+              "ar": "متشكلات",
+              "arz": "متشكلات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Allotropes",
+              "ar": "صور تأصلية",
+              "arz": "صور تأصلية"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Polymers",
+              "ar": "بوليمرات",
+              "arz": "بوليمرات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Same molecular formula, different arrangement, different substance: that is an isomer.",
+          "ar": "الصيغة الجزيئية نفسها والترتيب مختلف والمادة مختلفة: هذا هو المتشكل.",
+          "arz": "نفس الصيغة الجزيئية وترتيب مختلف ومادة مختلفة: ده المتشكل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Members of a homologous series differ from each other by what?",
+          "ar": "أفراد السلسلة المتجانسة يختلف بعضهم عن بعض بماذا؟",
+          "arz": "أفراد السلسلة المتجانسة بيختلفوا عن بعض بإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One CH2 group",
+              "ar": "مجموعة CH2 واحدة",
+              "arz": "مجموعة CH2 واحدة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One electron",
+              "ar": "إلكترون واحد",
+              "arz": "إلكترون واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One neutron",
+              "ar": "نيوترون واحد",
+              "arz": "نيوترون واحد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "One isotope",
+              "ar": "نظير واحد",
+              "arz": "نظير واحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Each successive member adds CH2, which is why they share a general formula and similar reactions.",
+          "ar": "كل فرد يضيف CH2، ولهذا يشتركون في صيغة عامة وتفاعلات متشابهة.",
+          "arz": "كل فرد بيضيف CH2، وعشان كده بيتشاركوا في صيغة عامة وتفاعلات متشابهة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.c4.l2.quiz",
+    "lessonId": "chemistry.sec2.c4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which compound decolourises bromine water?",
+          "ar": "أي مركب يزيل لون ماء البروم؟",
+          "arz": "أنهي مركب بيشيل لون ماية البروم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ethane",
+              "ar": "الإيثان",
+              "arz": "الإيثان"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ethene",
+              "ar": "الإيثين",
+              "arz": "الإيثين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Benzene",
+              "ar": "البنزين",
+              "arz": "البنزين"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Methane",
+              "ar": "الميثان",
+              "arz": "الميثان"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Only the unsaturated alkene adds bromine across its double bond. The alkane does not react and benzene is stabilised by delocalisation.",
+          "ar": "الألكين غير المشبع وحده يضيف البروم عبر رابطته المزدوجة. أما الألكان فلا يتفاعل والبنزين مستقر بحريته الإلكترونية.",
+          "arz": "الألكين غير المشبع لوحده بيضيف البروم عبر رابطته المزدوجة. أما الألكان فمابيتفاعلش والبنزين مستقر بحريته الإلكترونية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the general formula of the alkenes?",
+          "ar": "ما الصيغة العامة للألكينات؟",
+          "arz": "الصيغة العامة للألكينات إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "CnH2n+2",
+              "ar": "CnH2n+2",
+              "arz": "CnH2n+2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "CnH2n",
+              "ar": "CnH2n",
+              "arz": "CnH2n"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "CnH2n-2",
+              "ar": "CnH2n-2",
+              "arz": "CnH2n-2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "CnHn",
+              "ar": "CnHn",
+              "arz": "CnHn"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One double bond removes two hydrogens from the alkane formula, so CnH2n. CnH2n+2 is alkanes and CnH2n-2 is alkynes.",
+          "ar": "الرابطة المزدوجة الواحدة تنزع هيدروجينين من صيغة الألكان، فتصبح CnH2n. أما CnH2n+2 فللألكانات وCnH2n-2 للألكاينات.",
+          "arz": "الرابطة المزدوجة الواحدة بتشيل هيدروجينين من صيغة الألكان، فبتبقى CnH2n. أما CnH2n+2 فللألكانات و CnH2n-2 للألكاينات."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does benzene undergo substitution rather than addition?",
+          "ar": "لماذا يخضع البنزين للإحلال لا للإضافة؟",
+          "arz": "ليه البنزين بيخضع للإحلال مش للإضافة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it has no electrons.",
+              "ar": "لأنه بلا إلكترونات.",
+              "arz": "لأنه من غير إلكترونات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because its delocalised ring is stable and addition would destroy that stability.",
+              "ar": "لأن حلقته ذات الإلكترونات الحرة مستقرة والإضافة تهدم هذا الاستقرار.",
+              "arz": "لأن حلقته بإلكتروناتها الحرة مستقرة والإضافة بتهد الاستقرار ده."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it is saturated.",
+              "ar": "لأنه مشبع.",
+              "arz": "لأنه مشبع."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it is an alkane.",
+              "ar": "لأنه ألكان.",
+              "arz": "لأنه ألكان."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Addition would break the delocalised system, which costs energy. Substitution keeps the ring and is therefore preferred.",
+          "ar": "الإضافة تكسر المنظومة الحرة، وهذا يحتاج طاقة. أما الإحلال فيبقي الحلقة ولهذا يكون المفضّل.",
+          "arz": "الإضافة بتكسر المنظومة الحرة، وده محتاج طاقة. أما الإحلال فبيسيب الحلقة وعشان كده بيكون المفضل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.c4.l3.quiz",
+    "lessonId": "chemistry.sec2.c4.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which reagent distinguishes an aldehyde from a ketone?",
+          "ar": "أي كاشف يميز الألدهيد من الكيتون؟",
+          "arz": "أنهي كاشف بيفرّق الألدهيد من الكيتون؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Bromine water",
+              "ar": "ماء البروم",
+              "arz": "ماية البروم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Tollens' reagent",
+              "ar": "كاشف تولنز",
+              "arz": "كاشف تولنز"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Litmus paper",
+              "ar": "ورق عباد الشمس",
+              "arz": "ورق عباد الشمس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Sodium chloride solution",
+              "ar": "محلول كلوريد الصوديوم",
+              "arz": "محلول كلوريد الصوديوم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Tollens' reagent is reduced by an aldehyde to a silver mirror and is unaffected by a ketone. Bromine water tests unsaturation, not the carbonyl group.",
+          "ar": "يُختزل كاشف تولنز بالألدهيد فيعطي مرآة فضية ولا يتأثر بالكيتون. أما ماء البروم فيختبر عدم التشبع لا مجموعة الكربونيل.",
+          "arz": "كاشف تولنز بيتختزل بالألدهيد فبيدي مراية فضية ومابيتأثرش بالكيتون. أما ماية البروم فبتختبر عدم التشبع مش مجموعة الكربونيل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is produced when a primary alcohol is oxidised beyond the aldehyde stage?",
+          "ar": "ماذا ينتج عند أكسدة كحول أولي أكثر من مرحلة الألدهيد؟",
+          "arz": "بيطلع إيه لما كحول أولي يتأكسد أكتر من مرحلة الألدهيد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A ketone",
+              "ar": "كيتون",
+              "arz": "كيتون"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A carboxylic acid",
+              "ar": "حمض كربوكسيلي",
+              "arz": "حمض كربوكسيلي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An ether",
+              "ar": "إيثر",
+              "arz": "إيثر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "An alkene",
+              "ar": "ألكين",
+              "arz": "ألكين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The aldehyde is an intermediate; further oxidation gives the carboxylic acid. A ketone comes from a secondary alcohol.",
+          "ar": "الألدهيد ناتج وسطي؛ والأكسدة الإضافية تعطي الحمض الكربوكسيلي. أما الكيتون فيأتي من كحول ثانوي.",
+          "arz": "الألدهيد ناتج وسطي؛ والأكسدة الزيادة بتدي الحمض الكربوكسيلي. أما الكيتون فبييجي من كحول ثانوي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why do small alcohols have much higher boiling points than alkanes of similar size?",
+          "ar": "لماذا لكحولات صغيرة درجات غليان أعلى بكثير من ألكانات مشابهة الحجم؟",
+          "arz": "ليه الكحولات الصغيرة درجات غليانها أعلى بكتير من ألكانات نفس الحجم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because they are heavier.",
+              "ar": "لأنها أثقل.",
+              "arz": "لأنها أتقل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the OH group forms hydrogen bonds between molecules.",
+              "ar": "لأن مجموعة OH تكوّن روابط هيدروجينية بين الجزيئات.",
+              "arz": "لأن مجموعة OH بتكوّن روابط هيدروجينية بين الجزيئات."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because they are ionic.",
+              "ar": "لأنها أيونية.",
+              "arz": "لأنها أيونية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because they contain no carbon.",
+              "ar": "لأنها بلا كربون.",
+              "arz": "لأنها من غير كربون."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Hydrogen bonding needs extra energy to break, so more heat is needed before the molecules escape as vapour.",
+          "ar": "الترابط الهيدروجيني يحتاج طاقة إضافية لكسرها، فتحتاج حرارة أكبر قبل أن تتحرر الجزيئات بخارًا.",
+          "arz": "الترابط الهيدروجيني محتاج طاقة زيادة تتكسر، فبيحتاج حرارة أكبر قبل ما الجزيئات تتحرر بخار."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.c4.l4.quiz",
+    "lessonId": "chemistry.sec2.c4.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What are the products of saponification of a fat with sodium hydroxide?",
+          "ar": "ما نواتج تصبن دهن مع هيدروكسيد الصوديوم؟",
+          "arz": "نواتج تصبن دهن مع هيدروكسيد الصوديوم إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Glycerol and soap",
+              "ar": "جليسرول وصابون",
+              "arz": "جليسرول وصابون"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Only glycerol",
+              "ar": "جليسرول فقط",
+              "arz": "جليسرول بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Water and an ester",
+              "ar": "ماء وإستر",
+              "arz": "ماية وإستر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Ethanol and a fatty acid",
+              "ar": "إيثانول وحمض دهني",
+              "arz": "إيثانول وحمض دهني"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Hydroxide breaks the three ester bonds, releasing glycerol and the sodium salts of the fatty acids, which are the soap.",
+          "ar": "يكسر الهيدروكسيد روابط الإستر الثلاث، فيتحرر الجليسرول وأملاح الصوديوم للأحماض الدهنية وهي الصابون.",
+          "arz": "الهيدروكسيد بيكسر تلات روابط إستر، فبيتحرر الجليسرول وأملاح الصوديوم للأحماض الدهنية وهي الصابون."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is formed when a carboxylic acid reacts with an alcohol?",
+          "ar": "ماذا يتكون عند تفاعل حمض كربوكسيلي مع كحول؟",
+          "arz": "بيتكون إيه لما حمض كربوكسيلي يتفاعل مع كحول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An ester and water",
+              "ar": "إستر وماء",
+              "arz": "إستر وماية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "An aldehyde and hydrogen",
+              "ar": "ألدهيد وهيدروجين",
+              "arz": "ألدهيد وهيدروجين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A ketone only",
+              "ar": "كيتون فقط",
+              "arz": "كيتون بس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A soap and glycerol",
+              "ar": "صابون وجليسرول",
+              "arz": "صابون وجليسرول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Acid plus alcohol gives ester plus water, with an acid catalyst and heat.",
+          "ar": "حمض زائد كحول يعطي إسترًا زائد ماء، بوجود حمض كحفاز وحرارة.",
+          "arz": "حمض زائد كحول بيدي إستر زائد ماية، بوجود حمض كحفاز وحرارة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does hard water reduce the cleaning action of soap?",
+          "ar": "لماذا يقلل الماء العسر فعل التنظيف للصابون؟",
+          "arz": "ليه الماية العسرة بتقلل مفعول التنظيف للصابون؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it is too cold.",
+              "ar": "لأنه بارد جدًّا.",
+              "arz": "لأنه بارد جدًا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because calcium and magnesium ions form an insoluble scum with soap.",
+              "ar": "لأن أيونات الكالسيوم والماغنسيوم تكوّن راسبًا غير ذائب مع الصابون.",
+              "arz": "لأن أيونات الكالسيوم والماغنسيوم بتكوّن راسب مش ذايب مع الصابون."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because soap dissolves in it too quickly.",
+              "ar": "لأن الصابون يذوب فيه بسرعة زائدة.",
+              "arz": "لأن الصابون بيذوب فيه بسرعة زيادة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it contains no water.",
+              "ar": "لأنه لا يحتوي ماءً.",
+              "arz": "لأنه مافيهوش ماية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The ions precipitate the soap as a scum, so the soap that reaches the fabric is reduced.",
+          "ar": "تُرسّب الأيونات الصابون راسبًا، فيقل الصابون الذي يصل إلى القماش.",
+          "arz": "الأيونات بترسّب الصابون راسب، فبيقل الصابون اللي بيوصل للقماش."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.c4.l5.quiz",
+    "lessonId": "chemistry.sec2.c4.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is phenol a stronger acid than ethanol?",
+          "ar": "لماذا الفينول حمض أقوى من الإيثانول؟",
+          "arz": "ليه الفينول حمض أقوى من الإيثانول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it contains more hydrogen.",
+              "ar": "لأنه يحتوي هيدروجينًا أكثر.",
+              "arz": "لأنه فيه هيدروجين أكتر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the aromatic ring delocalises the charge on the ion formed, stabilising it.",
+              "ar": "لأن الحلقة الأروماتية تنشر الشحنة في الأيون الناتج فتستقره.",
+              "arz": "لأن الحلقة الأروماتية بتنشر الشحنة في الأيون الناتج فبتستقره."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it has no OH group.",
+              "ar": "لأنه بلا مجموعة OH.",
+              "arz": "لأنه من غير مجموعة OH."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it is a ketone.",
+              "ar": "لأنه كيتون.",
+              "arz": "لأنه كيتون."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The phenoxide ion spreads its negative charge into the ring, which makes losing the proton easier, so the acid is stronger.",
+          "ar": "ينشر أيون الفينوكسيد شحنته السالبة في الحلقة، فيسهل فقد البروتون ويكون الحمض أقوى.",
+          "arz": "أيون الفينوكسيد بينشر شحنته السالبة في الحلقة، فبيسهل فقد البروتون والحمض بيبقى أقوى."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is an aromatic amine a weaker base than an aliphatic amine?",
+          "ar": "لماذا الأمين الأروماتي أضعف قاعدة من الأمين الأليفاتي؟",
+          "arz": "ليه الأمين الأروماتي أضعف قاعدة من الأمين الأليفاتي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it has no nitrogen.",
+              "ar": "لأنه بلا نيتروجين.",
+              "arz": "لأنه من غير نيتروجين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the lone pair is partly delocalised into the ring and less available.",
+              "ar": "لأن زوج الإلكترونات الحرة ينتشر جزئيًّا في الحلقة فيقل توفره.",
+              "arz": "لأن زوج الإلكترونات الحرة بينتشر جزء منه في الحلقة فبيقل توفره."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it is acidic.",
+              "ar": "لأنه حمضي.",
+              "arz": "لأنه حمضي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it contains oxygen.",
+              "ar": "لأنه يحتوي أكسجينًا.",
+              "arz": "لأنه فيه أكسجين."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Base strength depends on how readily the lone pair accepts a proton, and the ring takes part of that electron density.",
+          "ar": "قوة القاعدة تعتمد على سهولة قبول زوج الإلكترونات بروتونًا، والحلقة تأخذ جزءًا من كثافة الإلكترونات تلك.",
+          "arz": "قوة القاعدة بتعتمد على سهولة قبول زوج الإلكترونات بروتون، والحلقة بتاخد جزء من كثافة الإلكترونات دي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two aromatic liquids have boiling points of 80 and 140 degrees. Which method separates them?",
+          "ar": "سائلان أروماتيان درجة غليان أحدهما 80 والآخر 140. أي طريقة تفصلهما؟",
+          "arz": "سايلين أروماتيين درجة غليان واحد 80 والتاني 140. أنهي طريقة بتفصلهم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Chromatography",
+              "ar": "الكروماتوجرافيا",
+              "arz": "الكروماتوجرافيا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fractional distillation",
+              "ar": "التقطير التجزيئي",
+              "arz": "التقطير التجزيئي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Recrystallisation",
+              "ar": "إعادة التبلور",
+              "arz": "إعادة التبلور"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Filtration",
+              "ar": "الترشيح",
+              "arz": "الترشيح"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A large difference in boiling points between two liquids points to fractional distillation.",
+          "ar": "الفرق الكبير في درجتي غليان سائلين يشير إلى التقطير التجزيئي.",
+          "arz": "الفرق الكبير في درجتي غليان سائلين بيشير للتقطير التجزيئي."
+        }
+      }
+    ]
+  }
+]

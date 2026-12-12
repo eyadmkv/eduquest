@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary2.chemistry.2026",
+  "packVersion": "1.1.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.baccalaureate-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "secondary",
+  "gradeIds": [
+    "secondary-2"
+  ],
+  "subjectIds": [
+    "chemistry"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Chemistry - Grade 11",
+    "ar": "الكيمياء - الصف الثاني الثانوي",
+    "arz": "الكيمياء - تانية ثانوي"
+  },
+  "notes": "Original teaching written for EDUQUEST. Unit 1 follows Chapter 1 of the Ministry of Education's 2026/2027 Chemistry textbook for Grade 11, Part 1. Units 2 and 3 follow Chapters 3 and 4 of Part 2, read directly from the official PDF: inorganic materials, whose eleven numbered sections run from hydrogen and the noble gases to precipitation reactions and the separation of metal ions, and organic compounds, whose fifteen numbered sections run from covalent bonding to the separation of aromatic compounds. Chapter 2 of Part 1 could not be read from the PDF and is not covered. The book's numbered sections are not lesson titles, so the lesson titles inside each chapter are EDUQUEST's own subdivision and each lesson gathers several of those sections. Not approved by the Ministry of Education, not aligned with any curriculum authority, and not yet reviewed by a teacher. Rights not confirmed."
+}

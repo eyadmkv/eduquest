@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "programming.sec2.u1.l1.quiz",
+    "lessonId": "programming.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which stage first put computing in homes and offices?",
+          "ar": "أي مرحلة وضعت الحوسبة في البيوت والمكاتب أولًا؟",
+          "arz": "أنهي مرحلة حطت الحوسبة في البيوت والمكاتب الأول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mainframes",
+              "ar": "الحاسبات المركزية",
+              "arz": "الحاسبات المركزية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Personal computers",
+              "ar": "الحاسبات الشخصية",
+              "arz": "الحاسبات الشخصية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Smartphones",
+              "ar": "الهواتف الذكية",
+              "arz": "الموبايلات الذكية"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Cloud data centres",
+              "ar": "مراكز البيانات السحابية",
+              "arz": "مراكز البيانات السحابية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Mainframes kept computing inside institutions; the personal computer is what moved it into homes and offices.",
+          "ar": "أبقت الحاسبات المركزية الحوسبة داخل المؤسسات، والحاسب الشخصي هو ما نقلها إلى البيوت والمكاتب.",
+          "arz": "الحاسبات المركزية سابت الحوسبة جوه المؤسسات، والحاسب الشخصي هو اللي نقلها للبيوت والمكاتب."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What are the three layers of the digital divide?",
+          "ar": "ما طبقات الفجوة الرقمية الثلاث؟",
+          "arz": "إيه التلات طبقات بتوع الفجوة الرقمية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Hardware, software and networks.",
+              "ar": "العَتاد والبرمجيات والشبكات.",
+              "arz": "الهاردوير والسوفتوير والشبكات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Access, skills and outcomes.",
+              "ar": "الوصول والمهارات والنتائج.",
+              "arz": "الوصول والمهارات والنتايج."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Price, speed and storage.",
+              "ar": "السعر والسرعة والتخزين.",
+              "arz": "السعر والسرعة والتخزين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Schools, homes and offices.",
+              "ar": "المدارس والبيوت والمكاتب.",
+              "arz": "المدارس والبيوت والمكاتب."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A device without skills changes nothing, and skills without a useful outcome do not close the gap.",
+          "ar": "الجهاز بلا مهارات لا يغيّر شيئًا، والمهارات بلا نتيجة مفيدة لا تغلق الفجوة.",
+          "arz": "الجهاز من غير مهارات مابيغيّرش حاجة، والمهارات من غير نتيجة مفيدة مابتقفلش الفجوة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A service moves fully online. What is the best analysis?",
+          "ar": "تنتقل خدمة بالكامل إلى الإنترنت. ما أفضل تحليل لذلك؟",
+          "arz": "خدمة اتنقلت بالكامل على الإنترنت. إيه أحسن تحليل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is automatically an improvement.",
+              "ar": "إنه تحسّن تلقائي.",
+              "arz": "ده تحسن تلقائي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It saves time for connected users and may remove access for those without a device, connection or skills, unless an offline route is kept.",
+              "ar": "إنه يوفّر الوقت للمتصلين وقد يزيل الوصول عن غير القادرين، ما لم يُبقَ مسار غير إلكتروني.",
+              "arz": "بيوفّر وقت للمتصلين وممكن يشيل الوصول عن اللي معندهمش، إلا لو فيه مسار غير إلكتروني."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has no social effect.",
+              "ar": "لا أثر اجتماعي له.",
+              "arz": "مالوش أثر اجتماعي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It only affects companies.",
+              "ar": "يؤثر في الشركات فقط.",
+              "arz": "بيأثر في الشركات بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The analysis names who gains, who loses and which design decision decides between them.",
+          "ar": "التحليل يسمّي من يكسب ومن يخسر وأي قرار تصميمي يحسم بينهما.",
+          "arz": "التحليل بيسمّي مين بيكسب ومين بيخسر وأنهي قرار تصميمي بيحسم بينهم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "programming.sec2.u1.l2.quiz",
+    "lessonId": "programming.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a label in machine learning?",
+          "ar": "ما التسمية في تعلّم الآلة؟",
+          "arz": "إيه التسمية في تعلم الآلة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The name of the model.",
+              "ar": "اسم النموذج.",
+              "arz": "اسم النموذج."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The correct answer attached to a training example.",
+              "ar": "الإجابة الصحيحة المرفقة بمثال تدريب.",
+              "arz": "الإجابة الصح اللي معاها مثال تدريب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The programming language used.",
+              "ar": "لغة البرمجة المستخدمة.",
+              "arz": "لغة البرمجة المستخدمة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The speed of the model.",
+              "ar": "سرعة النموذج.",
+              "arz": "سرعة النموذج."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Labels are the target answers. The model adjusts itself until its outputs match them, which is why bad labels produce a bad model.",
+          "ar": "التسميات هي الإجابات المستهدفة. يعدّل النموذج نفسه حتى تطابقها مخرجاته، ولهذا تنتج التسميات السيئة نموذجًا سيئًا.",
+          "arz": "التسميات هي الإجابات المستهدفة. النموذج بيعدّل نفسه لحد ما مخرجاته تطابقها، وعشان كده التسميات الوحشة بتطلّع نموذج وحش."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the main difference between a rule-based program and a learned model?",
+          "ar": "ما الفرق الأساسي بين برنامج قائم على القواعد ونموذج متعلّم؟",
+          "arz": "إيه الفرق الأساسي بين برنامج بالقواعد ونموذج متعلم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The model runs faster.",
+              "ar": "النموذج يعمل أسرع.",
+              "arz": "النموذج بيشتغل أسرع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The rules are written by a person in one case and extracted from examples in the other.",
+              "ar": "القواعد يكتبها إنسان في الأولى ويُستخرجها من الأمثلة في الثانية.",
+              "arz": "القواعد بيكتبها إنسان في الأول وبتتستخرج من الأمثلة في التاني."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The model needs no data.",
+              "ar": "النموذج لا يحتاج بيانات.",
+              "arz": "النموذج مابيحتاجش بيانات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "There is no difference.",
+              "ar": "لا فرق.",
+              "arz": "مفيش فرق."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A program encodes human rules; a model infers patterns from labelled examples. That difference is why data quality matters so much for a model.",
+          "ar": "البرنامج يشفّر قواعد بشرية، والنموذج يستنتج أنماطًا من أمثلة موسومة. وهذا الفرق هو سبب أهمية جودة البيانات للنموذج.",
+          "arz": "البرنامج بيشفّر قواعد بشرية، والنموذج بيستنتج أنماط من أمثلة متسمّية. والفرق ده هو سبب أهمية جودة البيانات للنموذج."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A model trained on past exam results predicts that students with weak internet will fail. What is the correct reading?",
+          "ar": "نموذج دُرِّب على نتائج امتحانات سابقة يتنبأ برسوب الطلاب ضعاف الإنترنت. ما القراءة الصحيحة؟",
+          "arz": "نموذج اتدرب على نتايج امتحانات قديمة بيتوقع رسوب الطلبة اللي الإنترنت عندهم ضعيف. إيه القراءة الصح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The model has discovered a law of nature.",
+              "ar": "النموذج اكتشف قانونًا طبيعيًّا.",
+              "arz": "النموذج اكتشف قانون طبيعي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The model learned a pattern produced by a condition, and acting on it may punish the condition instead of fixing it.",
+              "ar": "النموذج تعلّم نمطًا أنتجه ظرف، والتصرّف بناءً عليه قد يعاقب الظرف بدل إصلاحه.",
+              "arz": "النموذج اتعلم نمط عمله ظرف، والتصرف على أساسه ممكن يعاقب الظرف بدل ما يصلحه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The prediction is proof that those students cannot learn.",
+              "ar": "التنبؤ دليل على أن هؤلاء الطلاب لا يستطيعون التعلم.",
+              "arz": "التوقع دليل إن الطلبة دول مايقدروش يتعلموا."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The model should be trusted more than teachers.",
+              "ar": "يجب الثقة بالنموذج أكثر من المعلمين.",
+              "arz": "لازم نثق في النموذج أكتر من المدرسين."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The pattern is real and its cause is external. A useful system would flag the cause for repair, not the student for punishment.",
+          "ar": "النمط حقيقي وسببه خارجي. والنظام المفيد يشير إلى السبب لإصلاحه لا إلى الطالب لمعاقبته.",
+          "arz": "النمط حقيقي وسببه خارجي. والنظام المفيد بيشاور على السبب يصلحه مش على الطالب يعاقبه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "programming.sec2.u1.l3.quiz",
+    "lessonId": "programming.sec2.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which task is an example of augmentation rather than automation?",
+          "ar": "أي المهام الآتية مثال على التعزيز لا الأتمتة؟",
+          "arz": "أنهي مهمة من دول مثال على التعزيز مش الأتمتة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A robot welding the same joint repeatedly.",
+              "ar": "روبوت يلحم المفصل نفسه مرارًا.",
+              "arz": "روبوت بيلحم نفس المفصل كذا مرة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A system flagging a scan for a radiologist to review first.",
+              "ar": "نظام يضع علامة على صورة ليراجعها طبيب الأشعة أولًا.",
+              "arz": "نظام بيحط علامة على صورة عشان دكتور الأشعة يبص عليها الأول."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A machine packing boxes at a fixed rate.",
+              "ar": "آلة تعبّئ الصناديق بمعدل ثابت.",
+              "arz": "ماكينة بتعبّي كراتين بمعدل ثابت."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "An automatic door opening on approach.",
+              "ar": "باب تلقائي يفتح عند الاقتراب.",
+              "arz": "باب أوتوماتيك بيفتح لما تقرب."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The human keeps the decision and the system prioritises their attention, which is augmentation. The other three replace the task.",
+          "ar": "يبقى القرار للإنسان ويوجّه النظام انتباهه، وهذا هو التعزيز. أما الثلاث الأخرى فتحل محل المهمة.",
+          "arz": "القرار بيفضل للإنسان والنظام بيوجّه انتباهه، وده التعزيز. أما التلاتة التانيين فبيحلوا محل المهمة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where does predictive maintenance save the most money?",
+          "ar": "أين توفّر الصيانة التنبؤية أكبر قدر من المال؟",
+          "arz": "فين الصيانة التنبؤية بتوفّر أكتر فلوس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "In cheaper spare parts.",
+              "ar": "في قطع الغيار الأرخص.",
+              "arz": "في قطع الغيار الأرخص."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In avoiding unplanned production stoppages.",
+              "ar": "في تجنب توقفات الإنتاج غير المخططة.",
+              "arz": "في تجنّب وقفات الإنتاج غير المخططة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "In reducing the number of sensors.",
+              "ar": "في تقليل عدد الحساسات.",
+              "arz": "في تقليل عدد الحساسات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "In hiring fewer engineers.",
+              "ar": "في توظيف مهندسين أقل.",
+              "arz": "في توظيف مهندسين أقل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The avoided loss is the line that kept running. Repair cost is small compared with a stoppage.",
+          "ar": "الخسارة المتجنَّبة هي الخط الذي استمر في العمل. فتكلفة الإصلاح صغيرة أمام التوقف.",
+          "arz": "الخسارة اللي اتجنّبناها هي الخط اللي فضل شغال. تكلفة الإصلاح صغيرة قصاد الوقفة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can an AI system be right on average and wrong for one person?",
+          "ar": "لماذا قد يكون نظام الذكاء الاصطناعي صحيحًا في المتوسط وخاطئًا لشخص واحد؟",
+          "arz": "ليه نظام ذكاء اصطناعي ممكن يبقى صح في المتوسط وغلط لشخص واحد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it is programmed to lie.",
+              "ar": "لأنه مبرمج على الكذب.",
+              "arz": "لأنه مبرمج يكدب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it predicts from patterns in a population, while an individual may not follow the pattern.",
+              "ar": "لأنه يتنبأ من أنماط في جماعة، وقد لا يتبع الفرد النمط.",
+              "arz": "لأنه بيتوقع من أنماط في جماعة، والفرد ممكن مايتبعش النمط."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because averages are always wrong.",
+              "ar": "لأن المتوسطات خاطئة دائمًا.",
+              "arz": "لأن المتوسطات دايمًا غلط."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it has no data.",
+              "ar": "لأنه لا يملك بيانات.",
+              "arz": "لأنه معندوش بيانات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Population patterns do not guarantee individual outcomes. That gap is why high-stakes decisions keep a human review.",
+          "ar": "أنماط الجماعة لا تضمن نتائج الفرد. وهذه الفجوة هي سبب إبقاء مراجعة بشرية في القرارات الخطيرة.",
+          "arz": "أنماط الجماعة مابتضمنش نتايج الفرد. والفجوة دي هي سبب إبقاء مراجعة بشرية في القرارات الخطيرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "programming.sec2.u1.l4.quiz",
+    "lessonId": "programming.sec2.u1.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An automated system wrongly denies a loan. Who is responsible?",
+          "ar": "نظام آلي يرفض قرضًا خطأً. من المسؤول؟",
+          "arz": "نظام آلي رفض قرض غلط. مين المسؤول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The algorithm.",
+              "ar": "الخوارزمية.",
+              "arz": "الخوارزمية."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The organisation that deployed it.",
+              "ar": "المؤسسة التي استخدمته.",
+              "arz": "المؤسسة اللي استخدمته."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The customer for applying.",
+              "ar": "العميل لأنه تقدّم.",
+              "arz": "العميل لأنه قدّم."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nobody.",
+              "ar": "لا أحد.",
+              "arz": "محدش."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A model cannot bear responsibility. The organisation that chose it, set its rules and benefited from it does.",
+          "ar": "لا يمكن أن يتحمل النموذج المسؤولية. والمؤسسة التي اختارته ووضعت قواعده واستفادت منه هي التي تتحملها.",
+          "arz": "النموذج مايقدرش يتحمل المسؤولية. والمؤسسة اللي اختارته وحطت قواعده واستفادت منه هي اللي بتتحملها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is a safeguard rather than a slogan?",
+          "ar": "أي مما يأتي ضمانة لا شعار؟",
+          "arz": "أنهي واحد من دول ضمانة مش شعار؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "AI should be used responsibly.",
+              "ar": "ينبغي استخدام الذكاء الاصطناعي بمسؤولية.",
+              "arz": "لازم نستخدم الذكاء الاصطناعي بمسؤولية."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Model accuracy is tested separately on groups it might treat unfairly.",
+              "ar": "تُختبر دقة النموذج منفصلة على الفئات التي قد يظلمها.",
+              "arz": "دقة النموذج بتتختبر لوحدها على الفئات اللي ممكن يظلمها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Technology is the future.",
+              "ar": "التقنية هي المستقبل.",
+              "arz": "التقنية هي المستقبل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Everyone should learn to code.",
+              "ar": "ينبغي أن يتعلم الجميع البرمجة.",
+              "arz": "لازم الكل يتعلم برمجة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It names a specific action someone can be held to. The others express an attitude and cannot be checked.",
+          "ar": "إنه يسمّي إجراءً محددًا يمكن محاسبة أحد عليه. أما غيره فيعبّر عن موقف ولا يمكن فحصه.",
+          "arz": "هو بيسمّي إجراء محدد ممكن نحاسب حد عليه. أما غيره فيعبّر عن موقف ومش ممكن يتحقق منه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is collecting less personal data an engineering requirement?",
+          "ar": "لماذا يعد جمع بيانات شخصية أقل متطلبًا هندسيًّا؟",
+          "arz": "ليه جمع بيانات شخصية أقل متطلب هندسي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because storage is expensive.",
+              "ar": "لأن التخزين مكلف.",
+              "arz": "لأن التخزين غالي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because data you never collected cannot be leaked or reveal information about people later.",
+              "ar": "لأن البيانات التي لم تُجمع لا يمكن أن تُسرَّب أو تكشف معلومات عن الناس لاحقًا.",
+              "arz": "لأن البيانات اللي ماجمعتهاش مش ممكن تتسرّب أو تكشف معلومات عن الناس بعدين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because models need no data.",
+              "ar": "لأن النماذج لا تحتاج بيانات.",
+              "arz": "لأن النماذج مابتحتاجش بيانات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because users dislike forms.",
+              "ar": "لأن المستخدمين يكرهون الاستمارات.",
+              "arz": "لأن المستخدمين بيكرهوا الاستمارات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Risk follows the data. Minimising what is collected reduces both the leak surface and what a model could later reveal.",
+          "ar": "الخطر يتبع البيانات. وتقليل ما يُجمع يقلل سطح التسريب وما قد يكشفه النموذج لاحقًا.",
+          "arz": "الخطر بيتبع البيانات. وتقليل اللي بيتجمع بيقلل التسريب واللي النموذج ممكن يكشفه بعدين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "programming.sec2.u2.l1.quiz",
+    "lessonId": "programming.sec2.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is symmetric encryption used for the actual data traffic?",
+          "ar": "لماذا يُستخدم التشفير المتماثل لحركة البيانات الفعلية؟",
+          "arz": "ليه التشفير المتماثل هو اللي بيستخدم لحركة البيانات الفعلية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is faster than asymmetric encryption.",
+              "ar": "إنه أسرع من التشفير غير المتماثل.",
+              "arz": "لأنه أسرع من غير المتماثل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It needs no keys.",
+              "ar": "إنه لا يحتاج مفاتيح.",
+              "arz": "لأنه مابيحتاجش مفاتيح."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It cannot be broken.",
+              "ar": "إنه لا يمكن كسره.",
+              "arz": "لأنه مش ممكن يتكسر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It hides the sender's identity.",
+              "ar": "إنه يخفي هوية المرسل.",
+              "arz": "لأنه بيخفي هوية المرسل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Symmetric algorithms are much cheaper computationally, so they carry the bulk data after asymmetric encryption has been used to agree the key.",
+          "ar": "الخوارزميات المتماثلة أرخص حسابيًّا بكثير، فتحمل البيانات الكبيرة بعد استخدام غير المتماثل للاتفاق على المفتاح.",
+          "arz": "الخوارزميات المتماثلة أرخص حسابيًا بكتير، فبتحمل البيانات الكبيرة بعد ما غير المتماثل يتفق على المفتاح."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a salt protect against?",
+          "ar": "مما يحمي الملح؟",
+          "arz": "الملح بيحمي من إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Weak network cables.",
+              "ar": "كابلات الشبكة الضعيفة.",
+              "arz": "كابلات الشبكة الضعيفة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pre-computed tables that reverse common password hashes.",
+              "ar": "الجداول المحسوبة مسبقًا التي تعكس بصمات كلمات المرور الشائعة.",
+              "arz": "الجداول المحسوبة من الأول اللي بتعكس بصمات كلمات السر الشايعة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Viruses on the server.",
+              "ar": "الفيروسات على الخادم.",
+              "arz": "الفيروسات على السيرفر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Phishing emails.",
+              "ar": "رسائل التصيّد.",
+              "arz": "إيميلات التصيّد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A unique salt per password makes identical passwords hash differently, so an attacker cannot reuse one pre-computed answer for many accounts.",
+          "ar": "الملح المختلف لكل كلمة مرور يجعل الكلمات المتطابقة تُبصم مختلفة، فلا يستطيع المهاجم إعادة استخدام إجابة محسوبة واحدة لحسابات كثيرة.",
+          "arz": "الملح المختلف لكل كلمة سر بيخلّي الكلمات المتطابقة تطلع بصمات مختلفة، فالمهاجم مايقدرش يعيد استخدام إجابة واحدة محسوبة لحسابات كتير."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pair is genuinely multi-factor?",
+          "ar": "أي زوج يعد تعدد عوامل حقيقيًا؟",
+          "arz": "أنهي زوج يعتبر تعدد عوامل حقيقي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A password and a security question.",
+              "ar": "كلمة مرور وسؤال أمان.",
+              "arz": "كلمة سر وسؤال أمان."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A password and a code from a phone app.",
+              "ar": "كلمة مرور ورمز من تطبيق على الهاتف.",
+              "arz": "كلمة سر ورمز من تطبيق على الموبايل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Two different passwords.",
+              "ar": "كلمتا مرور مختلفتان.",
+              "arz": "كلمتين سر مختلفين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A username and a password.",
+              "ar": "اسم مستخدم وكلمة مرور.",
+              "arz": "اسم مستخدم وكلمة سر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A password is something you know and a phone code is something you have, which are two different families. A security question is also knowledge.",
+          "ar": "كلمة المرور شيء تعرفه ورمز الهاتف شيء تملكه، وهما عائلتان مختلفتان. أما سؤال الأمان فمعرفة أيضًا.",
+          "arz": "كلمة السر حاجة تعرفها ورمز الموبايل حاجة تملكها، ودول عيلتين مختلفتين. أما سؤال الأمان فمعرفة كمان."
+        }
+      }
+    ]
+  },
+  {
+    "id": "programming.sec2.u2.l2.quiz",
+    "lessonId": "programming.sec2.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the purpose of a DMZ?",
+          "ar": "ما الغرض من المنطقة المنزوعة؟",
+          "arz": "الغرض من المنطقة المعزولة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To speed up the network.",
+              "ar": "تسريع الشبكة.",
+              "arz": "تسرّع الشبكة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To hold public-facing servers so compromising one does not expose the internal network.",
+              "ar": "استضافة الخوادم العامة بحيث لا يكشف اختراق أحدها الشبكة الداخلية.",
+              "arz": "تضم السيرفرات العامة فاختراق واحد منهم مايكشفش الشبكة الداخلية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To store backups only.",
+              "ar": "تخزين النسخ الاحتياطية فقط.",
+              "arz": "تخزين النسخ الاحتياطية بس."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "To replace the firewall.",
+              "ar": "استبدال الجدار الناري.",
+              "arz": "تحل محل الجدار الناري."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The DMZ is a buffer segment: an attacker who takes a public server is still outside the internal network.",
+          "ar": "المنطقة المنزوعة قطاع عازل: فالمهاجم الذي يستولي على خادم عام يبقى خارج الشبكة الداخلية.",
+          "arz": "المنطقة المعزولة قطاع عازل: المهاجم اللي ياخد سيرفر عام بيفضل برّه الشبكة الداخلية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An app only reads from one table. What access should its database account have?",
+          "ar": "تطبيق يقرأ من جدول واحد فقط. ما الوصول الذي ينبغي لحساب قاعدته؟",
+          "arz": "تطبيق بيقرا من جدول واحد بس. حساب قاعدة بياناته لازم يكون وصوله إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Full administrator rights.",
+              "ar": "صلاحيات مسؤول كاملة.",
+              "arz": "صلاحيات مسؤول كاملة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Read access to that table only.",
+              "ar": "وصول للقراءة على ذلك الجدول فقط.",
+              "arz": "وصول للقراية على الجدول ده بس."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Write access to all tables.",
+              "ar": "وصول للكتابة على كل الجداول.",
+              "arz": "وصول للكتابة على كل الجداول."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "No account at all.",
+              "ar": "لا حساب على الإطلاق.",
+              "arz": "مفيش حساب خالص."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Least privilege gives exactly what the task needs. If that account leaks, the attacker gains only read access to one table.",
+          "ar": "أقل صلاحية تعطي ما تحتاجه المهمة بالضبط. فإن سُرّب ذلك الحساب لم يكسب المهاجم إلا قراءة جدول واحد.",
+          "arz": "أقل صلاحية بتدي اللي المهمة محتاجاه بالظبط. فلو اتسرّب الحساب ده المهاجم ماكسبش غير قراية جدول واحد."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is 'inside the network is trusted' considered obsolete?",
+          "ar": "لماذا يعد «داخل الشبكة موثوق» بائدًا؟",
+          "arz": "ليه «جوه الشبكة موثوق» بقى كلام قديم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because networks are slower now.",
+              "ar": "لأن الشبكات أبطأ الآن.",
+              "arz": "لأن الشبكات بقت أبطأ."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because devices move between networks and may return compromised, so every request should be authenticated.",
+              "ar": "لأن الأجهزة تنتقل بين الشبكات وقد تعود مخترقة، فينبغي التحقق من كل طلب.",
+              "arz": "لأن الأجهزة بتتنقل بين الشبكات وممكن ترجع مخترقة، فلازم نتحقق من كل طلب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because firewalls no longer exist.",
+              "ar": "لأن الجدران النارية لم تعد موجودة.",
+              "arz": "لأن الجدران النارية مابقتش موجودة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because passwords are unnecessary.",
+              "ar": "لأن كلمات المرور غير ضرورية.",
+              "arz": "لأن كلمات السر مش ضرورية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Location is not a trust signal. Zero-trust designs authenticate identity and device on every request.",
+          "ar": "الموقع ليس إشارة ثقة. وتصاميم الثقة الصفرية تتحقق من الهوية والجهاز في كل طلب.",
+          "arz": "المكان مش إشارة ثقة. وتصاميم الثقة الصفرية بتتحقق من الهوية والجهاز في كل طلب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "programming.sec2.u2.l3.quiz",
+    "lessonId": "programming.sec2.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which step comes before cleaning an infected system?",
+          "ar": "أي خطوة تأتي قبل تنظيف نظام مصاب؟",
+          "arz": "أنهي خطوة بتيجي قبل تنضيف نظام مصاب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Recovery",
+              "ar": "الاستعادة",
+              "arz": "الاستعادة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Containment",
+              "ar": "الاحتواء",
+              "arz": "الاحتواء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Lessons learned",
+              "ar": "التعلّم",
+              "arz": "التعلم"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Reporting",
+              "ar": "الإبلاغ",
+              "arz": "الإبلاغ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Containment stops the spread first. Cleaning a system that is still spreading damage wastes the effort and lets the incident continue.",
+          "ar": "الاحتواء يوقف الانتشار أولًا. فتنظيف نظام ما يزال ينشر الضرر يهدر الجهد ويتيح استمرار الحادث.",
+          "arz": "الاحتواء بيوقف الانتشار الأول. تنضيف نظام لسه بينشر الضرر بيضيع المجهود وبيخلّي الحادث يكمل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How is risk ranked?",
+          "ar": "كيف يُرتَّب الخطر؟",
+          "arz": "الخطر بيترتب إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By the cost of the software.",
+              "ar": "بتكلفة البرمجيات.",
+              "arz": "بتمن السوفتوير."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "By combining likelihood and impact.",
+              "ar": "بدمج الاحتمال والأثر.",
+              "arz": "بدمج الاحتمال والأثر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By the number of users only.",
+              "ar": "بعدد المستخدمين فقط.",
+              "arz": "بعدد المستخدمين بس."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "By the age of the equipment.",
+              "ar": "بعمر المعدات.",
+              "arz": "بعمر المعدات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Likelihood without impact ignores the damage, and impact without likelihood ignores how often it happens. Risk needs both.",
+          "ar": "الاحتمال دون أثر يتجاهل الضرر، والأثر دون احتمال يتجاهل تكرار الحدوث. والخطر يحتاج الاثنين.",
+          "arz": "الاحتمال من غير أثر بيتجاهل الضرر، والأثر من غير احتمال بيتجاهل التكرار. والخطر محتاج الاتنين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What makes a backup a real control?",
+          "ar": "ما الذي يجعل النسخة الاحتياطية ضابطًا حقيقيًّا؟",
+          "arz": "إيه اللي بيخلّي النسخة الاحتياطية ضابط حقيقي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its size.",
+              "ar": "حجمها.",
+              "arz": "حجمها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That it is encrypted.",
+              "ar": "أنها مشفرة.",
+              "arz": "إنها مشفرة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That a restore has been tested, timed, and has a named owner.",
+              "ar": "أن تُختبر الاستعادة ويُقاس زمنها ويُحدد مسؤول لها.",
+              "arz": "إن الاستعادة اتجربت واتقاس وقتها وفيه مسؤول ليها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A backup that has never been restored is unverified. Testing, timing and ownership are what turn it into a control you can rely on.",
+          "ar": "النسخة التي لم تُستعد قط غير متحقق منها. والاختبار والقياس والمسؤولية هي ما يحولها إلى ضابط يمكن الاعتماد عليه.",
+          "arz": "النسخة اللي ماترجعتش عمرها ماتحققت. والتجربة والقياس والمسؤولية هما اللي بيحولوها لضابط تعتمد عليه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "programming.sec2.u3.l1.quiz",
+    "lessonId": "programming.sec2.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which tier should enforce who may delete a record?",
+          "ar": "أي طبقة ينبغي أن تفرض من يحق له حذف سجل؟",
+          "arz": "أنهي طبقة لازم تفرض مين يحق له يحذف سجل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The browser.",
+              "ar": "المتصفح.",
+              "arz": "المتصفح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The server.",
+              "ar": "الخادم.",
+              "arz": "السيرفر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The stylesheet.",
+              "ar": "ملف الأنماط.",
+              "arz": "ملف الاستايل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The router.",
+              "ar": "الموجّه.",
+              "arz": "الراوتر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The browser runs on the user's machine, so anything it enforces can be changed there. Permission rules belong on the server.",
+          "ar": "المتصفح يعمل على جهاز المستخدم، فما يفرضه يمكن تغييره هناك. وقواعد الصلاحيات موضعها الخادم.",
+          "arz": "المتصفح شغال على جهاز المستخدم، فأي حاجة بيفرضها ممكن تتغيّر هناك. وقواعد الصلاحيات مكانها السيرفر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does HTTP being stateless mean?",
+          "ar": "ماذا يعني أن HTTP عديم الحالة؟",
+          "arz": "يعني إيه إن HTTP من غير حالة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The server stores nothing in a database.",
+              "ar": "الخادم لا يخزن شيئًا في قاعدة بيانات.",
+              "arz": "السيرفر مابيخزّنش حاجة في قاعدة بيانات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Each request carries no memory of the previous request.",
+              "ar": "كل طلب لا يحمل ذاكرة بالطلب السابق.",
+              "arz": "كل طلب مابيشيلش ذاكرة بالطلب اللي قبله."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pages cannot be cached.",
+              "ar": "لا يمكن تخزين الصفحات مؤقتًا.",
+              "arz": "الصفحات مش ممكن تتخزن مؤقتًا."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Cookies are forbidden.",
+              "ar": "الكوكيز ممنوعة.",
+              "arz": "الكوكيز ممنوعة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "That is why sessions and tokens exist: something must re-supply the missing memory on each request.",
+          "ar": "ولهذا توجد الجلسات والرموز: لا بد من شيء يعيد تزويد الذاكرة الناقصة في كل طلب.",
+          "arz": "وعشان كده فيه جلسات ورموز: لازم حاجة ترجّع الذاكرة الناقصة في كل طلب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A request returns 404. What does that tell you first?",
+          "ar": "طلب يعيد 404. ماذا يخبرك أولًا؟",
+          "arz": "طلب بيرجّع 404. بيقولك إيه الأول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Your code crashed.",
+              "ar": "كودك تعطّل.",
+              "arz": "الكود بتاعك وقع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The resource requested was not found.",
+              "ar": "المورد المطلوب غير موجود.",
+              "arz": "المورد المطلوب مش موجود."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The database is offline.",
+              "ar": "قاعدة البيانات متوقفة.",
+              "arz": "قاعدة البيانات واقفة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The user is not logged in.",
+              "ar": "المستخدم غير مسجل الدخول.",
+              "arz": "المستخدم مش عامل دخول."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "404 is about the address. A server crash is 500 and a permission problem is usually 401 or 403.",
+          "ar": "404 تخص العنوان. أما تعطل الخادم فـ500، ومشكلة الصلاحية عادةً 401 أو 403.",
+          "arz": "404 بتخص العنوان. تعطّل السيرفر 500، ومشكلة الصلاحية عادةً 401 أو 403."
+        }
+      }
+    ]
+  },
+  {
+    "id": "programming.sec2.u3.l2.quiz",
+    "lessonId": "programming.sec2.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A chat app must show a new message within a second. Which method fits?",
+          "ar": "تطبيق محادثة يجب أن يعرض الرسالة الجديدة في أقل من ثانية. أي طريقة تناسب؟",
+          "arz": "تطبيق شات لازم يعرض الرسالة الجديدة في أقل من ثانية. أنهي طريقة تناسب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Polling every minute.",
+              "ar": "استقصاء كل دقيقة.",
+              "arz": "استقصاء كل دقيقة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A persistent connection such as a WebSocket.",
+              "ar": "اتصال مستمر مثل WebSocket.",
+              "arz": "اتصال مستمر زي WebSocket."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A single request-response at login.",
+              "ar": "طلب واستجابة واحد عند الدخول.",
+              "arz": "طلب واستجابة واحد عند الدخول."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A static HTML page.",
+              "ar": "صفحة HTML ثابتة.",
+              "arz": "صفحة HTML ثابتة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The requirement is sub-second delivery, which needs the server to push. Polling every minute would be up to sixty seconds late.",
+          "ar": "المتطلب تسليم في أقل من ثانية، وهذا يحتاج دفعًا من الخادم. والاستقصاء كل دقيقة قد يتأخر ستين ثانية.",
+          "arz": "المتطلب تسليم في أقل من ثانية، وده محتاج دفع من السيرفر. والاستقصاء كل دقيقة ممكن يتأخر ستين ثانية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is JSON?",
+          "ar": "ما هو JSON؟",
+          "arz": "إيه هو JSON؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A programming language.",
+              "ar": "لغة برمجة.",
+              "arz": "لغة برمجة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A text format with named fields for exchanging data.",
+              "ar": "صيغة نصية بحقول مسماة لتبادل البيانات.",
+              "arz": "صيغة نصية بحقول مسمّاة لتبادل البيانات."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A database engine.",
+              "ar": "محرك قاعدة بيانات.",
+              "arz": "محرك قاعدة بيانات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A network cable standard.",
+              "ar": "معيار كابل شبكة.",
+              "arz": "معيار كابل شبكة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It is text, so it does not belong to one language or platform, which is why it spread as a data exchange format.",
+          "ar": "إنها نص، فلا تنتمي إلى لغة أو منصة واحدة، ولهذا انتشرت صيغةً لتبادل البيانات.",
+          "arz": "هي نص، فمابتخصش لغة أو منصة واحدة، وعشان كده انتشرت صيغة لتبادل البيانات."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which change most directly reduces the time a page takes to appear?",
+          "ar": "أي تغيير يقلل زمن ظهور الصفحة بشكل مباشر أكثر؟",
+          "arz": "أنهي تغيير بيقلل وقت ظهور الصفحة بشكل مباشر أكتر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Adding more colours.",
+              "ar": "إضافة ألوان أكثر.",
+              "arz": "تزويد ألوان أكتر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Reducing the number of round trips and the payload size.",
+              "ar": "تقليل عدد الرحلات وحجم الحمولة.",
+              "arz": "تقليل عدد الرحلات وحجم الحمولة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Adding another database index for an unused field.",
+              "ar": "إضافة فهرس آخر لحقل غير مستخدم.",
+              "arz": "تزويد فهرس لحقل مش مستخدم."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Renaming the variables.",
+              "ar": "تغيير أسماء المتغيرات.",
+              "arz": "تغيير أسماء المتغيرات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Latency is paid per round trip and per byte. Fewer, smaller exchanges are the direct lever.",
+          "ar": "يُدفع زمن التأخير لكل رحلة ولكل بايت. فالتبادلات الأقل والأصغر هي الرافعة المباشرة.",
+          "arz": "زمن التأخير بيتدفع لكل رحلة ولكل بايت. فالتبادلات الأقل والأصغر هي الرافعة المباشرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "programming.sec2.u3.l3.quiz",
+    "lessonId": "programming.sec2.u3.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which language owns the page's structure and meaning?",
+          "ar": "أي لغة تملك بنية الصفحة ومعناها؟",
+          "arz": "أنهي لغة بتملك بنية الصفحة ومعناها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "HTML",
+              "ar": "HTML",
+              "arz": "HTML"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "CSS",
+              "ar": "CSS",
+              "arz": "CSS"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "JavaScript",
+              "ar": "JavaScript",
+              "arz": "JavaScript"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "JSON",
+              "ar": "JSON",
+              "arz": "JSON"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "HTML carries structure and semantics. CSS carries presentation and JavaScript carries behaviour.",
+          "ar": "HTML يحمل البنية والدلالة، وCSS يحمل العرض، وJavaScript يحمل السلوك.",
+          "arz": "HTML بيحمل البنية والدلالة، و CSS بيحمل العرض، و JavaScript بيحمل السلوك."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does changing a JavaScript variable not change the page?",
+          "ar": "لماذا لا يغيّر تغيير متغير في JavaScript الصفحة؟",
+          "arz": "ليه تغيير متغير في JavaScript مابيغيّرش الصفحة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because variables cannot change.",
+              "ar": "لأن المتغيرات لا تتغيّر.",
+              "arz": "لأن المتغيرات مابتتغيّرش."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the page is rendered from the DOM, and the DOM has not been updated.",
+              "ar": "لأن الصفحة تُرسم من DOM، وDOM لم يُحدَّث.",
+              "arz": "لأن الصفحة بترسم من DOM، و DOM ماتحدّثش."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because CSS overrides it.",
+              "ar": "لأن CSS يتجاوزها.",
+              "arz": "لأن CSS بيتجاوزها."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because the server is offline.",
+              "ar": "لأن الخادم متوقف.",
+              "arz": "لأن السيرفر واقف."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The screen shows the DOM, not your variables. Until the tree changes, nothing visible changes.",
+          "ar": "الشاشة تعرض DOM لا متغيراتك. وإلى أن تتغير الشجرة لا يتغير شيء مرئي.",
+          "arz": "الشاشة بتعرض DOM مش متغيراتك. ولحد ما الشجرة تتغيّر مفيش حاجة باينة بتتغيّر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an accessibility practice?",
+          "ar": "أي مما يأتي ممارسة للوصولية؟",
+          "arz": "أنهي واحد ممارسة للوصولية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Using a clickable image instead of a button.",
+              "ar": "استخدام صورة قابلة للنقر بدل زر.",
+              "arz": "استخدام صورة بتتداس بدل زرار."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Labelling every input and keeping a visible focus outline.",
+              "ar": "وسم كل حقل إدخال وإبقاء إطار تركيز مرئي.",
+              "arz": "وسم كل خانة إدخال وإبقاء إطار تركيز باين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Removing all keyboard support.",
+              "ar": "إزالة كل دعم لوحة المفاتيح.",
+              "arz": "شيل دعم الكيبورد خالص."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Loading everything at once without states.",
+              "ar": "تحميل كل شيء دفعة واحدة بلا حالات.",
+              "arz": "تحميل كل حاجة مرة واحدة من غير حالات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Labels and a visible focus ring make the page usable with a keyboard and readable by a screen reader.",
+          "ar": "الوسوم وإطار التركيز المرئي يجعلان الصفحة صالحة بلوحة المفاتيح ومقروءة بقارئ الشاشة.",
+          "arz": "الوسوم وإطار التركيز الباين بيخلّوا الصفحة تنفع بالكيبورد وتتقرا بقارئ الشاشة."
+        }
+      }
+    ]
+  }
+]

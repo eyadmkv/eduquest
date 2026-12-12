@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "psychology.sec2.u1.l1.quiz",
+    "lessonId": "psychology.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What made psychology an experimental science?",
+          "ar": "ما الذي جعل علم النفس علمًا تجريبيًّا؟",
+          "arz": "إيه اللي خلّى علم النفس علم تجريبي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It stopped asking about the mind.",
+              "ar": "توقف عن السؤال عن العقل.",
+              "arz": "بطّل يسأل عن العقل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It adopted observation, measurement and repeatable methods.",
+              "ar": "تبنّى الملاحظة والقياس وطرقًا قابلة للتكرار.",
+              "arz": "خد الملاحظة والقياس وطرق ممكن تتكرر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It became part of medicine.",
+              "ar": "أصبح جزءًا من الطب.",
+              "arz": "بقى جزء من الطب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It rejected all theories.",
+              "ar": "رفض كل النظريات.",
+              "arz": "رفض كل النظريات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The subject stayed the same; the method changed, and repeatability is what makes a claim scientific.",
+          "ar": "بقي الموضوع كما هو وتغيّرت الطريقة، وإمكان التكرار هو ما يجعل الدعوى علمية.",
+          "arz": "الموضوع فضل زي ما هو والطريقة اتغيّرت، والتكرار هو اللي بيخلّي الكلام علمي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why did behaviourism reject introspection?",
+          "ar": "لماذا رفضت المدرسة السلوكية الاستبطان؟",
+          "arz": "ليه المدرسة السلوكية رفضت الاستبطان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it was too slow.",
+              "ar": "لأنه بطيء جدًّا.",
+              "arz": "لأنه بطيء جدًا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because its reports are private and cannot be checked by others.",
+              "ar": "لأن تقاريره خاصة ولا يستطيع غيره فحصها.",
+              "arz": "لأن تقاريره خاصة ومحدش غير صاحبه يقدر يفحصها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because people never have inner experience.",
+              "ar": "لأن الناس لا يخبرون تجارب داخلية.",
+              "arz": "لأن الناس ماعندهمش تجارب داخلية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it needed no training.",
+              "ar": "لأنه لم يكن يحتاج تدريبًا.",
+              "arz": "لأنه مكانش محتاج تدريب."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A science needs observations that others can verify. Self-report alone gives no way to check.",
+          "ar": "يحتاج العلم ملاحظات يستطيع غيره التحقق منها، وتقرير الذات وحده لا يتيح فحصًا.",
+          "arz": "العلم محتاج ملاحظات غيرك يقدر يتأكد منها، وكلام الشخص عن نفسه لوحده مايتحققش منه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "'He was quiet in class' is best described as what?",
+          "ar": "«كان هادئًا في الفصل» توصف بأنها ماذا؟",
+          "arz": "«كان هادي في الفصل» دي تتوصف إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An explanation",
+              "ar": "تفسير",
+              "arz": "تفسير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A description",
+              "ar": "وصف",
+              "arz": "وصف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A theory",
+              "ar": "نظرية",
+              "arz": "نظرية"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A measurement",
+              "ar": "قياس",
+              "arz": "قياس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It reports what was observed. An explanation adds a reason that could be tested, which is what the subject asks for.",
+          "ar": "إنها تبلغ عما لوحظ. والتفسير يضيف سببًا يمكن اختباره، وهو ما تطلبه المادة.",
+          "arz": "هي بتبلّغ عن اللي اتلاحظ. والتفسير بيضيف سبب ممكن نختبره، وده اللي المادة بتطلبه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u1.l2.quiz",
+    "lessonId": "psychology.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A bell is paired with food until it produces salivation alone. What is this?",
+          "ar": "يُقرن جرس بالطعام حتى ينتج إفراز اللعاب وحده. ما هذا؟",
+          "arz": "جرس بيتقرن بالأكل لحد ما يطلّع لعاب لوحده. ده إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Operant conditioning",
+              "ar": "إشراط إجرائي",
+              "arz": "إشراط إجرائي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Classical conditioning",
+              "ar": "إشراط كلاسيكي",
+              "arz": "إشراط كلاسيكي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Insight learning",
+              "ar": "تعلم بالبصيرة",
+              "arz": "تعلم بالبصيرة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Habituation",
+              "ar": "تعوّد",
+              "arz": "تعوّد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A stimulus comes first and an automatic response is attached to it, which is the classical pattern.",
+          "ar": "يأتي المثير أولًا وتُربط به استجابة تلقائية، وهذا هو النمط الكلاسيكي.",
+          "arz": "المثير بييجي الأول وبتتربط بيه استجابة تلقائية، وده النمط الكلاسيكي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A student studies and then earns praise, and studies more next time. What is this?",
+          "ar": "يدرس طالب ثم ينال ثناءً فيدرس أكثر في المرة التالية. ما هذا؟",
+          "arz": "طالب درس وبعدين خد مدح فدرس أكتر المرة اللي بعدها. ده إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Classical conditioning",
+              "ar": "إشراط كلاسيكي",
+              "arz": "إشراط كلاسيكي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Operant conditioning",
+              "ar": "إشراط إجرائي",
+              "arz": "إشراط إجرائي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Reflex",
+              "ar": "منعكس",
+              "arz": "منعكس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Maturation",
+              "ar": "نضج",
+              "arz": "نضج"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The behaviour comes first and its consequence changes how often it repeats, which is the operant pattern.",
+          "ar": "يأتي السلوك أولًا وتغيّر نتيجته تكراره، وهذا هو النمط الإجرائي.",
+          "arz": "السلوك بييجي الأول ونتيجته بتغيّر تكراره، وده النمط الإجرائي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two students hear the same criticism and react differently. What does this show?",
+          "ar": "يسمع طالبان النقد نفسه ويتفاعلان بشكل مختلف. ماذا يظهر ذلك؟",
+          "arz": "طالبين سمعوا نفس النقد وردّوا مختلف. ده بيوضّح إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That one of them did not hear it.",
+              "ar": "أن أحدهما لم يسمعه.",
+              "arz": "إن واحد فيهم ماسمعهوش."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That interpretation sits between stimulus and response.",
+              "ar": "أن التفسير يقع بين المثير والاستجابة.",
+              "arz": "إن التفسير بين المثير والاستجابة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That responses are random.",
+              "ar": "أن الاستجابات عشوائية.",
+              "arz": "إن الاستجابات عشوائية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "That stimuli have no effect.",
+              "ar": "أن المثيرات بلا أثر.",
+              "arz": "إن المثيرات مالهاش أثر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The same stimulus, two interpretations, two responses. That gap is where psychology's subject actually lives.",
+          "ar": "المثير نفسه وتفسيران واستجابتان. وتلك الفجوة هي حيث يعيش موضوع علم النفس فعلًا.",
+          "arz": "نفس المثير وتفسيرين واستجابتين. والفجوة دي هي مكان موضوع علم النفس فعلًا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u1.l3.quiz",
+    "lessonId": "psychology.sec2.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an applied psychology question?",
+          "ar": "أي مما يأتي سؤال في علم النفس التطبيقي؟",
+          "arz": "أنهي واحد سؤال في علم النفس التطبيقي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "What is the definition of memory?",
+              "ar": "ما تعريف الذاكرة؟",
+              "arz": "تعريف الذاكرة إيه؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Why do patients stop a treatment they need?",
+              "ar": "لماذا يتوقف المرضى عن علاج يحتاجونه؟",
+              "arz": "ليه المرضى بيوقفوا دوا محتاجينه؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When was psychology founded?",
+              "ar": "متى تأسس علم النفس؟",
+              "arz": "علم النفس اتأسس إمتى؟"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Who wrote the first textbook?",
+              "ar": "من كتب أول كتاب؟",
+              "arz": "مين كتب أول كتاب؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Applied questions take a real behaviour and ask how to change or explain it, which is what the fields in this lesson do.",
+          "ar": "الأسئلة التطبيقية تأخذ سلوكًا واقعيًّا وتسأل كيف يفسَّر أو يتغيّر، وهو ما تفعله مجالات هذا الدرس.",
+          "arz": "الأسئلة التطبيقية بتاخد سلوك حقيقي وتسأل يتفسّر أو يتغيّر إزاي، وده اللي مجالات الدرس بتعمله."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why must a finding be stated with its conditions?",
+          "ar": "لماذا يجب ذكر النتيجة بشروطها؟",
+          "arz": "ليه لازم نقول النتيجة بشروطها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because conditions are unimportant.",
+              "ar": "لأن الشروط غير مهمة.",
+              "arz": "لأن الشروط مش مهمة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because results measured on one group may not transfer to another.",
+              "ar": "لأن النتائج المقيسة على جماعة قد لا تنتقل إلى أخرى.",
+              "arz": "لأن النتايج اللي اتقاست على جماعة ممكن ماتنتقلش لتانية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because psychology has no method.",
+              "ar": "لأن علم النفس بلا طريقة.",
+              "arz": "لأن علم النفس مفيش عنده طريقة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because all findings are false.",
+              "ar": "لأن كل النتائج خاطئة.",
+              "arz": "لأن كل النتايج غلط."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Transfer is an empirical question, not an assumption. Naming the sample and setting is part of the claim.",
+          "ar": "الانتقال مسألة تجريبية لا افتراض. وتسمية العينة والظروف جزء من الدعوى.",
+          "arz": "الانتقال مسألة تجريبية مش افتراض. وتسمية العينة والظروف جزء من الكلام."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which study method fits the lesson's advice?",
+          "ar": "أي طريقة مذاكرة تناسب نصيحة الدرس؟",
+          "arz": "أنهي طريقة مذاكرة تناسب نصيحة الدرس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Rereading the page three times.",
+              "ar": "إعادة قراءة الصفحة ثلاث مرات.",
+              "arz": "قراية الصفحة تلات مرات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Closing the book and writing what you remember, then checking.",
+              "ar": "إغلاق الكتاب وكتابة ما تتذكره ثم التحقق.",
+              "arz": "قفل الكتاب وكتابة اللي فاكره وبعدين تتأكد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Highlighting the whole page.",
+              "ar": "تظليل الصفحة كلها.",
+              "arz": "تظليل الصفحة كلها."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Reading only the night before.",
+              "ar": "القراءة ليلة الامتحان فقط.",
+              "arz": "القراية ليلة الامتحان بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Retrieval practice is harder and leaves a stronger trace than recognition of familiar text.",
+          "ar": "الاسترجاع أصعب ويترك أثرًا أقوى من التعرف على نص مألوف.",
+          "arz": "الاسترجاع أصعب وبيسيب أثر أقوى من التعرف على نص مألوف."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u1.l4.quiz",
+    "lessonId": "psychology.sec2.u1.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a testable hypothesis?",
+          "ar": "أي مما يأتي فرض قابل للاختبار؟",
+          "arz": "أنهي واحد فرض ممكن نختبره؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Music is nice.",
+              "ar": "الموسيقى جميلة.",
+              "arz": "المزيكا حلوة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Students who study with music recall fewer words than those who study in silence.",
+              "ar": "الطلاب الذين يدرسون مع الموسيقى يسترجعون كلمات أقل من الذين يدرسون في صمت.",
+              "arz": "الطلاب اللي بيدرسوا مع مزيكا بيسترجعوا كلمات أقل من اللي بيدرسوا في سكوت."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Everyone should sleep more.",
+              "ar": "ينبغي أن ينام الجميع أكثر.",
+              "arz": "لازم الكل ينام أكتر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Psychology is interesting.",
+              "ar": "علم النفس شائق.",
+              "arz": "علم النفس مشوّق."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It names the groups, the condition and the measure, so the result could contradict it.",
+          "ar": "إنه يسمّي المجموعتين والشرط والمقياس، فيمكن أن تناقضه النتيجة.",
+          "arz": "هو بيسمّي المجموعتين والشرط والمقياس، فممكن النتيجة تناقضه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Ice-cream sales and drowning rise together. What is the correct conclusion?",
+          "ar": "ترتفع مبيعات المثلجات والغرق معًا. ما الاستنتاج الصحيح؟",
+          "arz": "مبيعات الآيس كريم والغرق بيعلا مع بعض. إيه الاستنتاج الصح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ice cream causes drowning.",
+              "ar": "المثلجات تسبب الغرق.",
+              "arz": "الآيس كريم بيسبب الغرق."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A third factor, heat, may explain both.",
+              "ar": "قد يفسر عامل ثالث، هو الحرارة، الاثنين.",
+              "arz": "ممكن عامل تالت، هو الحرارة، بيفسّر الاتنين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Drowning causes ice-cream sales.",
+              "ar": "الغرق يسبب مبيعات المثلجات.",
+              "arz": "الغرق بيسبب مبيعات الآيس كريم."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The correlation is meaningless.",
+              "ar": "الارتباط بلا معنى.",
+              "arz": "الارتباط ملهوش معنى."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A correlation is a fact about co-occurrence. Explaining it needs a design that rules out alternatives.",
+          "ar": "الارتباط واقعة عن الاقتران. وتفسيره يحتاج تصميمًا يستبعد البدائل.",
+          "arz": "الارتباط واقعة عن الاقتران. وتفسيره محتاج تصميم بيستبعد البدائل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pair are ethical requirements in research with people?",
+          "ar": "أي زوج يمثل مطلبين أخلاقيين في البحث مع البشر؟",
+          "arz": "أنهي زوج مطلبين أخلاقيين في البحث مع البشر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Speed and low cost.",
+              "ar": "السرعة وقلة التكلفة.",
+              "arz": "السرعة وقلة التكلفة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Informed consent and confidentiality.",
+              "ar": "الموافقة المستنيرة والسرية.",
+              "arz": "الموافقة المستنيرة والسرية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Large samples and statistics.",
+              "ar": "العينات الكبيرة والإحصاء.",
+              "arz": "العينات الكبيرة والإحصاء."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Publication and funding.",
+              "ar": "النشر والتمويل.",
+              "arz": "النشر والتمويل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Consent and confidentiality protect the participant; the other pairs are methodological or administrative.",
+          "ar": "الموافقة والسرية تحميان المشارك، أما الأزواج الأخرى فمنهجية أو إدارية.",
+          "arz": "الموافقة والسرية بيحموا المشارك، أما الأزواج التانية فمنهجية أو إدارية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u2.l1.quiz",
+    "lessonId": "psychology.sec2.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a neurotransmitter do at the gap between neurons?",
+          "ar": "ماذا يفعل الناقل العصبي في الفجوة بين العصبونات؟",
+          "arz": "الناقل العصبي بيعمل إيه في الفجوة بين العصبونات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It stores memory.",
+              "ar": "يخزن الذاكرة.",
+              "arz": "بيخزن الذاكرة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It excites or inhibits the next neuron.",
+              "ar": "يهيّج العصبون التالي أو يثبطه.",
+              "arz": "بيهيّج العصبون اللي بعده أو بيثبطه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It produces hormones.",
+              "ar": "ينتج الهرمونات.",
+              "arz": "بينتج الهرمونات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It protects the axon.",
+              "ar": "يحمي المحور.",
+              "arz": "بيحمي المحور."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The neurotransmitter carries the signal across the gap and determines whether the next cell fires.",
+          "ar": "ينقل الناقل العصبي الإشارة عبر الفجوة ويحدد هل يطلق العصبون التالي أم لا.",
+          "arz": "الناقل العصبي بينقل الإشارة عبر الفجوة وبيحدد العصبون اللي بعده بيطلق ولا لأ."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two witnesses describe one event differently. What is the best explanation?",
+          "ar": "يصف شاهدان حدثًا واحدًا بشكل مختلف. ما أفضل تفسير؟",
+          "arz": "شاهدين بيوصفوا حدث واحد مختلف. إيه أحسن تفسير؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One is lying.",
+              "ar": "أحدهما يكذب.",
+              "arz": "واحد فيهم بيكدب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Attention, memory and expectation construct different versions.",
+              "ar": "الانتباه والذاكرة والتوقع تبني نسخًا مختلفة.",
+              "arz": "الانتباه والذاكرة والتوقع بيبنوا نسخ مختلفة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The event did not happen.",
+              "ar": "الحدث لم يقع.",
+              "arz": "الحدث ماحصلش."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Witnesses are useless.",
+              "ar": "الشهود بلا فائدة.",
+              "arz": "الشهود مالهمش لازمة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Perception is constructed, so the same input can produce different reports without dishonesty.",
+          "ar": "الإدراك مُبنى، فقد يعطي الدخل نفسه تقارير مختلفة دون كذب.",
+          "arz": "الإدراك مبني، فممكن نفس الدخل يطلّع تقارير مختلفة من غير كدب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement about biology and environment is accurate?",
+          "ar": "أي عبارة عن البيولوجيا والبيئة دقيقة؟",
+          "arz": "أنهي عبارة عن البيولوجيا والبيئة دقيقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Genes decide everything.",
+              "ar": "الجينات تحدد كل شيء.",
+              "arz": "الجينات بتحدد كل حاجة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Environment decides everything.",
+              "ar": "البيئة تحدد كل شيء.",
+              "arz": "البيئة بتحدد كل حاجة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Biology sets a range and environment places the individual inside it.",
+              "ar": "البيولوجيا تحدد مدى والبيئة تضع الفرد داخله.",
+              "arz": "البيولوجيا بتحدد مدى والبيئة بتحط الفرد جواه."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Neither has any effect.",
+              "ar": "لا أثر لواحد منهما.",
+              "arz": "مفيش أثر لواحد منهم."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The range-and-position formulation is the answer that survives examination, because both are real and neither is total.",
+          "ar": "صيغة المدى والموضع هي الإجابة التي تصمد في الامتحان، لأن الاثنين حقيقيان ولا أحدهما كلي.",
+          "arz": "صيغة المدى والمكان هي الإجابة اللي بتصمد في الامتحان، لأن الاتنين حقيقيين ومفيش واحد منهم كلي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u2.l2.quiz",
+    "lessonId": "psychology.sec2.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Following one conversation in a noisy room uses what?",
+          "ar": "متابعة محادثة في غرفة صاخبة تستخدم ماذا؟",
+          "arz": "متابعة كلام في أوضة فيها دوشة بتستخدم إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Divided attention",
+              "ar": "الانتباه الموزع",
+              "arz": "الانتباه الموزع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Selective attention",
+              "ar": "الانتباه الانتقائي",
+              "arz": "الانتباه الانتقائي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Perceptual constancy",
+              "ar": "ثبات الإدراك",
+              "arz": "ثبات الإدراك"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Long-term memory",
+              "ar": "الذاكرة طويلة المدى",
+              "arz": "الذاكرة طويلة المدى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Selective attention keeps one stream and suppresses the rest, which is what a noisy room requires.",
+          "ar": "الانتباه الانتقائي يبقي تيارًا ويكبت الباقي، وهو ما تتطلبه الغرفة الصاخبة.",
+          "arz": "الانتباه الانتقائي بيخلّي تيار وبيبكبس الباقي، وده اللي الأوضة الصاخبة بتطلبه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A door seen at an angle still looks rectangular. What explains this?",
+          "ar": "باب يُرى بزاوية يبدو مستطيلًا. ما تفسير ذلك؟",
+          "arz": "باب بتشوفه بزاوية بيبان مستطيل. إيه تفسير ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The eye receives a rectangle.",
+              "ar": "العين تستقبل مستطيلًا.",
+              "arz": "العين بتستقبل مستطيل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Perceptual constancy corrects for the viewing angle.",
+              "ar": "ثبات الإدراك يصحح زاوية النظر.",
+              "arz": "ثبات الإدراك بيصلّح زاوية النظر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Memory is not involved.",
+              "ar": "الذاكرة غير معنية.",
+              "arz": "الذاكرة مش داخلة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The door is a special case.",
+              "ar": "الباب حالة خاصة.",
+              "arz": "الباب حالة خاصة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The image on the retina is distorted; the percept is corrected by knowledge of the object.",
+          "ar": "الصورة على الشبكية مشوهة، والمدرَك يصحح بمعرفة الشيء.",
+          "arz": "الصورة على الشبكية مشوهة، والمدرَك بيتصلح بمعرفة الحاجة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A proofreader misses their own error. What is the best explanation?",
+          "ar": "يفوّت المدقق خطأه. ما أفضل تفسير؟",
+          "arz": "المدقق بيفوّت غلطته. إيه أحسن تفسير؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They cannot read.",
+              "ar": "لا يستطيع القراءة.",
+              "arz": "مايعرفش يقرا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Top-down processing supplies the expected text instead of what is printed.",
+              "ar": "المعالجة من أعلى إلى أسفل تقدم النص المتوقع بدل المطبوع.",
+              "arz": "المعالجة من فوق لتحت بتقدّم النص المتوقع بدل المطبوع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The page is blurred.",
+              "ar": "الصفحة غير واضحة.",
+              "arz": "الصفحة مش واضحة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Attention has no limit.",
+              "ar": "الانتباه بلا حد.",
+              "arz": "الانتباه مالوش حد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Expectation fills in the familiar word, which is why a fresh reader catches what the author cannot.",
+          "ar": "التوقع يكمل الكلمة المألوفة، ولهذا يلتقط القارئ الجديد ما لا يلتقطه الكاتب.",
+          "arz": "التوقع بيكمّل الكلمة المألوفة، وعشان كده القارئ الجديد بيلقط اللي الكاتب مايلقطهوش."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u2.l3.quiz",
+    "lessonId": "psychology.sec2.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A student reads a page without attention and remembers nothing. Where did the failure occur?",
+          "ar": "يقرأ طالب صفحة دون انتباه فلا يتذكر شيئًا. أين وقع الخلل؟",
+          "arz": "طالب قرا صفحة من غير انتباه ومفتكرش حاجة. الخلل حصل فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Retrieval",
+              "ar": "الاسترجاع",
+              "arz": "الاسترجاع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Encoding",
+              "ar": "الترميز",
+              "arz": "الترميز"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Storage capacity",
+              "ar": "سعة التخزين",
+              "arz": "سعة التخزين"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Interference",
+              "ar": "التداخل",
+              "arz": "التداخل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Without attention almost nothing is encoded, so there is nothing to store or retrieve later.",
+          "ar": "بلا انتباه لا يُرمَّز تقريبًا شيء، فلا يوجد ما يُخزَّن أو يُسترجع لاحقًا.",
+          "arz": "من غير انتباه مفيش حاجة بتترمّز تقريبًا، فمفيش حاجة تتخزن أو تترجع بعدين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does spacing study over days help?",
+          "ar": "لماذا يفيد توزيع المذاكرة على أيام؟",
+          "arz": "ليه توزيع المذاكرة على أيام بيفيد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it reduces the total time.",
+              "ar": "لأنه يقلل الوقت الكلي.",
+              "arz": "لأنه بيقلل الوقت الكلي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because each return requires retrieval, which strengthens memory.",
+              "ar": "لأن كل عودة تتطلب استرجاعًا يقوّي الذاكرة.",
+              "arz": "لأن كل رجعة بتحتاج استرجاع بيقوّي الذاكرة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because forgetting is impossible.",
+              "ar": "لأن النسيان مستحيل.",
+              "arz": "لأن النسيان مستحيل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because the material becomes easier.",
+              "ar": "لأن المادة تصبح أسهل.",
+              "arz": "لأن المادة بتبقى أسهل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The benefit comes from repeated retrieval attempts, not from the calendar itself.",
+          "ar": "الفائدة تأتي من محاولات الاسترجاع المتكررة لا من التقويم نفسه.",
+          "arz": "الفايدة بتيجي من محاولات الاسترجاع المتكررة مش من التقويم نفسه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Studying two similar topics back to back is hard because of what?",
+          "ar": "دراسة موضوعين متشابهين متتاليين صعبة بسبب ماذا؟",
+          "arz": "دراسة موضوعين متشابهين ورا بعض صعبة بسبب إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Decay",
+              "ar": "التلاشي",
+              "arz": "التلاشي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Interference",
+              "ar": "التداخل",
+              "arz": "التداخل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Low motivation",
+              "ar": "الدافعية المنخفضة",
+              "arz": "الدافعية الواطية"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Poor lighting",
+              "ar": "الإضاءة السيئة",
+              "arz": "الإضاءة الوحشة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Similar material competes for the same retrieval cues, so each interferes with the other.",
+          "ar": "المادة المتشابهة تتنافس على إشارات الاسترجاع نفسها، فيتداخل كل منهما مع الآخر.",
+          "arz": "المادة المتشابهة بتتنافس على نفس إشارات الاسترجاع، فكل واحد بيتداخل مع التاني."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u2.l4.quiz",
+    "lessonId": "psychology.sec2.u2.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A rare event is heavily reported and feels common. Which shortcut is at work?",
+          "ar": "حدث نادر يُنشر بكثافة فيبدو شائعًا. أي اختصار يعمل هنا؟",
+          "arz": "حدث نادر بيتنشر كتير فبيبان شايع. أنهي اختصار شغال هنا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Representativeness",
+              "ar": "التمثيل",
+              "arz": "التمثيل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Availability",
+              "ar": "التوافر",
+              "arz": "التوافر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Confirmation",
+              "ar": "التأكيد",
+              "arz": "التأكيد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Decay",
+              "ar": "التلاشي",
+              "arz": "التلاشي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Ease of recall is being used as a measure of frequency, which is the availability heuristic.",
+          "ar": "يُستخدم سهولة الاستحضار مقياسًا للتكرار، وهي استراتيجية التوافر.",
+          "arz": "سهولة الاستحضار بتتستخدم مقياس للتكرار، وهي استراتيجية التوافر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is a fast judgement risky in an exam?",
+          "ar": "لماذا يكون الحكم السريع خطرًا في الامتحان؟",
+          "arz": "ليه الحكم السريع خطر في الامتحان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it is always wrong.",
+              "ar": "لأنه خاطئ دائمًا.",
+              "arz": "لأنه غلط دايمًا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because a question may need the slow deliberate system, and time pressure invites the fast one.",
+              "ar": "لأن السؤال قد يحتاج النظام المتأني، وضغط الوقت يستدعي السريع.",
+              "arz": "لأن السؤال ممكن يحتاج النظام المتأني، وضغط الوقت بيستدعي السريع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it takes too long.",
+              "ar": "لأنه يستغرق وقتًا طويلًا.",
+              "arz": "لأنه بياخد وقت طويل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it uses memory.",
+              "ar": "لأنه يستخدم الذاكرة.",
+              "arz": "لأنه بيستخدم الذاكرة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The fast system is efficient but not designed for unfamiliar, high-stakes problems.",
+          "ar": "النظام السريع كفء لكنه غير مصمم للمشكلات غير المألوفة عالية المخاطر.",
+          "arz": "النظام السريع كفء بس مش معمول للمشاكل غير المألوفة عالية المخاطر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is confirmation bias in studying?",
+          "ar": "أي مما يأتي تحيّز تأكيد في المذاكرة؟",
+          "arz": "أنهي واحد تحيّز تأكيد في المذاكرة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Revising only topics you already understand.",
+              "ar": "مراجعة الموضوعات التي تفهمها فقط.",
+              "arz": "مراجعة المواضيع اللي فاهمها بس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Testing yourself before the exam.",
+              "ar": "اختبار نفسك قبل الامتحان.",
+              "arz": "تختبر نفسك قبل الامتحان."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Spacing sessions over a week.",
+              "ar": "توزيع الجلسات على أسبوع.",
+              "arz": "توزيع الجلسات على أسبوع."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Sleeping before the exam.",
+              "ar": "النوم قبل الامتحان.",
+              "arz": "النوم قبل الامتحان."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "You seek what confirms your existing knowledge and avoid what might contradict your confidence.",
+          "ar": "تطلب ما يؤكد معرفتك القائمة وتتجنب ما قد يناقض ثقتك.",
+          "arz": "بتطلب اللي بيأكد معرفتك القايمة وبتتجنب اللي ممكن يناقض ثقتك."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u3.l1.quiz",
+    "lessonId": "psychology.sec2.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Reasoning about possibilities rather than only about what is present is which kind of change?",
+          "ar": "الاستدلال على الاحتمالات لا على الحاضر فقط هو أي نوع من التغيّر؟",
+          "arz": "الاستدلال على الاحتمالات مش على اللي موجود بس ده أنهي نوع تغيير؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Physical",
+              "ar": "جسدي",
+              "arz": "جسدي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cognitive",
+              "ar": "معرفي",
+              "arz": "معرفي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Social",
+              "ar": "اجتماعي",
+              "arz": "اجتماعي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "None of these",
+              "ar": "لا شيء من هذه",
+              "arz": "مفيش واحد منهم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Moving from concrete to abstract reasoning is the cognitive change of adolescence.",
+          "ar": "الانتقال من التفكير المحسوس إلى المجرد هو التغيّر المعرفي في المراهقة.",
+          "arz": "الانتقال من التفكير المحسوس للمجرد هو التغيّر المعرفي في المراهقة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can the same growth spurt have opposite effects on two people?",
+          "ar": "لماذا قد يكون لطفرة النمو نفسها أثران متعاكسان على شخصين؟",
+          "arz": "ليه نفس طفرة النمو ليها أثرين متعاكسين على شخصين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because growth differs in speed.",
+              "ar": "لأن النمو يختلف في سرعته.",
+              "arz": "لأن النمو بيختلف في سرعته."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the environment rewards different things.",
+              "ar": "لأن البيئة تكافئ أشياء مختلفة.",
+              "arz": "لأن البيئة بتكافئ حاجات مختلفة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because one is not growing.",
+              "ar": "لأن أحدهما لا ينمو.",
+              "arz": "لأن واحد فيهم مابينمش."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because effects are random.",
+              "ar": "لأن الآثار عشوائية.",
+              "arz": "لأن الآثار عشوائية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Development meets a context. The same change is experienced through what the setting values.",
+          "ar": "النمو يلقى سياقًا. فالتغيّر نفسه يُعاش عبر ما يقدّره المحيط.",
+          "arz": "النمو بيلاقي سياق. فالتغيير نفسه بيتعاش عبر اللي المحيط بيقدّره."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "'She stopped playing football.' Which reading is a psychological statement?",
+          "ar": "«توقفت عن لعب كرة القدم». أي قراءة تعد قولًا نفسيًّا؟",
+          "arz": "«بطّلت تلعب كورة». أنهي قراءة تعتبر كلام نفسي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She is lazy.",
+              "ar": "إنها كسولة.",
+              "arz": "إنها كسولة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Her interest moved to another activity, or the setting stopped rewarding it.",
+              "ar": "انتقل اهتمامها إلى نشاط آخر، أو توقف المحيط عن مكافأته.",
+              "arz": "اهتمامها انتقل لنشاط تاني، أو المحيط بطّل يكافئه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Football is a bad sport.",
+              "ar": "كرة القدم رياضة سيئة.",
+              "arz": "الكورة رياضة وحشة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "She never liked it.",
+              "ar": "لم تحبه قط.",
+              "arz": "عمرها ماحبتهاش."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It names a mechanism that could be checked, unlike a character label or a guess about the past.",
+          "ar": "إنها تسمّي آلية يمكن فحصها، بخلاف وسم الشخصية أو التخمين في الماضي.",
+          "arz": "هي بتسمّي آلية ممكن نفحصها، بخلاف وسم الشخصية أو التخمين في الماضي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u3.l2.quiz",
+    "lessonId": "psychology.sec2.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What are the two parts of forming an identity?",
+          "ar": "ما جزآ تكوين الهوية؟",
+          "arz": "إيه جزئين تكوين الهوية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Inheritance and obedience",
+              "ar": "الوراثة والطاعة",
+              "arz": "الوراثة والطاعة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Exploration and commitment",
+              "ar": "الاستكشاف والالتزام",
+              "arz": "الاستكشاف والالتزام"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Memory and attention",
+              "ar": "الذاكرة والانتباه",
+              "arz": "الذاكرة والانتباه"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Reward and punishment",
+              "ar": "الثواب والعقاب",
+              "arz": "الثواب والعقاب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Trying options and then choosing one is the pair the lesson uses, and either alone is incomplete.",
+          "ar": "تجربة الخيارات ثم اختيار أحدها هو الزوج الذي يستخدمه الدرس، وكل منهما وحده ناقص.",
+          "arz": "تجربة الخيارات وبعدين اختيار واحد منهم هو الزوج اللي الدرس بيستخدمه، وكل واحد لوحده ناقص."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A student commits to a career only because a parent chose it. What is missing?",
+          "ar": "يلتزم طالب بمهنة لأن أحد والديه اختارها فقط. ما الناقص؟",
+          "arz": "طالب التزم بمهنة لأن والده اختارها بس. إيه الناقص؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Commitment",
+              "ar": "الالتزام",
+              "arz": "الالتزام"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Exploration",
+              "ar": "الاستكشاف",
+              "arz": "الاستكشاف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ability",
+              "ar": "القدرة",
+              "arz": "القدرة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nothing",
+              "ar": "لا شيء",
+              "arz": "مفيش حاجة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Commitment without exploration is an inherited answer, which is fragile when circumstances change.",
+          "ar": "الالتزام بلا استكشاف جواب موروث، وهو هش حين تتغيّر الظروف.",
+          "arz": "الالتزام من غير استكشاف جواب موروث، وهو هش لما الظروف تتغيّر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which condition most helps identity work?",
+          "ar": "أي ظرف يساعد عمل الهوية أكثر؟",
+          "arz": "أنهي ظرف بيساعد شغل الهوية أكتر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Punishing every mistake.",
+              "ar": "معاقبة كل خطأ.",
+              "arz": "معاقبة كل غلطة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A space where trying and failing is survivable.",
+              "ar": "مساحة يكون فيها الخطأ قابلًا للنجاة.",
+              "arz": "مساحة الغلط فيها ممكن النجاة منه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Deciding everything for the young person.",
+              "ar": "تقرير كل شيء للشاب.",
+              "arz": "تقرير كل حاجة للشاب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Removing all adult support.",
+              "ar": "إزالة كل دعم البالغين.",
+              "arz": "شيل كل دعم البالغين."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Exploration requires safety. Without it the person narrows the field instead of exploring it.",
+          "ar": "الاستكشاف يحتاج أمانًا. وبدونه يضيّق الشخص المجال بدل استكشافه.",
+          "arz": "الاستكشاف محتاج أمان. ومن غيره الشخص بيضيّق المجال بدل ما يستكشفه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u3.l3.quiz",
+    "lessonId": "psychology.sec2.u3.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A person's heart races but they say they are calm. What does this show?",
+          "ar": "يتسارع قلب شخص لكنه يقول إنه هادئ. ماذا يظهر ذلك؟",
+          "arz": "قلب واحد بيسرع وهو بيقول إنه هادي. ده بيوضّح إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They are lying.",
+              "ar": "إنه يكذب.",
+              "arz": "إنه بيكدب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The components of an emotion can disagree.",
+              "ar": "مكونات الانفعال قد تختلف.",
+              "arz": "مكونات الانفعال ممكن تختلف."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Emotions have no body.",
+              "ar": "الانفعالات بلا جسد.",
+              "arz": "الانفعالات ملهاش جسم."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Heart rate is unrelated to emotion.",
+              "ar": "سرعة القلب لا علاقة لها بالانفعال.",
+              "arz": "سرعة القلب ملهاش علاقة بالانفعال."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Bodily, cognitive and verbal components are separate channels, and they do not always agree.",
+          "ar": "المكونات الجسدية والمعرفية واللفظية قنوات منفصلة، ولا تتفق دائمًا.",
+          "arz": "المكونات الجسدية والمعرفية واللفظية قنوات منفصلة، ومابتتفقش دايمًا."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is reappraisal usually better than suppression?",
+          "ar": "لماذا تكون إعادة التقييم أفضل من الكبت عادةً؟",
+          "arz": "ليه إعادة التقييم أحسن من الكبت عادةً؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It removes all emotion.",
+              "ar": "إنها تزيل كل انفعال.",
+              "arz": "بتشيل كل انفعال."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It changes the interpretation before the response completes, instead of hiding it while it continues.",
+              "ar": "إنها تغيّر التفسير قبل اكتمال الاستجابة بدل إخفائها وهي مستمرة.",
+              "arz": "بتغيّر التفسير قبل ما الاستجابة تكتمل بدل ما تخفيها وهي مستمرة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It requires no effort.",
+              "ar": "لا تحتاج جهدًا.",
+              "arz": "مابتجيبش جهد."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It works only for anger.",
+              "ar": "تعمل مع الغضب فقط.",
+              "arz": "بتشتغل مع الغضب بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Suppression costs attention and leaves the bodily response running; reappraisal changes what the response is about.",
+          "ar": "الكبت يكلّف انتباهًا ويترك الاستجابة الجسدية تعمل، وإعادة التقييم تغيّر موضوع الاستجابة.",
+          "arz": "الكبت بيكلّف انتباه وبيسيب الاستجابة الجسدية شغالة، وإعادة التقييم بتغيّر موضوع الاستجابة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is 'I am angry because I was not listened to' more useful than 'I am angry'?",
+          "ar": "لماذا «أنا غاضب لأني لم أُسمع» أنفع من «أنا غاضب»؟",
+          "arz": "ليه «أنا غضبان لأن محدش سمعني» أنفع من «أنا غضبان»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is shorter.",
+              "ar": "إنها أقصر.",
+              "arz": "هي أقصر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It names the cause, which identifies what could change.",
+              "ar": "إنها تسمّي السبب، وهو ما يحدد ما يمكن تغييره.",
+              "arz": "هي بتسمّي السبب، وده بيحدد اللي ممكن يتغيّر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It hides the feeling.",
+              "ar": "إنها تخفي الشعور.",
+              "arz": "هي بتخفي الإحساس."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It removes the emotion.",
+              "ar": "إنها تزيل الانفعال.",
+              "arz": "هي بتشيل الانفعال."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Naming a cause turns a state into a problem with a possible action, which is what regulation needs.",
+          "ar": "تسمية السبب تحوّل الحالة إلى مشكلة لها إجراء ممكن، وهو ما يحتاجه التنظيم.",
+          "arz": "تسمية السبب بتحوّل الحالة لمشكلة ليها إجراء ممكن، وده اللي التنظيم محتاجه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.sec2.u3.l4.quiz",
+    "lessonId": "psychology.sec2.u3.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Making a study plan for a difficult subject is which kind of coping?",
+          "ar": "وضع خطة مذاكرة لمادة صعبة هو أي نوع من المواجهة؟",
+          "arz": "وضع خطة مذاكرة لمادة صعبة ده أنهي نوع مواجهة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Emotion-focused",
+              "ar": "مركزة على الانفعال",
+              "arz": "مركزة على الانفعال"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Problem-focused",
+              "ar": "مركزة على المشكلة",
+              "arz": "مركزة على المشكلة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Avoidance",
+              "ar": "تجنب",
+              "arz": "تجنب"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Suppression",
+              "ar": "كبت",
+              "arz": "كبت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It changes the situation, which is what problem-focused coping does; it is not about managing the feeling.",
+          "ar": "إنها تغيّر الموقف، وهو ما تفعله المواجهة المركزة على المشكلة، وليست إدارة الشعور.",
+          "arz": "هي بتغيّر الموقف، وده اللي المواجهة المركزة على المشكلة بتعمله، ومش إدارة الإحساس."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which set supports resilience?",
+          "ar": "أي مجموعة تدعم المرونة النفسية؟",
+          "arz": "أنهي مجموعة بتدعم المرونة النفسية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Isolation, irregular sleep and no goals.",
+              "ar": "العزلة والنوم غير المنتظم وانعدام الأهداف.",
+              "arz": "العزلة والنوم غير المنتظم ومفيش أهداف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A reliable relationship, a sense of competence, and stable sleep and routine.",
+              "ar": "علاقة موثوقة وإحساس بالكفاءة ونوم وروتين مستقران.",
+              "arz": "علاقة موثوقة وإحساس بالكفاءة ونوم وروتين ثابتين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ignoring problems and working more.",
+              "ar": "تجاهل المشكلات والعمل أكثر.",
+              "arz": "تتجاهل المشاكل وتشتغل أكتر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Competition with classmates.",
+              "ar": "المنافسة مع الزملاء.",
+              "arz": "المنافسة مع الزمايل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Resilience rests on ordinary, checkable conditions rather than on willpower alone.",
+          "ar": "المرونة تقوم على شروط عادية قابلة للفحص لا على قوة الإرادة وحدها.",
+          "arz": "المرونة قايمة على شروط عادية ممكن نفحصها مش على قوة الإرادة لوحدها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When should a difficulty lead to professional help?",
+          "ar": "متى ينبغي أن تقود الصعوبة إلى مساعدة متخصصة؟",
+          "arz": "إمتى الصعوبة لازم توصل لمساعدة متخصصة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "After one bad day.",
+              "ar": "بعد يوم سيئ واحد.",
+              "arz": "بعد يوم وحش واحد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When it lasts weeks, blocks daily functioning, or comes with thoughts of self-harm.",
+              "ar": "عندما تستمر أسابيع أو تمنع الأداء اليومي أو تصحبها أفكار بإيذاء النفس.",
+              "arz": "لما تكمل أسابيع أو تمنع الأداء اليومي أو معاها أفكار بإيذاء النفس."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Only if a teacher insists.",
+              "ar": "فقط إذا أصرّ معلم.",
+              "arz": "بس لو مدرس أصر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Never; self-help is enough.",
+              "ar": "أبدًا؛ الكفاية في المجهود الذاتي.",
+              "arz": "عمرها؛ المجهود الشخصي كفاية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Duration, functioning and risk are the three signals the lesson names, and they are the ones that change the response.",
+          "ar": "المدة والأداء والخطر هي الإشارات الثلاث التي يسميها الدرس، وهي التي تغيّر الاستجابة.",
+          "arz": "المدة والأداء والخطر هي التلات إشارات اللي الدرس بيسميها، وهي اللي بتغيّر الاستجابة."
+        }
+      }
+    ]
+  }
+]

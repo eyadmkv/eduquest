@@ -1,0 +1,772 @@
+[
+  {
+    "id": "business.sec2.u1.l1",
+    "subjectId": "business",
+    "gradeId": "secondary-2",
+    "unitId": "business.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "What a business is: needs, goods and services",
+      "ar": "ما العمل التجاري: الحاجات والسلع والخدمات",
+      "arz": "إيه هو الشغل التجاري: الاحتياجات والسلع والخدمات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a need from a want and give a business example of each.",
+        "Classify a product as a good or a service and explain the difference.",
+        "Explain how a business creates value rather than only selling something."
+      ],
+      "ar": [
+        "التمييز بين الحاجة والرغبة وإعطاء مثال تجاري لكل منهما.",
+        "تصنيف المنتج سلعة أو خدمة وبيان الفرق.",
+        "تفسير كيف تخلق المنشأة قيمة لا أن تبيع شيئًا فقط."
+      ],
+      "arz": [
+        "تفرّق بين الحاجة والرغبة وتدي مثال تجاري لكل واحدة.",
+        "تصنّف المنتج سلعة أو خدمة وتقول الفرق.",
+        "تفسّر إزاي المنشأة بتخلق قيمة مش بس بتبيع."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A business starts from a need or a want. A need is something a person cannot do without, such as bread, medicine or a bus to work. A want is something a person would like but can survive without, such as a second phone case. The distinction matters commercially because needs survive a bad economy and wants do not, so a business built only on wants is more exposed than it looks.",
+          "ar": "تبدأ المنشأة من حاجة أو رغبة. فالحاجة شيء لا يستغني عنه الإنسان، كالخبز أو الدواء أو المواصلات إلى العمل. والرغبة شيء يرغب فيه ويستطيع العيش دونه، كجراب هاتف ثانٍ. والتمييز مهم تجاريًّا لأن الحاجات تصمد في اقتصاد سيئ والرغبات لا تصمد، فالمنشأة القائمة على الرغبات فقط أكثر تعرضًا للخطر مما تبدو.",
+          "arz": "المنشأة بتبدأ من حاجة أو رغبة. الحاجة حاجة مفيش عنها غنى، زي العيش أو الدوا أو المواصلات للشغل. والرغبة حاجة الواحد نفسه فيها بس يقدر يعيش من غيرها، زي جراب موبايل تاني. والفرق مهم تجاريًا لأن الحاجات بتصمد في اقتصاد وحش والرغبات مابتصمدش، فالمنشأة اللي قايمة على الرغبات بس أكتر عرضة للخطر من اللي باين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Goods are physical things you can hold and store: a bag of flour, a phone. Services are activities performed for you: a haircut, a repair, a lesson. A service cannot be stored, is produced and consumed at the same time, and depends on the person delivering it, which is why quality in services is harder to guarantee than quality in goods. Many businesses sell a mix: a phone shop sells the device and the warranty and the setup.",
+          "ar": "السلع أشياء مادية يمكن حملها وتخزينها: كيس دقيق أو هاتف. والخدمات أنشطة تُؤدى لك: قصة شعر أو إصلاح أو درس. والخدمة لا يمكن تخزينها، وتُنتج وتُستهلك في الوقت نفسه، وتعتمد على من يؤديها، ولهذا يصعب ضمان جودتها أكثر من جودة السلع. وكثير من المنشآت تبيع مزيجًا: فمتجر الهواتف يبيع الجهاز والضمان والتهيئة.",
+          "arz": "السلع حاجات مادية تقدر تشيلها وتخزنها: كيس دقيق أو موبايل. والخدمات أنشطة بتتعمل لك: قصة شعر أو إصلاح أو درس. والخدمة مش ممكن تتخزن، وبتتعمل وبتتستهلك في نفس الوقت، وبتعتمد على اللي بيأديها، وعشان كده جودتها أصعب في الضمان من جودة السلع. وكذا منشأة بتبيع خليط: محل الموبايلات بيبيع الجهاز والضمان والتهيئة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Value is the difference between what a customer gets and what they give up. A shop that sells the same phone as three others creates no value; a shop that adds a guarantee, a setup and honest advice creates value and can charge for it. If you cannot say what the customer gains, you are competing only on price.",
+          "ar": "القيمة هي الفرق بين ما يحصل عليه العميل وما يدفعه. فالمتجر الذي يبيع الهاتف نفسه كثلاثة غيره لا يخلق قيمة، والمتجر الذي يضيف ضمانًا وتهيئة ونصيحة صادقة يخلق قيمة ويستطيع أن يتقاضى ثمنها. وإن لم تستطع بيان ما يكسبه العميل فأنت تنافس على السعر وحده.",
+          "arz": "القيمة هي الفرق بين اللي العميل بياخده واللي بيدفعه. محل بيبيع نفس الموبايل زي تلاتة غيره مابيخلقش قيمة، ومحل بيضيف ضمان وتهيئة ونصيحة أمينة بيخلق قيمة ويقدر ياخد تمنها. ولو مش قادر تقول العميل بيكسب إيه، تبقى بتنافس على السعر بس."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A worked case: a neighbourhood grocery. It meets a need (food), it sells goods (rice, oil) and services (delivery to the building). Its value is not the rice, which is identical everywhere, but proximity, credit to known customers and speed. When a supermarket opens nearby, the grocery survives only if it defends one of those three, and that is the whole strategic question in one example.",
+          "ar": "حالة محلولة: بقالة في حي. تشبع حاجة (الغذاء)، وتبيع سلعًا (أرز وزيت) وخدمات (توصيل إلى العمارة). وقيمتها ليست الأرز الذي يتطابق في كل مكان، بل القرب والثقة في البيع بالأجل والسرعة. وحين يفتح سوبر ماركت قريبًا لا تبقى البقالة إلا إذا دافعت عن أحد هذه الثلاثة، وهذا هو السؤال الاستراتيجي كله في مثال واحد.",
+          "arz": "حالة محلولة: بقالة في حي. بتشبع حاجة (الأكل)، وبتيبيع سلع (رز وزيت) وخدمات (توصيل للعمارة). وقيمتها مش الرز اللي هو هو في كل حتة، قيمتها القرب والثقة في البيع بالأجل والسرعة. ولما سوبر ماركت يفتح جنبها البقالة مابتكملش إلا لو دافعت عن واحدة من التلاتة دول، وده السؤال الاستراتيجي كله في مثال واحد."
+        }
+      }
+    ],
+    "quizIds": [
+      "business.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "business.sec2.u1.l2",
+    "subjectId": "business",
+    "gradeId": "secondary-2",
+    "unitId": "business.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Why businesses exist: economic and social purpose",
+      "ar": "لماذا توجد الأعمال: الغاية الاقتصادية والاجتماعية",
+      "arz": "ليه فيه شغل وأعمال: الغاية الاقتصادية والاجتماعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain the economic functions of a business in a local economy.",
+        "Name the social functions and give one example of each.",
+        "Distinguish profit from cash and say why a profitable business can still fail."
+      ],
+      "ar": [
+        "تفسير الوظائف الاقتصادية للمنشأة في اقتصاد محلي.",
+        "تسمية الوظائف الاجتماعية وإعطاء مثال لكل منها.",
+        "التمييز بين الربح والنقد وبيان سبب فشل منشأة رابحة."
+      ],
+      "arz": [
+        "تفسّر الوظائف الاقتصادية للمنشأة في اقتصاد محلي.",
+        "تسمّي الوظائف الاجتماعية وتدي مثال لكل واحدة.",
+        "تفرّق بين الربح والكاش وتقول ليه منشأة رابحة ممكن تفلس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A business performs three economic functions. It combines resources that were worth less separately: labour, capital, materials and knowledge. It produces something people will pay for. And it distributes income as wages, rent, interest and profit, which is how the money returns to households. Remove any of the three and the activity is no longer a business in the economic sense, whatever else it may be.",
+          "ar": "تؤدي المنشأة ثلاث وظائف اقتصادية. فهي تجمع موارد كانت أقل قيمة منفردة: العمل ورأس المال والمواد والمعرفة. وتنتج ما يدفع الناس ثمنه. وتوزع الدخل أجورًا وإيجارات وفوائد وأرباحًا، وهكذا يعود المال إلى الأسر. وأزِل أيًّا من الثلاث فلا يبقى النشاط عملًا تجاريًّا بالمعنى الاقتصادي، أيًّا كان ما هو عليه.",
+          "arz": "المنشأة بتعمل تلات وظايف اقتصادية. بتجمع موارد كانت أقل قيمة لوحدها: الشغل ورأس المال والمواد والمعرفة. وبتنتج حاجة الناس بتدفع فيها. وبتوزّع الدخل أجور وإيجارات وفوايد وأرباح، وكده الفلوس بترجع للأسر. وشيل أي واحدة من التلاتة يبقى النشاط مش شغل تجاري بالمعنى الاقتصادي، أي كان اللي هو عليه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The social functions are just as real and often forgotten in an exam. A business employs people, and employment carries dignity and a daily structure as well as a wage. It trains skills that outlive the job. It pays taxes that fund schools and hospitals. And it can damage as easily as it can build: a factory that pollutes the canal has a social effect too, which is why the unit treats responsibility as part of the same discussion, not a separate chapter.",
+          "ar": "الوظائف الاجتماعية حقيقية بالقدر نفسه وتُنسى كثيرًا في الامتحان. فالمنشأة توظّف الناس، والتوظيف يحمل كرامة ونظامًا يوميًّا إلى جانب الأجر. وتدرّب مهارات تبقى بعد الوظيفة. وتدفع ضرائب تمول المدارس والمستشفيات. وقد تضر كما تبني: فمصنع يلوّث الترعة له أثر اجتماعي أيضًا، ولهذا تعالج الوحدة المسؤولية داخل الحوار نفسه لا في فصل منفصل.",
+          "arz": "الوظايف الاجتماعية حقيقية بنفس القدر وبتتنسى كتير في الامتحان. المنشأة بتوظّف ناس، والتوظيف فيه كرامة ونظام يومي جنب الأجر. وبتدرّب مهارات بتفضل بعد الوظيفة. وبتدفع ضرايب بتموّل مدارس ومستشفيات. وممكن تضر زي ما بتبني: مصنع بيلوّث الترعة ليه أثر اجتماعي برضه، وعشان كده الوحدة بتعالج المسؤولية جوه نفس الحوار مش في فصل لوحده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Profit is an accounting figure over a period; cash is what is in the account today. A business can be profitable and unable to pay its bills this week, because customers owe it money and suppliers want theirs now. That single distinction explains most small-business failures, and examiners reward it.",
+          "ar": "الربح رقم محاسبي عن فترة، أما النقد فهو ما في الحساب اليوم. وقد تكون المنشأة رابحة ولا تستطيع سداد فواتيرها هذا الأسبوع، لأن عملاءها مدينون لها ومورديها يطالبون بحقهم الآن. هذا التمييز الواحد يفسر معظم حالات فشل المشروعات الصغيرة، والمصححون يكافئونه.",
+          "arz": "الربح رقم محاسبي عن فترة، أما الكاش فهو اللي في الحساب النهارده. والمنشأة ممكن تبقى رابحة ومش قادرة تدفع فواتير الأسبوع ده، لأن العملاء مدينين لها والموردين عايزين حقهم دلوقتي. والفرق الواحد ده بيفسّر معظم فشل المشروعات الصغيرة، والمصححين بيكافئوه."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Purpose is the sentence that survives a bad quarter. A business that exists only to make money changes direction every time a cheaper option appears; one with a stated purpose can refuse a profitable but damaging order. This is not sentiment. Purpose is what makes a customer return and an employee stay, and both are cheaper than replacing them.",
+          "ar": "الغاية هي الجملة التي تصمد في ربع سنة سيئ. فالمنشأة التي توجد لتحقيق المال فقط تغيّر اتجاهها كلما ظهر بديل أرخص، أما التي لها غاية معلنة فتستطيع رفض طلب مربح وضار. وهذا ليس عاطفة؛ فالغاية هي ما يعيد العميل ويبقي الموظف، وكلاهما أرخص من استبدالهما.",
+          "arz": "الغاية هي الجملة اللي بتصمد في ربع سنة وحش. المنشأة اللي موجودة عشان تعمل فلوس بس بتغيّر اتجاهها كل مرة يظهر بديل أرخص، أما اللي ليها غاية معلنة فبتقدر ترفض طلب مربح وضار. وده مش عاطفة؛ الغاية هي اللي بترجّع العميل وبتخلّي الموظف يفضل، والاتنين أرخص من إنك تستبدلهم."
+        }
+      }
+    ],
+    "quizIds": [
+      "business.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "business.sec2.u2.l1",
+    "subjectId": "business",
+    "gradeId": "secondary-2",
+    "unitId": "business.sec2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Ownership forms: sole proprietorship and companies",
+      "ar": "صور الملكية: المشروع الفردي والشركات",
+      "arz": "صور الملكية: المشروع الفردي والشركات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare a sole proprietorship, a partnership and a company on control, capital and liability.",
+        "Explain limited and unlimited liability with an example.",
+        "Recommend an ownership form for a stated situation and justify it."
+      ],
+      "ar": [
+        "المقارنة بين المشروع الفردي والشركة والأشخاص في السيطرة ورأس المال والمسؤولية.",
+        "تفسير المسؤولية المحدودة وغير المحدودة بمثال.",
+        "اقتراح صورة ملكية لحالة محددة وتبريرها."
+      ],
+      "arz": [
+        "تقارن بين المشروع الفردي والشركة والأشخاص في السيطرة ورأس المال والمسؤولية.",
+        "تفسّر المسؤولية المحدودة وغير المحدودة بمثال.",
+        "تقترح صورة ملكية لحالة معينة وتبررها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In a sole proprietorship one person owns, controls and takes the profit, and one person carries the risk. It is the cheapest to start and the fastest to decide, which is why most small shops are of this type. In a partnership two or more owners share capital and decisions, and they also share the risk, which is both the advantage and the danger: a partner can commit the firm and you answer for it.",
+          "ar": "في المشروع الفردي يملك شخص واحد ويسيطر ويأخذ الربح، ويتحمل شخص واحد المخاطرة. وهو الأرخص في البدء والأسرع في القرار، ولهذا معظم المتاجر الصغيرة من هذا النوع. وفي شركة الأشخاص يشترك مالكان أو أكثر في رأس المال والقرارات، ويشتركون في المخاطرة أيضًا، وهذا ميزتها وخطرها: فقد يُلزم الشريك الشركة فتكون أنت المسؤول.",
+          "arz": "في المشروع الفردي شخص واحد بيملك وبيسيطر وبياخد الربح، وشخص واحد بيتحمل المخاطرة. وهو الأرخص في البداية والأسرع في القرار، وعشان كده معظم المحلات الصغيرة من النوع ده. وفي شركة الأشخاص مالكين اتنين أو أكتر بيشتركوا في رأس المال والقرارات، وبيشتركوا في المخاطرة كمان، ودي ميزتها وخطرها: الشريك ممكن يلزم الشركة وتكون إنت المسؤول."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Liability is the key word. In unlimited liability the owner's personal property can be used to pay the firm's debts: a sole trader whose shop fails may lose the family car. In a company the business is a separate legal person, so liability is normally limited to the capital the owner put in. That protection has a price: a company must register, publish accounts and accept supervision, and its decisions take longer.",
+          "ar": "المسؤولية هي الكلمة المفتاحية. ففي المسؤولية غير المحدودة يمكن استخدام ممتلكات المالك الشخصية لسداد ديون المنشأة: فتاجر فردي يفشل متجره قد يخسر سيارة الأسرة. أما في الشركة فالمنشأة شخص قانوني مستقل، فالمسؤولية محدودة عادةً برأس المال الذي دفعه المالك. ولهذه الحماية ثمن: فالشركة يجب أن تُسجّل وتنشر حساباتها وتقبل الرقابة، وقراراتها تستغرق وقتًا أطول.",
+          "arz": "المسؤولية هي الكلمة المفتاحية. في المسؤولية غير المحدودة ممكن تستخدم ممتلكات المالك الشخصية لسداد ديون المنشأة: تاجر فردي متجره يفشل ممكن يخسر عربية الأسرة. أما في الشركة فالمنشأة شخص قانوني مستقل، فالمسؤولية محدودة عادةً برأس المال اللي دفعه المالك. والحماية دي ليها تمن: الشركة لازم تتسجل وتنشر حساباتها وتقبل الرقابة، وقراراتها بتاخد وقت أطول."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Answer ownership questions with three columns: control, capital, liability. A situation that needs fast decisions and small money fits a sole proprietorship; one that needs large capital and protection from personal loss fits a company. Write the trade-off, not just the label.",
+          "ar": "أجب عن أسئلة الملكية بثلاثة أعمدة: السيطرة ورأس المال والمسؤولية. فالحالة التي تحتاج قرارات سريعة ورأس مال صغير تناسب المشروع الفردي، والتي تحتاج رأس مال كبيرًا وحماية من الخسارة الشخصية تناسب الشركة. اكتب المقايضة لا التسمية فقط.",
+          "arz": "جاوب على أسئلة الملكية بتلات أعمدة: السيطرة ورأس المال والمسؤولية. الحالة اللي محتاجة قرارات سريعة وفلوس قليلة تناسب المشروع الفردي، واللي محتاجة رأس مال كبير وحماية من الخسارة الشخصية تناسب الشركة. اكتب المقايضة مش الاسم بس."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A common exam trap is assuming a company is always better. It is not: registration, accounting and reporting cost money every year, and for a two-person workshop those costs can exceed the benefit of limited liability. The correct answer names the situation, then the form, then the cost of that choice.",
+          "ar": "فخ امتحاني شائع هو افتراض أن الشركة أفضل دائمًا. وهي ليست كذلك: فالتسجيل والمحاسبة والتقارير تكلّف مالًا كل عام، وورشة من شخصين قد تتجاوز هذه التكاليف فائدةَ المسؤولية المحدودة. والإجابة الصحيحة تسمّي الحالة ثم الصورة ثم كلفة ذلك الاختيار.",
+          "arz": "فخ امتحاني شايع إنك تفترض إن الشركة أحسن دايمًا. وهي مش كده: التسجيل والمحاسبة والتقارير بتكلّف فلوس كل سنة، وورشة بتاع اتنين ممكن التكاليف دي تزيد على فايدة المسؤولية المحدودة. والإجابة الصح بتسمّي الحالة وبعدين الصورة وبعدين تمن الاختيار ده."
+        }
+      }
+    ],
+    "quizIds": [
+      "business.sec2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "business.sec2.u2.l2",
+    "subjectId": "business",
+    "gradeId": "secondary-2",
+    "unitId": "business.sec2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Non-profit organisations, public enterprise and cooperatives",
+      "ar": "المنظمات غير الهادفة للربح والمشروعات العامة والتعاونيات",
+      "arz": "المنظمات غير الهادفة للربح والمشروعات العامة والتعاونيات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a non-profit differs from a business while still managing money.",
+        "Describe what a cooperative is and who owns it.",
+        "Say why a state may run an enterprise at a loss."
+      ],
+      "ar": [
+        "بيان اختلاف المنظمة غير الهادفة للربح عن المنشأة مع إدارتها للمال.",
+        "وصف التعاونية وبيان من يملكها.",
+        "بيان سبب إدارة الدولة لمشروع بخسارة."
+      ],
+      "arz": [
+        "توضّح اختلاف المنظمة غير الهادفة للربح عن المنشأة مع إنها بتدير فلوس.",
+        "توصف التعاونية وتقول مين بيملكها.",
+        "تقول ليه الدولة ممكن تدير مشروع بخسارة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A non-profit does not distribute a surplus to owners; it puts it back into the mission. It still needs a surplus to survive, still budgets, still pays salaries and still audits its accounts. The difference is the destination of the money, not the competence of the management. A charity that confuses mission with improvisation closes within two years, which is why the same management tools apply.",
+          "ar": "لا توزع المنظمة غير الهادفة للربح فائضًا على المالكين، بل تعيده إلى رسالتها. وهي ما تزال تحتاج فائضًا لتبقى، وتضع ميزانية، وتدفع رواتب، وتدقق حساباتها. والفرق في مصير المال لا في كفاءة الإدارة. فالجمعية التي تخلط الرسالة بالارتجال تُغلق في غضون عامين، ولهذا تنطبق عليها أدوات الإدارة نفسها.",
+          "arz": "المنظمة غير الهادفة للربح مابتوزّعش فايض على المالكين، بترجّعه لرسالتها. وبتحتاج فايض عشان تفضل، وبتعمل ميزانية، وبتدفع رواتب، وبتدقق حساباتها. والفرق في مصير الفلوس مش في كفاءة الإدارة. الجمعية اللي بتخلط الرسالة بالارتجال بتقفل في خلال سنتين، وعشان كده نفس أدوات الإدارة بتنطبق عليها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A cooperative is owned by the people who use it, one member one vote, whatever the size of each share. Agricultural marketing cooperatives and consumer cooperatives are the usual examples. The form answers a specific problem: small producers who compete with each other lose to a buyer who faces them one at a time, while an association of the same producers can negotiate as one.",
+          "ar": "التعاونية يملكها من يستخدمونها، ولكل عضو صوت واحد أيًّا كان حجم مساهمته. وتعاونيات تسويق المنتجات الزراعية والتعاونيات الاستهلاكية هي الأمثلة المعتادة. وتجيب هذه الصورة عن مشكلة محددة: فصغار المنتجين المتنافسون يخسرون أمام مشترٍ يواجههم واحدًا واحدًا، أما تجمّع المنتجين أنفسهم فيستطيع التفاوض كطرف واحد.",
+          "arz": "التعاونية بيملكها اللي بيستخدموها، ولكل عضو صوت واحد مهما كان حجم مساهمته. وتعاونيات تسويق المحاصيل والتعاونيات الاستهلاكية هي الأمثلة المعتادة. والصورة دي بتحل مشكلة معينة: صغار المنتجين المتنافسين بيخسروا قصاد مشتري بيقابلهم واحد واحد، أما تجمّع نفس المنتجين فيقدر يتفاوض كطرف واحد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A public enterprise can run at a loss on purpose when the service is a public good: rural transport, water, electricity in remote areas. The exam answer separates the commercial loss from the social gain, then asks who pays for the difference, because somebody always does.",
+          "ar": "قد يدير المشروع العام خسارةً متعمدة عندما تكون الخدمة منفعة عامة: النقل الريفي أو المياه أو الكهرباء في المناطق النائية. والإجابة الامتحانية تفصل الخسارة التجارية عن المكسب الاجتماعي، ثم تسأل من يدفع الفرق، لأن أحدًا يدفعه دائمًا.",
+          "arz": "المشروع العام ممكن يدير خسارة مقصودة لما الخدمة تكون منفعة عامة: النقل الريفي أو المية أو الكهربا في المناطق النائية. والإجابة الامتحانية بتفصل الخسارة التجارية عن المكسب الاجتماعي، وبعدين تسأل مين بيدفع الفرق، لأن فيه حد بيدفعه دايمًا."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Keep the three forms apart by asking one question each: who owns it, who decides, and where does the surplus go? A business: owners, owners decide, surplus to owners. A cooperative: members, one member one vote, surplus to members by use. A non-profit: no owners, a board, surplus to the mission. That grid answers almost any comparison question in this unit.",
+          "ar": "افصل الصور الثلاث بسؤال واحد لكل منها: من يملكها، ومن يقرر، وإلى أين يذهب الفائض؟ فالمنشأة: مالكون، والمالكون يقررون، والفائض للمالكين. والتعاونية: أعضاء، ولكل عضو صوت، والفائض للأعضاء بحسب استخدامهم. وغير الهادفة للربح: لا مالكين، ومجلس إدارة، والفائض للرسالة. وهذا الجدول يجيب عن معظم أسئلة المقارنة في هذه الوحدة.",
+          "arz": "افصل الصور التلاتة بسؤال واحد لكل واحدة: مين بيملكها، ومين بيقرر، والفايض بيروح فين؟ المنشأة: مالكين، والمالكين بيقرروا، والفايض للمالكين. التعاونية: أعضاء، ولكل عضو صوت، والفايض للأعضاء حسب استخدامهم. وغير الهادفة للربح: مفيش مالكين، ومجلس إدارة، والفايض للرسالة. والجدول ده بيجاوب على أغلب أسئلة المقارنة في الوحدة دي."
+        }
+      }
+    ],
+    "quizIds": [
+      "business.sec2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "business.sec2.u3.l1",
+    "subjectId": "business",
+    "gradeId": "secondary-2",
+    "unitId": "business.sec2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Objectives: profit, survival and growth",
+      "ar": "الأهداف: الربح والاستمرار والنمو",
+      "arz": "الأهداف: الربح والاستمرار والنمو"
+    },
+    "learningObjectives": {
+      "en": [
+        "Rank a business's objectives and explain why survival can outrank profit in a bad year.",
+        "Turn a vague aim into a measurable objective.",
+        "Distinguish profit from cash and from turnover."
+      ],
+      "ar": [
+        "ترتيب أهداف المنشأة وبيان سبب تقدم الاستمرار على الربح في سنة سيئة.",
+        "تحويل هدف غامض إلى هدف قابل للقياس.",
+        "التمييز بين الربح والنقد وحجم الأعمال."
+      ],
+      "arz": [
+        "ترتب أهداف المنشأة وتقول ليه الاستمرار بيسبق الربح في سنة وحشة.",
+        "تحوّل هدف غامض لهدف ممكن يتقاس.",
+        "تفرّق بين الربح والكاش وحجم الأعمال."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Objectives form a ladder. Survival is the first rung: cover costs and stay open. Profit is the second: earn more than you spend over a period. Growth is the third: more customers, more capacity or more products. A business in a crisis drops to the lowest rung on purpose, accepting a loss this year to stay alive for the next one. That is a decision, not a failure of ambition, and an exam answer should say so.",
+          "ar": "تتشكل الأهداف في سلّم. الاستمرار الدرجة الأولى: تغطية التكاليف والبقاء. والربح الدرجة الثانية: أن تكسب أكثر مما تنفق خلال فترة. والنمو الدرجة الثالثة: عملاء أكثر أو طاقة أكبر أو منتجات أكثر. والمنشأة في أزمة تهبط إلى الدرجة الدنيا عمدًا، فتقبل خسارة هذا العام لتبقى في العام التالي. وذلك قرار لا فشل طموح، وعلى الإجابة الامتحانية أن تقول ذلك.",
+          "arz": "الأهداف سلم. الاستمرار الدرجة الأولى: تغطي التكاليف وتفضل شغال. والربح الدرجة التانية: تكسب أكتر مما تصرف في فترة. والنمو الدرجة التالتة: عملاء أكتر أو طاقة أكبر أو منتجات أكتر. والمنشأة في أزمة بتنزل لأول درجة بقصد، فتقبل خسارة السنة دي عشان تفضل للسنة اللي بعدها. وده قرار مش فشل طموح، والإجابة الامتحانية لازم تقول كده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A vague aim is not an objective. 'Improve customer service' cannot be measured or finished; 'answer every complaint within 24 hours by March' can. A usable objective names the measure, the target and the date, and it is assigned to a person. Without those four, the statement is a hope that everyone agrees with and nobody is accountable for.",
+          "ar": "الهدف الغامض ليس هدفًا. فقول «تحسين خدمة العملاء» لا يمكن قياسه ولا إنهاؤه، أما «الرد على كل شكوى خلال 24 ساعة بحلول مارس» فيمكن. والهدف الصالح يسمّي المقياس والمستهدف والتاريخ، ويُسند إلى شخص. وبدون هذه الأربعة تكون العبارة أمنية يوافق عليها الجميع ولا يحاسب عليها أحد.",
+          "arz": "الهدف الغامض مش هدف. «تحسين خدمة العملاء» مش ممكن يتقاس ولا يخلص، أما «الرد على كل شكوى في خلال 24 ساعة بحلول مارس» فيقدر. والهدف الصالح بيسمّي المقياس والمستهدف والتاريخ، وبيتسند لشخص. ومن غير الأربعة دول العبارة أمنية الكل بيوافق عليها ومحدش بيتحاسب عليها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Three numbers that students confuse: turnover is the total sold, profit is what remains after costs, and cash is what is available today. A shop can have high turnover, a healthy profit and no cash, because it sold on credit. Name which number the question is about before calculating.",
+          "ar": "ثلاثة أرقام يخلطها الطلاب: حجم الأعمال هو إجمالي المبيعات، والربح ما يتبقى بعد التكاليف، والنقد ما هو متاح اليوم. فقد يكون للمتجر حجم أعمال كبير وربح سليم ولا نقد، لأنه باع بالأجل. سمِّ الرقم الذي يسأل عنه السؤال قبل أن تحسب.",
+          "arz": "تلات أرقام الطلبة بيخلطوهم: حجم الأعمال هو إجمالي المبيعات، والربح اللي بيفضل بعد التكاليف، والكاش اللي متاح النهارده. المحل ممكن يكون مبيعاته كبيرة وربحه سليم ومفيش كاش، لأنه باع بالأجل. سمّي الرقم اللي السؤال بيسأل عنه قبل ما تحسب."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Growth has a cost that the unit expects you to mention. More customers may need more staff, more stock and more space, all paid before the new revenue arrives. That is why some businesses deliberately refuse an order they cannot finance. 'Growth that kills' is not a slogan; it is the ordinary result of expanding faster than the cash cycle allows.",
+          "ar": "للنمو كلفة تتوقع الوحدة ذكرها. فالمزيد من العملاء قد يحتاج موظفين أكثر ومخزونًا أكبر ومساحة أكبر، وكلها تُدفع قبل وصول الإيراد الجديد. ولهذا ترفض بعض المنشآت عمدًا طلبًا لا تستطيع تمويله. و«نمو يقتل» ليس شعارًا، بل نتيجة معتادة للتوسع أسرع مما تسمح به دورة النقد.",
+          "arz": "للنمو تمن الوحدة بتتوقع منك تقوله. عملاء أكتر ممكن يحتاجوا موظفين أكتر ومخزون أكبر ومساحة أكبر، وكلهم بيتدفعوا قبل ما الإيراد الجديد يوصل. وعشان كده منشآت بترفض بقصد طلب مش قادرة تموّله. و«نمو بيقتل» مش شعار، ده نتيجة معتادة للتوسع أسرع من دورة الكاش."
+        }
+      }
+    ],
+    "quizIds": [
+      "business.sec2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "business.sec2.u3.l2",
+    "subjectId": "business",
+    "gradeId": "secondary-2",
+    "unitId": "business.sec2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Stakeholders and balancing interests",
+      "ar": "أصحاب المصلحة وتوازن المصالح",
+      "arz": "أصحاب المصلحة وتوازن المصالح"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify a business's stakeholders and what each one wants.",
+        "Explain why two stakeholders can both be legitimate and in conflict.",
+        "Propose a decision that balances two competing interests, with the trade-off stated."
+      ],
+      "ar": [
+        "تحديد أصحاب المصلحة في المنشأة وما يريده كل منهم.",
+        "تفسير كيف يكون صاحبا مصلحة محقين ومتعارضين معًا.",
+        "اقتراح قرار يوازن بين مصلحتين متعارضتين مع بيان المقايضة."
+      ],
+      "arz": [
+        "تحدد أصحاب المصلحة في المنشأة وكل واحد عايز إيه.",
+        "تفسّر إزاي صاحبين مصلحة ممكن يبقوا الاتنين على حق ومتعارضين.",
+        "تقترح قرار بيوازن بين مصلحتين متعارضتين مع بيان المقايضة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A stakeholder is anyone affected by the business or able to affect it. Owners want profit and growth. Employees want wages, security and fair treatment. Customers want quality at a price they accept. Suppliers want to be paid on time. The local community wants jobs and no pollution. Government wants taxes and compliance. Each of those is a legitimate claim, and that is the point of the unit.",
+          "ar": "صاحب المصلحة كل من يتأثر بالمنشأة أو يستطيع التأثير فيها. فالمالكون يريدون الربح والنمو، والموظفون الأجور والأمان والمعاملة العادلة، والعملاء الجودة بسعر يقبلونه، والموردون السداد في موعده، والمجتمع المحلي الوظائف وعدم التلوث، والحكومة الضرائب والالتزام. وكل مطالبة من هذه مشروعة، وهذا مقصود الوحدة.",
+          "arz": "صاحب المصلحة أي حد بيتأثر بالمنشأة أو يقدر يأثر فيها. المالكين عايزين ربح ونمو، والموظفين أجور وأمان ومعاملة عادلة، والعملاء جودة بسعر يقبلوه، والموردين السداد في وقته، والمجتمع المحلي وظايف ومن غير تلوث، والحكومة ضرايب والتزام. وكل مطالبة من دول مشروعة، وده مقصود الوحدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Conflict is normal, not a sign that somebody is wrong. A price cut pleases customers and hurts the margin the owners rely on. Paying suppliers earlier protects the supply chain and takes cash the payroll needs. The useful exam answer does not pick a winner by instinct; it names both interests, states the criterion it is using, and then decides.",
+          "ar": "التعارض طبيعي لا دليل على خطأ أحد. فخفض السعر يرضي العملاء ويضر بالهامش الذي يعتمد عليه المالكون. والسداد المبكر للموردين يحمي سلسلة التوريد ويأخذ نقدًا تحتاجه الأجور. والإجابة المفيدة لا تختار طرفًا بالحدس، بل تسمّي المصلحتين وتعلن المعيار الذي تستخدمه ثم تقرر.",
+          "arz": "التعارض طبيعي مش دليل إن حد غلط. تخفيض السعر بيرضي العملاء وبيضر بالهامش اللي المالكين معتمدين عليه. والسداد المبكر للموردين بيحمي سلسلة التوريد وبياخد كاش الأجور محتاجاه. والإجابة المفيدة مابتختارش طرف بالحدس، بتسمّي المصلحتين وتعلن المعيار اللي بتستخدمه وبعدين تقرر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Rank stakeholders by two axes: how much the decision affects them, and how much power they have over the decision. A decision that hits a low-power group hard is the one that becomes a scandal, so the grid is a risk tool, not only an ethics exercise.",
+          "ar": "رتّب أصحاب المصلحة بمحورين: مقدار تأثرهم بالقرار، ومقدار قوتهم عليه. فالقرار الذي يصيب بشدة جماعة قليلة القوة هو الذي يصبح فضيحة، فالمخطط أداة مخاطر لا تمرين أخلاقي فقط.",
+          "arz": "رتّب أصحاب المصلحة بمحورين: قد إيه القرار بيأثر فيهم، وقد إيه عندهم قوة عليه. القرار اللي بيضرب بشدة جماعة قليلة القوة هو اللي بيبقى فضيحة، فالمخطط أداة مخاطر مش تمرين أخلاقي بس."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A worked decision: a workshop must choose between a cheaper supplier with doubtful labour practices and a costlier one that can be verified. The balanced answer states the trade-off in numbers, proposes a staged switch, and keeps the cheap supplier only if an audit confirms the practice. That answer is better than either slogan, because it makes the cost of the ethical choice visible instead of pretending it does not exist.",
+          "ar": "قرار محلول: ورشة يجب أن تختار بين مورد أرخص ممارساته العمالية مشكوك فيها ومورد أعلى سعرًا يمكن التحقق منه. والإجابة المتوازنة تبيّن المقايضة بالأرقام، وتقترح انتقالًا مرحليًّا، وتُبقي المورد الرخيص فقط إذا أثبت التدقيق ممارسته. وتلك الإجابة أفضل من أي شعار، لأنها تُظهر كلفة الخيار الأخلاقي بدلًا من التظاهر بعدم وجودها.",
+          "arz": "قرار محلول: ورشة لازم تختار بين مورد أرخص ممارساته العمالية مشكوك فيها ومورد أغلى ممكن نتأكد منه. الإجابة المتوازنة بتوضّح المقايضة بالأرقام، وبتقترح انتقال على مراحل، وبتسيب المورد الرخيص بس لو التدقيق أثبت ممارسته. والإجابة دي أحسن من أي شعار، لأنها بتوضّح تمن الاختيار الأخلاقي بدل ما تتظاهر إنه مش موجود."
+        }
+      }
+    ],
+    "quizIds": [
+      "business.sec2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "business.sec2.u4.l1",
+    "subjectId": "business",
+    "gradeId": "secondary-2",
+    "unitId": "business.sec2.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "The internal environment: resources, capabilities and culture",
+      "ar": "البيئة الداخلية: الموارد والقدرات والثقافة",
+      "arz": "البيئة الداخلية: الموارد والقدرات والثقافة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify a business's resources into physical, human, financial and intangible.",
+        "Explain the difference between a resource and a capability.",
+        "Describe how culture affects performance with a concrete example."
+      ],
+      "ar": [
+        "تصنيف موارد المنشأة إلى مادية وبشرية ومالية وغير ملموسة.",
+        "تفسير الفرق بين المورد والقدرة.",
+        "وصف أثر الثقافة في الأداء بمثال ملموس."
+      ],
+      "arz": [
+        "تصنّف موارد المنشأة لمادية وبشرية ومالية وغير ملموسة.",
+        "تفسّر الفرق بين المورد والقدرة.",
+        "توصف أثر الثقافة في الأداء بمثال ملموس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The internal environment is what the business controls. Resources come in four kinds: physical (machines, location), human (skills, experience), financial (cash, credit) and intangible (brand, reputation, patents, data). Intangible resources are the ones students forget and the ones hardest for a competitor to copy, which is why a brand built over ten years can outweigh a newer machine.",
+          "ar": "البيئة الداخلية ما تتحكم فيه المنشأة. والموارد أربعة أنواع: مادية (الآلات والموقع)، وبشرية (المهارات والخبرة)، ومالية (النقد والائتمان)، وغير ملموسة (العلامة والسمعة وبراءات الاختراع والبيانات). والموارد غير الملموسة هي التي ينساها الطلاب وهي الأصعب على المنافس تقليدًا، ولهذا قد ترجح علامة بُنيت في عشر سنوات على آلة أحدث.",
+          "arz": "البيئة الداخلية هي اللي المنشأة بتتحكم فيها. والموارد أربع أنواع: مادية (الماكينات والمكان)، وبشرية (المهارات والخبرة)، ومالية (الكاش والائتمان)، وغير ملموسة (العلامة والسمعة وبراءات الاختراع والبيانات). والموارد غير الملموسة هي اللي الطلبة بينسوها وهي الأصعب على المنافس يقلّدها، وعشان كده علامة اتبنت في عشر سنين ممكن ترجّح على ماكينة أحدث."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A resource is something you have; a capability is something you can do with it, repeatedly. Two bakeries can own the same oven and the same flour, and one produces consistent bread every morning because its process and its people are organized. The capability, not the oven, is the advantage, and it lives in routines rather than in the asset list.",
+          "ar": "المورد شيء تملكه، والقدرة شيء تستطيع فعله به مرارًا. فقد يملك مخبزان الفرن نفسه والدقيق نفسه، وينتج أحدهما خبزًا ثابت الجودة كل صباح لأن عمليته وأشخاصه منظمة. والقدرة لا الفرن هي الميزة، وهي تسكن في الروتين لا في قائمة الأصول.",
+          "arz": "المورد حاجة تملكها، والقدرة حاجة تقدر تعملها بيه مرات. مخبزين ممكن يملكوا نفس الفرن ونفس الدقيق، وواحد منهم بيطلّع عيش ثابت كل صباح لأن عمليته وناسه منظمين. والقدرة مش الفرن هي الميزة، وهي ساكنة في الروتين مش في قايمة الأصول."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Culture is the set of behaviours that get rewarded and tolerated when nobody is watching. If a mistake is punished publicly, employees hide mistakes, and the business learns late. If a mistake is reported and fixed, the business learns early. One sentence about reward and punishment is worth a page about values posters.",
+          "ar": "الثقافة مجموعة السلوكيات التي تُكافأ وتُتسامح حين لا يراقب أحد. فإن عوقب الخطأ علنًا أخفى الموظفون الأخطاء وتعلمت المنشأة متأخرة، وإن أُبلغ عن الخطأ وأُصلح تعلمت مبكرًا. وجملة واحدة عن الثواب والعقاب تساوي صفحة عن ملصقات القيم.",
+          "arz": "الثقافة مجموعة السلوكيات اللي بتتكافأ وبتتسامح لما محدش بيراقب. لو الغلط اتعاقب علنًا الموظفين بيخفوا الغلطات والمنشأة بتتعلم متأخر، ولو الغلط اتبلّغ عنه واتصلح بتتعلم بدري. وجملة واحدة عن الثواب والعقاب تساوي صفحة ملصقات قيم."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Internal analysis is not a list of strengths. A strength matters only if it fits the outside: a very efficient workshop is a strength when demand exists and a liability when it does not, because fixed costs keep running. That is why this unit sits immediately before the external environment in the book.",
+          "ar": "التحليل الداخلي ليس قائمة نقاط قوة. فالقوة لا تهم إلا إذا لاءمت الخارج: فالورشة الفائقة الكفاءة قوة عند وجود طلب وعبء عند غيابه، لأن التكاليف الثابتة تستمر. ولهذا تقع هذه الوحدة في الكتاب قبل البيئة الخارجية مباشرة.",
+          "arz": "التحليل الداخلي مش قايمة نقاط قوة. القوة مالهاش لازمة إلا لو ناسبت الخارج: الورشة الفائقة الكفاءة قوة لما فيه طلب وعبء لما مفيش، لأن التكاليف الثابتة بتكمل. وعشان كده الوحدة دي في الكتاب قبل البيئة الخارجية على طول."
+        }
+      }
+    ],
+    "quizIds": [
+      "business.sec2.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "business.sec2.u4.l2",
+    "subjectId": "business",
+    "gradeId": "secondary-2",
+    "unitId": "business.sec2.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "The external environment and competition",
+      "ar": "البيئة الخارجية والمنافسة",
+      "arz": "البيئة الخارجية والمنافسة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Scan an environment under six headings and trace one change into one decision.",
+        "Explain how one external change reaches a specific business.",
+        "Describe the five competitive forces at a simple level."
+      ],
+      "ar": [
+        "مسح البيئة تحت ستة محاور وتتبع تغيّر واحد إلى قرار واحد.",
+        "تفسير كيف يصل تغيّر خارجي واحد إلى منشأة بعينها.",
+        "وصف القوى التنافسية الخمس بمستوى بسيط."
+      ],
+      "arz": [
+        "تمسح البيئة تحت ست محاور وتتابع تغيير واحد لقرار واحد.",
+        "تفسّر تغيير خارجي واحد بيوصل إزاي لمنشأة معينة.",
+        "توصف القوى التنافسية الخمس بشكل بسيط."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The external environment is what the business cannot control but must read. Six headings cover it: political, economic, social, technological, environmental and legal. The point is not to list them but to trace one change into one decision. A rise in fuel prices is economic; it raises delivery cost, which raises the price of the product, which may lose the customers who were buying on price.",
+          "ar": "البيئة الخارجية ما لا تتحكم فيه المنشأة لكن يجب أن تقرأه. وتغطيها ستة محاور: السياسي والاقتصادي والاجتماعي والتقني والبيئي والقانوني. والمقصود ليس سردها بل تتبع تغيّر واحد إلى قرار واحد. فارتفاع أسعار الوقود اقتصادي؛ يرفع كلفة التوصيل، فترفع سعر المنتج، فيخسر العملاء الذين كانوا يشترون بالسعر.",
+          "arz": "البيئة الخارجية هي اللي المنشأة مابتتحكمش فيها بس لازم تقراها. وبتغطيها ست محاور: السياسي والاقتصادي والاجتماعي والتقني والبيئي والقانوني. والمقصود مش سردهم لكن تتبع تغيير واحد لقرار واحد. ارتفاع أسعار البنزين اقتصادي؛ بيرفع تكلفة التوصيل، فبيرفع سعر المنتج، فبيخسر العملاء اللي كانوا بيشتروا بالسعر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Competition is not only the shop next door. Five forces decide how much profit is available in an activity: rivalry among existing competitors, the threat of new entrants, the threat of substitutes, the bargaining power of suppliers and the bargaining power of customers. A business in an activity where all five are strong will struggle to earn, however well it is managed.",
+          "ar": "المنافسة ليست المتجر المجاور فقط. خمس قوى تحدد مقدار الربح المتاح في نشاط ما: حدة المنافسة القائمة، وخطر الداخلين الجدد، وخطر البدائل، وقوة تفاوض الموردين، وقوة تفاوض العملاء. والمنشأة في نشاط تشتد فيه الخمس جميعًا ستجد صعوبة في الكسب مهما أحسنت الإدارة.",
+          "arz": "المنافسة مش المحل اللي جنبك بس. خمس قوى بتحدد قد إيه الربح متاح في نشاط: حدة المنافسة القايمة، وخطر الداخلين الجدد، وخطر البدائل، وقوة تفاوض الموردين، وقوة تفاوض العملاء. والمنشأة في نشاط الخمسة كلهم فيه أقوياء هتلاقي صعوبة تكسب مهما أحسنت الإدارة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two forces are the ones students skip and examiners look for: substitutes and supplier power. A substitute is not a competitor: tea and coffee compete, and so do a phone call and a bus ride. Supplier power matters when one supplier controls something you cannot replace.",
+          "ar": "قوتان يهملهما الطلاب ويبحث عنهما المصححون: البدائل وقوة الموردين. فالبديل ليس منافسًا: الشاي والقهوة يتنافسان، وكذلك مكالمة هاتفية ورحلة حافلة. وقوة المورد تهم عندما يتحكم مورد واحد في شيء لا يمكن استبداله.",
+          "arz": "قوتين الطلبة بيسيبوهم والمصححين بيدوروا عليهم: البدائل وقوة الموردين. البديل مش منافس: الشاي والقهوة بيتنافسوا، وكمان مكالمة ورحلة أتوبيس. وقوة المورد بتهم لما مورد واحد بيتحكم في حاجة مفيش بديل ليها."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A scanning habit that works in an exam: take the change, name the cost or the opportunity it creates, and say which decision it forces. 'Inflation rises' is a fact; 'inflation raises our wage bill, so we either raise prices or accept a lower margin, and raising prices loses the price-sensitive customers' is an analysis. The second sentence is what the marks are for.",
+          "ar": "عادة مسح تنفع في الامتحان: خذ التغيّر، وسمِّ الكلفة أو الفرصة التي يخلقها، وقل أي قرار يفرضه. فقول «التضخم يرتفع» حقيقة، أما «التضخم يرفع فاتورة أجورنا، فإما نرفع الأسعار أو نقبل هامشًا أقل، ورفع الأسعار يخسر العملاء الحساسين للسعر» فتحليل. والجملة الثانية هي ما تُمنح له الدرجات.",
+          "arz": "عادة مسح تنفع في الامتحان: خد التغيير، وسمّي التكلفة أو الفرصة اللي بيعملها، وقول أي قرار بيفرضه. «التضخم بيعلى» حقيقة، أما «التضخم بيرفع فاتورة الأجور، فيا إحنا نرفع الأسعار يا نقبل هامش أقل، ورفع الأسعار بيخسر العملاء الحساسين للسعر» فتحليل. والجملة التانية هي اللي بتاخد الدرجات."
+        }
+      }
+    ],
+    "quizIds": [
+      "business.sec2.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "business.sec2.u5.l1",
+    "subjectId": "business",
+    "gradeId": "secondary-2",
+    "unitId": "business.sec2.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "The functions of management",
+      "ar": "وظائف الإدارة",
+      "arz": "وظايف الإدارة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the four management functions and give an example of each.",
+        "Explain why controlling is not the same as mistrusting people.",
+        "Show how a missing function shows up as a symptom."
+      ],
+      "ar": [
+        "تسمية وظائف الإدارة الأربع وإعطاء مثال لكل منها.",
+        "تفسير اختلاف الرقابة عن عدم الثقة بالناس.",
+        "بيان كيف تظهر الوظيفة الناقصة في صورة عرض."
+      ],
+      "arz": [
+        "تسمّي وظايف الإدارة الأربع وتدي مثال لكل واحدة.",
+        "تفسّر اختلاف الرقابة عن عدم الثقة في الناس.",
+        "تقول الوظيفة الناقصة بتظهر إزاي في صورة عرض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Management is four functions, not a title. Planning decides what to achieve and how: this month we answer every complaint within a day. Organizing arranges who does what with which resources. Leading gets people to actually do it. Controlling compares results with the plan and corrects. The four run in a loop, because the correction feeds the next plan.",
+          "ar": "الإدارة أربع وظائف لا لقب. فالتخطيط يقرر ما يُنجز وكيف: هذا الشهر نرد على كل شكوى في يوم. والتنظيم يرتب من يفعل ماذا وبأي موارد. والقيادة تحمل الناس على الفعل فعليًّا. والرقابة تقارن النتائج بالخطة وتصحح. والوظائف الأربع تدور في حلقة، لأن التصحيح يغذي الخطة التالية.",
+          "arz": "الإدارة أربع وظايف مش لقب. التخطيط بيقرر نعمل إيه وإزاي: الشهر ده نرد على كل شكوى في يوم. والتنظيم بيرتب مين بيعمل إيه وبأنهي موارد. والقيادة بتخلّي الناس تعمل فعلًا. والرقابة بتقارن النتايج بالخطة وتصحح. والأربعة بيلفوا في حلقة، لأن التصحيح بيغذّي الخطة اللي بعدها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Controlling is the function students misread as suspicion. It is measurement: a weekly count of complaints answered within a day, compared with the target, and a decision about what to change. A manager who does not measure is not trusting, they are uninformed, and the team finds out too late that the target was missed.",
+          "ar": "الرقابة هي الوظيفة التي يسيء الطلاب فهمها كشك. إنها قياس: عدد أسبوعي للشكاوى التي رُد عليها في يوم، مقارنة بالمستهدف، وقرار بما يجب تغييره. والمدير الذي لا يقيس ليس واثقًا بل غير مطّلع، ويكتشف الفريق متأخرًا أن المستهدف لم يتحقق.",
+          "arz": "الرقابة هي الوظيفة اللي الطلبة بيفهموها غلط كشك. هي قياس: عدد أسبوعي للشكاوى اللي اترد عليها في يوم، مقارنة بالمستهدف، وقرار بتغيّر إيه. والمدير اللي مابيقيسش مش واثق، هو مش عارف، والفريق بيكتشف متأخر إن المستهدف ماتحققش."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Diagnose a missing function from the symptom. Everyone busy but nothing finished: planning is missing. Work repeated because two people did it: organizing. Plans written and never followed: leading. The same mistake recurring for months: controlling. That mapping is worth more in an exam than a definition.",
+          "ar": "شخّص الوظيفة الناقصة من العرض. فالجميع مشغول ولا شيء يُنجز: التخطيط ناقص. والعمل يتكرر لأن شخصين فعلاه: التنظيم. وخطط تُكتب ولا تُتبع: القيادة. والخطأ نفسه يتكرر شهورًا: الرقابة. وهذا الربط أنفع في الامتحان من تعريف.",
+          "arz": "شخّص الوظيفة الناقصة من العرض. الكل مشغول ومفيش حاجة بتخلص: التخطيط ناقص. الشغل بيتكرر لأن اتنين عملوه: التنظيم. خطط بتتكتب ومابتتتبعش: القيادة. نفس الغلطة بتتكرر شهور: الرقابة. والربط ده أنفع في الامتحان من التعريف."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "The four functions scale down as well as up. A three-person workshop still plans next week, organizes who cuts and who assembles, leads by example and checks the output. What changes with size is the formality: written plans, job descriptions and reports. The functions do not change; the paperwork does.",
+          "ar": "الوظائف الأربع تصغر كما تكبر. فالورشة ذات الثلاثة أفراد ما تزال تخطط للأسبوع القادم، وتنظم من يقطع ومن يجمع، وتقود بالقدوة، وتفحص المخرج. والذي يتغيّر بالحجم هو الشكلية: خطط مكتوبة ووصف وظائف وتقارير. أما الوظائف فلا تتغيّر، بل الأوراق.",
+          "arz": "الوظايف الأربعة بتصغر زي ما بتكبر. ورشة بتلات أفراد لسه بتخطط للأسبوع الجاي، وبتنظم مين بيقطع ومين بيجمّع، وبتقود بالقدوة، وبتفحص المخرج. واللي بيتغيّر بالحجم هو الرسميات: خطط مكتوبة ووصف وظايف وتقارير. أما الوظايف فمابتتغيّرش، الورق هو اللي بيتغيّر."
+        }
+      }
+    ],
+    "quizIds": [
+      "business.sec2.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "business.sec2.u5.l2",
+    "subjectId": "business",
+    "gradeId": "secondary-2",
+    "unitId": "business.sec2.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "Leadership and teams",
+      "ar": "القيادة والفرق",
+      "arz": "القيادة والفرق"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare autocratic, democratic and delegating styles and say when each fits.",
+        "Explain the difference between a manager and a leader.",
+        "Name two things that make a team work and one that destroys it."
+      ],
+      "ar": [
+        "المقارنة بين النمط التسلطي والديمقراطي والمفوّض وبيان متى يناسب كل منها.",
+        "تفسير الفرق بين المدير والقائد.",
+        "تسمية أمرين يجعلان الفريق ناجحًا وواحد يهدمه."
+      ],
+      "arz": [
+        "تقارن بين النمط التسلطي والديمقراطي والمفوّض وإمتى يناسب كل واحد.",
+        "تفسّر الفرق بين المدير والقائد.",
+        "تسمّي حاجتين بيخلّوا الفريق ناجح وحاجة بتهدمه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Three styles cover most situations. Autocratic: the leader decides and tells. It is fast and correct in a fire, and it wastes the knowledge of the team over months. Democratic: the leader asks, then decides. Slower, better decisions when information is spread out. Delegating: the leader sets the outcome and lets the team choose the method, which only works with people who are competent and motivated.",
+          "ar": "ثلاثة أنماط تغطي معظم المواقف. التسلطي: يقرر القائد ويبلّغ، وهو سريع وصحيح في حالة طارئة، ويهدر معرفة الفريق على مدى شهور. والديمقراطي: يسأل القائد ثم يقرر، وهو أبطأ وأفضل قرارًا حين تكون المعلومة موزعة. والمفوّض: يحدد القائد النتيجة ويترك للفريق اختيار الطريقة، ولا ينجح إلا مع أشخاص أكفاء ومتحمسين.",
+          "arz": "تلات أنماط بتغطي معظم المواقف. التسلطي: القائد بيقرر وبيبلّغ، وهو سريع وصح في حالة طارئة، وبيضيّع معرفة الفريق على مدى شهور. والديمقراطي: القائد بيسأل وبعدين يقرر، وهو أبطأ وأحسن قرار لما المعلومة موزعة. والمفوّض: القائد بيحدد النتيجة ويسيب الفريق يختار الطريقة، ومابينجحش غير مع ناس أكفاء ومتحمسين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A manager is defined by position and a leader by effect. A manager is responsible for resources and results; a leader changes what people believe is possible and worth doing. The two overlap in good organisations and separate in bad ones, which is why a team can be well administered and still go nowhere.",
+          "ar": "يُعرَّف المدير بالموقع والقائد بالأثر. فالمدير مسؤول عن الموارد والنتائج، والقائد يغيّر ما يعتقده الناس ممكنًا ومستحقًّا. والاثنان يتداخلان في المنظمات الجيدة وينفصلان في السيئة، ولهذا قد يُدار الفريق إدارة جيدة ولا يذهب إلى أي مكان.",
+          "arz": "المدير بيتعرّف بالمكان والقائد بالأثر. المدير مسؤول عن الموارد والنتائج، والقائد بيغيّر اللي الناس شايفينه ممكن ومستاهل. والاتنين بيتداخلوا في المنظمات الكويسة وبيتفصلوا في الوحشة، وعشان كده الفريق ممكن يتدار إدارة كويسة وميوصلش لحتة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two things make a team work: a clear shared goal and defined roles. One thing destroys it: unclear accountability, where everybody is responsible for a task and therefore nobody is. If two people can each assume the other did it, the task will not be done.",
+          "ar": "أمران يجعلان الفريق يعمل: هدف مشترك واضح وأدوار محددة. وأمر واحد يهدمه: مسؤولية غير واضحة، حيث الجميع مسؤول عن مهمة فلا أحد مسؤول. فإن استطاع شخصان أن يفترض كل منهما أن الآخر فعلها، فلن تُنجز المهمة.",
+          "arz": "حاجتين بيخلّوا الفريق يشتغل: هدف مشترك واضح وأدوار محددة. وحاجة واحدة بتهدمه: مسؤولية مش واضحة، الكل مسؤول عن مهمة فمحدش مسؤول. لو اتنين كل واحد فيهم يفترض إن التاني عملها، المهمة مش هتتعمل."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Motivation has two layers worth naming. The first is the pay and conditions, which prevent dissatisfaction but do not create enthusiasm. The second is the work itself: a task that is clear, achievable and visibly useful. Raising pay alone fixes a complaint for a month; changing what a person is asked to do can fix it for a year.",
+          "ar": "للتحفيز طبقتان تستحقان التسمية. الأولى الأجر والظروف، وهي تمنع عدم الرضا ولا تخلق الحماس. والثانية العمل نفسه: مهمة واضحة وقابلة للتحقيق ونافعة بشكل ظاهر. فرفع الأجر وحده يعالج شكوى شهرًا، أما تغيير ما يُطلب من الشخص فقد يعالجها عامًا.",
+          "arz": "للتحفيز طبقتين يستاهلوا التسمية. الأولى الأجر والظروف، ودي بتمنع عدم الرضا ومابتعملش حماس. والتانية الشغل نفسه: مهمة واضحة وممكن تتعمل ونافعة بشكل باين. رفع الأجر لوحده بيعالج شكوى شهر، أما تغيير اللي بيتطلب من الشخص فقد يعالجها سنة."
+        }
+      }
+    ],
+    "quizIds": [
+      "business.sec2.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

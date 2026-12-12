@@ -1,0 +1,772 @@
+[
+  {
+    "id": "programming.sec2.u1.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-2",
+    "unitId": "programming.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "The evolution of information technology and social change",
+      "ar": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+      "arz": "تطور تكنولوجيا المعلومات والتحول الاجتماعي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the main stages of information technology and what changed in each.",
+        "Give an example of a social change produced by a technology shift.",
+        "Explain the digital divide and why it matters for policy."
+      ],
+      "ar": [
+        "وصف المراحل الرئيسة لتطور تكنولوجيا المعلومات وما تغيّر في كل منها.",
+        "إعطاء مثال على تحول اجتماعي أنتجه تحول تقني.",
+        "تفسير الفجوة الرقمية وأهميتها للسياسة العامة."
+      ],
+      "arz": [
+        "توصف المراحل الأساسية لتطور تكنولوجيا المعلومات وكل مرحلة غيّرت إيه.",
+        "تدي مثال على تحول اجتماعي عمله تحول تقني.",
+        "تفسّر الفجوة الرقمية وليه مهمة للسياسة العامة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Information technology moved in stages, and each stage changed who could use computing. The mainframe era put computing in large institutions, because a computer filled a room and only specialists could operate it. The personal computer moved it to homes and offices. The internet connected those machines, and the smartphone put a networked computer in almost every pocket. Each step lowered the price of participation and widened who could publish, not only consume.",
+          "ar": "تطورت تكنولوجيا المعلومات على مراحل، وكل مرحلة غيّرت من يستطيع استخدام الحوسبة. فعهد الحاسبات المركزية وضع الحوسبة في مؤسسات كبيرة، لأن الحاسب كان يشغل غرفة ولا يشغله إلا متخصصون. ثم نقل الحاسب الشخصي الحوسبة إلى البيوت والمكاتب. وربط الإنترنت تلك الأجهزة، ووضع الهاتف الذكي حاسبًا متصلًا في كل جيب تقريبًا. وكل خطوة خفّضت كلفة المشاركة ووسّعت من يستطيع النشر لا الاستهلاك فقط.",
+          "arz": "تكنولوجيا المعلومات اتطورت على مراحل، وكل مرحلة غيّرت مين يقدر يستخدم الحوسبة. عهد الحاسبات المركزية حط الحوسبة في مؤسسات كبيرة، لأن الحاسب كان بياخد أوضة ومحدش بيشغّله غير المتخصصين. وبعدها الحاسب الشخصي نقلها للبيوت والمكاتب. والإنترنت وصّل الأجهزة دي، والموبايل الذكي حط حاسب متصل في كل جيب تقريبًا. وكل خطوة قلّلت تمن المشاركة ووسّعت مين يقدر ينشر مش بس يستهلك."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The social change follows the technical change with a delay. Work changed shape: remote work, gig platforms and continuous messaging moved the boundary between work time and home time. Commerce changed: local shops now compete with a search result. Knowledge changed: a student can reach a lecture from anywhere, and can also reach a rumour formatted like a lecture. That last point is why digital literacy became a school subject rather than an optional skill.",
+          "ar": "يأتي التحول الاجتماعي بعد التحول التقني بفترة. فتغيّرت صورة العمل: العمل عن بُعد والمنصات والرسائل المستمرة حرّكت الحد بين وقت العمل ووقت البيت. وتغيّرت التجارة: فالمتاجر المحلية تنافس الآن نتيجة بحث. وتغيّرت المعرفة: فالطالب يصل إلى محاضرة من أي مكان، ويصل أيضًا إلى إشاعة منسقة كأنها محاضرة. ولهذا صارت الثقافة الرقمية مادة دراسية لا مهارة اختيارية.",
+          "arz": "التحول الاجتماعي بييجي بعد التحول التقني بفترة. شكل الشغل اتغيّر: الشغل عن بعد والمنصات والرسايل المستمرة حرّكت الحد بين وقت الشغل ووقت البيت. والتجارة اتغيّرت: المحلات المحلية بقت بتنافس نتيجة بحث. والمعرفة اتغيّرت: الطالب بيوصل لمحاضرة من أي مكان، وبيوصل كمان لإشاعة متنسقة كأنها محاضرة. وعشان كده الثقافة الرقمية بقت مادة دراسية مش مهارة اختيارية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The digital divide has three layers: access (do you have a device and a connection), skills (can you use it for something useful), and outcomes (does using it improve your life). A policy that only distributes devices addresses the first layer and is often surprised by the other two.",
+          "ar": "للفجوة الرقمية ثلاث طبقات: الوصول (هل لديك جهاز واتصال)، والمهارات (هل تستطيع استخدامه في شيء مفيد)، والنتائج (هل يحسّن استخدامه حياتك). والسياسة التي توزّع الأجهزة فقط تعالج الطبقة الأولى وتُفاجأ بالطبقتين الأخريين.",
+          "arz": "الفجوة الرقمية ليها تلات طبقات: الوصول (عندك جهاز واتصال؟)، والمهارات (تعرف تستخدمه في حاجة مفيدة؟)، والنتايج (استخدامه بيحسّن حياتك؟). والسياسة اللي بتوزّع أجهزة بس بتحل الطبقة الأولى وبتتفاجئ بالتانيين."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "One exam-ready example: the shift from paper queues to online government services. It saves time for anyone with a smartphone, a stable connection and the literacy to follow a form. For an elderly person without those, it can remove a service that used to be reachable in person. The technology is neutral; the design decision about keeping an offline route is not. Naming that decision is what turns a description into an analysis.",
+          "ar": "مثال جاهز للامتحان: الانتقال من الطوابير الورقية إلى الخدمات الحكومية الإلكترونية. فهو يوفّر الوقت لمن لديه هاتف واتصال مستقر وقدرة على متابعة استمارة. أما المسنّ الذي يفتقد ذلك فقد تُسحب منه خدمة كانت متاحة بالحضور. فالتقنية محايدة، لكن قرار التصميم بشأن الإبقاء على مسار غير إلكتروني ليس محايدًا. وتسمية ذلك القرار هي ما يحوّل الوصف إلى تحليل.",
+          "arz": "مثال جاهز للامتحان: الانتقال من الطوابير الورقية للخدمات الحكومية الإلكترونية. بيوفّر وقت لأي حد عنده موبايل واتصال ثابت وقدرة يتابع استمارة. أما واحد كبير ماعندهوش ده، ممكن تتشال منه خدمة كانت متاحة بالحضور. التقنية محايدة، لكن قرار التصميم إن فيه مسار غير إلكتروني مش محايد. وتسمية القرار ده هي اللي بتحوّل الوصف لتحليل."
+        }
+      }
+    ],
+    "quizIds": [
+      "programming.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "programming.sec2.u1.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-2",
+    "unitId": "programming.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "How artificial intelligence works",
+      "ar": "كيف يعمل الذكاء الاصطناعي",
+      "arz": "كيف يعمل الذكاء الاصطناعي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the data-model-prediction cycle in plain language.",
+        "Explain what training data and labels are, and what happens when they are biased.",
+        "Distinguish a rule-based program from a learned model."
+      ],
+      "ar": [
+        "وصف دورة البيانات والنموذج والتنبؤ بلغة بسيطة.",
+        "تفسير معنى بيانات التدريب والتسميات وما يحدث عند تحيّزها.",
+        "التمييز بين برنامج قائم على القواعد ونموذج متعلم."
+      ],
+      "arz": [
+        "توصف دورة البيانات والنموذج والتوقع بكلام بسيط.",
+        "تفسّر معنى بيانات التدريب والتسميات وبيحصل إيه لما تبقى متحيزة.",
+        "تفرّق بين برنامج بالقواعد ونموذج متعلم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A conventional program is a list of rules a person writes: if the total is above 100, apply the discount. A learned model is different. You show it many examples with the right answer attached, and it adjusts internal numbers until its answers match those examples. The examples are the training data, and the attached answers are the labels. Nobody writes the rule; the rule is a pattern extracted from the examples.",
+          "ar": "البرنامج التقليدي قائمة قواعد يكتبها إنسان: إذا تجاوز الإجمالي 100 فطبّق الخصم. أما النموذج المتعلّم فمختلف. تعرض عليه أمثلة كثيرة مرفقة بالإجابة الصحيحة، فيعدّل أرقامًا داخلية حتى تطابق إجاباته تلك الأمثلة. والأمثلة هي بيانات التدريب، والإجابات المرفقة هي التسميات. ولا أحد يكتب القاعدة؛ فالقاعدة نمط مستخرج من الأمثلة.",
+          "arz": "البرنامج العادي قايمة قواعد واحد بيكتبها: لو الإجمالي فوق 100 طبّق الخصم. أما النموذج المتعلّم فمختلف. بتوريه أمثلة كتير ومعاها الإجابة الصح، وهو بيعدّل أرقام جواه لحد ما إجاباته تطابق الأمثلة دي. الأمثلة هي بيانات التدريب، والإجابات اللي معاها هي التسميات. ومحدش بيكتب القاعدة؛ القاعدة نمط مستخرج من الأمثلة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "So the quality of the output is limited by the quality of the examples. If the training data contains mostly one kind of case, the model performs well on that kind and badly on the rest. If the labels carry a human bias, the model learns the bias and then applies it at scale, consistently and invisibly. That is the most important sentence in this unit: a model is not a judge, it is a very fast repetition of what it was shown.",
+          "ar": "إذن جودة المخرجات محدودة بجودة الأمثلة. فإذا كانت بيانات التدريب معظمها من نوع واحد من الحالات أدّى النموذج أداءً جيدًا في ذلك النوع وضعيفًا في غيره. وإذا حملت التسميات تحيّزًا بشريًّا تعلّم النموذج التحيّز ثم طبّقه على نطاق واسع وبانتظام ودون أن يُرى. وهذه أهم جملة في الوحدة: النموذج ليس حكمًا، بل تكرار سريع جدًّا لما عُرض عليه.",
+          "arz": "يعني جودة المخرجات محدودة بجودة الأمثلة. لو بيانات التدريب معظمها نوع واحد من الحالات، النموذج هيبقى كويس في النوع ده ووحش في الباقي. ولو التسميات فيها تحيّز بشري، النموذج بيتعلم التحيّز وبيطبقه على نطاق واسع وبانتظام ومن غير ما يبان. ودي أهم جملة في الوحدة: النموذج مش حكم، هو تكرار سريع جدًا لللي اتعرّض له."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Three questions to ask about any AI system: what data was it trained on, what is it optimising for, and what happens when it is wrong? The first answers whether it can work here, the second whether its goal matches yours, and the third whether you can rely on it.",
+          "ar": "ثلاثة أسئلة تُطرح على أي نظام ذكاء اصطناعي: على أي بيانات دُرِّب، وما الذي يحسّنه، وماذا يحدث حين يخطئ؟ الأول يجيب هل يصلح هنا، والثاني هل هدفه هدفك، والثالث هل يمكن الاعتماد عليه.",
+          "arz": "تلات أسئلة تتسأل عن أي نظام ذكاء اصطناعي: اتدرب على أنهي بيانات، وبيحسّن إيه، وبيحصل إيه لما يغلط؟ الأول بيجاوب يصلح هنا ولا لأ، والتاني هدفه هدفك ولا لأ، والتالت تعتمد عليه ولا لأ."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A worked case: a school uses a model to predict which students will fail, so it can offer help. If it was trained on past results, it learned the patterns of the past, including the effect of poor teaching or a weak internet connection. The model then predicts failure for students in those conditions, and the school may respond by lowering expectations instead of fixing the condition. The technology did its job; the use of it created the harm.",
+          "ar": "حالة محلولة: تستخدم مدرسة نموذجًا للتنبؤ بالطلاب الذين سيرسبون لتقديم المساعدة لهم. فإذا دُرِّب على النتائج السابقة تعلّم أنماط الماضي، ومنها أثر سوء التدريس أو ضعف الاتصال بالإنترنت. ثم يتنبأ النموذج بالرسوب للطلاب في تلك الظروف، وقد تستجيب المدرسة بخفض التوقعات بدل إصلاح الظرف. فقد أدّت التقنية عملها، واستخدامها هو ما أنتج الضرر.",
+          "arz": "حالة محلولة: مدرسة بتستخدم نموذج يتوقع الطلبة اللي هيسقطوا عشان تقدّم لهم مساعدة. لو اتدرب على نتايج الماضي، اتعلم أنماط الماضي، ومنها أثر سوء التدريس أو ضعف الإنترنت. وبعدين النموذج بيتوقع السقوط للطلبة في الظروف دي، والمدرسة ممكن تردّ بتقليل التوقعات بدل ما تصلّح الظرف. التقنية عملت شغلها، واستخدامها هو اللي عمل الضرر."
+        }
+      }
+    ],
+    "quizIds": [
+      "programming.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "programming.sec2.u1.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-2",
+    "unitId": "programming.sec2.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Artificial intelligence in daily life and industry",
+      "ar": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
+      "arz": "الذكاء الاصطناعي في الحياة اليومية والصناعة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name four everyday systems that use AI and the task each performs.",
+        "Distinguish automation from augmentation with an industrial example.",
+        "Explain why predictive maintenance saves money."
+      ],
+      "ar": [
+        "تسمية أربعة أنظمة يومية تستخدم الذكاء الاصطناعي والمهمة التي يؤديها كل منها.",
+        "التمييز بين الأتمتة والتعزيز بمثال صناعي.",
+        "تفسير سبب توفير الصيانة التنبؤية للمال."
+      ],
+      "arz": [
+        "تسمّي أربع أنظمة يومية بتستخدم الذكاء الاصطناعي والمهمة اللي كل واحد بيعملها.",
+        "تفرّق بين الأتمتة والتعزيز بمثال صناعي.",
+        "تفسّر ليه الصيانة التنبؤية بتوفّر فلوس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "You already use several AI systems a day, and each is doing one narrow task. A recommendation list ranks items for you. A translation tool maps one language onto another. A camera app detects faces to focus. A voice assistant converts speech to text. None of them understands in the human sense; each is very good at one pattern-recognition job on a large scale.",
+          "ar": "أنت تستخدم بالفعل عدة أنظمة ذكاء اصطناعي في اليوم، وكل منها يؤدي مهمة ضيقة واحدة. فقائمة التوصيات ترتب العناصر لك، وأداة الترجمة تنقل من لغة إلى أخرى، وتطبيق الكاميرا يكتشف الوجوه للتركيز، والمساعد الصوتي يحوّل الكلام إلى نص. ولا واحد منها يفهم بالمعنى الإنساني؛ كلها بارعة في مهمة واحدة للتعرف على الأنماط على نطاق واسع.",
+          "arz": "إنت أصلًا بتستخدم كذا نظام ذكاء اصطناعي في اليوم، وكل واحد بيعمل مهمة ضيقة واحدة. قايمة الترشيحات بترتب العناصر ليك، وأداة الترجمة بتنقل من لغة للغة، وتطبيق الكاميرا بيكشف الوشوش عشان يركّز، والمساعد الصوتي بيحوّل الكلام لنص. ومفيش واحد فيهم بيفهم بالمعنى الإنساني؛ كلهم شاطرين في مهمة واحدة للتعرف على الأنماط على نطاق واسع."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In industry the distinction that matters is automation against augmentation. Automation replaces the task: a robot arm welds the same joint thousands of times. Augmentation supports a person: a system flags a scan that a radiologist should look at first. Automation is cheaper and less flexible; augmentation keeps judgement with a human and speeds it up. Most real deployments mix the two, and the design question is which decision should never leave human hands.",
+          "ar": "في الصناعة التمييز المهم هو بين الأتمتة والتعزيز. فالأتمتة تحل محل المهمة: ذراع روبوتية تلحم المفصل نفسه آلاف المرات. والتعزيز يدعم إنسانًا: نظام يضع علامة على صورة يجب أن ينظر إليها طبيب الأشعة أولًا. والأتمتة أرخص وأقل مرونة، والتعزيز يحفظ الحكم للإنسان ويسرّعه. ومعظم التطبيقات الحقيقية تمزج الاثنين، وسؤال التصميم هو أي قرار يجب ألا يخرج أبدًا من يد الإنسان.",
+          "arz": "في الصناعة التمييز المهم بين الأتمتة والتعزيز. الأتمتة بتحل محل المهمة: دراع روبوت بيلحم نفس المفصل آلاف المرات. والتعزيز بيدعم إنسان: نظام بيحط علامة على صورة لازم دكتور الأشعة يبص عليها الأول. الأتمتة أرخص وأقل مرونة، والتعزيز بيحفظ الحكم للإنسان وبيسرّعه. وأغلب التطبيقات الحقيقية بتخلط الاتنين، وسؤال التصميم هو أنهي قرار ماينفعش يخرج من إيد الإنسان."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Predictive maintenance is the cleanest industrial example: sensors record vibration and temperature, a model learns what normal looks like, and it warns before a machine fails. The saving is not the repair; it is the stopped production line that never happened.",
+          "ar": "الصيانة التنبؤية أوضح مثال صناعي: تسجل الحساسات الاهتزاز والحرارة، ويتعلم النموذج شكل الحالة الطبيعية، وينذر قبل تعطل الآلة. والوفر ليس في الإصلاح، بل في خط الإنتاج المتوقف الذي لم يحدث.",
+          "arz": "الصيانة التنبؤية أوضح مثال صناعي: الحساسات بتسجل الاهتزاز والحرارة، والنموذج بيتعلم شكل الحالة الطبيعية، وبيحذر قبل ما الماكينة تبوظ. الوفر مش في الإصلاح، الوفر في خط الإنتاج اللي كان هيقف ومشي."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Two limits are worth writing in an exam. First, a model trained on normal conditions fails in unusual ones, which is exactly when you need it. Second, an automated decision can be right on average and wrong for the person in front of it. A useful answer says what the system is good for, where it breaks, and what human check stays in place.",
+          "ar": "حدّان يستحقان الكتابة في الامتحان. الأول أن النموذج المدرب على ظروف عادية يفشل في الظروف غير العادية، وهي بالضبط حين تحتاجه. والثاني أن القرار الآلي قد يكون صحيحًا في المتوسط وخاطئًا للشخص الواقف أمامه. والإجابة المفيدة تبيّن ما يصلح له النظام، وأين ينكسر، وأي فحص بشري يبقى قائمًا.",
+          "arz": "حدّين يستاهلوا يتكتبوا في الامتحان. الأول إن النموذج اللي اتدرب على ظروف عادية بيفشل في الظروف غير العادية، وهي بالظبط لما تكون محتاجه. والتاني إن القرار الآلي ممكن يبقى صح في المتوسط وغلط للشخص اللي قدامه. والإجابة المفيدة بتوضّح النظام يصلح لإيه، وبينكسر فين، وأنهي فحص بشري بيفضل موجود."
+        }
+      }
+    ],
+    "quizIds": [
+      "programming.sec2.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "programming.sec2.u1.l4",
+    "subjectId": "programming",
+    "gradeId": "secondary-2",
+    "unitId": "programming.sec2.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Ethical issues in artificial intelligence",
+      "ar": "القضايا الأخلاقية للذكاء الاصطناعي",
+      "arz": "القضايا الأخلاقية للذكاء الاصطناعي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the main ethical risks: bias, privacy, accountability and deception.",
+        "Ask who is responsible when an automated system causes harm.",
+        "Propose a practical safeguard for a given use of AI."
+      ],
+      "ar": [
+        "تسمية المخاطر الأخلاقية الرئيسة: التحيّز والخصوصية والمسؤولية والتضليل.",
+        "السؤال عن المسؤول عند إحداث نظام آلي لضرر.",
+        "اقتراح ضمانة عملية لاستخدام معين للذكاء الاصطناعي."
+      ],
+      "arz": [
+        "تسمّي المخاطر الأخلاقية الأساسية: التحيّز والخصوصية والمسؤولية والتضليل.",
+        "تسأل مين المسؤول لما نظام آلي يعمل ضرر.",
+        "تقترح ضمانة عملية لاستخدام معين للذكاء الاصطناعي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Four risks cover most of this lesson. Bias: the model repeats a prejudice present in its data. Privacy: training and operation collect personal data, sometimes without consent. Accountability: when a decision is wrong, the system cannot be blamed, so a person or an organisation must be. Deception: generated images, audio and text can make a false claim look like evidence.",
+          "ar": "أربعة مخاطر تغطي معظم هذا الدرس. التحيّز: يعيد النموذج تحيّزًا موجودًا في بياناته. والخصوصية: يجمع التدريب والتشغيل بيانات شخصية، وأحيانًا بلا موافقة. والمسؤولية: حين يكون القرار خاطئًا لا يمكن لوم النظام، فلا بد أن يتحملها شخص أو مؤسسة. والتضليل: الصور والأصوات والنصوص المولّدة قد تجعل قولًا كاذبًا يبدو دليلًا.",
+          "arz": "أربع مخاطر بيغطوا معظم الدرس. التحيّز: النموذج بيعيد تحيّز موجود في بياناته. والخصوصية: التدريب والتشغيل بيجمعوا بيانات شخصية، وساعات من غير موافقة. والمسؤولية: لما القرار يبقى غلط مينفعش نلوم النظام، فلازم شخص أو مؤسسة تتحملها. والتضليل: الصور والأصوات والنصوص المولّدة ممكن تخلّي كلام كدب يبان دليل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The accountability question is the one examiners reward most, because it has a clear answer: responsibility stays with people. A hospital that deploys a diagnostic tool owns its errors. A company that publishes a model owns what the model does to its users. 'The algorithm decided' is not a defence, in the same way that 'the calculator was wrong' is not a defence for an accountant.",
+          "ar": "سؤال المسؤولية هو أكثر ما يكافئه المصححون، لأن له إجابة واضحة: تبقى المسؤولية على البشر. فالمستشفى الذي يستخدم أداة تشخيص يتحمل أخطاءها، والشركة التي تنشر نموذجًا تتحمل ما يفعله النموذج بمستخدميها. و«الخوارزمية قررت» ليست دفاعًا، كما أن «الآلة الحاسبة أخطأت» ليست دفاعًا عن محاسب.",
+          "arz": "سؤال المسؤولية هو أكتر حاجة المصححين بيكافئوها، لأن ليه إجابة واضحة: المسؤولية بتفضل على البشر. المستشفى اللي بيستخدم أداة تشخيص بيتحمل أخطاءها، والشركة اللي بتنشر نموذج بتتحمل اللي النموذج بيعمله بمستخدميها. و«الخوارزمية قررت» مش دفاع، زي ما «الآلة الحاسبة غلطت» مش دفاع عن محاسب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A safeguard is a concrete practice, not a wish. 'The model's accuracy is tested separately on groups it may treat unfairly', 'a human approves any decision that affects a person's rights', 'generated media is labelled' are safeguards. 'AI should be used responsibly' is a slogan and earns nothing.",
+          "ar": "الضمانة ممارسة ملموسة لا أمنية. فقول «تُختبر دقة النموذج منفصلة على الفئات التي قد يظلمها» و«يعتمد إنسان أي قرار يمس حقوق شخص» و«يُوسم المحتوى المولّد» ضمانات. أما «ينبغي استخدام الذكاء الاصطناعي بمسؤولية» فشعار لا يستحق درجة.",
+          "arz": "الضمانة ممارسة ملموسة مش أمنية. «دقة النموذج بتتختبر لوحدها على الفئات اللي ممكن يظلمها» و«إنسان بيعتمد أي قرار بيمس حقوق شخص» و«المحتوى المولّد بيتوسم» دي ضمانات. أما «لازم نستخدم الذكاء الاصطناعي بمسؤولية» فشعار ومابيجيبش درجة."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Privacy has a specific technical face worth knowing: a model trained on personal data can sometimes reveal information about the people in that data, even without storing their records. That is why consent, minimisation, that is collecting only what is needed, and deletion rules are engineering requirements, not paperwork. The unit's point is that ethics and design are the same conversation, held at different times.",
+          "ar": "للخصوصية وجه تقني محدد يستحق المعرفة: فالنموذج المدرب على بيانات شخصية قد يكشف أحيانًا معلومات عن أصحابها دون أن يخزّن سجلاتهم. ولهذا فالموافقة والتقليل، أي جمع ما يلزم فقط، وقواعد الحذف متطلبات هندسية لا أوراق. ومقصود الوحدة أن الأخلاقيات والتصميم حوار واحد يُدار في أوقات مختلفة.",
+          "arz": "للخصوصية وش تقني معين يستاهل تعرفه: النموذج اللي اتدرب على بيانات شخصية ممكن ساعات يكشف معلومات عن أصحابها من غير ما يخزّن سجلاتهم. وعشان كده الموافقة والتقليل، يعني تجمع اللي محتاجه بس، وقواعد الحذف متطلبات هندسية مش ورق. ومقصود الوحدة إن الأخلاقيات والتصميم حوار واحد بيتدار في أوقات مختلفة."
+        }
+      }
+    ],
+    "quizIds": [
+      "programming.sec2.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "programming.sec2.u2.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-2",
+    "unitId": "programming.sec2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Encryption and authentication techniques",
+      "ar": "تقنيات التشفير والمصادقة",
+      "arz": "تقنيات التشفير والمصادقة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish symmetric from asymmetric encryption and say when each is used.",
+        "Explain why passwords are stored as hashes with a salt, never as plain text.",
+        "Describe multi-factor authentication and what each factor adds."
+      ],
+      "ar": [
+        "التمييز بين التشفير المتماثل وغير المتماثل ومتى يُستخدم كل منهما.",
+        "تفسير تخزين كلمات المرور كبصمات مع ملح لا كنص صريح.",
+        "وصف المصادقة متعددة العوامل وما تضيفه كل عامل."
+      ],
+      "arz": [
+        "تفرّق بين التشفير المتماثل وغير المتماثل وإمتى يتستخدم كل واحد.",
+        "تفسّر تخزين كلمات السر كبصمات مع ملح مش كنص صريح.",
+        "توصف المصادقة متعددة العوامل وكل عامل بيضيف إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Encryption hides a message so only the holder of a key can read it. Symmetric encryption uses one key for both locking and unlocking, so it is fast and is what protects the actual traffic. Asymmetric encryption uses a public key to lock and a private key to unlock, which solves the problem symmetric has: how do two strangers agree on a key? In practice both are used together, asymmetric to exchange a symmetric key, symmetric to carry the data.",
+          "ar": "يخفي التشفير الرسالة بحيث لا يقرأها إلا من يملك المفتاح. والتشفير المتماثل يستخدم مفتاحًا واحدًا للقفل والفتح، فهو سريع وهو ما يحمي حركة البيانات الفعلية. والتشفير غير المتماثل يستخدم مفتاحًا عامًّا للقفل ومفتاحًا خاصًّا للفتح، فيحل مشكلة المتماثل: كيف يتفق غريبان على مفتاح؟ وفي الواقع يُستخدمان معًا، غير المتماثل لتبادل مفتاح متماثل، والمتماثل لحمل البيانات.",
+          "arz": "التشفير بيخفي الرسالة بحيث محدش يقراها غير اللي معاه المفتاح. التشفير المتماثل بيستخدم مفتاح واحد للقفل والفتح، فهو سريع وهو اللي بيحمي البيانات الفعلية. والتشفير غير المتماثل بيستخدم مفتاح عام للقفل ومفتاح خاص للفتح، فبيحل مشكلة المتماثل: إزاي غريبين يتفقوا على مفتاح؟ وفي الحقيقة بيتستخدموا مع بعض، غير المتماثل لتبادل مفتاح متماثل، والمتماثل لحمل البيانات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A hash is not encryption: it is a one-way fingerprint. You cannot reverse it, but the same input always gives the same output, so a server can check your password by hashing what you typed and comparing. A salt is a random value added to each password before hashing, so two users with the same password get different hashes and a stolen table cannot be attacked by pre-computed lists.",
+          "ar": "البصمة ليست تشفيرًا بل بصمة اتجاه واحد. لا يمكن عكسها، لكن المدخل نفسه يعطي المخرج نفسه دائمًا، فيستطيع الخادم التحقق من كلمتك ببصم ما كتبته ومقارنته. والملح قيمة عشوائية تُضاف إلى كل كلمة مرور قبل البصم، فيحصل مستخدمان بكلمة واحدة على بصمتين مختلفتين، ولا يمكن مهاجمة جدول مسروق بقوائم محسوبة مسبقًا.",
+          "arz": "البصمة مش تشفير، دي بصمة اتجاه واحد. مفيش طريقة تعكسها، بس نفس المدخل بيدي نفس المخرج دايمًا، فالخادم بيتأكد من كلمة سرك بإنه ياخد بصمة اللي كتبته ويقارنها. والملح قيمة عشوائية بتتضاف لكل كلمة سر قبل البصم، فمستخدمين بنفس الكلمة بيطلع لهم بصمتين مختلفتين، والجدول المسروق مايتضربش بقوايم محسوبة من الأول."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Authentication factors come from three families: something you know (a password), something you have (a phone or a token), something you are (a fingerprint). Multi-factor means two different families. Two passwords are not multi-factor, because both are lost in the same way.",
+          "ar": "عوامل المصادقة من ثلاث عائلات: شيء تعرفه (كلمة مرور)، وشيء تملكه (هاتف أو رمز)، وشيء أنت عليه (بصمة إصبع). وتعدد العوامل يعني عائلتين مختلفتين. أما كلمتا مرور فليستا تعددًا، لأن كلتيهما تُفقد بالطريقة نفسها.",
+          "arz": "عوامل المصادقة من تلات عائلات: حاجة تعرفها (كلمة سر)، وحاجة تملكها (موبايل أو رمز)، وحاجة إنت عليها (بصمة). وتعدد العوامل يعني عيلتين مختلفتين. أما كلمتين سر فمش تعدد، لأن الاتنين بيتفقدوا بنفس الطريقة."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A digital signature runs asymmetric encryption backwards: you sign with your private key and anyone can verify with your public key, which proves the message came from the key holder and was not changed. Note what it does not prove: it does not prove the signer is honest, only that this key signed this exact content. Reading a security claim means separating what a mechanism proves from what people assume it proves.",
+          "ar": "التوقيع الرقمي يشغّل التشفير غير المتماثل بالعكس: توقّع بمفتاحك الخاص ويتحقق أي شخص بمفتاحك العام، فيثبت أن الرسالة من صاحب المفتاح ولم تُعدّل. ولاحظ ما لا يثبته: لا يثبت أن الموقّع صادق، بل أن هذا المفتاح وقّع هذا المحتوى بعينه. وقراءة ادعاء أمني تعني الفصل بين ما يثبته الإجراء وما يفترضه الناس أنه يثبته.",
+          "arz": "التوقيع الرقمي بيشغّل التشفير غير المتماثل بالعكس: بتوقّع بمفتاحك الخاص وأي حد بيتحقق بمفتاحك العام، فبيثبت إن الرسالة من صاحب المفتاح وماتغيّرتش. وخد بالك من اللي مايثبتوش: مايثبتش إن الموقّع صادق، بيثبت إن المفتاح ده وقّع المحتوى ده بالظبط. وقراءة أي كلام أمني معناها تفرّق بين اللي الإجراء بيثبته واللي الناس بتفترضه."
+        }
+      }
+    ],
+    "quizIds": [
+      "programming.sec2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "programming.sec2.u2.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-2",
+    "unitId": "programming.sec2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Designing network security",
+      "ar": "تصميم أمن الشبكات",
+      "arz": "تصميم أمن الشبكات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain defence in depth and why one control is never enough.",
+        "Place a firewall, a DMZ and segmentation in a simple network diagram.",
+        "Apply least privilege to a named account."
+      ],
+      "ar": [
+        "تفسير الدفاع متعدد الطبقات وسبب عدم كفاية ضابط واحد.",
+        "تحديد موضع الجدار الناري والمنطقة المنزوعة والتقسيم في مخطط شبكة بسيط.",
+        "تطبيق مبدأ أقل صلاحية على حساب محدد."
+      ],
+      "arz": [
+        "تفسّر الدفاع متعدد الطبقات وليه ضابط واحد مش كفاية.",
+        "تحدد مكان الجدار الناري والمنطقة المعزولة والتقسيم في مخطط شبكة بسيط.",
+        "تطبّق مبدأ أقل صلاحية على حساب معين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Defence in depth means accepting that any single control will fail and arranging several so that one failure is not a breach. A firewall filters traffic between networks; a DMZ is a segment that holds public-facing servers so that compromising one does not put the internal network next to it; segmentation divides the internal network so a laptop in accounts cannot reach the database directly.",
+          "ar": "الدفاع متعدد الطبقات يعني قبول أن أي ضابط واحد سيفشل، وترتيب عدة ضوابط بحيث لا يؤدي فشل واحد إلى اختراق. فالجدار الناري يرشّح الحركة بين الشبكات، والمنطقة المنزوعة قطاع يحمل الخوادم العامة بحيث لا يضع اختراقها الشبكة الداخلية بجوارها، والتقسيم يقسم الشبكة الداخلية بحيث لا يصل حاسب في الحسابات إلى قاعدة البيانات مباشرة.",
+          "arz": "الدفاع متعدد الطبقات معناه إنك تقبل إن أي ضابط واحد هيفشل، وترتب كذا ضابط بحيث فشل واحد مايبقاش اختراق. الجدار الناري بيرشّح الحركة بين الشبكات، والمنطقة المعزولة قطاع فيه السيرفرات العامة فاختراق واحد منهم مايحطش الشبكة الداخلية جنبه، والتقسيم بيقسم الشبكة الداخلية فحاسب في الحسابات مايوصلش لقاعدة البيانات على طول."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Least privilege is the design rule that each account, service and person gets only the access the task needs, for only as long as it needs it. An application that only reads a table should have an account that cannot write to it. The point is to limit the damage of a stolen credential: if the reading account leaks, the attacker reads; if the administrator account leaks, the attacker owns the system.",
+          "ar": "أقل صلاحية قاعدة تصميمية تعني أن كل حساب وخدمة وشخص يحصل على الوصول الذي تحتاجه المهمة فقط، وللمدة التي تحتاجها فقط. فالتطبيق الذي يقرأ جدولًا فقط يجب أن يكون له حساب لا يستطيع الكتابة فيه. والمقصود تحديد أثر بيانات دخول مسروقة: فإن سُرّب حساب القراءة قرأ المهاجم، وإن سُرّب حساب المسؤول ملك النظام.",
+          "arz": "أقل صلاحية قاعدة تصميمية معناها إن كل حساب وخدمة وشخص ياخد الوصول اللي المهمة محتاجاه بس، وللمدة اللي محتاجاها بس. التطبيق اللي بيقرا جدول بس لازم يبقى ليه حساب مايقدرش يكتب فيه. والمقصود تحديد أثر بيانات دخول مسروقة: لو اتسرّب حساب القراية المهاجم بيقرا، ولو اتسرّب حساب المسؤول المهاجم بيملك النظام."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an exam, draw the boxes before writing. Label the internet, the firewall, the DMZ, the internal segments and the database, then say what each boundary stops. A labelled diagram earns marks that a paragraph of general advice does not, and it makes your reasoning checkable.",
+          "ar": "في الامتحان ارسم المربعات قبل أن تكتب. سمِّ الإنترنت والجدار الناري والمنطقة المنزوعة والقطاعات الداخلية وقاعدة البيانات، ثم قل ما توقفه كل حدود. فالمخطط الموسوم يكسب درجات لا يكسبها فقرة من نصائح عامة، ويجعل استدلالك قابلًا للفحص.",
+          "arz": "في الامتحان ارسم المربعات قبل ما تكتب. سمّي الإنترنت والجدار الناري والمنطقة المعزولة والقطاعات الداخلية وقاعدة البيانات، وبعدين قول كل حد بيمنع إيه. المخطط الموسوم بيجيب درجات مش بيجيبها كلام عام، وبيخلّي استدلالك ممكن يتحقق منه."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Two modern corrections are worth knowing. The first is that 'inside the network means trusted' is obsolete: a laptop brought home and returned may carry something hostile, which is why zero-trust designs authenticate every request instead of trusting a location. The second is that patching is a security control: most real breaches use a known weakness that had a fix available.",
+          "ar": "تصحيحان حديثان يستحقان المعرفة. الأول أن «داخل الشبكة يعني موثوق» صار بائدًا: فحاسب يُنقل إلى البيت ويعود قد يحمل شيئًا معاديًا، ولهذا تتحقق تصاميم «الثقة الصفرية» من كل طلب بدل الثقة بموقع. والثاني أن التحديث الأمني ضابط أمني: فمعظم الاختراقات الحقيقية تستخدم ثغرة معروفة كان لها إصلاح متاح.",
+          "arz": "تصحيحين حديثين يستاهلوا يتعرفوا. الأول إن «جوه الشبكة يعني موثوق» بقى كلام قديم: حاسب بيروح البيت ويرجع ممكن يكون شايل حاجة معادية، وعشان كده تصاميم «الثقة الصفرية» بتتحقق من كل طلب بدل ما تثق في المكان. والتاني إن التحديثات ضابط أمني: معظم الاختراقات الحقيقية بتستخدم ثغرة معروفة وكان ليها إصلاح متاح."
+        }
+      }
+    ],
+    "quizIds": [
+      "programming.sec2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "programming.sec2.u2.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-2",
+    "unitId": "programming.sec2.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Incident response and risk management",
+      "ar": "الاستجابة للحوادث وإدارة المخاطر",
+      "arz": "الاستجابة للحوادث وإدارة المخاطر"
+    },
+    "learningObjectives": {
+      "en": [
+        "Order the stages of incident response.",
+        "Rank risks by likelihood and impact.",
+        "Explain why a tested backup is different from a backup."
+      ],
+      "ar": [
+        "ترتيب مراحل الاستجابة للحوادث.",
+        "ترتيب المخاطر بحسب الاحتمال والأثر.",
+        "تفسير الفرق بين نسخة احتياطية مختبرة ونسخة احتياطية."
+      ],
+      "arz": [
+        "ترتب مراحل الاستجابة للحوادث.",
+        "ترتب المخاطر حسب الاحتمال والأثر.",
+        "تفسّر الفرق بين نسخة احتياطية متجربة ونسخة احتياطية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Risk is a combination of how likely an event is and how bad it would be, so a rare catastrophic event and a frequent minor one can rank similarly. That is why a school does not treat a lost homework file and a leaked pupil database as the same problem, and why the ranking must be written down before an incident, not invented during one.",
+          "ar": "الخطر مزيج من احتمال وقوع حدث وسوء أثره، فقد يتساوى في الترتيب حدث نادر كارثي وحدث متكرر محدود. ولهذا لا تعد المدرسة فقدان ملف واجب وتسريب قاعدة بيانات تلاميذ المشكلة نفسها، ولهذا يجب كتابة الترتيب قبل الحادث لا اختراعه أثناءه.",
+          "arz": "الخطر مزيج من احتمال الحدث وسوء أثره، فحدث نادر كارثي وحدث متكرر بسيط ممكن يتساووا في الترتيب. وعشان كده المدرسة مابتعتبرش فقدان ملف واجب وتسريب قاعدة بيانات الطلبة نفس المشكلة، وعشان كده الترتيب بيتكتب قبل الحادث مش بيتخترع أثناءه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Incident response has a standard shape: prepare, detect, contain, eradicate, recover, and learn. Containment comes before cleaning because a system still spreading damage cannot be repaired while it runs. The last stage is the one organisations skip and the one that prevents the next incident: write what happened, what worked and what must change.",
+          "ar": "للاستجابة للحادث شكل معياري: التحضير، والكشف، والاحتواء، والاستئصال، والاستعادة، والتعلّم. ويأتي الاحتواء قبل التنظيف لأن نظامًا ما يزال ينشر الضرر لا يمكن إصلاحه وهو يعمل. والمرحلة الأخيرة هي التي تهملها المؤسسات وهي التي تمنع الحادث التالي: اكتب ما حدث وما نجح وما يجب تغييره.",
+          "arz": "الاستجابة للحادث ليها شكل معياري: التحضير، والكشف، والاحتواء، والاستئصال، والاستعادة، والتعلم. والاحتواء بييجي قبل التنضيف لأن نظام لسه بينشر الضرر ماينفعش يتصلح وهو شغال. والمرحلة الأخيرة هي اللي المؤسسات بتسيبها وهي اللي بتمنع الحادث اللي بعده: اكتب حصل إيه وإيه اللي نجح وإيه اللي لازم يتغيّر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A backup is a file. A tested backup is a recovery plan. The question to ask is not 'do we have backups?' but 'when did we last restore one, how long did it take, and who was allowed to?' An untested backup is a hope with a schedule.",
+          "ar": "النسخة الاحتياطية ملف. والنسخة المختبرة خطة استعادة. والسؤال ليس «هل لدينا نسخ؟» بل «متى استعدنا نسخة آخر مرة، وكم استغرق، ومن كان مسموحًا له بذلك؟». فالنسخة غير المختبرة أمنية بجدول زمني.",
+          "arz": "النسخة الاحتياطية ملف. والنسخة المتجربة خطة استعادة. والسؤال مش «عندنا نسخ؟» لكن «إمتى رجّعنا نسخة آخر مرة، وخدت قد إيه، ومين كان مسموح له؟». النسخة اللي ماتجربتش أمنية بجدول زمني."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Two habits make answers concrete. First, separate prevention from response: a firewall prevents, a restore recovers, and a school needs both because neither is complete. Second, name the owner of each step. 'The system will be checked' means nothing; 'the network administrator checks the logs every Monday and reports to the head' is a control you can audit.",
+          "ar": "عادتان تجعلان الإجابات ملموسة. الأولى الفصل بين المنع والاستجابة: فالجدار الناري يمنع والاستعادة تستعيد، والمدرسة تحتاج الاثنين لأن أيًّا منهما غير كامل. والثانية تسمية المسؤول عن كل خطوة. فقول «سيُفحص النظام» لا يعني شيئًا، وقول «يفحص مسؤول الشبكة السجلات كل يوم اثنين ويرفع تقريرًا للمدير» ضابط يمكن تدقيقه.",
+          "arz": "عادتين بيخلّوا الإجابات ملموسة. الأولى الفصل بين المنع والاستجابة: الجدار الناري بيمنع والاستعادة بترجّع، والمدرسة محتاجة الاتنين لأن ولا واحد منهم كامل. والتانية تسمية المسؤول عن كل خطوة. «النظام هيتفحص» مابتعنيش حاجة، و«مسؤول الشبكة بيفحص السجلات كل يوم اثنين وبيرفع تقرير للمدير» ضابط ممكن نراجعه."
+        }
+      }
+    ],
+    "quizIds": [
+      "programming.sec2.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "programming.sec2.u3.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-2",
+    "unitId": "programming.sec2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "The general structure of web applications",
+      "ar": "البنية العامة لتطبيقات الويب",
+      "arz": "البنية العامة لتطبيقات الويب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the three tiers of a web application and the job of each.",
+        "Trace one request from the browser to the database and back.",
+        "Explain what stateless means for HTTP and why sessions exist."
+      ],
+      "ar": [
+        "تسمية طبقات تطبيق الويب الثلاث ومهمة كل منها.",
+        "تتبع طلبًا واحدًا من المتصفح إلى قاعدة البيانات وعودًا.",
+        "تفسير معنى انعدام الحالة في HTTP وسبب وجود الجلسات."
+      ],
+      "arz": [
+        "تسمّي التلات طبقات بتوع تطبيق الويب ومهمة كل واحدة.",
+        "تتابع طلب واحد من المتصفح لقاعدة البيانات ورجوع.",
+        "تفسّر معنى انعدام الحالة في HTTP وليه فيه جلسات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A web application has three tiers. The client is the browser: it draws the interface and sends requests. The server holds the logic: it decides who may do what and prepares the answer. The database stores the data and enforces its own rules. Separating them is not decoration; it is what lets you change the interface without rewriting the rules, and fix the rules without touching every screen.",
+          "ar": "لتطبيق الويب ثلاث طبقات. العميل هو المتصفح: يرسم الواجهة ويرسل الطلبات. والخادم يحمل المنطق: يقرر من يحق له فعل ماذا ويجهّز الإجابة. وقاعدة البيانات تخزن البيانات وتفرض قواعدها. والفصل بينها ليس زينة، بل هو ما يتيح تغيير الواجهة دون إعادة كتابة القواعد، وإصلاح القواعد دون لمس كل الشاشات.",
+          "arz": "تطبيق الويب ليه تلات طبقات. العميل هو المتصفح: بيرسم الواجهة وبيبعت طلبات. والسيرفر شايل المنطق: بيقرر مين يحق له يعمل إيه وبيجهّز الإجابة. وقاعدة البيانات بتخزن البيانات وبتفرض قواعدها. والفصل بينهم مش زينة، ده اللي بيخلّيك تغيّر الواجهة من غير ما تعيد كتابة القواعد، وتصلّح القواعد من غير ما تلمس كل الشاشات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "One request: the browser sends a GET for a page; the server checks the session, asks the database for the rows it needs, builds HTML, and returns a status code with the body. A 200 means success, a 404 means the resource is not there, a 500 means the server failed. Reading the status code first tells you whether to look at your code or at the request.",
+          "ar": "طلب واحد: يرسل المتصفح GET لصفحة، فيفحص الخادم الجلسة ويسأل قاعدة البيانات عن الصفوف التي يحتاجها، ويبني HTML، ويعيد رمز حالة مع المحتوى. فـ200 تعني النجاح، و404 تعني أن المورد غير موجود، و500 تعني أن الخادم فشل. وقراءة رمز الحالة أولًا تخبرك هل تنظر في كودك أم في الطلب.",
+          "arz": "طلب واحد: المتصفح بيبعت GET لصفحة، فالسيرفر بيفحص الجلسة ويسأل قاعدة البيانات عن الصفوف اللي محتاجها، وبيبني HTML، وبيرجّع رمز حالة مع المحتوى. 200 معناها نجاح، و 404 معناها المورد مش موجود، و 500 معناها السيرفر فشل. وقراءة رمز الحالة الأول بتقولك تبص في كودك ولا في الطلب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "HTTP is stateless: each request arrives with no memory of the previous one. Sessions, cookies and tokens exist to rebuild that memory safely. Once you see that, the whole subject of login, carts and permissions becomes one question: where is the state kept, and who can read it?",
+          "ar": "HTTP عديم الحالة: كل طلب يصل بلا ذاكرة لما قبله. والجلسات والكوكيز والرموز موجودة لإعادة بناء تلك الذاكرة بأمان. وحين ترى ذلك يصبح موضوع الدخول والسلال والصلاحيات سؤالًا واحدًا: أين تُحفظ الحالة، ومن يستطيع قراءتها؟",
+          "arz": "HTTP من غير حالة: كل طلب بيوصل من غير ذاكرة لللي قبله. والجلسات والكوكيز والرموز موجودة عشان تعيد بناء الذاكرة دي بأمان. ولما تشوف ده، موضوع الدخول والسلال والصلاحيات بيبقى سؤال واحد: الحالة محفوظة فين، ومين يقدر يقراها؟"
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "The commonest beginner mistake is doing everything on the client. If the browser decides whether a user is an administrator, then the user can decide too, because the browser runs on their machine. Any rule that protects data must be enforced on the server, and the client version is only for showing the right buttons.",
+          "ar": "أشهر خطأ للمبتدئ أن يفعل كل شيء على العميل. فإذا قرر المتصفح هل المستخدم مسؤول فالمستخدم يستطيع أن يقرر أيضًا، لأن المتصفح يعمل على جهازه. وأي قاعدة تحمي البيانات يجب فرضها على الخادم، ونسخة العميل لإظهار الأزرار الصحيحة فقط.",
+          "arz": "أشهر غلطة للمبتدئ إنه يعمل كل حاجة على العميل. لو المتصفح قرر إن المستخدم مسؤول، يبقى المستخدم يقدر يقرر برضه، لأن المتصفح شغال على جهازه. وأي قاعدة بتحمي البيانات لازم تتفرض على السيرفر، ونسخة العميل لإظهار الأزرار الصح بس."
+        }
+      }
+    ],
+    "quizIds": [
+      "programming.sec2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "programming.sec2.u3.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-2",
+    "unitId": "programming.sec2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Communication methods in web applications",
+      "ar": "طرق الاتصال في تطبيقات الويب",
+      "arz": "طرق الاتصال في تطبيقات الويب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare request-response, polling and a persistent connection.",
+        "Read a small JSON response and say what it carries.",
+        "Choose a communication method for a stated requirement."
+      ],
+      "ar": [
+        "المقارنة بين الطلب والاستجابة والاستقصاء الدوري والاتصال المستمر.",
+        "قراءة استجابة JSON صغيرة وبيان ما تحمله.",
+        "اختيار طريقة اتصال لمتطلب محدد."
+      ],
+      "arz": [
+        "تقارن بين الطلب والاستجابة والاستقصاء الدوري والاتصال المستمر.",
+        "تقرا استجابة JSON صغيرة وتقول شايلة إيه.",
+        "تختار طريقة اتصال لمتطلب معين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Three patterns cover most web communication. Request-response is the default: the client asks, the server answers, the connection is done. Polling repeats that request every few seconds to look for changes, which is simple and wasteful. A persistent connection, such as a WebSocket, keeps a channel open so the server can push a message the moment it exists, which is what chat and live scores need.",
+          "ar": "ثلاثة أنماط تغطي معظم اتصالات الويب. الطلب والاستجابة هو الأصل: يسأل العميل ويجيب الخادم وينتهي الاتصال. والاستقصاء الدوري يعيد ذلك الطلب كل بضع ثوانٍ للبحث عن تغييرات، وهو بسيط ومهدر. والاتصال المستمر، مثل WebSocket، يبقي قناة مفتوحة ليتمكن الخادم من دفع رسالة لحظة وجودها، وهو ما تحتاجه المحادثات والنتائج المباشرة.",
+          "arz": "تلات أنماط بتغطي معظم اتصالات الويب. الطلب والاستجابة هو الأصل: العميل بيسأل والسيرفر بيجاوب والاتصال بيخلص. والاستقصاء الدوري بيعيد الطلب كل كام ثانية يدوّر على تغييرات، وده بسيط ومهدر. والاتصال المستمر، زي WebSocket، بيسيب قناة مفتوحة عشان السيرفر يدفع رسالة في لحظة وجودها، وده اللي محتاجاه الشات والنتايج المباشرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "JSON is the usual format of the answer: text with named fields, readable by people and machines. A response like status ok with a list of three messages tells you both whether the call worked and what came back, without a page to read. Exams reward the sentence 'JSON is text, so it is language-independent and easy to inspect', because it explains why the format spread rather than only naming it.",
+          "ar": "JSON هو صيغة الإجابة المعتادة: نص بحقول مسماة يقرأه الإنسان والآلة. فاستجابة مثل «الحالة سليمة» مع قائمة بثلاث رسائل تخبرك هل نجح النداء وما عاد، دون صفحة تُقرأ. والامتحان يكافئ جملة «JSON نص، فهو مستقل عن لغة البرمجة وسهل الفحص»، لأنها تفسر سبب انتشار الصيغة لا تسميها فقط.",
+          "arz": "JSON هو صيغة الإجابة المعتادة: نص بحقول مسمّاة بيقراه الإنسان والآلة. استجابة زي «الحالة سليمة» مع قايمة بتلات رسايل بتقولك النداء نجح ولا لأ وإيه اللي رجع، من غير صفحة تقراها. والامتحان بيكافئ جملة «JSON نص، فهو مستقل عن لغة البرمجة وسهل الفحص»، لأنها بتفسّر انتشار الصيغة مش بتسميها بس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Choose the method from the requirement, not from fashion. Does the user need the update within a second? Persistent connection. Is a ten-second delay acceptable? Polling is cheaper to build. Is it one action with one answer? Request-response. Write the requirement sentence first and the choice becomes obvious.",
+          "ar": "اختر الطريقة من المتطلب لا من الموضة. هل يحتاج المستخدم التحديث في أقل من ثانية؟ اتصال مستمر. هل تأخير عشر ثوانٍ مقبول؟ الاستقصاء أرخص في البناء. هل هو إجراء واحد بإجابة واحدة؟ طلب واستجابة. اكتب جملة المتطلب أولًا يصبح الاختيار واضحًا.",
+          "arz": "اختار الطريقة من المتطلب مش من الموضة. المستخدم محتاج التحديث في أقل من ثانية؟ اتصال مستمر. تأخير عشر ثواني مقبول؟ الاستقصاء أرخص في البناء. إجراء واحد بإجابة واحدة؟ طلب واستجابة. اكتب جملة المتطلب الأول يبقى الاختيار واضح."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Whatever the pattern, three properties decide whether it feels fast: latency, the time for one round trip; payload size, how much you send; and the number of round trips. Sending one large correct request beats ten small ones, and sending a field the screen does not use is a cost paid by every user on every load.",
+          "ar": "أيًّا كان النمط فثلاث خصائص تحدد الإحساس بالسرعة: زمن التأخير، وهو زمن الرحلة ذهابًا وعودة، وحجم الحمولة، أي ما ترسله، وعدد الرحلات. فإرسال طلب واحد كبير صحيح أفضل من عشرة صغيرة، وإرسال حقل لا تستخدمه الشاشة تكلفة يدفعها كل مستخدم في كل تحميل.",
+          "arz": "أي كان النمط، تلات خصائص بتحدد الإحساس بالسرعة: زمن التأخير، يعني وقت الرحلة رايح جاي، وحجم الحمولة، يعني اللي بتبعته، وعدد الرحلات. طلب واحد كبير صح أحسن من عشرة صغيرين، وبعت حقل الشاشة مش بتستخدمه تكلفة بيدفعها كل مستخدم في كل تحميل."
+        }
+      }
+    ],
+    "quizIds": [
+      "programming.sec2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "programming.sec2.u3.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-2",
+    "unitId": "programming.sec2.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Front-end technology basics",
+      "ar": "أساسيات تكنولوجيا الواجهة الأمامية",
+      "arz": "أساسيات تكنولوجيا الواجهة الأمامية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Separate structure, presentation and behaviour and say what each language owns.",
+        "Explain what the DOM is and why it matters.",
+        "Name two accessibility practices a front end must include."
+      ],
+      "ar": [
+        "الفصل بين البنية والعرض والسلوك وبيان ما تملكه كل لغة.",
+        "تفسير المقصود بـDOM وأهميته.",
+        "تسمية ممارستين للوصولية يجب أن تتضمنهما الواجهة الأمامية."
+      ],
+      "arz": [
+        "تفرّق بين البنية والعرض والسلوك وتقول كل لغة بتملك إيه.",
+        "تفسّر يعني إيه DOM وليه مهم.",
+        "تسمّي ممارستين للوصولية لازم الواجهة الأمامية تتضمنهم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Three languages, three jobs. HTML gives structure and meaning: this is a heading, this is a list, this is a button. CSS gives presentation: spacing, colour, layout, and how the page responds to screen size. JavaScript gives behaviour: what happens when the button is pressed. Keeping the jobs apart is what makes a page maintainable, and mixing them is why a small colour change turns into an afternoon.",
+          "ar": "ثلاث لغات وثلاث مهام. HTML يعطي البنية والمعنى: هذا عنوان، وهذه قائمة، وهذا زر. وCSS يعطي العرض: المسافات واللون والتخطيط وكيف تستجيب الصفحة لحجم الشاشة. وJavaScript يعطي السلوك: ما يحدث عند الضغط على الزر. والفصل بين المهام هو ما يجعل الصفحة قابلة للصيانة، والخلط بينها هو سبب تحول تغيير لون صغير إلى أمسية كاملة.",
+          "arz": "تلات لغات وتلات مهام. HTML بيدي البنية والمعنى: ده عنوان، ودي قايمة، وده زرار. و CSS بيدي العرض: المسافات واللون والتخطيط وإزاي الصفحة بتستجيب لحجم الشاشة. و JavaScript بيدي السلوك: بيحصل إيه لما تدوس على الزرار. والفصل بين المهام هو اللي بيخلّي الصفحة ممكن تصونها، والخلط بينهم هو سبب إن تغيير لون صغير يبقى نص يوم شغل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The browser turns HTML into a tree of objects, the DOM, and JavaScript changes the page by changing that tree. Understanding this explains two things beginners find mysterious: why the page does not change when you change a variable, and why the change appears when you touch the DOM. It also explains why heavy DOM work is slow, since every change may force the browser to recalculate layout.",
+          "ar": "يحوّل المتصفح HTML إلى شجرة من الكائنات هي DOM، ويغيّر JavaScript الصفحة بتغيير تلك الشجرة. وفهم ذلك يفسر أمرين يحيرهما المبتدئون: لماذا لا تتغيّر الصفحة عند تغيير متغير، ولماذا يظهر التغيير عند لمس DOM. ويفسر أيضًا بطء العمل الثقيل على DOM، لأن كل تغيير قد يجبر المتصفح على إعادة حساب التخطيط.",
+          "arz": "المتصفح بيحوّل HTML لشجرة من الكائنات هي DOM، و JavaScript بيغيّر الصفحة بتغيير الشجرة دي. وفهم ده بيفسّر حاجتين بيحيروا المبتدئين: ليه الصفحة مابتتغيّرش لما تغيّر متغير، وليه التغيير بيبان لما تلمس DOM. وبيفسّر كمان بطء الشغل التقيل على DOM، لأن كل تغيير ممكن يجبر المتصفح يعيد حساب التخطيط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Accessibility is part of the front end, not a later stage. Using real buttons instead of clickable pictures, labelling every input, and keeping a visible focus outline are three practices that cost minutes and make the page usable with a keyboard or a screen reader.",
+          "ar": "الوصولية جزء من الواجهة الأمامية لا مرحلة لاحقة. فاستخدام أزرار حقيقية بدل صور قابلة للنقر، ووسم كل حقل إدخال، وإبقاء إطار تركيز مرئي ثلاث ممارسات تكلف دقائق وتجعل الصفحة صالحة بلوحة المفاتيح أو قارئ الشاشة.",
+          "arz": "الوصولية جزء من الواجهة الأمامية مش مرحلة بعدين. استخدام أزرار حقيقية بدل صور بتتداس، ووسم كل خانة إدخال، وإبقاء إطار تركيز باين، تلات ممارسات بتكلّف دقايق وبتخلّي الصفحة تنفع بالكيبورد أو قارئ الشاشة."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Finally, the front end is where trust is either built or lost. A form that shows no error until after submission, a button that gives no sign it was pressed, and a page that jumps while loading all teach the user that the app is unreliable, whatever the server is doing. Feedback, states and loading indicators are front-end requirements, not polish.",
+          "ar": "وأخيرًا، الواجهة الأمامية هي حيث تُبنى الثقة أو تُفقد. فاستمارة لا تُظهر خطأً إلا بعد الإرسال، وزر لا يعطي إشارة أنه ضُغط، وصفحة تقفز أثناء التحميل، كلها تعلّم المستخدم أن التطبيق غير موثوق مهما كان الخادم يفعل. والتغذية الراجعة والحالات ومؤشرات التحميل متطلبات أمامية لا لمسات تجميلية.",
+          "arz": "وأخيرًا، الواجهة الأمامية هي اللي الثقة بتتبني فيها أو بتضيع. استمارة مابتوريش غلط غير بعد الإرسال، وزر مابيدي إشارة إنه اتداس، وصفحة بتقفز وهي بتحمّل، كلهم بيعلّموا المستخدم إن التطبيق مش موثوق مهما كان السيرفر بيعمل. والتغذية الراجعة والحالات ومؤشرات التحميل متطلبات أمامية مش لمسات تجميل."
+        }
+      }
+    ],
+    "quizIds": [
+      "programming.sec2.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
