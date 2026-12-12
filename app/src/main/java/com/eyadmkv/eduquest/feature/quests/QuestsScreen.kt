@@ -284,7 +284,7 @@ fun QuestsScreen(
                         Spacer(Modifier.width(Space.sm))
                         Column {
                             Text(
-                                badge.title.resolve(state.contentLocale),
+                                stringResource(badge.titleRes),
                                 style = MaterialTheme.typography.titleSmall,
                                 color = if (earned) {
                                     MaterialTheme.colorScheme.onSurface
@@ -294,7 +294,7 @@ fun QuestsScreen(
                             )
                             Spacer(Modifier.height(2.dp))
                             Text(
-                                badge.description.resolve(state.contentLocale),
+                                stringResource(badge.descriptionRes),
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = if (earned) 1f else 0.7f),
                             )

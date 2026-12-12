@@ -345,4 +345,12 @@
         <item quantity="one">%1$s-day streak</item>
         <item quantity="other">%1$s-day streak</item>
     </plurals>
+    <string name="badge_first_lesson_title">First lesson</string>
+    <string name="badge_first_lesson_body">Finish your first lesson.</string>
+    <string name="badge_ten_lessons_title">Ten lessons</string>
+    <string name="badge_ten_lessons_body">Finish ten lessons.</string>
+    <string name="badge_perfect_quiz_title">Perfect practice</string>
+    <string name="badge_perfect_quiz_body">Answer every question in one practice correctly.</string>
+    <string name="badge_seven_day_streak_title">Seven-day streak</string>
+    <string name="badge_seven_day_streak_body">Finish a lesson on seven days in a row.</string>
 </resources>

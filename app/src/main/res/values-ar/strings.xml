@@ -383,4 +383,12 @@
         <item quantity="many">%1$s يومًا متتابعًا</item>
         <item quantity="other">%1$s يوم متتابع</item>
     </plurals>
+    <string name="badge_first_lesson_title">أول درس</string>
+    <string name="badge_first_lesson_body">أكمل درسك الأول.</string>
+    <string name="badge_ten_lessons_title">عشرة دروس</string>
+    <string name="badge_ten_lessons_body">أكمل عشرة دروس.</string>
+    <string name="badge_perfect_quiz_title">تدريب كامل</string>
+    <string name="badge_perfect_quiz_body">أجب إجابةً صحيحة عن كل أسئلة تدريب واحد.</string>
+    <string name="badge_seven_day_streak_title">سبعة أيام متتابعة</string>
+    <string name="badge_seven_day_streak_body">أكمل درسًا في سبعة أيام متتالية.</string>
 </resources>

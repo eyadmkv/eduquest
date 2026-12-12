@@ -137,8 +137,9 @@ sealed interface BadgeCriteria {
 
 data class BadgeDefinition(
     val id: String,
-    val title: LocalizedText,
-    val description: LocalizedText,
+    /** A string resource, not a literal: text in Kotlin cannot be pluralised or localised. */
+    @androidx.annotation.StringRes val titleRes: Int,
+    @androidx.annotation.StringRes val descriptionRes: Int,
     val criteria: BadgeCriteria,
 )
 
@@ -319,45 +320,29 @@ object ApprovedBadgeCatalogue : BadgeCatalogue {
 
     val firstLesson = BadgeDefinition(
         id = "badge.first-lesson",
-        title = LocalizedText("First lesson", "أول درس", "أول درس"),
-        description = LocalizedText(
-            "Finish your first lesson.",
-            "أكمل درسك الأول.",
-            "خلّص أول درس ليك.",
-        ),
+        titleRes = com.eyadmkv.eduquest.R.string.badge_first_lesson_title,
+        descriptionRes = com.eyadmkv.eduquest.R.string.badge_first_lesson_body,
         criteria = BadgeCriteria.LessonsCompleted(atLeast = 1),
     )
 
     val tenLessons = BadgeDefinition(
         id = "badge.ten-lessons",
-        title = LocalizedText("Ten lessons", "عشرة دروس", "عشر دروس"),
-        description = LocalizedText(
-            "Finish ten lessons.",
-            "أكمل عشرة دروس.",
-            "خلّص عشر دروس.",
-        ),
+        titleRes = com.eyadmkv.eduquest.R.string.badge_ten_lessons_title,
+        descriptionRes = com.eyadmkv.eduquest.R.string.badge_ten_lessons_body,
         criteria = BadgeCriteria.LessonsCompleted(atLeast = 10),
     )
 
     val perfectQuiz = BadgeDefinition(
         id = "badge.perfect-quiz",
-        title = LocalizedText("Perfect practice", "تدريب كامل", "تدريب كامل"),
-        description = LocalizedText(
-            "Answer every question in one practice correctly.",
-            "أجب إجابةً صحيحة عن كل أسئلة تدريب واحد.",
-            "جاوب على كل أسئلة تدريب واحد صح.",
-        ),
+        titleRes = com.eyadmkv.eduquest.R.string.badge_perfect_quiz_title,
+        descriptionRes = com.eyadmkv.eduquest.R.string.badge_perfect_quiz_body,
         criteria = BadgeCriteria.PerfectQuizzes(atLeast = 1),
     )
 
     val sevenDayStreak = BadgeDefinition(
         id = "badge.seven-day-streak",
-        title = LocalizedText("Seven-day streak", "سبعة أيام متتابعة", "سبع أيام ورا بعض"),
-        description = LocalizedText(
-            "Finish a lesson on seven days in a row.",
-            "أكمل درسًا في سبعة أيام متتالية.",
-            "خلّص درس في سبع أيام ورا بعض.",
-        ),
+        titleRes = com.eyadmkv.eduquest.R.string.badge_seven_day_streak_title,
+        descriptionRes = com.eyadmkv.eduquest.R.string.badge_seven_day_streak_body,
         criteria = BadgeCriteria.StreakDays(atLeast = 7),
     )
 
