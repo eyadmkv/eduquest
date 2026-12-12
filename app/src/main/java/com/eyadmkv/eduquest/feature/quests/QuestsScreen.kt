@@ -223,7 +223,10 @@ fun QuestsScreen(
                 state.xpForNextLevel?.let { remaining ->
                     Spacer(Modifier.height(Space.xs))
                     Text(
-                        stringResource(R.string.result_xp_to_next_level, remaining),
+                        stringResource(
+                            R.string.result_xp_to_next_level,
+                            com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(remaining),
+                        ),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -238,7 +241,13 @@ fun QuestsScreen(
                     )
                     Spacer(Modifier.width(Space.sm))
                     Text(
-                        stringResource(R.string.quests_streak_days, state.currentStreak),
+                        // A streak of one is a day, not "1 days": the noun has to follow the count,
+                        // which a plain string cannot do.
+                        pluralStringResource(
+                            R.plurals.quests_streak_days,
+                            state.currentStreak,
+                            com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(state.currentStreak),
+                        ),
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurface,
                     )

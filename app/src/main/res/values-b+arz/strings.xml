@@ -359,7 +359,6 @@
     <string name="error_load_body">حصل خطأ وإحنا بنحمّل.</string>
     <string name="packs_reimport_badge">محتاج يتستورد تاني</string>
     <string name="packs_reimport_body">الحزمة دي اتستوردت بنسخة قديمة من التطبيق، وأسئلتها متخزنة بشكل النسخة دي ما بتستخدمهوش. شيلها واستوردها تاني عشان تتصلح. مفيش حاجة إنت جاوبتها اتشالت.</string>
-    <string name="quests_streak_days">%1$d أيام ورا بعض</string>
     <string name="quests_badges_title">الشارات</string>
     <string name="screen_subject">المادة</string>
     <string name="screen_lesson">الدرس</string>
@@ -379,4 +378,12 @@
     <string name="minutes_arz_two">دقيقتين</string>
     <string name="minutes_arz_few">%1$s دقايق</string>
     <string name="minutes_arz_other">%1$s دقيقة</string>
+    <plurals name="quests_streak_days">
+        <item quantity="zero">%1$s يوم ورا بعض</item>
+        <item quantity="one">%1$s يوم ورا بعض</item>
+        <item quantity="two">%1$s يومين ورا بعض</item>
+        <item quantity="few">%1$s أيام ورا بعض</item>
+        <item quantity="many">%1$s يوم ورا بعض</item>
+        <item quantity="other">%1$s يوم ورا بعض</item>
+    </plurals>
 </resources>

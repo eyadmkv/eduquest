@@ -344,7 +344,7 @@ object ApprovedBadgeCatalogue : BadgeCatalogue {
         title = LocalizedText("Perfect practice", "تدريب كامل", "تدريب كامل"),
         description = LocalizedText(
             "Answer every question in one practice correctly.",
-            "أجب عن كل أسئلة تدريب واحد إجابة صحيحة.",
+            "أجب إجابةً صحيحة عن كل أسئلة تدريب واحد.",
             "جاوب على كل أسئلة تدريب واحد صح.",
         ),
         criteria = BadgeCriteria.PerfectQuizzes(atLeast = 1),

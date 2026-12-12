@@ -463,7 +463,10 @@ fun ResultScreen(
                     state.xpForNextLevel?.let { remaining ->
                         Spacer(Modifier.height(Space.xs))
                         Text(
-                            stringResource(R.string.result_xp_to_next_level, remaining),
+                            stringResource(
+                            R.string.result_xp_to_next_level,
+                            com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(remaining),
+                        ),
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
