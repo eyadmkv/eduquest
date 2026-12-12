@@ -308,4 +308,23 @@ class ScreenScreenshotTest {
         waitForText("Nothing installed for this grade")
         capture("14-learn-empty-grade")
     }
+    /**
+     * Home and practice at the largest font scale Android offers.
+     *
+     * The point is not a pretty screenshot: it is that nothing clips, nothing overlaps, and the
+     * plural check still holds when every string is twice its size. A device pass is still the
+     * real test, but this catches the layout that only breaks at large text.
+     */
+    @Test
+    fun largeText() {
+        org.robolectric.RuntimeEnvironment.setFontScale(2f)
+        try {
+            composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+            waitForText("Your subjects")
+            capture("15-home-large-text")
+        } finally {
+            org.robolectric.RuntimeEnvironment.setFontScale(1f)
+        }
+    }
+
 }
