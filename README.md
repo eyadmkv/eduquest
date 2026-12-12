@@ -1,0 +1,30 @@
+# EDUQUEST
+
+Native Android learning app for school students across primary, preparatory, and secondary stages. EDUQUEST combines structured learning and practice with motivating game mechanics.
+
+**Status:** planning foundation only; application code is not yet implemented.
+
+## Stack
+- Kotlin, Jetpack Compose, Material 3 / Material You expressive
+- Minimum Android 11 (API 30)
+- Room database
+- Offline-first core learning
+- English, Modern Standard Arabic, and Egyptian Arabic using Android string resources
+- No paid AI APIs or mandatory paid services
+
+## Planned features
+Onboarding, grade-aware subjects, lessons, quizzes, quests, XP, levels, badges, streaks, progress analytics, and transparent rule-based review suggestions.
+
+## Documentation
+- [PRD](PRD.md) — product requirements and scope
+- [DESIGN](DESIGN.md) — UX and design system
+- [AGENTS](AGENTS.md) — contributor and coding-agent rules
+- [SKILLS](SKILLS.md) — engineering practices
+- [TASKS](TASKS.md) — full-product roadmap
+- [DECISIONS](DECISIONS.md) — decision log
+- [TESTPLAN](TESTPLAN.md) — test strategy
+- [SECURITY](SECURITY.md) — privacy and security baseline
+- [Architecture](docs/ARCHITECTURE.md) — proposed structure
+
+## Important
+The first curriculum, academic year, grades, subjects, content authors, and content rights still need confirmation. Do not claim official curriculum alignment until verified. No license has been selected; all rights are reserved by default.
