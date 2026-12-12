@@ -864,6 +864,26 @@ class ScreenScreenshotTest {
         capture("12-settings")
     }
 
+    /**
+     * A pack installed by an older content layout is reported, never silently kept or deleted.
+     * The row is rewritten to the old layout version so the screen has something to show.
+     */
+    @Test
+    fun contentPackNeedingReimport() {
+        runBlocking {
+            container.database.openHelper.writableDatabase
+                .execSQL("UPDATE content_pack SET layoutVersion = 0")
+        }
+        val vm = ContentPacksViewModel(container)
+        composeRule.setContent {
+            TestTheme {
+                ContentPacksScreen(viewModel = vm, onBack = {})
+            }
+        }
+        waitForText("Needs re-import")
+        capture("13b-pack-needs-reimport")
+    }
+
     @Test
     fun contentPacks() {
         val vm = ContentPacksViewModel(container)
