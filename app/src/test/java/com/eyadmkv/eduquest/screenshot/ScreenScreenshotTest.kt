@@ -510,6 +510,50 @@ class ScreenScreenshotTest {
     @Test
     fun learnSecondary2() = captureLearnForYear("secondary-2", "36-learn-secondary-2", 10)
 
+    // ---- navigation motion: the frame in the middle of the transition ----
+
+    private fun capturePushMid(name: String) {
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
+        // Start the push from the Learn list: it shows every subject in the year in both
+        // languages, so the same test drives English and Arabic without guessing a label.
+        openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
+        val locale = com.eyadmkv.eduquest.core.localization.AppLanguage.current().contentLocale
+        val subject = runBlocking { container.contentRepository.subjectsOnce("prep-1").first() }
+        waitForText(subject.title.resolve(locale))
+        composeRule.mainClock.autoAdvance = false
+        composeRule.onAllNodesWithText(subject.title.resolve(locale))[0].performClick()
+        // Half of the 300 ms shared-axis push: both screens must be on the move here.
+        composeRule.mainClock.advanceTimeBy(150)
+        composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
+        composeRule.mainClock.autoAdvance = true
+    }
+
+    private fun captureTabMid(name: String) {
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
+        composeRule.mainClock.autoAdvance = false
+        composeRule.onNodeWithText(app.getString(com.eyadmkv.eduquest.R.string.nav_learn)).performClick()
+        // Fade-through: at 150 ms the outgoing tab is gone and the incoming one is arriving.
+        composeRule.mainClock.advanceTimeBy(150)
+        composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
+        composeRule.mainClock.autoAdvance = true
+    }
+
+    @Test
+    fun navPushMidTransition() = capturePushMid("38-nav-push-mid")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun navPushMidTransitionArabic() = capturePushMid("39-nav-push-mid-ar")
+
+    @Test
+    fun navTabMidTransition() = captureTabMid("40-nav-tab-mid")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun navTabMidTransitionArabic() = captureTabMid("41-nav-tab-mid-ar")
+
     @Test
     fun result() {
         val vm = QuizViewModel(container)

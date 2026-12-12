@@ -63,6 +63,34 @@ object Motion {
     const val ScreenSlide = 24
 }
 
+/**
+ * Navigation motion, in one place so every destination agrees.
+ *
+ * Values are the Material 3 motion tokens rather than numbers chosen by eye: the shared-axis
+ * push runs on medium2 with emphasized easing, and the fade-through that separates sibling tabs
+ * uses the M3 short pair (90 ms out, 210 ms in, the incoming screen delayed by the outgoing
+ * one's duration). [scaled] collapses everything to zero when the system asks for no motion.
+ */
+object NavMotion {
+    /** M3 medium2. */
+    const val SharedAxisMs = 300
+
+    /** M3 short4 and short2: the fade-through pair. */
+    const val FadeThroughOutMs = 90
+    const val FadeThroughInMs = 210
+
+    /** How far the outgoing screen travels, as a fraction of its width (M3 shared axis X). */
+    const val OutgoingTravel = 1f / 3f
+
+    /** Fade-through also scales the incoming screen in slightly. */
+    const val IncomingScale = 0.92f
+
+    val EmphasizedDecelerate = CubicBezierEasing(0.05f, 0.7f, 0.1f, 1f)
+    val EmphasizedAccelerate = CubicBezierEasing(0.3f, 0f, 0.8f, 0.15f)
+
+    fun scaled(ms: Int, motionEnabled: Boolean): Int = if (motionEnabled) ms else 0
+}
+
 object Elevation {
     val card: Dp = 0.dp
     val raised: Dp = 2.dp

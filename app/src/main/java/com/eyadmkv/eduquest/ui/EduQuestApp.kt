@@ -26,6 +26,10 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.EnterTransition
+import androidx.compose.animation.ExitTransition
+import androidx.compose.animation.scaleIn
+import com.eyadmkv.eduquest.core.designsystem.theme.NavMotion
 import com.eyadmkv.eduquest.core.designsystem.theme.Motion
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -72,6 +76,10 @@ fun EduQuestApp(container: AppContainer) {
     val rootViewModel: RootViewModel = viewModel(factory = factory)
     val rootState by rootViewModel.state.collectAsStateWithLifecycle()
     val motionEnabled = com.eyadmkv.eduquest.core.designsystem.theme.LocalMotionEnabled.current
+    // Read here, not inside the transition lambdas: those are not composable scopes. The push
+    // mirrors in Arabic, so the direction is decided once for the whole host.
+    val rtl = androidx.compose.ui.platform.LocalLayoutDirection.current ==
+        androidx.compose.ui.unit.LayoutDirection.Rtl
 
     when {
         rootState.isLoading -> LoadingState(Modifier.fillMaxSize())
@@ -79,23 +87,39 @@ fun EduQuestApp(container: AppContainer) {
             navController = navController,
             startDestination = if (rootState.onboardingCompleted) Routes.HOME else Routes.ONBOARDING,
             modifier = Modifier.fillMaxSize(),
-            // Designed entries instead of hard cuts: a short fade with a small push in the
-            // reading direction. Both collapse to zero under reduced motion.
+            // Two motions, because there are two relationships between screens. Going deeper
+            // (list to detail, subject to lesson, lesson to practice) is a shared-axis push along
+            // X: the outgoing screen slides a third of the way out and fades, the incoming one
+            // arrives from the leading edge. Sibling tabs are not a hierarchy, so they cross
+            // through each other with a fade-through and no slide. Both mirror in RTL, and both
+            // collapse to a cut when the system asks for reduced motion.
             enterTransition = {
-                val d = if (motionEnabled) Motion.Medium else 0
-                fadeIn(tween(d)) + slideInHorizontally(tween(d, easing = Motion.Emphasis)) { it / 12 }
+                if (isTabSwitch(initialState, targetState)) {
+                    fadeThroughIn(motionEnabled)
+                } else {
+                    sharedAxisIn(motionEnabled, forward = true, rtl = rtl)
+                }
             },
             exitTransition = {
-                val d = if (motionEnabled) Motion.Short else 0
-                fadeOut(tween(d)) + slideOutHorizontally(tween(d)) { -it / 24 }
+                if (isTabSwitch(initialState, targetState)) {
+                    fadeThroughOut(motionEnabled)
+                } else {
+                    sharedAxisOut(motionEnabled, forward = true, rtl = rtl)
+                }
             },
             popEnterTransition = {
-                val d = if (motionEnabled) Motion.Medium else 0
-                fadeIn(tween(d)) + slideInHorizontally(tween(d, easing = Motion.Emphasis)) { -it / 12 }
+                if (isTabSwitch(initialState, targetState)) {
+                    fadeThroughIn(motionEnabled)
+                } else {
+                    sharedAxisIn(motionEnabled, forward = false, rtl = rtl)
+                }
             },
             popExitTransition = {
-                val d = if (motionEnabled) Motion.Short else 0
-                fadeOut(tween(d)) + slideOutHorizontally(tween(d)) { it / 24 }
+                if (isTabSwitch(initialState, targetState)) {
+                    fadeThroughOut(motionEnabled)
+                } else {
+                    sharedAxisOut(motionEnabled, forward = false, rtl = rtl)
+                }
             },
         ) {
             composable(Routes.ONBOARDING) {
@@ -306,4 +330,48 @@ private fun NavHostController.navigateMain(route: String) {
         launchSingleTop = true
         restoreState = true
     }
+}
+
+/** Routes that sit beside each other in the bottom bar: siblings, not a hierarchy. */
+private val TabRoutes = setOf(Routes.HOME, Routes.LEARN, Routes.QUESTS, Routes.PROGRESS, Routes.SETTINGS)
+
+private fun isTabSwitch(
+    initial: androidx.navigation.NavBackStackEntry,
+    target: androidx.navigation.NavBackStackEntry,
+): Boolean = initial.destination.route in TabRoutes && target.destination.route in TabRoutes
+
+/**
+ * Shared axis X. [forward] is the reading direction of the push: content arrives from the end
+ * edge and leaves towards the start edge, so the motion agrees with "deeper".
+ */
+private fun sharedAxisIn(motionEnabled: Boolean, forward: Boolean, rtl: Boolean): EnterTransition {
+    val sign = if (forward == !rtl) 1f else -1f
+    val ms = NavMotion.scaled(NavMotion.SharedAxisMs, motionEnabled)
+    return fadeIn(tween(ms, easing = NavMotion.EmphasizedDecelerate)) +
+        slideInHorizontally(tween(ms, easing = NavMotion.EmphasizedDecelerate)) { offset -> (offset * sign).toInt() }
+}
+
+private fun sharedAxisOut(motionEnabled: Boolean, forward: Boolean, rtl: Boolean): ExitTransition {
+    val sign = if (forward == !rtl) 1f else -1f
+    val ms = NavMotion.scaled(NavMotion.SharedAxisMs, motionEnabled)
+    val travel = NavMotion.OutgoingTravel
+    return fadeOut(tween(ms, easing = NavMotion.EmphasizedAccelerate)) +
+        slideOutHorizontally(tween(ms, easing = NavMotion.EmphasizedAccelerate)) { offset ->
+            (-offset * travel * sign).toInt()
+        }
+}
+
+private fun fadeThroughIn(motionEnabled: Boolean): EnterTransition {
+    val ms = NavMotion.scaled(NavMotion.FadeThroughInMs, motionEnabled)
+    val delay = NavMotion.scaled(NavMotion.FadeThroughOutMs, motionEnabled)
+    return fadeIn(tween(ms, delayMillis = delay, easing = NavMotion.EmphasizedDecelerate)) +
+        scaleIn(
+            initialScale = if (motionEnabled) NavMotion.IncomingScale else 1f,
+            animationSpec = tween(ms, delayMillis = delay, easing = NavMotion.EmphasizedDecelerate),
+        )
+}
+
+private fun fadeThroughOut(motionEnabled: Boolean): ExitTransition {
+    val ms = NavMotion.scaled(NavMotion.FadeThroughOutMs, motionEnabled)
+    return fadeOut(tween(ms, easing = NavMotion.EmphasizedAccelerate))
 }
