@@ -1,0 +1,397 @@
+<!doctype html><meta charset='utf-8'><style>
+@font-face { font-family:'Inter'; src:url('file:///tmp/eduquest/app/src/main/res/font/inter_regular.ttf'); font-weight:400; }
+@font-face { font-family:'Inter'; src:url('file:///tmp/eduquest/app/src/main/res/font/inter_medium.ttf'); font-weight:500; }
+@font-face { font-family:'Inter'; src:url('file:///tmp/eduquest/app/src/main/res/font/inter_semibold.ttf'); font-weight:600; }
+@font-face { font-family:'Inter'; src:url('file:///tmp/eduquest/app/src/main/res/font/inter_bold.ttf'); font-weight:700; }
+@font-face { font-family:'Fraunces'; src:url('file:///tmp/eduquest/app/src/main/res/font/fraunces_semibold.ttf'); font-weight:600; }
+@font-face { font-family:'Fraunces'; src:url('file:///tmp/eduquest/app/src/main/res/font/fraunces_bold.ttf'); font-weight:700; }
+@font-face { font-family:'PlexArabic'; src:url('file:///tmp/eduquest/app/src/main/res/font/plex_arabic_regular.ttf'); font-weight:400; }
+@font-face { font-family:'PlexArabic'; src:url('file:///tmp/eduquest/app/src/main/res/font/plex_arabic_semibold.ttf'); font-weight:600; }
+@font-face { font-family:'PlexArabic'; src:url('file:///tmp/eduquest/app/src/main/res/font/plex_arabic_bold.ttf'); font-weight:700; }
+
+:root {
+  --ink40:#22377F; --ink10:#0A1440; --ink90:#DEE4FF;
+  --marigold40:#8A5A00; --marigold90:#FFE9B5; --marigold10:#2A1B00;
+  --paper0:#FFFFFF; --paper50:#FBFAF6; --paper100:#F6F4EE; --paper200:#EFECE3; --paper300:#E6E2D8;
+  --paper400:#D9D5C9; --paper600:#7C7A70; --paper700:#4C4A42; --paper900:#1B1A17;
+  --success:#1F6B45; --success-container:#CDEEDC; --on-success-container:#06301C;
+  --warning:#8A5300; --warning-container:#FFE7C2; --on-warning-container:#2C1700;
+  --hairline:#E3DFD3;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#8f8d86; }
+section {
+  display:none; width:411px; height:891px; background:var(--paper50); color:var(--paper900);
+  font-family:'Inter',sans-serif; position:relative; overflow:hidden;
+  flex-direction:column; padding:0 20px;
+}
+section:target { display:flex; }
+section[dir=rtl] { font-family:'PlexArabic',sans-serif; }
+section:target:not([dir=rtl]) .display { font-family:'Fraunces',serif; }
+
+.appbar { display:flex; align-items:center; gap:12px; height:64px; margin:0 -20px; padding:0 20px; }
+.appbar .back { width:24px; height:24px; }
+.appbar h1 { font-size:20px; line-height:27px; font-weight:600; letter-spacing:-0.2px; }
+.appbar .spacer { flex:1; }
+
+.card { background:var(--paper0); border:1px solid var(--hairline); border-radius:18px; padding:20px; }
+.card.tight { padding:16px; }
+.eyebrow { font-size:12px; line-height:17px; font-weight:600; letter-spacing:0.6px;
+  text-transform:uppercase; color:var(--marigold40); }
+h2.display { font-size:30px; line-height:37px; font-weight:600; letter-spacing:-0.3px; margin-top:8px; }
+p.body { font-size:16px; line-height:25px; color:var(--paper700); margin-top:10px; }
+p.note { font-size:13px; line-height:19px; color:var(--paper700); }
+
+.rules { display:flex; flex-direction:column; gap:12px; margin-top:16px; }
+.rule { display:flex; align-items:center; gap:12px; font-size:14px; line-height:22px; }
+.rule .dot { width:32px; height:32px; border-radius:10px; background:var(--ink90); color:var(--ink10);
+  display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:600; flex:none; }
+.rule b { font-weight:600; }
+
+.btn { height:52px; border-radius:14px; display:flex; align-items:center; justify-content:center;
+  font-size:14px; font-weight:600; letter-spacing:0.07px; }
+.btn.primary { background:var(--ink40); color:#fff; }
+.btn.secondary { background:transparent; color:var(--ink40); border:1px solid var(--paper400); }
+.btn.text { background:transparent; color:var(--ink40); }
+.btn.disabled { background:var(--paper200); color:var(--paper600); }
+.footer { margin-top:auto; padding-bottom:24px; display:flex; flex-direction:column; gap:8px; }
+
+.chip { display:inline-flex; align-items:center; gap:8px; height:36px; padding:0 14px; border-radius:999px;
+  background:var(--marigold90); color:var(--marigold10); font-size:14px; font-weight:600; }
+.chip.calm { background:var(--paper200); color:var(--paper700); }
+.chip.ok { background:var(--success-container); color:var(--on-success-container); }
+.timerbar { display:flex; height:6px; border-radius:999px; background:var(--paper200); overflow:hidden; margin-top:10px; }
+.timerbar > i { flex:none; display:block; height:6px; width:66%; background:var(--marigold40); }
+
+.qmeta { display:flex; align-items:center; justify-content:space-between; margin-top:8px; }
+.qmeta .of { font-size:13px; font-weight:600; color:var(--paper600); }
+h3.q { font-size:22px; line-height:29px; font-weight:600; margin-top:14px; }
+.options { display:flex; flex-direction:column; gap:10px; margin-top:16px; }
+.option { display:flex; align-items:center; gap:12px; min-height:56px; padding:12px 16px;
+  background:var(--paper0); border:1px solid var(--paper300); border-radius:14px; font-size:16px; }
+.option.sel { border:2px solid var(--ink40); background:var(--ink90); padding:11px 15px; }
+.option .key { width:26px; height:26px; border-radius:999px; border:1px solid var(--paper400);
+  display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:600; flex:none;
+  color:var(--paper700); background:var(--paper0); }
+.option.sel .key { background:var(--ink40); color:#fff; border-color:var(--ink40); }
+
+.score { font-family:'Fraunces',serif; font-size:44px; line-height:50px; font-weight:600; }
+section[dir=rtl] .score { font-family:'PlexArabic',sans-serif; }
+.ledger { display:flex; flex-direction:column; gap:2px; margin-top:8px; }
+.ledger .row { display:flex; justify-content:space-between; align-items:center; height:44px;
+  font-size:14px; border-top:1px solid var(--hairline); }
+.ledger .row:first-child { border-top:none; }
+.ledger .row b { font-weight:600; font-size:15px; }
+.big-icon { width:64px; height:64px; border-radius:999px; display:flex; align-items:center;
+  justify-content:center; font-size:28px; }
+.big-icon.ok { background:var(--success-container); color:var(--on-success-container); }
+.big-icon.lock { background:var(--paper200); color:var(--paper700); }
+
+.bar { display:flex; height:8px; border-radius:999px; background:var(--paper200); overflow:hidden; }
+.bar > i { flex:none; display:block; height:8px; background:var(--ink40); }
+.bar.ok > i { background:var(--success); }
+.meter-head { display:flex; align-items:baseline; justify-content:space-between; }
+.meter-head .pct { font-family:'Fraunces',serif; font-size:25px; line-height:32px; font-weight:600; }
+section[dir=rtl] .meter-head .pct { font-family:'PlexArabic',sans-serif; }
+
+.checklist { display:flex; flex-direction:column; gap:10px; margin-top:14px; }
+.check { display:flex; align-items:center; gap:10px; font-size:14px; color:var(--paper700); }
+.check .tick { width:22px; height:22px; border-radius:999px; background:var(--success-container);
+  color:var(--on-success-container); display:flex; align-items:center; justify-content:center;
+  font-size:12px; flex:none; }
+.check .open { width:22px; height:22px; border-radius:999px; border:1.5px solid var(--paper400); flex:none; }
+.check.pending { color:var(--paper900); font-weight:600; }
+</style><body>
+<section id='a1-timed-entry-en'>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>Timed challenge</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="eyebrow">Fractions · Mathematics</div>
+  <h2 class="display">Fractions timed challenge</h2>
+  <p class="body">Answer as many questions as you can before the clock runs out. The timer starts when you tap start and keeps running while you think.</p>
+  <div class="rules"><div class="rule"><span class="dot">10</span><span>questions in this challenge</span></div><div class="rule"><span class="dot">5:00</span><span>on the clock</span></div><div class="rule"><span class="dot">✓</span><span>your score is the answers you get right</span></div></div>
+</div>
+<div class="card tight" style="margin-top:12px;background:var(--paper100);border-color:var(--paper200)">
+  <p class="note">The time left is always written in words and numbers, not only as a bar. With large text on, the clock gives you 1.5 times the time, so the challenge stays the same challenge.</p>
+</div>
+<div class="footer">
+  <div class="btn primary">Start challenge</div>
+  <div class="btn text">Not now</div>
+</div></section>
+<section id='a1-timed-entry-ar' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>تحدٍّ موقوت</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="eyebrow">الكسور · الرياضيات</div>
+  <h2 class="display">تحدي الكسور الموقوت</h2>
+  <p class="body">أجب عن أكبر عدد من الأسئلة قبل انتهاء الوقت. تبدأ الساعة عند الضغط على ابدأ، وتستمر في الجريان وأنت تفكر.</p>
+  <div class="rules"><div class="rule"><span class="dot">١٠</span><span>أسئلة في هذا التحدي</span></div><div class="rule"><span class="dot">٥:٠٠</span><span>على الساعة</span></div><div class="rule"><span class="dot">✓</span><span>درجتك هي الإجابات الصحيحة</span></div></div>
+</div>
+<div class="card tight" style="margin-top:12px;background:var(--paper100);border-color:var(--paper200)">
+  <p class="note">يظهر الوقت المتبقي دائمًا بالكلمات والأرقام، لا كشريط فقط. ومع تكبير الخط تحصل على وقت إضافي مقداره مرة ونصف، فيبقى التحدي كما هو.</p>
+</div>
+<div class="footer">
+  <div class="btn primary">ابدأ التحدي</div>
+  <div class="btn text">ليس الآن</div>
+</div></section>
+<section id='a1-timed-entry-arz' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>تحدي بوقت</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="eyebrow">الكسور · رياضة</div>
+  <h2 class="display">تحدي الكسور بوقت</h2>
+  <p class="body">جاوب على قد ما تقدر قبل ما الوقت يخلص. الساعة بتبدأ لما تدوس ابدأ، وبتفضل تجري وانت بتفكر.</p>
+  <div class="rules"><div class="rule"><span class="dot">١٠</span><span>أسئلة في التحدي</span></div><div class="rule"><span class="dot">٥:٠٠</span><span>على الساعة</span></div><div class="rule"><span class="dot">✓</span><span>درجتك هي الإجابات الصح</span></div></div>
+</div>
+<div class="card tight" style="margin-top:12px;background:var(--paper100);border-color:var(--paper200)">
+  <p class="note">الوقت اللي فاضل بيظهر دايمًا بالكلام والأرقام، مش شريط لوحده. ولما تكبّر الخط بيبقى معاك وقت زيادة مرة ونص، فالتحدي بيفضل هو هو.</p>
+</div>
+<div class="footer">
+  <div class="btn primary">ابدأ التحدي</div>
+  <div class="btn text">مش دلوقتي</div>
+</div></section>
+<section id='a2-timed-progress-en'>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>Timed challenge</h1><span class="spacer"></span></div>
+<div class="qmeta">
+  <span class="of">Question 3 of 10</span>
+  <span class="chip">4:12 left</span>
+</div>
+<div class="timerbar"><i></i></div>
+<p class="note" style="margin-top:8px;color:var(--success)">Extra time on · 1.5× the clock</p>
+<h3 class="q">Which fraction is equivalent to 3/4?</h3>
+<div class="options"><div class="option sel"><span class="key">A</span><span>6/8</span></div><div class="option"><span class="key">B</span><span>4/5</span></div><div class="option"><span class="key">C</span><span>2/3</span></div><div class="option"><span class="key">D</span><span>5/6</span></div></div>
+<div class="footer">
+  <div class="btn primary">Next question</div>
+</div></section>
+<section id='a2-timed-progress-ar' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>تحدٍّ موقوت</h1><span class="spacer"></span></div>
+<div class="qmeta">
+  <span class="of">السؤال ٣ من ١٠</span>
+  <span class="chip">٤:١٢ متبقية</span>
+</div>
+<div class="timerbar"><i></i></div>
+<p class="note" style="margin-top:8px;color:var(--success)">الوقت الإضافي مُفعَّل · مرة ونصف</p>
+<h3 class="q">أي كسر يكافئ ٣/٤؟</h3>
+<div class="options"><div class="option sel"><span class="key">أ</span><span>٦/٨</span></div><div class="option"><span class="key">ب</span><span>٤/٥</span></div><div class="option"><span class="key">ج</span><span>٢/٣</span></div><div class="option"><span class="key">د</span><span>٥/٦</span></div></div>
+<div class="footer">
+  <div class="btn primary">السؤال التالي</div>
+</div></section>
+<section id='a3-timed-result-en'>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>Timed challenge</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="score">7 / 10</div>
+  <p class="note" style="margin-top:2px">answers correct</p>
+  <div class="ledger">
+    <div class="row"><span>Wrong</span><b>2</b></div>
+    <div class="row"><span>Skipped</span><b>1</b></div>
+    <div class="row"><span>Time used</span><b>3:48 of 5:00</b></div>
+  </div>
+</div>
+<div class="footer">
+  <div class="btn primary">Review answers</div>
+  <div class="btn secondary">Try again</div>
+  <div class="btn text">Done</div>
+</div></section>
+<section id='a3-timed-result-ar' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>تحدٍّ موقوت</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="score">٧ من ١٠</div>
+  <p class="note" style="margin-top:2px">إجابات صحيحة</p>
+  <div class="ledger">
+    <div class="row"><span>خاطئة</span><b>٢</b></div>
+    <div class="row"><span>متروكة</span><b>١</b></div>
+    <div class="row"><span>الوقت المستغرق</span><b>٣:٤٨ من ٥:٠٠</b></div>
+  </div>
+</div>
+<div class="footer">
+  <div class="btn primary">راجع الإجابات</div>
+  <div class="btn secondary">أعد المحاولة</div>
+  <div class="btn text">تم</div>
+</div></section>
+<section id='a3-timed-result-arz' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>تحدي بوقت</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="score">٧ من ١٠</div>
+  <p class="note" style="margin-top:2px">إجابات صح</p>
+  <div class="ledger">
+    <div class="row"><span>غلط</span><b>٢</b></div>
+    <div class="row"><span>سايب</span><b>١</b></div>
+    <div class="row"><span>الوقت اللي أخدته</span><b>٣:٤٨ من ٥:٠٠</b></div>
+  </div>
+</div>
+<div class="footer">
+  <div class="btn primary">راجع الإجابات</div>
+  <div class="btn secondary">جرّب تاني</div>
+  <div class="btn text">خلاص</div>
+</div></section>
+<section id='a4-timed-locked-en'>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>Timed challenge</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="big-icon lock">🔒</div>
+  <h2 class="display" style="font-size:25px;line-height:32px;margin-top:16px">This challenge is locked</h2>
+  <p class="body">A timed challenge opens once Fractions has 10 reviewed questions. It has 5 so far.</p>
+  <div class="meter-head" style="margin-top:18px">
+    <span class="of" style="font-size:13px;font-weight:600;color:var(--paper600)">Reviewed questions</span>
+    <span class="pct" style="font-size:17px">5 / 10</span>
+  </div>
+  <div class="bar" style="margin-top:8px"><i style="width:62%"></i></div>
+</div>
+<div class="footer">
+  <div class="btn primary">Go to the unit</div>
+</div></section>
+<section id='a4-timed-locked-ar' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>تحدٍّ موقوت</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="big-icon lock">🔒</div>
+  <h2 class="display" style="font-size:25px;line-height:32px;margin-top:16px">هذا التحدي مغلق</h2>
+  <p class="body">يُفتح التحدي الموقوت عندما يصبح في الكسور ١٠ أسئلة مراجَعة. لديك ٥ حتى الآن.</p>
+  <div class="meter-head" style="margin-top:18px">
+    <span class="of" style="font-size:13px;font-weight:600;color:var(--paper600)">أسئلة مراجَعة</span>
+    <span class="pct" style="font-size:17px">٥ / ١٠</span>
+  </div>
+  <div class="bar" style="margin-top:8px"><i style="width:62%"></i></div>
+</div>
+<div class="footer">
+  <div class="btn primary">انتقل إلى الوحدة</div>
+</div></section>
+<section id='b1-mastery-entry-en'>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>Topic mastery</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="eyebrow">Fractions · Mathematics</div>
+  <h2 class="display">Show the topic is yours</h2>
+  <div class="meter-head" style="margin-top:18px">
+    <span class="of" style="font-size:13px;font-weight:600;color:var(--paper600)">Topic mastery</span>
+    <span class="pct">62%</span>
+  </div>
+  <div class="bar" style="margin-top:8px"><i style="width:62%"></i></div>
+  <p class="body" style="margin-top:16px">A mastery challenge draws on every lesson in this topic. Pass it and the topic is marked mastered.</p>
+</div>
+<div class="card tight" style="margin-top:12px;background:var(--paper100);border-color:var(--paper200)">
+  <p class="note">It takes about 8 minutes and there is no clock on this one, so you can think.</p>
+</div>
+<div class="footer">
+  <div class="btn primary">Start mastery challenge</div>
+  <div class="btn text">Not now</div>
+</div></section>
+<section id='b1-mastery-entry-ar' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>إتقان الموضوع</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="eyebrow">الكسور · الرياضيات</div>
+  <h2 class="display">أثبت إتقانك للموضوع</h2>
+  <div class="meter-head" style="margin-top:18px">
+    <span class="of" style="font-size:13px;font-weight:600;color:var(--paper600)">إتقان الموضوع</span>
+    <span class="pct">٦٢٪</span>
+  </div>
+  <div class="bar" style="margin-top:8px"><i style="width:62%"></i></div>
+  <p class="body" style="margin-top:16px">يجمع تحدّي الإتقان أسئلة من كل دروس الموضوع. اجتَزه ليُسجَّل الموضوع متقَنًا.</p>
+</div>
+<div class="card tight" style="margin-top:12px;background:var(--paper100);border-color:var(--paper200)">
+  <p class="note">يستغرق نحو ٨ دقائق، ولا ساعة في هذا التحدي، فلك أن تفكر على راحتك.</p>
+</div>
+<div class="footer">
+  <div class="btn primary">ابدأ تحدّي الإتقان</div>
+  <div class="btn text">ليس الآن</div>
+</div></section>
+<section id='b1-mastery-entry-arz' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>إتقان الموضوع</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="eyebrow">الكسور · رياضة</div>
+  <h2 class="display">خلّي الموضوع بتاعك</h2>
+  <div class="meter-head" style="margin-top:18px">
+    <span class="of" style="font-size:13px;font-weight:600;color:var(--paper600)">إتقان الموضوع</span>
+    <span class="pct">٦٢٪</span>
+  </div>
+  <div class="bar" style="margin-top:8px"><i style="width:62%"></i></div>
+  <p class="body" style="margin-top:16px">تحدي الإتقان بيجمع أسئلة من كل دروس الموضوع. عُدّيه والموضوع يتسجل متقن.</p>
+</div>
+<div class="card tight" style="margin-top:12px;background:var(--paper100);border-color:var(--paper200)">
+  <p class="note">بياخد حوالي ٨ دقايق، ومفيش ساعة في التحدي ده، فخد وقتك في التفكير.</p>
+</div>
+<div class="footer">
+  <div class="btn primary">ابدأ تحدي الإتقان</div>
+  <div class="btn text">مش دلوقتي</div>
+</div></section>
+<section id='b2-mastery-progress-en'>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>Mastery check</h1><span class="spacer"></span></div>
+<div class="qmeta">
+  <span class="of">Question 4 of 10</span>
+  <span class="chip calm">Fractions</span>
+</div>
+<div class="bar" style="margin-top:12px"><i style="width:50%"></i></div>
+<h3 class="q">Which is larger, 2/3 or 3/4?</h3>
+<div class="options"><div class="option"><span class="key">A</span><span>2/3</span></div><div class="option sel"><span class="key">B</span><span>3/4</span></div><div class="option"><span class="key">C</span><span>They are equal</span></div><div class="option"><span class="key">D</span><span>Cannot tell</span></div></div>
+<div class="footer">
+  <div class="btn primary">Next question</div>
+</div></section>
+<section id='b2-mastery-progress-ar' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>فحص الإتقان</h1><span class="spacer"></span></div>
+<div class="qmeta">
+  <span class="of">السؤال ٤ من ١٠</span>
+  <span class="chip calm">الكسور</span>
+</div>
+<div class="bar" style="margin-top:12px"><i style="width:50%"></i></div>
+<h3 class="q">أيهما أكبر، ٢/٣ أم ٣/٤؟</h3>
+<div class="options"><div class="option"><span class="key">أ</span><span>٢/٣</span></div><div class="option sel"><span class="key">ب</span><span>٣/٤</span></div><div class="option"><span class="key">ج</span><span>متساويان</span></div><div class="option"><span class="key">د</span><span>لا يمكن الحكم</span></div></div>
+<div class="footer">
+  <div class="btn primary">السؤال التالي</div>
+</div></section>
+<section id='b3-mastery-result-en'>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>Mastery check</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="big-icon ok">✓</div>
+  <h2 class="display" style="font-size:25px;line-height:32px;margin-top:16px">Fractions is mastered</h2>
+  <p class="body">You answered enough of the topic correctly to mark it mastered. It stays mastered, even if a later attempt goes worse.</p>
+  <div class="ledger">
+    <div class="row"><span>Needed to master</span><b>7 of 10</b></div>
+    <div class="row"><span>Time taken</span><b>7:12</b></div>
+  </div>
+</div>
+<div class="footer">
+  <div class="btn primary">Back to the topic</div>
+  <div class="btn secondary">Review answers</div>
+</div></section>
+<section id='b3-mastery-result-ar' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>فحص الإتقان</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="big-icon ok">✓</div>
+  <h2 class="display" style="font-size:25px;line-height:32px;margin-top:16px">أتقنت الكسور</h2>
+  <p class="body">أجبت عن عدد كافٍ من أسئلة الموضوع لتُسجّله متقَنًا. ويبقى متقَنًا حتى لو جاءت محاولة لاحقة أضعف.</p>
+  <div class="ledger">
+    <div class="row"><span>المطلوب للإتقان</span><b>٧ من ١٠</b></div>
+    <div class="row"><span>الوقت المستغرق</span><b>٧:١٢</b></div>
+  </div>
+</div>
+<div class="footer">
+  <div class="btn primary">العودة إلى الموضوع</div>
+  <div class="btn secondary">راجع الإجابات</div>
+</div></section>
+<section id='b4-mastery-locked-en'>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>Topic mastery</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="big-icon lock">🔒</div>
+  <h2 class="display" style="font-size:25px;line-height:32px;margin-top:16px">Mastery opens after the lessons</h2>
+  <p class="body">A topic is only checked once you have finished its lessons, so the challenge can draw on all of them.</p>
+  <div class="checklist">
+    <div class="check"><span class="tick">✓</span><span>Lesson 1 · What a fraction is</span></div>
+    <div class="check"><span class="tick">✓</span><span>Lesson 2 · Equivalent fractions</span></div>
+    <div class="check"><span class="tick">✓</span><span>Lesson 3 · Comparing fractions</span></div>
+    <div class="check pending"><span class="open"></span><span>Lesson 4 · Fractions of an amount</span></div>
+  </div>
+</div>
+<div class="footer">
+  <div class="btn primary">Continue lesson 4</div>
+</div></section>
+<section id='b4-mastery-locked-ar' dir=rtl>
+<div class="appbar"><span class="back" style="font-size:26px;color:var(--paper700)">‹</span><h1>إتقان الموضوع</h1><span class="spacer"></span></div>
+<div class="card" style="margin-top:8px">
+  <div class="big-icon lock">🔒</div>
+  <h2 class="display" style="font-size:25px;line-height:32px;margin-top:16px">يُفتح الإتقان بعد الدروس</h2>
+  <p class="body">لا يُفحص الموضوع إلا بعد إنهاء دروسه، حتى يستند التحدي إليها كلها.</p>
+  <div class="checklist">
+    <div class="check"><span class="tick">✓</span><span>الدرس ١ · ما الكسر</span></div>
+    <div class="check"><span class="tick">✓</span><span>الدرس ٢ · الكسور المتكافئة</span></div>
+    <div class="check"><span class="tick">✓</span><span>الدرس ٣ · مقارنة الكسور</span></div>
+    <div class="check pending"><span class="open"></span><span>الدرس ٤ · كسر من مقدار</span></div>
+  </div>
+</div>
+<div class="footer">
+  <div class="btn primary">أكمل الدرس ٤</div>
+</div></section>
+</body>
