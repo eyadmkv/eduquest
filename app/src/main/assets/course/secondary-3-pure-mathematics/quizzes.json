@@ -1538,5 +1538,705 @@
         }
       }
     ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u5.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the average rate of change of x squared between 1 and 3?",
+          "ar": "ما معدل التغير المتوسط لـ x تربيع بين 1 و3؟",
+          "arz": "معدل التغير المتوسط لـ x تربيع بين 1 و3 كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "8",
+              "ar": "8",
+              "arz": "8"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Nine minus one over two is four.",
+          "ar": "تسعة ناقص واحد على اثنين يساوي أربعة.",
+          "arz": "تسعة ناقص واحد على اتنين يساوي أربعة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of a function at a point?",
+          "ar": "ما مشتقة الدالة عند نقطة؟",
+          "arz": "مشتقة الدالة عند نقطة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The limit of the average rate of change as the interval shrinks",
+              "ar": "نهاية معدل التغير المتوسط حين تقصر الفترة",
+              "arz": "نهاية معدل التغير المتوسط لما الفترة تقصر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The value of the function at that point",
+              "ar": "قيمة الدالة عند تلك النقطة",
+              "arz": "قيمة الدالة عند النقطة دي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The largest value the function reaches",
+              "ar": "أكبر قيمة تبلغها الدالة",
+              "arz": "أكبر قيمة الدالة بتوصلها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative is the limit of the quotient, not the quotient itself.",
+          "ar": "المشتقة نهاية الخارج لا الخارج نفسه.",
+          "arz": "المشتقة نهاية الخارج مش الخارج نفسه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why must a function be continuous before it can have a derivative?",
+          "ar": "لماذا يجب أن تكون الدالة متصلة قبل أن يكون لها مشتقة؟",
+          "arz": "ليه لازم الدالة تكون متصلة قبل ما يبقى ليها مشتقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Continuity sets the largest value",
+              "ar": "الاتصال يحدد أكبر قيمة",
+              "arz": "الاتصال بيحدد أكبر قيمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A derivative needs two points",
+              "ar": "المشتقة تحتاج نقطتين",
+              "arz": "المشتقة محتاجة نقطتين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A jump leaves no single tangent direction",
+              "ar": "القفزة تترك بلا اتجاه مماس واحد",
+              "arz": "القفزة بتسيب من غير اتجاه مماس واحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Without continuity the quotient has no single limit.",
+          "ar": "بلا اتصال لا يكون للخارج نهاية واحدة.",
+          "arz": "من غير اتصال مافيش للخارج نهاية واحدة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u6.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is dy by dx for the circle x squared plus y squared equals 25?",
+          "ar": "ما dy على dx للدائرة x تربيع زائد y تربيع يساوي 25؟",
+          "arz": "dy على dx للدايرة x تربيع زائد y تربيع يساوي 25 كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Minus x over y",
+              "ar": "سالب x على y",
+              "arz": "سالب x على y"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x over y",
+              "ar": " x على y",
+              "arz": " x على y"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Minus 25 over y",
+              "ar": "سالب 25 على y",
+              "arz": "سالب 25 على y"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Differentiating both sides gives two x plus two y dy by dx equal zero.",
+          "ar": "اشتقاق الطرفين يعطي 2x زائد 2y dy على dx يساوي صفرًا.",
+          "arz": "اشتقاق الطرفين بيدي 2x زائد 2y dy على dx يساوي صفر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If x equals t squared and y equals t cubed, what is dy by dx?",
+          "ar": "إذا كانت x تساوي t تربيع وy تساوي t تكعيب، فما dy على dx؟",
+          "arz": "لو x بتساوي t تربيع وy بتساوي t تكعيب، dy على dx كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two over three t",
+              "ar": "اثنان على ثلاثة t",
+              "arz": "اتنين على تلاتة t"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Six t",
+              "ar": "ستة t",
+              "arz": "ستة t"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Three t over two",
+              "ar": "ثلاثة t على اثنين",
+              "arz": "تلاتة t على اتنين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Dividing the derivative of y by that of x gives three t squared over two t.",
+          "ar": "قسمة مشتقة y على مشتقة x تعطي 3t تربيع على 2t.",
+          "arz": "قسمة مشتقة y على مشتقة x بتدي 3t تربيع على 2t."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In implicit differentiation, what does every derivative of y carry?",
+          "ar": "في الاشتقاق الضمني، ماذا تحمل كل مشتقة لـ y؟",
+          "arz": "في الاشتقاق الضمني، كل مشتقة لـy بتشيل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A constant",
+              "ar": "ثابتًا",
+              "arz": "ثابت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The factor dy by dx",
+              "ar": "العامل dy على dx",
+              "arz": "العامل dy على dx"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The value of x only",
+              "ar": "قيمة x وحدها",
+              "arz": "قيمة x بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "y is treated as a function of x, so the chain rule applies.",
+          "ar": "تعامل y دالة في x فتنطبق قاعدة السلسلة.",
+          "arz": "y بتتعامل دالة في x فبتنطبق قاعدة السلسلة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u6.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the second derivative of x cubed?",
+          "ar": "ما المشتقة الثانية لـ x تكعيب؟",
+          "arz": "المشتقة التانية لـ x تكعيب كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Three x squared",
+              "ar": "ثلاثة x تربيع",
+              "arz": "تلاتة x تربيع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Six",
+              "ar": "ستة",
+              "arz": "ستة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Six x",
+              "ar": "ستة x",
+              "arz": "ستة x"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The first derivative is three x squared, whose derivative is six x.",
+          "ar": "المشتقة الأولى 3x تربيع ومشتقتها 6x.",
+          "arz": "المشتقة الأولى 3x تربيع ومشتقتها 6x."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a positive second derivative tell you about a curve?",
+          "ar": "ماذا تخبرك المشتقة الثانية الموجبة عن المنحنى؟",
+          "arz": "المشتقة التانية الموجبة بتقولك إيه عن المنحنى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is a straight line",
+              "ar": "يكون خطًا مستقيمًا",
+              "arz": "بيبقى خط مستقيم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It bends upward",
+              "ar": "يتقعر لأعلى",
+              "arz": "بيتقعر لفوق"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It falls",
+              "ar": "ينخفض",
+              "arz": "بينخفض"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The slope itself is increasing there.",
+          "ar": "الميل نفسه في تزايد هناك.",
+          "arz": "الميل نفسه بيتزايد هناك."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How is the third derivative obtained?",
+          "ar": "كيف تُحصل على المشتقة الثالثة؟",
+          "arz": "المشتقة التالتة بتتجاب إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By differentiating the second",
+              "ar": "باشتقاق الثانية",
+              "arz": "باشتقاق التانية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "By squaring the first",
+              "ar": "بتربيع الأولى",
+              "arz": "بتربيع الأولى"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By dividing the first by two",
+              "ar": "بقسمة الأولى على اثنين",
+              "arz": "بقسمة الأولى على اتنين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Each higher derivative comes from the one before it.",
+          "ar": "كل مشتقة أعلى تأتي من التي قبلها.",
+          "arz": "كل مشتقة أعلى بتيجي من اللي قبلها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u6.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of e raised to 2x?",
+          "ar": "ما مشتقة e أس 2x؟",
+          "arz": "مشتقة e أس 2x كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two x e raised to 2x",
+              "ar": "اثنان x e أس 2x",
+              "arz": "اتنين x e أس 2x"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Two e raised to 2x",
+              "ar": "اثنان e أس 2x",
+              "arz": "اتنين e أس 2x"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "e raised to 2x",
+              "ar": "e أس 2x",
+              "arz": "e أس 2x"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The exponent derivative is two, and it multiplies the exponential.",
+          "ar": "مشتقة الأس اثنان وتضرب الأسية.",
+          "arz": "مشتقة الأس اتنين وبتضرب الأسية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of the natural logarithm of 3x?",
+          "ar": "ما مشتقة اللوغاريتم الطبيعي لـ 3x؟",
+          "arz": "مشتقة اللوغاريتم الطبيعي لـ3x كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One over x",
+              "ar": "واحد على x",
+              "arz": "واحد على x"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Three over x",
+              "ar": "ثلاثة على x",
+              "arz": "تلاتة على x"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One over three x",
+              "ar": "واحد على 3x",
+              "arz": "واحد على 3x"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative of 3x over 3x simplifies to one over x.",
+          "ar": "مشتقة 3x على 3x تختصر إلى واحد على x.",
+          "arz": "مشتقة 3x على 3x بتتختصر لواحد على x."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a logarithm turn a product into a sum?",
+          "ar": "لماذا يحول اللوغاريتم حاصل الضرب إلى مجموع؟",
+          "arz": "ليه اللوغاريتم بيحول حاصل الضرب لمجموع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because logarithms remove the powers",
+              "ar": "لأن اللوغاريتمات تحذف القوى",
+              "arz": "علشان اللوغاريتمات بتحذف القوى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the base is e",
+              "ar": "لأن الأساس e",
+              "arz": "علشان الأساس e"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because the logarithm of a product is the sum of the logarithms",
+              "ar": "لأن لوغاريتم حاصل الضرب مجموع اللوغاريتمين",
+              "arz": "علشان لوغاريتم حاصل الضرب مجموع اللوغاريتمين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The product rule of logarithms is what makes the shortcut work.",
+          "ar": "قاعدة اللوغاريتم لحاصل الضرب هي سر الاختصار.",
+          "arz": "قاعدة اللوغاريتم لحاصل الضرب هي سر الاختصار."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l4.quiz",
+    "lessonId": "pure_mathematics.prep3.u6.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The volume of a sphere is four thirds pi r cubed. What is the rate of change of volume with radius?",
+          "ar": "حجم الكرة أربعة أثلاث ط r تكعيب. ما معدل تغير الحجم مع نصف القطر؟",
+          "arz": "حجم الكرة أربعة أتلات ط r تكعيب. معدل تغير الحجم مع نصف القطر إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Four pi r squared",
+              "ar": "أربعة ط r تربيع",
+              "arz": "أربعة ط r تربيع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Four thirds pi r squared",
+              "ar": "أربعة أثلاث ط r تربيع",
+              "arz": "أربعة أتلات ط r تربيع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Twelve pi r",
+              "ar": "اثنا عشر ط r",
+              "arz": "اتناشر ط r"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Differentiating the cube brings down three, which cancels the denominator.",
+          "ar": "اشتقاق التكعيب ينزل ثلاثة فتلغي المقام.",
+          "arz": "اشتقاق التكعيب بينزل تلاتة فبتلغي المقام."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What connects the two rates in a related rates problem?",
+          "ar": "ما الذي يربط المعدلين في مسألة معدلات مرتبطة؟",
+          "arz": "إيه اللي بيربط المعدلين في مسألة معدلات مرتبطة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The value of the derivative at zero",
+              "ar": "قيمة المشتقة عند الصفر",
+              "arz": "قيمة المشتقة عند الصفر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The largest value of the function",
+              "ar": "أكبر قيمة للدالة",
+              "arz": "أكبر قيمة للدالة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An equation between the two quantities, differentiated with respect to time",
+              "ar": "معادلة بين المقدارين تُشتق بالنسبة إلى الزمن",
+              "arz": "معادلة بين المقدارين بتتشتق بالنسبة للزمن"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The equation ties the quantities, and time differentiates the tie.",
+          "ar": "المعادلة تربط المقدارين والزمن يشتق الرابط.",
+          "arz": "المعادلة بتربط المقدارين والزمن بيشتق الرابط."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A ladder slides down a wall. Which rate is known and which is wanted in the usual problem?",
+          "ar": "سلم ينزلق على حائط. أي معدل معلوم وأيهما مطلوب في المسألة المعتادة؟",
+          "arz": "سلم بينزلق على حيطة. أنهي معدل معلوم وأنهي مطلوب في المسألة المعتادة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Neither rate changes with time",
+              "ar": "لا يتغير أي معدل بالزمن",
+              "arz": "مفيش معدل بيتغير بالزمن"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The speed of the foot is known and the speed of the top is wanted",
+              "ar": "سرعة القدم معلومة وسرعة القمة مطلوبة",
+              "arz": "سرعة القدم معلومة وسرعة القمة مطلوبة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Both rates are unknown",
+              "ar": "المعدلان مجهولان",
+              "arz": "المعدلين مجهولين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The problem fixes one rate and asks for the other.",
+          "ar": "المسألة تثبت معدلًا وتطلب الآخر.",
+          "arz": "المسألة بتثبت معدل وبتطلب التاني."
+        }
+      }
+    ]
   }
 ]

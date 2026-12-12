@@ -680,5 +680,315 @@
       "reviewerIds": [],
       "reviewedAt": null
     }
+  },
+  {
+    "id": "pure_mathematics.prep3.u5.l1",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "Preliminaries in differentiation and integration",
+      "ar": "مقدمات في التفاضل والتكامل",
+      "arz": "مقدمات في التفاضل والتكامل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the rate of change and the limit behind the derivative."
+      ],
+      "ar": [
+        "يستخدم معدل التغير والنهاية التي وراء المشتقة."
+      ],
+      "arz": [
+        "بيستخدم معدل التغير والنهاية اللي ورا المشتقة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The average rate of change of a function over an interval is the change in the value divided by the change in the input, and the derivative is the limit of that quotient as the interval shrinks to nothing. A function is continuous at a point when its value there equals the limit it approaches, and differentiability needs continuity first, so a jump in the curve removes the derivative at that point.",
+          "ar": "معدل التغير المتوسط لدالة على فترة هو تغير القيمة مقسومًا على تغير المدخل، والمشتقة هي نهاية هذا الخارج حين تقصر الفترة حتى تنعدم. والدالة متصلة عند نقطة إذا ساوى مقدارها هناك النهاية التي تقترب منها، والاشتقاق يحتاج الاتصال أولًا، فالقفزة في المنحنى تزيل المشتقة عند تلك النقطة.",
+          "arz": "معدل التغير المتوسط لدالة على فترة هو تغير القيمة مقسوم على تغير المدخل، والمشتقة هي نهاية الخارج ده لما الفترة تقصر لحد ما تنعدم. والدالة متصلة عند نقطة لو مقدارها هناك ساوى النهاية اللي بتقرب منها، والاشتقاق محتاج الاتصال الأول، فالقفزة في المنحنى بتشيل المشتقة عند النقطة دي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A car covers 120 km in two hours. Explain why the average speed does not tell you the speed at any one moment.",
+          "ar": "تقطع سيارة 120 كم في ساعتين. فسر لماذا لا تخبرك السرعة المتوسطة بالسرعة في لحظة بعينها.",
+          "arz": "عربية بتقطع 120 كم في ساعتين. فسّر ليه السرعة المتوسطة مابتقولكش السرعة في لحظة معينة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Nine minus one over two is four.",
+          "ar": "تسعة ناقص واحد على اثنين يساوي أربعة.",
+          "arz": "تسعة ناقص واحد على اتنين يساوي أربعة."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l1",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "Implicit and parametric differentiation",
+      "ar": "الاشتقاق الضمني والبارامتري",
+      "arz": "الاشتقاق الضمني والبارامتري"
+    },
+    "learningObjectives": {
+      "en": [
+        "Differentiate a relation and a pair of parametric equations."
+      ],
+      "ar": [
+        "يشتق علاقة وزوجًا من المعادلات البارامترية."
+      ],
+      "arz": [
+        "بيشتق علاقة وزوج معادلات بارامترية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "When a relation mixes x and y without solving for y, differentiate both sides with respect to x and treat y as a function of x, so every derivative of y carries the factor dy by dx. When both x and y are given in terms of a third variable, differentiate each with respect to that variable and divide, so dy by dx is the derivative of y over the derivative of x.",
+          "ar": "حين تخلط علاقة بين x وy دون حل لإيجاد y، نشتق الطرفين بالنسبة إلى x ونعامل y دالة في x، فكل مشتقة لـ y تحمل العامل dy على dx. وحين يُعطى x وy بدلالة متغير ثالث، نشتق كلًا منهما بالنسبة إليه ونقسم، فتكون dy على dx هي مشتقة y على مشتقة x.",
+          "arz": "لما علاقة تخلط x وy من غير حل لـy، بنشتق الطرفين بالنسبة لـx وبنعامل y دالة في x، فكل مشتقة لـy بتشيل العامل dy على dx. ولما x وy بيتعطوا بدلالة متغير تالت، بنشتق كل واحد بالنسبة له ونقسم، فـ dy على dx هي مشتقة y على مشتقة x."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A circle and a curve given by two parametric equations are both to be differentiated. Explain which method suits each and why.",
+          "ar": "دائرة ومنحنى معطى بمعادلتين بارامتريتين يراد اشتقاقهما. فسر أي طريقة تلائم كلًا منهما ولماذا.",
+          "arz": "دايرة ومنحنى معطى بمعادلتين بارامتريتين عايزين نشتقهم. فسّر أنهي طريقة تناسب كل واحد وليه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Differentiating both sides gives two x plus two y dy by dx equal zero.",
+          "ar": "اشتقاق الطرفين يعطي 2x زائد 2y dy على dx يساوي صفرًا.",
+          "arz": "اشتقاق الطرفين بيدي 2x زائد 2y dy على dx يساوي صفر."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l2",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u6",
+    "sortOrder": 2,
+    "title": {
+      "en": "Higher derivatives",
+      "ar": "المشتقات العليا",
+      "arz": "المشتقات العليا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Differentiate more than once and read what the second one means."
+      ],
+      "ar": [
+        "يشتق أكثر من مرة ويقرأ معنى الثانية."
+      ],
+      "arz": [
+        "بيشتق أكتر من مرة ويقرا معنى التانية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The second derivative is the derivative of the first, and it measures how the slope itself changes. Where the second derivative is positive the curve bends upward and where it is negative the curve bends downward, and a zero second derivative at a point marks a possible change of bending. Higher derivatives follow the same way, each from the one before it.",
+          "ar": "المشتقة الثانية هي مشتقة الأولى، وهي تقيس كيف يتغير الميل نفسه. فحيث تكون المشتقة الثانية موجبة يتقعر المنحنى لأعلى، وحيث تكون سالبة يتقعر لأسفل، وانعدامها عند نقطة يدل على تغير محتمل في التقعر. وتأتي المشتقات الأعلى بالطريقة نفسها، كل واحدة من التي قبلها.",
+          "arz": "المشتقة التانية هي مشتقة الأولى، وهي بتقيس الميل نفسه بيتغير إزاي. فلما المشتقة التانية موجبة المنحنى بيتقعر لفوق، ولما سالبة بيتقعر لتحت، وانعدامها عند نقطة بيدل على تغير محتمل في التقعر. والمشتقات الأعلى بتيجي بنفس الطريقة، كل واحدة من اللي قبلها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A curve whose slope keeps increasing as you move right has a positive second derivative everywhere on that stretch.",
+          "ar": "منحنى يزيد ميله باستمرار كلما تحركت يمينًا مشتقته الثانية موجبة في ذلك المقطع كله.",
+          "arz": "منحنى ميله بيزيد على طول كل ما تتحرك يمين مشتقته التانية موجبة في المقطع ده كله."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The first derivative is three x squared, whose derivative is six x.",
+          "ar": "المشتقة الأولى 3x تربيع ومشتقتها 6x.",
+          "arz": "المشتقة الأولى 3x تربيع ومشتقتها 6x."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u6.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l3",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u6",
+    "sortOrder": 3,
+    "title": {
+      "en": "Derivatives of exponential and logarithmic functions",
+      "ar": "مشتقات الدوال الأسية واللوغاريتمية",
+      "arz": "مشتقات الدوال الأسية واللوغاريتمية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Differentiate an exponential and a logarithm."
+      ],
+      "ar": [
+        "يشتق دالة أسية ولوغاريتمًا."
+      ],
+      "arz": [
+        "بيشتق دالة أسية ولوغاريتم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The derivative of e raised to x is itself, and for e raised to a function of x the derivative is the same exponential multiplied by the derivative of the exponent. The derivative of the natural logarithm of x is one over x, and for a logarithm of a function the derivative is the derivative of that function over the function itself. These two rules let a product or a quotient of powers be turned into a sum before differentiating.",
+          "ar": "مشتقة e أس x هي نفسها، ولـ e أس دالة في x تكون المشتقة هي الأسية نفسها مضروبة في مشتقة الأس. ومشتقة اللوغاريتم الطبيعي لـ x هي واحد على x، ولوغاريتم دالة مشتقته مشتقة الدالة على الدالة نفسها. وهاتان القاعدتان تتيحان تحويل حاصل ضرب أو خارج قوى إلى مجموع قبل الاشتقاق.",
+          "arz": "مشتقة e أس x هي نفسها، ولـ e أس دالة في x المشتقة هي الأسية نفسها مضروبة في مشتقة الأس. ومشتقة اللوغاريتم الطبيعي لـx هي واحد على x، ولوغاريتم دالة مشتقته مشتقة الدالة على الدالة نفسها. والقاعدتين دول بيخلوا حاصل ضرب ولا خارج قوى يتحول لمجموع قبل الاشتقاق."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A population that doubles every hour is written as an exponential, and its rate of growth is proportional to its size.",
+          "ar": "عدد سكان يتضاعف كل ساعة يُكتب دالة أسية، ومعدل نموه يتناسب مع حجمه.",
+          "arz": "عدد سكان بيتضاعف كل ساعة بيتكتب دالة أسية، ومعدل نموه بيتناسب مع حجمه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The exponent derivative is two, and it multiplies the exponential.",
+          "ar": "مشتقة الأس اثنان وتضرب الأسية.",
+          "arz": "مشتقة الأس اتنين وبتضرب الأسية."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u6.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l4",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u6",
+    "sortOrder": 4,
+    "title": {
+      "en": "Related rates of change",
+      "ar": "المعدلات الزمنية المرتبطة",
+      "arz": "المعدلات الزمنية المرتبطة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect two rates that move together."
+      ],
+      "ar": [
+        "يربط معدلين يتغيران معًا."
+      ],
+      "arz": [
+        "بيربط معدلين بيتغيروا مع بعض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "When two quantities are tied by an equation and both change with time, differentiating that equation with respect to time gives a relation between their rates. The method needs the chain rule, and the known rate is substituted to find the other. A balloon being filled, a ladder sliding down a wall and a shadow moving are all cases of the same idea.",
+          "ar": "حين يرتبط مقداران بمعادلة ويتغير كلاهما بالزمن، فإن اشتقاق المعادلة بالنسبة إلى الزمن يعطي علاقة بين معدليهما. وتحتاج الطريقة قاعدة السلسلة، ويُعوض بالمعدل المعلوم لإيجاد الآخر. وانتفاخ بالون وانزلاق سلم على حائط وحركة ظل حالات للفكرة نفسها.",
+          "arz": "لما مقدارين مرتبطين بمعادلة وكل واحد بيتغير بالزمن، اشتقاق المعادلة بالنسبة للزمن بيدي علاقة بين معدلهم. والطريقة محتاجة قاعدة السلسلة، وبنعوض بالمعدل المعلوم عشان نلاقي التاني. وانتفاخ بالون وانزلاق سلم على حيطة وحركة ظل حالات لنفس الفكرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Air is pumped into a balloon so that its radius grows by half a centimetre each second, and the question asks how fast the volume grows at that moment.",
+          "ar": "يُضخ هواء في بالون فيزيد نصف قطره نصف سنتيمتر كل ثانية، والسؤال كيف يزيد الحجم في تلك اللحظة.",
+          "arz": "هوا بيتضخ في بالون فنص قطر بيزيد نص سنتيمتر كل ثانية، والسؤال الحجم بيزيد إزاي في اللحظة دي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Differentiating the cube brings down three, which cancels the denominator.",
+          "ar": "اشتقاق التكعيب ينزل ثلاثة فتلغي المقام.",
+          "arz": "اشتقاق التكعيب بينزل تلاتة فبتلغي المقام."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u6.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
   }
 ]
