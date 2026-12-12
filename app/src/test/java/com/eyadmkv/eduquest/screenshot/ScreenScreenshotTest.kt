@@ -138,17 +138,21 @@ class ScreenScreenshotTest {
      * semantics tree of every captured screen rather than against the string resources.
      */
     private fun assertNoPluralBugs() {
-        // A singular count followed by a plural noun is invisible in the source and obvious on
-        // screen, so this reads the rendered text instead of the string resources.
+        // Read the text that actually rendered, not the string resources. The match uses a
+        // look-behind so "0 of 11 lessons complete" is not mistaken for the bug in "1 lessons":
+        // a real mistake has the count standing on its own.
         val wrongForms = listOf(
             "1 lessons", "1 questions", "1 answers", "1 days", "1 sessions",
             "1 active days", "1 questions answered", "1 lessons completed",
             "day days", "days days", "1 practice sessions",
         )
+        val rendered = composeRule.onAllNodesWithText("", substring = true, useUnmergedTree = true)
+            .fetchSemanticsNodes()
+            .flatMap { node -> node.config.getOrNull(SemanticsProperties.Text).orEmpty() }
+            .map { it.text }
         val offenders = wrongForms.filter { form ->
-            composeRule.onAllNodesWithText(form, substring = true, useUnmergedTree = true)
-                .fetchSemanticsNodes()
-                .isNotEmpty()
+            val pattern = Regex("(?<![0-9])" + Regex.escape(form))
+            rendered.any { pattern.containsMatchIn(it) }
         }
         assertTrue("plural bug rendered on this screen: $offenders", offenders.isEmpty())
     }
@@ -171,7 +175,6 @@ class ScreenScreenshotTest {
             .map { node -> "node ${node.id} at ${node.boundsInRoot}" }
         assertTrue("unlabelled clickable nodes: $unlabelled", unlabelled.isEmpty())
     }
-
 
     /** Taps a bottom-navigation tab, waiting for the bar to exist before touching it. */
     private fun openTab(label: String) {

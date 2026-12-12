@@ -77,7 +77,6 @@
     <string name="subjects_empty_title">مفيش حاجة متثبتة للصف ده</string>
     <string name="subjects_empty_body">الدروس هتظهر هنا أول ما تتحمّل حزمة محتوى متراجَعة للصف ده.</string>
     <string name="subjects_lesson_count">%1$s</string>
-    <string name="subjects_progress">%1$s من %2$s درس خلصوا</string>
     <string name="subject_units">الوحدات</string>
     <string name="subject_lesson_status_new">لسه مبدأتش</string>
     <string name="subject_lesson_status_in_progress">شغال فيه</string>
@@ -265,6 +264,14 @@
         <item quantity="few">%1$d عناصر</item>
         <item quantity="many">%1$d عنصر</item>
         <item quantity="other">%1$d عنصر</item>
+    </plurals>
+    <plurals name="subjects_progress">
+        <item quantity="zero">%1$s من %2$s درس خلص</item>
+        <item quantity="one">%1$s من %2$s درس خلص</item>
+        <item quantity="two">%1$s من %2$s درسين خلصوا</item>
+        <item quantity="few">%1$s من %2$s دروس خلصت</item>
+        <item quantity="many">%1$s من %2$s درس خلص</item>
+        <item quantity="other">%1$s من %2$s درس خلص</item>
     </plurals>
     <plurals name="noun_lessons_completed">
         <item quantity="zero">درس خلص</item>

@@ -80,7 +80,6 @@
     <string name="subjects_empty_title">Nothing installed for this grade</string>
     <string name="subjects_empty_body">Lessons appear here as soon as a reviewed content pack for this grade is installed.</string>
     <string name="subjects_lesson_count">%1$s</string>
-    <string name="subjects_progress">%1$s of %2$s lessons complete</string>
     <string name="subject_units">Units</string>
     <string name="subject_lesson_status_new">Not started</string>
     <string name="subject_lesson_status_in_progress">In progress</string>
@@ -262,6 +261,10 @@
     <plurals name="noun_pack_items">
         <item quantity="one">%1$d item</item>
         <item quantity="other">%1$d items</item>
+    </plurals>
+    <plurals name="subjects_progress">
+        <item quantity="one">%1$s of %2$s lesson complete</item>
+        <item quantity="other">%1$s of %2$s lessons complete</item>
     </plurals>
     <plurals name="noun_lessons_completed">
         <item quantity="one">lesson completed</item>

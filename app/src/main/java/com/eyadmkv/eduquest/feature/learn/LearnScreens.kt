@@ -27,6 +27,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -123,7 +124,7 @@ private fun SubjectCard(item: LearnSubject, contentLocale: String, onClick: () -
                 )
                 Spacer(Modifier.height(4.dp))
                 Text(
-                    stringResource(R.string.subjects_progress, item.completed, item.lessonCount),
+                    pluralStringResource(R.plurals.subjects_progress, item.lessonCount, item.completed, item.lessonCount),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -200,7 +201,7 @@ fun SubjectDetailScreen(
                     )
                     Spacer(Modifier.height(2.dp))
                     Text(
-                        stringResource(R.string.subjects_progress, state.completed, state.total),
+                        pluralStringResource(R.plurals.subjects_progress, state.total, state.completed, state.total),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
