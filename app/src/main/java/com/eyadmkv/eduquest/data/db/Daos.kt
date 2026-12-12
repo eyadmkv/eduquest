@@ -357,6 +357,22 @@ interface ProgressDao {
     @Query("SELECT * FROM lesson_completion")
     fun completions(): Flow<List<LessonCompletionEntity>>
 
+    /**
+     * Lessons in one topic that the learner has finished, which is the mastery gate (D-021).
+     * The join is on the lesson table rather than a stored count, so a completion for a lesson
+     * that is no longer installed cannot count toward the gate.
+     */
+    @Query(
+        "SELECT COUNT(*) FROM lesson_completion " +
+            "INNER JOIN lesson ON lesson.id = lesson_completion.lessonId " +
+            "WHERE lesson.unitId = :unitId",
+    )
+    fun completedLessonCountInUnit(unitId: String): Flow<Int>
+
+    /** The topic's lesson rows in their own order, so the locked screen can list them by locale. */
+    @Query("SELECT * FROM lesson WHERE unitId = :unitId ORDER BY sortOrder")
+    fun lessonsInUnit(unitId: String): Flow<List<LessonEntity>>
+
     @Query("SELECT * FROM lesson_completion WHERE lessonId = :lessonId")
     suspend fun completion(lessonId: String): LessonCompletionEntity?
 

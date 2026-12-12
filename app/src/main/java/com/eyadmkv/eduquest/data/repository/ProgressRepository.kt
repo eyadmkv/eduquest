@@ -5,6 +5,8 @@ import com.eyadmkv.eduquest.data.db.AttemptEntity
 import com.eyadmkv.eduquest.data.db.ContentDao
 import com.eyadmkv.eduquest.data.db.LessonCompletionEntity
 import com.eyadmkv.eduquest.data.db.PracticeSessionEntity
+import com.eyadmkv.eduquest.data.db.ChallengeAttemptEntity
+import com.eyadmkv.eduquest.data.db.LessonEntity
 import com.eyadmkv.eduquest.data.db.ProgressDao
 import com.eyadmkv.eduquest.domain.rules.ChallengeRules
 import com.eyadmkv.eduquest.data.db.ProgressEventEntity
@@ -68,6 +70,28 @@ class ProgressRepository(
                 needed = ChallengeRules.UNLOCK_REVIEWED_QUESTIONS,
             )
         }
+
+    /**
+     * Whether a topic's mastery check is open (D-021). Mastery waits for every lesson in the topic
+     * to be finished, so the challenge can draw on all of them rather than on whichever lessons
+     * happen to be done.
+     */
+    fun masteryGate(unitId: String, totalLessons: Int): Flow<MasteryGate> =
+        progressDao.completedLessonCountInUnit(unitId).map { finished ->
+            MasteryGate(unitId = unitId, finishedLessons = finished, totalLessons = totalLessons)
+        }
+
+    /** The topic's lesson rows, for the locked screen that lists what is left in the reader's locale. */
+    fun lessonsInUnit(unitId: String): Flow<List<LessonEntity>> = progressDao.lessonsInUnit(unitId)
+
+    /** Whether this topic has ever been mastered. Mastery is kept, so this only ever grows. */
+    fun masteryKept(unitId: String): Flow<Boolean> =
+        progressDao.masteryCountForTopic(unitId).map { it > 0 }
+
+    /** Records a finished attempt. Only finished attempts are written (D-023). */
+    suspend fun recordChallengeAttempt(attempt: ChallengeAttemptEntity) {
+        progressDao.insertChallengeAttempt(attempt)
+    }
 
     /** The pool a timed challenge draws from, in the order the draw uses. */
     fun challengePool(unitId: String): Flow<List<String>> =
@@ -377,4 +401,14 @@ data class ChallengeGate(
 ) {
     val unlocked: Boolean get() = reviewedQuestions >= needed
     val remaining: Int get() = (needed - reviewedQuestions).coerceAtLeast(0)
+}
+
+/** A topic's mastery gate: lessons finished against the topic's lessons (D-021). */
+data class MasteryGate(
+    val unitId: String,
+    val finishedLessons: Int,
+    val totalLessons: Int,
+) {
+    val unlocked: Boolean get() = ChallengeRules.masteryUnlocked(finishedLessons, totalLessons)
+    val remaining: Int get() = (totalLessons - finishedLessons).coerceAtLeast(0)
 }
