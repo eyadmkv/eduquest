@@ -1,0 +1,812 @@
+[
+  {
+    "id": "mathematics.prep3.u1.l1.quiz",
+    "lessonId": "mathematics.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is (3²)³ in simplest power form?",
+          "ar": "ما صورة (3²)³ في أبسط صورة أسية؟",
+          "arz": "(3²)³ أبسط صورة أسية ليها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3⁶",
+              "ar": "3⁶",
+              "arz": "3⁶"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3⁵",
+              "ar": "3⁵",
+              "arz": "3⁵"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "9⁶",
+              "ar": "9⁶",
+              "arz": "9⁶"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Multiply the two exponents: 2 × 3 = 6, so the result is 3⁶.",
+          "ar": "نضرب الأسين: 2 × 3 = 6، فيكون الناتج 3⁶.",
+          "arz": "بنضرب الأسين: 2 × 3 = 6، يبقى الناتج 3⁶."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u1.l2.quiz",
+    "lessonId": "mathematics.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the solution of 2^(x−1) = 8?",
+          "ar": "ما حل المعادلة 2^(س−1) = 8؟",
+          "arz": "حل 2^(س−1) = 8 إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "x = 3",
+              "ar": "س = 3",
+              "arz": "س = 3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x = 2",
+              "ar": "س = 2",
+              "arz": "س = 2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "x = 4",
+              "ar": "س = 4",
+              "arz": "س = 4"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Since 8 = 2³, the exponents give x − 1 = 3, so x = 4.",
+          "ar": "بما أن 8 = 2³ فإن س − 1 = 3، أي س = 4.",
+          "arz": "بما إن 8 = 2³ يبقى س − 1 = 3، يعني س = 4."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u2.l1.quiz",
+    "lessonId": "mathematics.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where is the vertex of f(x) = x² − 6x + 5?",
+          "ar": "أين رأس الدالة f(x) = س² − 6س + 5؟",
+          "arz": "رأس f(x) = س² − 6س + 5 فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "At x = −3",
+              "ar": "عند س = −3",
+              "arz": "عند س = −3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "At x = 3",
+              "ar": "عند س = 3",
+              "arz": "عند س = 3"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "At x = 6",
+              "ar": "عند س = 6",
+              "arz": "عند س = 6"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The axis of symmetry is x = −(−6) ÷ 2 = 3, and the vertex lies on it.",
+          "ar": "محور التماثل س = −(−6) ÷ 2 = 3، والرأس يقع عليه.",
+          "arz": "محور التماثل س = −(−6) ÷ 2 = 3، والرأس عليه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u2.l2.quiz",
+    "lessonId": "mathematics.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the set of real zeros of f(x) = x² − 25?",
+          "ar": "ما مجموعة الأصفار الحقيقية للدالة f(س) = س² − 25؟",
+          "arz": "أصفار f(س) = س² − 25 كمجموعة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "{5, −5}",
+              "ar": "{5، −5}",
+              "arz": "{5، −5}"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "{25}",
+              "ar": "{25}",
+              "arz": "{25}"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The empty set",
+              "ar": "المجموعة الخالية",
+              "arz": "مجموعة فاضية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Since x² − 25 = (x − 5)(x + 5), the zeros are 5 and −5.",
+          "ar": "بما أن س² − 25 = (س − 5)(س + 5) فالصفران هما 5 و−5.",
+          "arz": "بما إن س² − 25 = (س − 5)(س + 5) يبقى الصفرين 5 و−5."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u2.l3.quiz",
+    "lessonId": "mathematics.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which values must be excluded from the domain of (x − 3) ÷ (x² − 3x + 2)?",
+          "ar": "أي قيم تُستبعد من مجال (س − 3) ÷ (س² − 3س + 2)؟",
+          "arz": "أنهي قيم تتشال من مجال (س − 3) ÷ (س² − 3س + 2)؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 only",
+              "ar": "3 فقط",
+              "arz": "3 بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "−1 and −2",
+              "ar": "−1 و−2",
+              "arz": "−1 و−2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1 and 2",
+              "ar": "1 و2",
+              "arz": "1 و2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The denominator factors as (x − 1)(x − 2), so 1 and 2 make it zero.",
+          "ar": "المقام = (س − 1)(س − 2)، فالقيمتان 1 و2 تجعلانه صفرًا.",
+          "arz": "المقام = (س − 1)(س − 2)، فالقيمتين 1 و2 بيخلّوه صفر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u2.l4.quiz",
+    "lessonId": "mathematics.prep3.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What must two functions share to be equal?",
+          "ar": "ما الذي يجب أن تشترك فيه الدالتان لتكونا متساويتين؟",
+          "arz": "إيه اللي لازم يكون مشترك بين الدالتين عشان يتساووا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The same number of terms",
+              "ar": "عدد الحدود نفسه",
+              "arz": "نفس عدد الحدود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The same domain and the same value at every point of it",
+              "ar": "المجال نفسه والقيمة نفسها عند كل نقطة فيه",
+              "arz": "نفس المجال ونفس القيمة في كل نقطة فيه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The same graph colour",
+              "ar": "لون الرسم البياني نفسه",
+              "arz": "نفس لون الرسم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Equality needs matching domains as well as matching values, which is why a cancelled factor still excludes its zero.",
+          "ar": "التساوي يحتاج تطابق المجالين مع تطابق القيم، ولهذا يبقى العامل المختصر مستبعدًا لصفرِه.",
+          "arz": "التساوي محتاج نفس المجال ونفس القيم، وعشان كده العامل المختصر بيفضل مستبعد عند صفره."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u2.l5.quiz",
+    "lessonId": "mathematics.prep3.u2.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is (x − 2) ÷ (x − 3) + 4 ÷ (x − 3) in simplest form, with x ≠ 3?",
+          "ar": "ما صورة (س − 2) ÷ (س − 3) + 4 ÷ (س − 3) في أبسط صورة، مع س ≠ 3؟",
+          "arz": "(س − 2) ÷ (س − 3) + 4 ÷ (س − 3) أبسط صورة إيه، مع س ≠ 3؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(x + 2) ÷ (x − 3)",
+              "ar": "(س + 2) ÷ (س − 3)",
+              "arz": "(س + 2) ÷ (س − 3)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "(x − 2) ÷ (x − 3)",
+              "ar": "(س − 2) ÷ (س − 3)",
+              "arz": "(س − 2) ÷ (س − 3)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "6 ÷ (x − 3)",
+              "ar": "6 ÷ (س − 3)",
+              "arz": "6 ÷ (س − 3)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The denominators match, so add the numerators: (x − 2) + 4 = x + 2, keeping x ≠ 3.",
+          "ar": "المقامات متساوية، فنجمع البسطين: (س − 2) + 4 = س + 2، مع س ≠ 3.",
+          "arz": "المقامات زي بعض، فبنجمع البسطين: (س − 2) + 4 = س + 2، مع س ≠ 3."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u3.l1.quiz",
+    "lessonId": "mathematics.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In two similar polygons, what is true of corresponding angles?",
+          "ar": "ماذا يتحقق في الزوايا المتناظرة لمضلعين متشابهين؟",
+          "arz": "الزوايا المتناظرة في مضلعين متشابهين بيحصل فيها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They are proportional to the sides.",
+              "ar": "تتناسب مع الأضلاع.",
+              "arz": "بتتناسب مع الأضلاع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They add up to 90° each.",
+              "ar": "مجموع كل زاويتين 90°.",
+              "arz": "كل زاويتين مجموعهم 90°."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They are equal.",
+              "ar": "تكون متساوية.",
+              "arz": "بتكون متساوية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Similarity requires equal corresponding angles together with proportional corresponding sides.",
+          "ar": "التشابه يتطلب تساوي الزوايا المتناظرة مع تناسب الأضلاع المتناظرة.",
+          "arz": "التشابه محتاج زوايا متناظرة متساوية وأضلاع متناظرة متناسبة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u3.l2.quiz",
+    "lessonId": "mathematics.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which condition is enough to prove two triangles similar?",
+          "ar": "أي شرط يكفي لإثبات تشابه مثلثين؟",
+          "arz": "أنهي شرط يكفي إننا نثبت إن مثلثين متشابهين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The perimeters are equal.",
+              "ar": "تساوي المحيطين.",
+              "arz": "المحيطين متساويين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Two pairs of corresponding angles are equal.",
+              "ar": "تساوي زوجين من الزوايا المتناظرة.",
+              "arz": "زوجين زوايا متناظرة متساوية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One pair of sides is equal.",
+              "ar": "تساوي زوج واحد من الأضلاع.",
+              "arz": "ضلعين متساويين."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Equal corresponding angles force the third pair to match and make the sides proportional.",
+          "ar": "تساوي الزوايا المتناظرة يفرض تطابق الزوج الثالث ويجعل الأضلاع متناسبة.",
+          "arz": "لما الزوايا المتناظرة تتساوى، الزوج التالت بيتطابق والأضلاع بتتناسب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u3.l3.quiz",
+    "lessonId": "mathematics.prep3.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If CP = 3 cm and k = 2, what is CP′?",
+          "ar": "إذا كان CP = 3 سم و k = 2 فما CP′؟",
+          "arz": "لو CP = 3 سم و k = 2 يبقى CP′ كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "6 cm",
+              "ar": "6 سم",
+              "arz": "6 سم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5 cm",
+              "ar": "5 سم",
+              "arz": "5 سم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1.5 cm",
+              "ar": "1.5 سم",
+              "arz": "1.5 سم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "CP′ = k × CP = 2 × 3 = 6 cm.",
+          "ar": "CP′ = k × CP = 2 × 3 = 6 سم.",
+          "arz": "الضرب بسيط: k × CP = 2 × 3 = 6 سم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u3.l4.quiz",
+    "lessonId": "mathematics.prep3.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For the angle opposite the side of length 12 in a 5-12-13 triangle, what is sin θ?",
+          "ar": "للزاوية المقابلة للضلع 12 في مثلث أضلاعه 5 و12 و13، ما قيمة جا θ؟",
+          "arz": "للزاوية اللي قدام الضلع 12 في مثلث 5 و12 و13، جا θ كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5 ÷ 13",
+              "ar": "5 ÷ 13",
+              "arz": "5 ÷ 13"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "12 ÷ 5",
+              "ar": "12 ÷ 5",
+              "arz": "12 ÷ 5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "12 ÷ 13",
+              "ar": "12 ÷ 13",
+              "arz": "12 ÷ 13"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "sin θ = opposite ÷ hypotenuse = 12 ÷ 13, while 5 ÷ 13 is cos θ and 12 ÷ 5 is tan θ.",
+          "ar": "جا θ = المقابل ÷ الوتر = 12 ÷ 13، أما 5 ÷ 13 فهي جتا θ و12 ÷ 5 هي ظا θ.",
+          "arz": "جا θ = المقابل ÷ الوتر = 12 ÷ 13، أما 5 ÷ 13 دي جتا θ و12 ÷ 5 دي ظا θ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u3.l5.quiz",
+    "lessonId": "mathematics.prep3.u3.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the exact value of sin 60°?",
+          "ar": "ما القيمة الدقيقة لـ جا 60°؟",
+          "arz": "جا 60 بالقيمة المضبوطة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "√3 ÷ 2",
+              "ar": "√3 ÷ 2",
+              "arz": "√3 ÷ 2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1 ÷ 2",
+              "ar": "1 ÷ 2",
+              "arz": "1 ÷ 2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "For 60° the opposite side is the longer leg, giving √3 ÷ 2, while 1 ÷ 2 is sin 30° and 1 is tan 45°.",
+          "ar": "عند 60° يكون المقابل هو الضلع الأطول، فيكون √3 ÷ 2، أما 1 ÷ 2 فهي جا 30° و1 هي ظا 45°.",
+          "arz": "عند 60 المقابل هو الضلع الأطول، يبقى √3 ÷ 2، أما 1 ÷ 2 دي جا 30 و1 دي ظا 45."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u3.l6.quiz",
+    "lessonId": "mathematics.prep3.u3.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the slope of a line perpendicular to a line of slope 2?",
+          "ar": "ما ميل المستقيم العمودي على مستقيم ميله 2؟",
+          "arz": "ميل المستقيم العمودي على مستقيم ميله 2 كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "−1 ÷ 2",
+              "ar": "−1 ÷ 2",
+              "arz": "−1 ÷ 2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "−2",
+              "ar": "−2",
+              "arz": "−2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The product of the slopes must be −1, so the perpendicular slope is −1 ÷ 2.",
+          "ar": "حاصل ضرب الميلين يجب أن يساوي −1، فيكون الميل العمودي −1 ÷ 2.",
+          "arz": "حاصل ضرب الميلين لازم يساوي −1، يبقى الميل العمودي −1 ÷ 2."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u3.l7.quiz",
+    "lessonId": "mathematics.prep3.u3.l7",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which equation fits a line of slope 1/2 through (0, −4)?",
+          "ar": "أي معادلة تمثل مستقيمًا ميله 1/2 ويمر بـ (0، −4)؟",
+          "arz": "أنهي معادلة لمستقيم ميله 1/2 وبيعدّي على (0، −4)؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "y = −4x + 1/2",
+              "ar": "ص = −4س + 1/2",
+              "arz": "ص = −4س + 1/2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "y = (1/2)x + 4",
+              "ar": "ص = (1/2)س + 4",
+              "arz": "ص = (1/2)س + 4"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "y = (1/2)x − 4",
+              "ar": "ص = (1/2)س − 4",
+              "arz": "ص = (1/2)س − 4"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The point (0, −4) is the y-intercept, so c = −4 and the slope stays 1/2.",
+          "ar": "النقطة (0، −4) هي جزء محور الصادات، فـ ج = −4 ويبقى الميل 1/2.",
+          "arz": "النقطة (0، −4) دي جزء محور الصادات، يبقى ج = −4 والميل 1/2."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mathematics.prep3.u4.l1.quiz",
+    "lessonId": "mathematics.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is a measure of dispersion?",
+          "ar": "أي من هذه مقاييس التشتت؟",
+          "arz": "أنهي واحد من دول مقياس تشتت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The median",
+              "ar": "الوسيط",
+              "arz": "الوسيط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Standard deviation",
+              "ar": "الانحراف المعياري",
+              "arz": "الانحراف المعياري"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The mean",
+              "ar": "المتوسط الحسابي",
+              "arz": "المتوسط"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Standard deviation measures spread about the mean, while the mean and median describe the centre of the data.",
+          "ar": "الانحراف المعياري يقيس التشتت حول المتوسط، أما المتوسط والوسيط فيصفان مركز البيانات.",
+          "arz": "الانحراف المعياري بيقيس التشتت حول المتوسط، أما المتوسط والوسيط بيوصفوا مركز البيانات."
+        }
+      }
+    ]
+  }
+]

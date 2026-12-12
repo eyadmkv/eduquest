@@ -1,0 +1,932 @@
+[
+  {
+    "id": "mathematics.prep3.u1.l1",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "A power raised to a power",
+      "ar": "قوة القوة",
+      "arz": "قوة مرفوعة لقوة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply (a^m)^n = a^(m×n) and the related rules."
+      ],
+      "ar": [
+        "استخدم قاعدة (أ^م)^ن = أ^(م×ن) والقواعد المرتبطة بها."
+      ],
+      "arz": [
+        "استخدم قاعدة (أ^م)^ن = أ^(م×ن) والقواعد اللي معاها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "To raise a power to a power, multiply the exponents. The same idea extends to a product or a quotient inside the bracket: each factor gets multiplied by the outer exponent. A negative exponent means the reciprocal, and a^0 is 1 for a ≠ 0.",
+          "ar": "لرفع قوة إلى قوة نضرب الأسين. وتمتد الفكرة إلى حاصل الضرب أو القسمة داخل القوس: يُضرب أس كل عامل في الأس الخارجي. والأس السالب يعني المقلوب، و أ^0 = 1 عندما أ ≠ 0.",
+          "arz": "لو عندنا قوة مرفوعة لقوة، بنضرب الأسين. ونفس الفكرة تنفع لو جوه القوس ضرب أو قسمة: أس كل عامل بيتضرب في الأس اللي بره. والأس السالب معناه المقلوب، و أ^0 = 1 بشرط أ ≠ 0."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Simplify ((2²)³)² step by step on paper, then check the result by writing 2² as 4 and using a calculator only for the final number.",
+          "ar": "بسّط ((2²)³)² خطوة بخطوة على الورق، ثم تحقّق من الناتج بكتابة 2² في صورة 4 واستخدم الآلة الحاسبة للعدد النهائي فقط.",
+          "arz": "بسّط ((2²)³)² خطوة خطوة على الورق، وبعدين اتأكد من الناتج بإنك تكتب 2² = 4 وتستخدم الآلة الحاسبة في الآخر بس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Multiply the two exponents: 2 × 3 = 6, so the result is 3⁶.",
+          "ar": "نضرب الأسين: 2 × 3 = 6، فيكون الناتج 3⁶.",
+          "arz": "بنضرب الأسين: 2 × 3 = 6، يبقى الناتج 3⁶."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u1.l2",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Exponential equations with a common base",
+      "ar": "المعادلات الأسية بأساس مشترك",
+      "arz": "المعادلات الأسية لما الأساس يبقى واحد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Solve a simple exponential equation by matching bases."
+      ],
+      "ar": [
+        "حل معادلة أسية بسيطة بتوحيد الأساس."
+      ],
+      "arz": [
+        "حل معادلة أسية بسيطة لما الأساس يبقى واحد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "If both sides can be written with the same base, the exponents must be equal. Write 32 as 2⁵ and 81 as 3⁴ before comparing. An equation with no common base needs a different method, so check that matching is possible first.",
+          "ar": "إذا أمكن كتابة الطرفين بالأساس نفسه تعادل الأسّان. اكتب 32 في صورة 2⁵ و81 في صورة 3⁴ قبل المقارنة. وإذا لم يوجد أساس مشترك فالحل يحتاج طريقة أخرى، لذا تحقّق أولًا من إمكان التوحيد.",
+          "arz": "لو الطرفين اتحوّلوا لنفس الأساس، يبقى الأسين متساويين. اكتب 32 = 2⁵ و81 = 3⁴ قبل ما تقارن. ولو مفيش أساس مشترك، الحل محتاج طريقة تانية، فاتأكد الأول إن التوحيد ممكن."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Solve 3^(x+1) = 81 on paper and then substitute your value of x back to check both sides give the same number.",
+          "ar": "حل 3^(س+1) = 81 على الورق ثم عوّض بقيمة س للتحقق من تساوي الطرفين.",
+          "arz": "حل 3^(س+1) = 81 على الورق وبعدين عوّض بقيمة س واتأكد إن الطرفين طلعوا نفس العدد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Since 8 = 2³, the exponents give x − 1 = 3, so x = 4.",
+          "ar": "بما أن 8 = 2³ فإن س − 1 = 3، أي س = 4.",
+          "arz": "بما إن 8 = 2³ يبقى س − 1 = 3، يعني س = 4."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u2.l1",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Reading the graph of a quadratic function",
+      "ar": "قراءة تمثيل الدالة التربيعية",
+      "arz": "نقرا رسم الدالة التربيعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Locate the vertex and the axis of symmetry."
+      ],
+      "ar": [
+        "حدّد الرأس ومحور التماثل."
+      ],
+      "arz": [
+        "حدّد الرأس ومحور التماثل على الرسم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The graph of f(x) = ax² + bx + c is a parabola. Its axis of symmetry is x = −b ÷ (2a), and the vertex lies on that line. If a > 0 the vertex is a minimum; if a < 0 it is a maximum.",
+          "ar": "تمثيل الدالة f(x) = a x² + b x + c قطع مكافئ. ومحور تماثله س = −b ÷ (2a)، والرأس يقع على هذا المستقيم. وإذا كان a > 0 فالرأس قيمة صغرى، وإذا كان a < 0 فهو قيمة عظمى.",
+          "arz": "رسم الدالة f(x) = a x² + b x + c قطع مكافئ. محور التماثل س = −b ÷ (2a)، والرأس على المستقيم ده. لو a > 0 الرأس أصغر قيمة، ولو a < 0 الرأس أكبر قيمة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Sketch f(x) = x² − 6x + 5 by finding the vertex, the axis of symmetry and the two x-intercepts, then mark the minimum on your sketch.",
+          "ar": "ارسم f(x) = س² − 6س + 5 بإيجاد الرأس ومحور التماثل وجذري المعادلة، ثم علّم القيمة الصغرى على الرسم.",
+          "arz": "ارسم f(x) = س² − 6س + 5: هات الرأس ومحور التماثل والجذرين، وعلّم أصغر قيمة على الرسم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The axis of symmetry is x = −(−6) ÷ 2 = 3, and the vertex lies on it.",
+          "ar": "محور التماثل س = −(−6) ÷ 2 = 3، والرأس يقع عليه.",
+          "arz": "محور التماثل س = −(−6) ÷ 2 = 3، والرأس عليه."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u2.l2",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "The set of real zeros",
+      "ar": "مجموعة الأصفار الحقيقية",
+      "arz": "الأصفار الحقيقية للدالة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find the real zeros of a polynomial function."
+      ],
+      "ar": [
+        "أوجد الأصفار الحقيقية لدالة كثيرة الحدود."
+      ],
+      "arz": [
+        "هات الأصفار الحقيقية لدالة كثيرة الحدود."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A real zero of f is a value of x with f(x) = 0. Factor where possible, then check each candidate. If the equation has no real solution, as with x² + 16 = 0, the set of real zeros is empty.",
+          "ar": "الصفر الحقيقي للدالة f هو قيمة س التي عندها f(س) = 0. حلّل إلى عوامل حيث يمكن ثم تحقّق من كل احتمال. وإذا لم يكن للمعادلة حل حقيقي، كما في س² + 16 = 0، فمجموعة الأصفار الحقيقية خالية.",
+          "arz": "الصفر الحقيقي للدالة f هو قيمة س اللي عندها f(س) = 0. حلّل لعوامل لو ممكن وبعدين اتأكد من كل احتمال. ولو المعادلة مالهاش حل حقيقي، زي س² + 16 = 0، تبقى مجموعة الأصفار فاضية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write the real zeros of f(x) = x² − 25, g(x) = x² − 12 and h(x) = x² + 9 as sets, and say which set is empty.",
+          "ar": "اكتب الأصفار الحقيقية لكل من f(س) = س² − 25 و g(س) = س² − 12 و h(س) = س² + 9 في صورة مجموعات، وبيّن أي مجموعة خالية.",
+          "arz": "اكتب أصفار f(س) = س² − 25 و g(س) = س² − 12 و h(س) = س² + 9 كمجموعات، وقول أنهي مجموعة فاضية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Since x² − 25 = (x − 5)(x + 5), the zeros are 5 and −5.",
+          "ar": "بما أن س² − 25 = (س − 5)(س + 5) فالصفران هما 5 و−5.",
+          "arz": "بما إن س² − 25 = (س − 5)(س + 5) يبقى الصفرين 5 و−5."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u2.l3",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "The domain of a rational function",
+      "ar": "مجال الدالة الكسرية الجبرية",
+      "arz": "مجال الدالة الكسرية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Exclude values that make the denominator zero."
+      ],
+      "ar": [
+        "استبعد القيم التي تجعل المقام صفرًا."
+      ],
+      "arz": [
+        "استبعد القيم اللي بتخلّي المقام صفر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A rational algebraic function is a quotient of two polynomials. Its domain is all real numbers except the zeros of the denominator. Factor the denominator and exclude each zero, even when the factor cancels later.",
+          "ar": "الدالة الكسرية الجبرية ناتج قسمة كثيرَي حدود. ومجالها كل الأعداد الحقيقية ما عدا أصفار المقام. حلّل المقام واستبعد كل صفر، حتى لو اختُصر العامل بعد ذلك.",
+          "arz": "الدالة الكسرية هي قسمة كثير حدود على كثير حدود. مجالها كل الأعداد الحقيقية ما عدا أصفار المقام. حلّل المقام واستبعد كل صفر، حتى لو العامل اتشال بعد كده بالاختصار."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Find the domain of f(x) = (x − 3) ÷ (x² − 3x + 2) by factoring the denominator, then state it in set notation.",
+          "ar": "أوجد مجال f(س) = (س − 3) ÷ (س² − 3س + 2) بتحليل المقام، ثم اكتبه بصيغة المجموعة.",
+          "arz": "هات مجال f(س) = (س − 3) ÷ (س² − 3س + 2) بتحليل المقام، واكتبه كمجموعة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The denominator factors as (x − 1)(x − 2), so 1 and 2 make it zero.",
+          "ar": "المقام = (س − 1)(س − 2)، فالقيمتان 1 و2 تجعلانه صفرًا.",
+          "arz": "المقام = (س − 1)(س − 2)، فالقيمتين 1 و2 بيخلّوه صفر."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u2.l4",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "Common domain and equal functions",
+      "ar": "المجال المشترك وتساوي الدالتين",
+      "arz": "المجال المشترك والدالتين المتساويتين"
+    },
+    "learningObjectives": {
+      "en": [
+        "Decide when two rational expressions define the same function."
+      ],
+      "ar": [
+        "حدّد متى يعبّر كسران جبريان عن الدالة نفسها."
+      ],
+      "arz": [
+        "حدّد إمتى كسرين جبريين يعتبروا نفس الدالة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Two functions are equal when they have the same domain and give the same value at every point in it. Simplifying an expression can widen its domain, so the common domain of the original functions must be kept.",
+          "ar": "تتساوى الدالتان إذا كان لهما المجال نفسه وتعطيان القيمة نفسها عند كل نقطة فيه. وتبسيط التعبير قد يوسّع مجاله، لذا يجب الحفاظ على المجال المشترك للدالتين الأصليتين.",
+          "arz": "الدالتين متساويتين لو ليهم نفس المجال وبيعطوا نفس القيمة في كل نقطة فيه. التبسيط ممكن يوسّع المجال، فلازم نحافظ على المجال المشترك للدالتين الأصليتين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Take f(x) = (x² − 9) ÷ (x − 3) and g(x) = x + 3. List the domain of each, then explain in one sentence whether they are equal.",
+          "ar": "خُذ f(س) = (س² − 9) ÷ (س − 3) و g(س) = س + 3. اكتب مجال كل منهما ثم بيّن في جملة واحدة هل هما متساويتان.",
+          "arz": "خُد f(س) = (س² − 9) ÷ (س − 3) و g(س) = س + 3. اكتب مجال كل واحدة وقول في جملة واحدة هما متساويين ولا لأ."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Equality needs matching domains as well as matching values, which is why a cancelled factor still excludes its zero.",
+          "ar": "التساوي يحتاج تطابق المجالين مع تطابق القيم، ولهذا يبقى العامل المختصر مستبعدًا لصفرِه.",
+          "arz": "التساوي محتاج نفس المجال ونفس القيم، وعشان كده العامل المختصر بيفضل مستبعد عند صفره."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u2.l5",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u2",
+    "sortOrder": 5,
+    "title": {
+      "en": "Operations on rational expressions",
+      "ar": "العمليات على الكسور الجبرية",
+      "arz": "شغل على الكسور الجبرية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Add, subtract, multiply and divide, then state the result domain."
+      ],
+      "ar": [
+        "اجمع واطرح واضرب واقسم ثم اذكر مجال الناتج."
+      ],
+      "arz": [
+        "اجمع واطرح واضرب واقسم وبعدها اكتب مجال الناتج."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "For addition and subtraction, use a common denominator and combine the numerators. For division, multiply by the reciprocal. In every case, exclude values that make any original denominator zero.",
+          "ar": "في الجمع والطرح نستخدم مقامًا مشتركًا ونجمع البسطين. وفي القسمة نضرب في المقلوب. وفي كل الحالات نستبعد القيم التي تجعل أي مقام أصلي صفرًا.",
+          "arz": "في الجمع والطرح بنستخدم مقام مشترك ونجمع البسطين. وفي القسمة بنضرب في المقلوب. وفي كل الحالات بنستبعد القيم اللي بتخلّي أي مقام أصلي صفر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Simplify (x − 2) ÷ (x − 3) + 4 ÷ (x − 3) and state the domain of the result.",
+          "ar": "بسّط (س − 2) ÷ (س − 3) + 4 ÷ (س − 3) واذكر مجال الناتج.",
+          "arz": "بسّط (س − 2) ÷ (س − 3) + 4 ÷ (س − 3) واكتب مجال الناتج."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The denominators match, so add the numerators: (x − 2) + 4 = x + 2, keeping x ≠ 3.",
+          "ar": "المقامات متساوية، فنجمع البسطين: (س − 2) + 4 = س + 2، مع س ≠ 3.",
+          "arz": "المقامات زي بعض، فبنجمع البسطين: (س − 2) + 4 = س + 2، مع س ≠ 3."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u2.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u3.l1",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Similar polygons",
+      "ar": "تشابه المضلعات",
+      "arz": "المضلعات المتشابهة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use equal angles and proportional sides."
+      ],
+      "ar": [
+        "استخدم تساوي الزوايا وتناسب الأضلاع."
+      ],
+      "arz": [
+        "استخدم الزوايا المتساوية والأضلاع المتناسبة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Two polygons are similar when corresponding angles are equal and corresponding sides are in the same ratio. That ratio is the scale factor, and it also applies to the perimeters. Angles are matched by position, not by size.",
+          "ar": "يتشابه المضلعان إذا تساوت الزوايا المتناظرة وتناسبت الأضلاع المتناظرة بالنسبة نفسها. وهذه النسبة هي معامل التكبير، وتنطبق أيضًا على المحيطات. وتُقابل الزوايا بحسب موقعها لا بحسب قياسها.",
+          "arz": "المضلعان متشابهان لو الزوايا المتناظرة متساوية والأضلاع المتناظرة بنفس النسبة. النسبة دي هي معامل التشابه، وبتنطبق كمان على المحيطات. والزوايا بتتقابل حسب موقعها مش حسب قياسها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two similar quadrilaterals have side ratios of 3 : 2. Write the ratio of their perimeters and explain in one line why it matches the side ratio.",
+          "ar": "مضلعان رباعيان متشابهان نسبة أضلاعهما 3 : 2. اكتب نسبة محيطيهما وبيّن في سطر واحد لماذا تطابق نسبة الأضلاع.",
+          "arz": "شكلين رباعيين متشابهين نسبة أضلاعهم 3 : 2. اكتب نسبة محيطاتهم وقول في سطر ليه هي زي نسبة الأضلاع."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Similarity requires equal corresponding angles together with proportional corresponding sides.",
+          "ar": "التشابه يتطلب تساوي الزوايا المتناظرة مع تناسب الأضلاع المتناظرة.",
+          "arz": "التشابه محتاج زوايا متناظرة متساوية وأضلاع متناظرة متناسبة."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u3.l2",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Similar triangles",
+      "ar": "تشابه المثلثات",
+      "arz": "المثلثات المتشابهة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply angle and side conditions for similarity."
+      ],
+      "ar": [
+        "طبّق شروط الزوايا والأضلاع في التشابه."
+      ],
+      "arz": [
+        "طبّق شروط الزوايا والأضلاع عشان تعرف التشابه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Two triangles are similar if two pairs of corresponding angles are equal, if the three pairs of corresponding sides are proportional, or if two pairs of sides are proportional with the included angles equal. Similar triangles give proportional sides you can use to find an unknown length.",
+          "ar": "يتشابه المثلثان إذا تساوى زوجان من الزوايا المتناظرة، أو تناسبت الأضلاع المتناظرة الثلاثة، أو تناسب زوجان من الأضلاع وتساوى القياسان المحصوران بينهما. ويعطي التشابه تناسبًا في الأضلاع يُستخدم لإيجاد طول مجهول.",
+          "arz": "المثلثين يتشابهوا لو زوجين زوايا متناظرة متساوية، أو التلات أضلاع المتناظرة متناسبة، أو ضلعين متناسبين والزاوية المحصورة بينهم متساوية. والتشابه بيدّينا تناسب في الأضلاع نلاقي بيه طول مجهول."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In a paper figure, triangle ABC has AB = 6 cm, AC = 4 cm, and triangle ADE has AD = 7.5 cm with DE parallel to BC. Use the proportional sides to find AE, showing each ratio.",
+          "ar": "في شكل ورقي: المثلث أ ب ج فيه أ ب = 6 سم و أ ج = 4 سم، والمثلث أ د هـ فيه أ د = 7.5 سم و د هـ موازٍ لـ ب ج. استخدم تناسب الأضلاع لإيجاد أ هـ مع كتابة كل نسبة.",
+          "arz": "في رسمة: المثلث أ ب ج فيه أ ب = 6 سم و أ ج = 4 سم، والمثلث أ د هـ فيه أ د = 7.5 سم و د هـ موازي لـ ب ج. استخدم تناسب الأضلاع وهات أ هـ واكتب كل نسبة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Equal corresponding angles force the third pair to match and make the sides proportional.",
+          "ar": "تساوي الزوايا المتناظرة يفرض تطابق الزوج الثالث ويجعل الأضلاع متناسبة.",
+          "arz": "لما الزوايا المتناظرة تتساوى، الزوج التالت بيتطابق والأضلاع بتتناسب."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u3.l3",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Proportional division about a point",
+      "ar": "التناسب حول نقطة",
+      "arz": "التناسب حوالين نقطة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use a scale factor to relate a point to its image."
+      ],
+      "ar": [
+        "استخدم معامل التكبير للربط بين نقطة وصورتها."
+      ],
+      "arz": [
+        "استخدم معامل التشابه تربط النقطة بصورتها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A point P is mapped to P′ about a centre C with ratio k, so CP′ = k × CP. The image lies on the same ray from C when k is positive. When k is greater than 1 the figure enlarges, and when k is between 0 and 1 it shrinks.",
+          "ar": "تُنقل النقطة P إلى P′ حول مركز C بنسبة k، فيكون CP′ = k × CP. وتقع الصورة على الشعاع نفسه من C عندما تكون k موجبة. وعندما تكون k أكبر من 1 يتكبّر الشكل، وعندما تقع بين 0 و1 يصغر.",
+          "arz": "النقطة P بتتنقل لـ P′ حول مركز C بنسبة k، يبقى CP′ = k × CP. والصورة بتقع على نفس الشعاع من C لو k موجبة. ولو k أكبر من 1 الشكل بيكبر، ولو بين 0 و1 بيصغر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "On squared paper, mark C and P with CP = 3 cm. Draw the image P′ for k = 2 and again for k = 0.5, and measure both distances.",
+          "ar": "على ورق مربّعات علّم C و P بحيث CP = 3 سم. ارسم الصورة P′ عند k = 2 ثم عند k = 0.5 وقس المسافتين.",
+          "arz": "على ورق مربعات علّم C و P و CP = 3 سم. ارسم P′ عند k = 2 وعند k = 0.5 وقيس المسافتين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "CP′ = k × CP = 2 × 3 = 6 cm.",
+          "ar": "CP′ = k × CP = 2 × 3 = 6 سم.",
+          "arz": "الضرب بسيط: k × CP = 2 × 3 = 6 سم."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u3.l4",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u3",
+    "sortOrder": 4,
+    "title": {
+      "en": "Trigonometric ratios of an acute angle",
+      "ar": "النسب المثلثية للزاوية الحادة",
+      "arz": "النسب المثلثية في المثلث القائم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Choose the correct ratio for a given angle."
+      ],
+      "ar": [
+        "اختر النسبة الصحيحة لزاوية معطاة."
+      ],
+      "arz": [
+        "اختار النسبة الصح للزاوية المعطاة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In a right triangle, sin θ = opposite ÷ hypotenuse, cos θ = adjacent ÷ hypotenuse and tan θ = opposite ÷ adjacent. The opposite and adjacent sides are chosen relative to the angle you are working with, so the same triangle gives different ratios for its two acute angles.",
+          "ar": "في المثلث القائم: جا θ = المقابل ÷ الوتر، وجتا θ = المجاور ÷ الوتر، وظا θ = المقابل ÷ المجاور. ويُختار الضلع المقابل والمجاور بالنسبة إلى الزاوية التي تعمل عليها، فالمثلث نفسه يعطي نسبًا مختلفة لزاويتيه الحادتين.",
+          "arz": "في المثلث القائم: جا θ = المقابل ÷ الوتر، وجتا θ = المجاور ÷ الوتر، وظا θ = المقابل ÷ المجاور. المقابل والمجاور بيتحددوا بالنسبة للزاوية اللي بتشتغل عليها، فالمثلث الواحد بيدّي نسب مختلفة لزواياه الحادة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In a right triangle with sides 5, 12 and hypotenuse 13, find sin θ, cos θ and tan θ for the angle opposite the side of length 12, and check that sin²θ + cos²θ = 1.",
+          "ar": "في مثلث قائم أضلاعه 5 و12 ووتره 13، أوجد جا θ وجتا θ وظا θ للزاوية المقابلة للضلع 12، وتحقّق من أن جا²θ + جتا²θ = 1.",
+          "arz": "في مثلث قائم أضلاعه 5 و12 ووتره 13، هات جا θ وجتا θ وظا θ للزاوية اللي قدام الضلع 12، واتأكد إن جا²θ + جتا²θ = 1."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "sin θ = opposite ÷ hypotenuse = 12 ÷ 13, while 5 ÷ 13 is cos θ and 12 ÷ 5 is tan θ.",
+          "ar": "جا θ = المقابل ÷ الوتر = 12 ÷ 13، أما 5 ÷ 13 فهي جتا θ و12 ÷ 5 هي ظا θ.",
+          "arz": "جا θ = المقابل ÷ الوتر = 12 ÷ 13، أما 5 ÷ 13 دي جتا θ و12 ÷ 5 دي ظا θ."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u3.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u3.l5",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u3",
+    "sortOrder": 5,
+    "title": {
+      "en": "Trigonometric ratios of 30°, 45° and 60°",
+      "ar": "النسب المثلثية للزوايا 30° و45° و60°",
+      "arz": "النسب المثلثية للزوايا 30 و45 و60"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use exact values of the special angles."
+      ],
+      "ar": [
+        "استخدم القيم الدقيقة للزوايا الخاصة."
+      ],
+      "arz": [
+        "استخدم القيم المضبوطة للزوايا الخاصة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The special angles have exact ratios: sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3, sin 45° = cos 45° = √2/2, tan 45° = 1, sin 60° = √3/2, cos 60° = 1/2 and tan 60° = √3. Keep the exact form instead of rounding when the question asks for it.",
+          "ar": "للزوايا الخاصة نسب دقيقة: جا 30° = 1/2، وجتا 30° = √3/2، وظا 30° = 1/√3، وجا 45° = جتا 45° = √2/2، وظا 45° = 1، وجا 60° = √3/2، وجتا 60° = 1/2، وظا 60° = √3. حافظ على الصورة الدقيقة بدل التقريب عندما يطلب السؤال ذلك.",
+          "arz": "الزوايا الخاصة ليها نسب مضبوطة: جا 30 = 1/2، وجتا 30 = √3/2، وظا 30 = 1/√3، وجا 45 = جتا 45 = √2/2، وظا 45 = 1، وجا 60 = √3/2، وجتا 60 = 1/2، وظا 60 = √3. سيبها في الصورة المضبوطة بدل التقريب لو السؤال طلب كده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Find x in a right triangle where the hypotenuse is 16 and one angle is 45°, then repeat with a 60° angle and a hypotenuse of 20. Leave answers in exact form.",
+          "ar": "أوجد x في مثلث قائم وتره 16 وإحدى زواياه 45°، ثم كرّر مع زاوية 60° ووتر 20. اترك الإجابات في الصورة الدقيقة.",
+          "arz": "هات x في مثلث قائم وتره 16 وزاوية 45، وبعدين كرّر مع زاوية 60 ووتر 20. سيب الإجابة في الصورة المضبوطة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "For 60° the opposite side is the longer leg, giving √3 ÷ 2, while 1 ÷ 2 is sin 30° and 1 is tan 45°.",
+          "ar": "عند 60° يكون المقابل هو الضلع الأطول، فيكون √3 ÷ 2، أما 1 ÷ 2 فهي جا 30° و1 هي ظا 45°.",
+          "arz": "عند 60 المقابل هو الضلع الأطول، يبقى √3 ÷ 2، أما 1 ÷ 2 دي جا 30 و1 دي ظا 45."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u3.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u3.l6",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u3",
+    "sortOrder": 6,
+    "title": {
+      "en": "Slopes of parallel and perpendicular lines",
+      "ar": "ميل المستقيمات المتوازية والمتعامدة",
+      "arz": "ميل الخطوط المتوازية والمتعامدة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Relate slopes to the angle of inclination."
+      ],
+      "ar": [
+        "اربط الميل بزاوية ميل المستقيم."
+      ],
+      "arz": [
+        "اربط الميل بزاوية ميل الخط."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The slope of a non-vertical line equals the tangent of its angle of inclination. Parallel lines have equal slopes. Perpendicular lines have slopes whose product is −1, so the perpendicular slope is the negative reciprocal. A vertical line has an undefined slope.",
+          "ar": "ميل المستقيم غير الرأسي يساوي ظل زاوية ميله. والمستقيمات المتوازية ميلها متساوٍ. وأما المتعامدة فحاصل ضرب ميلَيها −1، فيكون الميل العمودي هو المقلوب بالإشارة المعاكسة. والمستقيم الرأسي ميله غير معرّف.",
+          "arz": "ميل المستقيم اللي مش رأسي بيساوي ظل زاوية ميله. المستقيمات المتوازية ميلها متساوي. والمتعامدة حاصل ضرب ميلها −1، يبقى الميل العمودي هو المقلوب بإشارة عكسية. والمستقيم الرأسي ميله غير معرّف."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A line has slope 2. Write the slope of a parallel line and the slope of a perpendicular line, then sketch both on the same axes.",
+          "ar": "مستقيم ميله 2. اكتب ميل مستقيم موازٍ له وميل مستقيم عمودي عليه، ثم ارسمهما على المحورين نفسيهما.",
+          "arz": "مستقيم ميله 2. اكتب ميل مستقيم موازي ليه وميل مستقيم عمودي عليه، وارسمهم على نفس المحورين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The product of the slopes must be −1, so the perpendicular slope is −1 ÷ 2.",
+          "ar": "حاصل ضرب الميلين يجب أن يساوي −1، فيكون الميل العمودي −1 ÷ 2.",
+          "arz": "حاصل ضرب الميلين لازم يساوي −1، يبقى الميل العمودي −1 ÷ 2."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u3.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u3.l7",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u3",
+    "sortOrder": 7,
+    "title": {
+      "en": "Equation of a straight line",
+      "ar": "معادلة الخط المستقيم",
+      "arz": "معادلة خط مستقيم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write y = mx + c from a slope and a point."
+      ],
+      "ar": [
+        "اكتب ص = م س + ج من ميل ونقطة."
+      ],
+      "arz": [
+        "اكتب ص = م س + ج من الميل ونقطة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A line with slope m and y-intercept c has equation y = mx + c. Given a slope and one point, substitute the point to find c. Given two points, first compute the slope from the change in y over the change in x.",
+          "ar": "المستقيم الذي ميله m وجزء من محور الصادات c معادلته y = m x + c. وبمعلومية الميل ونقطة نعوّض بالنقطة لإيجاد c. وبمعلومية نقطتين نحسب الميل أولًا من تغيّر y على تغيّر x.",
+          "arz": "المستقيم اللي ميله m وبيقطع محور الصادات عند c معادلته y = m x + c. لو عندك الميل ونقطة، عوّض بالنقطة وهات c. ولو عندك نقطتين، احسب الميل الأول من تغيّر y على تغيّر x."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Find the equation of the line with slope 1/2 passing through (0, −4), then find where it crosses the x-axis.",
+          "ar": "أوجد معادلة المستقيم الذي ميله 1/2 ويمر بالنقطة (0، −4)، ثم أوجد نقطة تقاطعه مع محور السينات.",
+          "arz": "هات معادلة المستقيم اللي ميله 1/2 وبيعدّي على (0، −4)، وبعدين فين بيقطع محور السينات."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The point (0, −4) is the y-intercept, so c = −4 and the slope stays 1/2.",
+          "ar": "النقطة (0، −4) هي جزء محور الصادات، فـ ج = −4 ويبقى الميل 1/2.",
+          "arz": "النقطة (0، −4) دي جزء محور الصادات، يبقى ج = −4 والميل 1/2."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u3.l7.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "mathematics.prep3.u4.l1",
+    "subjectId": "mathematics",
+    "gradeId": "prep-3",
+    "unitId": "mathematics.prep3.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Measures of dispersion",
+      "ar": "مقاييس التشتت",
+      "arz": "مقاييس انتشار القيم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare two data sets using range and standard deviation."
+      ],
+      "ar": [
+        "قارن بين مجموعتين من البيانات بالمدى والانحراف المعياري."
+      ],
+      "arz": [
+        "قارن بين مجموعتين بيانات بالمدى والانحراف المعياري."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Measures of dispersion describe how spread out values are. The range is the largest value minus the smallest. The interquartile range is Q3 − Q1 and ignores extreme values. Variance and standard deviation measure spread about the mean, and a larger standard deviation means more spread.",
+          "ar": "تصف مقاييس التشتت مدى تباعد القيم. فالمدى = أكبر قيمة − أصغر قيمة. والمدى الربيعي = الربيع الثالث − الربيع الأول ويتجاهل القيم المتطرفة. والتباين والانحراف المعياري يقيسان التشتت حول المتوسط، وكلما زاد الانحراف المعياري زاد التشتت.",
+          "arz": "مقاييس التشتت بتوصف القيم متباعدة قد إيه. المدى = أكبر قيمة − أصغر قيمة. والمدى الربيعي = الربيع التالت − الربيع الأول وبيتجاهل القيم الشاذة. والتباين والانحراف المعياري بيقيسوا التشتت حول المتوسط، وكل ما الانحراف المعياري يكبر التشتت يزيد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two fictional classes have the same mean score of 70. Class A has a standard deviation of 4 and class B has 12. Say which class has more consistent scores and explain the choice in one sentence.",
+          "ar": "فصلان خياليان متوسط درجاتهما 70. الانحراف المعياري للفصل أ يساوي 4 وللفصل ب يساوي 12. أي الفصلين أكثر انتظامًا في الدرجات؟ وبيّن السبب في جملة واحدة.",
+          "arz": "فصلين من خيالنا متوسط درجاتهم 70. الانحراف المعياري للفصل أ = 4 وللفصل ب = 12. أنهي فصل درجاته أكثر انتظامًا؟ وقول السبب في جملة واحدة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Standard deviation measures spread about the mean, while the mean and median describe the centre of the data.",
+          "ar": "الانحراف المعياري يقيس التشتت حول المتوسط، أما المتوسط والوسيط فيصفان مركز البيانات.",
+          "arz": "الانحراف المعياري بيقيس التشتت حول المتوسط، أما المتوسط والوسيط بيوصفوا مركز البيانات."
+        }
+      }
+    ],
+    "quizIds": [
+      "mathematics.prep3.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
