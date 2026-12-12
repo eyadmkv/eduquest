@@ -139,15 +139,13 @@ jobs:
             # The screenshot walk runs first and on its own, so the pictures are taken even when
             # another instrumented test fails: the screens are the deliverable, the colour of the
             # run is not.
-            ./gradlew :app:connectedDebugAndroidTest \
-              -Pandroid.testInstrumentationRunnerArguments.class=com.eyadmkv.eduquest.OnDeviceScreensTest \
-              --stacktrace || echo "screenshot walk reported a failure; pulling whatever it captured"
+            # One line, no continuations: the emulator runner passes this script through a shell
+            # that does not join a backslash-newline, so a split command arrives as "Task '\'".
+            ./gradlew :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.eyadmkv.eduquest.OnDeviceScreensTest --stacktrace || echo "screenshot walk reported a failure; pulling whatever it captured"
             mkdir -p device-screens
             adb pull /sdcard/Android/data/com.eyadmkv.eduquest/files/screens device-screens || true
             ls -l device-screens
-            ./gradlew :app:connectedDebugAndroidTest \
-              -Pandroid.testInstrumentationRunnerArguments.class=com.eyadmkv.eduquest.AppOnDeviceTest \
-              --stacktrace
+            ./gradlew :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.eyadmkv.eduquest.AppOnDeviceTest --stacktrace
 
       - name: Upload device screenshots
         if: always()

@@ -81,12 +81,15 @@ class OnDeviceScreensTest {
     fun masteryChallengeStartsAndAsksAQuestion() {
         awaitContent()
         // Finish one topic's lessons so its mastery check is open, which is the state he was in.
+        // Every topic's lessons are finished, not just one: the walk taps the first challenge button
+        // on the subject screen and does not know which topic that card belongs to.
         val topicName = runBlocking {
             val units = container.contentRepository.unitsForGrade("prep-1").first()
-            val unit = units.first()
-            container.contentRepository.lessonsForUnit(unit.id).first()
-                .forEach { container.progressRepository.markLessonCompleted(it.id) }
-            unit.title.resolve("en")
+            units.forEach { unit ->
+                container.contentRepository.lessonsForUnit(unit.id).first()
+                    .forEach { container.progressRepository.markLessonCompleted(it.id) }
+            }
+            units.first().title.resolve("en")
         }
         ActivityScenario.launch(MainActivity::class.java).use {
             waitForText("Home")
