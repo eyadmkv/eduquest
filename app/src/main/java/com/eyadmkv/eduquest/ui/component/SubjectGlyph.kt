@@ -20,13 +20,33 @@ import androidx.compose.ui.unit.dp
  * crisp at any size, they inherit the subject tint, and they cannot break when an asset is
  * missing. Each subject has a distinct silhouette so the glyph alone identifies it.
  */
+/**
+ * One key per subject, whatever a pack called it. Kept in one place so the glyph and the tint
+ * can never disagree about which subject a row is.
+ */
+fun canonicalSubjectKey(raw: String): String = when (raw) {
+    "mathematics" -> "math"
+    "integrated-science", "general-science" -> "science"
+    "egyptian-history", "islamic-history", "world-history" -> "history"
+    "programming-ai", "computer-science", "programming-and-ai" -> "programming"
+    "business-administration" -> "business"
+    "philosophy-and-logic", "logic" -> "philosophy"
+    "english-language", "first-foreign-language" -> "english"
+    "finance" -> "financial-literacy"
+    else -> raw
+}
+
 @Composable
 fun SubjectGlyph(
     subjectId: String,
     tint: Color,
     modifier: Modifier = Modifier,
 ) {
-    val key = com.eyadmkv.eduquest.core.designsystem.theme.subjectKey(subjectId)
+    // Packs name subjects in their own words: "mathematics" here, "math" there,
+    // "egyptian-history", "integrated-science", "programming-ai". Without this the longest ids
+    // fall through to the neutral mark and three rows in one list wear the same glyph, which
+    // reads as a missing asset rather than a design.
+    val key = canonicalSubjectKey(com.eyadmkv.eduquest.core.designsystem.theme.subjectKey(subjectId))
     Canvas(modifier) {
         val w = size.width
         val h = size.height
@@ -63,7 +83,7 @@ fun SubjectGlyph(
                 drawPath(path, tint, style = stroke)
                 drawLine(tint, Offset(w * 0.3f, h * 0.66f), Offset(w * 0.7f, h * 0.66f), w * 0.07f, StrokeCap.Round)
             }
-            "english", "arabic" -> {
+            "arabic" -> {
                 // Open book: two pages meeting at the spine.
                 val left = Path().apply {
                     moveTo(w * 0.1f, h * 0.24f)
@@ -159,12 +179,6 @@ fun SubjectGlyph(
                 drawCircle(tint, radius = w * 0.05f, center = Offset(w * 0.44f, h * 0.42f))
                 drawLine(tint, Offset(w * 0.62f, h * 0.3f), Offset(w * 0.76f, h * 0.3f), w * 0.05f, StrokeCap.Round)
             }
-            "arabic" -> {
-                // Calligraphic nib over a baseline stroke.
-                drawLine(tint, Offset(w * 0.2f, h * 0.8f), Offset(w * 0.72f, h * 0.2f), w * 0.1f, StrokeCap.Round)
-                drawCircle(tint, radius = w * 0.1f, center = Offset(w * 0.24f, h * 0.76f), style = stroke)
-                drawLine(tint, Offset(w * 0.3f, h * 0.84f), Offset(w * 0.82f, h * 0.84f), w * 0.07f, StrokeCap.Round)
-            }
             "chemistry" -> {
                 // Conical flask with a liquid line.
                 drawLine(tint, Offset(w * 0.38f, h * 0.14f), Offset(w * 0.38f, h * 0.4f), w * 0.08f, StrokeCap.Round)
@@ -196,6 +210,37 @@ fun SubjectGlyph(
                 drawCircle(tint, radius = w * 0.14f, center = Offset(w * 0.5f, h * 0.5f), style = stroke)
                 drawLine(tint, Offset(w * 0.5f, h * 0.14f), Offset(w * 0.5f, h * 0.36f), w * 0.06f, StrokeCap.Round)
                 drawLine(tint, Offset(w * 0.5f, h * 0.64f), Offset(w * 0.5f, h * 0.86f), w * 0.06f, StrokeCap.Round)
+            }
+            "english" -> {
+                // Speech bubble with two text lines: a language you speak, not a book you read.
+                drawRoundRect(
+                    color = tint,
+                    topLeft = Offset(w * 0.12f, h * 0.16f),
+                    size = androidx.compose.ui.geometry.Size(w * 0.76f, h * 0.5f),
+                    cornerRadius = androidx.compose.ui.geometry.CornerRadius(w * 0.14f),
+                    style = stroke,
+                )
+                // An empty bubble with its tail: at 24dp two lines inside read as an open book,
+                // which is the mark the language subjects must not share.
+                drawLine(tint, Offset(w * 0.34f, h * 0.66f), Offset(w * 0.24f, h * 0.86f), w * 0.09f, StrokeCap.Round)
+                drawCircle(tint, radius = w * 0.055f, center = Offset(w * 0.38f, h * 0.41f))
+                drawCircle(tint, radius = w * 0.055f, center = Offset(w * 0.54f, h * 0.41f))
+                drawCircle(tint, radius = w * 0.055f, center = Offset(w * 0.7f, h * 0.41f))
+            }
+            "philosophy" -> {
+                // A question mark held in a circle.
+                drawCircle(tint, radius = w * 0.38f, center = Offset(w * 0.5f, h * 0.5f), style = stroke)
+                drawArc(
+                    color = tint,
+                    startAngle = 200f,
+                    sweepAngle = 220f,
+                    useCenter = false,
+                    topLeft = Offset(w * 0.36f, h * 0.26f),
+                    size = androidx.compose.ui.geometry.Size(w * 0.28f, h * 0.26f),
+                    style = Stroke(width = w * 0.07f, cap = StrokeCap.Round),
+                )
+                drawLine(tint, Offset(w * 0.5f, h * 0.5f), Offset(w * 0.5f, h * 0.58f), w * 0.07f, StrokeCap.Round)
+                drawCircle(tint, radius = w * 0.045f, center = Offset(w * 0.5f, h * 0.69f))
             }
             else -> {
                 // Neutral: a stacked card mark.

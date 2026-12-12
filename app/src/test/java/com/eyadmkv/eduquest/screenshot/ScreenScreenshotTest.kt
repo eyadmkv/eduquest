@@ -480,6 +480,32 @@ class ScreenScreenshotTest {
     @Test
     fun learnSecondary1() = captureLearnForYear("secondary-1", "35-learn-secondary-1", 7)
 
+    /**
+     * Every subject in a year must have its own mark. Three rows wearing the same glyph in one
+     * list reads as a missing asset, so the rule is checked rather than eyeballed.
+     */
+    @Test
+    fun everySubjectInAYearHasItsOwnGlyph() = runBlocking {
+        val reader = AssetPackReader(app.assets)
+        com.eyadmkv.eduquest.data.repository.BundledPack.roots(app.assets).forEach { root ->
+            container.contentRepository.install(reader.read(root))
+        }
+        listOf("secondary-1" to 7, "secondary-2" to 10).forEach { (gradeId, expected) ->
+            val subjects = container.contentRepository.subjectsOnce(gradeId)
+            org.junit.Assert.assertEquals(gradeId, expected, subjects.size)
+            val keys = subjects.map {
+                com.eyadmkv.eduquest.ui.component.canonicalSubjectKey(
+                    com.eyadmkv.eduquest.core.designsystem.theme.subjectKey(it.id),
+                )
+            }
+            org.junit.Assert.assertEquals(
+                "two subjects in " + gradeId + " share a glyph: " + keys,
+                keys.size,
+                keys.toSet().size,
+            )
+        }
+    }
+
     @Test
     fun learnSecondary2() = captureLearnForYear("secondary-2", "36-learn-secondary-2", 10)
 

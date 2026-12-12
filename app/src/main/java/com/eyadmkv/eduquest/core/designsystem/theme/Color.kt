@@ -219,13 +219,18 @@ object SubjectTints {
     val physicalEducation = SubjectTint(Color(0xFFE3EEDC), Color(0xFF152A0C), Color(0xFF3F6B22))
     val neutral = SubjectTint(Color(0xFFEFECE3), Color(0xFF2B2A24), Color(0xFF5E5C50))
 
-    fun forSubject(subjectId: String): SubjectTint = when (subjectKey(subjectId)) {
+    val philosophy = SubjectTint(Color(0xFFE9E2F4), Color(0xFF241633), Color(0xFF5C3F86))
+
+    fun forSubject(subjectId: String): SubjectTint = when (
+        com.eyadmkv.eduquest.ui.component.canonicalSubjectKey(subjectKey(subjectId))
+    ) {
         "math", "mathematics" -> math
         "science" -> science
         "chemistry" -> chemistry
         "business", "business-administration" -> business
         "financial-literacy", "finance" -> finance
         "psychology" -> psychology
+        "philosophy" -> philosophy
         "physics" -> physics
         "english" -> english
         "arabic" -> arabic

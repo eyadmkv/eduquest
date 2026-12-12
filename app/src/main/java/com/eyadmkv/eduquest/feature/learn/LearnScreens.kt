@@ -7,6 +7,8 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -106,7 +108,9 @@ fun LearnScreen(
 private fun SubjectCard(item: LearnSubject, contentLocale: String, onClick: () -> Unit) {
     val tint = SubjectTints.forSubject(item.subject.id)
     EduCard(onClick = onClick, accent = tint.accent) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
+        // One row rhythm for the whole list. A subject whose name runs long gets two lines and
+        // every row reserves that space, so no single row is taller than its neighbours.
+        Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.heightIn(min = 96.dp)) {
             // The mascot slot draws the real mascot when its art is bundled, and the subject
             // glyph in a tinted disc when it is not. No screen ever shows a broken image.
             MascotSlot(
@@ -122,6 +126,11 @@ private fun SubjectCard(item: LearnSubject, contentLocale: String, onClick: () -
                     item.subject.title.resolve(contentLocale),
                     style = MaterialTheme.typography.titleMedium,
                     color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    // Reserved two-line space, so "English (first foreign language)" and
+                    // "Mathematics" occupy the same height and the list keeps its rhythm.
+                    minLines = 2,
                 )
                 Spacer(Modifier.height(4.dp))
                 Text(
