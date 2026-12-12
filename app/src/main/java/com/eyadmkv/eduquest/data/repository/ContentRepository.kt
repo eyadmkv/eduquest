@@ -1,0 +1,344 @@
+package com.eyadmkv.eduquest.data.repository
+
+import android.content.res.AssetManager
+import com.eyadmkv.eduquest.core.time.AppClock
+import com.eyadmkv.eduquest.data.content.ContentPackValidator
+import com.eyadmkv.eduquest.data.content.PackSource
+import com.eyadmkv.eduquest.data.content.ValidationIssue
+import com.eyadmkv.eduquest.data.content.ValidationReport
+import com.eyadmkv.eduquest.data.db.ContentDao
+import com.eyadmkv.eduquest.data.db.ContentPackEntity
+import com.eyadmkv.eduquest.data.db.LessonBlockEntity
+import com.eyadmkv.eduquest.data.db.LessonEntity
+import com.eyadmkv.eduquest.data.db.QuestionEntity
+import com.eyadmkv.eduquest.data.db.QuestionOptionEntity
+import com.eyadmkv.eduquest.data.db.QuizEntity
+import com.eyadmkv.eduquest.data.db.SubjectEntity
+import com.eyadmkv.eduquest.data.db.UnitEntity
+import com.eyadmkv.eduquest.domain.model.ContentPack
+import com.eyadmkv.eduquest.domain.model.Lesson
+import com.eyadmkv.eduquest.domain.model.Quiz
+import com.eyadmkv.eduquest.domain.model.Subject
+import com.eyadmkv.eduquest.domain.model.Unit
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+
+sealed interface InstallResult {
+    data class Installed(
+        val packId: String,
+        val packVersion: String,
+        val itemCount: Int,
+        val warnings: List<ValidationIssue>,
+    ) : InstallResult
+
+    data class Rejected(val report: ValidationReport) : InstallResult
+}
+
+/**
+ * Validates and installs a content pack. Nothing is written unless the whole pack validates,
+ * and the write is one transaction, so a failed install leaves the previous content intact.
+ */
+class PackInstaller(
+    private val contentDao: ContentDao,
+    private val validator: ContentPackValidator,
+    private val clock: AppClock,
+) {
+
+    suspend fun install(source: PackSource): InstallResult = withContext(Dispatchers.IO) {
+        val report = validator.validate(source)
+        val parsed = report.parsed
+        if (!report.isValid || parsed == null) {
+            return@withContext InstallResult.Rejected(report)
+        }
+
+        val manifest = parsed.manifest
+        val contentVersion = "${manifest.packId}@${manifest.packVersion}"
+        val now = clock.nowMillis()
+
+        val packRow = ContentPackEntity(
+            packId = manifest.packId,
+            packVersion = manifest.packVersion,
+            schemaVersion = manifest.schemaVersion,
+            region = manifest.region,
+            curriculumId = manifest.curriculumId,
+            academicYear = manifest.academicYear,
+            stageId = manifest.stageId,
+            gradeIds = manifest.gradeIds.joinToString(","),
+            publisher = manifest.publisher,
+            license = manifest.license,
+            reviewStatus = manifest.contentReviewStatus,
+            locales = manifest.locales.joinToString(","),
+            isSample = manifest.isSample,
+            installedAt = now,
+            itemCount = report.itemCount,
+            warningCount = report.warnings.size,
+            warningSummary = report.warnings.joinToString("\n") { it.toString() },
+        )
+
+        val subjects = parsed.subjects.map {
+            SubjectEntity(
+                id = it.id,
+                packId = manifest.packId,
+                gradeId = it.gradeId,
+                sortOrder = it.sortOrder,
+                titleEn = it.title.en,
+                titleAr = it.title.ar,
+                titleArz = it.title.arz,
+                mascotKey = it.mascotKey,
+                reviewStatus = manifest.contentReviewStatus,
+            )
+        }
+        val units = parsed.units.map {
+            UnitEntity(
+                id = it.id,
+                subjectId = it.subjectId,
+                gradeId = it.gradeId,
+                sortOrder = it.sortOrder,
+                titleEn = it.title.en,
+                titleAr = it.title.ar,
+                titleArz = it.title.arz,
+            )
+        }
+        val lessons = parsed.lessons.map {
+            LessonEntity(
+                id = it.id,
+                unitId = it.unitId,
+                subjectId = it.subjectId,
+                gradeId = it.gradeId,
+                sortOrder = it.sortOrder,
+                titleEn = it.title.en,
+                titleAr = it.title.ar,
+                titleArz = it.title.arz,
+                objectivesJson = Json.encodeToString(it.learningObjectives),
+                estimatedDurationSeconds = it.estimatedDurationSeconds,
+                reviewStatus = it.review.status,
+                contentVersion = contentVersion,
+            )
+        }
+        val blocks = parsed.lessons.flatMap { lesson ->
+            lesson.blocks.mapIndexed { index, block ->
+                LessonBlockEntity(
+                    lessonId = lesson.id,
+                    id = block.id,
+                    position = index,
+                    type = block.type,
+                    bodyEn = block.body.en,
+                    bodyAr = block.body.ar,
+                    bodyArz = block.body.arz,
+                    altEn = block.alt?.en,
+                    altAr = block.alt?.ar,
+                    altArz = block.alt?.arz,
+                    tone = block.tone,
+                    assetPath = block.assetPath,
+                )
+            }
+        }
+        val quizzes = parsed.quizzes.map {
+            QuizEntity(
+                id = it.id,
+                lessonId = it.lessonId,
+                titleEn = it.title.en,
+                titleAr = it.title.ar,
+                titleArz = it.title.arz,
+            )
+        }
+        val questions = parsed.quizzes.flatMap { quiz ->
+            quiz.questions.mapIndexed { index, question ->
+                QuestionEntity(
+                    quizId = quiz.id,
+                    id = question.id,
+                    position = index,
+                    type = question.type,
+                    promptEn = question.prompt.en,
+                    promptAr = question.prompt.ar,
+                    promptArz = question.prompt.arz,
+                    explanationEn = question.explanation?.en?.takeIf { it.isNotBlank() },
+                    explanationAr = question.explanation?.ar?.takeIf { it.isNotBlank() },
+                    explanationArz = question.explanation?.arz?.takeIf { it.isNotBlank() },
+                    correctOptionIds = question.correctOptionIds.joinToString(","),
+                )
+            }
+        }
+        val options = parsed.quizzes.flatMap { quiz ->
+            quiz.questions.flatMap { question ->
+                question.options.mapIndexed { index, option ->
+                    QuestionOptionEntity(
+                        quizId = quiz.id,
+                        questionId = question.id,
+                        id = option.id,
+                        position = index,
+                        textEn = option.text.en,
+                        textAr = option.text.ar,
+                        textArz = option.text.arz,
+                    )
+                }
+            }
+        }
+
+        contentDao.replacePackContent(
+            pack = packRow,
+            subjects = subjects,
+            units = units,
+            lessons = lessons,
+            blocks = blocks,
+            quizzes = quizzes,
+            questions = questions,
+            options = options,
+        )
+
+        InstallResult.Installed(
+            packId = manifest.packId,
+            packVersion = manifest.packVersion,
+            itemCount = report.itemCount,
+            warnings = report.warnings,
+        )
+    }
+}
+
+/** Reads a pack directory from the app's assets. */
+class AssetPackReader(private val assets: AssetManager) {
+
+    fun read(root: String): PackSource {
+        val files = PackSource.REQUIRED_FILES.associateWith { name ->
+            assets.open("$root/$name").bufferedReader().use { it.readText() }
+        }
+        val assetPaths = mutableSetOf<String>()
+        var totalBytes = files.values.sumOf { it.toByteArray().size.toLong() }
+        fun walk(path: String, prefix: String) {
+            val children = assets.list(path).orEmpty()
+            children.forEach { child ->
+                val childPath = "$path/$child"
+                val childPrefix = if (prefix.isEmpty()) child else "$prefix/$child"
+                val grandChildren = assets.list(childPath).orEmpty()
+                if (grandChildren.isEmpty()) {
+                    assetPaths += childPrefix
+                    totalBytes += runCatching {
+                        assets.open(childPath).use { it.available().toLong() }
+                    }.getOrDefault(0L)
+                } else {
+                    walk(childPath, childPrefix)
+                }
+            }
+        }
+        walk("$root/assets", "")
+        return PackSource(files = files, assetPaths = assetPaths, totalBytes = totalBytes)
+    }
+}
+
+data class LessonDetail(
+    val lesson: Lesson,
+    val quiz: Quiz?,
+)
+
+/**
+ * Read access to installed content. Every screen reads through this repository so the Room
+ * schema stays an implementation detail.
+ */
+class ContentRepository(
+    private val contentDao: ContentDao,
+    private val installer: PackInstaller,
+    private val clock: AppClock,
+) {
+
+    fun packs(): Flow<List<ContentPack>> = contentDao.packs().map { list -> list.map { it.toDomain() } }
+
+    suspend fun packsOnce(): List<ContentPack> = contentDao.packsOnce().map { it.toDomain() }
+
+    fun subjects(gradeId: String): Flow<List<Subject>> =
+        contentDao.subjectsForGrade(gradeId).map { list -> list.map { it.toDomain() } }
+
+    suspend fun subjectsOnce(gradeId: String): List<Subject> =
+        contentDao.subjectsForGradeOnce(gradeId).map { it.toDomain() }
+
+    fun subject(subjectId: String): Flow<Subject?> = contentDao.subject(subjectId).map { it?.toDomain() }
+
+    fun units(subjectId: String): Flow<List<Unit>> =
+        contentDao.unitsForSubject(subjectId).map { list -> list.map { it.toDomain() } }
+
+    fun unitsForGrade(gradeId: String): Flow<List<Unit>> =
+        contentDao.unitsForGrade(gradeId).map { list -> list.map { it.toDomain() } }
+
+    fun lessonsForSubject(subjectId: String): Flow<List<Lesson>> =
+        contentDao.lessonsForSubject(subjectId).map { list -> list.map { it.toDomain() } }
+
+    suspend fun lessonsForSubjectOnce(subjectId: String): List<Lesson> =
+        contentDao.lessonsForSubjectOnce(subjectId).map { it.toDomain() }
+
+    fun lessonsForGrade(gradeId: String): Flow<List<Lesson>> =
+        contentDao.lessonsForGrade(gradeId).map { list -> list.map { it.toDomain() } }
+
+    fun lessonsForUnit(unitId: String): Flow<List<Lesson>> =
+        contentDao.lessonsForUnit(unitId).map { list -> list.map { it.toDomain() } }
+
+    @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
+    fun lessonDetail(lessonId: String): Flow<LessonDetail?> =
+        contentDao.lesson(lessonId).flatMapLatest { entity ->
+            if (entity == null) {
+                flowOf(null)
+            } else {
+                contentDao.quizForLesson(lessonId).flatMapLatest { quiz ->
+                    if (quiz == null) {
+                        contentDao.blocks(lessonId).map { blocks -> LessonDetail(entity.toDomain(blocks), null) }
+                    } else {
+                        combine(
+                            contentDao.blocks(lessonId),
+                            contentDao.questions(quiz.id),
+                            contentDao.options(quiz.id),
+                        ) { blocks, questions, options ->
+                            val byQuestion = options.groupBy { it.questionId }
+                            LessonDetail(
+                                lesson = entity.toDomain(blocks, quiz.id),
+                                quiz = quiz.toDomain(questions.map { it.toDomain(byQuestion[it.id].orEmpty()) }),
+                            )
+                        }
+                    }
+                }
+            }
+        }
+
+    suspend fun questionCountForLesson(lessonId: String): Int = contentDao.questionCountForLesson(lessonId)
+
+    suspend fun questionCountsByUnit(): Map<String, Int> =
+        contentDao.questionCountsByUnit().associate { it.unitId to it.count }
+
+    suspend fun lessonCountsByUnit(): Map<String, Int> =
+        contentDao.lessonCountsByUnit().associate { it.unitId to it.count }
+
+    suspend fun lessonCountForSubject(subjectId: String): Int = contentDao.lessonCountForSubject(subjectId)
+
+    suspend fun hasAnyContent(): Boolean = contentDao.subjectCount() > 0
+
+    suspend fun install(source: PackSource): InstallResult = installer.install(source)
+
+    /** True when the bundled pack is missing or is a different version than what is installed. */
+    suspend fun bundledPackNeedsInstall(bundledVersion: String, packId: String): Boolean {
+        val installed = contentDao.pack(packId) ?: return true
+        return installed.packVersion != bundledVersion
+    }
+}
+
+/** Reads the version of the bundled pack without installing it. */
+object BundledPack {
+    const val ROOT = "sample-pack"
+    const val PACK_ID = "eduquest.sample.prep1.core"
+
+    fun version(json: Json, manifestText: String): String =
+        runCatching {
+            json.parseToJsonElement(manifestText).jsonObject["packVersion"]?.jsonPrimitive?.content
+        }.getOrNull().orEmpty()
+
+    fun gradeIds(json: Json, manifestText: String): List<String> =
+        runCatching {
+            json.parseToJsonElement(manifestText).jsonObject["gradeIds"]?.jsonArray?.map { it.jsonPrimitive.content }
+        }.getOrNull().orEmpty()
+}

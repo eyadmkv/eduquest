@@ -1,0 +1,462 @@
+[
+  {
+    "id": "math.prep1.fractions.lesson-01",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.fractions",
+    "sortOrder": 1,
+    "title": {
+      "en": "What is a fraction?",
+      "ar": "ما هو الكسر؟",
+      "arz": "إيه هو الكسر؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe a fraction as equal parts of one whole.",
+        "Name the numerator and the denominator.",
+        "Read and write simple fractions."
+      ],
+      "ar": [
+        "وصف الكسر على أنه أجزاء متساوية من كل واحد.",
+        "تسمية البسط والمقام.",
+        "قراءة وكتابة الكسور البسيطة."
+      ],
+      "arz": [
+        "توصف الكسر إنه أجزاء متساوية من حاجة واحدة كاملة.",
+        "تسمّي البسط والمقام.",
+        "تقرا وتكتب كسور بسيطة."
+      ]
+    },
+    "estimatedDurationSeconds": 300,
+    "blocks": [
+      {
+        "id": "intro",
+        "type": "text",
+        "body": {
+          "en": "A fraction describes equal parts of one whole. The number below the line tells you how many equal parts the whole was split into. The number above the line tells you how many of those parts you are counting.",
+          "ar": "يصف الكسر أجزاءً متساوية من كلٍّ واحد. العدد الذي تحت الخط يخبرك بعدد الأجزاء المتساوية التي قُسِّم إليها الكل، والعدد الذي فوق الخط يخبرك بعدد الأجزاء التي تعدّها.",
+          "arz": "الكسر بيوصف أجزاء متساوية من حاجة واحدة كاملة. الرقم اللي تحت الخط بيقولك الكل اتقسم لكام جزء متساوي، والرقم اللي فوق الخط بيقولك بتعد كام جزء منهم."
+        }
+      },
+      {
+        "id": "denominator",
+        "type": "callout",
+        "body": {
+          "en": "The bottom number is the denominator. It names the parts: halves, thirds, quarters.",
+          "ar": "العدد السفلي هو المقام، وهو الذي يسمّي الأجزاء: أنصاف، أثلاث، أرباع.",
+          "arz": "الرقم اللي تحت هو المقام، وهو اللي بيسمّي الأجزاء: نص، تلث، ربع."
+        },
+        "tone": "tip"
+      },
+      {
+        "id": "diagram",
+        "type": "image",
+        "body": {
+          "en": "One whole circle split into four equal parts, with one part shaded.",
+          "ar": "دائرة واحدة مقسّمة إلى أربعة أجزاء متساوية، أحدها مظلّل.",
+          "arz": "دايرة واحدة متقسمة أربع أجزاء متساوية، جزء منهم ملون."
+        },
+        "alt": {
+          "en": "Diagram of a circle divided into four equal quarters with one quarter shaded in indigo.",
+          "ar": "رسم لدائرة مقسّمة إلى أربعة أرباع متساوية، ربع واحد مظلّل باللون النيلي.",
+          "arz": "رسمة لدايرة متقسمة أربع أرباع متساوية، ربع منهم ملون بالنيلي."
+        },
+        "assetPath": "assets/math-fraction-quarter.png"
+      },
+      {
+        "id": "read",
+        "type": "text",
+        "body": {
+          "en": "In three quarters, written 3/4, the whole is split into four equal parts and three of them are counted. We read it as three quarters.",
+          "ar": "في ثلاثة أرباع، وتُكتب ٣/٤، يُقسَّم الكل إلى أربعة أجزاء متساوية ويُعدّ منها ثلاثة، ونقرأها ثلاثة أرباع.",
+          "arz": "في تلات أرباع، ومكتوبة ٣/٤، الكل بيتقسم أربع أجزاء متساوية وبنعد منهم تلاتة، وبنقراها تلات أرباع."
+        }
+      },
+      {
+        "id": "note",
+        "type": "callout",
+        "body": {
+          "en": "A fraction is one number, not two numbers written together. It sits between zero and one when the parts are fewer than the whole.",
+          "ar": "الكسر عدد واحد وليس عددين مكتوبين معًا، وهو يقع بين الصفر والواحد عندما تكون الأجزاء أقل من الكل.",
+          "arz": "الكسر رقم واحد مش رقمين جنب بعض. وبيكون بين الصفر والواحد لما الأجزاء أقل من الكل."
+        },
+        "tone": "note"
+      }
+    ],
+    "quizIds": [
+      "math.prep1.fractions.quiz-01"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep1.fractions.lesson-02",
+    "subjectId": "math",
+    "gradeId": "prep-1",
+    "unitId": "math.prep1.fractions",
+    "sortOrder": 2,
+    "title": {
+      "en": "Comparing fractions",
+      "ar": "مقارنة الكسور",
+      "arz": "مقارنة الكسور"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare fractions with the same denominator.",
+        "Compare unit fractions.",
+        "Order three fractions by size."
+      ],
+      "ar": [
+        "مقارنة كسور لها المقام نفسه.",
+        "مقارنة كسور بسطها واحد.",
+        "ترتيب ثلاثة كسور حسب الحجم."
+      ],
+      "arz": [
+        "تقارن كسور ليها نفس المقام.",
+        "تقارن كسور بسطها واحد.",
+        "ترتّب تلات كسور حسب الحجم."
+      ]
+    },
+    "estimatedDurationSeconds": 300,
+    "blocks": [
+      {
+        "id": "same-denominator",
+        "type": "text",
+        "body": {
+          "en": "When two fractions have the same denominator, the parts are the same size. The fraction with the larger numerator is the larger fraction, because it counts more of those equal parts.",
+          "ar": "عندما يكون لكسرين المقام نفسه، تكون الأجزاء بالحجم نفسه. الكسر ذو البسط الأكبر هو الكسر الأكبر لأنه يعدّ أجزاءً أكثر من تلك الأجزاء المتساوية.",
+          "arz": "لما كسرين ليهم نفس المقام، يبقى الأجزاء بنفس الحجم. الكسر اللي بسطه أكبر هو الكسر الأكبر لأنه بيعد أجزاء أكتر من الأجزاء المتساوية دي."
+        }
+      },
+      {
+        "id": "same-numerator",
+        "type": "text",
+        "body": {
+          "en": "When two fractions have the same numerator, the one with the smaller denominator is larger. Splitting the same whole into fewer parts makes each part bigger.",
+          "ar": "عندما يكون لكسرين البسط نفسه، يكون الكسر ذو المقام الأصغر أكبر، لأن تقسيم الكل نفسه إلى أجزاء أقل يجعل كل جزء أكبر.",
+          "arz": "لما كسرين ليهم نفس البسط، اللي مقامه أصغر هو الأكبر، لأنك لما تقسم نفس الحاجة لأجزاء أقل كل جزء يبقى أكبر."
+        }
+      },
+      {
+        "id": "half",
+        "type": "callout",
+        "body": {
+          "en": "Two quarters and one half are the same amount. Different fractions can name the same value.",
+          "ar": "الربعان والنصف مقدار واحد، فكسور مختلفة قد تسمّي القيمة نفسها.",
+          "arz": "الربعين والنص نفس المقدار. يعني كسور مختلفة ممكن تسمّي نفس القيمة."
+        },
+        "tone": "tip"
+      }
+    ],
+    "quizIds": [
+      "math.prep1.fractions.quiz-02"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.matter.lesson-01",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.matter",
+    "sortOrder": 1,
+    "title": {
+      "en": "Three states of matter",
+      "ar": "حالات المادة الثلاث",
+      "arz": "حالات المادة التلاتة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the three common states of matter.",
+        "Describe how particles are arranged in each state.",
+        "Give an everyday example of each state."
+      ],
+      "ar": [
+        "تسمية حالات المادة الثلاث الشائعة.",
+        "وصف ترتيب الجزيئات في كل حالة.",
+        "إعطاء مثال من الحياة اليومية لكل حالة."
+      ],
+      "arz": [
+        "تسمّي حالات المادة التلاتة المشهورة.",
+        "توصف ترتيب الجزيئات في كل حالة.",
+        "تدي مثال من حياتك اليومية لكل حالة."
+      ]
+    },
+    "estimatedDurationSeconds": 360,
+    "blocks": [
+      {
+        "id": "intro",
+        "type": "text",
+        "body": {
+          "en": "Matter is anything that has mass and takes up space. The same matter can exist as a solid, a liquid or a gas. Water is the familiar example: ice, liquid water and water vapour are all water.",
+          "ar": "المادة هي كل ما له كتلة ويشغل حيزًا من الفراغ. والمادة نفسها يمكن أن توجد في الحالة الصلبة أو السائلة أو الغازية. والماء هو المثال المألوف: الجليد والماء السائل وبخار الماء كلها ماء.",
+          "arz": "المادة هي أي حاجة ليها كتلة وبتاخد مكان. ونفس المادة ممكن تكون صلبة أو سائلة أو غازية. والمية مثال قريب منك: التلج والمية السايلة وبخار المية كلهم مية."
+        }
+      },
+      {
+        "id": "solid",
+        "type": "text",
+        "body": {
+          "en": "In a solid, the particles are packed closely together in a fixed arrangement. A solid keeps its own shape and its own volume.",
+          "ar": "في المادة الصلبة تكون الجزيئات متقاربة في ترتيب ثابت، فيحتفظ الجسم الصلب بشكله وحجمه.",
+          "arz": "في الجسم الصلب الجزيئات جنب بعض في ترتيب ثابت، فالجسم بيحافظ على شكله وحجمه."
+        }
+      },
+      {
+        "id": "liquid",
+        "type": "text",
+        "body": {
+          "en": "In a liquid, the particles are still close but can slide past each other. A liquid keeps its volume but takes the shape of its container.",
+          "ar": "في السائل تبقى الجزيئات قريبة لكنها تستطيع الانزلاق فوق بعضها، فيحتفظ السائل بحجمه ويأخذ شكل الإناء الذي يحتويه.",
+          "arz": "في السائل الجزيئات لسه قريبة بس بتقدر تتحرك فوق بعض، فالسائل بيحافظ على حجمه وبياخد شكل الإناء اللي فيه."
+        }
+      },
+      {
+        "id": "gas",
+        "type": "text",
+        "body": {
+          "en": "In a gas, the particles are far apart and move freely. A gas fills whatever space it is in.",
+          "ar": "في الغاز تكون الجزيئات متباعدة وتتحرك بحرية، فيملأ الغاز الحيز المتاح له.",
+          "arz": "في الغاز الجزيئات بعيدة عن بعض وبتتحرك بحرية، فالغاز بيملا المكان اللي هو فيه."
+        }
+      },
+      {
+        "id": "lab",
+        "type": "callout",
+        "body": {
+          "en": "In a laboratory, never taste or smell a substance to identify it. Use the label and your teacher's instructions.",
+          "ar": "في المعمل لا تتذوق مادة أو تشمّها للتعرف عليها، بل استخدم الملصق وتعليمات معلمك.",
+          "arz": "في المعمل عمرك ما تدوق أو تشم مادة عشان تعرفها. استخدم الملصق وكلام المدرس."
+        },
+        "tone": "warning"
+      }
+    ],
+    "quizIds": [
+      "science.prep1.matter.quiz-01"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.matter.lesson-02",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.matter",
+    "sortOrder": 2,
+    "title": {
+      "en": "Changes of state",
+      "ar": "تغيّرات حالة المادة",
+      "arz": "تغيّرات حالة المادة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name melting, freezing, evaporation and condensation.",
+        "Explain that a change of state is not a new substance.",
+        "Recognise which changes need energy added."
+      ],
+      "ar": [
+        "تسمية الانصهار والتجمد والتبخر والتكاثف.",
+        "تفسير أن تغيّر الحالة لا ينتج مادة جديدة.",
+        "تمييز التغيّرات التي تحتاج إلى طاقة مضافة."
+      ],
+      "arz": [
+        "تسمّي الانصهار والتجمد والتبخر والتكاثف.",
+        "تفسر إن تغير الحالة مش بيطلع مادة جديدة.",
+        "تعرف التغيرات اللي محتاجة طاقة تتضاف."
+      ]
+    },
+    "estimatedDurationSeconds": 360,
+    "blocks": [
+      {
+        "id": "intro",
+        "type": "text",
+        "body": {
+          "en": "A change of state happens when matter gains or loses energy. Adding energy lets particles move more; removing energy slows them down.",
+          "ar": "يحدث تغيّر الحالة عندما تكتسب المادة طاقة أو تفقدها. إضافة الطاقة تسمح للجزيئات بالحركة أكثر، وسحبها يبطئها.",
+          "arz": "تغير الحالة بيحصل لما المادة تاخد طاقة أو تفقدها. لما تضيف طاقة الجزيئات بتتحرك أكتر، ولما تشيلها بتبطأ."
+        }
+      },
+      {
+        "id": "names",
+        "type": "text",
+        "body": {
+          "en": "Solid to liquid is melting. Liquid to solid is freezing. Liquid to gas is evaporation. Gas to liquid is condensation.",
+          "ar": "التحول من الصلب إلى السائل انصهار، ومن السائل إلى الصلب تجمد، ومن السائل إلى الغاز تبخر، ومن الغاز إلى السائل تكاثف.",
+          "arz": "من صلب لسايل: انصهار. من سايل لصلب: تجمد. من سايل لغاز: تبخر. من غاز لسايل: تكاثف."
+        }
+      },
+      {
+        "id": "same-substance",
+        "type": "callout",
+        "body": {
+          "en": "Melting ice is not a new substance. Ice, liquid water and water vapour are all water; only the arrangement and movement of the particles changed.",
+          "ar": "انصهار الجليد لا ينتج مادة جديدة، فالجليد والماء السائل وبخار الماء كلها ماء، والذي تغيّر هو ترتيب الجزيئات وحركتها فقط.",
+          "arz": "التلج لما يدوب مش بيطلع مادة جديدة. التلج والمية السايلة وبخار المية كلهم مية، اللي اتغير بس ترتيب الجزيئات وحركتها."
+        },
+        "tone": "tip"
+      },
+      {
+        "id": "boiling",
+        "type": "text",
+        "body": {
+          "en": "While water boils, its temperature stays at the boiling point until the change is finished. The energy is being used to separate the particles, not to raise the temperature.",
+          "ar": "أثناء غليان الماء تبقى درجة حرارته عند نقطة الغليان حتى ينتهي التحول، فالطاقة تُستخدم في فصل الجزيئات لا في رفع درجة الحرارة.",
+          "arz": "وانت بتغلي المية، درجة الحرارة بتفضل عند نقطة الغليان لحد ما التحول يخلص، لأن الطاقة بتتصرف في فصل الجزيئات مش في رفع الحرارة."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.matter.quiz-02"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "english.prep1.present-simple.lesson-01",
+    "subjectId": "english",
+    "gradeId": "prep-1",
+    "unitId": "english.prep1.present-simple",
+    "sortOrder": 1,
+    "title": {
+      "en": "Present simple: habits and facts",
+      "ar": "المضارع البسيط: العادات والحقائق",
+      "arz": "المضارع البسيط: العادات والحقايق"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the present simple for habits and facts.",
+        "Add -s with he, she and it.",
+        "Place adverbs of frequency correctly."
+      ],
+      "ar": [
+        "استخدام المضارع البسيط للعادات والحقائق.",
+        "إضافة s مع he و she و it.",
+        "وضع ظروف التكرار في مكانها الصحيح."
+      ],
+      "arz": [
+        "تستخدم المضارع البسيط للعادات والحقايق.",
+        "تضيف s مع he و she و it.",
+        "تحط ظروف التكرار في مكانها الصح."
+      ]
+    },
+    "estimatedDurationSeconds": 300,
+    "blocks": [
+      {
+        "id": "form",
+        "type": "text",
+        "body": {
+          "en": "The present simple describes habits, routines and facts. With I, you, we and they, use the base verb: I walk to school. With he, she and it, add -s: she walks to school.",
+          "ar": "يصف المضارع البسيط العادات والروتين اليومي والحقائق. مع I و you و we و they نستخدم الفعل المجرد: I walk to school، ومع he و she و it نضيف s: she walks to school.",
+          "arz": "المضارع البسيط بيوصف العادات والروتين والحقايق. مع I و you و we و they بنستخدم الفعل زي ما هو: I walk to school، ومع he و she و it بنزود s: she walks to school."
+        }
+      },
+      {
+        "id": "frequency",
+        "type": "text",
+        "body": {
+          "en": "Adverbs of frequency such as always, usually, often, sometimes and never go before the main verb: he always arrives early. With the verb to be they go after it: he is always early.",
+          "ar": "ظروف التكرار مثل always و usually و often و sometimes و never تأتي قبل الفعل الرئيسي: he always arrives early، ومع الفعل to be تأتي بعده: he is always early.",
+          "arz": "ظروف التكرار زي always و usually و often و sometimes و never بتيجي قبل الفعل الأساسي: he always arrives early، ومع فعل to be بتيجي بعده: he is always early."
+        }
+      },
+      {
+        "id": "contrast",
+        "type": "callout",
+        "body": {
+          "en": "Use the present continuous for something happening now, and the present simple for something that happens regularly.",
+          "ar": "استخدم المضارع المستمر لشيء يحدث الآن، والمضارع البسيط لشيء يحدث بانتظام.",
+          "arz": "استخدم المضارع المستمر لحاجة بتحصل دلوقتي، والمضارع البسيط لحاجة بتحصل بانتظام."
+        },
+        "tone": "note"
+      }
+    ],
+    "quizIds": [
+      "english.prep1.present-simple.quiz-01"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "english.prep1.present-simple.lesson-02",
+    "subjectId": "english",
+    "gradeId": "prep-1",
+    "unitId": "english.prep1.present-simple",
+    "sortOrder": 2,
+    "title": {
+      "en": "Questions in the present simple",
+      "ar": "السؤال في المضارع البسيط",
+      "arz": "السؤال في المضارع البسيط"
+    },
+    "learningObjectives": {
+      "en": [
+        "Form yes/no questions with do and does.",
+        "Form wh-questions with the correct word order.",
+        "Give short answers."
+      ],
+      "ar": [
+        "تكوين أسئلة نعم/لا باستخدام do و does.",
+        "تكوين أسئلة الاستفهام بالترتيب الصحيح للكلمات.",
+        "إعطاء إجابات قصيرة."
+      ],
+      "arz": [
+        "تكوّن سؤال بجوابه نعم أو لا باستخدام do و does.",
+        "تكوّن سؤال بأداة استفهام بترتيب الكلام الصح.",
+        "تدي إجابات قصيرة."
+      ]
+    },
+    "estimatedDurationSeconds": 300,
+    "blocks": [
+      {
+        "id": "do-does",
+        "type": "text",
+        "body": {
+          "en": "To ask a question in the present simple, start with do or does. Use does with he, she and it, and then the base verb without -s: Does she study English?",
+          "ar": "لسؤال في المضارع البسيط ابدأ بـ do أو does. استخدم does مع he و she و it ثم الفعل المجرد بدون s: Does she study English?",
+          "arz": "عشان تسأل في المضارع البسيط ابدأ بـ do أو does. استخدم does مع he و she و it وبعدها الفعل من غير s: Does she study English?"
+        }
+      },
+      {
+        "id": "wh",
+        "type": "text",
+        "body": {
+          "en": "For a wh-question, put the question word first, then do or does, then the subject, then the base verb: Where does he live?",
+          "ar": "في سؤال الاستفهام ضع أداة الاستفهام أولًا، ثم do أو does، ثم الفاعل، ثم الفعل المجرد: Where does he live?",
+          "arz": "في سؤال الاستفهام حط أداة الاستفهام الأول، وبعدها do أو does، وبعدها الفاعل، وبعدها الفعل: Where does he live?"
+        }
+      },
+      {
+        "id": "answers",
+        "type": "callout",
+        "body": {
+          "en": "Short answers repeat do or does: Yes, he does. No, she does not. Do not repeat the main verb.",
+          "ar": "الإجابات القصيرة تعيد do أو does: Yes, he does. No, she does not. ولا نعيد الفعل الرئيسي.",
+          "arz": "الإجابة القصيرة بتعيد do أو does: Yes, he does. No, she does not. ومبنكررش الفعل الأساسي."
+        },
+        "tone": "tip"
+      }
+    ],
+    "quizIds": [
+      "english.prep1.present-simple.quiz-02"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

@@ -1,0 +1,237 @@
+package com.eyadmkv.eduquest.domain.rules
+
+import com.eyadmkv.eduquest.domain.model.LocalizedText
+import java.time.LocalDate
+
+/**
+ * Progression rule surfaces.
+ *
+ * GAMIFICATION.md gates every numeric reward on an owner decision (OD-004). The architecture
+ * is therefore built as explicit, testable interfaces with the approved-by-default
+ * implementations answering "no value approved" — the app awards nothing rather than
+ * inventing numbers. When the owner approves a policy, a new implementation of these
+ * interfaces is registered in [ProgressionRules] and nothing in the UI has to change.
+ */
+
+enum class XpEventType {
+    FIRST_CORRECT_ANSWER,
+    CORRECT_AFTER_RETRY,
+    LESSON_COMPLETION,
+    QUIZ_COMPLETION,
+    DAILY_GOAL,
+}
+
+/** Facts a rule may use. Deliberately narrow: no learner identity, no free text. */
+data class XpContext(
+    val questionId: String? = null,
+    val lessonId: String? = null,
+    val quizId: String? = null,
+    val attemptIndex: Int = 1,
+    val isFirstAttemptForQuestion: Boolean = true,
+)
+
+interface XpRuleSet {
+    val version: String
+    val isApproved: Boolean
+
+    /** XP for one event, or null when no value has been approved for it. */
+    fun xpFor(type: XpEventType, context: XpContext): Int?
+}
+
+/**
+ * The shipped default. Every value is unapproved, so every event resolves to null and the XP
+ * ledger stays empty. This is the honest state of the product, not a placeholder to be filled
+ * with guesses.
+ */
+object UnapprovedXpRules : XpRuleSet {
+    override val version: String = "draft-0-unapproved"
+    override val isApproved: Boolean = false
+    override fun xpFor(type: XpEventType, context: XpContext): Int? = null
+}
+
+interface LevelCurve {
+    val version: String
+    val isApproved: Boolean
+
+    /** Level for a non-negative XP total, or null when no curve is approved. */
+    fun levelFor(xp: Int): Int?
+
+    /** XP accumulated inside the current level. */
+    fun xpIntoLevel(xp: Int): Int?
+
+    /** XP needed to finish the current level, or null when there is no next level. */
+    fun xpForNextLevel(xp: Int): Int?
+}
+
+object UnapprovedLevelCurve : LevelCurve {
+    override val version: String = "draft-0-unapproved"
+    override val isApproved: Boolean = false
+    override fun levelFor(xp: Int): Int? = null
+    override fun xpIntoLevel(xp: Int): Int? = null
+    override fun xpForNextLevel(xp: Int): Int? = null
+}
+
+/**
+ * A cumulative-threshold curve.
+ *
+ * This implementation exists so the boundary behaviour can be tested and so an approved
+ * table can be dropped in later. [thresholds] is cumulative: index 0 is the XP at which level
+ * 1 starts, which must be 0. It is monotonic by construction (validated in the constructor).
+ */
+class ThresholdLevelCurve(
+    private val thresholds: List<Int>,
+    override val version: String,
+    override val isApproved: Boolean = true,
+) : LevelCurve {
+
+    init {
+        require(thresholds.isNotEmpty()) { "thresholds must not be empty" }
+        require(thresholds.first() == 0) { "the first threshold must be 0" }
+        require(thresholds.zipWithNext().all { (a, b) -> b > a }) { "thresholds must be strictly increasing" }
+    }
+
+    override fun levelFor(xp: Int): Int {
+        require(xp >= 0) { "xp must not be negative" }
+        var level = 1
+        thresholds.forEachIndexed { index, threshold -> if (xp >= threshold) level = index + 1 }
+        return level
+    }
+
+    override fun xpIntoLevel(xp: Int): Int {
+        val level = levelFor(xp)
+        return xp - thresholds[level - 1]
+    }
+
+    override fun xpForNextLevel(xp: Int): Int? {
+        val level = levelFor(xp)
+        val next = thresholds.getOrNull(level) ?: return null
+        return next - xp
+    }
+}
+
+/** Evidence a badge rule may inspect. Activity counts, never identity. */
+data class BadgeEvidence(
+    val lessonsCompleted: Int,
+    val questionsAnswered: Int,
+    val correctAnswers: Int,
+    val distinctQuestionsPractised: Int,
+    val activeDays: Int,
+)
+
+sealed interface BadgeCriteria {
+    data class LessonsCompleted(val atLeast: Int) : BadgeCriteria
+    data class DistinctQuestionsPractised(val atLeast: Int) : BadgeCriteria
+    data class ActiveDays(val atLeast: Int) : BadgeCriteria
+
+    /** Accuracy badges require a minimum number of answers so a single lucky answer never qualifies. */
+    data class Accuracy(val atLeastPercent: Int, val minimumAnswers: Int) : BadgeCriteria
+}
+
+data class BadgeDefinition(
+    val id: String,
+    val title: LocalizedText,
+    val description: LocalizedText,
+    val criteria: BadgeCriteria,
+)
+
+interface BadgeCatalogue {
+    val version: String
+    val isApproved: Boolean
+    val badges: List<BadgeDefinition>
+}
+
+/**
+ * The shipped catalogue is intentionally empty: the initial badge list and thresholds are an
+ * owner decision (GAMIFICATION.md). No badge can be awarded, and the UI says so instead of
+ * showing locked badges that imply a rule exists.
+ */
+object UnapprovedBadgeCatalogue : BadgeCatalogue {
+    override val version: String = "draft-0-unapproved"
+    override val isApproved: Boolean = false
+    override val badges: List<BadgeDefinition> = emptyList()
+}
+
+class BadgeEvaluator(private val catalogue: BadgeCatalogue = ProgressionRules.badgeCatalogue) {
+
+    fun evaluate(evidence: BadgeEvidence): List<BadgeDefinition> {
+        if (!catalogue.isApproved) return emptyList()
+        return catalogue.badges.filter { it.criteria.isMetBy(evidence) }
+    }
+
+    private fun BadgeCriteria.isMetBy(evidence: BadgeEvidence): Boolean = when (this) {
+        is BadgeCriteria.LessonsCompleted -> evidence.lessonsCompleted >= atLeast
+        is BadgeCriteria.DistinctQuestionsPractised -> evidence.distinctQuestionsPractised >= atLeast
+        is BadgeCriteria.ActiveDays -> evidence.activeDays >= atLeast
+        is BadgeCriteria.Accuracy ->
+            evidence.questionsAnswered >= minimumAnswers &&
+                (if (evidence.questionsAnswered == 0) 0 else evidence.correctAnswers * 100 / evidence.questionsAnswered) >= atLeastPercent
+    }
+}
+
+interface StreakPolicy {
+    val version: String
+    val isApproved: Boolean
+
+    /**
+     * Length of the current run of qualifying days ending at [today], or null when no policy
+     * has been approved. A missed day never subtracts anything; it only ends the run.
+     */
+    fun currentRun(qualifyingDays: List<LocalDate>, today: LocalDate): Int?
+}
+
+object UnapprovedStreakPolicy : StreakPolicy {
+    override val version: String = "draft-0-unapproved"
+    override val isApproved: Boolean = false
+    override fun currentRun(qualifyingDays: List<LocalDate>, today: LocalDate): Int? = null
+}
+
+/**
+ * A calendar-day run, parameterised so the approved policy can be expressed without new code.
+ * [graceDays] > 0 models a documented grace mechanism; the default of 0 means a missed day ends
+ * the run, which is the least surprising reading of "streak" and the one the product rules
+ * describe. This class is a test fixture until a policy is approved.
+ */
+class CalendarStreakPolicy(
+    private val graceDays: Int = 0,
+    override val version: String = "fixture",
+    override val isApproved: Boolean = false,
+) : StreakPolicy {
+
+    override fun currentRun(qualifyingDays: List<LocalDate>, today: LocalDate): Int {
+        val days = qualifyingDays.toSortedSet()
+        if (days.isEmpty()) return 0
+        var run = 0
+        var cursor = if (days.contains(today)) today else today.minusDays(1)
+        var missed = 0
+        while (true) {
+            if (days.contains(cursor)) {
+                run++
+                missed = 0
+                cursor = cursor.minusDays(1)
+            } else {
+                missed++
+                if (missed > graceDays) break
+                cursor = cursor.minusDays(1)
+            }
+            if (cursor.isBefore(days.first())) break
+        }
+        return run
+    }
+}
+
+/**
+ * The single place the app reads progression policy from.
+ *
+ * Every value here is the unapproved implementation. Flipping one of these is the only code
+ * change needed when the owner approves a policy, and the UI already renders the
+ * "awaiting approval" state from [isApproved].
+ */
+object ProgressionRules {
+    val xpRules: XpRuleSet = UnapprovedXpRules
+    val levelCurve: LevelCurve = UnapprovedLevelCurve
+    val badgeCatalogue: BadgeCatalogue = UnapprovedBadgeCatalogue
+    val streakPolicy: StreakPolicy = UnapprovedStreakPolicy
+
+    val anyRuleUnapproved: Boolean
+        get() = !xpRules.isApproved || !levelCurve.isApproved || !badgeCatalogue.isApproved || !streakPolicy.isApproved
+}

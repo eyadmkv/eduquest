@@ -1,0 +1,272 @@
+package com.eyadmkv.eduquest.feature.lesson
+
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Info
+import androidx.compose.material.icons.rounded.Lightbulb
+import androidx.compose.material.icons.rounded.Warning
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.eyadmkv.eduquest.R
+import com.eyadmkv.eduquest.core.designsystem.component.EduCard
+import com.eyadmkv.eduquest.core.designsystem.component.EduPrimaryButton
+import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
+import com.eyadmkv.eduquest.core.designsystem.component.Hairline
+import com.eyadmkv.eduquest.core.designsystem.component.LessonCallout
+import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
+import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
+import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
+import com.eyadmkv.eduquest.core.designsystem.theme.Radius
+import com.eyadmkv.eduquest.core.designsystem.theme.Space
+import com.eyadmkv.eduquest.domain.model.BlockType
+import com.eyadmkv.eduquest.domain.model.CalloutTone
+import com.eyadmkv.eduquest.domain.model.LessonBlock
+
+@Composable
+fun LessonScreen(
+    lessonId: String,
+    viewModel: LessonViewModel,
+    onBack: () -> Unit,
+    onStartPractice: (String) -> Unit,
+) {
+    LaunchedEffect(lessonId) { viewModel.load(lessonId) }
+    val state by viewModel.state.collectAsStateWithLifecycle()
+
+    when {
+        state.isLoading -> LoadingState()
+        state.notFound || state.lesson == null -> Column(Modifier.fillMaxSize()) {
+            IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
+                Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+            }
+            EmptyState(
+                icon = Icons.Rounded.Info,
+                title = stringResource(R.string.lesson_not_found_title),
+                body = stringResource(R.string.lesson_not_found_body),
+            )
+        }
+        else -> {
+            val lesson = state.lesson!!
+            LazyColumn(
+                modifier = Modifier.fillMaxSize(),
+                contentPadding = PaddingValues(
+                    start = Space.screenInset,
+                    end = Space.screenInset,
+                    top = Space.md,
+                    bottom = Space.xxxl,
+                ),
+            ) {
+                item {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
+                            Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                        }
+                        Spacer(Modifier.width(Space.xs))
+                        MetaLabel(state.subjectTitle)
+                    }
+                    Spacer(Modifier.height(Space.md))
+                    Text(
+                        lesson.title.resolve(state.contentLocale),
+                        style = MaterialTheme.typography.headlineMedium,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                    Spacer(Modifier.height(Space.sm))
+                    Row(horizontalArrangement = Arrangement.spacedBy(Space.md)) {
+                        MetaLabel(
+                            stringResource(R.string.lesson_read_time, "${lesson.estimatedDurationSeconds / 60}"),
+                            icon = Icons.Rounded.Info,
+                        )
+                        if (state.completed) {
+                            MetaLabel(stringResource(R.string.lesson_completed), icon = Icons.Rounded.CheckCircle)
+                        }
+                    }
+                    Spacer(Modifier.height(Space.lg))
+                }
+
+                if (lesson.objectives.isNotEmpty()) {
+                    item {
+                        EduCard(container = MaterialTheme.colorScheme.primaryContainer) {
+                            Text(
+                                stringResource(R.string.lesson_objectives),
+                                style = MaterialTheme.typography.labelMedium,
+                                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                            )
+                            Spacer(Modifier.height(Space.sm))
+                            lesson.objectives.forEach { objective ->
+                                Row(Modifier.padding(bottom = 6.dp)) {
+                                    Text(
+                                        "·",
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                    )
+                                    Spacer(Modifier.width(Space.sm))
+                                    Text(
+                                        objective.resolve(state.contentLocale),
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        color = MaterialTheme.colorScheme.onPrimaryContainer,
+                                    )
+                                }
+                            }
+                        }
+                        Spacer(Modifier.height(Space.lg))
+                    }
+                }
+
+                itemsIndexed(lesson.blocks) { _, block ->
+                    LessonBlockView(block, state.contentLocale)
+                    Spacer(Modifier.height(Space.lg))
+                }
+
+                item {
+                    Hairline()
+                    Spacer(Modifier.height(Space.lg))
+                    if (!state.completed) {
+                        com.eyadmkv.eduquest.core.designsystem.component.EduSecondaryButton(
+                            text = stringResource(R.string.lesson_mark_complete),
+                            onClick = viewModel::markRead,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                        Spacer(Modifier.height(Space.sm))
+                    }
+                    if (state.quiz != null) {
+                        EduPrimaryButton(
+                            text = stringResource(R.string.lesson_start_practice),
+                            onClick = { onStartPractice(lesson.id) },
+                            modifier = Modifier.fillMaxWidth(),
+                            icon = Icons.AutoMirrored.Rounded.ArrowForward,
+                        )
+                    } else {
+                        Text(
+                            stringResource(R.string.lesson_practice_unavailable),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun LessonBlockView(block: LessonBlock, contentLocale: String) {
+    when (block.type) {
+        BlockType.TEXT -> Text(
+            block.body.resolve(contentLocale),
+            style = MaterialTheme.typography.bodyLarge,
+            color = MaterialTheme.colorScheme.onSurface,
+        )
+        BlockType.CALLOUT -> {
+            val (label, icon, container, onContainer) = when (block.tone) {
+                CalloutTone.WARNING -> CalloutVisuals(
+                    stringResource(R.string.lesson_block_warning),
+                    Icons.Rounded.Warning,
+                    EduQuestTheme.colors.warningContainer,
+                    EduQuestTheme.colors.onWarningContainer,
+                )
+                CalloutTone.NOTE -> CalloutVisuals(
+                    stringResource(R.string.lesson_block_note),
+                    Icons.Rounded.Info,
+                    MaterialTheme.colorScheme.surfaceContainerHigh,
+                    MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                else -> CalloutVisuals(
+                    stringResource(R.string.lesson_block_tip),
+                    Icons.Rounded.Lightbulb,
+                    MaterialTheme.colorScheme.secondaryContainer,
+                    MaterialTheme.colorScheme.onSecondaryContainer,
+                )
+            }
+            LessonCallout(
+                toneLabel = label,
+                body = block.body.resolve(contentLocale),
+                icon = icon,
+                container = container,
+                onContainer = onContainer,
+            )
+        }
+        BlockType.IMAGE -> {
+            val assetName = block.assetPath?.substringAfterLast('/')?.substringBeforeLast('.')
+            val resId = assetName?.let { name ->
+                runCatching {
+                    R.drawable::class.java.getField(name.replace('-', '_')).getInt(null) as Int
+                }.getOrNull()
+            }
+            val alt = block.alt?.resolve(contentLocale).orEmpty()
+            Column {
+                Box(
+                    Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(Radius.card))
+                        .background(MaterialTheme.colorScheme.surfaceContainerLow)
+                        .padding(Space.md),
+                ) {
+                    if (resId != null) {
+                        Image(
+                            painter = painterResource(resId),
+                            contentDescription = alt,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(200.dp),
+                        )
+                    } else {
+                        Text(
+                            stringResource(R.string.lesson_image_missing),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                }
+                if (alt.isNotBlank()) {
+                    Spacer(Modifier.height(Space.xs))
+                    Text(
+                        alt,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
+    }
+}
+
+private data class CalloutVisuals(
+    val label: String,
+    val icon: ImageVector,
+    val container: Color,
+    val onContainer: Color,
+)

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.sample.prep1.core",
+  "packVersion": "0.1.0",
+  "region": "EG",
+  "curriculumId": "eduquest.sample.demo",
+  "academicYear": "DEMONSTRATION",
+  "stageId": "preparatory",
+  "gradeIds": [
+    "prep-1"
+  ],
+  "subjectIds": [
+    "math",
+    "science",
+    "english"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": true,
+  "title": {
+    "en": "EDUQUEST demonstration content",
+    "ar": "محتوى تجريبي لإديوكويست",
+    "arz": "محتوى تجريبي لإديوكويست"
+  },
+  "notes": "Original demonstration lessons written for development. Not official curriculum content, not aligned with any curriculum authority, and not reviewed by an educator."
+}

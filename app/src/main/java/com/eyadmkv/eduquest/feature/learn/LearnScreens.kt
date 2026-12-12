@@ -1,0 +1,319 @@
+package com.eyadmkv.eduquest.feature.learn
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.outlined.Inventory2
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.eyadmkv.eduquest.R
+import com.eyadmkv.eduquest.core.designsystem.component.EduCard
+import com.eyadmkv.eduquest.core.designsystem.component.EduPrimaryButton
+import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
+import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
+import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
+import com.eyadmkv.eduquest.core.designsystem.component.ProgressRail
+import com.eyadmkv.eduquest.core.designsystem.component.ScreenHeader
+import com.eyadmkv.eduquest.core.designsystem.component.SectionHeader
+import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
+import com.eyadmkv.eduquest.core.designsystem.theme.Radius
+import com.eyadmkv.eduquest.core.designsystem.theme.Space
+import com.eyadmkv.eduquest.core.designsystem.theme.SubjectTints
+import com.eyadmkv.eduquest.domain.model.Lesson
+import com.eyadmkv.eduquest.domain.model.LessonProgress
+import com.eyadmkv.eduquest.domain.model.LessonStatus
+import com.eyadmkv.eduquest.ui.component.SubjectGlyph
+
+@Composable
+fun LearnScreen(
+    viewModel: LearnViewModel,
+    contentPadding: PaddingValues,
+    onOpenSubject: (String) -> Unit,
+    onOpenSettings: () -> Unit,
+) {
+    val state by viewModel.state.collectAsStateWithLifecycle()
+
+    if (state.isLoading) {
+        LoadingState(Modifier.padding(contentPadding))
+        return
+    }
+
+    LazyColumn(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(contentPadding),
+        contentPadding = PaddingValues(
+            start = Space.screenInset,
+            end = Space.screenInset,
+            top = Space.xl,
+            bottom = Space.xxxl,
+        ),
+        verticalArrangement = Arrangement.spacedBy(Space.md),
+    ) {
+        item {
+            ScreenHeader(
+                title = stringResource(R.string.subjects_title),
+                eyebrow = state.grade?.title?.resolve(state.contentLocale),
+            )
+            Spacer(Modifier.height(Space.sm))
+        }
+
+        if (state.subjects.isEmpty()) {
+            item {
+                EmptyState(
+                    icon = Icons.Outlined.Inventory2,
+                    title = stringResource(R.string.subjects_empty_title),
+                    body = stringResource(R.string.subjects_empty_body),
+                    actionLabel = stringResource(R.string.home_empty_action),
+                    onAction = onOpenSettings,
+                )
+            }
+        } else {
+            items(state.subjects, key = { it.subject.id }) { item ->
+                SubjectCard(item, state.contentLocale) { onOpenSubject(item.subject.id) }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SubjectCard(item: LearnSubject, contentLocale: String, onClick: () -> Unit) {
+    val tint = SubjectTints.forSubject(item.subject.id)
+    EduCard(onClick = onClick, accent = tint.accent) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(
+                Modifier
+                    .size(48.dp)
+                    .clip(RoundedCornerShape(Radius.button))
+                    .background(tint.container),
+                contentAlignment = Alignment.Center,
+            ) {
+                SubjectGlyph(item.subject.id, tint.onContainer, Modifier.size(24.dp))
+            }
+            Spacer(Modifier.width(Space.md))
+            Column(Modifier.weight(1f)) {
+                Text(
+                    item.subject.title.resolve(contentLocale),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    stringResource(R.string.subjects_progress, item.completed, item.lessonCount),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(Space.sm))
+                ProgressRail(
+                    fraction = if (item.lessonCount == 0) 0f else item.completed.toFloat() / item.lessonCount,
+                    color = tint.accent,
+                    height = 6.dp,
+                )
+            }
+            Spacer(Modifier.width(Space.sm))
+            Icon(
+                Icons.AutoMirrored.Rounded.ArrowForward,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.size(18.dp),
+            )
+        }
+    }
+}
+
+@Composable
+fun SubjectDetailScreen(
+    subjectId: String,
+    viewModel: SubjectDetailViewModel,
+    onBack: () -> Unit,
+    onOpenLesson: (String) -> Unit,
+    onStartPractice: (String) -> Unit,
+) {
+    LaunchedEffect(subjectId) { viewModel.load(subjectId) }
+    val state by viewModel.state.collectAsStateWithLifecycle()
+    val tint = SubjectTints.forSubject(subjectId)
+
+    if (state.isLoading) {
+        LoadingState()
+        return
+    }
+
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(
+            start = Space.screenInset,
+            end = Space.screenInset,
+            top = Space.md,
+            bottom = Space.xxxl,
+        ),
+        verticalArrangement = Arrangement.spacedBy(Space.md),
+    ) {
+        item {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
+                    Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                }
+                Spacer(Modifier.width(Space.xs))
+                MetaLabel(stringResource(R.string.subjects_title))
+            }
+            Spacer(Modifier.height(Space.sm))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(
+                    Modifier
+                        .size(56.dp)
+                        .clip(RoundedCornerShape(Radius.card))
+                        .background(tint.container),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    SubjectGlyph(subjectId, tint.onContainer, Modifier.size(28.dp))
+                }
+                Spacer(Modifier.width(Space.md))
+                Column {
+                    Text(
+                        state.subject?.title?.resolve(state.contentLocale).orEmpty(),
+                        style = MaterialTheme.typography.headlineSmall,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                    Spacer(Modifier.height(2.dp))
+                    Text(
+                        stringResource(R.string.subjects_progress, state.completed, state.total),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+            Spacer(Modifier.height(Space.md))
+            ProgressRail(
+                fraction = if (state.total == 0) 0f else state.completed.toFloat() / state.total,
+                color = tint.accent,
+            )
+        }
+
+        if (state.units.isEmpty()) {
+            item {
+                EmptyState(
+                    icon = Icons.Outlined.Inventory2,
+                    title = stringResource(R.string.subjects_empty_title),
+                    body = stringResource(R.string.subject_empty_lessons),
+                )
+            }
+        }
+
+        state.units.forEach { unit ->
+            item(key = unit.unit.id) {
+                SectionHeader(title = unit.unit.title.resolve(state.contentLocale))
+            }
+            items(unit.lessons, key = { it.id }) { lesson ->
+                LessonRow(
+                    lesson = lesson,
+                    progress = state.progress[lesson.id],
+                    contentLocale = state.contentLocale,
+                    accent = tint.accent,
+                    onClick = { onOpenLesson(lesson.id) },
+                    onPractice = { onStartPractice(lesson.id) },
+                )
+            }
+        }
+
+        if (state.firstLesson != null) {
+            item {
+                Spacer(Modifier.height(Space.sm))
+                EduPrimaryButton(
+                    text = stringResource(R.string.home_start_cta),
+                    onClick = { onOpenLesson(state.firstLesson!!.id) },
+                    icon = Icons.AutoMirrored.Rounded.ArrowForward,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun LessonRow(
+    lesson: Lesson,
+    progress: LessonProgress?,
+    contentLocale: String,
+    accent: androidx.compose.ui.graphics.Color,
+    onClick: () -> Unit,
+    onPractice: () -> Unit,
+) {
+    val status = progress?.status ?: LessonStatus.NOT_STARTED
+    EduCard(onClick = onClick, contentPadding = Space.md) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(
+                Modifier
+                    .size(28.dp)
+                    .clip(RoundedCornerShape(Radius.tab))
+                    .background(if (status == LessonStatus.COMPLETED) EduQuestTheme.colors.successContainer else MaterialTheme.colorScheme.surfaceContainerHighest),
+                contentAlignment = Alignment.Center,
+            ) {
+                if (status == LessonStatus.COMPLETED) {
+                    Icon(
+                        Icons.Rounded.CheckCircle,
+                        contentDescription = null,
+                        tint = EduQuestTheme.colors.onSuccessContainer,
+                        modifier = Modifier.size(18.dp),
+                    )
+                } else {
+                    Text(
+                        EduQuestTheme.number(lesson.sortOrder),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+            Spacer(Modifier.width(Space.md))
+            Column(Modifier.weight(1f)) {
+                Text(
+                    lesson.title.resolve(contentLocale),
+                    style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+                Spacer(Modifier.height(2.dp))
+                Text(
+                    text = when (status) {
+                        LessonStatus.COMPLETED -> stringResource(R.string.subject_lesson_status_done)
+                        LessonStatus.IN_PROGRESS -> stringResource(R.string.subject_lesson_status_in_progress)
+                        LessonStatus.NOT_STARTED -> stringResource(R.string.subject_lesson_status_new)
+                    },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = if (status == LessonStatus.COMPLETED) EduQuestTheme.colors.success else MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            if (status == LessonStatus.IN_PROGRESS) {
+                com.eyadmkv.eduquest.core.designsystem.component.EduTextButton(
+                    text = stringResource(R.string.quiz_title),
+                    onClick = onPractice,
+                )
+            }
+        }
+    }
+}

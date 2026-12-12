@@ -1,0 +1,64 @@
+package com.eyadmkv.eduquest.feature.lesson
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.eyadmkv.eduquest.AppContainer
+import com.eyadmkv.eduquest.core.localization.AppLanguage
+import com.eyadmkv.eduquest.domain.model.Lesson
+import com.eyadmkv.eduquest.domain.model.LessonStatus
+import com.eyadmkv.eduquest.domain.model.Quiz
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+
+data class LessonState(
+    val isLoading: Boolean = true,
+    val lesson: Lesson? = null,
+    val quiz: Quiz? = null,
+    val subjectTitle: String = "",
+    val completed: Boolean = false,
+    val contentLocale: String = "en",
+    val notFound: Boolean = false,
+)
+
+class LessonViewModel(private val container: AppContainer) : ViewModel() {
+
+    private val _state = MutableStateFlow(LessonState())
+    val state: StateFlow<LessonState> = _state.asStateFlow()
+
+    private var loadedLessonId: String? = null
+
+    fun load(lessonId: String) {
+        if (loadedLessonId == lessonId) return
+        loadedLessonId = lessonId
+        viewModelScope.launch {
+            container.contentRepository.lessonDetail(lessonId).collect { detail ->
+                if (detail == null) {
+                    _state.value = LessonState(isLoading = false, notFound = true)
+                } else {
+                    val subject = container.contentRepository.subjectsOnce(detail.lesson.gradeId)
+                        .firstOrNull { it.id == detail.lesson.subjectId }
+                    _state.value = LessonState(
+                        isLoading = false,
+                        lesson = detail.lesson,
+                        quiz = detail.quiz,
+                        subjectTitle = subject?.title?.resolve(AppLanguage.current().contentLocale).orEmpty(),
+                        contentLocale = AppLanguage.current().contentLocale,
+                    )
+                }
+            }
+        }
+    }
+
+    fun markRead() {
+        val lessonId = _state.value.lesson?.id ?: return
+        viewModelScope.launch {
+            container.progressRepository.markLessonCompleted(lessonId)
+            _state.value = _state.value.copy(completed = true)
+        }
+    }
+
+    fun statusOf(progress: Map<String, com.eyadmkv.eduquest.domain.model.LessonProgress>): LessonStatus =
+        progress[_state.value.lesson?.id]?.status ?: LessonStatus.NOT_STARTED
+}

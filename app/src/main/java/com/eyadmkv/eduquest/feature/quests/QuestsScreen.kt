@@ -1,0 +1,221 @@
+package com.eyadmkv.eduquest.feature.quests
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Lock
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewModelScope
+import com.eyadmkv.eduquest.AppContainer
+import com.eyadmkv.eduquest.R
+import com.eyadmkv.eduquest.core.designsystem.component.EduCard
+import com.eyadmkv.eduquest.core.designsystem.component.Hairline
+import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
+import com.eyadmkv.eduquest.core.designsystem.component.ScreenHeader
+import com.eyadmkv.eduquest.core.designsystem.component.StatBlock
+import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
+import com.eyadmkv.eduquest.core.designsystem.theme.Space
+import com.eyadmkv.eduquest.domain.model.ProgressSummary
+import com.eyadmkv.eduquest.domain.rules.ProgressionRules
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.launch
+
+data class QuestsState(
+    val isLoading: Boolean = true,
+    val summary: ProgressSummary? = null,
+    val recordedPoints: Int = 0,
+    val rewardsApproved: Boolean = false,
+    val xpRulesVersion: String = ProgressionRules.xpRules.version,
+)
+
+/**
+ * The Quests surface, told honestly.
+ *
+ * Reward values, level curves, badge criteria and streak rules are all owner decisions that
+ * have not been made, so this screen shows what the learner has actually done and states
+ * plainly that nothing is awarded yet. It never renders a fake balance, a locked badge that
+ * implies a hidden rule, or a streak counter that invents a policy.
+ */
+@OptIn(ExperimentalCoroutinesApi::class)
+class QuestsViewModel(private val container: AppContainer) : ViewModel() {
+
+    private val _state = MutableStateFlow(QuestsState())
+    val state: StateFlow<QuestsState> = _state.asStateFlow()
+
+    init {
+        viewModelScope.launch {
+            container.preferencesRepository.preferences
+                .map { it.gradeId }
+                .flatMapLatest { gradeId ->
+                    if (gradeId == null) {
+                        flowOf(QuestsState(isLoading = false))
+                    } else {
+                        kotlinx.coroutines.flow.combine(
+                            container.progressRepository.summary(gradeId),
+                            container.progressRepository.totalXp(),
+                        ) { summary, xp ->
+                            QuestsState(
+                                isLoading = false,
+                                summary = summary,
+                                recordedPoints = xp,
+                                rewardsApproved = ProgressionRules.xpRules.isApproved,
+                            )
+                        }
+                    }
+                }
+                .collect { _state.value = it }
+        }
+    }
+}
+
+@Composable
+fun QuestsScreen(
+    viewModel: QuestsViewModel,
+    contentPadding: PaddingValues,
+) {
+    val state by viewModel.state.collectAsStateWithLifecycle()
+    if (state.isLoading) {
+        LoadingState(Modifier.padding(contentPadding))
+        return
+    }
+    val summary = state.summary
+
+    LazyColumn(
+        modifier = Modifier
+            .fillMaxSize()
+            .padding(contentPadding),
+        contentPadding = PaddingValues(
+            start = Space.screenInset,
+            end = Space.screenInset,
+            top = Space.xl,
+            bottom = Space.xxxl,
+        ),
+        verticalArrangement = Arrangement.spacedBy(Space.md),
+    ) {
+        item {
+            ScreenHeader(
+                title = stringResource(R.string.quests_title),
+                subtitle = stringResource(R.string.quests_fair_note),
+            )
+            Spacer(Modifier.height(Space.sm))
+        }
+
+        item {
+            EduCard(accent = MaterialTheme.colorScheme.secondary) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        Icons.Rounded.Lock,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.secondary,
+                        modifier = Modifier.size(18.dp),
+                    )
+                    Spacer(Modifier.width(Space.sm))
+                    Text(
+                        stringResource(R.string.quests_pending_title),
+                        style = MaterialTheme.typography.titleMedium,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                }
+                Spacer(Modifier.height(Space.sm))
+                Text(
+                    stringResource(R.string.quests_pending_body),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(Space.md))
+                listOf(
+                    R.string.quests_pending_item_xp,
+                    R.string.quests_pending_item_levels,
+                    R.string.quests_pending_item_badges,
+                    R.string.quests_pending_item_streak,
+                ).forEach { key ->
+                    Row(Modifier.padding(bottom = 6.dp)) {
+                        Text("·", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Spacer(Modifier.width(Space.sm))
+                        Text(
+                            stringResource(key),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurface,
+                        )
+                    }
+                }
+                Spacer(Modifier.height(Space.sm))
+                Hairline()
+                Spacer(Modifier.height(Space.sm))
+                Text(
+                    stringResource(R.string.quests_pending_footer),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+
+        item {
+            EduCard {
+                Text(
+                    stringResource(R.string.quests_activity_title),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(Space.md))
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                    StatBlock(
+                        EduQuestTheme.number(summary?.lessonsCompleted ?: 0),
+                        stringResource(R.string.quests_activity_lessons),
+                    )
+                    StatBlock(
+                        EduQuestTheme.number(summary?.questionsAnswered ?: 0),
+                        stringResource(R.string.quests_activity_answers),
+                    )
+                    StatBlock(
+                        EduQuestTheme.number(summary?.activeDays ?: 0),
+                        stringResource(R.string.quests_activity_days),
+                        tint = MaterialTheme.colorScheme.secondary,
+                    )
+                }
+                Spacer(Modifier.height(Space.md))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        Icons.Rounded.CheckCircle,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.size(16.dp),
+                    )
+                    Spacer(Modifier.width(Space.sm))
+                    Text(
+                        stringResource(R.string.quests_points_unavailable),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
+    }
+}

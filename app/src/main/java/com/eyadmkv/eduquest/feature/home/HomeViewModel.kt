@@ -1,0 +1,132 @@
+package com.eyadmkv.eduquest.feature.home
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.eyadmkv.eduquest.AppContainer
+import com.eyadmkv.eduquest.domain.model.Grade
+import com.eyadmkv.eduquest.domain.model.GradeCatalogue
+import com.eyadmkv.eduquest.domain.model.Lesson
+import com.eyadmkv.eduquest.domain.model.LessonProgress
+import com.eyadmkv.eduquest.domain.model.LessonStatus
+import com.eyadmkv.eduquest.domain.model.ProgressSummary
+import com.eyadmkv.eduquest.domain.model.ReviewSuggestion
+import com.eyadmkv.eduquest.domain.model.Subject
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.launch
+
+data class HomeSubjectCard(
+    val subject: Subject,
+    val lessonCount: Int,
+    val completedLessons: Int,
+)
+
+data class HomeState(
+    val isLoading: Boolean = true,
+    val grade: Grade? = null,
+    val subjects: List<HomeSubjectCard> = emptyList(),
+    val continueLesson: Lesson? = null,
+    val continueSubject: Subject? = null,
+    val suggestedLesson: Lesson? = null,
+    val suggestedSubject: Subject? = null,
+    val summary: ProgressSummary? = null,
+    val reviewSuggestion: ReviewSuggestion? = null,
+    val greeting: GreetingSlot = GreetingSlot.MORNING,
+)
+
+enum class GreetingSlot { MORNING, AFTERNOON, EVENING, NIGHT }
+
+/**
+ * Home is built from three honest sources: the learner's own preferences, the installed
+ * content for their grade, and their recorded activity. Nothing on this screen is a placeholder
+ * number, and a grade with no content gets an empty state rather than sample lessons.
+ */
+@OptIn(ExperimentalCoroutinesApi::class)
+class HomeViewModel(private val container: AppContainer) : ViewModel() {
+
+    private val _state = MutableStateFlow(HomeState())
+    val state: StateFlow<HomeState> = _state.asStateFlow()
+
+    private val refreshTrigger = MutableStateFlow(0)
+
+    init {
+        viewModelScope.launch {
+            container.preferencesRepository.preferences.collect { preferences ->
+                val gradeId = preferences.gradeId
+                val grade = GradeCatalogue.grade(gradeId)
+                if (gradeId == null || grade == null) {
+                    _state.value = HomeState(isLoading = false, greeting = greetingSlot())
+                    return@collect
+                }
+                combine(
+                    container.contentRepository.subjects(gradeId),
+                    container.contentRepository.unitsForGrade(gradeId),
+                    container.progressRepository.lessonProgress(),
+                    container.progressRepository.summary(gradeId),
+                    container.contentRepository.lessonsForGrade(gradeId),
+                ) { subjects, units, lessonProgress, summary, lessons ->
+                    HomeData(grade, subjects, units.map { it.id }.toSet(), lessonProgress, summary, lessons, preferences.selectedSubjectIds)
+                }.collect { data ->
+                    _state.value = buildState(data)
+                }
+            }
+        }
+    }
+
+    private fun buildState(data: HomeData): HomeState {
+        val ordered = data.subjects.sortedWith(
+            compareByDescending<Subject> { it.id in data.selectedSubjectIds }
+                .thenBy { it.sortOrder },
+        )
+        val cards = ordered.map { subject ->
+            val lessons = data.lessons.filter { it.subjectId == subject.id }
+            HomeSubjectCard(
+                subject = subject,
+                lessonCount = lessons.size,
+                completedLessons = lessons.count { data.lessonProgress[it.id]?.status == LessonStatus.COMPLETED },
+            )
+        }
+        val inProgress = data.lessons.firstOrNull { data.lessonProgress[it.id]?.status == LessonStatus.IN_PROGRESS }
+        val nextUnstarted = data.lessons.firstOrNull {
+            (data.lessonProgress[it.id]?.status ?: LessonStatus.NOT_STARTED) == LessonStatus.NOT_STARTED
+        }
+        return HomeState(
+            isLoading = false,
+            grade = data.grade,
+            subjects = cards,
+            continueLesson = inProgress,
+            continueSubject = inProgress?.let { lesson -> data.subjects.firstOrNull { it.id == lesson.subjectId } },
+            suggestedLesson = if (inProgress == null) nextUnstarted else null,
+            suggestedSubject = if (inProgress == null) nextUnstarted?.let { l -> data.subjects.firstOrNull { it.id == l.subjectId } } else null,
+            summary = data.summary,
+            reviewSuggestion = data.summary.reviewSuggestions.firstOrNull(),
+            greeting = greetingSlot(),
+        )
+    }
+
+    private fun greetingSlot(): GreetingSlot {
+        val hour = java.time.Instant.ofEpochMilli(container.clock.nowMillis())
+            .atZone(container.clock.zone()).hour
+        return when {
+            hour in 5..11 -> GreetingSlot.MORNING
+            hour in 12..16 -> GreetingSlot.AFTERNOON
+            hour in 17..21 -> GreetingSlot.EVENING
+            else -> GreetingSlot.NIGHT
+        }
+    }
+
+    private data class HomeData(
+        val grade: Grade,
+        val subjects: List<Subject>,
+        val unitIds: Set<String>,
+        val lessonProgress: Map<String, LessonProgress>,
+        val summary: ProgressSummary,
+        val lessons: List<Lesson>,
+        val selectedSubjectIds: Set<String>,
+    )
+}

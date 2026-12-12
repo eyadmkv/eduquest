@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "math.prep1.fractions.quiz-01",
+    "lessonId": "math.prep1.fractions.lesson-01",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which value represents one half?",
+          "ar": "أي قيمة تمثّل النصف؟",
+          "arz": "أنهي قيمة بتمثل النص؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1/2",
+              "ar": "١/٢",
+              "arz": "١/٢"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1/3",
+              "ar": "١/٣",
+              "arz": "١/٣"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2/1",
+              "ar": "٢/١",
+              "arz": "٢/١"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1/4",
+              "ar": "١/٤",
+              "arz": "١/٤"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "One half means the whole is split into two equal parts and one of them is counted.",
+          "ar": "النصف يعني أن الكل قُسِّم إلى جزأين متساويين وأُخذ جزء واحد منهما.",
+          "arz": "النص يعني الحاجة اتقسمت جزئين متساويين وواحد منهم بس اللي بنعده."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the fraction 5/8, what does the 8 tell you?",
+          "ar": "في الكسر ٥/٨، ماذا يخبرك الرقم ٨؟",
+          "arz": "في الكسر ٥/٨، الرقم ٨ بيقولك إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The number of equal parts the whole is split into",
+              "ar": "عدد الأجزاء المتساوية التي قُسِّم إليها الكل",
+              "arz": "عدد الأجزاء المتساوية اللي الكل اتقسم ليها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "How many parts are counted",
+              "ar": "عدد الأجزاء التي نعدّها",
+              "arz": "عدد الأجزاء اللي بنعدها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The total value of the fraction",
+              "ar": "القيمة الكلية للكسر",
+              "arz": "قيمة الكسر الكلية"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The size of each part in centimetres",
+              "ar": "حجم كل جزء بالسنتيمتر",
+              "arz": "حجم كل جزء بالسنتيمتر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The denominator, the number below the line, names the parts: eighths.",
+          "ar": "المقام، وهو العدد الذي تحت الخط، يسمّي الأجزاء: أثمان.",
+          "arz": "المقام، الرقم اللي تحت الخط، بيسمّي الأجزاء: أتمان."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A pizza is cut into 6 equal slices and you eat 2. Which fraction did you eat?",
+          "ar": "قُسِّمت بيتزا إلى ٦ شرائح متساوية وأكلت منها ٢. أي كسر أكلت؟",
+          "arz": "بيتزا اتقسمت ٦ شرائح متساوية وأكلت منها ٢. أكلت أنهي كسر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2/6",
+              "ar": "٢/٦",
+              "arz": "٢/٦"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6/2",
+              "ar": "٦/٢",
+              "arz": "٦/٢"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2/4",
+              "ar": "٢/٤",
+              "arz": "٢/٤"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "4/6",
+              "ar": "٤/٦",
+              "arz": "٤/٦"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "You ate two of the six equal parts, so the fraction is two sixths.",
+          "ar": "أكلت جزأين من ستة أجزاء متساوية، فالكسر هو سُدسان.",
+          "arz": "أكلت جزئين من ست أجزاء متساوية، يبقى الكسر سُدسين."
+        }
+      },
+      {
+        "id": "q4",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement is true?",
+          "ar": "أي عبارة صحيحة؟",
+          "arz": "أنهي عبارة صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3/4 means 3 parts out of 4 equal parts",
+              "ar": "٣/٤ تعني ٣ أجزاء من ٤ أجزاء متساوية",
+              "arz": "٣/٤ يعني ٣ أجزاء من ٤ أجزاء متساوية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3/4 means 4 parts out of 3",
+              "ar": "٣/٤ تعني ٤ أجزاء من ٣",
+              "arz": "٣/٤ يعني ٤ أجزاء من ٣"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3/4 is greater than 1",
+              "ar": "٣/٤ أكبر من ١",
+              "arz": "٣/٤ أكبر من ١"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "3/4 means three wholes",
+              "ar": "٣/٤ تعني ثلاثة أعداد كاملة",
+              "arz": "٣/٤ يعني تلات حاجات كاملة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The numerator counts the parts and the denominator names the equal parts of one whole.",
+          "ar": "البسط يعدّ الأجزاء والمقام يسمّي الأجزاء المتساوية من كلٍّ واحد.",
+          "arz": "البسط بيعد الأجزاء والمقام بيسمّي الأجزاء المتساوية من الحاجة الكاملة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep1.fractions.quiz-02",
+    "lessonId": "math.prep1.fractions.lesson-02",
+    "title": {
+      "en": "Comparing fractions",
+      "ar": "مقارنة الكسور",
+      "arz": "مقارنة الكسور"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which fraction is larger: 3/7 or 5/7?",
+          "ar": "أي كسر أكبر: ٣/٧ أم ٥/٧؟",
+          "arz": "أنهي كسر أكبر: ٣/٧ ولا ٥/٧؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3/7",
+              "ar": "٣/٧",
+              "arz": "٣/٧"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5/7",
+              "ar": "٥/٧",
+              "arz": "٥/٧"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They are equal",
+              "ar": "متساويان",
+              "arz": "متساويين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The denominators are the same, so the larger numerator is the larger fraction.",
+          "ar": "المقامان متساويان، فالكسر ذو البسط الأكبر هو الأكبر.",
+          "arz": "المقامين زي بعض، يبقى اللي بسطه أكبر هو الكسر الأكبر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which fraction is larger: 1/3 or 1/5?",
+          "ar": "أي كسر أكبر: ١/٣ أم ١/٥؟",
+          "arz": "أنهي كسر أكبر: ١/٣ ولا ١/٥؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1/3",
+              "ar": "١/٣",
+              "arz": "١/٣"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1/5",
+              "ar": "١/٥",
+              "arz": "١/٥"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They are equal",
+              "ar": "متساويان",
+              "arz": "متساويين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The numerators are the same. Splitting one whole into three parts makes bigger parts than splitting it into five.",
+          "ar": "البسطان متساويان، وتقسيم الكل إلى ثلاثة أجزاء يجعل الأجزاء أكبر من تقسيمه إلى خمسة.",
+          "arz": "البسطين زي بعض. لما تقسم الحاجة لتلات أجزاء الأجزاء تبقى أكبر من لما تقسمها خمسة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Compare 2/4 and 1/2.",
+          "ar": "قارن بين ٢/٤ و ١/٢.",
+          "arz": "قارن بين ٢/٤ و ١/٢."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2/4 is larger",
+              "ar": "٢/٤ أكبر",
+              "arz": "٢/٤ أكبر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1/2 is larger",
+              "ar": "١/٢ أكبر",
+              "arz": "١/٢ أكبر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They are equal",
+              "ar": "متساويان",
+              "arz": "متساويين"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "They cannot be compared",
+              "ar": "لا يمكن مقارنتهما",
+              "arz": "مش ممكن نقارنهم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Two quarters cover the same amount as one half, so the two fractions name the same value.",
+          "ar": "الربعان يغطيان المقدار نفسه الذي يغطيه النصف، فالكسران يسمّيان القيمة نفسها.",
+          "arz": "الربعين بيمثلوا نفس المقدار اللي بيمثله النص، يبقى الكسرين نفس القيمة."
+        }
+      },
+      {
+        "id": "q4",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Order these fractions from smallest to largest: 1/2, 1/4, 1/8.",
+          "ar": "رتّب هذه الكسور من الأصغر إلى الأكبر: ١/٢، ١/٤، ١/٨.",
+          "arz": "رتّب الكسور دي من الأصغر للأكبر: ١/٢، ١/٤، ١/٨."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1/8, 1/4, 1/2",
+              "ar": "١/٨، ١/٤، ١/٢",
+              "arz": "١/٨، ١/٤، ١/٢"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1/2, 1/4, 1/8",
+              "ar": "١/٢، ١/٤، ١/٨",
+              "arz": "١/٢، ١/٤، ١/٨"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1/4, 1/8, 1/2",
+              "ar": "١/٤، ١/٨، ١/٢",
+              "arz": "١/٤، ١/٨، ١/٢"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "With the same numerator, a larger denominator means smaller parts, so eighths are the smallest.",
+          "ar": "عند تساوي البسط، يكون المقام الأكبر أصغر أجزاءً، فالأثمان هي الأصغر.",
+          "arz": "لما البسط زي بعض، المقام الأكبر معناه أجزاء أصغر، يبقى الأتمان هي الأصغر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.matter.quiz-01",
+    "lessonId": "science.prep1.matter.lesson-01",
+    "title": {
+      "en": "States of matter",
+      "ar": "حالات المادة",
+      "arz": "حالات المادة"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which state has a fixed shape and a fixed volume?",
+          "ar": "أي حالة لها شكل ثابت وحجم ثابت؟",
+          "arz": "أنهي حالة ليها شكل ثابت وحجم ثابت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Solid",
+              "ar": "الصلبة",
+              "arz": "الصلبة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Liquid",
+              "ar": "السائلة",
+              "arz": "السايلة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Gas",
+              "ar": "الغازية",
+              "arz": "الغازية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "In a solid the particles are packed in a fixed arrangement, so the shape does not change on its own.",
+          "ar": "في المادة الصلبة تكون الجزيئات في ترتيب ثابت، فلا يتغير الشكل من تلقاء نفسه.",
+          "arz": "في الجسم الصلب الجزيئات في ترتيب ثابت، فالشكل مش بيتغير لوحده."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How are the particles arranged in a gas?",
+          "ar": "كيف تترتب الجزيئات في الغاز؟",
+          "arz": "الجزيئات في الغاز بتبقى ازاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Tightly packed in a fixed pattern",
+              "ar": "متقاربة في نمط ثابت",
+              "arz": "جنب بعض في ترتيب ثابت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Close together but able to slide",
+              "ar": "قريبة لكنها قادرة على الانزلاق",
+              "arz": "قريبة بس بتقدر تتحرك"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Far apart and moving freely",
+              "ar": "متباعدة وتتحرك بحرية",
+              "arz": "بعيدة عن بعض وبتتحرك بحرية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Gas particles are far apart, which is why a gas spreads out to fill its container.",
+          "ar": "جزيئات الغاز متباعدة، ولهذا ينتشر الغاز ليملأ الإناء.",
+          "arz": "جزيئات الغاز بعيدة عن بعض، وعشان كده الغاز بينتشر ويملا الإناء."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a liquid take the shape of its container?",
+          "ar": "لماذا يأخذ السائل شكل الإناء الذي يحتويه؟",
+          "arz": "السائل بياخد شكل الإناء ليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its particles can slide past each other",
+              "ar": "لأن جزيئاته تستطيع الانزلاق فوق بعضها",
+              "arz": "لأن جزيئاته بتقدر تتحرك فوق بعض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its particles are fixed in place",
+              "ar": "لأن جزيئاته ثابتة في مكانها",
+              "arz": "لأن جزيئاته ثابتة في مكانها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has no particles",
+              "ar": "لأنه لا يحتوي على جزيئات",
+              "arz": "لأنه مفيهوش جزيئات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The particles stay close, so the volume holds, but they slide, so the shape follows the container.",
+          "ar": "تبقى الجزيئات قريبة فيثبت الحجم، لكنها تنزلق فيتبع الشكل الإناء.",
+          "arz": "الجزيئات بتفضل قريبة فالحجم ثابت، بس بتتحرك فالشكل بياخد شكل الإناء."
+        }
+      },
+      {
+        "id": "q4",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is not a state of matter?",
+          "ar": "أي مما يلي ليس حالة من حالات المادة؟",
+          "arz": "أنهي واحد من دول مش حالة من حالات المادة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Solid",
+              "ar": "الصلبة",
+              "arz": "الصلبة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Liquid",
+              "ar": "السائلة",
+              "arz": "السايلة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Gas",
+              "ar": "الغازية",
+              "arz": "الغازية"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Energy",
+              "ar": "الطاقة",
+              "arz": "الطاقة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": {
+          "en": "Energy is not matter: it has no mass and no particles. Matter is what has mass and takes up space.",
+          "ar": "الطاقة ليست مادة، فليس لها كتلة ولا جزيئات. والمادة هي ما له كتلة ويشغل حيزًا.",
+          "arz": "الطاقة مش مادة: ملهاش كتلة ولا جزيئات. المادة هي اللي ليها كتلة وبتاخد مكان."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.matter.quiz-02",
+    "lessonId": "science.prep1.matter.lesson-02",
+    "title": {
+      "en": "Changes of state",
+      "ar": "تغيّرات الحالة",
+      "arz": "تغيّرات الحالة"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the change from ice to liquid water called?",
+          "ar": "ماذا يُسمّى التحول من الجليد إلى الماء السائل؟",
+          "arz": "التحول من التلج لمية سايلة اسمه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Melting",
+              "ar": "الانصهار",
+              "arz": "الانصهار"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Freezing",
+              "ar": "التجمد",
+              "arz": "التجمد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Condensation",
+              "ar": "التكاثف",
+              "arz": "التكاثف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A solid becoming a liquid is melting, and it needs energy added.",
+          "ar": "تحول الصلب إلى سائل هو الانصهار، ويحتاج إلى إضافة طاقة.",
+          "arz": "الصلب لما يبقى سايل ده انصهار، ومحتاج طاقة تتضاف."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the change from water vapour to liquid water called?",
+          "ar": "ماذا يُسمّى التحول من بخار الماء إلى ماء سائل؟",
+          "arz": "التحول من بخار المية لمية سايلة اسمه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Evaporation",
+              "ar": "التبخر",
+              "arz": "التبخر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Condensation",
+              "ar": "التكاثف",
+              "arz": "التكاثف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Melting",
+              "ar": "الانصهار",
+              "arz": "الانصهار"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A gas becoming a liquid is condensation, which happens when energy is removed.",
+          "ar": "تحول الغاز إلى سائل هو التكاثف، ويحدث عند سحب الطاقة.",
+          "arz": "الغاز لما يبقى سايل ده تكاثف، وبيحصل لما الطاقة تتشال."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does water stay at 100 °C while it boils?",
+          "ar": "لماذا يبقى الماء عند ١٠٠ درجة مئوية أثناء غليانه؟",
+          "arz": "المية بتفضل عند ١٠٠ درجة وهي بتغلي ليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The energy separates particles instead of raising the temperature",
+              "ar": "الطاقة تفصل الجزيئات بدلًا من رفع درجة الحرارة",
+              "arz": "الطاقة بتفصل الجزيئات بدل ما ترفع الحرارة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The thermometer stops working",
+              "ar": "لأن الترمومتر يتوقف عن العمل",
+              "arz": "لأن الترمومتر بيقف عن الشغل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Water cannot get hotter than 100 °C",
+              "ar": "لأن الماء لا يمكن أن يسخن أكثر من ١٠٠ درجة",
+              "arz": "لأن المية مش ممكن تسخن أكتر من ١٠٠ درجة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "During a change of state the added energy goes into separating the particles, not into raising the temperature.",
+          "ar": "أثناء تغيّر الحالة تُستخدم الطاقة المضافة في فصل الجزيئات لا في رفع درجة الحرارة.",
+          "arz": "وقت تغير الحالة الطاقة اللي بتتضاف بتروح لفصل الجزيئات مش لرفع الحرارة."
+        }
+      },
+      {
+        "id": "q4",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which change needs energy to be added?",
+          "ar": "أي تغيّر يحتاج إلى إضافة طاقة؟",
+          "arz": "أنهي تغير محتاج طاقة تتضاف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Freezing water",
+              "ar": "تجميد الماء",
+              "arz": "تجميد المية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Melting ice",
+              "ar": "انصهار الجليد",
+              "arz": "سيحان التلج"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Water vapour forming on a cold glass",
+              "ar": "تكوّن بخار الماء على كوب بارد",
+              "arz": "تكوّن بخار المية على كوباية ساقعة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Melting needs energy added. Freezing and condensation happen when energy is removed.",
+          "ar": "الانصهار يحتاج إلى إضافة طاقة، أما التجمد والتكاثف فيحدثان عند سحب الطاقة.",
+          "arz": "الانصهار محتاج طاقة تتضاف. أما التجمد والتكاثف فبيحصلوا لما الطاقة تتشال."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.present-simple.quiz-01",
+    "lessonId": "english.prep1.present-simple.lesson-01",
+    "title": {
+      "en": "Present simple practice",
+      "ar": "تدريب على المضارع البسيط",
+      "arz": "تدريب على المضارع البسيط"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Choose the correct sentence.",
+          "ar": "اختر الجملة الصحيحة.",
+          "arz": "اختار الجملة الصح."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She go to school by bus.",
+              "ar": "She go to school by bus.",
+              "arz": "She go to school by bus."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She goes to school by bus.",
+              "ar": "She goes to school by bus.",
+              "arz": "She goes to school by bus."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She going to school by bus.",
+              "ar": "She going to school by bus.",
+              "arz": "She going to school by bus."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "With she, the present simple verb takes -s: she goes.",
+          "ar": "مع she يأخذ الفعل في المضارع البسيط s: she goes.",
+          "arz": "مع she الفعل بياخد s: she goes."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "They ___ football every Friday.",
+          "ar": "They ___ football every Friday.",
+          "arz": "They ___ football every Friday."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "plays",
+              "ar": "plays",
+              "arz": "plays"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "play",
+              "ar": "play",
+              "arz": "play"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "playing",
+              "ar": "playing",
+              "arz": "playing"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "With they, use the base verb without -s.",
+          "ar": "مع they نستخدم الفعل المجرد بدون s.",
+          "arz": "مع they بنستخدم الفعل من غير s."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where does the adverb go? Choose the correct sentence.",
+          "ar": "أين يقع الظرف؟ اختر الجملة الصحيحة.",
+          "arz": "الظرف مكانه فين؟ اختار الجملة الصح."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "He always arrives early.",
+              "ar": "He always arrives early.",
+              "arz": "He always arrives early."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "He arrives always early.",
+              "ar": "He arrives always early.",
+              "arz": "He arrives always early."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Always he arrives early.",
+              "ar": "Always he arrives early.",
+              "arz": "Always he arrives early."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Adverbs of frequency go before the main verb.",
+          "ar": "ظروف التكرار تأتي قبل الفعل الرئيسي.",
+          "arz": "ظروف التكرار بتيجي قبل الفعل الأساسي."
+        }
+      },
+      {
+        "id": "q4",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence describes a habit?",
+          "ar": "أي جملة تصف عادة؟",
+          "arz": "أنهي جملة بتوصف عادة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I am drinking tea now.",
+              "ar": "I am drinking tea now.",
+              "arz": "I am drinking tea now."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "I drink tea every morning.",
+              "ar": "I drink tea every morning.",
+              "arz": "I drink tea every morning."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "I drank tea yesterday.",
+              "ar": "I drank tea yesterday.",
+              "arz": "I drank tea yesterday."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Every morning marks a routine, so the present simple is used.",
+          "ar": "كلمة every morning تدل على روتين، لذا نستخدم المضارع البسيط.",
+          "arz": "كلمة every morning معناها روتين، عشان كده بنستخدم المضارع البسيط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.present-simple.quiz-02",
+    "lessonId": "english.prep1.present-simple.lesson-02",
+    "title": {
+      "en": "Questions practice",
+      "ar": "تدريب على الأسئلة",
+      "arz": "تدريب على الأسئلة"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "___ you like mathematics?",
+          "ar": "___ you like mathematics?",
+          "arz": "___ you like mathematics?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Do",
+              "ar": "Do",
+              "arz": "Do"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Does",
+              "ar": "Does",
+              "arz": "Does"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Are",
+              "ar": "Are",
+              "arz": "Are"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Use do with you, we and they.",
+          "ar": "نستخدم do مع you و we و they.",
+          "arz": "بنستخدم do مع you و we و they."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "___ she study English?",
+          "ar": "___ she study English?",
+          "arz": "___ she study English?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Do",
+              "ar": "Do",
+              "arz": "Do"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Does",
+              "ar": "Does",
+              "arz": "Does"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Is",
+              "ar": "Is",
+              "arz": "Is"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Use does with he, she and it, then the base verb without -s.",
+          "ar": "نستخدم does مع he و she و it ثم الفعل المجرد بدون s.",
+          "arz": "بنستخدم does مع he و she و it وبعدها الفعل من غير s."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which question is correct?",
+          "ar": "أي سؤال صحيح؟",
+          "arz": "أنهي سؤال صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Where he does live?",
+              "ar": "Where he does live?",
+              "arz": "Where he does live?"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Where does he live?",
+              "ar": "Where does he live?",
+              "arz": "Where does he live?"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Where does he lives?",
+              "ar": "Where does he lives?",
+              "arz": "Where does he lives?"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Question word, then does, then the subject, then the base verb.",
+          "ar": "أداة الاستفهام، ثم does، ثم الفاعل، ثم الفعل المجرد.",
+          "arz": "أداة الاستفهام، وبعدها does، وبعدها الفاعل، وبعدها الفعل."
+        }
+      },
+      {
+        "id": "q4",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Short answer: Does he play tennis? — ___",
+          "ar": "إجابة قصيرة: Does he play tennis? — ___",
+          "arz": "إجابة قصيرة: Does he play tennis? — ___"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Yes, he does.",
+              "ar": "Yes, he does.",
+              "arz": "Yes, he does."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Yes, he plays.",
+              "ar": "Yes, he plays.",
+              "arz": "Yes, he plays."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Yes, he is.",
+              "ar": "Yes, he is.",
+              "arz": "Yes, he is."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Short answers repeat the auxiliary do or does, not the main verb.",
+          "ar": "الإجابات القصيرة تعيد الفعل المساعد do أو does لا الفعل الرئيسي.",
+          "arz": "الإجابة القصيرة بتعيد الفعل المساعد do أو does مش الفعل الأساسي."
+        }
+      }
+    ]
+  }
+]

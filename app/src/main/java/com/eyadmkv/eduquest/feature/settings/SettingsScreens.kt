@@ -1,0 +1,518 @@
+package com.eyadmkv.eduquest.feature.settings
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.outlined.Inventory2
+import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Delete
+import androidx.compose.material.icons.rounded.Info
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.eyadmkv.eduquest.R
+import com.eyadmkv.eduquest.core.designsystem.component.EduCard
+import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
+import com.eyadmkv.eduquest.core.designsystem.component.Hairline
+import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
+import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
+import com.eyadmkv.eduquest.core.designsystem.component.ScreenHeader
+import com.eyadmkv.eduquest.core.designsystem.component.SectionHeader
+import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
+import com.eyadmkv.eduquest.core.designsystem.theme.Radius
+import com.eyadmkv.eduquest.core.designsystem.theme.Space
+import com.eyadmkv.eduquest.core.localization.AppLanguage
+import com.eyadmkv.eduquest.domain.model.ContentPack
+import com.eyadmkv.eduquest.domain.model.ReviewStatus
+
+@Composable
+fun SettingsScreen(
+    viewModel: SettingsViewModel,
+    onBack: () -> Unit,
+    onOpenPacks: () -> Unit,
+    onPreferencesChanged: () -> Unit,
+) {
+    val state by viewModel.state.collectAsStateWithLifecycle()
+    var showReset by remember { mutableStateOf(false) }
+
+    if (state.isLoading) {
+        LoadingState()
+        return
+    }
+
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(
+            start = Space.screenInset,
+            end = Space.screenInset,
+            top = Space.md,
+            bottom = Space.xxxl,
+        ),
+        verticalArrangement = Arrangement.spacedBy(Space.md),
+    ) {
+        item {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
+                    Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                }
+            }
+            ScreenHeader(title = stringResource(R.string.settings_title))
+        }
+
+        item { SectionHeader(stringResource(R.string.settings_language)) }
+        items(AppLanguage.ALL, key = { it.tag }) { language ->
+            SettingRow(
+                title = stringResource(language.labelResId),
+                subtitle = stringResource(language.descriptionResId),
+                selected = state.language == language,
+                onClick = {
+                    viewModel.setLanguage(language)
+                    onPreferencesChanged()
+                },
+            )
+        }
+
+        item { SectionHeader(stringResource(R.string.settings_learning)) }
+        item {
+            EduCard {
+                Text(
+                    stringResource(R.string.settings_stage),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(Space.sm))
+                state.stages.forEach { stage ->
+                    val selected = stage.id == state.stageId
+                    Row(
+                        Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(Radius.button))
+                            .clickable { viewModel.setStage(stage.id); onPreferencesChanged() }
+                            .padding(vertical = Space.sm),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            stage.title.resolve(state.contentLocale),
+                            style = MaterialTheme.typography.bodyLarge,
+                            color = MaterialTheme.colorScheme.onSurface,
+                            modifier = Modifier.weight(1f),
+                        )
+                        if (selected) {
+                            Icon(
+                                Icons.Rounded.Check,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.primary,
+                                modifier = Modifier.size(18.dp),
+                            )
+                        }
+                    }
+                }
+                Spacer(Modifier.height(Space.sm))
+                Hairline()
+                Spacer(Modifier.height(Space.sm))
+                Text(
+                    stringResource(R.string.settings_grade),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(Space.sm))
+                state.grades.chunked(3).forEach { row ->
+                    Row(horizontalArrangement = Arrangement.spacedBy(Space.sm)) {
+                        row.forEach { grade ->
+                            val selected = grade.id == state.gradeId
+                            Box(
+                                Modifier
+                                    .clip(RoundedCornerShape(Radius.button))
+                                    .background(
+                                        if (selected) MaterialTheme.colorScheme.primaryContainer
+                                        else MaterialTheme.colorScheme.surfaceContainerLow,
+                                    )
+                                    .clickable {
+                                        viewModel.setStageAndGrade(grade.stageId, grade.id)
+                                        onPreferencesChanged()
+                                    }
+                                    .padding(horizontal = Space.md, vertical = Space.sm),
+                            ) {
+                                Text(
+                                    grade.shortTitle.resolve(state.contentLocale),
+                                    style = MaterialTheme.typography.labelLarge,
+                                    color = if (selected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurface,
+                                )
+                            }
+                        }
+                    }
+                    Spacer(Modifier.height(Space.sm))
+                }
+                Spacer(Modifier.height(Space.xs))
+                Text(
+                    stringResource(R.string.settings_change_grade_note),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+
+        if (state.availableSubjects.isNotEmpty()) {
+            item {
+                EduCard {
+                    Text(
+                        stringResource(R.string.settings_subjects),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Spacer(Modifier.height(Space.sm))
+                    state.availableSubjects.forEach { subject ->
+                        Row(
+                            Modifier.fillMaxWidth().padding(vertical = 4.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Text(
+                                subject.title.resolve(state.contentLocale),
+                                style = MaterialTheme.typography.bodyLarge,
+                                color = MaterialTheme.colorScheme.onSurface,
+                                modifier = Modifier.weight(1f),
+                            )
+                            Switch(
+                                checked = subject.id in state.selectedSubjects,
+                                onCheckedChange = { checked ->
+                                    viewModel.toggleSubject(subject.id, checked)
+                                    onPreferencesChanged()
+                                },
+                            )
+                        }
+                    }
+                }
+            }
+        }
+
+        item { SectionHeader(stringResource(R.string.settings_content)) }
+        item {
+            EduCard(onClick = onOpenPacks) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        Icons.Outlined.Inventory2,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.size(20.dp),
+                    )
+                    Spacer(Modifier.width(Space.md))
+                    Column(Modifier.weight(1f)) {
+                        Text(
+                            stringResource(R.string.settings_content_packs),
+                            style = MaterialTheme.typography.titleSmall,
+                            color = MaterialTheme.colorScheme.onSurface,
+                        )
+                        Text(
+                            "${state.packs.size}",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                    Icon(
+                        Icons.AutoMirrored.Rounded.ArrowForward,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.size(18.dp),
+                    )
+                }
+                if (state.hasSampleContent) {
+                    Spacer(Modifier.height(Space.sm))
+                    Text(
+                        stringResource(R.string.settings_sample_notice),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
+
+        item { SectionHeader(stringResource(R.string.settings_privacy)) }
+        item {
+            EduCard {
+                Text(
+                    stringResource(R.string.settings_privacy_note),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+                Spacer(Modifier.height(Space.md))
+                Row(
+                    Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(Radius.button))
+                        .clickable { showReset = true }
+                        .padding(vertical = Space.sm),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Icon(
+                        Icons.Rounded.Delete,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.error,
+                        modifier = Modifier.size(18.dp),
+                    )
+                    Spacer(Modifier.width(Space.sm))
+                    Text(
+                        stringResource(R.string.settings_reset),
+                        style = MaterialTheme.typography.bodyLarge,
+                        color = MaterialTheme.colorScheme.error,
+                    )
+                }
+            }
+        }
+
+        item {
+            EduCard {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        Icons.Rounded.Info,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.size(18.dp),
+                    )
+                    Spacer(Modifier.width(Space.sm))
+                    Text(
+                        stringResource(R.string.settings_about),
+                        style = MaterialTheme.typography.titleSmall,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                }
+                Spacer(Modifier.height(Space.xs))
+                MetaLabel(stringResource(R.string.settings_version, state.versionName))
+            }
+        }
+    }
+
+    if (showReset) {
+        AlertDialog(
+            onDismissRequest = { showReset = false },
+            title = { Text(stringResource(R.string.settings_reset_title)) },
+            text = { Text(stringResource(R.string.settings_reset_body)) },
+            confirmButton = {
+                TextButton(onClick = {
+                    viewModel.resetLearningData()
+                    showReset = false
+                    onPreferencesChanged()
+                }) {
+                    Text(stringResource(R.string.settings_reset_confirm), color = MaterialTheme.colorScheme.error)
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showReset = false }) {
+                    Text(stringResource(R.string.common_cancel))
+                }
+            },
+        )
+    }
+}
+
+@Composable
+private fun SettingRow(
+    title: String,
+    subtitle: String?,
+    selected: Boolean,
+    onClick: () -> Unit,
+) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(Radius.card))
+            .background(if (selected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface)
+            .clickable(onClick = onClick)
+            .padding(horizontal = Space.lg, vertical = Space.md),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(
+                title,
+                style = MaterialTheme.typography.titleSmall,
+                color = if (selected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurface,
+            )
+            if (subtitle != null) {
+                Text(
+                    subtitle,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = if (selected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+        if (selected) {
+            Icon(
+                Icons.Rounded.Check,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                modifier = Modifier.size(18.dp),
+            )
+        }
+    }
+}
+
+@Composable
+fun ContentPacksScreen(
+    viewModel: ContentPacksViewModel,
+    onBack: () -> Unit,
+) {
+    val state by viewModel.state.collectAsStateWithLifecycle()
+
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(
+            start = Space.screenInset,
+            end = Space.screenInset,
+            top = Space.md,
+            bottom = Space.xxxl,
+        ),
+        verticalArrangement = Arrangement.spacedBy(Space.md),
+    ) {
+        item {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
+                    Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                }
+            }
+            ScreenHeader(
+                title = stringResource(R.string.packs_title),
+                subtitle = stringResource(R.string.packs_install_hint),
+            )
+        }
+
+        if (state.isLoading) {
+            item { LoadingState() }
+        } else if (state.packs.isEmpty()) {
+            item {
+                EmptyState(
+                    icon = Icons.Outlined.Inventory2,
+                    title = stringResource(R.string.packs_empty_title),
+                    body = stringResource(R.string.packs_empty_body),
+                )
+            }
+        } else {
+            items(state.packs, key = { it.packId }) { pack ->
+                PackCard(pack, onRemove = { viewModel.removePack(pack.packId) })
+            }
+        }
+
+        state.lastResult?.let { result ->
+            item {
+                EduCard {
+                    Text(
+                        if (result.startsWith("installed:")) {
+                            stringResource(R.string.packs_install_success, result.removePrefix("installed:"))
+                        } else {
+                            stringResource(R.string.packs_install_failed)
+                        },
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                    if (result.startsWith("rejected:")) {
+                        Spacer(Modifier.height(Space.sm))
+                        Text(
+                            result.removePrefix("rejected:"),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun PackCard(pack: ContentPack, onRemove: () -> Unit) {
+    EduCard(accent = if (pack.isSample) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.primary) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                pack.packId,
+                style = MaterialTheme.typography.titleSmall,
+                color = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier.weight(1f),
+            )
+            if (pack.isSample) {
+                Badge(stringResource(R.string.packs_sample_badge), MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.colorScheme.onSecondaryContainer)
+            } else if (pack.reviewStatus != ReviewStatus.APPROVED) {
+                Badge(stringResource(R.string.packs_draft_badge), MaterialTheme.colorScheme.surfaceContainerHigh, MaterialTheme.colorScheme.onSurfaceVariant)
+            } else {
+                Badge(stringResource(R.string.packs_approved_badge), EduQuestTheme.colors.successContainer, EduQuestTheme.colors.onSuccessContainer)
+            }
+        }
+        Spacer(Modifier.height(Space.sm))
+        MetaLabel(stringResource(R.string.packs_version, pack.packVersion))
+        Spacer(Modifier.height(2.dp))
+        MetaLabel(stringResource(R.string.packs_region, pack.region))
+        Spacer(Modifier.height(2.dp))
+        MetaLabel(
+            stringResource(
+                R.string.packs_curriculum,
+                pack.curriculumId.ifBlank { stringResource(R.string.packs_unconfirmed) },
+            ),
+        )
+        Spacer(Modifier.height(2.dp))
+        MetaLabel(
+            stringResource(
+                R.string.packs_rights,
+                pack.license.ifBlank { stringResource(R.string.packs_unconfirmed) },
+            ),
+        )
+        Spacer(Modifier.height(2.dp))
+        MetaLabel(stringResource(R.string.packs_locales, pack.locales.joinToString(", ")))
+        Spacer(Modifier.height(Space.md))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            MetaLabel(stringResource(R.string.packs_items, pack.itemCount))
+            Spacer(Modifier.width(Space.md))
+            TextButton(onClick = onRemove) {
+                Text(stringResource(R.string.packs_remove), color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.labelMedium)
+            }
+        }
+        if (pack.warningCount > 0) {
+            Spacer(Modifier.height(Space.xs))
+            Text(
+                stringResource(R.string.packs_warnings_title) + ": " + pack.warningCount,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+    }
+}
+
+@Composable
+private fun Badge(text: String, container: androidx.compose.ui.graphics.Color, content: androidx.compose.ui.graphics.Color) {
+    Box(
+        Modifier
+            .clip(RoundedCornerShape(Radius.pill))
+            .background(container)
+            .padding(horizontal = Space.md, vertical = 3.dp),
+    ) {
+        Text(text, style = MaterialTheme.typography.labelSmall, color = content)
+    }
+}

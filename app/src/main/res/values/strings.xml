@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">EDUQUEST</string>
+
+    <!-- Onboarding -->
+    <string name="ob_welcome_title">Study with a plan, not a panic.</string>
+    <string name="ob_welcome_body">EDUQUEST turns your school subjects into short lessons and honest practice, then shows you what you actually learned.</string>
+    <string name="ob_welcome_cta">Get started</string>
+    <string name="ob_welcome_footnote">No account. No ads. Works offline.</string>
+    <string name="ob_step_of">Step %1$d of %2$d</string>
+    <string name="ob_language_title">Which language do you read in?</string>
+    <string name="ob_language_body">The interface and lessons use this language. You can change it any time in Settings.</string>
+    <string name="ob_language_en">English</string>
+    <string name="ob_language_ar">العربية</string>
+    <string name="ob_language_arz">العامية المصرية</string>
+    <string name="ob_language_en_desc">Interface and lessons in English</string>
+    <string name="ob_language_ar_desc">Interface and lessons in Modern Standard Arabic</string>
+    <string name="ob_language_arz_desc">Interface and lessons in Egyptian Arabic</string>
+    <string name="ob_stage_title">Which stage are you in?</string>
+    <string name="ob_stage_body">This decides which subjects EDUQUEST offers you.</string>
+    <string name="ob_grade_title">Which grade?</string>
+    <string name="ob_grade_body">Choose the grade you are studying this year.</string>
+    <string name="ob_subjects_title">Anything you want to focus on?</string>
+    <string name="ob_subjects_body">Optional. Chosen subjects appear first on your home screen.</string>
+    <string name="ob_subjects_skip">Skip for now</string>
+    <string name="ob_subjects_none_available">No subjects are installed for this grade yet. You can choose them later.</string>
+    <string name="ob_review_title">Ready to begin</string>
+    <string name="ob_review_body">Check your choices. You can change all of them later in Settings.</string>
+    <string name="ob_review_language">Language</string>
+    <string name="ob_review_stage">Stage</string>
+    <string name="ob_review_grade">Grade</string>
+    <string name="ob_review_subjects">Focus subjects</string>
+    <string name="ob_review_subjects_none">None yet</string>
+    <string name="ob_continue">Continue</string>
+    <string name="ob_finish">Start learning</string>
+    <string name="ob_change">Change</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_quests">Quests</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_greeting_night">Late night study</string>
+    <string name="home_continue_title">Continue where you stopped</string>
+    <string name="home_continue_body">%1$s · %2$s</string>
+    <string name="home_continue_cta">Resume</string>
+    <string name="home_start_title">Start with one lesson</string>
+    <string name="home_start_body">Ten focused minutes beat an hour of scrolling.</string>
+    <string name="home_start_cta">Open lesson</string>
+    <string name="home_suggested">Suggested for you</string>
+    <string name="home_subjects">Your subjects</string>
+    <string name="home_all_subjects">See all</string>
+    <string name="home_practice_title">Keep your practice going</string>
+    <string name="home_practice_body">Answer %1$d questions in %2$s to stay sharp.</string>
+    <string name="home_review_title">Worth reviewing</string>
+    <string name="home_review_why">%1$d of %2$d correct in the last %3$d days</string>
+    <string name="home_empty_title">Nothing published for this grade yet</string>
+    <string name="home_empty_body">EDUQUEST only shows lessons that are installed and clearly marked. No reviewed pack exists for your grade yet. You can switch grade in Settings, or open the demonstration content for preparatory grade 1.</string>
+    <string name="home_empty_action">Open settings</string>
+    <string name="home_loading">Loading your subjects…</string>
+    <string name="home_activity_title">Your activity</string>
+    <string name="home_activity_answers">%1$s answers</string>
+    <string name="home_activity_accuracy">%1$s%% correct</string>
+    <string name="home_activity_days">%1$s active days</string>
+
+    <!-- Subjects -->
+    <string name="subjects_title">Learn</string>
+    <string name="subjects_empty_title">Nothing installed for this grade</string>
+    <string name="subjects_empty_body">Lessons appear here as soon as a reviewed content pack for this grade is installed.</string>
+    <string name="subjects_lesson_count">%1$s</string>
+    <string name="subjects_progress">%1$s of %2$s lessons complete</string>
+    <string name="subject_units">Units</string>
+    <string name="subject_lesson_status_new">Not started</string>
+    <string name="subject_lesson_status_in_progress">In progress</string>
+    <string name="subject_lesson_status_done">Completed</string>
+    <string name="subject_empty_lessons">This subject has no lessons yet.</string>
+    <string name="subject_mascot_placeholder">%1$s mascot</string>
+
+    <!-- Lesson -->
+    <string name="lesson_read_time">%1$s read</string>
+    <string name="lesson_objectives">What you will learn</string>
+    <string name="lesson_block_tip">Tip</string>
+    <string name="lesson_block_warning">Careful</string>
+    <string name="lesson_block_note">Note</string>
+    <string name="lesson_start_practice">Start practice</string>
+    <string name="lesson_practice_unavailable">Practice for this lesson is not available yet.</string>
+    <string name="lesson_mark_complete">Mark as read</string>
+    <string name="lesson_completed">Lesson complete</string>
+    <string name="lesson_image_missing">Illustration unavailable</string>
+    <string name="lesson_not_found_title">This lesson is not available</string>
+    <string name="lesson_not_found_body">It may have been replaced by a newer content pack.</string>
+    <string name="lesson_sections">Lesson</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Practice</string>
+    <string name="quiz_question_of">Question %1$d of %2$d</string>
+    <string name="quiz_submit">Check answer</string>
+    <string name="quiz_next">Next question</string>
+    <string name="quiz_finish">See results</string>
+    <string name="quiz_correct">Correct</string>
+    <string name="quiz_incorrect">Not quite</string>
+    <string name="quiz_correct_answer">Correct answer: %1$s</string>
+    <string name="quiz_explanation">Why</string>
+    <string name="quiz_retry">Try again</string>
+    <string name="quiz_back_to_lesson">Back to lesson</string>
+    <string name="quiz_selected">Selected</string>
+    <string name="quiz_leave_title">Leave practice?</string>
+    <string name="quiz_leave_body">Answers you already gave are saved. You can practise this lesson again later.</string>
+    <string name="quiz_leave_confirm">Leave</string>
+    <string name="quiz_leave_cancel">Keep practising</string>
+    <string name="quiz_no_questions">This practice has no questions yet.</string>
+    <string name="quiz_progress">%1$d of %2$d answered</string>
+
+    <!-- Result -->
+    <string name="result_title">Practice complete</string>
+    <string name="result_score">%1$d of %2$d correct</string>
+    <string name="result_accuracy">Accuracy %1$s%%</string>
+    <string name="result_review_title">Look at these again</string>
+    <string name="result_no_review">Every question was correct.</string>
+    <string name="result_back_to_subject">Back to subject</string>
+    <string name="result_retry">Practise again</string>
+    <string name="result_saved">Your answers were saved on this device.</string>
+    <string name="result_reward_note">Rewards are not active yet, so no points were added for this practice.</string>
+    <string name="result_answer_given">Your answer: %1$s</string>
+    <string name="result_answer_correct">Correct answer: %1$s</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Progress</string>
+    <string name="progress_subtitle">Everything here comes from what you actually answered.</string>
+    <string name="progress_lessons">Lessons completed</string>
+    <string name="progress_questions">Questions answered</string>
+    <string name="progress_accuracy">Accuracy</string>
+    <string name="progress_sessions">Practice sessions</string>
+    <string name="progress_active_days">Active days</string>
+    <string name="progress_topics">Topics</string>
+    <string name="progress_topic_detail">%1$s answers · %2$s%% correct</string>
+    <string name="progress_topic_practised">%1$s of %2$s questions practised</string>
+    <string name="progress_history">Last 14 days</string>
+    <string name="progress_empty_title">Nothing recorded yet</string>
+    <string name="progress_empty_body">Answer a few questions and this page fills in with your own results.</string>
+    <string name="progress_empty_action">Start practising</string>
+    <string name="progress_review_title">Worth reviewing</string>
+    <string name="progress_review_empty">Not enough answers yet to suggest a topic. Five answers in a topic is the minimum.</string>
+    <string name="progress_honesty_note">One correct answer is not mastery. Accuracy is always shown with the number of answers behind it.</string>
+    <string name="progress_legend_answers">Answers</string>
+    <string name="progress_legend_correct">Correct</string>
+    <string name="progress_no_data_for_day">No practice</string>
+
+    <!-- Quests -->
+    <string name="quests_title">Quests</string>
+    <string name="quests_pending_title">Rewards are waiting for approval</string>
+    <string name="quests_pending_body">EDUQUEST does not invent points, levels, badges or streaks. Those rules are still being decided, so nothing is awarded yet and nothing you do is scored as a reward.</string>
+    <string name="quests_pending_item_xp">Points for an answer, a lesson or a practice session</string>
+    <string name="quests_pending_item_levels">Level thresholds and level names</string>
+    <string name="quests_pending_item_badges">The badge list and unlock criteria</string>
+    <string name="quests_pending_item_streak">What counts as a streak day and how a missed day is treated</string>
+    <string name="quests_pending_footer">Your learning record is kept in full. When the rules are approved they apply to what you have already done.</string>
+    <string name="quests_activity_title">What you have done</string>
+    <string name="quests_activity_lessons">Lessons completed</string>
+    <string name="quests_activity_answers">Answers recorded</string>
+    <string name="quests_activity_days">Active days</string>
+    <string name="quests_activity_sessions">Practice sessions</string>
+    <string name="quests_fair_note">No leaderboards, no comparisons with other students, no timers that punish you.</string>
+    <string name="quests_recorded_points">Recorded points</string>
+    <string name="quests_points_unavailable">No points have been recorded.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">Follow device language</string>
+    <string name="settings_learning">Learning</string>
+    <string name="settings_stage">Stage</string>
+    <string name="settings_grade">Grade</string>
+    <string name="settings_subjects">Focus subjects</string>
+    <string name="settings_subjects_count">%1$d selected</string>
+    <string name="settings_subjects_none">None selected</string>
+    <string name="settings_content">Content</string>
+    <string name="settings_content_packs">Installed content</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_reset">Delete learning record</string>
+    <string name="settings_reset_title">Delete your learning record?</string>
+    <string name="settings_reset_body">This removes every answer, practice session and completed lesson from this device. Installed content and your preferences stay. It cannot be undone.</string>
+    <string name="settings_reset_confirm">Delete</string>
+    <string name="settings_about">About EDUQUEST</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_privacy_note">No ads, no tracking, no account. Your answers stay on this device.</string>
+    <string name="settings_sample_notice">Installed demonstration content is not official curriculum content.</string>
+    <string name="settings_change_grade_note">Changing stage or grade clears your focus subjects. Your learning record is kept.</string>
+
+    <!-- Content packs -->
+    <string name="packs_title">Installed content</string>
+    <string name="packs_empty_title">No content installed</string>
+    <string name="packs_empty_body">Install a content pack to add lessons and practice.</string>
+    <string name="packs_version">Version %1$s</string>
+    <string name="packs_items">%1$d items</string>
+    <string name="packs_region">Region %1$s</string>
+    <string name="packs_curriculum">Curriculum: %1$s</string>
+    <string name="packs_rights">Rights: %1$s</string>
+    <string name="packs_review">Review: %1$s</string>
+    <string name="packs_locales">Languages: %1$s</string>
+    <string name="packs_sample_badge">Demonstration</string>
+    <string name="packs_draft_badge">Not reviewed</string>
+    <string name="packs_approved_badge">Reviewed</string>
+    <string name="packs_warnings_title">Validation notes</string>
+    <string name="packs_install">Install a content pack</string>
+    <string name="packs_install_hint">Pick a pack\'s manifest.json file. EDUQUEST validates the whole pack before anything is installed.</string>
+    <string name="packs_install_success">Pack installed: %1$s</string>
+    <string name="packs_install_failed">Pack rejected. Nothing was installed.</string>
+    <string name="packs_install_errors">Problems found</string>
+    <string name="packs_install_warnings">Warnings</string>
+    <string name="packs_remove">Remove</string>
+    <string name="packs_remove_title">Remove this pack?</string>
+    <string name="packs_remove_body">Its lessons and questions are removed. Your answers stay, so your record is not lost.</string>
+    <string name="packs_unconfirmed">Not confirmed</string>
+    <string name="packs_install_reading">Validating pack…</string>
+
+    <!-- Common -->
+    <string name="common_retry">Try again</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_close">Close</string>
+    <string name="common_error_title">Something went wrong</string>
+    <string name="common_error_body">EDUQUEST could not load this screen. Your saved work is not affected.</string>
+    <string name="common_loading">Loading…</string>
+    <string name="common_back">Back</string>
+    <string name="common_done">Done</string>
+    <string name="common_save">Save</string>
+
+    <!-- Accessibility -->
+    <string name="cd_back">Go back</string>
+    <string name="cd_progress_ring">%1$d percent</string>
+    <string name="cd_answer_selected">Selected answer</string>
+    <string name="cd_answer_correct">Correct answer</string>
+    <string name="cd_answer_incorrect">Incorrect answer</string>
+    <string name="cd_decorative">Decorative image</string>
+    <string name="cd_activity_bar">%1$d answers on %2$s</string>
+
+    <!-- Plurals -->
+    <plurals name="plurals_lessons">
+        <item quantity="one">%1$d lesson</item>
+        <item quantity="other">%1$d lessons</item>
+    </plurals>
+    <plurals name="plurals_answers">
+        <item quantity="one">%1$d answer</item>
+        <item quantity="other">%1$d answers</item>
+    </plurals>
+    <plurals name="plurals_questions">
+        <item quantity="one">%1$d question</item>
+        <item quantity="other">%1$d questions</item>
+    </plurals>
+    <plurals name="plurals_minutes">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+</resources>

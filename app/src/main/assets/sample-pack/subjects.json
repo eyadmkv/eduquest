@@ -1,0 +1,38 @@
+[
+  {
+    "id": "math",
+    "gradeId": "prep-1",
+    "curriculumRef": "eduquest.sample.demo",
+    "sortOrder": 10,
+    "title": {
+      "en": "Mathematics",
+      "ar": "الرياضيات",
+      "arz": "الرياضيات"
+    },
+    "mascotKey": "math"
+  },
+  {
+    "id": "science",
+    "gradeId": "prep-1",
+    "curriculumRef": "eduquest.sample.demo",
+    "sortOrder": 20,
+    "title": {
+      "en": "Science",
+      "ar": "العلوم",
+      "arz": "العلوم"
+    },
+    "mascotKey": "science"
+  },
+  {
+    "id": "english",
+    "gradeId": "prep-1",
+    "curriculumRef": "eduquest.sample.demo",
+    "sortOrder": 30,
+    "title": {
+      "en": "English",
+      "ar": "الإنجليزية",
+      "arz": "الإنجليزي"
+    },
+    "mascotKey": "english"
+  }
+]

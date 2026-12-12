@@ -1,0 +1,151 @@
+package com.eyadmkv.eduquest.feature.onboarding
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.eyadmkv.eduquest.AppContainer
+import com.eyadmkv.eduquest.core.localization.AppLanguage
+import com.eyadmkv.eduquest.core.localization.LocaleController
+import com.eyadmkv.eduquest.domain.model.Grade
+import com.eyadmkv.eduquest.domain.model.GradeCatalogue
+import com.eyadmkv.eduquest.domain.model.Stage
+import com.eyadmkv.eduquest.domain.model.Subject
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+
+data class OnboardingState(
+    val step: Int = 0,
+    val language: AppLanguage = AppLanguage.current(),
+    val stageId: String? = null,
+    val gradeId: String? = null,
+    val selectedSubjects: Set<String> = emptySet(),
+    val availableSubjects: List<Subject> = emptyList(),
+    val isSaving: Boolean = false,
+) {
+    val stages: List<Stage> = GradeCatalogue.stages
+    val grades: List<Grade> = GradeCatalogue.gradesFor(stageId)
+    val contentLocale: String = language.contentLocale
+
+    val canContinue: Boolean
+        get() = when (step) {
+            0 -> true
+            1 -> true
+            2 -> stageId != null
+            3 -> gradeId != null && GradeCatalogue.isValid(stageId, gradeId)
+            4 -> true
+            else -> GradeCatalogue.isValid(stageId, gradeId)
+        }
+}
+
+class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
+
+    private val _state = MutableStateFlow(OnboardingState())
+    val state: StateFlow<OnboardingState> = _state.asStateFlow()
+
+    init {
+        viewModelScope.launch {
+            val preferences = container.preferencesRepository.current()
+            val language = AppLanguage.fromTag(preferences.localeTag) ?: AppLanguage.current()
+            _state.update {
+                it.copy(
+                    step = preferences.onboardingStep.coerceIn(0, TOTAL_STEPS - 1),
+                    language = language,
+                    stageId = preferences.stageId,
+                    gradeId = preferences.gradeId,
+                    selectedSubjects = preferences.selectedSubjectIds,
+                )
+            }
+            loadSubjects()
+        }
+    }
+
+    fun goTo(step: Int) {
+        _state.update { it.copy(step = step.coerceIn(0, TOTAL_STEPS - 1)) }
+    }
+
+    fun next() {
+        val current = _state.value
+        if (!current.canContinue) return
+        val nextStep = (current.step + 1).coerceAtMost(TOTAL_STEPS - 1)
+        _state.update { it.copy(step = nextStep) }
+        viewModelScope.launch {
+            container.preferencesRepository.saveOnboardingProgress(
+                step = nextStep,
+                stageId = current.stageId,
+                gradeId = current.gradeId,
+            )
+        }
+    }
+
+    fun back() {
+        val previous = (_state.value.step - 1).coerceAtLeast(0)
+        _state.update { it.copy(step = previous) }
+        viewModelScope.launch { container.preferencesRepository.saveOnboardingProgress(step = previous) }
+    }
+
+    fun selectLanguage(language: AppLanguage) {
+        LocaleController.apply(language)
+        _state.update { it.copy(language = language) }
+        viewModelScope.launch { container.preferencesRepository.setLocaleTag(language.tag) }
+    }
+
+    fun selectStage(stageId: String) {
+        _state.update {
+            it.copy(
+                stageId = stageId,
+                // Changing stage invalidates a grade from the old stage.
+                gradeId = if (GradeCatalogue.isValid(stageId, it.gradeId)) it.gradeId else null,
+                selectedSubjects = emptySet(),
+                availableSubjects = emptyList(),
+            )
+        }
+    }
+
+    fun selectGrade(gradeId: String) {
+        _state.update { it.copy(gradeId = gradeId, selectedSubjects = emptySet()) }
+        loadSubjects()
+    }
+
+    fun toggleSubject(subjectId: String) {
+        _state.update {
+            val next = if (subjectId in it.selectedSubjects) it.selectedSubjects - subjectId else it.selectedSubjects + subjectId
+            it.copy(selectedSubjects = next)
+        }
+    }
+
+    fun clearSubjects() {
+        _state.update { it.copy(selectedSubjects = emptySet()) }
+    }
+
+    private fun loadSubjects() {
+        val gradeId = _state.value.gradeId ?: return
+        viewModelScope.launch {
+            val subjects = container.contentRepository.subjectsOnce(gradeId)
+            _state.update { current ->
+                current.copy(
+                    availableSubjects = subjects,
+                    selectedSubjects = current.selectedSubjects.filter { id -> subjects.any { it.id == id } }.toSet(),
+                )
+            }
+        }
+    }
+
+    fun finish(onDone: () -> Unit) {
+        val current = _state.value
+        val stageId = current.stageId
+        val gradeId = current.gradeId
+        if (!GradeCatalogue.isValid(stageId, gradeId) || stageId == null || gradeId == null) return
+        _state.update { it.copy(isSaving = true) }
+        viewModelScope.launch {
+            container.preferencesRepository.completeOnboarding(stageId, gradeId, current.selectedSubjects)
+            _state.update { it.copy(isSaving = false) }
+            onDone()
+        }
+    }
+
+    companion object {
+        const val TOTAL_STEPS = 6
+    }
+}
