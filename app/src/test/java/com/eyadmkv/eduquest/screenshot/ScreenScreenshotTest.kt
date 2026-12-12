@@ -398,4 +398,36 @@ class ScreenScreenshotTest {
         composeRule.onRoot().captureRoboImage("build/screenshots/18-about-ar.png")
     }
 
+    /**
+     * Every bundled pack installed, seen the way a student sees it: the six authored subjects for
+     * secondary grade 2 as six subjects, not six packs.
+     */
+    @Test
+    fun learnWithEveryBundledPack() {
+        val outcomes = runBlocking {
+            val reader = AssetPackReader(app.assets)
+            val roots = com.eyadmkv.eduquest.data.repository.BundledPack.roots(app.assets)
+            val results = roots.map { root -> root to container.contentRepository.install(reader.read(root)) }
+            container.preferencesRepository.completeOnboarding("secondary", "secondary-2", emptySet())
+            results
+        }
+        val rejected = outcomes.filter { it.second !is com.eyadmkv.eduquest.data.repository.InstallResult.Installed }
+        org.junit.Assert.assertTrue("packs not installed: " + rejected.joinToString { "${it.first} -> ${it.second}" }, rejected.isEmpty())
+        // Course packs are authored on their own branch. Until they are on main this test has
+        // nothing to check, so it skips rather than failing a checkout that has only the sample.
+        org.junit.Assume.assumeTrue("no course packs are bundled in this checkout", outcomes.size > 1)
+        val installed = outcomes.filter { it.second is com.eyadmkv.eduquest.data.repository.InstallResult.Installed }
+        org.junit.Assert.assertEquals("installed " + installed.map { it.first }, outcomes.size, installed.size)
+        val subjects = runBlocking { container.contentRepository.subjectsOnce("secondary-2") }
+        org.junit.Assert.assertEquals("subjects=" + subjects.map { it.id }, outcomes.size - 1, subjects.size)
+        val vm = LearnViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                LearnScreen(viewModel = vm, contentPadding = PaddingValues(0.dp), onOpenSubject = {}, onOpenSettings = {})
+            }
+        }
+        waitForText("Mathematics")
+        capture("19-learn-secondary-2-all-packs")
+    }
+
 }

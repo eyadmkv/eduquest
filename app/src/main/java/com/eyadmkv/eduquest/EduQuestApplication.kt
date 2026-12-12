@@ -55,23 +55,37 @@ class AppContainer(
      * version changes. A rejected pack leaves the app in a working empty state instead of
      * crashing, which is the only honest behaviour for bad content.
      */
+    private val BOOTSTRAP_TAG = "EduQuestBootstrap"
+
     fun bootstrapContent() {
         if (_contentReady.value) return
         scope.launch {
-            runCatching {
-                val reader = AssetPackReader(application.assets)
-                val source = reader.read(com.eyadmkv.eduquest.data.repository.BundledPack.ROOT)
-                val manifest = source.files["manifest.json"].orEmpty()
-                val version = com.eyadmkv.eduquest.data.repository.BundledPack.version(
-                    kotlinx.serialization.json.Json,
-                    manifest,
-                )
-                val needsInstall = contentRepository.bundledPackNeedsInstall(
-                    bundledVersion = version,
-                    packId = com.eyadmkv.eduquest.data.repository.BundledPack.PACK_ID,
-                )
-                if (needsInstall) {
-                    contentRepository.install(source)
+            val reader = AssetPackReader(application.assets)
+            val roots = runCatching {
+                com.eyadmkv.eduquest.data.repository.BundledPack.roots(application.assets)
+            }.getOrDefault(listOf(com.eyadmkv.eduquest.data.repository.BundledPack.ROOT))
+
+            roots.forEach { root ->
+                // Each pack stands on its own: validation is per pack and installation is
+                // all-or-nothing per pack, so one rejected pack must not stop the others. The
+                // failure is logged rather than swallowed.
+                runCatching {
+                    val source = reader.read(root)
+                    val manifest = source.files["manifest.json"].orEmpty()
+                    val packId = com.eyadmkv.eduquest.data.repository.BundledPack.packId(
+                        kotlinx.serialization.json.Json,
+                        manifest,
+                    )
+                    val version = com.eyadmkv.eduquest.data.repository.BundledPack.version(
+                        kotlinx.serialization.json.Json,
+                        manifest,
+                    )
+                    if (packId.isEmpty()) error("manifest at $root has no packId")
+                    if (contentRepository.bundledPackNeedsInstall(bundledVersion = version, packId = packId)) {
+                        contentRepository.install(source)
+                    }
+                }.onFailure { failure ->
+                    android.util.Log.w(BOOTSTRAP_TAG, "bundled pack at $root was not installed", failure)
                 }
             }
             _contentReady.value = true

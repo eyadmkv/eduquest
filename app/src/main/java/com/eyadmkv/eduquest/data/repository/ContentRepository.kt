@@ -332,7 +332,36 @@ class ContentRepository(
 /** Reads the version of the bundled pack without installing it. */
 object BundledPack {
     const val ROOT = "sample-pack"
+    const val COURSE_ROOT = "course"
     const val PACK_ID = "eduquest.sample.prep1.core"
+
+    /**
+     * Every bundled pack root, the sample pack first.
+     *
+     * The course directory is enumerated rather than named, so a pack that lands in assets is
+     * installed without a code change. A directory that holds no files is skipped instead of
+     * being treated as a broken pack.
+     */
+    fun roots(assets: AssetManager): List<String> {
+        val course = runCatching { assets.list(COURSE_ROOT) }.getOrNull().orEmpty()
+            // Asset backends disagree about what listing a directory returns: a device gives the
+            // child directory names, the JVM asset loader gives flattened paths. Taking the first
+            // path segment handles both, and the manifest check keeps only real packs.
+            .map { it.substringBefore('/') }
+            .filter { it.isNotBlank() }
+            .distinct()
+            .filter { name ->
+                runCatching { assets.open("$COURSE_ROOT/$name/${PackSource.MANIFEST}").close() }.isSuccess
+            }
+            .sorted()
+            .map { "$COURSE_ROOT/$it" }
+        return listOf(ROOT) + course
+    }
+
+    fun packId(json: Json, manifestText: String): String =
+        runCatching {
+            json.parseToJsonElement(manifestText).jsonObject["packId"]?.jsonPrimitive?.content
+        }.getOrNull().orEmpty()
 
     fun version(json: Json, manifestText: String): String =
         runCatching {

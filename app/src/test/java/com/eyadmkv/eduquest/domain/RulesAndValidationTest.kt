@@ -242,6 +242,45 @@ class ContentPackValidatorTest {
         assertFalse(report.isValid)
         assertTrue(report.errors.any { it.code == ErrorCodes.UNRESOLVED_PUBLISHED })
     }
+    /**
+     * Every pack bundled under assets/course is checked by the app's own validator.
+     *
+     * This is the test that matters for authored content: a Python re-implementation of the rules
+     * can agree with itself and still disagree with what the app will accept.
+     */
+    @Test
+    fun everyBundledCoursePackPassesTheRealValidator() {
+        val root = File("src/main/assets/course")
+        val packs = root.listFiles().orEmpty()
+            .filter { it.isDirectory && File(it, PackSource.MANIFEST).isFile }
+            .sortedBy { it.name }
+        org.junit.Assume.assumeTrue("no course packs are bundled in this checkout", packs.isNotEmpty())
+
+        val failures = packs.mapNotNull { dir ->
+            val report = validator.validate(courseSource(dir))
+            when {
+                !report.isValid -> "${dir.name}: " + report.errors.joinToString("; ")
+                !report.canInstall -> "${dir.name}: valid but not installable"
+                else -> null
+            }
+        }
+        assertTrue("bundled course packs failed validation:\n" + failures.joinToString("\n"), failures.isEmpty())
+    }
+
+    /** Reads a course pack directory the way the app reads it from assets. */
+    private fun courseSource(dir: File): PackSource {
+        val files = PackSource.REQUIRED_FILES.associateWith { File(dir, it).readText() }.toMutableMap()
+        val assetPaths = dir.walkTopDown()
+            .filter { it.isFile }
+            .map { it.relativeTo(dir).invariantSeparatorsPath }
+            .filter { it.startsWith("assets/") }
+            .toSet()
+        return PackSource(
+            files = files,
+            assetPaths = assetPaths,
+            totalBytes = files.values.sumOf { it.toByteArray().size.toLong() },
+        )
+    }
 }
 
 class LocalizedTextTest {
@@ -257,4 +296,6 @@ class LocalizedTextTest {
     fun englishIsUsedForUnknownLocales() {
         assertEquals("Hello", LocalizedText("Hello", "مرحبا", "أهلا").resolve("fr"))
     }
+
+
 }
