@@ -3,6 +3,8 @@ package com.eyadmkv.eduquest.screenshot
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
@@ -140,9 +142,39 @@ class ScreenScreenshotTest {
         assertTrue("plural bug rendered on this screen: $offenders", offenders.isEmpty())
     }
 
+    /**
+     * Every tappable thing must say what it is.
+     *
+     * A clickable node with no text, no content description and no state description is silent to
+     * a screen reader, which is the same as a button that does nothing for those users.
+     */
+    private fun assertEveryActionIsLabelled() {
+        val unlabelled = composeRule
+            .onAllNodes(SemanticsMatcher.keyIsDefined(SemanticsActions.OnClick))
+            .fetchSemanticsNodes()
+            .filter { node ->
+                node.config.getOrNull(SemanticsProperties.Text).isNullOrEmpty() &&
+                    node.config.getOrNull(SemanticsProperties.ContentDescription).isNullOrEmpty() &&
+                    node.config.getOrNull(SemanticsProperties.StateDescription).isNullOrEmpty()
+            }
+            .map { node -> "node ${node.id} at ${node.boundsInRoot}" }
+        assertTrue("unlabelled clickable nodes: $unlabelled", unlabelled.isEmpty())
+    }
+
+
+    /** Taps a bottom-navigation tab, waiting for the bar to exist before touching it. */
+    private fun openTab(label: String) {
+        composeRule.waitUntil(10_000) {
+            composeRule.onAllNodesWithText(label).fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.onNodeWithText(label).performClick()
+        composeRule.waitForIdle()
+    }
+
     private fun capture(name: String) {
         composeRule.waitForIdle()
         assertNoPluralBugs()
+        assertEveryActionIsLabelled()
         composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
     }
 
@@ -169,7 +201,7 @@ class ScreenScreenshotTest {
     fun progress() {
         composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
         composeRule.waitForIdle()
-        composeRule.onNodeWithText("Progress", useUnmergedTree = true).performClick()
+        openTab("Progress")
         waitForText("questions answered")
         capture("05-progress")
     }
@@ -334,7 +366,7 @@ class ScreenScreenshotTest {
             composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
             waitForText("Your subjects")
             capture("15-home-large-text-$scale")
-            composeRule.onNodeWithText("Progress", useUnmergedTree = true).performClick()
+            openTab("Progress")
             waitForText("questions answered")
             capture("16-progress-large-text-$scale")
         } finally {

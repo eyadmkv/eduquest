@@ -51,6 +51,15 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.semantics.progressBarRangeInfo
+import androidx.compose.ui.semantics.ProgressBarRangeInfo
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.res.stringResource
+import com.eyadmkv.eduquest.R
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
@@ -315,6 +324,7 @@ fun ProgressRail(
     Box(
         modifier
             .fillMaxWidth()
+            .semantics { progressBarRangeInfo = ProgressBarRangeInfo(fraction.coerceIn(0f, 1f), 0f..1f) }
             .height(height)
             .clip(CircleShape)
             .background(track),
@@ -464,6 +474,8 @@ fun AnswerOption(
     state: AnswerVisualState = AnswerVisualState.Idle,
     enabled: Boolean = true,
 ) {
+    val correctState = stringResource(R.string.quiz_correct)
+    val incorrectState = stringResource(R.string.quiz_incorrect)
     val border by animateColorAsState(
         targetValue = when (state) {
             AnswerVisualState.Correct -> EduQuestTheme.colors.success
@@ -488,7 +500,20 @@ fun AnswerOption(
             .clip(RoundedCornerShape(Radius.card))
             .background(background)
             .border(if (selected || state != AnswerVisualState.Idle) 2.dp else 1.dp, border, RoundedCornerShape(Radius.card))
-            .clickable(enabled = enabled, onClick = onClick)
+            .selectable(
+                selected = selected,
+                enabled = enabled,
+                role = Role.RadioButton,
+                onClick = onClick,
+            )
+            .semantics {
+                // The tick and the cross are decorative; the state is what a screen reader needs.
+                when (state) {
+                    AnswerVisualState.Correct -> stateDescription = correctState
+                    AnswerVisualState.Incorrect -> stateDescription = incorrectState
+                    AnswerVisualState.Idle -> Unit
+                }
+            }
             .heightIn(min = 48.dp)
             .padding(horizontal = Space.lg, vertical = Space.lg),
         verticalAlignment = Alignment.CenterVertically,

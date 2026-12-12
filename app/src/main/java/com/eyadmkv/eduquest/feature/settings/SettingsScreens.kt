@@ -1,6 +1,10 @@
 package com.eyadmkv.eduquest.feature.settings
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -154,7 +158,11 @@ fun SettingsScreen(
                                         if (selected) MaterialTheme.colorScheme.primaryContainer
                                         else MaterialTheme.colorScheme.surfaceContainerLow,
                                     )
-                                    .clickable {
+                                    .semantics(mergeDescendants = true) {}
+                                    .selectable(
+                                        selected = selected,
+                                        role = Role.RadioButton,
+                                    ) {
                                         viewModel.setStageAndGrade(grade.stageId, grade.id)
                                         onPreferencesChanged()
                                     }
@@ -189,8 +197,22 @@ fun SettingsScreen(
                     )
                     Spacer(Modifier.height(Space.sm))
                     state.availableSubjects.forEach { subject ->
+                        val checked = subject.id in state.selectedSubjects
                         Row(
-                            Modifier.fillMaxWidth().padding(vertical = 4.dp),
+                            // The whole row is the switch. A bare Switch node has no name, so a
+                            // screen reader would read "switch, off" without saying which subject.
+                            Modifier
+                                .fillMaxWidth()
+                                .semantics(mergeDescendants = true) {}
+                                .toggleable(
+                                    value = checked,
+                                    role = Role.Switch,
+                                    onValueChange = { value ->
+                                        viewModel.toggleSubject(subject.id, value)
+                                        onPreferencesChanged()
+                                    },
+                                )
+                                .padding(vertical = Space.sm),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
                             Text(
@@ -199,13 +221,7 @@ fun SettingsScreen(
                                 color = MaterialTheme.colorScheme.onSurface,
                                 modifier = Modifier.weight(1f),
                             )
-                            Switch(
-                                checked = subject.id in state.selectedSubjects,
-                                onCheckedChange = { checked ->
-                                    viewModel.toggleSubject(subject.id, checked)
-                                    onPreferencesChanged()
-                                },
-                            )
+                            Switch(checked = checked, onCheckedChange = null)
                         }
                     }
                 }
