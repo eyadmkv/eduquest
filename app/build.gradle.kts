@@ -76,6 +76,16 @@ android {
         }
     }
 
+    // The exported schemas are the input the migration test validates against, so they have to be
+    // on the test classpath as assets.
+    // The migration test validates against the exported schemas, which have to reach the test as
+    // assets. Robolectric reads the debug variant's assets, so they are added there and to the
+    // instrumented tests; the release APK does not carry them.
+    sourceSets {
+        getByName("debug") { assets.srcDir("$projectDir/schemas") }
+        getByName("androidTest") { assets.srcDir("$projectDir/schemas") }
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
