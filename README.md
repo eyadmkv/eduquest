@@ -28,6 +28,7 @@ Onboarding, grade-aware subjects, lessons, quizzes, quests, XP, levels, badges, 
 - [Gamification](GAMIFICATION.md) — XP, levels, streaks, and badge rules
 - [Release](RELEASE.md) — build, signing, CI, and release checklist
 - [Architecture](docs/ARCHITECTURE.md) — proposed structure
+- [Mascot family](docs/mascots/README.md) — subject mascot concepts and integration rules
 
 ## Important
 The first curriculum, academic year, grades, subjects, content authors, and content rights still need confirmation. Do not claim official curriculum alignment until verified. No license has been selected; all rights are reserved by default.
