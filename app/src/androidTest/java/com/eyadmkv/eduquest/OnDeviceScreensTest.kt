@@ -61,6 +61,7 @@ class OnDeviceScreensTest {
     }
 
     private fun capture(name: String) {
+        android.util.Log.i("OnDeviceScreens", "capturing $name into ${outDir.absolutePath}")
         compose.waitForIdle()
         InstrumentationRegistry.getInstrumentation().waitForIdleSync()
         val bitmap: Bitmap = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot()

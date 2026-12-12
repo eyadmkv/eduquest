@@ -139,13 +139,21 @@ jobs:
             # The screenshot walk runs first and on its own, so the pictures are taken even when
             # another instrumented test fails: the screens are the deliverable, the colour of the
             # run is not.
-            # One line, no continuations: the emulator runner passes this script through a shell
-            # that does not join a backslash-newline, so a split command arrives as "Task '\'".
-            ./gradlew :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.eyadmkv.eduquest.OnDeviceScreensTest --stacktrace || echo "screenshot walk reported a failure; pulling whatever it captured"
+            # The walk is installed and run with adb rather than through connectedDebugAndroidTest,
+            # because that task uninstalls the app when it finishes and takes the app's external
+            # files directory with it: the screenshots were being written and then deleted before
+            # anything could pull them. This way the app stays installed and the files survive.
+            ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest --stacktrace
+            adb install -r -t app/build/outputs/apk/debug/app-debug.apk
+            adb install -r -t app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+            # One line per command: the emulator runner executes each line with its own sh -c, so a
+            # trailing backslash leaves an incomplete command behind.
+            adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.test/androidx.test.runner.AndroidJUnitRunner || echo "screenshot walk reported a failure; pulling whatever it captured"
+            adb shell ls -l /sdcard/Android/data/com.eyadmkv.eduquest/files/screens || true
             mkdir -p device-screens
             adb pull /sdcard/Android/data/com.eyadmkv.eduquest/files/screens device-screens || true
             ls -l device-screens
-            ./gradlew :app:connectedDebugAndroidTest -Pandroid.testInstrumentationRunnerArguments.class=com.eyadmkv.eduquest.AppOnDeviceTest --stacktrace
+            adb shell am instrument -w -e class com.eyadmkv.eduquest.AppOnDeviceTest com.eyadmkv.eduquest.test/androidx.test.runner.AndroidJUnitRunner || true
 
       - name: Upload device screenshots
         if: always()
