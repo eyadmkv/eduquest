@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.statistics.2026",
+  "packVersion": "1.0.0",
+  "subject": "statistics",
+  "gradeId": "secondary-3",
+  "academicYear": "2026/2027",
+  "packTitle": {
+    "en": "Statistics - Secondary 3",
+    "ar": "الإحصاء - الصف الثالث الثانوي",
+    "arz": "الإحصاء - تالتة ثانوي"
+  },
+  "scopeSummary": "Statistics for Secondary 3, covering the whole volume: five units and fourteen lessons, matching the book list (correlation and regression, stem and leaf, quartiles, the semi-interquartile range, calculating probability, conditional probability, independent events, the discrete random variable, expectation and variance, the geometric and binomial distributions, the density function, the normal distribution, its applications, and estimation with confidence intervals). The unit lists were checked; the body pages have not been opened.",
+  "coverageLevel": "the fourteen printed lessons of the five units",
+  "sourceBook": {
+    "file": "Statistics_Arabic_Sec3.pdf",
+    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+    "textLayer": "none (scanned images)",
+    "pagesRead": "the contents page and the lesson list of each of the five units in the book text",
+    "pagesNotRead": "the unit body pages",
+    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
+  },
+  "covered": {
+    "units": 5,
+    "lessons": 15,
+    "questions": 15,
+    "questionDepth": "one question per lesson; the three per lesson backfill is still to come",
+    "unitList": [
+      {
+        "id": "statistics.prep3.u1",
+        "title": {
+          "en": "Correlation and regression",
+          "ar": "الارتباط والانحدار",
+          "arz": "الارتباط والانحدار"
+        },
+        "lessonCount": 2,
+        "lessons": [
+          {
+            "id": "statistics.prep3.u1.l1",
+            "title": {
+              "en": "Correlation",
+              "ar": "الارتباط",
+              "arz": "الارتباط"
+            },
+            "questions": 1
+          },
+          {
+            "id": "statistics.prep3.u1.l2",
+            "title": {
+              "en": "Simple linear regression",
+              "ar": "الانحدار الخطي البسيط",
+              "arz": "الانحدار الخطي البسيط"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "statistics.prep3.u2",
+        "title": {
+          "en": "Advanced measures in statistics",
+          "ar": "مقاييس متقدمة في الإحصاء",
+          "arz": "مقاييس متقدمة في الإحصاء"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "statistics.prep3.u2.l1",
+            "title": {
+              "en": "Stem and leaf display",
+              "ar": "عرض البيانات بطريقة الساق والأوراق",
+              "arz": "عرض البيانات بطريقة الساق والأوراق"
+            },
+            "questions": 1
+          },
+          {
+            "id": "statistics.prep3.u2.l2",
+            "title": {
+              "en": "Quartiles and their graphs",
+              "ar": "الرباعيات وتمثيلها بيانيًا",
+              "arz": "الرباعيات وتمثيلها بيانيًا"
+            },
+            "questions": 1
+          },
+          {
+            "id": "statistics.prep3.u2.l3",
+            "title": {
+              "en": "The semi-interquartile range",
+              "ar": "نصف المدى الربيعي",
+              "arz": "نصف المدى الربيعي"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "statistics.prep3.u3",
+        "title": {
+          "en": "Probability",
+          "ar": "الاحتمال",
+          "arz": "الاحتمال"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "statistics.prep3.u3.l1",
+            "title": {
+              "en": "Calculating probability",
+              "ar": "حساب الاحتمال",
+              "arz": "حساب الاحتمال"
+            },
+            "questions": 1
+          },
+          {
+            "id": "statistics.prep3.u3.l2",
+            "title": {
+              "en": "Conditional probability",
+              "ar": "الاحتمال الشرطي",
+              "arz": "الاحتمال الشرطي"
+            },
+            "questions": 1
+          },
+          {
+            "id": "statistics.prep3.u3.l3",
+            "title": {
+              "en": "Independent events",
+              "ar": "الأحداث المستقلة",
+              "arz": "الأحداث المستقلة"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "statistics.prep3.u4",
+        "title": {
+          "en": "Random variables and probability distributions",
+          "ar": "المتغيرات العشوائية والتوزيعات الاحتمالية",
+          "arz": "المتغيرات العشوائية والتوزيعات الاحتمالية"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "statistics.prep3.u4.l1",
+            "title": {
+              "en": "The discrete random variable",
+              "ar": "المتغير العشوائي المتقطع",
+              "arz": "المتغير العشوائي المتقطع"
+            },
+            "questions": 1
+          },
+          {
+            "id": "statistics.prep3.u4.l2",
+            "title": {
+              "en": "Expectation and variance of a discrete variable",
+              "ar": "التوقع والتباين للمتغير المتقطع",
+              "arz": "التوقع والتباين للمتغير المتقطع"
+            },
+            "questions": 1
+          },
+          {
+            "id": "statistics.prep3.u4.l3",
+            "title": {
+              "en": "Geometric and binomial distributions",
+              "ar": "التوزيع الهندسي وتوزيع ذي الحدين",
+              "arz": "التوزيع الهندسي وتوزيع ذي الحدين"
+            },
+            "questions": 1
+          },
+          {
+            "id": "statistics.prep3.u4.l4",
+            "title": {
+              "en": "Density function of a continuous variable",
+              "ar": "دالة كثافة الاحتمال للمتغير المتصل",
+              "arz": "دالة كثافة الاحتمال للمتغير المتصل"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "statistics.prep3.u5",
+        "title": {
+          "en": "The normal distribution",
+          "ar": "التوزيع الطبيعي",
+          "arz": "التوزيع الطبيعي"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "statistics.prep3.u5.l1",
+            "title": {
+              "en": "The normal distribution",
+              "ar": "التوزيع الطبيعي",
+              "arz": "التوزيع الطبيعي"
+            },
+            "questions": 1
+          },
+          {
+            "id": "statistics.prep3.u5.l2",
+            "title": {
+              "en": "Applications of the normal distribution",
+              "ar": "تطبيقات على التوزيع الطبيعي",
+              "arz": "تطبيقات على التوزيع الطبيعي"
+            },
+            "questions": 1
+          },
+          {
+            "id": "statistics.prep3.u5.l3",
+            "title": {
+              "en": "Statistical estimation and confidence intervals",
+              "ar": "التقدير الإحصائي وفترات الثقة",
+              "arz": "التقدير الإحصائي وفترات الثقة"
+            },
+            "questions": 1
+          }
+        ]
+      }
+    ]
+  },
+  "missing": [
+    {
+      "item": "the lesson body pages are not read yet",
+      "why": "the pack was built from the contents and heading pages, so the detail is ours",
+      "status": "named gap; the pack stays draft until the pages are read"
+    },
+    {
+      "item": "the printed worked examples and exercises are not reproduced",
+      "why": "printed matter that is not a lesson list",
+      "status": "read or known and deliberately not reproduced"
+    }
+  ],
+  "sourcesConsulted": [
+    "the book PDF named above, at the pages listed",
+    "the pack own page or heading notes kept while reading"
+  ],
+  "needsVerification": [
+    "figures, dates and values should be checked against the current print run before classroom use",
+    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
+    "the lesson body pages must be read before this pack leaves draft"
+  ],
+  "licence": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "teacherReviewed": false,
+  "teacherReviewNote": "no qualified teacher has reviewed this pack",
+  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry"
+}
