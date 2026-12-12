@@ -1,0 +1,560 @@
+[
+  {
+    "id": "ict.prep3.u1.l1",
+    "subjectId": "ict",
+    "gradeId": "prep-3",
+    "unitId": "ict.prep3.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Computational thinking and problem solving",
+      "ar": "التفكير الحاسوبي وحل المشكلات",
+      "arz": "التفكير الحاسوبي وحل المشكلات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Break a task into steps, inputs and outputs."
+      ],
+      "ar": [
+        "قسّم مهمة إلى خطوات ومدخلات ومخرجات."
+      ],
+      "arz": [
+        "قسّم أي مهمة لخطوات ومدخلات ومخرجات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Computational thinking has four parts: decomposition, pattern recognition, abstraction and algorithm design. Solving a problem then follows defined steps: understand the problem, identify inputs and outputs, write the solution steps, turn them into code, and test. Abstraction means keeping what matters and leaving out decoration.",
+          "ar": "للتفكير الحاسوبي أربعة أجزاء: تحليل المشكلة، والتعرف على الأنماط، والتجريد، وتصميم الخوارزمية. ويتبع حل المشكلة خطوات محددة: فهم المشكلة، وتحديد المدخلات والمخرجات، وكتابة خطوات الحل، وتحويلها إلى كود، ثم الاختبار. والتجريد يعني الاحتفاظ بالمهم وإهمال الزخرفة.",
+          "arz": "التفكير الحاسوبي فيه أربع حاجات: تحليل المشكلة، والأنماط، والتجريد، والخوارزمية. وحل أي مشكلة بيمشي كده: افهم المشكلة، وحدّد المدخلات والمخرجات، واكتب خطوات الحل، وحوّلها لكود، واختبرها. والتجريد يعني تسيب المهم وتطنّش الديكور."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Take the task of sorting a class list by score. Write the inputs, the outputs, and four ordered steps, then mark which step is abstraction.",
+          "ar": "خُذ مهمة ترتيب درجات فصل. اكتب المدخلات والمخرجات وأربع خطوات مرتبة، ثم علّم أي خطوة تمثل التجريد.",
+          "arz": "خُد مهمة ترتيب درجات فصل. اكتب المدخلات والمخرجات وأربع خطوات بالترتيب، وعلّم أنهي خطوة دي التجريد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Code depends on a clear statement of what goes in and what must come out, so understanding comes first.",
+          "ar": "يعتمد الكود على وضوح ما يدخل وما يجب أن يخرج، لذلك يأتي الفهم أولًا.",
+          "arz": "الكود بيعتمد على وضوح اللي داخل واللي لازم يطلع، فعشان كده الفهم الأول."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep3.u1.l2",
+    "subjectId": "ict",
+    "gradeId": "prep-3",
+    "unitId": "ict.prep3.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "How an AI algorithm works",
+      "ar": "كيف تعمل خوارزمية الذكاء الاصطناعي",
+      "arz": "خوارزمية الذكاء الاصطناعي بتشتغل إزاي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the stages an AI algorithm follows."
+      ],
+      "ar": [
+        "صِف المراحل التي تتبعها خوارزمية الذكاء الاصطناعي."
+      ],
+      "arz": [
+        "وصف المراحل اللي بتمشي فيها خوارزمية الذكاء الاصطناعي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An algorithm is a finite set of ordered steps that solves a problem. In artificial intelligence, data is collected and prepared, a model learns patterns from it, and the trained model then produces predictions on new input. The steps must be clear enough for a computer to follow and stop.",
+          "ar": "الخوارزمية مجموعة محدودة من الخطوات المرتبة التي تحل مشكلة. وفي الذكاء الاصطناعي تُجمع البيانات وتُجهّز، ويتعلم نموذج أنماطها، ثم يعطي النموذج المدرَّب تنبؤات على مدخلات جديدة. ويجب أن تكون الخطوات واضحة بما يكفي ليتبعها الحاسوب وتنتهي.",
+          "arz": "الخوارزمية مجموعة خطوات مرتبة ومحدودة بتحل مشكلة. وفي الذكاء الاصطناعي بنجمع البيانات ونجهّزها، والنموذج بيتعلم الأنماط منها، وبعدين النموذج المدرَّب بيدّي توقعات على مدخلات جديدة. والخطوات لازم تكون واضحة للكمبيوتر وتخلص في الآخر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Order four cards for a school attendance predictor: collecting past attendance, cleaning the data, training the model, and predicting next week. State which card would change if the data were wrong.",
+          "ar": "رتّب أربع بطاقات لمتنبئ حضور مدرسي: جمع سجلات الحضور، وتنظيف البيانات، وتدريب النموذج، والتنبؤ بالأسبوع القادم. بيّن أي بطاقة تتأثر إذا كانت البيانات خاطئة.",
+          "arz": "رتّب أربع كروت لمتنبئ حضور: جمع سجلات الحضور، وتنضيف البيانات، وتدريب النموذج، والتوقع للأسبوع الجاي. قول أنهي كارت بيتأثر لو البيانات غلط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Training looks for patterns in data, so the quality of that data limits the predictions.",
+          "ar": "التدريب يبحث عن أنماط في البيانات، فجودة هذه البيانات تحدّ من دقة التنبؤات.",
+          "arz": "التدريب بيدوّر على أنماط في البيانات، فجودة البيانات دي بتحدد جودة التوقعات."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep3.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep3.u1.l3",
+    "subjectId": "ict",
+    "gradeId": "prep-3",
+    "unitId": "ict.prep3.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Strings and lists in Python",
+      "ar": "السلاسل النصية والقوائم في بايثون",
+      "arz": "السلاسل النصية والقوائم في بايثون"
+    },
+    "learningObjectives": {
+      "en": [
+        "Index a string and modify a list safely."
+      ],
+      "ar": [
+        "استخدم الفهرسة في السلسلة النصية وعدّل قائمة بأمان."
+      ],
+      "arz": [
+        "استخدم الفهرسة في النص وعدّل قائمة بأمان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A string holds text, and each character has an index starting from 0. A list holds several values in order and can be changed, so you can add with append and read by index. Strings cannot be changed in place, so you build a new string instead.",
+          "ar": "تحتوي السلسلة النصية على نص، ولكل حرف فهرس يبدأ من 0. وتحتوي القائمة على عدة قيم مرتبة ويمكن تغييرها، فيمكن الإضافة بـ append والقراءة بالفهرس. ولا يمكن تغيير السلسلة النصية في مكانها، بل تُبنى سلسلة جديدة.",
+          "arz": "النص بيشيل كلام، وكل حرف له فهرس يبدأ من 0. والقائمة بتشيل كذا قيمة بالترتيب وممكن تتغير، فتقدر تضيف بـ append وتقرا بالفهرس. أما النص مش بيتغير في مكانه، فبتعمل نص جديد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write a short program that stores three subject names in a list, prints the first one, and appends a fourth name. Predict the output before running it.",
+          "ar": "اكتب برنامجًا قصيرًا يخزّن ثلاثة أسماء مواد في قائمة، ويطبع الأول، ويضيف اسمًا رابعًا. توقّع الناتج قبل التشغيل.",
+          "arz": "اكتب برنامج قصير بيحط تلات أسماء مواد في قائمة، ويطبع الأول، ويضيف اسم رابع. توقّع الناتج قبل ما تشغّله."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Index 0 is P, so index 1 is the second character, y.",
+          "ar": "الفهرس 0 هو P، فالفهرس 1 هو الحرف الثاني y.",
+          "arz": "الفهرس 0 هو P، يبقى الفهرس 1 هو الحرف التاني y."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep3.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep3.u1.l4",
+    "subjectId": "ict",
+    "gradeId": "prep-3",
+    "unitId": "ict.prep3.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Functions with parameters",
+      "ar": "الدوال ذات المعاملات",
+      "arz": "الدوال ذات المعاملات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write and call a function that takes parameters."
+      ],
+      "ar": [
+        "اكتب دالة ذات معاملات واستدعها."
+      ],
+      "arz": [
+        "اكتب دالة بمعاملات واستدعيها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A function groups steps under a name so you can reuse them. Parameters are the values the function receives when it is called, and return sends a result back to the caller. Choose names that say what the function does, and test it with more than one input.",
+          "ar": "تجمّع الدالة خطوات تحت اسم واحد لإعادة استخدامها. والمعاملات هي القيم التي تستقبلها الدالة عند استدعائها، و return يعيد النتيجة إلى المستدعي. اختر أسماء تدل على عمل الدالة، واختبرها بأكثر من مدخل.",
+          "arz": "الدالة بتجمّع خطوات تحت اسم واحد عشان تستخدمها أكتر من مرة. والمعاملات هي القيم اللي الدالة بتاخدها وقت الاستدعاء، و return بيرجّع النتيجة. اختار أسماء بتوضّح الدالة بتعمل إيه، واختبرها بأكتر من مدخل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write a function max_number(a, b) that returns the larger of two numbers. Test it with three pairs, including two equal values, and write what it returns for each.",
+          "ar": "اكتب دالة max_number(a, b) تعيد الأكبر من عددين. اختبرها بثلاثة أزواج منها زوج متساوٍ، واكتب ما تعيده في كل حالة.",
+          "arz": "اكتب دالة max_number(a, b) بترجّع الأكبر من رقمين. اختبرها بتلات أزواج فيهم زوج متساوي، واكتب بترجّع إيه في كل حالة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The return statement passes a value back to wherever the function was called.",
+          "ar": "عبارة return تمرّر قيمة إلى موضع استدعاء الدالة.",
+          "arz": "عبارة return بتمرّر قيمة للمكان اللي استدعت الدالة."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep3.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep3.u1.l5",
+    "subjectId": "ict",
+    "gradeId": "prep-3",
+    "unitId": "ict.prep3.u1",
+    "sortOrder": 5,
+    "title": {
+      "en": "Handling user input errors",
+      "ar": "معالجة أخطاء مدخلات المستخدم",
+      "arz": "معالجة أخطاء مدخلات المستخدم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Anticipate a wrong entry and respond safely."
+      ],
+      "ar": [
+        "توقّع إدخالًا خاطئًا واستجب بأمان."
+      ],
+      "arz": [
+        "توقّع إدخال غلط وردّ بأمان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "input() always returns text. Converting text to a number with int() fails with ValueError when the text is not a whole number, such as a word or a decimal. A try and except block lets the program explain the problem and ask again instead of stopping.",
+          "ar": "تعيد input() نصًا دائمًا. ويتوقف التحويل إلى عدد بـ int() بخطأ ValueError عندما لا يكون النص عددًا صحيحًا، مثل كلمة أو عدد عشري. وتتيح كتلة try و except للبرنامج أن يشرح المشكلة ويطلب الإدخال مرة أخرى بدلًا من التوقف.",
+          "arz": "input() بترجّع نص على طول. والتحويل لرقم بـ int() بيفشل بخطأ ValueError لو النص مش عدد صحيح، زي كلمة أو عدد عشري. وكتلة try و except بتخلّي البرنامج يشرح المشكلة ويطلب الإدخال تاني بدل ما يقف."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write a short program that asks for a whole number and prints a friendly message if the user types a word, then asks again. Describe the expected behaviour without running harmful code.",
+          "ar": "اكتب برنامجًا قصيرًا يطلب عددًا صحيحًا ويطبع رسالة واضحة إذا كتب المستخدم كلمة ثم يطلب الإدخال مرة أخرى. صِف السلوك المتوقع دون تشغيل كود ضار.",
+          "arz": "اكتب برنامج قصير بيطلب عدد صحيح وبيطبع رسالة واضحة لو المستخدم كتب كلمة وبعدين يطلب الإدخال تاني. وصف السلوك المتوقع من غير تشغيل كود ضار."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "int() cannot convert the word, so it raises ValueError, which a try block can catch.",
+          "ar": "لا يستطيع int() تحويل الكلمة فيرفع ValueError، ويمكن لكتلة try التقاطه.",
+          "arz": "int() مش قادر يحوّل الكلمة فبيرفع ValueError، وكتلة try تقدر تمسكه."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep3.u1.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep3.u2.l1",
+    "subjectId": "ict",
+    "gradeId": "prep-3",
+    "unitId": "ict.prep3.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Prediction with an AI model",
+      "ar": "التنبؤ باستخدام نموذج الذكاء الاصطناعي",
+      "arz": "التوقع باستخدام نموذج ذكاء اصطناعي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Contrast rule-based programming with a trained model."
+      ],
+      "ar": [
+        "قارن البرمجة بالقواعد مع النموذج المدرَّب."
+      ],
+      "arz": [
+        "قارن بين البرمجة بالقواعد والنموذج اللي اتدرب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In traditional programming you write the rules and the computer produces the result. In machine learning you supply examples and the computer derives patterns that it uses to predict. A prediction is an estimate based on those patterns, not a guarantee, so its accuracy must be checked against real outcomes.",
+          "ar": "في البرمجة التقليدية تكتب القواعد فينتج الحاسوب النتيجة. وفي التعلم الآلي توفّر أمثلة فيستخرج الحاسوب أنماطًا يستخدمها للتنبؤ. والتنبؤ تقدير مبني على هذه الأنماط لا ضمان، لذا يجب التحقق من دقته مقابل النتائج الفعلية.",
+          "arz": "في البرمجة التقليدية إنت بتكتب القواعد والكمبيوتر بيطلع النتيجة. وفي التعلم الآلي إنت بتدّي أمثلة والكمبيوتر بيستخرج أنماط يستخدمها في التوقع. والتوقع تقدير مبني على الأنماط دي مش ضمان، فلازم نتأكد من دقته بالنتائج الحقيقية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A fictional app predicts whether a pupil will pass based on study hours. List one input, the output, and one reason a prediction could still be wrong.",
+          "ar": "تطبيق خيالي يتنبأ بنجاح طالب بناءً على ساعات المذاكرة. اذكر مدخلًا واحدًا والمخرج وسببًا واحدًا لاحتمال خطأ التنبؤ.",
+          "arz": "تطبيق من خيالنا بيتوقع نجاح طالب حسب ساعات المذاكرة. اذكر مدخل واحد والمخرج وسبب واحد إن التوقع يطلع غلط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The model returns a prediction, often as a class or a probability, and that prediction can be compared with the real result.",
+          "ar": "يعيد النموذج تنبؤًا، غالبًا في صورة فئة أو احتمال، ويمكن مقارنة هذا التنبؤ بالنتيجة الحقيقية.",
+          "arz": "النموذج بيرجّع توقع، غالبًا فئة أو احتمال، ونقدر نقارن التوقع بالنتيجة الحقيقية."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep3.u2.l2",
+    "subjectId": "ict",
+    "gradeId": "prep-3",
+    "unitId": "ict.prep3.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "AI and intellectual property",
+      "ar": "الذكاء الاصطناعي وحقوق الملكية الفكرية",
+      "arz": "الذكاء الاصطناعي وحقوق الملكية الفكرية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognise whose work is whose when using AI tools."
+      ],
+      "ar": [
+        "ميّز عمل كل طرف عند استخدام أدوات الذكاء الاصطناعي."
+      ],
+      "arz": [
+        "ميّز شغل مين لمين لما تستخدم أدوات الذكاء الاصطناعي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Text you enter into an AI tool may be stored and used, so avoid sharing private information. Material produced with an AI tool still needs checking, and images, code or text that come from other people keep their owners. Copying a source without permission or credit can infringe intellectual property rights.",
+          "ar": "قد يُخزَّن النص الذي تدخله في أداة ذكاء اصطناعي ويُستخدم، فاحذر مشاركة المعلومات الخاصة. والمادة المنتَجة بأداة ذكاء اصطناعي تحتاج تحقّقًا، والصور والكود والنصوص التي تأتي من آخرين تبقى لأصحابها. ونسخ مصدر دون إذن أو إسناد قد ينتهك حقوق الملكية الفكرية.",
+          "arz": "الكلام اللي بتدخله في أداة ذكاء اصطناعي ممكن يتخزّن ويتستخدم، فخد بالك من المعلومات الخاصة. وأي مادة بتطلع من الأداة محتاجة مراجعة، والصور والكود والنصوص اللي جاية من ناس تانية تفضل لأصحابها. ونسخ مصدر من غير إذن أو إسناد ممكن يبقى تعدٍّ على حقوق الملكية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For a school project, list two items you must cite if you reuse them, and one item you should never paste into a chat AI tool.",
+          "ar": "لمشروع مدرسي، اذكر عنصرين يجب ذكر مصدرهما إذا أعدت استخدامهما، وعنصرًا واحدًا لا تلصقه أبدًا في أداة محادثة بالذكاء الاصطناعي.",
+          "arz": "لمشروع مدرسة، اذكر حاجتين لازم تكتب مصدرهم لو استخدمتهم، وحاجة واحدة عمرك ما تلزقها في أداة محادثة بالذكاء الاصطناعي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Attribution and permission keep the owner involved in how the work is used.",
+          "ar": "الإسناد والاستئذان يُبقيان صاحب العمل طرفًا في طريقة استخدامه.",
+          "arz": "الإسناد والاستئذان بيخلّوا صاحب الشغل طرف في طريقة استخدامه."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep3.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep3.u2.l3",
+    "subjectId": "ict",
+    "gradeId": "prep-3",
+    "unitId": "ict.prep3.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Cybersecurity awareness and risky games",
+      "ar": "الوعي السيبراني والألعاب الإلكترونية الخطرة",
+      "arz": "الوعي بأمان الإنترنت والألعاب الخطرة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Choose safer behaviour with games and online contact."
+      ],
+      "ar": [
+        "اختر سلوكًا أكثر أمانًا مع الألعاب والتواصل عبر الإنترنت."
+      ],
+      "arz": [
+        "اختار تصرف أأمن مع الألعاب والتواصل على الإنترنت."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Electronic games can build skills, but some carry risks: spending, exposure to strangers, or content that encourages harmful challenges. Safer habits include agreeing limits with a parent, keeping personal details private, and telling a trusted adult about pressure or threats. Games that ask for secrecy from adults are a warning sign.",
+          "ar": "قد تنمّي الألعاب الإلكترونية مهارات، لكن بعضها يحمل مخاطر: الإنفاق، أو التعرض للغرباء، أو محتوى يشجّع تحديات مؤذية. ومن العادات الأكثر أمانًا الاتفاق مع أحد الوالدين على حدود، والحفاظ على سرية البيانات الشخصية، وإبلاغ بالغ موثوق عن أي ضغط أو تهديد. والألعاب التي تطلب السرية عن البالغين علامة تحذير.",
+          "arz": "الألعاب الإلكترونية بتنمّي مهارات، بس بعضها فيه مخاطر: فلوس بتتصرف، أو غرباء، أو محتوى بيشجّع تحديات مؤذية. والعادات الأأمن: تتفق مع والدك أو والدتك على حدود، وتحافظ على بياناتك الشخصية، وتقول لحد كبير بتثق فيه لو حسّيت بضغط أو تهديد. واللعبة اللي بتطلب منك تسرّ عن الكبار دي علامة خطر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write a three-line agreement for game time and spending with a parent, and one sentence about what you would do if a stranger in a game asked for your address.",
+          "ar": "اكتب اتفاقًا من ثلاثة أسطر مع أحد الوالدين عن وقت اللعب والإنفاق، وجملة واحدة عمّا ستفعله إذا طلب غريب في لعبة عنوانك.",
+          "arz": "اكتب اتفاق من تلات سطور مع والدك أو والدتك عن وقت اللعب والمصاريف، وجملة واحدة هتعمل إيه لو حد غريب في اللعبة طلب عنوانك."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A secrecy demand is a warning sign, and telling a trusted adult protects the player.",
+          "ar": "طلب السرية علامة تحذير، وإبلاغ بالغ موثوق يحمي اللاعب.",
+          "arz": "طلب السرية علامة خطر، والكلام مع حد كبير بتثق فيه بيحمي اللاعب."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep3.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep3.u2.l4",
+    "subjectId": "ict",
+    "gradeId": "prep-3",
+    "unitId": "ict.prep3.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "AI and deepfakes",
+      "ar": "الذكاء الاصطناعي والتزييف العميق",
+      "arz": "الذكاء الاصطناعي والتزييف العميق"
+    },
+    "learningObjectives": {
+      "en": [
+        "Check a suspicious clip before sharing it."
+      ],
+      "ar": [
+        "تحقّق من مقطع مشكوك فيه قبل مشاركته."
+      ],
+      "arz": [
+        "اتأكد من مقطع مشكوك فيه قبل ما تبعته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A deepfake is media altered or generated by AI to show someone saying or doing something that did not happen. Signs can include odd lighting, mismatched lip movement or unnatural blinking, but a convincing fake may show none of them. Check the original source, look for a second reliable report, and do not share the clip.",
+          "ar": "التزييف العميق وسائط عُدّلت أو أُنشئت بالذكاء الاصطناعي لتُظهر شخصًا يقول أو يفعل ما لم يحدث. ومن العلامات الإضاءة الغريبة أو عدم تطابق حركة الشفاه أو الرمش غير الطبيعي، لكن التزييف المقنع قد لا يُظهر شيئًا منها. تحقّق من المصدر الأصلي وابحث عن تقرير موثوق ثانٍ ولا تشارك المقطع.",
+          "arz": "التزييف العميق وسائط متعدّلة أو متولّدة بالذكاء الاصطناعي بتخلّي حد يقول أو يعمل حاجة ماحصلتش. ومن العلامات الإضاءة الغريبة أو الشفايف مش متطابقة مع الصوت أو الرمش الغريب، بس التزييف الشاطر ممكن ميبانش فيه حاجة من دي. اتأكد من المصدر الأصلي، ودوّر على تقرير موثوق تاني، ومتبعتش المقطع."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A fictional clip of a public figure appears in your group chat. Write the three checks you would make before believing or forwarding it.",
+          "ar": "يظهر مقطع خيالي لشخصية عامة في محادثة مجموعتك. اكتب الفحوص الثلاثة التي تجريها قبل تصديقه أو إعادة إرساله.",
+          "arz": "مقطع من خيالنا لشخصية عامة ظهر في جروبكم. اكتب التلات حاجات اللي هتتأكد منها قبل ما تصدّقه أو تبعته."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Spreading the clip increases the harm, while reporting lets others check the source.",
+          "ar": "نشر المقطع يزيد الضرر، أما الإبلاغ فيتيح للآخرين التحقق من المصدر.",
+          "arz": "نشر المقطع بيزوّد الضرر، أما الإبلاغ فبيخلّي غيرك يتأكد من المصدر."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep3.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

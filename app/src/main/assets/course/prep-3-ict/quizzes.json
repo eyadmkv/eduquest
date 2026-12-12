@@ -1,0 +1,488 @@
+[
+  {
+    "id": "ict.prep3.u1.l1.quiz",
+    "lessonId": "ict.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which step comes first when solving a problem with a computer?",
+          "ar": "أي خطوة تأتي أولًا عند حل مشكلة بالحاسوب؟",
+          "arz": "أنهي خطوة بتيجي الأول لما نحل مشكلة بالكمبيوتر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Understanding the problem and identifying inputs and outputs",
+              "ar": "فهم المشكلة وتحديد المدخلات والمخرجات",
+              "arz": "نفهم المشكلة ونحدد المدخلات والمخرجات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Writing the code immediately",
+              "ar": "كتابة الكود فورًا",
+              "arz": "نكتب الكود على طول"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Testing a finished program",
+              "ar": "اختبار برنامج منتهٍ",
+              "arz": "نختبر برنامج خلص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Code depends on a clear statement of what goes in and what must come out, so understanding comes first.",
+          "ar": "يعتمد الكود على وضوح ما يدخل وما يجب أن يخرج، لذلك يأتي الفهم أولًا.",
+          "arz": "الكود بيعتمد على وضوح اللي داخل واللي لازم يطلع، فعشان كده الفهم الأول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep3.u1.l2.quiz",
+    "lessonId": "ict.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the model learn from during training?",
+          "ar": "ممّ يتعلم النموذج أثناء التدريب؟",
+          "arz": "النموذج بيتعلم من إيه وقت التدريب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "From the programmer opinions only",
+              "ar": "من آراء المبرمج فقط",
+              "arz": "من رأي المبرمج بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "From the number of lines of code",
+              "ar": "من عدد أسطر الكود",
+              "arz": "من عدد أسطر الكود"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "From patterns in the prepared data",
+              "ar": "من الأنماط في البيانات المجهزة",
+              "arz": "من الأنماط اللي في البيانات المجهزة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Training looks for patterns in data, so the quality of that data limits the predictions.",
+          "ar": "التدريب يبحث عن أنماط في البيانات، فجودة هذه البيانات تحدّ من دقة التنبؤات.",
+          "arz": "التدريب بيدوّر على أنماط في البيانات، فجودة البيانات دي بتحدد جودة التوقعات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep3.u1.l3.quiz",
+    "lessonId": "ict.prep3.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For the string \"Python\", what does index 1 give?",
+          "ar": "في السلسلة النصية \"Python\"، ما الذي يعطيه الفهرس 1؟",
+          "arz": "في النص \"Python\"، الفهرس 1 بيدّي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "t",
+              "ar": "t",
+              "arz": "t"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "y",
+              "ar": "y",
+              "arz": "y"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "P",
+              "ar": "P",
+              "arz": "P"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Index 0 is P, so index 1 is the second character, y.",
+          "ar": "الفهرس 0 هو P، فالفهرس 1 هو الحرف الثاني y.",
+          "arz": "الفهرس 0 هو P، يبقى الفهرس 1 هو الحرف التاني y."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep3.u1.l4.quiz",
+    "lessonId": "ict.prep3.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a function need a return statement to give back an answer?",
+          "ar": "لماذا تحتاج الدالة عبارة return لإرجاع إجابة؟",
+          "arz": "ليه الدالة محتاجة return عشان ترجّع إجابة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Without it the caller receives no result to use.",
+              "ar": "بدونها لا يستقبل المستدعي نتيجة ليستخدمها.",
+              "arz": "من غيرها المستدعي مش بياخد نتيجة يستخدمها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It changes the parameter names.",
+              "ar": "تغيّر أسماء المعاملات.",
+              "arz": "بتغيّر أسماء المعاملات."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stops Python from running at all.",
+              "ar": "تمنع بايثون من العمل كليًا.",
+              "arz": "بتمنع بايثون تشتغل خالص."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The return statement passes a value back to wherever the function was called.",
+          "ar": "عبارة return تمرّر قيمة إلى موضع استدعاء الدالة.",
+          "arz": "عبارة return بتمرّر قيمة للمكان اللي استدعت الدالة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep3.u1.l5.quiz",
+    "lessonId": "ict.prep3.u1.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If the user types the word five instead of 5, what does int() raise?",
+          "ar": "إذا كتب المستخدم كلمة خمسة بدل 5 فماذا يرفع int()؟",
+          "arz": "لو المستخدم كتب كلمة خمسة بدل 5، int() بيرفع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "SyntaxError in the file",
+              "ar": "SyntaxError في الملف",
+              "arz": "SyntaxError في الملف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "No error at all",
+              "ar": "لا خطأ إطلاقًا",
+              "arz": "مفيش خطأ خالص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "ValueError",
+              "ar": "ValueError",
+              "arz": "ValueError"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "int() cannot convert the word, so it raises ValueError, which a try block can catch.",
+          "ar": "لا يستطيع int() تحويل الكلمة فيرفع ValueError، ويمكن لكتلة try التقاطه.",
+          "arz": "int() مش قادر يحوّل الكلمة فبيرفع ValueError، وكتلة try تقدر تمسكه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep3.u2.l1.quiz",
+    "lessonId": "ict.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the output of a model that predicts pass or fail?",
+          "ar": "ما مخرج نموذج يتنبأ بالنجاح أو الرسوب؟",
+          "arz": "نموذج بيتوقع نجاح أو رسوب، مخرجه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The programming language used",
+              "ar": "لغة البرمجة المستخدمة",
+              "arz": "لغة البرمجة المستخدمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A predicted class or probability",
+              "ar": "فئة متوقعة أو احتمال",
+              "arz": "فئة متوقعة أو احتمال"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The training data itself",
+              "ar": "بيانات التدريب نفسها",
+              "arz": "بيانات التدريب نفسها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The model returns a prediction, often as a class or a probability, and that prediction can be compared with the real result.",
+          "ar": "يعيد النموذج تنبؤًا، غالبًا في صورة فئة أو احتمال، ويمكن مقارنة هذا التنبؤ بالنتيجة الحقيقية.",
+          "arz": "النموذج بيرجّع توقع، غالبًا فئة أو احتمال، ونقدر نقارن التوقع بالنتيجة الحقيقية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep3.u2.l2.quiz",
+    "lessonId": "ict.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which habit respects intellectual property?",
+          "ar": "أي سلوك يحترم الملكية الفكرية؟",
+          "arz": "أنهي تصرف بيحترم حقوق الملكية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Naming the source and asking before reuse",
+              "ar": "ذكر المصدر والاستئذان قبل إعادة الاستخدام",
+              "arz": "تكتب المصدر وتستأذن قبل ما تعيد الاستخدام"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Copying an image without credit",
+              "ar": "نسخ صورة دون إسناد",
+              "arz": "تنسخ صورة من غير ما تكتب مصدرها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pasting a friend private file into a public tool",
+              "ar": "لصق ملف خاص لصديق في أداة عامة",
+              "arz": "تلزق ملف خاص لصاحبك في أداة عامة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Attribution and permission keep the owner involved in how the work is used.",
+          "ar": "الإسناد والاستئذان يُبقيان صاحب العمل طرفًا في طريقة استخدامه.",
+          "arz": "الإسناد والاستئذان بيخلّوا صاحب الشغل طرف في طريقة استخدامه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep3.u2.l3.quiz",
+    "lessonId": "ict.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the safest response to a game that demands secrecy from parents?",
+          "ar": "ما أكثر ردّ آمن على لعبة تطلب السرية عن الوالدين؟",
+          "arz": "إيه أأمن ردّ على لعبة بتطلب تسرّ عن والدك أو والدتك؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Keep the secret to stay in the game.",
+              "ar": "الحفاظ على السر للبقاء في اللعبة.",
+              "arz": "تسكت عشان تفضل في اللعبة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Share a home address to prove age.",
+              "ar": "مشاركة عنوان المنزل لإثبات العمر.",
+              "arz": "تبعت عنوان البيت عشان تثبت سنّك."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Stop and tell a trusted adult.",
+              "ar": "التوقف وإبلاغ بالغ موثوق.",
+              "arz": "توقف وتقول لحد كبير بتثق فيه."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A secrecy demand is a warning sign, and telling a trusted adult protects the player.",
+          "ar": "طلب السرية علامة تحذير، وإبلاغ بالغ موثوق يحمي اللاعب.",
+          "arz": "طلب السرية علامة خطر، والكلام مع حد كبير بتثق فيه بيحمي اللاعب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep3.u2.l4.quiz",
+    "lessonId": "ict.prep3.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action best limits the harm of a suspected deepfake?",
+          "ar": "أي تصرف يحدّ أكثر من ضرر تزييف عميق مشتبه فيه؟",
+          "arz": "أنهي تصرف بيقلّل ضرر تزييف عميق مشتبه فيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Editing it to look more convincing",
+              "ar": "تعديله ليبدو أكثر إقناعًا",
+              "arz": "تعدّله عشان يبان مقنع أكتر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Not forwarding it and reporting it to the platform or an adult",
+              "ar": "عدم إعادة إرساله والإبلاغ عنه للمنصة أو لبالغ",
+              "arz": "متبعتوش وتقول للمنصة أو لحد كبير"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Forwarding it quickly to warn friends",
+              "ar": "إعادة إرساله سريعًا لتحذير الأصدقاء",
+              "arz": "تبعته بسرعة تحذّر أصحابك"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Spreading the clip increases the harm, while reporting lets others check the source.",
+          "ar": "نشر المقطع يزيد الضرر، أما الإبلاغ فيتيح للآخرين التحقق من المصدر.",
+          "arz": "نشر المقطع بيزوّد الضرر، أما الإبلاغ فبيخلّي غيرك يتأكد من المصدر."
+        }
+      }
+    ]
+  }
+]
