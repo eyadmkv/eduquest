@@ -1,0 +1,596 @@
+[
+  {
+    "id": "social-studies.prep3.u1.l1.quiz",
+    "lessonId": "social-studies.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which mountain chain runs along the west of South America?",
+          "ar": "أي سلسلة جبلية تمتد في غرب أمريكا الجنوبية؟",
+          "arz": "أنهي سلسلة جبال بتمتد في غرب أمريكا الجنوبية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The Andes",
+              "ar": "الأنديز",
+              "arz": "الأنديز"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The Rockies",
+              "ar": "الروكي",
+              "arz": "الروكي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Alps",
+              "ar": "الألب",
+              "arz": "الألب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The Andes extends along the western edge of South America, while the Rockies lie in North America.",
+          "ar": "تمتد الأنديز على الحافة الغربية لأمريكا الجنوبية، أما الروكي فتقع في أمريكا الشمالية.",
+          "arz": "الأنديز بتمتد على الحافة الغربية لأمريكا الجنوبية، أما الروكي في أمريكا الشمالية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep3.u1.l2.quiz",
+    "lessonId": "social-studies.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which civilisation used terraced farming in the Andes?",
+          "ar": "أي حضارة استخدمت الزراعة على المصاطب في الأنديز؟",
+          "arz": "أنهي حضارة استخدمت الزراعة على المصاطب في الأنديز؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The Maya",
+              "ar": "المايا",
+              "arz": "المايا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The Aztec",
+              "ar": "الأزتك",
+              "arz": "الأزتك"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Inca",
+              "ar": "الإنكا",
+              "arz": "الإنكا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Terraces and mountain roads are associated with the Inca empire in the Andes.",
+          "ar": "ترتبط المصاطب وطرق الجبال بإمبراطورية الإنكا في الأنديز.",
+          "arz": "المصاطب وطرق الجبال مرتبطة بإمبراطورية الإنكا في الأنديز."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep3.u1.l3.quiz",
+    "lessonId": "social-studies.prep3.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did Columbus reach in 1492 while seeking a route to Asia?",
+          "ar": "ما الذي وصل إليه كولومبوس عام 1492 وهو يبحث عن طريق إلى آسيا؟",
+          "arz": "كولومبوس وصل لإيه سنة 1492 وهو بيدوّر على طريق لآسيا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The Pacific coast of Asia",
+              "ar": "ساحل آسيا على المحيط الهادي",
+              "arz": "ساحل آسيا على المحيط الهادي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The Caribbean islands",
+              "ar": "جزر البحر الكاريبي",
+              "arz": "جزر البحر الكاريبي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The coast of India",
+              "ar": "ساحل الهند",
+              "arz": "ساحل الهند"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Columbus reached the Caribbean, not Asia, and the error is why the region was called the Indies.",
+          "ar": "وصل كولومبوس إلى الكاريبي لا إلى آسيا، ومن هذا الخطأ جاءت تسمية المنطقة بجزر الهند.",
+          "arz": "كولومبوس وصل الكاريبي مش آسيا، ومن الغلط ده جت تسمية المنطقة جزر الهند."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep3.u2.l1.quiz",
+    "lessonId": "social-studies.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In which year did Muhammad Ali become governor of Egypt?",
+          "ar": "في أي عام تولّى محمد علي حكم مصر؟",
+          "arz": "محمد علي مسك حكم مصر سنة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1805",
+              "ar": "1805",
+              "arz": "1805"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1811",
+              "ar": "1811",
+              "arz": "1811"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1848",
+              "ar": "1848",
+              "arz": "1848"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "He became governor in 1805, while 1811 marks the removal of the Mamluk leaders.",
+          "ar": "تولّى الحكم عام 1805، أما 1811 فهي سنة إزاحة زعماء المماليك.",
+          "arz": "مسك الحكم سنة 1805، أما 1811 دي سنة إزاحة زعماء المماليك."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep3.u2.l2.quiz",
+    "lessonId": "social-studies.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What was one main purpose of the military and educational reforms?",
+          "ar": "ما أحد الأهداف الرئيسية للإصلاحات العسكرية والتعليمية؟",
+          "arz": "إيه واحد من أهم أهداف الإصلاحات العسكرية والتعليمية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ending all trade with Europe",
+              "ar": "إنهاء كل تجارة مع أوروبا",
+              "arz": "إنهاء كل تجارة مع أوروبا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Giving the Mamluks back their lands",
+              "ar": "إعادة الأراضي إلى المماليك",
+              "arz": "إرجاع الأراضي للمماليك"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A strong central state with an army independent of the Ottomans",
+              "ar": "دولة مركزية قوية وجيش مستقل عن العثمانيين",
+              "arz": "دولة مركزية قوية وجيش مستقل عن العثمانيين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The army and schools served a central state and independence from Ottoman control.",
+          "ar": "خدم الجيش والمدارس دولة مركزية واستقلالًا عن السيطرة العثمانية.",
+          "arz": "الجيش والمدارس خدموا دولة مركزية واستقلال عن سيطرة العثمانيين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep3.u2.l3.quiz",
+    "lessonId": "social-studies.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In which year did the Suez Canal open?",
+          "ar": "في أي عام افتُتحت قناة السويس؟",
+          "arz": "قناة السويس اتفتحت سنة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1879",
+              "ar": "1879",
+              "arz": "1879"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1869",
+              "ar": "1869",
+              "arz": "1869"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1854",
+              "ar": "1854",
+              "arz": "1854"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The canal opened in 1869 during the rule of Ismail, while 1854 is the year of the concession and 1879 the year of his deposition.",
+          "ar": "افتُتحت القناة عام 1869 في عهد إسماعيل، أما 1854 فسنة الامتياز و1879 سنة عزله.",
+          "arz": "القناة اتفتحت سنة 1869 في عهد إسماعيل، أما 1854 دي سنة الامتياز و1879 دي سنة عزله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep3.u3.l1.quiz",
+    "lessonId": "social-studies.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why do temperate grasslands lack dense forest?",
+          "ar": "لماذا تخلو الحشائش المعتدلة من الغابات الكثيفة؟",
+          "arz": "ليه الحشائش المعتدلة مافيهاش غابات كثيفة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Rainfall is seasonal and cannot support dense tree cover",
+              "ar": "الأمطار موسمية ولا تكفي لغابة كثيفة",
+              "arz": "المطر موسمي ومش كفاية لغابة كثيفة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The soil contains no seeds at all",
+              "ar": "التربة لا تحتوي على بذور إطلاقًا",
+              "arz": "التربة مافيهاش بذور خالص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Temperatures never rise above freezing",
+              "ar": "الحرارة لا تعلو فوق الصفر أبدًا",
+              "arz": "الحرارة عمرها ما تطلع فوق الصفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Seasonal rainfall favours grasses, while dense forest needs moisture through the year.",
+          "ar": "الأمطار الموسمية تناسب الحشائش، أما الغابة الكثيفة فتحتاج رطوبة طوال العام.",
+          "arz": "المطر الموسمي يناسب الحشيش، أما الغابة الكثيفة فمحتاجة رطوبة طول السنة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep3.u3.l2.quiz",
+    "lessonId": "social-studies.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is a desert of the Americas?",
+          "ar": "أي مما يلي صحراء في الأمريكتين؟",
+          "arz": "أنهي واحد من دول صحراء في الأمريكتين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The Sahara",
+              "ar": "الصحراء الكبرى",
+              "arz": "الصحراء الكبرى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The Gobi",
+              "ar": "جوبي",
+              "arz": "جوبي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Atacama",
+              "ar": "أتاكاما",
+              "arz": "أتاكاما"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The Atacama lies in South America, while the Sahara and the Gobi are in Africa and Asia.",
+          "ar": "تقع أتاكاما في أمريكا الجنوبية، أما الصحراء الكبرى وجوبي ففي أفريقيا وآسيا.",
+          "arz": "أتاكاما في أمريكا الجنوبية، أما الصحراء الكبرى وجوبي ففي أفريقيا وآسيا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep3.u3.l3.quiz",
+    "lessonId": "social-studies.prep3.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens to coastal wetlands as sea level rises?",
+          "ar": "ماذا يحدث للأراضي الرطبة الساحلية عند ارتفاع منسوب البحر؟",
+          "arz": "بيحصل إيه للأراضي الرطبة الساحلية لما منسوب البحر يعلى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They stop receiving any sunlight",
+              "ar": "تمتنع عنها أشعة الشمس",
+              "arz": "الشمس بتبطّل توصلها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They risk flooding with salt water",
+              "ar": "تتعرض للغرق بمياه مالحة",
+              "arz": "بتتعرض للغرق بمية مالحة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They turn into high mountains",
+              "ar": "تتحول إلى جبال عالية",
+              "arz": "بتتحول جبال عالية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Higher sea level pushes salt water into low coastal wetlands.",
+          "ar": "يدفع ارتفاع المنسوب المياه المالحة إلى الأراضي الرطبة المنخفضة.",
+          "arz": "ارتفاع المنسوب بيدفع المية المالحة للأراضي الرطبة الواطية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep3.u4.l1.quiz",
+    "lessonId": "social-studies.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In which year did the British occupation of Egypt begin?",
+          "ar": "في أي عام بدأ الاحتلال البريطاني لمصر؟",
+          "arz": "الاحتلال البريطاني لمصر بدأ سنة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1882",
+              "ar": "1882",
+              "arz": "1882"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1869",
+              "ar": "1869",
+              "arz": "1869"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1879",
+              "ar": "1879",
+              "arz": "1879"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The occupation began in 1882, while 1869 is the canal opening and 1879 the deposition of Ismail.",
+          "ar": "بدأ الاحتلال عام 1882، أما 1869 فافتتاح القناة و1879 عزل إسماعيل.",
+          "arz": "الاحتلال بدأ سنة 1882، أما 1869 دي افتتاح القناة و1879 دي عزل إسماعيل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep3.u4.l2.quiz",
+    "lessonId": "social-studies.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What method did Mostafa Kamel rely on most?",
+          "ar": "على أي وسيلة اعتمد مصطفى كامل أكثر؟",
+          "arz": "مصطفى كامل اعتمد أكتر على أنهي وسيلة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Armed uprisings only",
+              "ar": "الثورات المسلحة فقط",
+              "arz": "الثورات المسلحة بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Foreign military alliances",
+              "ar": "التحالفات العسكرية الأجنبية",
+              "arz": "التحالفات العسكرية الأجنبية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Public speech, writing and the press",
+              "ar": "الخطابة والكتابة والصحافة",
+              "arz": "الخطابة والكتابة والصحافة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "He built national awareness through speech, writing and the press.",
+          "ar": "بنى الوعي الوطني بالخطابة والكتابة والصحافة.",
+          "arz": "بنى وعي الناس بالخطب والكتابة والصحافة."
+        }
+      }
+    ]
+  }
+]
