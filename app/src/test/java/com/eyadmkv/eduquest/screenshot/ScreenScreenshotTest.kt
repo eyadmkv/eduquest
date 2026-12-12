@@ -464,7 +464,11 @@ class ScreenScreenshotTest {
             }
         }
         waitForText("Question 1 of")
-        composeRule.onNodeWithText("1/2", useUnmergedTree = true).performClick()
+        // The rendered option carries bidi isolates around the fraction, so it is matched by text.
+        composeRule.onNode(
+            androidx.compose.ui.test.hasText("1/2", substring = true),
+            useUnmergedTree = true,
+        ).performClick()
         composeRule.onNodeWithText("Check answer", useUnmergedTree = true).performClick()
         capture("10-practice-feedback")
     }
