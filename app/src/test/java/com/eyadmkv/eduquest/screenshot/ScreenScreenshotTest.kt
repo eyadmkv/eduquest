@@ -1018,7 +1018,13 @@ class ScreenScreenshotTest {
                 ContentPacksScreen(viewModel = vm, onBack = {})
             }
         }
-        waitForText("Needs re-import")
+        // Waits on the screen, then scrolls to the badge: the drafts line above the list can push
+        // the card that carries it below the fold.
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.packs_title))
+        composeRule.waitUntil(15_000) {
+            composeRule.onAllNodes(androidx.compose.ui.test.hasText("Needs re-import"))
+                .fetchSemanticsNodes().isNotEmpty()
+        }
         capture("13b-pack-needs-reimport")
     }
 
@@ -1171,6 +1177,19 @@ class ScreenScreenshotTest {
      * break when the text is turned up.
      */
     @Test
+    fun debugHomeAt2x() {
+        org.robolectric.RuntimeEnvironment.setFontScale(2f)
+        try {
+            composeRule.setContent { TestTheme { EduQuestApp(container) } }
+            waitForText(app.getString(com.eyadmkv.eduquest.R.string.nav_home))
+            composeRule.waitForIdle()
+            composeRule.onRoot().captureRoboImage("build/screenshots/debug-home-2x.png")
+        } finally {
+            org.robolectric.RuntimeEnvironment.setFontScale(1f)
+        }
+    }
+
+    @Test
     fun largeText15() = captureLargeText(1.5f)
 
     @Test
@@ -1180,9 +1199,12 @@ class ScreenScreenshotTest {
         org.robolectric.RuntimeEnvironment.setFontScale(scale)
         try {
             composeRule.setContent { TestTheme { EduQuestApp(container) } }
-            // At a large font scale the section header can sit below the fold, so the wait is on
-            // the navigation bar, which is always there, and the header is scrolled to.
-            waitForText(app.getString(com.eyadmkv.eduquest.R.string.nav_home))
+            // Waits for the list itself, not the navigation bar: the bar draws while the screen is
+            // still a skeleton, so waiting on it captures a loading state that is not the screen.
+            composeRule.waitUntil(15_000) {
+                composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list"))
+                    .fetchSemanticsNodes().isNotEmpty()
+            }
             composeRule.onNode(androidx.compose.ui.test.hasTestTag("home-list"))
                 .performScrollToNode(hasText("Your subjects"))
             capture("15-home-large-text-$scale")
