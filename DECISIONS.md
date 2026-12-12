@@ -106,6 +106,22 @@ singular count followed by a plural noun.
 **Consequences:** Plural regressions are caught on the screen, which is where they are visible,
 rather than in a string review.
 
+### D-015 — Motion and interface type stay on the platform
+- **Status:** Accepted
+- **Date:** 2026-12-12
+- **Context:** The product owner asked for the app to read like a current consumer app while
+  keeping the editorial voice. The obvious route is a motion library, which adds a dependency and
+  a second animation model to reason about.
+- **Options considered:** Add a third-party motion/animation library; use Compose's own animation
+  APIs; leave the screens static.
+- **Decision:** Use Compose's animation APIs only: a press scale on cards, a fade with a small
+  directional push on navigation, and a question-level cross-fade in practice. Interface headings
+  move to Inter; Fraunces keeps the display voice and the score numeral.
+- **Consequences:** No new dependency. Every animation is driven from `LocalMotionEnabled`, so a
+  reduced-motion setting collapses all of them to zero duration in one place. A future designer
+  gets one motion model, not two.
+- **Owner / approver:** Product owner (visual direction); implementation by the build agent.
+
 ## Decision record template
 
 ### D-XXX — Short decision title
