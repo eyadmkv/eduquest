@@ -1021,10 +1021,28 @@ class ScreenScreenshotTest {
         // Waits on the screen, then scrolls to the badge: the drafts line above the list can push
         // the card that carries it below the fold.
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.packs_title))
+        // Waits on the list's own tag, then scrolls to the row's badge by tag. Waiting on the
+        // badge's copy timed out on CI whenever the card sat below the fold, because a lazy list
+        // has not composed it yet. The copy is asserted separately, once the row is on screen.
         composeRule.waitUntil(15_000) {
-            composeRule.onAllNodes(androidx.compose.ui.test.hasText("Needs re-import"))
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("packs-list"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
+        composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
+            .performScrollToNode(androidx.compose.ui.test.hasTestTag("pack-badge-reimport"))
+        // Every installed pack was rewritten to the old layout, so several rows carry the badge;
+        // the assertion is that the row that needed scrolling shows it, not that it is unique.
+        org.junit.Assert.assertTrue(
+            "the re-import badge should be on screen",
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("pack-badge-reimport")).fetchSemanticsNodes().isNotEmpty(),
+        )
+        // The row is clickable, so the badge's text is merged into the row's semantics node
+        // rather than exposed as a node of its own; the copy is matched inside that node.
+        org.junit.Assert.assertTrue(
+            "the badge should say it needs re-import",
+            composeRule.onAllNodes(androidx.compose.ui.test.hasText("Needs re-import", substring = true))
+                .fetchSemanticsNodes().isNotEmpty(),
+        )
         capture("13b-pack-needs-reimport")
     }
 

@@ -39,6 +39,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -462,7 +463,9 @@ fun ContentPacksScreen(
 
     Box(Modifier.fillMaxSize()) {
         LazyColumn(
-            modifier = Modifier.fillMaxSize(),
+            // Tagged so a test can scroll the list to a row it needs instead of waiting for copy
+            // that a lazy list has not composed yet.
+            modifier = Modifier.fillMaxSize().testTag("packs-list"),
             contentPadding = PaddingValues(
                 start = Space.screenInset,
                 end = Space.screenInset,
@@ -609,11 +612,15 @@ private fun PackCard(
             when {
                 // Honest, not silent: these rows were written by an older content layout and only
                 // the original pack file can produce correct ones.
-                needsReimport -> Badge(
-                    stringResource(R.string.packs_reimport_badge),
-                    MaterialTheme.colorScheme.errorContainer,
-                    MaterialTheme.colorScheme.onErrorContainer,
-                )
+                needsReimport -> androidx.compose.foundation.layout.Box(
+                    Modifier.testTag("pack-badge-reimport"),
+                ) {
+                    Badge(
+                        stringResource(R.string.packs_reimport_badge),
+                        MaterialTheme.colorScheme.errorContainer,
+                        MaterialTheme.colorScheme.onErrorContainer,
+                    )
+                }
                 pack.isSample -> Badge(
                     stringResource(R.string.packs_sample_badge),
                     MaterialTheme.colorScheme.secondaryContainer,
