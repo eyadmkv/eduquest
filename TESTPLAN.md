@@ -87,8 +87,12 @@ Maintain a matrix covering Android 11/API 30, a current Android version, a compa
   two; all three are fixed.
 - Static: `:app:lintDebug` runs with 0 errors. The remaining warnings are unused resources and
   version-availability notices.
+- Schema: `DatabaseSchemaTest` fails when the database version moves ahead of the exported schema,
+  when a version between 1 and the current one has no schema, or when a version above 1 arrives
+  without a migration. That is the guard the brief's no-destructive-migration rule needs; real
+  instrumented migration tests still need a device.
 - Not run here: instrumented tests, API 30 device pass, a spoken TalkBack pass, performance
-  profiling, and Room migration tests. No emulator or device exists in this environment, so the
+  profiling, and instrumented Room migration tests. No emulator or device exists in this environment, so the
   accessibility work is verified at the semantics-tree level, not by ear. TESTPLAN still requires
   the device passes before release.
 
