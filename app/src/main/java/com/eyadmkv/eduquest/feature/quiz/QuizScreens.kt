@@ -60,6 +60,7 @@ import com.eyadmkv.eduquest.core.designsystem.component.EduPrimaryButton
 import com.eyadmkv.eduquest.core.designsystem.component.EduSecondaryButton
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
 import com.eyadmkv.eduquest.core.designsystem.component.LessonCallout
+import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
 import com.eyadmkv.eduquest.core.designsystem.component.ProgressRail
@@ -80,7 +81,10 @@ fun QuizScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
 
     when {
-        state.isLoading -> LoadingState()
+        state.isLoading -> ListSkeleton(
+            heights = listOf(16.dp, 140.dp, 64.dp, 64.dp, 64.dp, 64.dp),
+            modifier = Modifier.fillMaxSize().padding(top = Space.xxl),
+        )
         state.unavailable -> EmptyState(
             icon = AppIcons.Cancel,
             title = stringResource(R.string.quiz_no_questions),
@@ -341,7 +345,10 @@ fun ResultScreen(
     val state by viewModel.result.collectAsStateWithLifecycle()
 
     if (state.isLoading) {
-        LoadingState()
+        ListSkeleton(
+            heights = listOf(160.dp, 96.dp, 96.dp),
+            modifier = Modifier.fillMaxSize().padding(top = Space.xxl),
+        )
         return
     }
 

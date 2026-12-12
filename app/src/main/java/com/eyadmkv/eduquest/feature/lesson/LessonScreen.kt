@@ -41,6 +41,7 @@ import com.eyadmkv.eduquest.core.designsystem.component.EduPrimaryButton
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
 import com.eyadmkv.eduquest.core.designsystem.component.Hairline
 import com.eyadmkv.eduquest.core.designsystem.component.LessonCallout
+import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
 import com.eyadmkv.eduquest.ui.component.MascotSlot
@@ -62,7 +63,10 @@ fun LessonScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
 
     when {
-        state.isLoading -> LoadingState()
+        state.isLoading -> ListSkeleton(
+            heights = listOf(56.dp, 24.dp, 24.dp, 24.dp, 24.dp, 24.dp, 120.dp),
+            modifier = Modifier.fillMaxSize().padding(top = Space.xxl),
+        )
         state.notFound || state.lesson == null -> Column(Modifier.fillMaxSize()) {
             IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
                 Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))

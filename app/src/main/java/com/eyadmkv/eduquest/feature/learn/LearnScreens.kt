@@ -183,7 +183,10 @@ fun SubjectDetailScreen(
     val tint = SubjectTints.forSubject(subjectId)
 
     if (state.isLoading) {
-        LoadingState()
+        ListSkeleton(
+            heights = listOf(140.dp, 80.dp, 80.dp, 80.dp, 80.dp),
+            modifier = Modifier.fillMaxSize().padding(top = Space.xxl),
+        )
         return
     }
 

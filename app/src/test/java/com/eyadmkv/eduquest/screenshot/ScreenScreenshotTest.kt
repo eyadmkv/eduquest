@@ -1,6 +1,8 @@
 package com.eyadmkv.eduquest.screenshot
 
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.semantics.SemanticsProperties
@@ -580,6 +582,69 @@ class ScreenScreenshotTest {
     @Test
     @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
     fun navTabSettingsMidArabic() = captureTabMid("49-nav-tab-settings-mid-ar", com.eyadmkv.eduquest.R.string.nav_settings)
+
+    /** Home as a switch target: from Learn back to the start tab, caught mid fade-through. */
+    private fun captureHomeSwitch(name: String) {
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
+        openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
+        composeRule.waitUntil(15_000) {
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))
+                .fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.mainClock.autoAdvance = false
+        composeRule.onNodeWithText(app.getString(com.eyadmkv.eduquest.R.string.nav_home)).performClick()
+        repeat(4) { composeRule.mainClock.advanceTimeByFrame() }
+        composeRule.mainClock.advanceTimeBy(150)
+        composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
+        composeRule.mainClock.autoAdvance = true
+    }
+
+    @Test
+    fun navHomeSwitchMid() = captureHomeSwitch("50-nav-tab-home-mid")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun navHomeSwitchMidArabic() = captureHomeSwitch("51-nav-tab-home-mid-ar")
+
+    /** First frames of the subject screen after tapping a row: shows its loading shape. */
+    @Test
+    fun subjectFirstFrames() {
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
+        openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
+        composeRule.waitUntil(15_000) {
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))
+                .fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.mainClock.autoAdvance = false
+        composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))[0].performClick()
+        repeat(2) { composeRule.mainClock.advanceTimeByFrame() }
+        composeRule.onRoot().captureRoboImage("build/screenshots/52-subject-first-frames.png")
+        composeRule.mainClock.autoAdvance = true
+    }
+
+    /** The three reading-flow skeletons side by side. These are the composables the screens use. */
+    @Test
+    fun readingSkeletons() {
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                androidx.compose.foundation.layout.Row(
+                    androidx.compose.ui.Modifier.fillMaxSize(),
+                    horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(4.dp),
+                ) {
+                    val m = androidx.compose.ui.Modifier.weight(1f).padding(top = 32.dp)
+                    com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton(
+                        heights = listOf(56.dp, 24.dp, 24.dp, 24.dp, 24.dp, 24.dp, 120.dp), modifier = m)
+                    com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton(
+                        heights = listOf(16.dp, 140.dp, 64.dp, 64.dp, 64.dp, 64.dp), modifier = m)
+                    com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton(
+                        heights = listOf(140.dp, 80.dp, 80.dp, 80.dp, 80.dp), modifier = m)
+                }
+            }
+        }
+        composeRule.onRoot().captureRoboImage("build/screenshots/53-reading-skeletons.png")
+    }
 
     /** The pop: the destination leaves towards the end edge and the list returns from the start. */
     private fun capturePopMid(name: String) {
