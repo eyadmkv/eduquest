@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">EDUQUEST</string>
+    <string name="app_name" translatable="false">Eduquest</string>
 
     <!-- Onboarding -->
     <string name="ob_welcome_title">Study with a plan, not a panic.</string>
-    <string name="ob_welcome_body">EDUQUEST turns your school subjects into short lessons and honest practice, then shows you what you actually learned.</string>
+    <string name="ob_welcome_body">Eduquest turns your school subjects into short lessons and honest practice, then shows you what you actually learned.</string>
     <string name="ob_welcome_cta">Get started</string>
     <string name="ob_welcome_footnote">No account. No ads. Works offline.</string>
     <string name="ob_claim_account">No account</string>
@@ -23,7 +23,7 @@
     <string name="ob_language_ar_desc">Interface and lessons in Modern Standard Arabic</string>
     <string name="ob_language_arz_desc">Interface and lessons in Egyptian Arabic</string>
     <string name="ob_stage_title">Which stage are you in?</string>
-    <string name="ob_stage_body">This decides which subjects EDUQUEST offers you.</string>
+    <string name="ob_stage_body">This decides which subjects Eduquest offers you.</string>
     <string name="ob_grade_title">Which grade?</string>
     <string name="ob_grade_body">Choose the grade you are studying this year.</string>
     <string name="ob_subjects_title">Anything you want to focus on?</string>
@@ -67,7 +67,7 @@
     <string name="home_review_title">Worth reviewing</string>
     <string name="home_review_why">%1$d of %2$d correct in the last %3$d days</string>
     <string name="home_empty_title">Nothing published for this grade yet</string>
-    <string name="home_empty_body">EDUQUEST only shows lessons that are installed and clearly marked. No reviewed pack exists for your grade yet. You can switch grade in Settings, or open the demonstration content for preparatory grade 1.</string>
+    <string name="home_empty_body">Eduquest only shows lessons that are installed and clearly marked. No reviewed pack exists for your grade yet. You can switch grade in Settings, or open the demonstration content for preparatory grade 1.</string>
     <string name="home_empty_action">Open settings</string>
     <string name="home_loading">Loading your subjects…</string>
     <string name="home_activity_title">Your activity</string>
@@ -163,7 +163,7 @@
     <!-- Quests -->
     <string name="quests_title">Quests</string>
     <string name="quests_pending_title">Rewards are waiting for approval</string>
-    <string name="quests_pending_body">EDUQUEST does not invent points, levels, badges or streaks. Those rules are still being decided, so nothing is awarded yet and nothing you do is scored as a reward.</string>
+    <string name="quests_pending_body">Eduquest does not invent points, levels, badges or streaks. Those rules are still being decided, so nothing is awarded yet and nothing you do is scored as a reward.</string>
     <string name="quests_pending_item_xp">Points for an answer, a lesson or a practice session</string>
     <string name="quests_pending_item_levels">Level thresholds and level names</string>
     <string name="quests_pending_item_badges">The badge list and unlock criteria</string>
@@ -196,7 +196,7 @@
     <string name="settings_reset_title">Delete your learning record?</string>
     <string name="settings_reset_body">This removes every answer, practice session and completed lesson from this device. Installed content and your preferences stay. It cannot be undone.</string>
     <string name="settings_reset_confirm">Delete</string>
-    <string name="settings_about">About EDUQUEST</string>
+    <string name="settings_about">About Eduquest</string>
     <string name="settings_version">Version %1$s</string>
     <string name="settings_privacy_note">No ads, no tracking, no account. Your answers stay on this device.</string>
     <string name="settings_sample_notice">Installed demonstration content is not official curriculum content.</string>
@@ -233,7 +233,7 @@
     <string name="common_cancel">Cancel</string>
     <string name="common_close">Close</string>
     <string name="common_error_title">Something went wrong</string>
-    <string name="common_error_body">EDUQUEST could not load this screen. Your saved work is not affected.</string>
+    <string name="common_error_body">Eduquest could not load this screen. Your saved work is not affected.</string>
     <string name="common_loading">Loading…</string>
     <string name="common_back">Back</string>
     <string name="common_done">Done</string>
@@ -300,8 +300,8 @@
     <string name="about_settings_subtitle">Who made this, and what it is</string>
     <string name="about_monogram">EM</string>
     <string name="about_maker_name">Eyad Mohammed</string>
-    <string name="about_maker_role">Designer and developer of EDUQUEST</string>
-    <string name="about_maker_note">Eyad built EDUQUEST so a student can see what they actually answered instead of a number that flatters them. Every figure in this app comes from work done on this device.</string>
+    <string name="about_maker_role">Designer and developer of Eduquest</string>
+    <string name="about_maker_note">Eyad built Eduquest so a student can see what they actually answered instead of a number that flatters them. Every figure in this app comes from work done on this device.</string>
     <string name="about_portfolio_cta">See my portfolio</string>
     <string name="about_portfolio_url">https://eyadmkv.vercel.app</string>
     <string name="about_what_title">What this app is</string>

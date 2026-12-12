@@ -17,6 +17,9 @@ permissions:
 
 jobs:
   apk:
+    # Holds the signing key. Restricted to branch refs, so a pull request ref can never run it, and
+    # this workflow deliberately has no pull_request or pull_request_target trigger at all.
+    if: startsWith(github.ref, 'refs/heads/')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
