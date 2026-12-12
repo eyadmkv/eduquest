@@ -22,7 +22,10 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.rounded.Block
 import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.CloudOff
+import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -67,20 +70,25 @@ fun OnboardingFlow(
         Spacer(Modifier.height(Space.xl))
         StepRail(current = state.step, total = OnboardingViewModel.TOTAL_STEPS)
         Spacer(Modifier.height(Space.xl))
-        Column(
-            Modifier
-                .weight(1f)
-                .verticalScroll(rememberScrollState()),
-        ) {
-            when (state.step) {
-                0 -> WelcomeStep()
-                1 -> LanguageStep(state, viewModel)
-                2 -> StageStep(state, viewModel)
-                3 -> GradeStep(state, viewModel)
-                4 -> SubjectStep(state, viewModel)
-                else -> ReviewStep(state, viewModel)
+        if (state.step == 0) {
+            // The welcome step composes to the full height instead of scrolling: it has one
+            // idea to land, and a scrollable column cannot distribute that space.
+            Box(Modifier.weight(1f)) { WelcomeStep() }
+        } else {
+            Column(
+                Modifier
+                    .weight(1f)
+                    .verticalScroll(rememberScrollState()),
+            ) {
+                when (state.step) {
+                    1 -> LanguageStep(state, viewModel)
+                    2 -> StageStep(state, viewModel)
+                    3 -> GradeStep(state, viewModel)
+                    4 -> SubjectStep(state, viewModel)
+                    else -> ReviewStep(state, viewModel)
+                }
+                Spacer(Modifier.height(Space.xxl))
             }
-            Spacer(Modifier.height(Space.xxl))
         }
         Hairline()
         Row(
@@ -132,8 +140,8 @@ private fun StepRail(current: Int, total: Int) {
 
 @Composable
 private fun WelcomeStep() {
-    Column(Modifier.fillMaxWidth()) {
-        Spacer(Modifier.height(Space.huge))
+    Column(Modifier.fillMaxSize()) {
+        Spacer(Modifier.height(Space.xxxl))
         Text(
             text = stringResource(R.string.ob_welcome_title),
             style = MaterialTheme.typography.displaySmall,
@@ -145,82 +153,79 @@ private fun WelcomeStep() {
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
-        Spacer(Modifier.height(Space.xxxl))
-        WelcomeMark()
-        Spacer(Modifier.height(Space.xxxl))
-        Text(
-            text = stringResource(R.string.ob_welcome_footnote),
-            style = MaterialTheme.typography.labelMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
+        Spacer(Modifier.weight(1f))
+        // One card that carries the product promise. No stacked layers behind it: a half-stack
+        // reads as a rendering fault, so the space is earned by content instead.
+        EduCard(
+            accent = MaterialTheme.colorScheme.primary,
+            contentPadding = Space.xl,
+        ) {
+            Text(
+                stringResource(R.string.app_name),
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Spacer(Modifier.height(Space.lg))
+            ClaimRow(
+                icon = Icons.Rounded.Lock,
+                title = stringResource(R.string.ob_claim_account),
+                body = stringResource(R.string.ob_claim_account_body),
+            )
+            ClaimRow(
+                icon = Icons.Rounded.Block,
+                title = stringResource(R.string.ob_claim_ads),
+                body = stringResource(R.string.ob_claim_ads_body),
+            )
+            ClaimRow(
+                icon = Icons.Rounded.CloudOff,
+                title = stringResource(R.string.ob_claim_offline),
+                body = stringResource(R.string.ob_claim_offline_body),
+                last = true,
+            )
+        }
+        Spacer(Modifier.weight(1f))
     }
 }
 
-/** Drawn, not an emoji and not a stock illustration: three stacked study cards. */
 @Composable
-private fun WelcomeMark() {
-    Column(
-        Modifier.fillMaxWidth(),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Box(Modifier.fillMaxWidth().height(210.dp), contentAlignment = Alignment.Center) {
-            // Two cards behind the top one, stepped down and slightly narrower, so the mark
-            // reads as a stack of study cards rather than one floating card.
-            Box(
-                Modifier
-                    .offset(y = 34.dp)
-                    .size(width = 212.dp, height = 150.dp)
-                    .clip(RoundedCornerShape(Radius.cardLarge))
-                    .background(MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.45f)),
+private fun ClaimRow(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    title: String,
+    body: String,
+    last: Boolean = false,
+) {
+    Row(Modifier.fillMaxWidth()) {
+        Box(
+            Modifier
+                .size(32.dp)
+                .clip(RoundedCornerShape(Radius.button))
+                .background(MaterialTheme.colorScheme.primaryContainer),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(
+                icon,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                modifier = Modifier.size(17.dp),
             )
-            Box(
-                Modifier
-                    .offset(y = 17.dp)
-                    .size(width = 232.dp, height = 152.dp)
-                    .clip(RoundedCornerShape(Radius.cardLarge))
-                    .background(MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.6f)),
-            )
-            EduCard(
-                modifier = Modifier.size(width = 252.dp, height = 152.dp),
-                accent = SubjectTints.math.accent,
-            ) {
-                Text(
-                    stringResource(R.string.app_name),
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                Spacer(Modifier.height(Space.sm))
-                Text(
-                    stringResource(R.string.home_start_title),
-                    style = MaterialTheme.typography.titleMedium,
-                    color = MaterialTheme.colorScheme.onSurface,
-                )
-                Spacer(Modifier.height(Space.md))
-                Box(
-                    Modifier
-                        .fillMaxWidth(0.72f)
-                        .height(8.dp)
-                        .clip(CircleShape)
-                        .background(MaterialTheme.colorScheme.surfaceContainerHighest),
-                )
-                Spacer(Modifier.height(6.dp))
-                Box(
-                    Modifier
-                        .fillMaxWidth(0.48f)
-                        .height(8.dp)
-                        .clip(CircleShape)
-                        .background(MaterialTheme.colorScheme.surfaceContainerHighest),
-                )
-                Spacer(Modifier.height(6.dp))
-                Box(
-                    Modifier
-                        .fillMaxWidth(0.6f)
-                        .height(8.dp)
-                        .clip(CircleShape)
-                        .background(MaterialTheme.colorScheme.surfaceContainerHighest),
-                )
-            }
         }
+        Spacer(Modifier.width(Space.md))
+        Column(Modifier.weight(1f)) {
+            Text(
+                title,
+                style = MaterialTheme.typography.titleSmall,
+                color = MaterialTheme.colorScheme.onSurface,
+            )
+            Spacer(Modifier.height(2.dp))
+            Text(
+                body,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+    }
+    if (!last) {
+        Spacer(Modifier.height(Space.lg))
     }
 }
 

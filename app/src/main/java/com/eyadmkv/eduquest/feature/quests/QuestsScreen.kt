@@ -22,6 +22,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
@@ -188,15 +189,15 @@ fun QuestsScreen(
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                     StatBlock(
                         EduQuestTheme.number(summary?.lessonsCompleted ?: 0),
-                        stringResource(R.string.quests_activity_lessons),
+                        pluralStringResource(R.plurals.noun_lessons_completed, summary?.lessonsCompleted ?: 0),
                     )
                     StatBlock(
                         EduQuestTheme.number(summary?.questionsAnswered ?: 0),
-                        stringResource(R.string.quests_activity_answers),
+                        pluralStringResource(R.plurals.noun_questions_answered, summary?.questionsAnswered ?: 0),
                     )
                     StatBlock(
                         EduQuestTheme.number(summary?.activeDays ?: 0),
-                        stringResource(R.string.quests_activity_days),
+                        pluralStringResource(R.plurals.noun_days_active, summary?.activeDays ?: 0),
                         tint = MaterialTheme.colorScheme.secondary,
                     )
                 }

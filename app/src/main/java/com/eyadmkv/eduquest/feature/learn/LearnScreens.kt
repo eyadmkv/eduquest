@@ -229,6 +229,7 @@ fun SubjectDetailScreen(
 
         state.units.forEach { unit ->
             item(key = unit.unit.id) {
+                Spacer(Modifier.height(Space.md))
                 SectionHeader(title = unit.unit.title.resolve(state.contentLocale))
             }
             items(unit.lessons, key = { it.id }) { lesson ->
@@ -243,16 +244,6 @@ fun SubjectDetailScreen(
             }
         }
 
-        if (state.firstLesson != null) {
-            item {
-                Spacer(Modifier.height(Space.sm))
-                EduPrimaryButton(
-                    text = stringResource(R.string.home_start_cta),
-                    onClick = { onOpenLesson(state.firstLesson!!.id) },
-                    icon = Icons.AutoMirrored.Rounded.ArrowForward,
-                )
-            }
-        }
     }
 }
 
@@ -312,6 +303,13 @@ private fun LessonRow(
                 com.eyadmkv.eduquest.core.designsystem.component.EduTextButton(
                     text = stringResource(R.string.quiz_title),
                     onClick = onPractice,
+                )
+            } else {
+                Icon(
+                    Icons.AutoMirrored.Rounded.ArrowForward,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.size(18.dp),
                 )
             }
         }

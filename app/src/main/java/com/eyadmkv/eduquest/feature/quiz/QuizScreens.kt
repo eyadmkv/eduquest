@@ -92,15 +92,14 @@ fun QuizScreen(
                 }
                 Spacer(Modifier.height(Space.md))
                 ProgressRail(fraction = (state.questionIndex + 1).toFloat() / state.total)
-                Spacer(Modifier.height(Space.xxl))
+                Spacer(Modifier.height(Space.xl))
 
                 // The question, its answers and the action are one composed block, optically
                 // centred between the header and the bottom edge. The button sits next to what it
                 // acts on instead of being stranded at the foot of the screen.
                 Column(Modifier.weight(1f)) {
-                    // Optical centring: slightly above true centre, which is where a block of
-                    // text and controls looks balanced on a tall screen.
-                    Spacer(Modifier.weight(1f))
+                    // Top-anchored: the eye arrives under the progress bar and reads down. The
+                    // action follows the answers directly; the bottom holds the spare space.
                     Text(
                         question.prompt.resolve(state.contentLocale),
                         style = MaterialTheme.typography.titleLarge,
@@ -152,7 +151,6 @@ fun QuizScreen(
                             icon = Icons.AutoMirrored.Rounded.ArrowForward,
                         )
                     }
-                    Spacer(Modifier.weight(1.15f))
                 }
                 Spacer(Modifier.height(Space.xl))
             }
