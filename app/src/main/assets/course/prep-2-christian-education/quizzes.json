@@ -1,0 +1,650 @@
+[
+  {
+    "id": "christian-education.prep2.u1.l1.quiz",
+    "lessonId": "christian-education.prep2.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where should you look for the visit of the Magi?",
+          "ar": "أين تبحث عن خبر زيارة المجوس؟",
+          "arz": "تدور فين على حكاية زيارة المجوس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Matthew 2",
+              "ar": "إنجيل متى، الأصحاح الثاني",
+              "arz": "الأصحاح التاني من متى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Luke 2",
+              "ar": "إنجيل لوقا، الأصحاح الثاني",
+              "arz": "الأصحاح التاني من لوقا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Matthew 7",
+              "ar": "إنجيل متى، الأصحاح السابع",
+              "arz": "الأصحاح السابع من متى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Matthew 2 is the reference for the Magi; Luke 2 provides the Temple account.",
+          "ar": "يشير متى ٢ إلى المجوس، بينما يرد خبر الهيكل في لوقا ٢.",
+          "arz": "ترجع لمتى ٢ عشان المجوس؛ حكاية الهيكل موجودة في لوقا ٢."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u1.l2.quiz",
+    "lessonId": "christian-education.prep2.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which entry is a modern application, not an image from the passage?",
+          "ar": "أي مدخل تطبيق معاصر وليس صورة من المقطع؟",
+          "arz": "أنهي حاجة دي تطبيق من حياتنا مش صورة من المقطع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Birds in the sky",
+              "ar": "طيور السماء",
+              "arz": "الطيور اللي في السما"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Flowers in the field",
+              "ar": "أزهار الحقل",
+              "arz": "الورد اللي في الحقل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Break an assignment into smaller tasks.",
+              "ar": "قسّم واجبًا إلى مهام أصغر.",
+              "arz": "قسّم الواجب لحاجات أصغر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Breaking up an assignment is a school application; the others name images from nature.",
+          "ar": "تقسيم الواجب تطبيق مدرسي، بينما الخياران الآخران صورتان من الطبيعة.",
+          "arz": "تقسيم الواجب مثال من المدرسة؛ الاتنين التانيين صور من الطبيعة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u1.l3.quiz",
+    "lessonId": "christian-education.prep2.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which card identifies a community-centred event rather than a building?",
+          "ar": "أي بطاقة تعيّن حدثًا يخص جماعة لا مبنى؟",
+          "arz": "أنهي كارت فيه حدث مرتبط بجماعة مش بمبنى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A classroom building",
+              "ar": "مبنى المدرسة",
+              "arz": "مبنى الفصل في المدرسة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pentecost",
+              "ar": "يوم الخمسين",
+              "arz": "عيد الخمسين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Temple building",
+              "ar": "مبنى الهيكل",
+              "arz": "مبنى الهيكل نفسه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Pentecost names an event; a building names a place.",
+          "ar": "الخمسين اسم لحدث، وأما المبنى فمكان.",
+          "arz": "الخمسين هنا اسم حدث، لكن المبنى مكان."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u1.l4.quiz",
+    "lessonId": "christian-education.prep2.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action is an everyday example of courage and restraint?",
+          "ar": "أي تصرف مثال يومي للشجاعة وضبط النفس؟",
+          "arz": "أنهي تصرّف مثال للشجاعة وإن الواحد يمسك نفسه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Name the hurtful behaviour calmly and ask for support.",
+              "ar": "اذكر السلوك المؤذي بهدوء واطلب المساندة.",
+              "arz": "قول بهدوء إيه اللي كان مؤذي واطلب مساعدة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Hurt the other pupil to prove a point.",
+              "ar": "آذِ زميلك لإثبات وجهة نظرك.",
+              "arz": "آذي زميلك عشان تثبت إنك صح."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Tell someone to place themselves in danger.",
+              "ar": "اطلب من شخص تعريض نفسه للخطر.",
+              "arz": "اطلب من حد يحط نفسه في خطر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The first action addresses harm without causing new harm or seeking danger.",
+          "ar": "يعالج الفعل الأول الأذى دون إحداث أذى جديد أو طلب الخطر.",
+          "arz": "التصرف الأول بيتعامل مع الأذى من غير ما يسبّب أذى جديد أو يدور على الخطر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u2.l1.quiz",
+    "lessonId": "christian-education.prep2.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which item follows the family’s departure for Egypt?",
+          "ar": "أي عنصر يأتي بعد خروج العائلة إلى مصر؟",
+          "arz": "أنهي حاجة حصلت بعد ما العيلة راحت مصر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The warning before departure.",
+              "ar": "التحذير قبل الرحيل.",
+              "arz": "التحذير اللي كان قبل السفر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The decision to begin the journey.",
+              "ar": "قرار بدء الرحلة.",
+              "arz": "قرار إنهم يبدأوا الرحلة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The family later returns.",
+              "ar": "عودة العائلة فيما بعد.",
+              "arz": "العيلة رجعت بعد كده."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The return comes after the stay in Egypt, whereas the other items precede departure.",
+          "ar": "تأتي العودة بعد الإقامة في مصر، أما العنصران الآخران فقبل الرحيل.",
+          "arz": "الرجوع بعد الإقامة في مصر، والحاجتين التانيين قبل السفر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u2.l2.quiz",
+    "lessonId": "christian-education.prep2.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which assigned reference fits examining one’s own conduct first?",
+          "ar": "أي مرجع مقرر يلائم مراجعة المرء سلوكه أولًا؟",
+          "arz": "أنهي مرجع في المقرر مناسب لفكرة إن الواحد يراجع تصرّفه الأول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Joshua 4",
+              "ar": "يشوع ٤",
+              "arz": "الأصحاح الرابع من يشوع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Matthew 7:1–5",
+              "ar": "متى ٧: ١–٥",
+              "arz": "متى ٧ من ١ لـ٥"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Matthew 6:30–34",
+              "ar": "متى ٦: ٣٠–٣٤",
+              "arz": "متى ٦ من ٣٠ لـ٣٤"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Matthew 7:1–5 is the selected passage about judging and self-examination.",
+          "ar": "متى ٧: ١–٥ هو المقطع المحدد للحكم على الغير ومراجعة النفس.",
+          "arz": "متى ٧ من ١ لـ٥ هو الجزء المقرر عن الحكم على الناس ومراجعة النفس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u2.l3.quiz",
+    "lessonId": "christian-education.prep2.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is observable evidence of changed conduct?",
+          "ar": "ما الدليل المشاهد على تغيّر السلوك؟",
+          "arz": "إيه دليل نقدر نشوفه إن التصرّف اتغيّر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The pupil repeatedly follows the new agreement and corrects mistakes.",
+              "ar": "يلتزم التلميذ بالاتفاق الجديد مرارًا ويصحح أخطاءه.",
+              "arz": "الطالب بيلتزم بالاتفاق الجديد أكتر من مرة وبيصلّح غلطه."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The pupil gives an impressive promise once.",
+              "ar": "يقطع التلميذ وعدًا لافتًا مرة واحدة.",
+              "arz": "الطالب قال وعد عجب الناس مرة واحدة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Other pupils assume improvement without seeing it.",
+              "ar": "يفترض الزملاء التحسن دون أن يروه.",
+              "arz": "الزمايل افتكروا إنه اتحسّن من غير ما يشوفوا ده."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Repeated conduct provides stronger evidence of change than an isolated promise.",
+          "ar": "السلوك المتكرر أوضح دلالة على التغيير من وعد عابر.",
+          "arz": "التصرّف اللي بيتكرّر دليل أقوى على التغيير من وعد اتقال مرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u2.l4.quiz",
+    "lessonId": "christian-education.prep2.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which line could reduce tension without ignoring the problem?",
+          "ar": "أي جملة قد تخفف التوتر دون إغفال المشكلة؟",
+          "arz": "أنهي جملة ممكن تهدّي الموقف من غير ما نطنّش المشكلة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "You always ruin our work.",
+              "ar": "أنت تفسد عملنا دائمًا.",
+              "arz": "إنت دايمًا بتبوّظ شغلنا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "I’ll get everyone to laugh at you.",
+              "ar": "سأجعل الجميع يسخرون منك.",
+              "arz": "هخلّي كل الناس تتريق عليك."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "We both thought we had the same task. Can we check the plan together?",
+              "ar": "ظن كل منّا أن المهمة نفسها له. هل نراجع الخطة معًا؟",
+              "arz": "كل واحد فينا افتكر إن عليه نفس المهمة. ممكن نبص على الخطة سوا؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A specific description and an invitation to check together make room for a peaceful solution.",
+          "ar": "يفتح الوصف المحدد والدعوة إلى المراجعة المشتركة مجالًا لحل سلمي.",
+          "arz": "لما توصف اللي حصل وتطلب تراجعوا سوا، يبقى فيه فرصة تحلّوها بهدوء."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u3.l1.quiz",
+    "lessonId": "christian-education.prep2.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sequence fits the selected episodes?",
+          "ar": "أي ترتيب يلائم الأحداث المختارة؟",
+          "arz": "أنهي ترتيب ماشي مع المواقف اللي بندرسها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Baptism, then birth, then wilderness",
+              "ar": "المعمودية ثم الميلاد ثم البرية",
+              "arz": "المعمودية، وبعدين الميلاد، وبعدين البرية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Childhood, then baptism, then the wilderness episode",
+              "ar": "الطفولة ثم المعمودية ثم حادثة البرية",
+              "arz": "الطفولة، بعدها المعمودية، بعدها موقف البرية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Wilderness first, then the return from Egypt, then baptism",
+              "ar": "البرية أولًا ثم العودة من مصر ثم المعمودية",
+              "arz": "البرية الأول، وبعدين الرجوع من مصر، وبعدين المعمودية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "In these readings, childhood precedes the adult events, and baptism precedes the wilderness.",
+          "ar": "في هذه القراءة تقع الطفولة قبل أحداث النضج، وتسبق المعمودية البرية.",
+          "arz": "في القراءة دي الطفولة حصلت قبل أحداث الكبر، والمعمودية قبل البرية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u3.l2.quiz",
+    "lessonId": "christian-education.prep2.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action treats the new group member considerately?",
+          "ar": "أي فعل يراعي الزميل الجديد في المجموعة؟",
+          "arz": "أنهي تصرّف بيراعي الزميل الجديد في المجموعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Summarise the missed instructions and invite a question.",
+              "ar": "لخّص التعليمات التي فاتته وأتح له أن يسأل.",
+              "arz": "لخّص له التعليمات اللي فاتته وسيبه يسأل لو حاجة مش واضحة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pretend they heard everything.",
+              "ar": "تظاهر بأنه سمع كل شيء.",
+              "arz": "اعمل كإنه سمع كل حاجة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Exclude them so you can finish faster.",
+              "ar": "استبعده لتنتهي أسرع.",
+              "arz": "طلّعه من المجموعة عشان تخلص أسرع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A short summary offers the access you would want if instructions had passed you by.",
+          "ar": "يمنحه التلخيص ما كنت ستحتاج إليه لو فاتتك التعليمات.",
+          "arz": "التلخيص بيدّيه الفرصة اللي كنت هتحبها لو الكلام فاتك."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u3.l3.quiz",
+    "lessonId": "christian-education.prep2.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which plan responds to distraction without cutting off necessary help?",
+          "ar": "أي خطة تقلّل التشتت دون تعطيل المساعدة الضرورية؟",
+          "arz": "أنهي خطة بتقلّل التشتيت من غير ما تقطع المساعدة المهمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Check every alert as soon as it appears.",
+              "ar": "افحص كل تنبيه فور ظهوره.",
+              "arz": "بص لكل إشعار أول ما يطلع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Share your personal contact details with an unknown sender.",
+              "ar": "شارك بيانات تواصلك الخاصة مع مرسل مجهول.",
+              "arz": "ابعت بيانات التواصل الخاصة بيك لحد مش عارفه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Mute nonessential alerts and keep a trusted adult reachable.",
+              "ar": "اكتم التنبيهات غير الضرورية وأبقِ التواصل مع بالغ موثوق متاحًا.",
+              "arz": "سكّت التنبيهات اللي مش لازمة وخلي حد كبير بتثق فيه متاح لو احتجته."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The first plan protects both attention and access to help.",
+          "ar": "تحفظ الخطة الأولى الانتباه وتبقي باب المساعدة مفتوحًا.",
+          "arz": "الخطة الأولى بتحافظ على التركيز وبتسيب للمساعدة طريق لو احتجتها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep2.u3.l4.quiz",
+    "lessonId": "christian-education.prep2.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the safest response if a school argument becomes threatening?",
+          "ar": "ما التصرف الأكثر أمانًا إذا صار خلاف مدرسي ينطوي على تهديد؟",
+          "arz": "إيه التصرف الأأمن لو الخلاف في المدرسة بقى فيه تهديد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Try to settle the threat alone by escalating it.",
+              "ar": "حاول معالجة التهديد منفردًا بتصعيده.",
+              "arz": "حاول تحل التهديد لوحدك بتصعيده."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Move away and tell a trusted adult who can help.",
+              "ar": "ابتعد وأبلغ بالغًا موثوقًا يستطيع المساعدة.",
+              "arz": "ابعد وقول لحد كبير بتثق فيه ويقدر يساعد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Gather people to intimidate the other pupil.",
+              "ar": "اجمع آخرين لترهيب التلميذ الآخر.",
+              "arz": "لمّ ناس عشان تخوّف الطالب التاني."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Getting to safety and seeking help rejects violence without ignoring the threat.",
+          "ar": "الوصول إلى الأمان وطلب العون يرفضان العنف دون إهمال التهديد.",
+          "arz": "لما تبعد وتطلب مساعدة، إنت بترفض العنف من غير ما تتجاهل التهديد."
+        }
+      }
+    ]
+  }
+]
