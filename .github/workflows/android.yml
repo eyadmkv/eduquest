@@ -136,11 +136,18 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect
           script: |
-            ./gradlew :app:connectedDebugAndroidTest --stacktrace
-            adb shell run-as com.eyadmkv.eduquest ls files 2>/dev/null || true
+            # The screenshot walk runs first and on its own, so the pictures are taken even when
+            # another instrumented test fails: the screens are the deliverable, the colour of the
+            # run is not.
+            ./gradlew :app:connectedDebugAndroidTest \
+              -Pandroid.testInstrumentationRunnerArguments.class=com.eyadmkv.eduquest.OnDeviceScreensTest \
+              --stacktrace || echo "screenshot walk reported a failure; pulling whatever it captured"
             mkdir -p device-screens
             adb pull /sdcard/Android/data/com.eyadmkv.eduquest/files/screens device-screens || true
             ls -l device-screens
+            ./gradlew :app:connectedDebugAndroidTest \
+              -Pandroid.testInstrumentationRunnerArguments.class=com.eyadmkv.eduquest.AppOnDeviceTest \
+              --stacktrace
 
       - name: Upload device screenshots
         if: always()

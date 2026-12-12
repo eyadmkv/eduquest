@@ -1048,12 +1048,18 @@ class ScreenScreenshotTest {
             "the re-import badge should be on screen",
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("pack-badge-reimport")).fetchSemanticsNodes().isNotEmpty(),
         )
-        // The row is clickable, so the badge's text is merged into the row's semantics node
-        // rather than exposed as a node of its own; the copy is matched inside that node.
+        // The copy is asserted separately from the tag, and the failure message prints the text
+        // that was actually on screen so a red run says what the badge said instead of only that
+        // it did not match.
+        val rendered = composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("pack-badge-reimport"), useUnmergedTree = true)
+            .fetchSemanticsNodes()
+            .flatMap { node ->
+                node.children.flatMap { child -> child.config.getOrElse(androidx.compose.ui.semantics.SemanticsProperties.Text) { emptyList() } }
+                    .map { it.text }
+            }
         org.junit.Assert.assertTrue(
-            "the badge should say it needs re-import",
-            composeRule.onAllNodes(androidx.compose.ui.test.hasText("Needs re-import", substring = true))
-                .fetchSemanticsNodes().isNotEmpty(),
+            "the badge should say it needs re-import, found: $rendered",
+            rendered.any { it.contains("Needs re-import") },
         )
         capture("13b-pack-needs-reimport")
     }
