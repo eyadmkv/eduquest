@@ -1,0 +1,866 @@
+[
+  {
+    "id": "chemistry.prep3.u1.l1.quiz",
+    "lessonId": "chemistry.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does chromium have the configuration 4s1 3d5 rather than 4s2 3d4?",
+          "ar": "لماذا يأخذ الكروم التوزيع 4s1 3d5 بدل 4s2 3d4؟",
+          "arz": "ليه الكروم بياخد التوزيع 4s1 3d5 بدل 4s2 3d4؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because a half-filled d level is more stable",
+              "ar": "لأن نصف امتلاء المستوى d أكثر ثباتًا",
+              "arz": "لأن نص امتلاء المستوى d أكتر ثبات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the 4s level cannot hold two electrons",
+              "ar": "لأن المستوى 4s لا يحمل إلكترونين",
+              "arz": "لأن المستوى 4s مش بيشيل إلكترونين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because chromium has one electron fewer",
+              "ar": "لأن الكروم أقل بإلكترون واحد",
+              "arz": "لأن الكروم أقل بإلكترون واحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Half-filled and filled d levels carry extra exchange stability.",
+          "ar": "نصف الامتلاء والامتلاء الكامل للمستوى d يحملان ثباتًا إضافيًا.",
+          "arz": "نص الامتلاء والامتلاء الكامل للمستوى d فيهم ثبات زيادة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u1.l2.quiz",
+    "lessonId": "chemistry.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why are ions with a d10 configuration colourless?",
+          "ar": "لماذا تكون الأيونات ذات التوزيع d10 عديمة اللون؟",
+          "arz": "ليه الأيونات اللي توزيعها d10 بتبقى من غير لون؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because they contain no electrons",
+              "ar": "لأنها لا تحتوي إلكترونات",
+              "arz": "لأنها مافيهاش إلكترونات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because they are always paramagnetic",
+              "ar": "لأنها بارامغناطيسية دائمًا",
+              "arz": "لأنها بارامغناطيسية دايمًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because no electron can move between d levels within that filled set",
+              "ar": "لأنه لا يمكن لإلكترون أن ينتقل بين مستويات d في هذا المستوى الممتلئ",
+              "arz": "لأن مفيش إلكترون يقدر ينتقل بين مستويات d في المستوى الممتلئ ده"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Colour needs a partly filled d level to allow a d to d transition.",
+          "ar": "اللون يحتاج مستوى d ممتلئًا جزئيًا يتيح انتقالًا بين مستويات d.",
+          "arz": "اللون محتاج مستوى d ممتلئ جزئيًا يسمح بانتقال بين مستويات d."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u2.l1.quiz",
+    "lessonId": "chemistry.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a qualitative scheme need more than one test?",
+          "ar": "لماذا يحتاج مخطط التحليل النوعي أكثر من اختبار؟",
+          "arz": "ليه مخطط التحليل النوعي محتاج أكتر من اختبار؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because colours cannot be seen",
+              "ar": "لأن الألوان لا تُرى",
+              "arz": "لأن الألوان مش بتتشاف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because one sign may fit several ions, so a confirmatory test is needed",
+              "ar": "لأن العلامة الواحدة قد تناسب عدة أيونات فيلزم اختبار تأكيدي",
+              "arz": "لأن العلامة الواحدة ممكن تناسب كذا أيون فلازم اختبار تأكيدي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because each test destroys the sample",
+              "ar": "لأن كل اختبار يتلف العينة",
+              "arz": "لأن كل اختبار بيبوّظ العينة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One sign is not unique, so tests narrow and then confirm.",
+          "ar": "العلامة الواحدة غير قاطعة، فالاختبارات تضيق ثم تؤكد.",
+          "arz": "العلامة الواحدة مش قاطعة، فالاختبارات بتضيّق وبعدين تأكد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u2.l2.quiz",
+    "lessonId": "chemistry.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why must the precipitate be washed and dried before weighing?",
+          "ar": "لماذا يجب غسل الراسب وتجفيفه قبل الوزن؟",
+          "arz": "ليه لازم الراسب يتغسل ويتجفف قبل الوزن؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "So its mass is only the compound, without soluble impurities or water",
+              "ar": "لتكون كتلته للمركب وحده دون شوائب ذائبة أو ماء",
+              "arz": "عشان كتلته تبقى للمركب لوحده من غير شوايب ذايبة أو مية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To make it dissolve again",
+              "ar": "لإذابته مرة أخرى",
+              "arz": "عشان يدوب تاني"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To change its formula",
+              "ar": "لتغيير صيغته",
+              "arz": "عشان صيغته تتغير"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Impurities and water would be weighed as if they were the compound.",
+          "ar": "الشوائب والماء ستُوزن كأنها من المركب.",
+          "arz": "الشوايب والمية هيتوزنوا كأنهم من المركب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u2.l3.quiz",
+    "lessonId": "chemistry.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which reagent distinguishes a chloride from a bromide?",
+          "ar": "أي كاشف يفرق بين الكلوريد والبروميد؟",
+          "arz": "أنهي كاشف بيفرق بين الكلوريد والبروميد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Sodium hydroxide alone",
+              "ar": "هيدروكسيد الصوديوم وحده",
+              "arz": "هيدروكسيد الصوديوم لوحده"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Litmus paper alone",
+              "ar": "ورق عباد الشمس وحده",
+              "arz": "ورق عباد الشمس لوحده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Silver nitrate followed by ammonia solution",
+              "ar": "نترات الفضة ثم محلول الأمونيا",
+              "arz": "نترات الفضة وبعدها محلول الأمونيا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Both give silver halides, but they differ in colour and in solubility in ammonia.",
+          "ar": "كلاهما يعطي هاليدات فضة تختلف لونا وذوبانا في الأمونيا.",
+          "arz": "الاتنين بيدوا هاليدات فضة بتختلف في اللون والذوبان في الأمونيا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u2.l4.quiz",
+    "lessonId": "chemistry.prep3.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is phenolphthalein preferred for a weak acid with a strong base?",
+          "ar": "لماذا يفضل الفينولفثالين مع حمض ضعيف وقاعدة قوية؟",
+          "arz": "ليه بنفضل الفينولفثالين مع حمض ضعيف وقاعدة قوية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it reacts with the acid",
+              "ar": "لأنه يتفاعل مع الحمض",
+              "arz": "لأنه بيتفاعل مع الحمض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it changes colour in the alkaline range of the equivalence point",
+              "ar": "لأنه يتغير لونه في المدى القلوي لنقطة التكافؤ",
+              "arz": "لأنه بيتغير لونه في المدى القلوي لنقطة التكافؤ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it is colourless in acid",
+              "ar": "لأنه عديم اللون في الحمض",
+              "arz": "لأنه من غير لون في الحمض"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The indicator must change within the pH of the equivalence point.",
+          "ar": "يجب أن يتغير الدليل داخل الأس الهيدروجيني لنقطة التكافؤ.",
+          "arz": "الدليل لازم يتغير جوه الأس الهيدروجيني لنقطة التكافؤ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u3.l1.quiz",
+    "lessonId": "chemistry.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a very small Kc tell you?",
+          "ar": "ماذا تخبرك قيمة Kc الصغيرة جدًا؟",
+          "arz": "قيمة Kc الصغيرة جدًا بتقولك إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The equilibrium lies towards the reactants",
+              "ar": "أن الاتزان يميل إلى المتفاعلات",
+              "arz": "إن الاتزان مايل للمتفاعلات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The reaction is very fast",
+              "ar": "أن التفاعل سريع جدًا",
+              "arz": "إن التفاعل سريع جدًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The reaction does not reach equilibrium",
+              "ar": "أن التفاعل لا يصل إلى الاتزان",
+              "arz": "إن التفاعل مش بيوصل لاتزان"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A small Kc means the reactant concentrations dominate at equilibrium.",
+          "ar": "Kc الصغيرة تعني غلبة تراكيز المتفاعلات عند الاتزان.",
+          "arz": "Kc الصغيرة معناها تراكيز المتفاعلات هي الغالبة عند الاتزان."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u3.l2.quiz",
+    "lessonId": "chemistry.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which change raises the yield of a gaseous product when the forward reaction has fewer gas molecules?",
+          "ar": "أي تغير يرفع محصول ناتج غازي عندما يكون للتفاعل الأمامي جزيئات غازية أقل؟",
+          "arz": "أنهي تغيير بيرفع محصول ناتج غازي لما التفاعل الأمامي جزيئاته الغازية أقل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Raising the temperature always",
+              "ar": "رفع درجة الحرارة دائمًا",
+              "arz": "رفع درجة الحرارة دايمًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Adding a catalyst",
+              "ar": "إضافة حفاز",
+              "arz": "إضافة حفاز"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Raising the pressure",
+              "ar": "رفع الضغط",
+              "arz": "رفع الضغط"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Higher pressure favours the side with fewer gas molecules.",
+          "ar": "الضغط الأعلى يرجح الجانب الأقل جزيئات غازية.",
+          "arz": "الضغط الأعلى بيرجّح الجانب الأقل جزيئات غازية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u3.l3.quiz",
+    "lessonId": "chemistry.prep3.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a solubility product tell you?",
+          "ar": "ماذا يخبرك حاصل الإذابة؟",
+          "arz": "حاصل الإذابة بيقولك إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The colour of the solution",
+              "ar": "لون المحلول",
+              "arz": "لون المحلول"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The limit of ion concentrations before a sparingly soluble salt precipitates",
+              "ar": "حد تراكيز الأيونات قبل ترسب ملح قليل الذوبان",
+              "arz": "حد تراكيز الأيونات قبل ما يترسب ملح قليل الذوبان"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The speed of dissolution only",
+              "ar": "سرعة الذوبان فقط",
+              "arz": "سرعة الذوبان بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It sets the saturation condition for a sparingly soluble salt.",
+          "ar": "يحدد شرط التشبع لملح قليل الذوبان.",
+          "arz": "بيحدد شرط التشبع لملح قليل الذوبان."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u4.l1.quiz",
+    "lessonId": "chemistry.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the role of the salt bridge?",
+          "ar": "ما دور الجسر الملحي؟",
+          "arz": "دور الجسر الملحي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It carries ions to keep both solutions electrically neutral",
+              "ar": "يحمل أيونات ليبقي المحلولين متعادلين كهربيًا",
+              "arz": "بيحمل أيونات عشان يخلّي المحلولين متعادلين كهربيًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It carries electrons between the electrodes",
+              "ar": "ينقل الإلكترونات بين القطبين",
+              "arz": "بينقل الإلكترونات بين القطبين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It heats the cell",
+              "ar": "يسخّن الخلية",
+              "arz": "بيسخّن الخلية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Ions move through the bridge to balance charge in each half cell.",
+          "ar": "تنتقل الأيونات في الجسر لتوازن الشحنة في كل نصف خلية.",
+          "arz": "الأيونات بتتحرك في الجسر لتوازن الشحنة في كل نص خلية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u4.l2.quiz",
+    "lessonId": "chemistry.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does galvanising protect iron even when the zinc layer is scratched?",
+          "ar": "لماذا تحمي الجلفنة الحديد حتى إذا خُدش طبق�� الزنك؟",
+          "arz": "ليه الجلفنة بتحمي الحديد حتى لو طبقة الزنك اتخدشت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because zinc is softer",
+              "ar": "لأن الزنك أطرى",
+              "arz": "لأن الزنك أطرى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because zinc stops oxygen completely",
+              "ar": "لأن الزنك يمنع الأكسجين تمامًا",
+              "arz": "لأن الزنك بيمنع الأكسجين خالص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because zinc is more active and corrodes in place of the iron",
+              "ar": "لأن الزنك أنشط فيتآكل بدلًا من الحديد",
+              "arz": "لأن الزنك أنشط فبيتآكل بدل الحديد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The more active metal oxidises first and protects the iron.",
+          "ar": "الفلز الأنشط يتأكسد أولًا فيحمي الحديد.",
+          "arz": "الفلز الأنشط بيتأكسد الأول فيحمي الحديد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u4.l3.quiz",
+    "lessonId": "chemistry.prep3.u4.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What quantity of charge does one mole of electrons carry?",
+          "ar": "ما مقدار الشحنة التي يحملها مول واحد من الإلكترونات؟",
+          "arz": "مول واحد من الإلكترونات بيحمل شحنة قد إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "22.4 coulombs",
+              "ar": "22.4 كولوم",
+              "arz": "22.4 كولوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "96500 coulombs",
+              "ar": "96500 كولوم",
+              "arz": "96500 كولوم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1 coulomb",
+              "ar": "كولوم واحد",
+              "arz": "كولوم واحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One faraday is 96500 coulombs per mole of electrons.",
+          "ar": "الفاراداي الواحد يساوي 96500 كولوم لكل مول إلكترونات.",
+          "arz": "الفاراداي الواحد بيساوي 96500 كولوم لكل مول إلكترونات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u5.l1.quiz",
+    "lessonId": "chemistry.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which reaction is typical of an alkene?",
+          "ar": "أي تفاعل نموذجي للألكين؟",
+          "arz": "أنهي تفاعل نموذجي للألكين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Addition across the double bond",
+              "ar": "الإضافة على الرابطة المزدوجة",
+              "arz": "الإضافة على الرابطة المزدوجة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Substitution of a hydrogen by chlorine in light",
+              "ar": "استبدال الهيدروجين بالكلور في الضوء",
+              "arz": "استبدال الهيدروجين بالكلور في الضوء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Complete combustion only",
+              "ar": "الاحتراق التام فقط",
+              "arz": "الاحتراق التام بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The double bond allows addition, which saturated alkanes cannot do.",
+          "ar": "الرابطة المزدوجة تتيح الإضافة التي لا تفعلها الألكانات المشبعة.",
+          "arz": "الرابطة المزدوجة بتتيح الإضافة اللي الألكانات المشبعة مش بتعملها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u5.l2.quiz",
+    "lessonId": "chemistry.prep3.u5.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which polymerisation loses a small molecule such as water?",
+          "ar": "أي بلمرة تفقد جزيئًا صغيرًا كالماء؟",
+          "arz": "أنهي بلمرة بتفقد جزيء صغير زي المية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Addition polymerisation",
+              "ar": "بلمرة الإضافة",
+              "arz": "بلمرة الإضافة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Neither of them",
+              "ar": "لا هذه ولا تلك",
+              "arz": "ولا دي ولا دي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Condensation polymerisation",
+              "ar": "بلمرة التكثيف",
+              "arz": "بلمرة التكثيف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Condensation joins monomers with the loss of a small molecule.",
+          "ar": "التكثيف يضم المونومرات مع فقد جزيء صغير.",
+          "arz": "التكثيف بيضم المونومرات مع فقد جزيء صغير."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u5.l3.quiz",
+    "lessonId": "chemistry.prep3.u5.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What distinguishes a phenol from an alcohol?",
+          "ar": "ما الذي يميز الفينول عن الكحول؟",
+          "arz": "إيه اللي بيميز الفينول عن الكحول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It cannot be oxidised",
+              "ar": "لا يمكن أكسدته",
+              "arz": "مش ممكن يتأكسد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The hydroxyl is attached directly to an aromatic ring",
+              "ar": "الهيدروكسيل متصل مباشرة بحلقة عطرية",
+              "arz": "الهيدروكسيل متصل على طول بحلقة عطرية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It contains no oxygen",
+              "ar": "لا يحتوي أكسجينا",
+              "arz": "مافيهوش أكسجين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The direct attachment to the ring raises acidity and changes its tests.",
+          "ar": "الاتصال المباشر بالحلقة يرفع الحامضية ويغير اختباراته.",
+          "arz": "الاتصال المباشر بالحلقة بيرفع الحامضية وبيغير اختباراته."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.prep3.u5.l4.quiz",
+    "lessonId": "chemistry.prep3.u5.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which two compounds react to form an ester?",
+          "ar": "أي مركبين يتفاعلان لتكوين إستر؟",
+          "arz": "أنهي مركبين بيتفاعلوا عشان يكونوا إستر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A carboxylic acid and an alcohol",
+              "ar": "حمض كربوكسيلي وكحول",
+              "arz": "حمض كربوكسيلي وكحول"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "An aldehyde and a ketone",
+              "ar": "ألدهيد وكيتون",
+              "arz": "ألدهيد وكيتون"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Two alcohols",
+              "ar": "كحولان",
+              "arz": "كحولين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Esterification joins the acid and the alcohol with the loss of water.",
+          "ar": "الأسترة تضم الحمض والكحول مع فقد الماء.",
+          "arz": "الأسترة بتضم الحمض والكحول مع فقد المية."
+        }
+      }
+    ]
+  }
+]
