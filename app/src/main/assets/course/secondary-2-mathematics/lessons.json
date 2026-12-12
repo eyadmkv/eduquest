@@ -878,5 +878,277 @@
       "reviewerIds": [],
       "reviewedAt": null
     }
+  },
+  {
+    "id": "math.sec2.u6.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "Limits and derivatives",
+      "ar": "النهايات والمشتقات",
+      "arz": "النهايات والمشتقات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain a limit as the value a function approaches, not the value it takes.",
+        "Differentiate a polynomial using the power rule.",
+        "Read a derivative as a rate of change and as the slope of a tangent."
+      ],
+      "ar": [
+        "تفسير النهاية كالقيمة التي تقترب منها الدالة لا التي تأخذها.",
+        "اشتقاق كثيرة حدود بقانون القوة.",
+        "قراءة المشتقة كمعدل تغيّر وكميل للمماس."
+      ],
+      "arz": [
+        "تفسّر النهاية كالقيمة اللي الدالة بتقرب منها مش اللي بتاخدها.",
+        "تشتق كثيرة حدود بقانون القوة.",
+        "تقرا المشتقة كمعدل تغيير وكميل للمماس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A limit describes where a function is heading. As x approaches 2, the function x squared approaches 4, and that is true even if the function is undefined exactly at 2. This is why the limit is not the same as substitution: substitution gives the answer when the function is well behaved, and the limit tells you what to do when it is not. A derivative is then a limit: the limit of the average rate of change as the interval shrinks to nothing, which is the slope of the tangent at that point.",
+          "ar": "تصف النهاية إلى أين تتجه الدالة. فحين تقترب x من 2 تقترب الدالة x² من 4، ويصح ذلك حتى إن كانت الدالة غير معرّفة عند 2 بالضبط. ولهذا فالنهاية ليست التعويض نفسه: فالتعويض يعطي الإجابة حين تكون الدالة حسنة السلوك، والنهاية تخبرك بما تفعل حين لا تكون كذلك. والمشتقة بعد ذلك نهاية: نهاية متوسط معدل التغيّر حين تقصر الفترة إلى الصفر، وهي ميل المماس عند تلك النقطة.",
+          "arz": "النهاية بتوصف الدالة رايحة فين. لما x تقرب من 2 الدالة x² بتقرب من 4، وده صح حتى لو الدالة مش معرّفة عند 2 بالظبط. وعشان كده النهاية مش التعويض نفسه: التعويض بيدي الإجابة لما الدالة تكون كويسة السلوك، والنهاية بتقولك تعمل إيه لما ماتكونش. والمشتقة بعد كده نهاية: نهاية متوسط معدل التغيّر لما الفترة تقصر للصفر، وهي ميل المماس عند النقطة دي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For polynomials the rule is mechanical: the derivative of x to the n is n times x to the n minus 1, a constant multiplies through, and a sum differentiates term by term. So the derivative of 5x cubed minus 2x is 15x squared minus 2, and the derivative of a constant is zero because a constant does not change. Those three facts are enough for every polynomial question in this chapter.",
+          "ar": "لكثيرات الحدود القاعدة آلية: مشتقة x أس n هي n في x أس n ناقص 1، والثابت يمر بالضرب، والمجموع يُشتق حدًّا حدًّا. فمشتقة 5x³ ناقص 2x هي 15x² ناقص 2، ومشتقة الثابت صفر لأن الثابت لا يتغيّر. وهذه الحقائق الثلاث تكفي لكل سؤال عن كثيرات الحدود في هذا الفصل.",
+          "arz": "لكثيرات الحدود القاعدة آلية: مشتقة x أس n هي n في x أس n ناقص 1، والثابت بيعدّي بالضرب، والمجموع بيتشتق حد حد. فمشتقة 5x³ ناقص 2x هي 15x² ناقص 2، ومشتقة الثابت صفر لأن الثابت مابيتغيّرش. والتلات حقايق دول كفاية لكل سؤال عن كثيرات الحدود في الفصل ده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two habits worth building now. Write the exponent before you subtract one from it, so a term like x becomes 1 rather than disappearing. And check units in a rate question: a derivative of a distance with respect to time is a speed, so the answer must be in the right unit, which catches errors that look algebraically fine.",
+          "ar": "عادتان تستحقان البناء الآن. اكتب الأس قبل أن تطرح منه واحدًا، فيصبح حد مثل x مساويًا 1 لا مختفيًا. وافحص الوحدات في سؤال المعدل: فمشتقة مسافة بالنسبة للزمن سرعة، فيجب أن تكون الإجابة بالوحدة الصحيحة، وهذا يكشف أخطاء تبدو سليمة جبريًّا.",
+          "arz": "عادتين يستاهلوا البناء دلوقتي. اكتب الأس قبل ما تطرح منه واحد، فحد زي x بيبقى 1 مش بيختفي. وافحص الوحدات في سؤال المعدل: مشتقة مسافة بالنسبة للزمن سرعة، فلازم الإجابة تكون بالوحدة الصح، وده بيكشف غلطات بتبان سليمة جبريًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u6.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u6",
+    "sortOrder": 2,
+    "title": {
+      "en": "Applications: shape of a curve and the definite integral",
+      "ar": "التطبيقات: شكل المنحنى والتكامل المحدد",
+      "arz": "التطبيقات: شكل المنحنى والتكامل المحدد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the sign of the derivative to find where a function rises and falls.",
+        "Locate a maximum or minimum from the derivative.",
+        "Evaluate a simple definite integral and read it as an area."
+      ],
+      "ar": [
+        "استخدام إشارة المشتقة لتحديد أين تتزايد الدالة وتتناقص.",
+        "تحديد القيمة العظمى أو الصغرى من المشتقة.",
+        "حساب تكامل محدد بسيط وقراءته كمساحة."
+      ],
+      "arz": [
+        "تستخدم إشارة المشتقة تحدد الدالة بتزيد وتنقص فين.",
+        "تحدد القيمة العظمى أو الصغرى من المشتقة.",
+        "تحسب تكامل محدد بسيط وتقراه كمساحة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The derivative tells you the shape of the curve. Where it is positive the function is increasing, where it is negative it is decreasing, and where it is zero the curve has a horizontal tangent, which is a candidate for a maximum or a minimum. Setting the derivative to zero and solving gives the candidate points; the sign on each side decides which one it is. This is why the chapter teaches the derivative before the graph, and not the other way round.",
+          "ar": "تخبرك المشتقة بشكل المنحنى. فحيث تكون موجبة تتزايد الدالة، وحيث تكون سالبة تتناقص، وحيث تكون صفرًا يكون للمنحنى مماس أفقي، وهو مرشح لأن يكون قيمة عظمى أو صغرى. ومساواة المشتقة بالصفر وحلّها تعطي النقاط المرشحة، والإشارة على كل جانب تحدد أيها هو. ولهذا يعلّم الفصل المشتقة قبل المنحنى لا العكس.",
+          "arz": "المشتقة بتقولك شكل المنحنى. لما تكون موجبة الدالة بتزيد، ولما تكون سالبة بتقل، ولما تكون صفر يبقى للمنحنى مماس أفقي، وده مرشح يبقى قيمة عظمى أو صغرى. ومساواة المشتقة بالصفر وحلها بتدي النقاط المرشحة، والإشارة على كل ناحية بتحدد أي واحدة فيهم. وعشان كده الفصل بيعلّم المشتقة قبل المنحنى مش العكس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The definite integral reverses differentiation: the integral of x to the n is x to the n plus 1 over n plus 1, and a definite integral is evaluated at the upper limit minus the lower one. Its meaning is an area under the curve between two values, which is why it answers questions about totals: total distance from a speed graph, total change from a rate. A constant of integration belongs to the indefinite integral, not to the definite one, and adding it there is a common error.",
+          "ar": "يعكس التكامل المحدد الاشتقاق: فتكامل x أس n هو x أس n + 1 على n + 1، ويُحسب التكامل المحدد عند الحد الأعلى ناقص الأدنى. ومعناه المساحة تحت المنحنى بين قيمتين، ولهذا يجيب عن أسئلة المجاميع: المسافة الكلية من منحنى سرعة، والتغيّر الكلي من معدل. وثابت التكامل ينتمي للتكامل غير المحدد لا المحدد، وإضافته هناك خطأ شائع.",
+          "arz": "التكامل المحدد بيعكس الاشتقاق: تكامل x أس n هو x أس n + 1 على n + 1، والتكامل المحدد بيتحسب عند الحد الأعلى ناقص الأدنى. ومعناه المساحة تحت المنحنى بين قيمتين، وعشان كده بيجاوب على أسئلة المجاميع: المسافة الكلية من منحنى سرعة، والتغيّر الكلي من معدل. وثابت التكامل بيخص التكامل غير المحدد مش المحدد، وإضافته هناك غلطة شايعة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an optimisation question, answer in four steps and number them: the function to be optimised, its derivative, the value where the derivative is zero, and the reason that value is a maximum or minimum. Examiners give marks for the reasoning, not only for the number, and the fourth step is the one most often left out.",
+          "ar": "في سؤال الأمثلة العظمى والصغرى أجب بأربع خطوات ورقّمها: الدالة المطلوب تحسينها، ومشتقتها، والقيمة التي تنعدم عندها المشتقة، وسبب كون تلك القيمة عظمى أو صغرى. فالمصحح يمنح درجات للاستدلال لا للرقم فقط، والخطوة الرابعة هي الأكثر تركًا.",
+          "arz": "في سؤال الأمثلة العظمى والصغرى جاوب بأربع خطوات ورقّمهم: الدالة المطلوب تحسينها، ومشتقتها، والقيمة اللي المشتقة بتنعدم عندها، وسبب إن القيمة دي عظمى أو صغرى. المصحح بيدي درجات للاستدلال مش للرقم بس، والخطوة الرابعة هي الأكتر ترك."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u6.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u7.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u7",
+    "sortOrder": 1,
+    "title": {
+      "en": "The random variable and its distribution",
+      "ar": "المتغير العشوائي وتوزيعه",
+      "arz": "المتغير العشوائي وتوزيعه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Define a random variable and distinguish discrete from continuous.",
+        "Read a probability distribution and check that it is valid.",
+        "Compute a simple probability from a distribution."
+      ],
+      "ar": [
+        "تعريف المتغير العشوائي والتمييز بين المنفصل والمتصل.",
+        "قراءة توزيع احتمالي والتحقق من صحته.",
+        "حساب احتمال بسيط من توزيع."
+      ],
+      "arz": [
+        "تعرّف المتغير العشوائي وتفرّق بين المنفصل والمتصل.",
+        "تقرا توزيع احتمالي وتتأكد إنه صحيح.",
+        "تحسب احتمال بسيط من توزيع."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A random variable is a rule that gives a number to each outcome of an experiment. Rolling a die gives the numbers 1 to 6, and the number of heads in three coin tosses gives 0 to 3. It is discrete when its possible values can be listed, and continuous when they fall anywhere in a range, such as a measured height or waiting time. The distinction matters because the two are handled with different tools: sums for one, areas for the other.",
+          "ar": "المتغير العشوائي قاعدة تعطي رقمًا لكل نتيجة من نتائج تجربة. فرمي حجر يعطي الأرقام من 1 إلى 6، وعدد مرات ظهور الصورة في ثلاث رميات يعطي 0 إلى 3. وهو منفصل حين يمكن حصر قيمه المحتملة، ومتصل حين تقع في أي موضع من مدى، كطول مقيس أو زمن انتظار. والتمييز مهم لأن كليهما يعالج بأدوات مختلفة: مجاميع لأحدهما ومساحات للآخر.",
+          "arz": "المتغير العشوائي قاعدة بتدي رقم لكل نتيجة من نتائج تجربة. رمي حجر بيدي الأرقام من 1 لـ 6، وعدد مرات ظهور الصورة في تلات رميات بيدي 0 لـ 3. وهو منفصل لما قيمه المحتملة تتحصر، ومتصل لما تقع في أي مكان من مدى، زي طول مقيس أو وقت انتظار. والتمييز مهم لأن كل واحد بيتعالج بأدوات مختلفة: مجاميع لواحد ومساحات للتاني."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A probability distribution lists each value with its probability, and it must satisfy two conditions: every probability lies between 0 and 1, and they add to exactly 1, because something must happen. So a table with probabilities 0.2, 0.3 and 0.4 is invalid: the missing 0.1 means either a value was left out or a probability was miscalculated. Checking the total is the fastest way to catch an error before it propagates through the rest of the question.",
+          "ar": "يسرد التوزيع الاحتمالي كل قيمة مع احتمالها، ويجب أن يحقق شرطين: أن يقع كل احتمال بين 0 و1، وأن يكون مجموعها 1 بالضبط، لأن شيئًا لا بد أن يحدث. فجدول باحتمالات 0.2 و0.3 و0.4 غير صحيح: الناقص 0.1 يعني إما أن قيمة أُغفلت أو أن احتمالًا حُسب خطأً. وفحص المجموع أسرع طريق لكشف الخطأ قبل أن يتسرب إلى بقية السؤال.",
+          "arz": "التوزيع الاحتمالي بيسرد كل قيمة مع احتمالها، ولازم يحقق شرطين: كل احتمال بين 0 و 1، ومجموعهم 1 بالظبط، لأن حاجة لازم تحصل. فجدول باحتمالات 0.2 و 0.3 و 0.4 مش صح: الناقص 0.1 معناه يا قيمة اتسابت يا احتمال اتحسب غلط. وفحص المجموع أسرع طريق تكشف بيه الغلط قبل ما يتسرب لباقي السؤال."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When a question says 'at least one', compute the opposite and subtract from 1. The probability of at least one success is 1 minus the probability of none, and that single move saves more time in this chapter than any other.",
+          "ar": "حين يقول السؤال «على الأقل واحد» احسب النقيض واطرحه من 1. فاحتمال نجاح واحد على الأقل هو 1 ناقص احتمال ألا يحدث شيء، وهذه الحركة الواحدة توفّر في هذا الفصل وقتًا أكثر من أي حركة أخرى.",
+          "arz": "لما السؤال يقول «على الأقل واحد» احسب العكس واطرحه من 1. احتمال نجاح واحد على الأقل هو 1 ناقص احتمال إن مفيش حاجة تحصل، والحركة الواحدة دي بتوفّر في الفصل ده وقت أكتر من أي حركة تانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u7.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u7.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u7",
+    "sortOrder": 2,
+    "title": {
+      "en": "Distribution and variance: expected value",
+      "ar": "التوزيع والتباين: القيمة المتوقعة",
+      "arz": "التوزيع والتباين: القيمة المتوقعة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compute the expected value of a discrete random variable.",
+        "Interpret an expected value correctly, including when it is not a possible outcome.",
+        "Explain what variance adds that the expected value does not."
+      ],
+      "ar": [
+        "حساب القيمة المتوقعة لمتغير عشوائي منفصل.",
+        "تفسير القيمة المتوقعة تفسيرًا صحيحًا، ومنه حين لا تكون نتيجة ممكنة.",
+        "بيان ما يضيفه التباين ولا تعطيه القيمة المتوقعة."
+      ],
+      "arz": [
+        "تحسب القيمة المتوقعة لمتغير عشوائي منفصل.",
+        "تفسّر القيمة المتوقعة صح، ومنها لما ماتكونش نتيجة ممكنة.",
+        "تقول التباين بيضيف إيه والقيمة المتوقعة مابتديش."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The expected value is the weighted average of the values, weighted by their probabilities: multiply each value by its probability and add. For a die it is 3.5, which is not a face of the die and is not a contradiction: an expectation is a long-run average over many trials, not a prediction of one trial. Reading it as 'the most likely value' is the single most common mistake in this chapter.",
+          "ar": "القيمة المتوقعة هي المتوسط المرجح للقيم بأوزان احتمالاتها: اضرب كل قيمة في احتمالها واجمع. ولحجر النرد هي 3.5، وهي ليست وجهًا من أوجهه وليست تناقضًا: فالتوقع متوسط طويل المدى على تجارب كثيرة لا تنبؤ بتجربة واحدة. وقراءتها بأنها «القيمة الأرجح» أشهر خطأ في هذا الفصل.",
+          "arz": "القيمة المتوقعة هي المتوسط المرجح للقيم بأوزان احتمالاتها: اضرب كل قيمة في احتمالها واجمع. ولحجر النرد هي 3.5، وهي مش وجه من أوجهه ومش تناقض: التوقع متوسط طويل المدى على تجارب كتير مش تنبؤ بتجربة واحدة. وقرايتها كـ«القيمة الأرجح» أشهر غلطة في الفصل ده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Variance measures how far the values spread around that average. Two games can have the same expected gain and completely different variance, one paying a little often and the other rarely paying a lot, and a sensible choice between them depends on what the person can survive. That is why the chapter teaches the two together: the expected value says what happens on average, and the variance says how much the actual result can differ from it.",
+          "ar": "يقيس التباين مدى تباعد القيم حول ذلك المتوسط. فلاعبان قد يكون لهما التوقع نفسه وتباين مختلف تمامًا، أحدهما يدفع قليلًا كثيرًا والآخر يدفع كثيرًا نادرًا، والاختيار السليم بينهما يعتمد على ما يستطيع الشخص تحمّله. ولهذا يعلّم الفصل الاثنين معًا: فالقيمة المتوقعة تخبرك بما يحدث في المتوسط، والتباين يخبرك بمدى اختلاف النتيجة الفعلية عنه.",
+          "arz": "التباين بيقيس قد إيه القيم متباعدة حول المتوسط ده. لعبتين ممكن يكون ليهم نفس التوقع وتباين مختلف خالص، واحدة بتدفع قليل كتير والتانية بتدفع كتير نادر، والاختيار السليم بينهم بيعتمد على اللي الشخص يقدر يستحمله. وعشان كده الفصل بيعلّم الاتنين مع بعض: القيمة المتوقعة بتقولك بيحصل إيه في المتوسط، والتباين بيقولك النتيجة الفعلية ممكن تختلف عنه قد إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In a question about a decision, compute the expected value for each option, then say which one has the better expectation and which one has the risk the decision-maker can bear. Two lines, and both are marked; a single number is only half the answer.",
+          "ar": "في سؤال عن قرار احسب القيمة المتوقعة لكل بديل، ثم قل أيهما أفضل توقعًا وأيهما يحمل المخاطرة التي يستطيع متخذ القرار تحمّلها. سطران وكلاهما يستحق الدرجة؛ والرقم وحده نصف إجابة.",
+          "arz": "في سؤال عن قرار احسب القيمة المتوقعة لكل بديل، وبعدين قول مين أحسن توقع ومين شايل المخاطرة اللي صاحب القرار يقدر يستحملها. سطرين والاتنين بيتحسبوا؛ والرقم لوحده نص إجابة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u7.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
   }
 ]

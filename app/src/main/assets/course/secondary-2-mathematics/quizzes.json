@@ -1966,5 +1966,661 @@
         }
       }
     ]
+  },
+  {
+    "id": "math.sec2.u6.l1.quiz",
+    "lessonId": "math.sec2.u6.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of x cubed?",
+          "ar": "ما مشتقة x³؟",
+          "arz": "مشتقة x³ كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3x squared",
+              "ar": "3x²",
+              "arz": "3x²"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x squared",
+              "ar": "x²",
+              "arz": "x²"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3x",
+              "ar": "3x",
+              "arz": "3x"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "x to the 4 over 4",
+              "ar": "x⁴/4",
+              "arz": "x⁴/4"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The power rule brings the exponent down and reduces it by one: 3x squared. Dividing by the new exponent is integration, not differentiation.",
+          "ar": "قانون القوة ينزل بالأس ويقلله واحدًا: 3x². أما القسمة على الأس الجديد فهي تكامل لا اشتقاق.",
+          "arz": "قانون القوة بينزّل الأس ويقلله واحد: 3x². أما القسمة على الأس الجديد فدي تكامل مش اشتقاق."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of 5x squared minus 2x?",
+          "ar": "ما مشتقة 5x² - 2x؟",
+          "arz": "مشتقة 5x² - 2x كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "10x - 2",
+              "ar": "10x - 2",
+              "arz": "10x - 2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5x - 2",
+              "ar": "5x - 2",
+              "arz": "5x - 2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "10x",
+              "ar": "10x",
+              "arz": "10x"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "10x squared - 2",
+              "ar": "10x² - 2",
+              "arz": "10x² - 2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Differentiate term by term: 5x squared gives 10x, and minus 2x gives minus 2. Forgetting the constant term's derivative is the usual slip.",
+          "ar": "اشتق حدًّا حدًّا: 5x² تعطي 10x، و-2x تعطي -2. ونسيان مشتقة الحد الثابت هو الخطأ المعتاد.",
+          "arz": "اشتق حد حد: 5x² بتدي 10x، و -2x بتدي -2. ونسيان مشتقة الحد الثابت هو الغلطة المعتادة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A derivative of distance with respect to time gives what?",
+          "ar": "مشتقة المسافة بالنسبة للزمن تعطي ماذا؟",
+          "arz": "مشتقة المسافة بالنسبة للزمن بتدي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Speed",
+              "ar": "السرعة",
+              "arz": "السرعة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Distance",
+              "ar": "المسافة",
+              "arz": "المسافة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Time",
+              "ar": "الزمن",
+              "arz": "الزمن"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Area",
+              "ar": "المساحة",
+              "arz": "المساحة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative is a rate of change of the quantity with respect to the variable, so distance over time is speed.",
+          "ar": "المشتقة معدل تغيّر المقدار بالنسبة للمتغير، فالمسافة بالنسبة للزمن سرعة.",
+          "arz": "المشتقة معدل تغيير المقدار بالنسبة للمتغير، فالمسافة بالنسبة للزمن سرعة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u6.l2.quiz",
+    "lessonId": "math.sec2.u6.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A function has a positive derivative on an interval. What is it doing there?",
+          "ar": "لدالة مشتقة موجبة على فترة. ماذا تفعل فيها؟",
+          "arz": "دالة مشتقتها موجبة على فترة. بتعمل إيه فيها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Increasing",
+              "ar": "تتزايد",
+              "arz": "بتزيد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Decreasing",
+              "ar": "تتناقص",
+              "arz": "بتقل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Constant",
+              "ar": "ثابتة",
+              "arz": "ثابتة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Undefined",
+              "ar": "غير معرّفة",
+              "arz": "مش معرّفة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A positive derivative means the function rises as x increases, which is the definition of increasing on that interval.",
+          "ar": "المشتقة الموجبة تعني أن الدالة ترتفع بزيادة x، وهو تعريف التزايد على تلك الفترة.",
+          "arz": "المشتقة الموجبة معناها الدالة بتعلى بزيادة x، وده تعريف التزايد على الفترة دي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where can a maximum or minimum occur?",
+          "ar": "أين يمكن أن توجد قيمة عظمى أو صغرى؟",
+          "arz": "القيمة العظمى أو الصغرى بتيجي فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Where the function is zero.",
+              "ar": "حيث تكون الدالة صفرًا.",
+              "arz": "حيث الدالة بتساوي صفر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Where the derivative is zero.",
+              "ar": "حيث تكون المشتقة صفرًا.",
+              "arz": "حيث المشتقة بتساوي صفر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Where x is zero.",
+              "ar": "حيث x تساوي صفرًا.",
+              "arz": "حيث x بتساوي صفر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "At the ends only.",
+              "ar": "عند الطرفين فقط.",
+              "arz": "عند الطرفين بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A horizontal tangent marks a turning point. The value of the function there is irrelevant to whether it turns.",
+          "ar": "المماس الأفقي يعلن نقطة تحوّل، وقيمة الدالة هناك لا علاقة لها بكونها تنعطف.",
+          "arz": "المماس الأفقي بيعلن نقطة تحول، وقيمة الدالة هناك ملهاش علاقة بإنها بتتحول."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a definite integral of a rate represent?",
+          "ar": "ماذا يمثل التكامل المحدد لمعدل؟",
+          "arz": "التكامل المحدد لمعدل بيمثل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The total accumulated change.",
+              "ar": "التغيّر الكلي المتراكم.",
+              "arz": "التغيير الكلي المتراكم."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The instantaneous value.",
+              "ar": "القيمة اللحظية.",
+              "arz": "القيمة اللحظية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The slope at a point.",
+              "ar": "الميل عند نقطة.",
+              "arz": "الميل عند نقطة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The maximum value.",
+              "ar": "القيمة العظمى.",
+              "arz": "القيمة العظمى."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Integration accumulates a rate over an interval, giving a total: distance from speed, change from a rate of change.",
+          "ar": "التكامل يراكم معدلًا على فترة فيعطي مجموعًا: مسافة من سرعة، وتغيّرًا من معدل تغيّر.",
+          "arz": "التكامل بيراكم معدل على فترة فبيدي مجموع: مسافة من سرعة، وتغيير من معدل تغيير."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u7.l1.quiz",
+    "lessonId": "math.sec2.u7.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a continuous random variable?",
+          "ar": "أي مما يأتي متغير عشوائي متصل؟",
+          "arz": "أنهي واحد متغير عشوائي متصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The number of students absent.",
+              "ar": "عدد الطلاب الغائبين.",
+              "arz": "عدد الطلبة الغايبين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The waiting time for a bus.",
+              "ar": "زمن انتظار الحافلة.",
+              "arz": "وقت انتظار الأتوبيس."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The result of a die roll.",
+              "ar": "نتيجة رمي حجر.",
+              "arz": "نتيجة رمي حجر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The number of heads in ten tosses.",
+              "ar": "عدد مرات الصورة في عشر رميات.",
+              "arz": "عدد مرات الصورة في عشر رميات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Time falls anywhere in a range, so it is measured rather than counted. The other three are counted and can be listed.",
+          "ar": "الزمن يقع في أي موضع من مدى، فهو يُقاس لا يُعد. والثلاثة الأخرى تُعد ويمكن حصرها.",
+          "arz": "الوقت بيقع في أي مكان من مدى، فهو بيتقاس مش بيتعد. والتلاتة التانية بتتعد وممكن تتحصر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A distribution gives 0.2, 0.3 and 0.4. What is wrong?",
+          "ar": "يعطي توزيع 0.2 و0.3 و0.4. ما الخطأ؟",
+          "arz": "توزيع بيدي 0.2 و 0.3 و 0.4. إيه الغلط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nothing.",
+              "ar": "لا شيء.",
+              "arz": "مفيش حاجة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The probabilities must add to 1, and they add to 0.9.",
+              "ar": "يجب أن يكون مجموع الاحتمالات 1، ومجموعها 0.9.",
+              "arz": "مجموع الاحتمالات لازم يكون 1، ومجموعهم 0.9."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One probability is negative.",
+              "ar": "أحد الاحتمالات سالب.",
+              "arz": "احتمال فيهم سالب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "There are too many values.",
+              "ar": "القيم أكثر من اللازم.",
+              "arz": "القيم أكتر من اللازم."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A total below 1 means a value or probability is missing, so the distribution is incomplete.",
+          "ar": "مجموع أقل من 1 يعني قيمة أو احتمالًا ناقصًا، فالتوزيع غير مكتمل.",
+          "arz": "مجموع أقل من 1 معناه قيمة أو احتمال ناقص، فالتوزيع مش مكتمل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How do you find the probability of at least one success?",
+          "ar": "كيف تجد احتمال نجاح واحد على الأقل؟",
+          "arz": "تطلع احتمال نجاح واحد على الأقل إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Add all the probabilities.",
+              "ar": "بجمع كل الاحتمالات.",
+              "arz": "بجمع كل الاحتمالات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1 minus the probability of none.",
+              "ar": "1 ناقص احتمال ألا يحدث شيء.",
+              "arz": "1 ناقص احتمال إن مفيش حاجة تحصل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Multiply all the probabilities.",
+              "ar": "بضرب كل الاحتمالات.",
+              "arz": "بضرب كل الاحتمالات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Divide by the number of outcomes.",
+              "ar": "بالقسمة على عدد النتائج.",
+              "arz": "بالقسمة على عدد النتايج."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The complement rule: everything except the case of no success, which is usually easier to compute.",
+          "ar": "قاعدة المتمم: كل شيء إلا حالة عدم النجاح، وهي عادةً أسهل في الحساب.",
+          "arz": "قاعدة المتمم: كل حاجة إلا حالة عدم النجاح، وهي عادةً أسهل في الحساب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u7.l2.quiz",
+    "lessonId": "math.sec2.u7.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A variable takes 1, 2, 3 with probabilities 0.2, 0.5, 0.3. What is the expected value?",
+          "ar": "متغير يأخذ 1 و2 و3 باحتمالات 0.2 و0.5 و0.3. ما القيمة المتوقعة؟",
+          "arz": "متغير بياخد 1 و 2 و 3 باحتمالات 0.2 و 0.5 و 0.3. القيمة المتوقعة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2.1",
+              "ar": "2.1",
+              "arz": "2.1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2.5",
+              "ar": "2.5",
+              "arz": "2.5"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "1(0.2) + 2(0.5) + 3(0.3) = 0.2 + 1.0 + 0.9 = 2.1. The value 2 would be a simple average, ignoring the probabilities.",
+          "ar": "1(0.2) + 2(0.5) + 3(0.3) = 0.2 + 1.0 + 0.9 = 2.1. أما 2 فمتوسط بسيط يتجاهل الاحتمالات.",
+          "arz": "1(0.2) + 2(0.5) + 3(0.3) = 0.2 + 1.0 + 0.9 = 2.1. أما 2 فمتوسط بسيط بيتجاهل الاحتمالات."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The expected value of a die is 3.5. What does that mean?",
+          "ar": "القيمة المتوقعة لحجر النرد 3.5. ماذا يعني ذلك؟",
+          "arz": "القيمة المتوقعة لحجر النرد 3.5. ده معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The most likely result is 3.5.",
+              "ar": "النتيجة الأرجح 3.5.",
+              "arz": "النتيجة الأرجح 3.5."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The average of many rolls approaches 3.5.",
+              "ar": "متوسط رميات كثيرة يقترب من 3.5.",
+              "arz": "متوسط رميات كتير بيقرب من 3.5."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The die is unfair.",
+              "ar": "الحجر غير عادل.",
+              "arz": "الحجر مش عادل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "3.5 will appear in one roll.",
+              "ar": "ستظهر 3.5 في رمية واحدة.",
+              "arz": "3.5 هتظهر في رمية واحدة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "An expectation is a long-run average and need not be a possible outcome. 3.5 is not a face of the die.",
+          "ar": "التوقع متوسط طويل المدى وليس بالضرورة نتيجة ممكنة. فـ3.5 ليست وجهًا من أوجه الحجر.",
+          "arz": "التوقع متوسط طويل المدى ومش بالضرورة نتيجة ممكنة. فـ 3.5 مش وجه من أوجه الحجر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two options have the same expected value. What does variance add?",
+          "ar": "بديلان لهما القيمة المتوقعة نفسها. ماذا يضيف التباين؟",
+          "arz": "بديلين ليهم نفس القيمة المتوقعة. التباين بيضيف إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A better average.",
+              "ar": "متوسطًا أفضل.",
+              "arz": "متوسط أحسن."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "How far results can spread from that average.",
+              "ar": "مدى تباعد النتائج عن ذلك المتوسط.",
+              "arz": "قد إيه النتايج ممكن تتباعد عن المتوسط ده."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The most likely value.",
+              "ar": "القيمة الأرجح.",
+              "arz": "القيمة الأرجح."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nothing useful.",
+              "ar": "لا شيء مفيدًا.",
+              "arz": "ولا حاجة مفيدة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The expectation gives the centre and the variance gives the spread, and a decision usually needs both.",
+          "ar": "التوقع يعطي المركز والتباين يعطي الانتشار، والقرار يحتاج الاثنين عادةً.",
+          "arz": "التوقع بيدي المركز والتباين بيدي الانتشار، والقرار محتاج الاتنين عادةً."
+        }
+      }
+    ]
   }
 ]
