@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ict.prep1.u1.l1.quiz",
+    "lessonId": "ict.prep1.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which measurement best tests whether energy use decreased?",
+          "ar": "أي قياس يختبر انخفاض استهلاك الطاقة؟",
+          "arz": "أنهي قياس يقول لو الكهرباء قلّت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Electricity used in comparable periods",
+              "ar": "الكهرباء المستهلكة في مدد متقاربة",
+              "arz": "الكهرباء اللي اتصرفت في أوقات شبه بعض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The shade of the light switch",
+              "ar": "درجة لون المفتاح",
+              "arz": "لون المفتاح"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The length of the hallway",
+              "ar": "طول الممر",
+              "arz": "الطرقة طولها كام"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "This compares the resource you meant to save under similar conditions.",
+          "ar": "تقارن هذه الطريقة المورد المقصود توفيره في ظروف متقاربة.",
+          "arz": "كده بتقارن الحاجة اللي عايز توفرها في ظروف شبه بعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep1.u1.l2.quiz",
+    "lessonId": "ict.prep1.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an example of redesigning the process?",
+          "ar": "أي مثال يعيد تصميم إجراءات الخدمة؟",
+          "arz": "أنهي مثال غيّر خطوات الخدمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Scan the sheet without changing the process.",
+              "ar": "مسح الاستمارة دون تغيير الإجراء.",
+              "arz": "تصوّر الورقة وتسيب الخطوات زي ما هي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Print the same sheet in a different colour.",
+              "ar": "طباعة النموذج بلون مختلف.",
+              "arz": "تطبع نفس الورقة بلون تاني."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Submit and track a request online.",
+              "ar": "إرسال الطلب ومتابعته عبر الإنترنت.",
+              "arz": "تبعت الطلب وتتابعه أونلاين."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Submitting and tracking change how a service is used.",
+          "ar": "يغيّر الإرسال والمتابعة طريقة استخدام الخدمة.",
+          "arz": "الإرسال والمتابعة بيغيّروا الناس بتستخدم الخدمة إزاي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep1.u1.l3.quiz",
+    "lessonId": "ict.prep1.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which task is a role of the operating system?",
+          "ar": "أي مهمة من أدوار نظام التشغيل؟",
+          "arz": "أنهي حاجة من شغل نظام التشغيل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Provide the physical screen glass.",
+              "ar": "توفير زجاج الشاشة المادي.",
+              "arz": "يبقى هو إزاز الشاشة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Allocate memory among apps.",
+              "ar": "توزيع الذاكرة بين التطبيقات.",
+              "arz": "يوزّع الذاكرة على البرامج."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Choose the colour of every drawing.",
+              "ar": "اختيار لون كل رسم.",
+              "arz": "يختار لون كل رسمة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Allocating shared system resources is an operating-system task.",
+          "ar": "تخصيص الموارد المشتركة من وظائف نظام التشغيل.",
+          "arz": "توزيع موارد الجهاز بين البرامج من شغل النظام."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep1.u1.l4.quiz",
+    "lessonId": "ict.prep1.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action safely tests the intended printer?",
+          "ar": "أي إجراء يختبر الطابعة المقصودة بأمان؟",
+          "arz": "إيه التصرف الآمن عشان تجرّب الطابعة المطلوبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Select the correct printer and print a permitted test page.",
+              "ar": "اختيار الطابعة الصحيحة وطباعة صفحة اختبار مأذون بها.",
+              "arz": "اختار الطابعة الصح واطبع صفحة تجربة مسموح بيها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Send a private class list to both printers.",
+              "ar": "إرسال قائمة خاصة بالفصل إلى الطابعتين.",
+              "arz": "اطبع لستة الفصل الخاصة على الطابعتين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Install software from a random message.",
+              "ar": "تثبيت برنامج من رسالة مجهولة.",
+              "arz": "نزّل برنامج من رسالة أي كلام."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The test verifies both the selection and the connection without exposing private data.",
+          "ar": "يتحقق الاختبار من الاختيار والاتصال دون كشف بيانات خاصة.",
+          "arz": "كده تتأكد من الاختيار والاتصال من غير ما تطلّع بيانات خاصة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep1.u1.l5.quiz",
+    "lessonId": "ict.prep1.u1.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A draft mentions a timetable, but shows no attachment. What should you check?",
+          "ar": "تذكر المسودة جدولًا لكنها لا تعرض مرفقًا. ماذا تتحقق منه؟",
+          "arz": "المسودة بتقول فيه جدول بس مفيش ملف باين. تتأكد من إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The screen brightness is at maximum.",
+              "ar": "أن السطوع في أقصى درجة.",
+              "arz": "سطوع الشاشة على الآخر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Every contact is copied.",
+              "ar": "أن كل جهات الاتصال تلقت نسخة.",
+              "arz": "كل الأسماء في نسخة من الرسالة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The right file is attached before sending.",
+              "ar": "إرفاق الملف الصحيح قبل الإرسال.",
+              "arz": "الملف الصح مرفق قبل ما تبعت."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A sentence referring to an attachment does not add the file itself.",
+          "ar": "ذكر المرفق في النص لا يُرفق الملف تلقائيًا.",
+          "arz": "إنك تقول «مرفق» مش معناه الملف اترفق."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep1.u1.l6.quiz",
+    "lessonId": "ict.prep1.u1.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which permission is enough for one person to read a draft?",
+          "ar": "أي صلاحية تكفي ليقرأ شخص واحد المسودة؟",
+          "arz": "أنهي صلاحية تكفي عشان زميل واحد يقرا المسودة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "No permitted viewer",
+              "ar": "لا مشاهدة لأحد",
+              "arz": "محدش يشوف الملف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Named viewer",
+              "ar": "مشاهدة لشخص محدد",
+              "arz": "مشاهدة للزميل باسمه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Anyone can edit",
+              "ar": "تحرير لأي شخص",
+              "arz": "أي حد يعدّل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Viewer access matches the read-only task and limits the audience.",
+          "ar": "توافق المشاهدة مهمة القراءة وتحصر الجمهور.",
+          "arz": "المشاهدة تكفي القراية وبتخلّي الملف مع الشخص المطلوب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep1.u1.l7.quiz",
+    "lessonId": "ict.prep1.u1.l7",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which meeting note is easiest to act on?",
+          "ar": "أي ملاحظة من الاجتماع أيسر في التنفيذ؟",
+          "arz": "أنهي ملاحظة من الاجتماع أسهل نشتغل عليها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mona will revise the diagram by Tuesday.",
+              "ar": "ستراجع منى الرسم بحلول الثلاثاء.",
+              "arz": "منى هتراجع الرسم قبل ما يخلص يوم التلات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "We talked about a diagram.",
+              "ar": "تحدثنا عن رسم.",
+              "arz": "اتكلمنا عن رسمة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The call was fifteen minutes.",
+              "ar": "دام الاجتماع خمس عشرة دقيقة.",
+              "arz": "الاجتماع خد ربع ساعة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "It names the task, the person and the deadline.",
+          "ar": "تحدد الملاحظة المهمة والمسؤول والموعد.",
+          "arz": "بتقول المطلوب ومين هيعمله وإمتى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep1.u1.l8.quiz",
+    "lessonId": "ict.prep1.u1.l8",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which field is the best candidate for the primary key?",
+          "ar": "أي حقل أنسب للمفتاح الأساسي؟",
+          "arz": "أنهي خانة تنفع مفتاح أساسي أكتر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Item condition",
+              "ar": "حالة الأداة",
+              "arz": "حالة الأداة عاملة إيه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Item name",
+              "ar": "اسم الأداة",
+              "arz": "الاسم اللي بنقوله على الأداة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Unique equipment ID",
+              "ar": "رمز الأداة الفريد",
+              "arz": "رقم مختلف لكل أداة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The unique ID distinguishes every record even when names repeat.",
+          "ar": "يميّز الرمز الفريد السجلات حتى إن تكررت الأسماء.",
+          "arz": "الرقم المختلف يفرّق السجلات حتى لو الاسم اتكرر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep1.u1.l9.quiz",
+    "lessonId": "ict.prep1.u1.l9",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What filters this query’s rows?",
+          "ar": "ما الذي يرشّح الصفوف في هذا الاستعلام؟",
+          "arz": "إيه الشرط اللي بينقّي الصفوف في النتيجة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "How many shelves are pictured",
+              "ar": "عدد الرفوف المصوّرة",
+              "arz": "كام رف في الصورة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Whether the book is available",
+              "ar": "كون الكتاب متاحًا",
+              "arz": "الكتاب متاح ولا لأ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "How long the title is",
+              "ar": "طول العنوان",
+              "arz": "العنوان طوله قد إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The condition selects available books; the displayed fields specify what is shown about them.",
+          "ar": "يختار الشرط الكتب المتاحة، وتحدد حقول العرض ما يراه المستخدم عنها.",
+          "arz": "الشرط بيختار المتاح، والخانات اللي هتظهر بتقول إيه اللي هتشوفه عن الكتب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep1.u1.l10.quiz",
+    "lessonId": "ict.prep1.u1.l10",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which check tests that the filter works?",
+          "ar": "أي اختبار يتحقق من عمل التصفية؟",
+          "arz": "أنهي تجربة تقول إن الفلتر شغّال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Try one usable item and one broken item.",
+              "ar": "جرّب أداة صالحة وأخرى تالفة.",
+              "arz": "جرّب واحدة شغالة وواحدة بايظة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Change the project name.",
+              "ar": "غيّر اسم المشروع.",
+              "arz": "سمّي المشروع اسم تاني."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Make the text larger.",
+              "ar": "كبّر حجم الخط.",
+              "arz": "خلّي الخط أكبر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Two contrasting records let you check which item the filter includes and which it excludes.",
+          "ar": "يسمح اختلاف السجلين بالتأكد مما تشمله التصفية وما تستبعده.",
+          "arz": "السجلين المختلفين يبيّنوا الفلتر دخل إيه وطلّع إيه."
+        }
+      }
+    ]
+  }
+]

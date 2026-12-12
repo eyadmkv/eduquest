@@ -1,0 +1,622 @@
+[
+  {
+    "id": "ict.prep1.u1.l1",
+    "subjectId": "ict",
+    "gradeId": "prep-1",
+    "unitId": "ict.prep1.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Green technology",
+      "ar": "التكنولوجيا الخضراء",
+      "arz": "تكنولوجيا بتوفّر الموارد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a sensor can reduce waste and choose a way to check the effect."
+      ],
+      "ar": [
+        "اشرح كيف يقلّل المستشعر الهدر واختر وسيلة لقياس الأثر."
+      ],
+      "arz": [
+        "قول المستشعر يقلّل الهدر إزاي واختار طريقة تقيس الفرق."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A sensor measures a condition such as light or motion. A controller can use the reading to switch a device on only when needed. Compare resource use in similar conditions before and after a change.",
+          "ar": "يقيس المستشعر حالة كالضوء أو الحركة. ويتخذ المتحكم قرار التشغيل عند الحاجة بناءً على القراءة. قارن استهلاك الموارد في ظروف متقاربة قبل التغيير وبعده.",
+          "arz": "المستشعر بيقيس حاجة زي النور أو الحركة. المتحكّم ممكن يستعمل القراءة ويشغّل الجهاز وقت اللزوم بس. قارن الاستهلاك قبل وبعد في ظروف شبه بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A hallway light now stays on for fewer hours because it responds to motion. Compare electricity used in similar school weeks rather than the number of switches in the hallway.",
+          "ar": "صار مصباح الممر مضاءً لساعات أقل لاستجابته للحركة. قارن الكهرباء المستهلكة في أسابيع دراسية متشابهة بدل عدّ المفاتيح.",
+          "arz": "نور الطرقة بقى ينور ساعات أقل عشان بيستجيب للحركة. قارن الكهرباء اللي اتصرفت في أسابيع دراسية شبه بعض بدل عدّ المفاتيح."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "This compares the resource you meant to save under similar conditions.",
+          "ar": "تقارن هذه الطريقة المورد المقصود توفيره في ظروف متقاربة.",
+          "arz": "كده بتقارن الحاجة اللي عايز توفرها في ظروف شبه بعض."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep1.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep1.u1.l2",
+    "subjectId": "ict",
+    "gradeId": "prep-1",
+    "unitId": "ict.prep1.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Digital transformation in daily life",
+      "ar": "التحول الرقمي في الحياة اليومية",
+      "arz": "الخدمات الرقمية في يومنا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish digitizing a page from improving an entire service."
+      ],
+      "ar": [
+        "ميّز رقمنة صفحة من تطوير الخدمة بأكملها."
+      ],
+      "arz": [
+        "فرّق بين تحويل الورقة لملف وتغيير طريقة الخدمة كلها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Digitizing converts information to digital form. Digital transformation can redesign how people request, receive and track a service. A useful design also considers access for people who cannot easily get online.",
+          "ar": "تحوّل الرقمنة المعلومات إلى صيغة رقمية. وقد يعيد التحول الرقمي تصميم طلب الخدمة وتلقيها ومتابعتها. ويراعي التصميم سهولة الحصول عليها لمن يتعسر عليه الاتصال.",
+          "arz": "الرقمنة بتحوّل المعلومة لصورة رقمية. التحول الرقمي ممكن يغيّر طريقة طلب الخدمة واستلامها ومتابعتها. والتصميم الكويس يراعي الناس اللي النت صعب عليهم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Imagine a school library scans a request sheet. A larger redesign would let a pupil request a book, receive confirmation and see whether it is ready for pickup, while retaining a desk option.",
+          "ar": "تخيّل أن مكتبة المدرسة مسحت استمارة الطلب. وقد يتيح التطوير الأوسع طلب كتاب وتلقي تأكيد ومتابعة جاهزيته للاستلام مع بقاء خيار التعامل في المكتبة.",
+          "arz": "تخيّل المكتبة حوّلت استمارة الطلب لملف. التطوير الأكبر يخليك تطلب الكتاب ويجيلك تأكيد وتشوف بقى جاهز ولا لأ، ولسه تقدر تروح للمكتب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Submitting and tracking change how a service is used.",
+          "ar": "يغيّر الإرسال والمتابعة طريقة استخدام الخدمة.",
+          "arz": "الإرسال والمتابعة بيغيّروا الناس بتستخدم الخدمة إزاي."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep1.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep1.u1.l3",
+    "subjectId": "ict",
+    "gradeId": "prep-1",
+    "unitId": "ict.prep1.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Operating systems",
+      "ar": "أنظمة التشغيل",
+      "arz": "أنظمة بتشغّل الجهاز"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish the operating system from an application and from hardware."
+      ],
+      "ar": [
+        "ميّز نظام التشغيل من التطبيق والمكوّن المادي."
+      ],
+      "arz": [
+        "فرّق بين نظام التشغيل والبرنامج والقطعة اللي في الجهاز."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An operating system manages hardware resources and provides services that apps use. A drawing app is an application; a display is hardware. Similar jobs can look different on a phone and on a desktop.",
+          "ar": "يدير نظام التشغيل موارد المكونات المادية ويقدم خدمات تستفيد منها التطبيقات. برنامج الرسم تطبيق والشاشة مكوّن مادي. وقد تختلف واجهة العمل بين الهاتف والحاسوب المكتبي.",
+          "arz": "نظام التشغيل بيدير قطع الجهاز ويدي البرامج خدمات تشتغل بيها. برنامج الرسم تطبيق، والشاشة قطعة من الجهاز. نفس الوظيفة ممكن شكلها يبقى مختلف على الموبايل والكمبيوتر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "When two apps are open, each can request memory and file access. The system manages those requests; the individual apps perform their own tasks.",
+          "ar": "إذا كان تطبيقان مفتوحين فقد يطلب كل منهما ذاكرة أو فتح ملف. ينظم النظام الطلبات ويؤدي كل تطبيق وظيفته.",
+          "arz": "لو برنامجين مفتوحين ممكن الاتنين يطلبوا ذاكرة أو يفتحوا ملف. النظام ينظّم الطلبات وكل برنامج له شغله."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Allocating shared system resources is an operating-system task.",
+          "ar": "تخصيص الموارد المشتركة من وظائف نظام التشغيل.",
+          "arz": "توزيع موارد الجهاز بين البرامج من شغل النظام."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep1.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep1.u1.l4",
+    "subjectId": "ict",
+    "gradeId": "prep-1",
+    "unitId": "ict.prep1.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Software installation and peripherals",
+      "ar": "تثبيت البرامج وإزالتها والأجهزة الملحقة",
+      "arz": "تثبيت ومسح البرامج وتوصيل الأجهزة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish an installer from an installed app and check a peripheral safely."
+      ],
+      "ar": [
+        "ميّز المثبّت من التطبيق المثبّت وافحص توصيل الملحق بأمان."
+      ],
+      "arz": [
+        "فرّق ملف التثبيت من البرنامج بعد ما يتركّب واتأكد من توصيل الجهاز الملحق بأمان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Downloading saves a file; installing sets up an application so the operating system can run it. Get software only from a trusted, approved source. For a printer, check the connection and select the intended device; use system settings to remove an app when allowed.",
+          "ar": "يحفظ التنزيل ملفًا، ويهيئ التثبيت تطبيقًا ليشغّله النظام. احصل على البرامج من مصدر معتمد وموثوق، وتحقق من اتصال الطابعة واختيار الجهاز المقصود. وللإزالة استعمل إعدادات النظام حيث يسمح بذلك.",
+          "arz": "التنزيل بيحفظ ملف، والتثبيت بيجهّز برنامج عشان النظام يشغّله. نزّل من مصدر معتمد وموثوق. مع الطابعة شوف الاتصال واختار الطابعة الصح. لو مسموح تمسح برنامج، امسحه من إعدادات النظام."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A lab computer can see two printers. Before printing, choose the assigned printer and use a harmless test page with permission. Do not assume the highlighted printer is your group’s.",
+          "ar": "يتعرّف حاسوب المختبر على طابعتين. اختر المخصصة لفريقك واستخدم بإذن صفحة اختبار لا تحتوي على بيانات حساسة. ولا تفترض أن الخيار المحدد آليًا هو المقصود.",
+          "arz": "كمبيوتر المعمل شايف طابعتين. اختار طابعة فريقك وبعد الإذن جرّب صفحة عادية من غير بيانات حساسة. مش شرط الطابعة المختارة هي الصح."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The test verifies both the selection and the connection without exposing private data.",
+          "ar": "يتحقق الاختبار من الاختيار والاتصال دون كشف بيانات خاصة.",
+          "arz": "كده تتأكد من الاختيار والاتصال من غير ما تطلّع بيانات خاصة."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep1.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep1.u1.l5",
+    "subjectId": "ict",
+    "gradeId": "prep-1",
+    "unitId": "ict.prep1.u1",
+    "sortOrder": 5,
+    "title": {
+      "en": "Email",
+      "ar": "البريد الإلكتروني",
+      "arz": "رسائل البريد الإلكتروني"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify the parts of an email and check the recipient and attachment."
+      ],
+      "ar": [
+        "تعرّف أجزاء الرسالة وتحقق من المستلم والمرفق."
+      ],
+      "arz": [
+        "اعرف أجزاء الرسالة واتأكد بتتبعت لمين ومعاها إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The To field names the main recipients; a subject tells them what the email is about. The body gives the message and an attachment adds a file. Check addresses and file contents before sending.",
+          "ar": "يحدد حقل المستلم المخاطبين الرئيسيين، ويبيّن العنوان موضوع الرسالة. يتضمن المتن النص ويضيف المرفق ملفًا. تحقق من العناوين ومحتوى الملف قبل الإرسال.",
+          "arz": "خانة المستلم بتقول الرسالة لمين، والعنوان بيقول موضوعها. المتن فيه الكلام والمرفق ملف زيادة. راجع العناوين ومحتوى الملف قبل ما تبعت."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Prepare a practice email to a fictional teacher: subject “Library plan”, a one-sentence description of the work and one dummy document. Compare the actual file attached with the file you meant to attach.",
+          "ar": "جهّز بريدًا تدريبيًا لمعلم خيالي بعنوان «خطة المكتبة» ووصف في جملة وملف تجريبي. قارن المرفق الفعلي بما قصدت إرفاقه.",
+          "arz": "اعمل رسالة تدريب لمدرّس خيالي: العنوان «خطة المكتبة»، جملة بتشرح الشغل، وملف تجريبي. قارن اللي اترفق فعلًا باللي كنت عايز ترفقه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A sentence referring to an attachment does not add the file itself.",
+          "ar": "ذكر المرفق في النص لا يُرفق الملف تلقائيًا.",
+          "arz": "إنك تقول «مرفق» مش معناه الملف اترفق."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep1.u1.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep1.u1.l6",
+    "subjectId": "ict",
+    "gradeId": "prep-1",
+    "unitId": "ict.prep1.u1",
+    "sortOrder": 6,
+    "title": {
+      "en": "Cloud computing",
+      "ar": "الحوسبة السحابية",
+      "arz": "ملفات وشغل على السحابة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain cloud storage and choose an appropriate sharing permission."
+      ],
+      "ar": [
+        "اشرح التخزين السحابي واختر صلاحية مشاركة مناسبة."
+      ],
+      "arz": [
+        "قول التخزين السحابي معناه إيه واختار الناس تقدر تعمل إيه في الملف."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Cloud services run on remote computers and can store data or run applications. A shared link can have different audiences and permissions. Viewing and editing are separate rights; choose the smallest audience and access needed.",
+          "ar": "تعمل الخدمات السحابية على حواسيب بعيدة وتستضيف بيانات أو تطبيقات. وتختلف صلاحيات الروابط والجمهور الذي يصل إليها. المشاهدة غير التحرير، فاختر أضيق جمهور وصلاحية تحقق الغرض.",
+          "arz": "الخدمة السحابية شغالة على أجهزة بعيدة، وممكن تحفظ ملفات أو تشغّل برامج. الرابط ممكن يبقى لأشخاص وصلاحيات مختلفة. الفرجة غير التعديل، فافتحه لأقل ناس وصلاحيات تكفي المطلوب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Your group wants one classmate to read a draft but not change it. Share it only with that person as a viewer using a school-approved service. An edit link for anyone is too broad.",
+          "ar": "يريد الفريق أن يطّلع زميل واحد على المسودة دون تغييرها. شاركها مع الزميل وحده بصلاحية المشاهدة على خدمة مدرسية معتمدة. فرابط التحرير للجميع أوسع من الحاجة.",
+          "arz": "فريقك عايز زميل واحد يشوف المسودة من غير تعديل. ادّي الزميل وحده صلاحية مشاهدة على خدمة المدرسة. رابط تعديل لأي حد أكبر من المطلوب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Viewer access matches the read-only task and limits the audience.",
+          "ar": "توافق المشاهدة مهمة القراءة وتحصر الجمهور.",
+          "arz": "المشاهدة تكفي القراية وبتخلّي الملف مع الشخص المطلوب."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep1.u1.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep1.u1.l7",
+    "subjectId": "ict",
+    "gradeId": "prep-1",
+    "unitId": "ict.prep1.u1",
+    "sortOrder": 7,
+    "title": {
+      "en": "Google Meet and project coordination",
+      "ar": "جوجل ميت وإدارة مشروعك",
+      "arz": "جوجل ميت وتنظيم شغل الفريق"
+    },
+    "learningObjectives": {
+      "en": [
+        "Plan a group video call and record the decisions it produces."
+      ],
+      "ar": [
+        "خطط لمكالمة مرئية جماعية وسجّل قراراتها."
+      ],
+      "arz": [
+        "جهّز لاجتماع فيديو مع المجموعة واكتب اتفقتوا على إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Before a project call, decide its purpose and share the agenda with the intended participants only. Mute when not speaking where appropriate, present only the material the group needs, and finish with decisions, owners and deadlines.",
+          "ar": "حدّد غرض الاجتماع وأرسل جدول أعماله للمشاركين المقصودين فقط. اكتم الصوت عند عدم الكلام حيث يلزم، واعرض المطلوب وحده، ثم اختم بالقرارات والمسؤولين والمواعيد.",
+          "arz": "قبل الاجتماع حدّد هدفه وابعت النقط للناس اللي هتحضر بس. اقفل صوتك وقت ما تكون مش بتتكلم لو مناسب، واعرض الجزء المطلوب بس. اكتب مين هيعمل إيه وإمتى."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A class meeting ends with a diagram still unfinished. Record who will revise it and by when, and check that the action is understood before leaving.",
+          "ar": "انتهى اجتماع الفصل وفي الرسم عمل لم يكتمل. دوّن المكلف بمراجعته وموعدها، وتأكد من وضوح المهمة قبل الانصراف.",
+          "arz": "الاجتماع خلص ولسه الرسم مش جاهز. اكتب مين هيراجعه وإمتى، واتأكد إن المهمة واضحة قبل ما تقفل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "It names the task, the person and the deadline.",
+          "ar": "تحدد الملاحظة المهمة والمسؤول والموعد.",
+          "arz": "بتقول المطلوب ومين هيعمله وإمتى."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep1.u1.l7.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep1.u1.l8",
+    "subjectId": "ict",
+    "gradeId": "prep-1",
+    "unitId": "ict.prep1.u1",
+    "sortOrder": 8,
+    "title": {
+      "en": "Database design",
+      "ar": "تصميم قواعد البيانات",
+      "arz": "إزاي نصمم قاعدة بيانات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify fields, records and a key in a small database."
+      ],
+      "ar": [
+        "حدّد الحقول والسجلات والمفتاح في قاعدة صغيرة."
+      ],
+      "arz": [
+        "اعرف إيه الحقول والسجلات والمفتاح في قاعدة بسيطة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A record is one item’s data; a field is one property stored for each record. A primary key identifies a record uniquely. A database can enforce a field type and identify records by key. A text document can display a table without doing those jobs.",
+          "ar": "السجل بيانات عنصر واحد والحقل خاصية محفوظة لكل سجل. ويميّز المفتاح الأساسي كل سجل دون تكرار. ويمكن للقاعدة فرض نوع بيانات الحقل وتمييز السجلات بالمفتاح، بخلاف جدول للعرض في مستند نصي.",
+          "arz": "السجل بيانات عنصر واحد والحقل صفة بتتسجّل لكل عنصر. المفتاح الأساسي يميّز كل سجل ومايتكرّرش. قاعدة البيانات ممكن تفرض نوع الحقل وتعرف السجلات بالمفتاح، إنما جدول العرض في مستند مش نفس الشغل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A database table lists classroom equipment. Each row holds one item; fields include equipment ID, item name and condition. Two chairs can have the same name but need different IDs.",
+          "ar": "يسرد جدول معدات الفصل. في كل صف أداة واحدة، ومن حقوله رمز الأداة واسمها وحالتها. وقد يتساوى اسما كرسيين لكن رمزيهما مختلفان.",
+          "arz": "جدول معدات الفصل كل صف فيه أداة، وله خانات لرقمها واسمها وحالتها. كرسيين ممكن اسمهم واحد بس أرقامهم مختلفة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The unique ID distinguishes every record even when names repeat.",
+          "ar": "يميّز الرمز الفريد السجلات حتى إن تكررت الأسماء.",
+          "arz": "الرقم المختلف يفرّق السجلات حتى لو الاسم اتكرر."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep1.u1.l8.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep1.u1.l9",
+    "subjectId": "ict",
+    "gradeId": "prep-1",
+    "unitId": "ict.prep1.u1",
+    "sortOrder": 9,
+    "title": {
+      "en": "Database forms and queries",
+      "ar": "النماذج والاستعلامات",
+      "arz": "النماذج والأسئلة لقاعدة البيانات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a form from a query and predict what a query displays."
+      ],
+      "ar": [
+        "ميّز النموذج من الاستعلام وتوقّع ما يعرضه الاستعلام."
+      ],
+      "arz": [
+        "فرّق النموذج من الاستعلام وتوقّع إيه اللي هيطلع في النتيجة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A form helps people view or enter data. A query can select records that match a condition and show only chosen fields. Leaving a field out of a query’s display does not remove it from the stored table.",
+          "ar": "يساعد النموذج على عرض البيانات أو إدخالها. ويختار الاستعلام سجلات تطابق شرطًا ويمكنه عرض حقول بعينها. وعدم إظهار حقل في نتيجة الاستعلام لا يحذفه من الجدول المخزّن.",
+          "arz": "النموذج بيسهّل عرض البيانات أو إدخالها. الاستعلام يطلع سجلات حسب شرط، وممكن يظهر خانات معينة بس. لو خبيت خانة من النتيجة، هي مش اتمسحت من الجدول الأصلي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In a fictional library database, show title and shelf for books where availability is “yes”. Availability filters rows even when the result does not display that column.",
+          "ar": "في قاعدة مكتبة افتراضية اعرض العنوان والرف للكتب المتاحة فقط. يستعمل حقل الإتاحة لاختيار الصفوف حتى إن لم يظهر في النتيجة.",
+          "arz": "في مكتبة خيالية هات اسم الكتاب والرف للكتب اللي متاحة بس. خانة الإتاحة بتفلتر الصفوف حتى لو مش ظاهرة في النتيجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The condition selects available books; the displayed fields specify what is shown about them.",
+          "ar": "يختار الشرط الكتب المتاحة، وتحدد حقول العرض ما يراه المستخدم عنها.",
+          "arz": "الشرط بيختار المتاح، والخانات اللي هتظهر بتقول إيه اللي هتشوفه عن الكتب."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep1.u1.l9.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep1.u1.l10",
+    "subjectId": "ict",
+    "gradeId": "prep-1",
+    "unitId": "ict.prep1.u1",
+    "sortOrder": 10,
+    "title": {
+      "en": "Your digital project",
+      "ar": "مشروعك الرقمي",
+      "arz": "مشروعك بالتكنولوجيا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Plan a small project with an output, a checkpoint, a test and source credits."
+      ],
+      "ar": [
+        "خطّط لمشروع صغير له ناتج ونقطة مراجعة واختبار ونسب للمصادر."
+      ],
+      "arz": [
+        "رتّب مشروع صغير فيه نتيجة ومراجعة وتجربة ومصادر مذكورة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Choose a question and define a deliverable before picking tools. Set roles and dates, build a small first version, try it with sample data and revise it. Credit the sources you actually used and avoid collecting unnecessary personal data.",
+          "ar": "اختر سؤالًا وحدّد الناتج قبل اختيار الأدوات. وزّع الأدوار والمواعيد، وأنشئ نسخة أولى صغيرة ثم اختبرها ببيانات تجريبية ونقّحها. انسب المعلومات إلى مصادرها الفعلية وتجنّب جمع بيانات شخصية بلا حاجة.",
+          "arz": "اختار السؤال وقول هتسلّم إيه قبل ما تختار البرامج. وزّع الأدوار والمواعيد واعمل نسخة صغيرة وجرّبها ببيانات تجربة وعدّلها. اكتب المصادر اللي استخدمتها وماتجمعش بيانات الناس من غير احتياج."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For an equipment finder, draft a table of ten fictional items and a query for usable items. Test with one usable and one broken item and confirm that only the usable item appears.",
+          "ar": "لمشروع دليل المعدات، أنشئ جدولًا لعشر أدوات افتراضية واستعلامًا عن الصالح منها. اختبر بأداة صالحة وأخرى تالفة وتأكد من ظهور الصالحة وحدها.",
+          "arz": "لو المشروع دليل معدات، اعمل جدول بعشر أدوات من خيالك واستعلام للي شغّال. جرّب بحاجة شغالة وحاجة بايظة واتأكد إن الشغالة بس هي اللي بتظهر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two contrasting records let you check which item the filter includes and which it excludes.",
+          "ar": "يسمح اختلاف السجلين بالتأكد مما تشمله التصفية وما تستبعده.",
+          "arz": "السجلين المختلفين يبيّنوا الفلتر دخل إيه وطلّع إيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep1.u1.l10.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
