@@ -168,4 +168,5 @@ fun ContentPackEntity.toDomain() = ContentPack(
     installedAt = installedAt,
     itemCount = itemCount,
     warningCount = warningCount,
+    layoutVersion = layoutVersion,
 )

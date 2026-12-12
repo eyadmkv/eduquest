@@ -127,7 +127,7 @@
     <string name="result_score">%1$d of %2$d correct</string>
     <string name="result_note">Your answers are saved on this device.</string>
     <string name="result_xp_earned">+%1$d XP this practice</string>
-    <string name="result_xp_none">No new XP: these answers were already paid for.</string>
+    <string name="result_xp_none">No new XP this time. You already earned it for these questions.</string>
     <string name="result_level">Level %1$d</string>
     <string name="result_xp_total">%1$d XP</string>
     <string name="result_xp_to_next_level">%1$d XP to the next level</string>
@@ -321,4 +321,6 @@
     <string name="ob_stage_range">Grades %1$d–%2$d</string>
     <string name="error_load_title">Couldn\'t load this screen</string>
     <string name="error_load_body">Something went wrong while loading.</string>
+    <string name="packs_reimport_badge">Needs re-import</string>
+    <string name="packs_reimport_body">This pack was installed by an older version of the app and its questions are stored in a shape this version cannot use. Remove it and import it again to fix it. Nothing you answered has been deleted.</string>
 </resources>

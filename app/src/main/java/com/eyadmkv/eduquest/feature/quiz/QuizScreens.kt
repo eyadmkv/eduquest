@@ -470,12 +470,16 @@ fun ResultScreen(
             }
         }
 
-        item {
-            Text(
-                stringResource(R.string.result_review_title),
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.onSurface,
-            )
+        // A heading that says "look at these again" over "every question was correct" is a
+        // contradiction. With nothing to review, the heading goes and the sentence stands alone.
+        if (state.incorrect.isNotEmpty()) {
+            item {
+                Text(
+                    stringResource(R.string.result_review_title),
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+            }
         }
 
         if (state.incorrect.isEmpty()) {

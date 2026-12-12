@@ -186,4 +186,6 @@ data class ContentPack(
     val installedAt: Long,
     val itemCount: Int,
     val warningCount: Int,
+    /** The content layout this pack's rows were written with; older means it needs re-importing. */
+    val layoutVersion: Int = 0,
 )

@@ -543,13 +543,25 @@ private fun PackCard(pack: ContentPack, onRemove: () -> Unit) {
                 color = MaterialTheme.colorScheme.onSurface,
                 modifier = Modifier.weight(1f),
             )
-            if (pack.isSample) {
+            if (pack.layoutVersion < com.eyadmkv.eduquest.data.repository.CONTENT_LAYOUT_VERSION) {
+                // Honest, not silent: these rows were written by an older content layout and only
+                // the original pack file can produce correct ones.
+                Badge(stringResource(R.string.packs_reimport_badge), MaterialTheme.colorScheme.errorContainer, MaterialTheme.colorScheme.onErrorContainer)
+            } else if (pack.isSample) {
                 Badge(stringResource(R.string.packs_sample_badge), MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.colorScheme.onSecondaryContainer)
             } else if (pack.reviewStatus != ReviewStatus.APPROVED) {
                 Badge(stringResource(R.string.packs_draft_badge), MaterialTheme.colorScheme.surfaceContainerHigh, MaterialTheme.colorScheme.onSurfaceVariant)
             } else {
                 Badge(stringResource(R.string.packs_approved_badge), EduQuestTheme.colors.successContainer, EduQuestTheme.colors.onSuccessContainer)
             }
+        }
+        if (pack.layoutVersion < com.eyadmkv.eduquest.data.repository.CONTENT_LAYOUT_VERSION) {
+            Spacer(Modifier.height(Space.sm))
+            Text(
+                stringResource(R.string.packs_reimport_body),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurface,
+            )
         }
         Spacer(Modifier.height(Space.sm))
         MetaLabel(stringResource(R.string.packs_version, pack.packVersion))

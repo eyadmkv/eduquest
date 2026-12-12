@@ -58,6 +58,12 @@ data class ContentPackEntity(
     val installedAt: Long,
     val itemCount: Int,
     val warningCount: Int,
+    /**
+     * The content-layout version this pack's rows were written with. When the app changes how
+     * content is keyed, an older value means the rows are wrong in a way no migration can repair
+     * and the pack has to be imported again.
+     */
+    val layoutVersion: Int = 0,
     val warningSummary: String,
 )
 

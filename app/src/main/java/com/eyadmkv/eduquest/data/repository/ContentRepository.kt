@@ -64,6 +64,14 @@ class PackInstaller(
      */
     private fun scoped(packId: String, id: String): String = "$packId:$id"
 
+    /** A question's identity across the whole app: pack, quiz, then the authored id. */
+    private fun questionKey(packId: String, quizId: String, questionId: String): String =
+        "$packId:$quizId:$questionId"
+
+    /** An option's identity, which must also carry its question. */
+    private fun optionKey(packId: String, quizId: String, questionId: String, optionId: String): String =
+        "$packId:$quizId:$questionId:$optionId"
+
     suspend fun install(source: PackSource): InstallResult = withContext(Dispatchers.IO) {
         val report = validator.validate(source)
         val parsed = report.parsed
@@ -90,6 +98,7 @@ class PackInstaller(
             locales = manifest.locales.joinToString(","),
             isSample = manifest.isSample,
             installedAt = now,
+            layoutVersion = CONTENT_LAYOUT_VERSION,
             itemCount = report.itemCount,
             warningCount = report.warnings.size,
             warningSummary = report.warnings.joinToString("\n") { it.toString() },
@@ -166,7 +175,11 @@ class PackInstaller(
             quiz.questions.mapIndexed { index, question ->
                 QuestionEntity(
                     quizId = scoped(manifest.packId, quiz.id),
-                    id = scoped(manifest.packId, question.id),
+                    // A question id is only unique inside its quiz: the authored packs call them
+                    // q1, q2, q3 in every quiz. Scoping by pack alone made "pack:q1" mean every
+                    // first question in the pack, so attempts and XP for different questions
+                    // shared one identity. The quiz belongs in the id.
+                    id = questionKey(manifest.packId, quiz.id, question.id),
                     position = index,
                     type = question.type,
                     promptEn = question.prompt.en,
@@ -176,7 +189,7 @@ class PackInstaller(
                     explanationAr = question.explanation?.ar?.takeIf { it.isNotBlank() },
                     explanationArz = question.explanation?.arz?.takeIf { it.isNotBlank() },
                     correctOptionIds = question.correctOptionIds.joinToString(",") {
-                        scoped(manifest.packId, it)
+                        optionKey(manifest.packId, quiz.id, question.id, it)
                     },
                 )
             }
@@ -186,8 +199,8 @@ class PackInstaller(
                 question.options.mapIndexed { index, option ->
                     QuestionOptionEntity(
                         quizId = scoped(manifest.packId, quiz.id),
-                        questionId = scoped(manifest.packId, question.id),
-                        id = scoped(manifest.packId, option.id),
+                        questionId = questionKey(manifest.packId, quiz.id, question.id),
+                        id = optionKey(manifest.packId, quiz.id, question.id, option.id),
                         position = index,
                         textEn = option.text.en,
                         textAr = option.text.ar,
@@ -248,6 +261,15 @@ class AssetPackReader(private val assets: AssetManager) {
         return PackSource(files = files, assetPaths = assetPaths, totalBytes = totalBytes)
     }
 }
+
+/**
+ * How the current build keys content rows.
+ *
+ * Bumping it means every installed pack has to be imported again: rows written by an older
+ * layout cannot be repaired in place. Version 2 scopes question ids by quiz, because the old
+ * rows said every first question in a pack was the same question.
+ */
+const val CONTENT_LAYOUT_VERSION: Int = 2
 
 data class LessonDetail(
     val lesson: Lesson,
@@ -337,8 +359,17 @@ class ContentRepository(
     /** True when the bundled pack is missing or is a different version than what is installed. */
     suspend fun bundledPackNeedsInstall(bundledVersion: String, packId: String): Boolean {
         val installed = contentDao.pack(packId) ?: return true
-        return installed.packVersion != bundledVersion
+        return installed.packVersion != bundledVersion || installed.layoutVersion < CONTENT_LAYOUT_VERSION
     }
+
+    /**
+     * Packs whose rows were written by an older content layout, which the app cannot repair by
+     * itself: only the original pack JSON can produce correct rows. Bundled packs are re-imported
+     * on start, so anything still listed here was imported by the learner and needs to be
+     * brought back in. They are reported, never deleted.
+     */
+    fun stalePacks(): Flow<List<ContentPackEntity>> =
+        contentDao.packs().map { packs -> packs.filter { it.layoutVersion < CONTENT_LAYOUT_VERSION } }
 }
 
 /** Reads the version of the bundled pack without installing it. */

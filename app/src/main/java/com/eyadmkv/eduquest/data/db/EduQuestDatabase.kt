@@ -44,7 +44,7 @@ abstract class EduQuestDatabase : RoomDatabase() {
     abstract fun progressDao(): ProgressDao
 
     companion object {
-        const val VERSION = 1
+        const val VERSION = 2
         const val NAME = "eduquest.db"
 
         fun create(context: Context, name: String = NAME): EduQuestDatabase =
@@ -73,5 +73,19 @@ object EduQuestMigrations {
             "A migration that would drop learner rows must instead copy them into the new shape. " +
             "Destructive migration and destructive fallbacks are forbidden in release builds."
 
-    val ALL: Array<Migration> = emptyArray()
+    /**
+     * Version 2 adds `content_pack.layoutVersion`.
+     *
+     * The column records how a pack's rows were keyed. Question ids used to be scoped by pack
+     * alone, so every quiz's "q1" shared one identity; version 2 scopes them by quiz. Existing
+     * rows cannot be repaired in place, so they are marked stale here and re-imported from the
+     * pack JSON, which is the source of truth. No learner row is touched.
+     */
+    val MIGRATION_1_2: Migration = object : Migration(1, 2) {
+        override fun migrate(db: androidx.sqlite.db.SupportSQLiteDatabase) {
+            db.execSQL("ALTER TABLE content_pack ADD COLUMN layoutVersion INTEGER NOT NULL DEFAULT 0")
+        }
+    }
+
+    val ALL: Array<Migration> = arrayOf(MIGRATION_1_2)
 }

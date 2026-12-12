@@ -121,7 +121,7 @@
     <string name="result_score">%1$d من %2$d صح</string>
     <string name="result_note">إجاباتك متسجلة على الجهاز ده.</string>
     <string name="result_xp_earned">+%1$d نقطة خبرة في التدريب ده</string>
-    <string name="result_xp_none">مفيش نقاط جديدة: الإجابات دي كانت اتحسبت قبل كده.</string>
+    <string name="result_xp_none">مفيش نقاط جديدة المرة دي. إنت كسبتها خلاص للأسئلة دي.</string>
     <string name="result_level">المستوى %1$d</string>
     <string name="result_xp_total">%1$d نقطة خبرة</string>
     <string name="result_xp_to_next_level">فاضل %1$d نقطة خبرة للمستوى اللي بعده</string>
@@ -356,4 +356,6 @@
     <string name="ob_stage_range">الصفوف %1$d–%2$d</string>
     <string name="error_load_title">معرفناش نحمّل الشاشة دي</string>
     <string name="error_load_body">حصل خطأ وإحنا بنحمّل.</string>
+    <string name="packs_reimport_badge">محتاج يتستورد تاني</string>
+    <string name="packs_reimport_body">الحزمة دي اتستوردت بنسخة قديمة من التطبيق، وأسئلتها متخزنة بشكل النسخة دي ما بتستخدمهوش. شيلها واستوردها تاني عشان تتصلح. مفيش حاجة إنت جاوبتها اتشالت.</string>
 </resources>
