@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.applied-mathematics.2026",
+  "packVersion": "1.0.0",
+  "subject": "applied_mathematics",
+  "gradeId": "secondary-3",
+  "academicYear": "2026/2027",
+  "packTitle": {
+    "en": "Applied Mathematics - Secondary 3",
+    "ar": "الرياضيات التطبيقية - الصف الثالث الثانوي",
+    "arz": "الرياضيات التطبيقية - تالتة ثانوي"
+  },
+  "scopeSummary": "Applied mathematics for Secondary 3, covering the whole volume: statics (moments, coplanar forces, couples) and dynamics (motion in a straight line, applications of Newton laws, work, energy and power). The lesson list is the twelve lesson headings printed on the book contents page, in printed order; the lesson pages themselves have not been opened, so the teaching text is ours and the detail is not yet checked against the body pages.",
+  "coverageLevel": "the twelve printed lesson headings inside two parts and six units",
+  "sourceBook": {
+    "file": "applied_Mathematics_ARABIC_Sec3.pdf",
+    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+    "textLayer": "none (scanned images)",
+    "pagesRead": "the contents page (PDF 4) as an image",
+    "pagesNotRead": "the individual lesson pages",
+    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
+  },
+  "covered": {
+    "units": 6,
+    "lessons": 13,
+    "questions": 13,
+    "questionDepth": "one question per lesson; the three per lesson backfill is still to come",
+    "unitList": [
+      {
+        "id": "applied_mathematics.prep3.u1",
+        "title": {
+          "en": "Moments",
+          "ar": "العزوم",
+          "arz": "العزوم"
+        },
+        "lessonCount": 1,
+        "lessons": [
+          {
+            "id": "applied_mathematics.prep3.u1.l1",
+            "title": {
+              "en": "Moment of a force about a point",
+              "ar": "عزم قوة بالنسبة لنقطة",
+              "arz": "عزم قوة بالنسبة لنقطة"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "applied_mathematics.prep3.u2",
+        "title": {
+          "en": "Coplanar forces",
+          "ar": "القوى المستوية",
+          "arz": "القوى المستوية"
+        },
+        "lessonCount": 2,
+        "lessons": [
+          {
+            "id": "applied_mathematics.prep3.u2.l1",
+            "title": {
+              "en": "Resultant of coplanar parallel forces",
+              "ar": "محصلة القوى المتوازية المستوية",
+              "arz": "محصلة القوى المتوازية المستوية"
+            },
+            "questions": 1
+          },
+          {
+            "id": "applied_mathematics.prep3.u2.l2",
+            "title": {
+              "en": "Equilibrium of a system of coplanar forces",
+              "ar": "اتزان مجموعة من القوى المستوية",
+              "arz": "اتزان مجموعة من القوى المستوية"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "applied_mathematics.prep3.u3",
+        "title": {
+          "en": "Couples",
+          "ar": "الازدواجات",
+          "arz": "الازدواجات"
+        },
+        "lessonCount": 2,
+        "lessons": [
+          {
+            "id": "applied_mathematics.prep3.u3.l1",
+            "title": {
+              "en": "Couples",
+              "ar": "الازدواجات",
+              "arz": "الازدواجات"
+            },
+            "questions": 1
+          },
+          {
+            "id": "applied_mathematics.prep3.u3.l2",
+            "title": {
+              "en": "Resultant couple",
+              "ar": "الازدواج المحصل",
+              "arz": "الازدواج المحصل"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "applied_mathematics.prep3.u4",
+        "title": {
+          "en": "Motion in a straight line",
+          "ar": "الحركة في خط مستقيم",
+          "arz": "الحركة في خط مستقيم"
+        },
+        "lessonCount": 2,
+        "lessons": [
+          {
+            "id": "applied_mathematics.prep3.u4.l1",
+            "title": {
+              "en": "Differentiation of vector functions",
+              "ar": "تفاضل الدوال المتجهة",
+              "arz": "تفاضل الدوال المتجهة"
+            },
+            "questions": 1
+          },
+          {
+            "id": "applied_mathematics.prep3.u4.l2",
+            "title": {
+              "en": "Integration of vector functions",
+              "ar": "تكامل الدوال المتجهة",
+              "arz": "تكامل الدوال المتجهة"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "applied_mathematics.prep3.u5",
+        "title": {
+          "en": "Applications of Newton laws",
+          "ar": "تطبيقات على قوانين نيوتن للحركة",
+          "arz": "تطبيقات على قوانين نيوتن للحركة"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "applied_mathematics.prep3.u5.l1",
+            "title": {
+              "en": "Motion with variable mass or acceleration",
+              "ar": "حركة الأجسام متغيرة الكتلة أو العجلة",
+              "arz": "حركة الأجسام متغيرة الكتلة أو العجلة"
+            },
+            "questions": 1
+          },
+          {
+            "id": "applied_mathematics.prep3.u5.l2",
+            "title": {
+              "en": "Motion of connected bodies",
+              "ar": "حركة الأجسام المتصلة",
+              "arz": "حركة الأجسام المتصلة"
+            },
+            "questions": 1
+          },
+          {
+            "id": "applied_mathematics.prep3.u5.l3",
+            "title": {
+              "en": "Impulse and momentum",
+              "ar": "الدفع وكمية الحركة",
+              "arz": "الدفع وكمية الحركة"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "applied_mathematics.prep3.u6",
+        "title": {
+          "en": "Work, energy and power",
+          "ar": "الشغل والطاقة والقدرة",
+          "arz": "الشغل والطاقة والقدرة"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "applied_mathematics.prep3.u6.l1",
+            "title": {
+              "en": "Work",
+              "ar": "الشغل",
+              "arz": "الشغل"
+            },
+            "questions": 1
+          },
+          {
+            "id": "applied_mathematics.prep3.u6.l2",
+            "title": {
+              "en": "Energy",
+              "ar": "الطاقة",
+              "arz": "الطاقة"
+            },
+            "questions": 1
+          },
+          {
+            "id": "applied_mathematics.prep3.u6.l3",
+            "title": {
+              "en": "Power",
+              "ar": "القدرة",
+              "arz": "القدرة"
+            },
+            "questions": 1
+          }
+        ]
+      }
+    ]
+  },
+  "missing": [
+    {
+      "item": "the lesson body pages are not read yet",
+      "why": "the pack was built from the contents and heading pages, so the detail is ours",
+      "status": "named gap; the pack stays draft until the pages are read"
+    },
+    {
+      "item": "the printed worked examples and exercises are not reproduced",
+      "why": "printed matter that is not a lesson list",
+      "status": "read or known and deliberately not reproduced"
+    }
+  ],
+  "sourcesConsulted": [
+    "the book PDF named above, at the pages listed",
+    "the pack own page or heading notes kept while reading"
+  ],
+  "needsVerification": [
+    "figures, dates and values should be checked against the current print run before classroom use",
+    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
+    "the lesson body pages must be read before this pack leaves draft"
+  ],
+  "licence": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "teacherReviewed": false,
+  "teacherReviewNote": "no qualified teacher has reviewed this pack",
+  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry"
+}
