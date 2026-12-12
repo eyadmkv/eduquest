@@ -1,0 +1,932 @@
+[
+  {
+    "id": "hist.sec1.u1.l1",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Civilization and history",
+      "ar": "الحضارة والتاريخ",
+      "arz": "الحضارة والتاريخ"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a civilization from the study of its past."
+      ],
+      "ar": [
+        "التمييز بين الحضارة ودراسة تاريخها."
+      ],
+      "arz": [
+        "فرّق بين الحضارة ودراسة الحكاية اللي حصلت زمان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Civilization describes what people build and share over time: ways of governing, working, recording knowledge and expressing beliefs. History investigates past change using evidence. An irrigation canal is part of a civilization; a study of who built it and why is history.",
+          "ar": "تشمل الحضارة ما تبنيه المجتمعات وتتوارثه، من نظم الحكم والعمل إلى المعرفة والفنون. أما التاريخ فيدرس تغير المجتمعات في الماضي بالاستناد إلى الأدلة. فقناة الري أثر حضاري، ودراسة بنائها والغرض منها بحث تاريخي.",
+          "arz": "الحضارة هي الحاجات اللي الناس بتبنيها وبتتناقلها، زي نظم الحكم والشغل والمعرفة والفن. والتاريخ بيدرس اللي اتغيّر زمان من خلال الأدلة. الترعة أثر حضاري، إنما السؤال مين حفرها وليه ده بحث تاريخي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Finding workshops from different periods on the same site lets us ask what changed. New tools might suggest a change in technology, but they do not by themselves tell us how every worker lived.",
+          "ar": "إذا عُثر في موقع واحد على ورش من عصور مختلفة، أمكن السؤال عما تغيّر بينها. وقد تدل الأدوات الجديدة على تغير تقني، لكنها لا تكفي لمعرفة كيف عاش كل عامل.",
+          "arz": "لو لقينا ورش من عصور مختلفة في نفس المكان، نقدر نسأل إيه اللي اتغيّر. الأدوات الجديدة ممكن تبيّن إن طريقة الشغل اتطوّرت، بس مش هتقول لنا لوحدها كل عامل كان عايش إزاي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Dates put events in order; an explanation needs evidence linking them.",
+          "ar": "ترتّب التواريخ الأحداث، لكن تفسيرها يحتاج إلى دليل يربط بينها.",
+          "arz": "التواريخ ترتّب الأحداث. عشان تفسّرها لازم دليل يوصل بينها."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u1.l2",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Sources for studying civilizations",
+      "ar": "مصادر دراسة الحضارات",
+      "arz": "بنعرف الحضارات القديمة منين؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Assess sources by asking what each can and cannot show."
+      ],
+      "ar": [
+        "تقييم المصادر بتحديد ما تثبته وما لا تثبته."
+      ],
+      "arz": [
+        "اسأل كل مصدر يقدر يقولك إيه وإيه اللي مش دليل عليه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A primary source comes from the period or event being studied, such as a coin, an inscription or a witness account. A secondary source interprets earlier evidence. Neither is automatically correct: a royal inscription can show what rulers wanted people to believe without giving an impartial account.",
+          "ar": "ينتمي المصدر الأولي إلى العصر أو الحدث المدروس، مثل العملة أو النقش أو شهادة معاصر. ويفسّر المصدر الثانوي أدلة سابقة. ولا تضمن الصفة صحة المصدر؛ فقد يكشف نقش ملكي ما أراد الحاكم إعلانه دون أن يقدم رواية محايدة.",
+          "arz": "المصدر الأولي من نفس الزمن أو الحدث: عملة، نقش، أو شهادة واحد كان موجود. المصدر الثانوي بيفسّر أدلة أقدم. مش معنى إن النقش من وقت الحاكم إن كل كلامه محايد؛ ممكن يكون بيقول لنا الحاكم حب الناس تصدّق إيه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A trader’s receipt records one transaction. To estimate trade across an entire town, compare many records with objects recovered from shops, ports or homes.",
+          "ar": "يثبت إيصال تاجر وقوع معاملة واحدة. ولتقدير التجارة في بلدة كاملة، قارن سجلات متعددة بمكتشفات المتاجر والموانئ والمنازل.",
+          "arz": "إيصال تاجر يحكيلك عن بيعة واحدة. لو عايز تفهم تجارة البلد كلها، شوف إيصالات تانية وقارنها بالحاجات اللي لقوها في المحلات والمواني والبيوت."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two copies of the same account are not independent corroboration.",
+          "ar": "نسختان من الرواية نفسها لا تقدمان شاهدين مستقلين.",
+          "arz": "لو الاتنين ناقلين من نفس الحكاية، مايبقوش دليلين مستقلين."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u1.l3",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Factors behind the rise of civilizations",
+      "ar": "عوامل قيام الحضارات",
+      "arz": "إيه اللي ساعد الحضارات تقوم؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how geography and human choices interact."
+      ],
+      "ar": [
+        "تفسير تفاعل البيئة وقرارات الإنسان في قيام الحضارات."
+      ],
+      "arz": [
+        "وضّح تأثير البيئة وطريقة تصرّف الناس مع بعض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A floodplain can support farming, but water does not automatically create a state. People must organize planting and storage, manage shortages, exchange goods and settle disputes. Geography offers opportunities and constraints; social choices shape what communities do with them.",
+          "ar": "قد تتيح السهول الفيضية الزراعة، غير أن الماء وحده لا ينشئ دولة. لا بد من تنظيم الزراعة والتخزين، ومواجهة النقص، وتبادل السلع، وحل الخلافات. تتيح البيئة فرصًا وتفرض قيودًا، وتحدد اختيارات المجتمع كيفية التعامل معها.",
+          "arz": "الأرض اللي الفيضان بيرويها تنفع للزراعة، بس الماية لوحدها ماتعملش دولة. الناس محتاجة تنظم الزرع والتخزين، وتتصرف وقت النقص، وتتبادل البضاعة وتحل الخلافات. المكان بيدي فرص ويحط حدود، وطريقة الناس بتفرق في النتيجة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A harvest surplus can feed potters, builders and record keepers who do not farm full-time. Storing and distributing that surplus creates new tasks and can give power to whoever controls the stores.",
+          "ar": "قد يطعم فائض المحصول صناع الفخار والبنّائين والكتبة الذين لا يتفرغون للزراعة. ويؤدي تخزينه وتوزيعه إلى ظهور مهام جديدة، وقد يمنح من يدير المخازن نفوذًا.",
+          "arz": "زيادة المحصول تكفّي ناس مش شغلهم الزراعة طول الوقت، زي الفخّارين والبنّائين والكتبة. وتخزين الفائض وتوزيعه بيخلقوا شغل جديد، واللي ماسك المخازن ممكن يبقى له نفوذ."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A useful explanation links a condition to an outcome through an action people took.",
+          "ar": "يربط التفسير الجيد بين الظرف والنتيجة بفعل بشري واضح.",
+          "arz": "اربط الظرف بالنتيجة عن طريق حاجة الناس عملتها فعلًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u2.l1",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Milestones of ancient Egyptian history",
+      "ar": "ملامح من تاريخ مصر القديمة (الفرعونية)",
+      "arz": "محطات في تاريخ مصر القديمة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Put the three kingdoms in order and explain why period labels help."
+      ],
+      "ar": [
+        "ترتيب الدول الثلاث وبيان فائدة تقسيم التاريخ إلى عصور."
+      ],
+      "arz": [
+        "رتّب الدول التلاتة وافهم تقسيم العصور بيساعدك إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The Old, Middle and New Kingdoms were separated by periods when central authority weakened or fragmented. The sequence helps distinguish events centuries apart: the great Giza pyramids belong to the Old Kingdom, while Hatshepsut and Ramesses II belong to the New Kingdom.",
+          "ar": "تفصل بين الدولة القديمة والدولة الوسطى والدولة الحديثة فترات ضعف فيها الحكم المركزي أو انقسم. ويساعد ترتيب هذه العصور على التمييز بين أحداث تفصلها قرون؛ فأهرام الجيزة الكبرى من الدولة القديمة، بينما تنتمي حتشبسوت ورمسيس الثاني إلى الدولة الحديثة.",
+          "arz": "بين الدولة القديمة والوسطى والحديثة كانت فيه فترات الحكم المركزي ضعف أو البلد اتقسمت فيها. لما تعرف الترتيب مش هتحط أحداث بينها قرون جنب بعض؛ أهرام الجيزة من الدولة القديمة، وحتشبسوت ورمسيس التاني من الدولة الحديثة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Build a timeline with the kingdoms in order, then add a band between each pair for the intervening period. You can now place a process such as reunification at a boundary rather than treating each kingdom as a sudden change on a single day.",
+          "ar": "ارسم خطًا زمنيًّا للدول الثلاث بالترتيب، وضع شريطًا بين كل دولتين للفترة الفاصلة. يمكنك عندئذٍ وضع عملية مثل إعادة توحيد البلاد عند الانتقال بين عصرين بدل تصور أن كل دولة بدأت فجأة في يوم واحد.",
+          "arz": "ارسم الدول التلاتة على خط، وسيب حتة لفترات الانتقال بينهم. كده تقدر تحط إعادة توحيد البلد عند الانتقال من عصر لعصر بدل ما تتخيّل إن كل حاجة اتبدّلت في يوم واحد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "On a timeline, 2500 BCE comes before 1500 BCE.",
+          "ar": "على الخط الزمني تأتي سنة 2500 ق.م قبل سنة 1500 ق.م.",
+          "arz": "في السنين قبل الميلاد، 2500 تيجي قبل 1500 مش بعدها."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u2.l2",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Economic life",
+      "ar": "الحياة الاقتصادية",
+      "arz": "الزراعة والصناعة والتجارة في مصر القديمة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect agriculture, specialized crafts, transport and exchange."
+      ],
+      "ar": [
+        "ربط الزراعة بالحرف المتخصصة والنقل والتبادل."
+      ],
+      "arz": [
+        "اربط بين الزرع والحرف والنقل والتبادل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Ancient Egypt’s farms produced grain and other crops along the Nile. Harvests supported households and supplied workers who specialized in crafts, transport or administration. The river also carried goods between communities, which reduced the effort needed to move heavy loads overland.",
+          "ar": "أنتجت مزارع مصر القديمة الحبوب وغيرها من المحاصيل على امتداد النيل. وكانت المحاصيل تعيل الأسر وتوفر المؤن لمن تخصصوا في الحرف أو النقل أو الإدارة. كما حمل النهر السلع بين التجمعات، فخفّف عبء نقل الحمولات الثقيلة برًّا.",
+          "arz": "مزارع مصر القديمة على النيل كانت بتطلع حبوب ومحاصيل تانية. المحصول كان بيأكّل البيوت والناس اللي شغلها حِرف أو نقل أو إدارة. والنيل كان طريق للبضاعة بين البلدات، وده سهّل نقل الحمولات التقيلة بدل جرّها على البرّ."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A workshop that makes pottery needs clay, fuel and food for its workers. The jars can then be used in homes, in storehouses or for shipping. One craft therefore connects several parts of the economy instead of working on its own.",
+          "ar": "تحتاج ورشة الفخار إلى الطين والوقود وغذاء العاملين. ثم تُستخدم جرارها في المنازل والمخازن أو نقل السلع. تربط حرفة واحدة بذلك بين جوانب متعددة من الاقتصاد.",
+          "arz": "ورشة الفخار محتاجة طين ووقود وأكل للعمال. والجرار بتروح للبيوت أو المخازن أو يتنقل فيها بضاعة. حرفة واحدة كده ربطت كذا جزء من الاقتصاد ببعض."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an economic explanation, name what moves, who moves it and what makes the movement possible.",
+          "ar": "في التفسير الاقتصادي حدد ما يُنقل، ومن ينقله، وما يتيح نقله.",
+          "arz": "لما تشرح حركة بضاعة، قول إيه اللي بيتنقل ومين بينقله وإيه اللي سهّل نقله."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u2.l3",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Political and administrative life",
+      "ar": "الحياة السياسية والإدارية",
+      "arz": "الحكم وإدارة البلد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish the ruler from the offices that carried out government decisions."
+      ],
+      "ar": [
+        "التمييز بين الحاكم والأجهزة التي نفذت قرارات الحكم."
+      ],
+      "arz": [
+        "فرّق بين الحاكم والناس اللي بتنفّذ قرارات الحكم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The pharaoh stood at the head of the state, but one ruler could not count every delivery or supervise every district. Senior administrators coordinated services and projects. Local officials and scribes managed records and carried out tasks in different parts of the country.",
+          "ar": "ترأس الفرعون الدولة، لكنه لم يكن قادرًا على إحصاء كل توريد أو الإشراف على كل إقليم بنفسه. نسّق كبار المسؤولين الخدمات والمشروعات، وأدار مسؤولو الأقاليم والكتبة السجلات ونفذوا المهام في أنحاء البلاد.",
+          "arz": "الفرعون كان على رأس الدولة، بس مش هيعدّ كل شحنة ولا يراقب كل إقليم بنفسه. كبار المسؤولين كانوا بينظّموا المشاريع والخدمات، والموظفين المحليين والكتبة بيمسكوا السجلات وينفّذوا الشغل في أماكن مختلفة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Imagine grain collected from several villages. Scribes write down quantities and origins, local officials oversee deliveries, and administrators can compare supplies across districts. Records make it possible to check what actually arrived against what was expected.",
+          "ar": "تخيل جمع حبوب من قرى عدة. يدوّن الكتبة الكميات ومصادرها، ويشرف المسؤولون المحليون على التسليم، ويستطيع كبار الإداريين مقارنة المؤن بين الأقاليم. وتتيح السجلات مقارنة ما وصل بما كان متوقعًا.",
+          "arz": "تخيّل غلّة جاية من كذا قرية. الكاتب يدوّن الكمية والقرية، والمسؤول المحلي يتابع التسليم، والكبار يقدروا يقارنوا بين الأقاليم. من السجل تقدر تشوف اللي وصل فعلًا واللي كان المفروض يوصل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Separate authority to make a decision from the administrative work needed to carry it out.",
+          "ar": "ميّز بين سلطة اتخاذ القرار والعمل الإداري اللازم لتنفيذه.",
+          "arz": "خد بالك فيه فرق بين مين قرر ومين عمل الشغل عشان القرار يتنفّذ."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u2.l4",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "Social life",
+      "ar": "الحياة الاجتماعية",
+      "arz": "الناس وحياتهم اليومية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use different kinds of evidence to investigate daily life."
+      ],
+      "ar": [
+        "استخدام أدلة متنوعة لدراسة الحياة اليومية."
+      ],
+      "arz": [
+        "استخدم أكتر من نوع دليل عشان تفهم الناس كانت عايشة إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Occupation and status affected where people lived and what work they did. Farmers, officials, artisans and other groups did not leave equally detailed records, so surviving evidence can make wealthy households more visible than most families.",
+          "ar": "أثّرت المهنة والمكانة في مساكن الناس وأعمالهم. ولم يترك المزارعون والمسؤولون والحرفيون وغيرهم سجلات متساوية في التفصيل، لذلك قد تبدو الأسر الثرية أكثر حضورًا في الآثار الباقية من معظم الأسر.",
+          "arz": "الشغل ومكانة الواحد كانوا بيفرقوا في سكنه وطبيعة يومه. الفلاحين والموظفين والصنّاع ماسابوش سجلات بنفس التفاصيل، فعشان كده آثار الأغنيا ممكن تبان أكتر من آثار أغلب البيوت."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "To study meals in a settlement, compare bones and seeds from rubbish deposits with vessels from houses. A picture of a feast can show serving practices, but it does not tell you how often ordinary people ate that way.",
+          "ar": "لدراسة الطعام في تجمع سكاني قارن العظام والبذور من مخلفات المنازل بالأواني السكنية. وقد يبين رسم وليمة طريقة تقديم الطعام دون أن يبين مدى شيوعها في حياة الناس العاديين.",
+          "arz": "لو بتدرس الأكل في بلدة، قارن البذور والعظام اللي لقوها في المخلفات بالأواني اللي كانت في البيوت. رسمة عزومة تورّيك الأكل اتقدّم إزاي، بس ماتقولكش الناس العاديين كانوا بياكلوا كده كل قد إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Ask whose daily life a source can show and whose life it leaves out.",
+          "ar": "اسأل عن الفئات التي يصورها المصدر وتلك التي يغفلها.",
+          "arz": "اسأل المصدر بيورّيك يوم مين، ومين حكايته مش موجودة فيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u2.l5",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u2",
+    "sortOrder": 5,
+    "title": {
+      "en": "Religious life",
+      "ar": "الحياة الدينية",
+      "arz": "المعتقدات والشعائر في مصر القديمة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Interpret evidence of worship and beliefs about the afterlife."
+      ],
+      "ar": [
+        "تفسير أدلة العبادة ومعتقدات الحياة بعد الموت."
+      ],
+      "arz": [
+        "افهم آثار العبادة واللي بتقوله عن فكرة الحياة بعد الموت."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Ancient Egyptian worship varied by place and period. Temples were places for rituals and offerings, while many burials reflect beliefs about continued existence after death. Temple inscriptions and funerary objects therefore tell us about different religious settings.",
+          "ar": "تنوعت العبادة في مصر القديمة بتنوع المكان والعصر. وأُقيمت الشعائر وقدمت القرابين في المعابد، بينما تكشف مدافن كثيرة عن معتقدات الحياة بعد الموت. ولهذا تدل النقوش المعبدية ومقتنيات الدفن على سياقات دينية مختلفة.",
+          "arz": "العبادة في مصر القديمة ماكانتش شكل واحد في كل مكان وزمن. المعبد كان مكان للشعائر والقرابين، ومدافن كتير بتبيّن إن الناس آمنت بشكل من الحياة بعد الموت. نقش في معبد وحاجة جوّه مقبرة بيدلّوا على سياقين مختلفين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare a temple list of offerings with a grave containing vessels. The list helps explain ritual provision in the temple; the vessels may help explain burial practice. Do not infer a person’s private beliefs from an object alone.",
+          "ar": "قارن سجل قرابين في معبد بأوانٍ داخل مدفن. يساعد السجل على فهم ما قُدّم في الشعائر، وقد تساعد الأواني على فهم عادات الدفن. لا تستنتج معتقدات شخص الخاصة من قطعة أثرية واحدة.",
+          "arz": "قارن لستة قرابين في معبد بأواني في قبر. اللستة توضّح إيه اللي كانوا بيقدّموه في الطقوس، والأواني ممكن توضّح عادة دفن. قطعة واحدة مش كفاية عشان تعرف الشخص نفسه كان مؤمن بإيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An object’s location helps you distinguish evidence of temple worship from evidence of burial custom.",
+          "ar": "يساعد موضع العثور على القطعة في التمييز بين دليل العبادة في المعبد ودليل عادات الدفن.",
+          "arz": "المكان اللي لقوا فيه القطعة يساعدك تفرّق بين شعيرة في معبد وعادة دفن."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u2.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u2.l6",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u2",
+    "sortOrder": 6,
+    "title": {
+      "en": "Cultural and intellectual life",
+      "ar": "الحياة الثقافية والفكرية",
+      "arz": "الكتابة والمعرفة والفن"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect a medium of writing or art to its purpose."
+      ],
+      "ar": [
+        "ربط وسيلة الكتابة أو الفن بالغرض منها."
+      ],
+      "arz": [
+        "اربط بين الحاجة اللي كتبوا أو رسموا عليها والهدف منها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Writing served different jobs: a durable inscription could record a public claim for later generations, while papyrus was easier to carry or store for accounts and letters. Surviving works show mathematical, medical and artistic knowledge, though not every text survives equally well.",
+          "ar": "خدمت الكتابة أغراضًا مختلفة؛ فقد يحفظ نقش متين إعلانًا عامًا للأجيال، بينما يسهل حمل البردي أو تخزينه للحسابات والرسائل. وتكشف الأعمال الباقية عن معرفة حسابية وطبية وفنية، مع تفاوت فرص بقاء النصوص.",
+          "arz": "الكتابة كان ليها أكتر من وظيفة. نقش على حجر ممكن يحفظ إعلان للي جايين بعدين، والبردي أسهل في الحمل والتخزين للحسابات أو الجوابات. اللي وصل لنا بيبيّن معرفة في الحساب والطب والفن، بس مش كل النصوص عندها نفس فرصة البقاء."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A list of rations and a carved scene are both records, yet they answer different questions. The list can show amounts and names; the scene can show how officials chose to represent a ceremony.",
+          "ar": "قائمة الحصص ومشهد منحوت كلاهما سجل، لكنهما يجيبان عن أسئلة مختلفة. تبين القائمة المقادير والأسماء، وقد يكشف المشهد كيف اختار المسؤولون تصوير مراسم معينة.",
+          "arz": "كشف الحصص والمشهد المحفور الاتنين دليل، بس كل واحد بيجاوب على سؤال مختلف. الكشف يديك أرقام وأسامي، والمشهد ممكن يبيّن المسؤولين حبّوا يصوّروا المراسم إزاي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "What survives is not a complete inventory of what people knew or wrote.",
+          "ar": "ما بقي من الآثار ليس حصرًا كاملًا لما عرفه الناس أو كتبوه.",
+          "arz": "اللي وصل لنا مش كل اللي الناس عرفته أو كتبته."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u2.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u3.l1",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Civilization of ancient Mesopotamia",
+      "ar": "حضارة بلاد العراق القديم",
+      "arz": "حضارة بلاد الرافدين"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect the Tigris and Euphrates to urban life and written administration."
+      ],
+      "ar": [
+        "ربط نهري دجلة والفرات بالحياة في المدن والإدارة المكتوبة."
+      ],
+      "arz": [
+        "اربط بين دجلة والفرات ونشأة المدن وتسجيل حساباتها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Mesopotamia refers to lands associated with the Tigris and Euphrates. In the south, irrigation helped sustain large settlements such as Ur and Uruk. Cities needed ways to organize water, manage stored goods and record obligations; clay tablets with cuneiform writing preserve evidence of those tasks.",
+          "ar": "تشير بلاد الرافدين إلى الأراضي المرتبطة بدجلة والفرات. وفي الجنوب ساعد الري على إعالة تجمعات كبيرة مثل أور وأوروك. واحتاجت المدن إلى تنظيم المياه وإدارة المخزون وتسجيل الالتزامات، وحفظت الألواح الطينية المسمارية دلائل على ذلك.",
+          "arz": "بلاد الرافدين مرتبطة بنهري دجلة والفرات. في الجنوب الري ساعد مدن زي أور وأوروك تكبر. المدن احتاجت تنظم الماية وتدير المخازن وتكتب اللي على كل واحد، والألواح الطينية بالخط المسماري سابت لنا دليل على الشغل ده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A tablet listing grain deliveries shows accounting. A collection of laws, such as Hammurabi’s, serves a different purpose: it records norms and penalties. It does not prove judges applied every rule in every dispute.",
+          "ar": "يبين لوح بتوريدات الحبوب نشاطًا حسابيًّا. أما مجموعة قوانين مثل شريعة حمورابي فلها غرض آخر: تسجل أحكامًا وعقوبات، ولا تثبت أن القضاة طبقوا كل حكم في كل نزاع.",
+          "arz": "لوح عليه كميات غلّة يورّيك الحسابات. لكن مجموعة قوانين زي شريعة حمورابي بتسجّل أحكام وعقوبات. وجود الحكم مكتوب مش دليل إن كل قاضي نفّذه في كل خلاف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Mesopotamia names a region with many societies over time, not one unchanging state.",
+          "ar": "بلاد الرافدين اسم منطقة قامت فيها مجتمعات متعددة عبر الزمن، لا اسم دولة واحدة ثابتة.",
+          "arz": "بلاد الرافدين اسم منطقة عاش فيها ناس ودول مختلفة مع الزمن، مش دولة واحدة فضلت زي ما هي."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u3.l2",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Phoenician civilization",
+      "ar": "حضارة فينيقيا",
+      "arz": "فينيقيا ومدنها البحرية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how coastal trade spread goods and writing practices."
+      ],
+      "ar": [
+        "تفسير دور التجارة الساحلية في انتقال السلع وممارسات الكتابة."
+      ],
+      "arz": [
+        "اشرح التجارة البحرية نقلت البضاعة وطريقة الكتابة إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Phoenician cities such as Tyre and Sidon developed along the eastern Mediterranean coast. Their sailors linked ports and carried goods and ideas between communities. These cities shared related language and practices but were not simply one unified empire.",
+          "ar": "نشأت مدن فينيقية مثل صور وصيدا على الساحل الشرقي للبحر المتوسط. وربط بحارتها الموانئ ونقلوا السلع والأفكار بين المجتمعات. واشتركت هذه المدن في اللغة وممارسات متقاربة، لكنها لم تكن إمبراطورية موحدة واحدة.",
+          "arz": "مدن فينيقيا زي صور وصيدا قامت على الساحل الشرقي للمتوسط. البحّارة وصلوا مواني ببعض ونقلوا بضاعة وأفكار بين الناس. المدن كان بينهم لغة وعادات قريبة، لكن مش معناها إنهم كانوا دولة واحدة موحّدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Merchants and craftspeople need practical ways to label and record goods. The Phoenician alphabet used signs principally for consonants; it spread through contacts and was adapted by other peoples. Greek writing, for example, adapted some signs to record vowels.",
+          "ar": "يحتاج التجار والحرفيون إلى وسائل عملية لتسمية السلع وتسجيلها. استخدمت الأبجدية الفينيقية رموزًا للصوامت في الأساس، وانتقلت بالاتصال بين الشعوب التي عدّلتها. ومن الأمثلة تكييف اليونانيين بعض العلامات لتمثيل الحركات الصوتية.",
+          "arz": "التاجر والصانع محتاجين يكتبوا اسم البضاعة ويسجّلوا حسابها. حروف الفينيقيين كانت في الأساس للأصوات الساكنة. الطريقة انتقلت لما الناس اتعاملت مع بعض، وكل شعب قدر يعدّلها؛ اليونانيين استخدموا شوية علامات عشان تكتب أصوات المدّ والحركات."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Trade can spread a technology without the trading cities conquering its users.",
+          "ar": "قد تنشر التجارة وسيلةً تقنية دون أن تستولي المدن التجارية على المناطق التي تستخدمها.",
+          "arz": "ممكن فكرة تنتشر بالتجارة عادي من غير ما المدن التجارية تحكم البلاد اللي استخدمتها."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u4.l1",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Greek civilization and its intellectual influence",
+      "ar": "الحضارة اليونانية (الإغريقية) رائدة الفكر والثقافة الغربية",
+      "arz": "اليونان القديمة وتأثيرها في الفكر والثقافة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish Greek city-states and identify the limits of Athenian participation."
+      ],
+      "ar": [
+        "التمييز بين دول المدن اليونانية وحدود المشاركة في أثينا."
+      ],
+      "arz": [
+        "فرّق بين دول المدن اليونانية واعرف مين كان بيشارك في حكم أثينا."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Ancient Greece included independent city-states such as Athens and Sparta, with different ways of governing. In classical Athens, eligible male citizens could take part in the assembly. Women, enslaved people and resident foreigners did not have that political right.",
+          "ar": "ضمت اليونان القديمة دول مدن مستقلة مثل أثينا وإسبرطة اختلفت نظم حكمها. وفي أثينا الكلاسيكية شارك المواطنون الذكور المؤهلون في الجمعية، دون النساء والمستعبَدين والأجانب المقيمين.",
+          "arz": "اليونان القديمة كان فيها مدن مستقلة زي أثينا وإسبرطة، وكل واحدة ليها طريقة حكم. في أثينا الكلاسيكية الرجالة اللي ليهم صفة المواطن كانوا يشاركوا في الجمعية. الستات والمستعبدين والأجانب المقيمين ماكانش ليهم الحق السياسي ده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Greek thinkers asked questions about evidence, virtue and government, while dramatists used plays to examine civic conflicts. These contributions influenced later societies, but describing them does not mean every city followed Athenian practice.",
+          "ar": "ناقش مفكرون يونانيون الأدلة والفضيلة والحكم، وتناول كتّاب المسرح خلافات المجتمع في أعمالهم. أثّرت هذه المساهمات في مجتمعات لاحقة، لكن ذلك لا يعني أن كل مدينة اتبعت نظام أثينا.",
+          "arz": "مفكرين يونانيين سألوا عن الدليل والأخلاق والحكم، وكتّاب المسرح عرضوا خلافات المجتمع في المسرحيات. ده أثّر على ناس جم بعدهم، بس مش معناه إن كل مدينة كانت ماشية بطريقة أثينا."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Ask who counted as a citizen before comparing ancient participation with modern democracy.",
+          "ar": "اسأل مَن عُدّ مواطنًا قبل مقارنة المشاركة القديمة بالديمقراطية الحديثة.",
+          "arz": "قبل ما تقارن بديمقراطية دلوقتي، اسأل مين أصلًا كان محسوب مواطن وقتها."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u4.l2",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Egypt under the Ptolemies",
+      "ar": "مصر تحت حكم البطالمة",
+      "arz": "مصر في حكم البطالمة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why Alexandria mattered and how rule combined continuity and change."
+      ],
+      "ar": [
+        "تفسير أهمية الإسكندرية ومظاهر الاستمرار والتغير في حكم البطالمة."
+      ],
+      "arz": [
+        "فسّر أهمية إسكندرية وإيه اللي اتغيّر أو فضل من قبل البطالمة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "After Alexander’s death, Ptolemy established control in Egypt and later took the title of king. The dynasty governed from Alexandria, a port that linked the Nile valley and Mediterranean commerce. Greek became important in administration, while Egyptian temples and many Egyptian customs continued.",
+          "ar": "بسط بطليموس سيطرته على مصر بعد وفاة الإسكندر ثم اتخذ لقب الملك. وحكمت أسرته من الإسكندرية، الميناء الذي وصل وادي النيل بتجارة المتوسط. وازدادت أهمية اليونانية في الإدارة، فيما استمرت المعابد المصرية وكثير من العادات المحلية.",
+          "arz": "بعد موت الإسكندر، بطليموس بسط حكمه في مصر وبعدين أخد لقب ملك. أسرته حكمت من إسكندرية، والمينا هناك وصل وادي النيل بتجارة المتوسط. اليوناني بقى مهم في الإدارة، بس المعابد والعادات المصرية ماختفتش."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Alexandria drew scholars as well as traders. A temple record written for local priests and an administrative document in Greek might come from the same reign. Together they show different institutions operating in the same society.",
+          "ar": "جذبت الإسكندرية العلماء إلى جانب التجار. وقد يرجع سجل معبد موجّه إلى كهنته ووثيقة إدارية باليونانية إلى العهد نفسه، فيكشفان عن مؤسسات مختلفة تعمل داخل مجتمع واحد.",
+          "arz": "إسكندرية جذبت ناس بتدرس وتبحث زي ما جذبت التجار. ممكن تلاقي ورقة معبد للكهنة وورقة إدارة باليوناني من نفس العهد. الاتنين بيورّوك إن أكتر من مؤسسة وطريقة شغل كانوا موجودين مع بعض."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Continuity does not mean nothing changed. Name one practice that persisted and one that became more prominent.",
+          "ar": "الاستمرار لا يعني غياب التغير. اذكر ممارسة استمرت وأخرى اتسع دورها.",
+          "arz": "لما تقول حاجة استمرت مش معناها كل حاجة فضلت زي ما هي. هات حاجة كملت وحاجة دورها كبر."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u4.l3",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u4",
+    "sortOrder": 3,
+    "title": {
+      "en": "Roman civilization",
+      "ar": "الحضارة الرومانية",
+      "arz": "روما من الجمهورية للإمبراطورية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare the Republic and Empire and explain the uses of public infrastructure."
+      ],
+      "ar": [
+        "مقارنة الجمهورية بالإمبراطورية وتفسير وظائف المنشآت العامة."
+      ],
+      "arz": [
+        "قارن الجمهورية بالإمبراطورية وافهم الطرق والمنشآت كانت بتخدم إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Rome developed from a city to a Mediterranean power. Under the Republic, elected magistrates, assemblies and the Senate shared political roles unequally. In the imperial period the emperor held dominant power, although institutions such as the Senate remained.",
+          "ar": "تحولت روما من مدينة إلى قوة في البحر المتوسط. وفي الجمهورية أدّى الحكام المنتخبون والمجالس ومجلس الشيوخ أدوارًا سياسية متفاوتة. وفي العصر الإمبراطوري تركزت السلطة العليا بيد الإمبراطور مع بقاء مؤسسات مثل مجلس الشيوخ.",
+          "arz": "روما بدأت مدينة وبقت قوة في البحر المتوسط. وقت الجمهورية كان فيه مسؤولين بيتنتخبوا ومجالس ومجلس شيوخ، بس مش كلهم بنفس السلطة. في الإمبراطورية السلطة الأكبر بقت مع الإمبراطور، مع إن مجلس الشيوخ فضل موجود."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Roads carried officials, letters and goods. Aqueducts conveyed water to urban areas. These structures show how engineering helped a growing state connect places and support city life.",
+          "ar": "حملت الطرق المسؤولين والرسائل والسلع، ونقلت القنوات المياه إلى المناطق الحضرية. وتبيّن تلك المنشآت كيف أتاحت الهندسة للدولة ربط الأماكن ودعم الحياة في المدن.",
+          "arz": "الطرق كانت بتنقل مسؤولين وجوابات وبضاعة. قنوات الماية كانت بتوصلها للمدن. المنشآت دي بتبيّن إزاي الهندسة ساعدت الدولة تربط الأماكن ببعض وتخدم سكان المدن."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The same institution can still exist after its power changes. Distinguish the presence of the Senate from who held dominant authority.",
+          "ar": "قد تبقى المؤسسة بعد تغير سلطتها؛ فميّز بين وجود مجلس الشيوخ وبين صاحب السلطة الغالبة.",
+          "arz": "المجلس ممكن يفضل موجود بس سلطته تتغيّر. افصل بين وجود مجلس الشيوخ ومين كان صاحب القرار الأقوى."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u4.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "hist.sec1.u4.l4",
+    "subjectId": "history",
+    "gradeId": "secondary-1",
+    "unitId": "hist.sec1.u4",
+    "sortOrder": 4,
+    "title": {
+      "en": "Egypt under Roman rule",
+      "ar": "مصر تحت حكم الرومان",
+      "arz": "مصر في حكم الرومان"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why Rome valued Egypt and place key changes in order."
+      ],
+      "ar": [
+        "تفسير أهمية مصر لروما وترتيب التحولات الأساسية."
+      ],
+      "arz": [
+        "فسّر مصر كانت مهمة لروما ليه ورتّب أهم التحولات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Rome annexed Egypt in 30 BCE after the end of Ptolemaic rule. Egypt became a province governed on behalf of the emperor. Its agriculture supplied valuable grain, while Alexandria remained a port connecting Egypt with the Mediterranean.",
+          "ar": "ضمت روما مصر سنة 30 ق.م بعد نهاية الحكم البطلمي. وأصبحت مصر ولاية تُدار نيابة عن الإمبراطور. ووفرت زراعتها حبوبًا مهمة، وظلت الإسكندرية ميناء يصل مصر بالبحر المتوسط.",
+          "arz": "روما ضمّت مصر سنة 30 قبل الميلاد بعد نهاية حكم البطالمة. مصر بقت ولاية بيتدار حكمها باسم الإمبراطور. الأرض كانت بتنتج غلّة مهمة، وإسكندرية فضلت مينا بيربط مصر بالمتوسط."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Taxation and grain shipments left administrative records. In later centuries, Christianity spread in Egypt, and the treatment of Christian communities changed over time. Put these developments on a timeline instead of assuming that the first century and late antiquity were alike.",
+          "ar": "تركت الضرائب وشحنات الحبوب سجلات إدارية. وفي القرون اللاحقة انتشرت المسيحية في مصر وتغيّرت معاملة جماعاتها بمرور الوقت. ضع هذه التحولات على خط زمني بدل افتراض تماثل القرن الأول والعصور القديمة المتأخرة.",
+          "arz": "الضرايب وشحنات الغلّة سابوا وراهم ورق إداري. في قرون بعد كده المسيحية انتشرت في مصر، وطريقة التعامل مع المسيحيين اتغيّرت مع الوقت. حط ده على خط زمني بدل ما تتصوّر إن أول الحكم الروماني وآخره كانوا زي بعض."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Keep annexation, provincial administration and later religious change distinct; they answer different historical questions.",
+          "ar": "ميّز بين الضم وإدارة الولاية والتحول الديني اللاحق؛ فلكل منها سؤال تاريخي مختلف.",
+          "arz": "الضم حاجة، وإدارة الولاية حاجة تانية، والتغيّر الديني بعدين حاجة تالتة. ماتحطّهمش كأنهم حدث واحد."
+        }
+      }
+    ],
+    "quizIds": [
+      "hist.sec1.u4.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
