@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "phil.sec1.u1.l1.quiz",
+    "lessonId": "phil.sec1.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action mainly involves planning?",
+          "ar": "أي فعل يعتمد أساسًا على التخطيط؟",
+          "arz": "أنهي فعل فيه تخطيط بالأساس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Set a study schedule for next week.",
+              "ar": "ضع جدول مذاكرة للأسبوع المقبل.",
+              "arz": "رتّب هتذاكر إيه الأسبوع الجاي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Recall a past exam.",
+              "ar": "تذكّر امتحانًا سابقًا.",
+              "arz": "افتكر امتحان فات."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Notice a loud sound.",
+              "ar": "لاحظ صوتًا مرتفعًا.",
+              "arz": "لاحظ صوت عالي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A plan organizes actions before they happen.",
+          "ar": "تنظم الخطة الأفعال قبل وقوعها.",
+          "arz": "الخطة بترتّب اللي هتعمله قبل ما يحصل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l2.quiz",
+    "lessonId": "phil.sec1.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which response uses a scientific approach?",
+          "ar": "أي استجابة تستخدم أسلوبًا علميًّا؟",
+          "arz": "أنهي رد ماشي بطريقة علمية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Repeat the test while changing only the light.",
+              "ar": "أعد الاختبار مع تغيير الضوء فقط.",
+              "arz": "كرّر التجربة وغيّر النور بس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Take a coincidence as proof.",
+              "ar": "عدّ المصادفة دليلًا.",
+              "arz": "اعتبر الصدفة دليل أكيد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Accept what a neighbor guessed.",
+              "ar": "اقبل تخمين الجار.",
+              "arz": "صدّق تخمين الجار."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The comparison controls an important variable and checks an observable result.",
+          "ar": "تضبط المقارنة متغيرًا مهمًّا وتختبر نتيجة قابلة للملاحظة.",
+          "arz": "المقارنة بتظبط عامل مهم وبتختبر نتيجة نقدر نشوفها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l3.quiz",
+    "lessonId": "phil.sec1.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is mainly a question of values?",
+          "ar": "أي سؤال يتعلق أساسًا بالقيم؟",
+          "arz": "أنهي سؤال عن القيم في الأساس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "How much rain fell?",
+              "ar": "كم بلغ الهطول؟",
+              "arz": "المطر نزل قد إيه؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "What is a fair way to share shortages?",
+              "ar": "ما الطريقة العادلة لتوزيع أثر النقص؟",
+              "arz": "نقسّم أثر النقص إزاي بعدل؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When did the gauge break?",
+              "ar": "متى تعطل المقياس؟",
+              "arz": "جهاز القياس باظ إمتى؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Fairness calls for a value judgment supported by reasons.",
+          "ar": "العدل يتطلب حكمًا قيميًّا مؤيدًا بالأسباب.",
+          "arz": "السؤال عن العدل محتاج حكم على القيمة وسبب يبرّره."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l4.quiz",
+    "lessonId": "phil.sec1.u1.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action is mainly critical thinking?",
+          "ar": "أي فعل يمثل تفكيرًا ناقدًا بالأساس؟",
+          "arz": "أنهي فعل أقرب للتفكير الناقد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Listing unusual uses for a box",
+              "ar": "ذكر استخدامات غير مألوفة لصندوق",
+              "arz": "تطلّع استخدامات جديدة لصندوق"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Comparing wait-time data for two proposals",
+              "ar": "مقارنة بيانات الانتظار لمقترحين",
+              "arz": "تقارن أرقام الانتظار لحلّين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Drawing four imagined designs",
+              "ar": "رسم أربعة تصميمات متخيلة",
+              "arz": "ترسم أربع أفكار من خيالك"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The comparison checks which proposal performs better against evidence.",
+          "ar": "تفحص المقارنة أداء المقترحين بالاستناد إلى الأدلة.",
+          "arz": "المقارنة بتشوف أنهي اقتراح نتيجته أحسن بالأرقام."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l5.quiz",
+    "lessonId": "phil.sec1.u1.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the Greek origin of the word philosophy establish?",
+          "ar": "ماذا يثبت الأصل اليوناني لكلمة الفلسفة؟",
+          "arz": "أصل كلمة فلسفة من اليوناني يثبت إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The origin of the name",
+              "ar": "أصل الاسم",
+              "arz": "الكلمة جت منين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The absence of earlier reflection",
+              "ar": "غياب التأمل السابق",
+              "arz": "إن محدش فكّر قبلها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The date of every early argument",
+              "ar": "تاريخ كل حجة قديمة",
+              "arz": "تاريخ كل حجة اتقالت زمان"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Etymology explains the word’s history, not all intellectual history.",
+          "ar": "يشرح الاشتقاق تاريخ الكلمة لا تاريخ الفكر كله.",
+          "arz": "أصل الكلمة بيشرح سيرة الاسم، مش سيرة الفكر كله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l6.quiz",
+    "lessonId": "phil.sec1.u1.l6",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which response begins philosophical inquiry?",
+          "ar": "أي استجابة تبدأ فحصًا فلسفيًّا؟",
+          "arz": "أنهي رد يبدأ فحص فلسفي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Repeat the rule from memory.",
+              "ar": "ردد القاعدة من الذاكرة.",
+              "arz": "ردّد القاعدة زي ما حفظتها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ask what makes the rule fair and test that reason.",
+              "ar": "اسأل ما الذي يجعل القاعدة عادلة واختبر السبب.",
+              "arz": "اسأل إيه اللي يخلي القاعدة عادلة واختبر السبب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Change the subject.",
+              "ar": "غيّر الموضوع.",
+              "arz": "اتكلّم في موضوع تاني."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Clarifying the idea and testing a reason goes beyond stating a belief.",
+          "ar": "توضيح الفكرة واختبار سببها يتجاوزان مجرد إعلان الاعتقاد.",
+          "arz": "لما توضّح الفكرة وتختبر السبب بتعمل أكتر من إنك تقول رأيك."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l7.quiz",
+    "lessonId": "phil.sec1.u1.l7",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which question belongs mainly to epistemology?",
+          "ar": "أي سؤال ينتمي أساسًا إلى مبحث المعرفة؟",
+          "arz": "أنهي سؤال عن المعرفة بالأساس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "What exists independently of us?",
+              "ar": "ما الموجود استقلالًا عنا؟",
+              "arz": "إيه اللي موجود سواء عرفنا عنه أو لأ؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "What makes a decision morally right?",
+              "ar": "ما الذي يجعل القرار صائبًا أخلاقيًّا؟",
+              "arz": "إيه اللي يخلي القرار صح من ناحية الأخلاق؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When is a witness’s account enough to count as knowledge?",
+              "ar": "متى تكفي شهادة شاهد لنعد النتيجة معرفة؟",
+              "arz": "إمتى كلام الشاهد يكفي عشان نقول إننا عارفين؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "It asks what justifies accepting a claim as knowledge.",
+          "ar": "يسأل عما يبرر اعتبار الادعاء معرفة.",
+          "arz": "بيسأل إيه اللي يبرر إننا ناخد الكلام على إنه معرفة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l8.quiz",
+    "lessonId": "phil.sec1.u1.l8",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action makes a public disagreement easier to assess?",
+          "ar": "أي إجراء يجعل تقييم خلاف عام أيسر؟",
+          "arz": "نعمل إيه عشان نفهم خلاف يخص الناس ونحكم فيه أحسن؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Describe both reasons accurately.",
+              "ar": "اعرض سببي الطرفين بدقة.",
+              "arz": "قول سبب كل طرف من غير ما تغيّره."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Assume disagreement is personal.",
+              "ar": "افترض أن الخلاف شخصي.",
+              "arz": "اعتبرهم مختلفين عشان مش طايقين بعض."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Count only people who already agree.",
+              "ar": "احسب الموافقين لك فقط.",
+              "arz": "احسب بس اللي أصلًا موافقينك."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Stating the reasons helps people compare them without misrepresenting either side.",
+          "ar": "يسمح عرض الأسباب بمقارنتها دون تحريف موقف أي طرف.",
+          "arz": "لما الأسباب تبقى واضحة تقدر تقارن من غير ما تحرّف كلام حد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l9.quiz",
+    "lessonId": "phil.sec1.u1.l9",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which question examines an assumption about waiting in line?",
+          "ar": "أي سؤال يفحص افتراضًا بشأن الانتظار في الطابور؟",
+          "arz": "أنهي سؤال بيفحص فكرة ورا ترتيب الطابور؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "How long is the room?",
+              "ar": "ما طول الغرفة؟",
+              "arz": "الأوضة طولها كام؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Is order of arrival always the fairest priority?",
+              "ar": "هل أسبقية الوصول أعدل معيار دائمًا؟",
+              "arz": "هو اللي وصل الأول لازم دايمًا يبقى هو الأولى؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "How many chairs are blue?",
+              "ar": "كم كرسيًّا أزرق؟",
+              "arz": "فيه كام كرسي أزرق؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It asks whether a familiar rule rests on a principle that holds in every case.",
+          "ar": "يفحص السؤال صلاحية المبدأ الذي تستند إليه القاعدة في كل حالة.",
+          "arz": "بيسأل المبدأ اللي ورا القاعدة ينفع في كل موقف ولا لأ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l10.quiz",
+    "lessonId": "phil.sec1.u1.l10",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What shows logical precision?",
+          "ar": "أي فعل يدل على الدقة المنطقية؟",
+          "arz": "إيه اللي يبيّن إنك دقيق في التفكير؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ignoring an exception",
+              "ar": "تجاهل الاستثناء",
+              "arz": "تعدّي الاستثناء كأنه مش موجود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Changing a term’s meaning to win",
+              "ar": "تغيير معنى مصطلح لكسب النقاش",
+              "arz": "تبدّل معنى الكلمة عشان تكسب الجدال"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Defining a key term and using it consistently",
+              "ar": "تعريف مصطلح أساسي واستعماله باتساق",
+              "arz": "تعرّف كلمة مهمة وتستخدمها بنفس المعنى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Stable definitions let readers see whether the claims fit together.",
+          "ar": "تتيح التعريفات الثابتة فحص اتساق الادعاءات.",
+          "arz": "لما المعنى ثابت نقدر نشوف الكلام راكب على بعضه ولا لأ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l11.quiz",
+    "lessonId": "phil.sec1.u1.l11",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which reply challenges unexamined reliance on tradition?",
+          "ar": "أي رد يواجه الاعتماد على العادة دون فحص؟",
+          "arz": "أنهي رد بيراجع الاعتماد على العادة من غير تفكير؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is old, so it must be right.",
+              "ar": "إنها قديمة فلا بد أنها صائبة.",
+              "arz": "دي قديمة، يبقى أكيد صح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "What is the rule for, and does it still serve that purpose?",
+              "ar": "ما غرض القاعدة، وهل لا تزال تحققه؟",
+              "arz": "القاعدة معمولة لإيه ولسه بتعمل الشغل ده؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Old rules are always wrong.",
+              "ar": "القواعد القديمة خاطئة دائمًا.",
+              "arz": "أي قاعدة قديمة تبقى غلط."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The question examines the reason rather than accepting or rejecting by age.",
+          "ar": "يفحص السؤال السبب دون قبول القاعدة أو رفضها بسبب قدمها.",
+          "arz": "ده بيفحص السبب بدل ما يحكم لمجرد إن القاعدة قديمة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u1.l12.quiz",
+    "lessonId": "phil.sec1.u1.l12",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action exemplifies methodical doubt?",
+          "ar": "أي فعل يمثل الشك المنهجي؟",
+          "arz": "أنهي تصرّف فيه شك منهجي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Suspend judgment while checking the figures.",
+              "ar": "علّق الحكم ريثما تتحقق من الأرقام.",
+              "arz": "استنّى في حكمك لحد ما تراجع الأرقام."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Refuse all evidence forever.",
+              "ar": "ارفض كل الأدلة إلى الأبد.",
+              "arz": "ارفض أي دليل على طول."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Mock the author instead of checking.",
+              "ar": "اسخر من الكاتب بدل الفحص.",
+              "arz": "اتريق على الكاتب بدل ما تراجع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Methodical doubt is temporary and directed toward testing a claim.",
+          "ar": "الشك المنهجي مؤقت وغرضه اختبار الادعاء.",
+          "arz": "هو وقفة مؤقتة عشان تختبر الكلام."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l1.quiz",
+    "lessonId": "phil.sec1.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What shows that a deduction is invalid?",
+          "ar": "ما الذي يُظهر فساد الاستنباط؟",
+          "arz": "إيه اللي يبيّن إن الاستنباط مش سليم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A case with true premises and a false conclusion",
+              "ar": "حالة تصدق فيها المقدمات وتكذب النتيجة",
+              "arz": "مثال المقدمات فيه صح والنتيجة غلط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A long conclusion",
+              "ar": "نتيجة طويلة",
+              "arz": "نتيجة كلامها طويل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A short premise",
+              "ar": "مقدمة قصيرة",
+              "arz": "مقدمة قصيرة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "One such case is enough to show the conclusion is not necessary.",
+          "ar": "تكفي حالة واحدة من هذا النوع لنفي لزوم النتيجة.",
+          "arz": "حالة واحدة زي دي تكفي تعرف إن النتيجة مش لازمة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l2.quiz",
+    "lessonId": "phil.sec1.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should you check if your goal is the earliest arrival?",
+          "ar": "ما الذي تفحصه إذا كان هدفك الوصول أولًا؟",
+          "arz": "لو هدفك توصل بدري، تراجع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Seat color",
+              "ar": "لون المقعد",
+              "arz": "لون الكرسي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Scheduled arrival times",
+              "ar": "مواعيد الوصول المقررة",
+              "arz": "مواعيد الوصول في الجدول"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The spelling of the bus name",
+              "ar": "تهجئة اسم الحافلة",
+              "arz": "اسم الأتوبيس بيتكتب إزاي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "An earlier departure does not guarantee an earlier arrival.",
+          "ar": "لا تضمن المغادرة المبكرة وصولًا أبكر.",
+          "arz": "إنه يمشي الأول مش ضمان إنه يوصل الأول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l3.quiz",
+    "lessonId": "phil.sec1.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What follows most directly from attendance at one meeting?",
+          "ar": "ما الذي يدل عليه عدد الحاضرين في اجتماع واحد مباشرة؟",
+          "arz": "عدد ناس اجتماع واحد يقول لك إيه مباشرة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "All future attendance figures",
+              "ar": "أعداد الحضور في جميع الاجتماعات المقبلة",
+              "arz": "عدد الحاضرين في كل اجتماع جاي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The attendance at that meeting",
+              "ar": "عدد الحاضرين في ذلك الاجتماع",
+              "arz": "عدد اللي حضروا الاجتماع ده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The opinion of every member",
+              "ar": "رأي كل عضو",
+              "arz": "رأي كل واحد في النادي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The evidence covers one event, not every meeting or every member’s opinion.",
+          "ar": "يغطي الدليل حدثًا واحدًا لا كل الاجتماعات أو آراء الأعضاء.",
+          "arz": "الدليل عن مرة واحدة، مش عن كل الاجتماعات أو آراء الناس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l4.quiz",
+    "lessonId": "phil.sec1.u2.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which choice reduces confirmation bias?",
+          "ar": "أي إجراء يخفف تحيز التأكيد؟",
+          "arz": "أنهي تصرّف يقلّل تحيّزك لرأيك الأول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Hide contrary evidence.",
+              "ar": "أخفِ الأدلة المخالفة.",
+              "arz": "خبّي الأدلة اللي ضدك."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Seek a fair test that could contradict your belief.",
+              "ar": "ابحث عن اختبار منصف قد يناقض اعتقادك.",
+              "arz": "دوّر على اختبار عادل ممكن يطلع كلامك غلط."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Repeat only favorable reports.",
+              "ar": "ردد التقارير المؤيدة وحدها.",
+              "arz": "ردّد التقارير اللي في صفّك بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Seeking possible disconfirmation makes the test more balanced.",
+          "ar": "البحث عما قد ينقض الاعتقاد يجعل الاختبار أعدل.",
+          "arz": "لما تدور على حاجة ممكن تنقض رأيك، الاختبار يبقى أعدل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l5.quiz",
+    "lessonId": "phil.sec1.u2.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should you do if a key word has two possible meanings?",
+          "ar": "ماذا تفعل إذا احتمل لفظ أساسي معنيين؟",
+          "arz": "لو كلمة مهمة ليها معنيين، تعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Clarify its meaning in each sentence.",
+              "ar": "وضّح معناه في كل جملة.",
+              "arz": "وضّح المقصود منها في كل جملة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Assume both meanings are identical.",
+              "ar": "افترض تطابق المعنيين.",
+              "arz": "اعتبر المعنيين واحد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ignore both premises.",
+              "ar": "تجاهل المقدمتين.",
+              "arz": "ماتبصّش للمقدمتين خالص."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Clear meanings make any change in the argument visible.",
+          "ar": "تُظهر المعاني الواضحة أي تبدل في الحجة.",
+          "arz": "لما المعنى يتحدد هتاخد بالك لو اتبدّل في الحجة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l6.quiz",
+    "lessonId": "phil.sec1.u2.l6",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the predicate term in “All squares are rectangles”?",
+          "ar": "ما حد المحمول في «كل المربعات مستطيلات»؟",
+          "arz": "المحمول إيه في «كل المربعات مستطيلات»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Squares",
+              "ar": "المربعات",
+              "arz": "المربعات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Rectangles",
+              "ar": "المستطيلات",
+              "arz": "المستطيلات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "All",
+              "ar": "كل",
+              "arz": "كل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The sentence affirms membership in the class of rectangles of its subject.",
+          "ar": "تثبت القضية الانتماء إلى فئة المستطيلات للموضوع.",
+          "arz": "الجملة بتقول إن الموضوع داخل ضمن فئة المستطيلات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l7.quiz",
+    "lessonId": "phil.sec1.u2.l7",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is part of the extension of “odd positive integer”?",
+          "ar": "أي مما يأتي يدخل في ماصدق «عدد صحيح فردي موجب»؟",
+          "arz": "أنهي واحد يدخل تحت حد «عدد صحيح فردي موجب»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "−3",
+              "ar": "−3",
+              "arz": "−3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Five is an individual number that satisfies all three properties.",
+          "ar": "خمسة عدد معيّن يحقق الصفات الثلاث.",
+          "arz": "خمسة نفسها عدد فيه التلات صفات المطلوبة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l8.quiz",
+    "lessonId": "phil.sec1.u2.l8",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How do you classify “Some trees are evergreen”?",
+          "ar": "كيف تصنف «بعض الأشجار دائمة الخضرة»؟",
+          "arz": "«بعض الشجر دايم الخضرة» نوعها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Universal negative",
+              "ar": "كلية سالبة",
+              "arz": "كلية وفيها نفي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Particular affirmative",
+              "ar": "جزئية موجبة",
+              "arz": "جزئية وبتثبت الصفة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Particular negative",
+              "ar": "جزئية سالبة",
+              "arz": "جزئية وبتنفي الصفة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The statement affirms a property of some members of the subject class.",
+          "ar": "تثبت القضية صفة لبعض أفراد الموضوع.",
+          "arz": "الجملة بتثبت صفة لجزء من أفراد المجموعة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l9.quiz",
+    "lessonId": "phil.sec1.u2.l9",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In “All triangles have three sides; this figure is a triangle; so it has three sides,” what is the conclusion?",
+          "ar": "ما النتيجة في «كل المثلثات لها ثلاثة أضلاع؛ وهذا الشكل مثلث؛ إذن له ثلاثة أضلاع»؟",
+          "arz": "في «كل المثلثات ليها تلات أضلاع، والشكل ده مثلث، يبقى له تلات أضلاع»، النتيجة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "All triangles have three sides.",
+              "ar": "كل المثلثات لها ثلاثة أضلاع.",
+              "arz": "كل المثلثات ليها تلات أضلاع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The figure is a triangle.",
+              "ar": "هذا الشكل مثلث.",
+              "arz": "الشكل ده مثلث."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The figure has three sides.",
+              "ar": "لهذا الشكل ثلاثة أضلاع.",
+              "arz": "الشكل ده له تلات أضلاع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The conclusion is what you are meant to accept on the basis of the other two claims.",
+          "ar": "النتيجة هي ما يُراد قبوله بناءً على القضيتين الأخريين.",
+          "arz": "النتيجة هي الكلام اللي المفروض تقبله بسبب الجملتين التانيين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l10.quiz",
+    "lessonId": "phil.sec1.u2.l10",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What contradicts “No cyclists wear helmets”?",
+          "ar": "ما نقيض «لا أحد من راكبي الدراجات يرتدي خوذة»؟",
+          "arz": "إيه نقيض «ولا راكب دراجة لابس خوذة»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Some cyclists wear helmets.",
+              "ar": "بعض راكبي الدراجات يرتدون خوذات.",
+              "arz": "فيه راكبي دراجات لابسين خوذات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Some cyclists do not wear helmets.",
+              "ar": "بعض راكبي الدراجات لا يرتدون خوذات.",
+              "arz": "فيه راكبي دراجات مش لابسين خوذات."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "All people are cyclists.",
+              "ar": "كل الناس راكبو دراجات.",
+              "arz": "الناس كلها بتركب عجل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The universal negative and the particular affirmative are contradictories.",
+          "ar": "الكلية السالبة والجزئية الموجبة تتقابلان بالتناقض.",
+          "arz": "الكلية السالبة والجزئية الموجبة واحدة فيهم لازم تبقى عكس التانية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phil.sec1.u2.l11.quiz",
+    "lessonId": "phil.sec1.u2.l11",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the middle term in “All roses are plants; all plants are living things; therefore all roses are living things”?",
+          "ar": "ما الحد الأوسط في «كل الورود نباتات؛ وكل النباتات كائنات حية؛ إذن كل الورود كائنات حية»؟",
+          "arz": "الحد الأوسط إيه في «كل الورد نباتات، وكل النباتات كائنات حية، يبقى كل الورد كائنات حية»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Roses",
+              "ar": "الورود",
+              "arz": "الورد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Plants",
+              "ar": "النباتات",
+              "arz": "النباتات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Living things",
+              "ar": "الكائنات الحية",
+              "arz": "الكائنات الحية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Plants appears in both premises but drops out of the conclusion.",
+          "ar": "يظهر حد النباتات في المقدمتين ولا يظهر في النتيجة.",
+          "arz": "النباتات موجودة في المقدمتين واختفت من النتيجة."
+        }
+      }
+    ]
+  }
+]
