@@ -5,15 +5,24 @@
 
 Native Android learning app for school students across primary, preparatory, and secondary stages. EDUQUEST combines structured learning and practice with motivating game mechanics.
 
-**Status:** application implemented through the learning flow, with CI that builds, tests, lints
-and renders every push, and a release workflow that publishes an installable APK when the version
-changes. Content is demonstration content
-only; the curriculum, reward rules and brand decisions are still open (see DECISIONS.md).
+**Status:** the app is implemented through the learning flow and the challenge flow, with CI that
+builds, tests, lints and renders on every push, and a release workflow that publishes an
+installable APK when the version on `main` changes.
 
-Verified on this machine: debug and release builds succeed, 34 unit and screenshot tests pass,
-lint reports 0 errors. The release APK built with R8 in full mode and resource shrinking is
-4.3 MB (4,460,810 bytes), down from 62.5 MB debug. Still open: TalkBack and large-text passes
-and Room migration tests, none of which can run without a device or emulator.
+**Test counts are not restated here.** A number written in a document drifts from the suite the
+moment a test is added, so this file does not carry one. The Android workflow prints the executed
+count from the JUnit XML on every run, green or red, in the run's job summary; that summary is the
+authoritative count and the only one worth quoting.
+
+Content: the app ships draft course packs, written from the textbooks named inside each pack, and a
+demonstration pack that shows the shape of the product. No pack has been reviewed by a qualified
+teacher, licence status is unconfirmed, and nothing claims ministry approval. See each pack's
+manifest and [CONTENT_SCHEMA](CONTENT_SCHEMA.md). The reward rules and the remaining product
+decisions are in [DECISIONS](DECISIONS.md).
+
+Verified locally: debug and release builds succeed and lint reports no errors. The release APK
+builds with R8 in full mode and resource shrinking. Not run: instrumented tests (Room migration and
+on-device UI), TalkBack, and any real-device pass, none of which this machine can perform.
 
 ## Build and verify
 

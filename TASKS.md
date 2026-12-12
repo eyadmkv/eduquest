@@ -10,7 +10,7 @@ Status: [ ] Not started · [~] In progress · [x] Complete. No task is complete 
 - [x] Create Kotlin/Compose Android Studio project.
 - [x] Set minSdk 30 and reproducible Gradle build.
 - [x] Add Material 3 theme, dynamic colour, and fallback palette.
-- [x] Add unit-test, lint, and CI baseline. (39 tests pass; lint reports 0 errors; Android and Release workflows are green on main)
+- [x] Add unit-test, lint, and CI baseline. (the executed test count is printed by CI from the JUnit XML on every run and is not restated in this file; lint reports 0 errors; Android and Release workflows are green on main)
 - [x] Configure versioning and release builds without committing signing secrets.
 Exit: clean API 30+ debug build and CI baseline; product/content scope documented.
 
