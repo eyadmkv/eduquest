@@ -1,0 +1,920 @@
+[
+  {
+    "id": "math.prep2.u1.l1.quiz",
+    "lessonId": "math.prep2.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is irrational?",
+          "ar": "أي الأعداد غير نسبي؟",
+          "arz": "أنهي عدد مش نسبي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "√11",
+              "ar": "جذر ١١",
+              "arz": "الجذر التربيعي لـ١١"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "−2",
+              "ar": "سالب ٢",
+              "arz": "ناقص اتنين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.375",
+              "ar": "٠٫٣٧٥",
+              "arz": "٣٧٥ من ألف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Eleven is not a perfect square, so its square root is irrational.",
+          "ar": "العدد ١١ ليس مربعًا كاملًا، ومن ثم جذره التربيعي غير نسبي.",
+          "arz": "١١ مش مربع كامل، عشان كده جذره التربيعي غير نسبي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u1.l2.quiz",
+    "lessonId": "math.prep2.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is their intersection?",
+          "ar": "ما تقاطع الفترتين؟",
+          "arz": "تقاطع الفترتين يطلع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "[3,6]",
+              "ar": "من ٣ إلى ٦ بالطرفين",
+              "arz": "من ٣ لحد ٦ والطرفين جوّه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "[1,8]",
+              "ar": "من ١ إلى ٨ بالطرفين",
+              "arz": "من ١ لحد ٨ بالطرفين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(3,6)",
+              "ar": "أكبر من ٣ وأصغر من ٦",
+              "arz": "بين ٣ و٦ من غير الطرفين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Check membership in both intervals before including either endpoint.",
+          "ar": "تحقّق من الانتماء إلى الفترتين قبل ضم أي طرف.",
+          "arz": "قبل ما تدخل طرف اتأكد إنه موجود في الفترتين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u1.l3.quiz",
+    "lessonId": "math.prep2.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Simplify √20 + 3√5.",
+          "ar": "بسّط √20 + 3√5.",
+          "arz": "بسّط الجذر التربيعي لـ٢٠ زائد 3√5."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "23√5",
+              "ar": "ثلاثة وعشرون مثل جذر ٥",
+              "arz": "٢٣ في الجذر التربيعي لـ٥"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5√5",
+              "ar": "خمسة أمثال جذر ٥",
+              "arz": "٥ في الجذر التربيعي لـ٥"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3√25",
+              "ar": "ثلاثة أمثال جذر ٢٥",
+              "arz": "٣ في جذر ٢٥"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "√20 = 2√5, so the coefficients 2 and 3 add to 5.",
+          "ar": "لأن √20 = 2√5، يكون مجموع المعاملين 2 و3 هو 5.",
+          "arz": "√20 بتساوي 2√5، فنجمع ٢ و٣ ونطلّع ٥ في الجذر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u1.l4.quiz",
+    "lessonId": "math.prep2.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is √242 in simplest form?",
+          "ar": "ما أبسط صورة لـ√242؟",
+          "arz": "إيه أبسط صورة للجذر التربيعي لـ٢٤٢؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "11√2",
+              "ar": "١١ مضروبة في جذر ٢",
+              "arz": "١١ في جذر اتنين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "22√2",
+              "ar": "٢٢ مضروبة في جذر ٢",
+              "arz": "٢٢ في جذر اتنين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "121√2",
+              "ar": "١٢١ مضروبة في جذر ٢",
+              "arz": "١٢١ في جذر اتنين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "242 = 121 × 2 and the square root of 121 is 11.",
+          "ar": "العدد 242 حاصل ضرب 121 في 2، والجذر التربيعي لـ121 هو 11.",
+          "arz": "٢٤٢ هي ١٢١ في ٢، وجذر ١٢١ يساوي ١١."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u1.l5.quiz",
+    "lessonId": "math.prep2.u1.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is 5⁻²?",
+          "ar": "ما قيمة 5⁻²؟",
+          "arz": "خمسة أس سالب اتنين تطلع كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "−25",
+              "ar": "سالب خمسة وعشرين",
+              "arz": "ناقص ٢٥"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "25",
+              "ar": "خمسة وعشرون",
+              "arz": "٢٥ من غير سالب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1/25",
+              "ar": "واحد على خمسة وعشرين",
+              "arz": "١ مقسوم على ٢٥"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The reciprocal of 5² is 1/25, not a negative number.",
+          "ar": "مقلوب 5² هو 1/25 وليس عددًا سالبًا.",
+          "arz": "مقلوب خمسة تربيع هو واحد على ٢٥، مش رقم بالسالب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u2.l1.quiz",
+    "lessonId": "math.prep2.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the greatest common factor of 18x³ and 12x²?",
+          "ar": "ما العامل المشترك الأكبر بين 18x³ و12x²؟",
+          "arz": "إيه أكبر عامل مشترك بين 18x³ و12x²؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12x²",
+              "ar": "١٢ في س تربيع",
+              "arz": "اتناشر مضروبة في س أس اتنين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6x²",
+              "ar": "٦ في س تربيع",
+              "arz": "ستة مضروبة في س أس اتنين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "6x³",
+              "ar": "٦ في س تكعيب",
+              "arz": "ستة مضروبة في س أس تلاتة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Six divides both coefficients and x² is the largest power present in both terms.",
+          "ar": "يقسم 6 المعاملين ويمثل x² أعلى قوة مشتركة في الحدين.",
+          "arz": "٦ تقسم المعاملين، وأكبر أس موجود في الحدين هو أس اتنين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u2.l2.quiz",
+    "lessonId": "math.prep2.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which factors give x² + 2x − 24?",
+          "ar": "أي عاملين يعطيان x² + 2x − 24؟",
+          "arz": "أنهي عاملين بيدّوا x² + 2x − 24؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(x+6)(x−4)",
+              "ar": "حاصل ضرب (س+٦) في (س−٤)",
+              "arz": "القوس س زائد ٦ في القوس س ناقص ٤"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "(x−6)(x+4)",
+              "ar": "حاصل ضرب (س−٦) في (س+٤)",
+              "arz": "القوس س ناقص ٦ في القوس س زائد ٤"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(x−6)(x−4)",
+              "ar": "حاصل ضرب (س−٦) في (س−٤)",
+              "arz": "القوس س ناقص ٦ في القوس س ناقص ٤"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Six plus negative four is two, and their product is negative twenty-four.",
+          "ar": "مجموع ٦ وسالب ٤ يساوي ٢ وحاصل ضربهما سالب ٢٤.",
+          "arz": "٦ مع سالب ٤ مجموعهم ٢ وضربهم يطلع ناقص ٢٤."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u2.l3.quiz",
+    "lessonId": "math.prep2.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which expression equals (p−9)(p+9)?",
+          "ar": "أي تعبير يساوي (p−9)(p+9)؟",
+          "arz": "أنهي تعبير بيساوي (p−9)(p+9)؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "p² + 81",
+              "ar": "ص تربيع زائد ٨١",
+              "arz": "مربع ص مضاف له ٨١"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "p² − 18p + 81",
+              "ar": "ص تربيع ناقص ١٨ص زائد ٨١",
+              "arz": "مربع ص ناقص تمنتاشر ص زائد ٨١"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "p² − 81",
+              "ar": "ص تربيع ناقص ٨١",
+              "arz": "مربع ص مطروح منه ٨١"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The cross terms cancel and −9 times 9 gives −81.",
+          "ar": "يلغي الحدان المتقاطعان أحدهما الآخر، وحاصل ضرب سالب ٩ في ٩ هو سالب ٨١.",
+          "arz": "الحدّين اللي في النص بيلغوا بعض، وسالب ٩ في ٩ يطلع ناقص ٨١."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u2.l4.quiz",
+    "lessonId": "math.prep2.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which bracket is shared after the first grouping step?",
+          "ar": "أي قوس مشترك بعد خطوة التقسيم الأولى؟",
+          "arz": "أنهي قوس موجود في المجموعتين بعد أول خطوة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(b−2)",
+              "ar": "القوس ص ناقص اثنين",
+              "arz": "قوس ص ناقص ٢"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "(b+2)",
+              "ar": "القوس ص زائد اثنين",
+              "arz": "قوس ص زائد ٢"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(a+2)",
+              "ar": "القوس س زائد اثنين",
+              "arz": "قوس س زائد ٢"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Both groups have a factor of (b+2).",
+          "ar": "تحتوي كلتا المجموعتين على العامل (b+2).",
+          "arz": "المجموعتين فيهم العامل (b+2)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u3.l1.quiz",
+    "lessonId": "math.prep2.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which vertex corresponds to C in this example?",
+          "ar": "أي رأس يناظر C في المثال؟",
+          "arz": "أنهي رأس يقابل C في المثال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "R",
+              "ar": "الرأس R",
+              "arz": "R، آخر رأس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Q",
+              "ar": "الرأس Q",
+              "arz": "Q، الرأس التاني"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "P",
+              "ar": "الرأس P",
+              "arz": "P، أول رأس في المثلث التاني"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "C is third in ABC and R is third in PQR.",
+          "ar": "يقع C ثالثًا في ABC ويقع R ثالثًا في PQR.",
+          "arz": "حرف C التالت في ABC، وحرف R التالت في PQR."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u3.l2.quiz",
+    "lessonId": "math.prep2.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which set forms a right triangle?",
+          "ar": "أي مجموعة أطوال تكوّن مثلثًا قائمًا؟",
+          "arz": "أنهي أطوال بتكوّن مثلث قائم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "7, 8, 10",
+              "ar": "٧ و٨ و١٠",
+              "arz": "سبعة وتمانية وعشرة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "9, 10, 12",
+              "ar": "٩ و١٠ و١٢",
+              "arz": "تسعة وعشرة واتناشر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "8, 15, 17",
+              "ar": "٨ و١٥ و١٧",
+              "arz": "تمانية وخمستاشر وسبعتاشر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "8² + 15² = 64 + 225 = 289 = 17².",
+          "ar": "مجموع ٦٤ و٢٢٥ يساوي ٢٨٩، وهو مربع ١٧.",
+          "arz": "تمانية تربيع مع خمستاشر تربيع يطلعوا ٢٨٩، زي سبعتاشر تربيع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u3.l3.quiz",
+    "lessonId": "math.prep2.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "On one crossing line the segments are 5 and 9. On the other the first segment is 10. What is the second?",
+          "ar": "على قاطع طول القطعتين ٥ و٩، وعلى الآخر طول الأولى ١٠. فما طول الثانية؟",
+          "arz": "على قاطع القطعتين ٥ و٩، وعلى التاني الأولى ١٠. التانية كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "9",
+              "ar": "تسعة",
+              "arz": "تسعة من غير تغيير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "18",
+              "ar": "ثمانية عشر",
+              "arz": "تمنتاشر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "14",
+              "ar": "أربعة عشر",
+              "arz": "أربعتاشر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The matching first piece doubled, so the second doubles from nine to eighteen.",
+          "ar": "تضاعفت القطعة الأولى، فتتضاعف الثانية من ٩ إلى ١٨.",
+          "arz": "أول قطعة اتضاعفت، فالتانية كمان تتضاعف من تسعة لتمنتاشر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u3.l4.quiz",
+    "lessonId": "math.prep2.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If the whole median is 21 cm, how far is the centroid from the vertex?",
+          "ar": "إذا كان طول المتوسط ٢١ سم، فما بعد نقطة التلاقي من الرأس؟",
+          "arz": "لو المتوسط كله ٢١ سم، نقطة التلاقي تبعد كام عن الرأس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "14 cm",
+              "ar": "أربعة عشر سنتيمترًا",
+              "arz": "أربعتاشر سنتي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "7 cm",
+              "ar": "سبعة سنتيمترات",
+              "arz": "سبعة سنتي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "10.5 cm",
+              "ar": "عشرة سنتيمترات ونصف",
+              "arz": "عشرة ونص سنتي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The vertex-to-centroid distance is two thirds of 21 cm.",
+          "ar": "المسافة من الرأس إلى نقطة التلاقي ثلثا ٢١ سم.",
+          "arz": "من الرأس لنقطة التلاقي بناخد تلتين ٢١ سم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u3.l5.quiz",
+    "lessonId": "math.prep2.u3.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If a base angle is 72°, what is the vertex angle?",
+          "ar": "إذا كانت زاوية القاعدة ٧٢°، فما زاوية الرأس؟",
+          "arz": "لو زاوية من القاعدة ٧٢ درجة، زاوية الرأس كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "72°",
+              "ar": "اثنتان وسبعون درجة",
+              "arz": "اتنين وسبعين درجة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "108°",
+              "ar": "مئة وثماني درجات",
+              "arz": "مية وتمانية درجة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "36°",
+              "ar": "ست وثلاثون درجة",
+              "arz": "ستة وتلاتين درجة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Subtract both equal base angles from 180°: 180 − 72 − 72 = 36.",
+          "ar": "اطرح زاويتي القاعدة المتساويتين من ١٨٠° لتحصل على ٣٦°.",
+          "arz": "اطرح ٧٢ مرتين من ١٨٠. الباقي ٣٦ درجة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u3.l6.quiz",
+    "lessonId": "math.prep2.u3.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the sum of interior angles of a convex pentagon?",
+          "ar": "ما مجموع الزوايا الداخلة لخماسي محدب؟",
+          "arz": "مجموع زوايا خماسي محدب من جوّه كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "900°",
+              "ar": "تسعمئة درجة",
+              "arz": "تسعمية درجة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "540°",
+              "ar": "خمسمئة وأربعون درجة",
+              "arz": "خمسمية وأربعين درجة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "360°",
+              "ar": "ثلاثمئة وستون درجة",
+              "arz": "تلتمية وستين درجة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Five minus two equals three triangles, each contributing 180°.",
+          "ar": "خمسة ناقص اثنين يساوي ثلاثة مثلثات، ومجموع زوايا كل مثلث ١٨٠°.",
+          "arz": "خمسة ناقص اتنين يعني تلات مثلثات، كل واحد ليه ١٨٠ درجة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u4.l1.quiz",
+    "lessonId": "math.prep2.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How many observations are below 8 in the example?",
+          "ar": "كم مشاهدة تقل عن ٨ في المثال؟",
+          "arz": "في المثال فيه كام قيمة أقل من ٨؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "10",
+              "ar": "عشر مشاهدات",
+              "arz": "عشرة من أول فئتين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "7",
+              "ar": "سبع مشاهدات",
+              "arz": "سبعة من الفئة التانية بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "14",
+              "ar": "أربع عشرة مشاهدة",
+              "arz": "أربعتاشر من الفئات كلها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Add both classes below 8, giving 3 + 7 = 10.",
+          "ar": "اجمع الفئتين اللتين تقعان تحت ٨: ٣ + ٧ = ١٠.",
+          "arz": "اجمع أول فئتين تحت ٨: تلاتة زائد سبعة يطلعوا عشرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.prep2.u4.l2.quiz",
+    "lessonId": "math.prep2.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is 12.5 an estimate rather than an exact mean?",
+          "ar": "لماذا تمثل ١٢٫٥ تقديرًا لا وسطًا حسابيًّا دقيقًا؟",
+          "arz": "١٢ ونص ليه نتيجة تقريبية مش المتوسط الحقيقي بالضبط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The number of observations is unknown.",
+              "ar": "عدد المشاهدات مجهول.",
+              "arz": "إجمالي التكرار مش معروف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The class midpoints cannot be calculated.",
+              "ar": "لا يمكن حساب مراكز الفئات.",
+              "arz": "ما نقدرش نحسب نص كل فئة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The true values within each class are unknown.",
+              "ar": "القيم الفعلية داخل كل فئة مجهولة.",
+              "arz": "القيم الأصلية جوّه كل فئة مش معروفة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Midpoints stand in for actual individual values, which could differ from them.",
+          "ar": "تحل مراكز الفئات محل القيم الفردية التي قد تختلف عنها.",
+          "arz": "استخدمنا مراكز الفئات مكان القيم الأصلية، وممكن القيم الأصلية تكون مختلفة عنها."
+        }
+      }
+    ]
+  }
+]

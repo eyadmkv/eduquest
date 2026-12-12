@@ -1,0 +1,1056 @@
+[
+  {
+    "id": "math.prep2.u1.l1",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Real numbers",
+      "ar": "الأعداد الحقيقية",
+      "arz": "نفهم الأعداد الحقيقية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify a real number as rational or irrational."
+      ],
+      "ar": [
+        "صنّف عددًا حقيقيًّا إلى نسبي أو غير نسبي."
+      ],
+      "arz": [
+        "حدّد العدد الحقيقي نسبي ولا غير نسبي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A rational number can be written as a fraction with integer numerator and nonzero integer denominator. Its decimal terminates or repeats. An irrational number is real but cannot be written that way; √11 is one example.",
+          "ar": "يُكتب العدد النسبي في صورة كسر بسطه ومقامه صحيحان ومقامه غير صفري. وعشريته منتهية أو دورية. والعدد غير النسبي حقيقي لا يكتب بهذه الصورة، مثل √11.",
+          "arz": "العدد النسبي ينفع يتكتب كسر بسطه ومقامه أعداد صحيحة والمقام مش صفر. صورته العشرية بتنتهي أو بتكرر نمط. العدد غير النسبي حقيقي بس ما ينفعش يتكتب كده، زي √11."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For 0.375, write 375/1000 and simplify to 3/8. Place √11 between 3 and 4 because 9 < 11 < 16.",
+          "ar": "اكتب 0.375 في صورة 375/1000 ثم بسّط إلى 3/8. وضع √11 بين 3 و4 لأن 9 < 11 < 16.",
+          "arz": "اكتب 0.375 على صورة 375/1000 واختصرها لـ3/8. وحط √11 بين 3 و4 عشان 11 بين 9 و16."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Eleven is not a perfect square, so its square root is irrational.",
+          "ar": "العدد ١١ ليس مربعًا كاملًا، ومن ثم جذره التربيعي غير نسبي.",
+          "arz": "١١ مش مربع كامل، عشان كده جذره التربيعي غير نسبي."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u1.l2",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Intervals and their operations",
+      "ar": "الفترات والعمليات عليها",
+      "arz": "نفهم الفترات وتقاطعها واتحادها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find the intersection of two real intervals and check endpoints."
+      ],
+      "ar": [
+        "أوجد تقاطع فترتين حقيقيتين وافحص الطرفين."
+      ],
+      "arz": [
+        "هات تقاطع فترتين على خط الأعداد وراجع الأطراف."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An interval includes all real values between its bounds. A square bracket includes an endpoint; a parenthesis excludes it. The intersection keeps values in both intervals; the union keeps values in at least one.",
+          "ar": "تضم الفترة الأعداد الحقيقية الواقعة بين حديها. يدل القوس المربع على ضم الطرف والمستدير على استبعاده. يضم التقاطع ما ينتمي إليهما معًا ويضم الاتحاد ما ينتمي إلى واحدة على الأقل.",
+          "arz": "الفترة فيها الأعداد الحقيقية بين حدّين. القوس المربّع يدخل الطرف والمدوّر يطلّعه. التقاطع فيه الأعداد اللي في الاتنين، والاتحاد فيه اللي في واحدة منهم على الأقل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For [1,6) and (3,8], draw both on a number line. Points greater than 3 and less than 6 are in both; 3 fails the second interval and 6 fails the first.",
+          "ar": "مثّل [1,6) و(3,8] على خط الأعداد. تقع الأعداد الأكبر من 3 والأصغر من 6 في الفترتين؛ فالعدد 3 خارج الثانية والعدد 6 خارج الأولى.",
+          "arz": "ارسُم [1,6) و(3,8] على خط الأعداد. اللي أكبر من 3 وأصغر من 6 موجود في الاتنين. 3 برّه التانية و6 برّه الأولى."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Check membership in both intervals before including either endpoint.",
+          "ar": "تحقّق من الانتماء إلى الفترتين قبل ضم أي طرف.",
+          "arz": "قبل ما تدخل طرف اتأكد إنه موجود في الفترتين."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u1.l3",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Operations on real numbers",
+      "ar": "العمليات على الأعداد الحقيقية",
+      "arz": "نحسب بالأعداد الحقيقية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Combine like radical terms, including negative coefficients."
+      ],
+      "ar": [
+        "اجمع الحدود الجذرية المتشابهة بما فيها المعاملات السالبة."
+      ],
+      "arz": [
+        "اجمع الحدود اللي فيها نفس الجذر حتى لو معاملات بعضها سالبة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "When two terms contain the same radical after simplification, combine their coefficients as you would combine like terms. Unlike radicals generally cannot be combined by adding their radicands.",
+          "ar": "إذا احتوى حدان على الجذر نفسه بعد التبسيط، اجمع معامليهما كما تفعل مع الحدود المتشابهة. وبوجه عام لا تُجمع الجذور المختلفة بجمع ما تحتها.",
+          "arz": "لو حدّين طلع فيهم نفس الجذر بعد التبسيط، اجمع المعاملات زي الحدود المتشابهة. ما تجمعش اللي جوّه الجذور المختلفة وتعتبرها قاعدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Since √45 = 3√5, the expression √45 − 7√5 becomes 3√5 − 7√5 = −4√5.",
+          "ar": "بما أن √45 = 3√5، فإن طرح 7√5 منه يعطينا 3√5 − 7√5 = −4√5.",
+          "arz": "بما إن √45 بتساوي 3√5، لو طرحنا منها 7√5 يبقى 3 ناقص 7 في √5، يعني −4√5."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "√20 = 2√5, so the coefficients 2 and 3 add to 5.",
+          "ar": "لأن √20 = 2√5، يكون مجموع المعاملين 2 و3 هو 5.",
+          "arz": "√20 بتساوي 2√5، فنجمع ٢ و٣ ونطلّع ٥ في الجذر."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u1.l4",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Square and cube root laws",
+      "ar": "قوانين الجذور التربيعية والتكعيبية",
+      "arz": "قواعد الجذر التربيعي والتكعيبي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Simplify roots by extracting a perfect square or perfect cube."
+      ],
+      "ar": [
+        "بسّط الجذور بإخراج مربع أو مكعب كامل."
+      ],
+      "arz": [
+        "بسّط الجذر بتطلّع منه عامل مربع كامل أو مكعب كامل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "For nonnegative factors, a square root of a product is the product of their square roots. Cube roots also allow negative real inputs. Choose a perfect power that matches the index of the root.",
+          "ar": "للعددين غير السالبين، يساوي الجذر التربيعي لحاصل ضربهما حاصل ضرب جذريهما. ويقبل الجذر التكعيبي كذلك مدخلات حقيقية سالبة. اختر قوة كاملة توافق رتبة الجذر.",
+          "arz": "لو العاملين مش سالبين، الجذر التربيعي لحاصل ضربهم يساوي ضرب الجذرين. والجذر التكعيبي ينفع مع الأعداد السالبة كمان. اختار عامل قوته كاملة ومناسبة لرتبة الجذر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Factor 72 into 36 × 2 to get √72 = 6√2. Factor −54 into −27 × 2 to get ∛(−54) = −3∛2.",
+          "ar": "حلّل 72 إلى 36 × 2 لتحصل على √72 = 6√2. وحلّل −54 إلى −27 × 2 لتحصل على ∛(−54) = −3∛2.",
+          "arz": "فكّ 72 لـ36 في 2، فتطلع √72 = 6√2. وفكّ سالب 54 لسالب 27 في 2، فتطلع ∛(−54) = −3∛2."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "242 = 121 × 2 and the square root of 121 is 11.",
+          "ar": "العدد 242 حاصل ضرب 121 في 2، والجذر التربيعي لـ121 هو 11.",
+          "arz": "٢٤٢ هي ١٢١ في ٢، وجذر ١٢١ يساوي ١١."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u1.l5",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u1",
+    "sortOrder": 5,
+    "title": {
+      "en": "Exponent laws for real numbers",
+      "ar": "قوانين الأسس في الأعداد الحقيقية",
+      "arz": "قواعد الأسس للأعداد الحقيقية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply integer-exponent rules with a nonzero base."
+      ],
+      "ar": [
+        "طبّق قوانين الأسس الصحيحة على أساس غير صفري."
+      ],
+      "arz": [
+        "طبّق قواعد الأسس الصحيحة لما الأساس مش صفر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "For the same nonzero base, multiply powers by adding their exponents and divide powers by subtracting their exponents. A negative exponent gives a reciprocal; a zero exponent gives 1.",
+          "ar": "عند وحدة الأساس غير الصفري تُجمع الأسس في الضرب وتُطرح في القسمة. يدل الأس السالب على المقلوب ويعطي الأس صفر القيمة 1.",
+          "arz": "لما الأساس واحد ومش صفر، في الضرب بنجمع الأسس وفي القسمة بنطرحها. الأس السالب معناه المقلوب، والأس صفر يطلع ١."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compute 3² ÷ 3⁴ = 3⁻² = 1/9. Check directly using 9 ÷ 81.",
+          "ar": "احسب 3² ÷ 3⁴ فتجد 3⁻² = 1/9. تحقّق بالقسمة المباشرة 9 ÷ 81.",
+          "arz": "احسب 3² على 3⁴، هتطلع 3⁻² يعني 1/9. راجع بالحساب ٩ على ٨١."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The reciprocal of 5² is 1/25, not a negative number.",
+          "ar": "مقلوب 5² هو 1/25 وليس عددًا سالبًا.",
+          "arz": "مقلوب خمسة تربيع هو واحد على ٢٥، مش رقم بالسالب."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u1.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u2.l1",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "The greatest common factor",
+      "ar": "التحليل بالعامل المشترك الأكبر",
+      "arz": "نطلّع العامل المشترك الأكبر"
+    },
+    "learningObjectives": {
+      "en": [
+        "Factor a polynomial by taking out the full common factor."
+      ],
+      "ar": [
+        "حلّل كثيرة حدود باستخراج عاملها المشترك كاملًا."
+      ],
+      "arz": [
+        "حلّل كثيرة الحدود لما تطلّع العامل المشترك كله."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Take the greatest common divisor of the numerical coefficients and the smallest power of each variable shared by every term. Divide each term by that factor to find what remains inside the brackets.",
+          "ar": "خذ القاسم المشترك الأكبر للمعاملات العددية وأصغر أس لكل متغير يشترك فيه كل حد. اقسم كل حد على العامل لكتابة ما يبقى داخل القوس.",
+          "arz": "خد أكبر قاسم مشترك للمعاملات وأصغر أس لكل متغيّر موجود في كل الحدود. اقسم كل حد على العامل ده عشان تعرف إيه جوّه القوس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In 18x³ − 12x², the shared coefficient is 6 and the shared power is x². This gives 6x²(3x − 2); expand to check.",
+          "ar": "في 18x³ − 12x²، الجزء العددي المشترك 6 والقوة المشتركة x². فنحصل على 6x²(3x − 2)، وبفك القوس نتحقق.",
+          "arz": "في 18x³ − 12x²، العدد المشترك ٦ والمتغير المشترك لأس ٢. النتيجة 6x²(3x − 2). وزّع الضرب عشان تراجع."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Six divides both coefficients and x² is the largest power present in both terms.",
+          "ar": "يقسم 6 المعاملين ويمثل x² أعلى قوة مشتركة في الحدين.",
+          "arz": "٦ تقسم المعاملين، وأكبر أس موجود في الحدين هو أس اتنين."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u2.l2",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Factoring trinomials",
+      "ar": "تحليل ثلاثية الحدود",
+      "arz": "نحلّل التعبير اللي فيه تلات حدود"
+    },
+    "learningObjectives": {
+      "en": [
+        "Factor a monic quadratic by matching a sum and a product."
+      ],
+      "ar": [
+        "حلّل حدية تربيعية معاملها الرئيس واحد بمطابقة مجموع وحاصل ضرب."
+      ],
+      "arz": [
+        "حلّل ثلاثية تربيعية أول معامل فيها ١ عن طريق مجموع وحاصل ضرب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Expanding (x+m)(x+n) produces x²+(m+n)x+mn. To factor a monic trinomial, look for a pair whose sum is the middle coefficient and whose product is the constant.",
+          "ar": "يعطي نشر (x+m)(x+n) التعبير x²+(m+n)x+mn. للتحليل عندما يكون معامل مربع المتغير واحدًا، ابحث عن عددين مجموعهما معامل الحد الأوسط وحاصل ضربهما الحد الثابت.",
+          "arz": "لو فكّيت (x+m)(x+n) هتطلع x²+(m+n)x+mn. لو معامل التربيع ١، دوّر على عددين مجموعهم معامل الحد اللي في النص وضربهم يطلع الحد الثابت."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For x² − 4x − 21, look for a negative product and a negative sum. The numbers −7 and 3 meet both conditions, giving (x−7)(x+3).",
+          "ar": "في x² − 4x − 21 نبحث عن حاصل ضرب سالب ومجموع سالب. يحقق −7 و3 الشرطين فنحصل على (x−7)(x+3).",
+          "arz": "في x² − 4x − 21 الضرب سالب والمجموع سالب. ناقص سبعة وتلاتة يحققوا الشرطين، فالناتج (x−7)(x+3)."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Six plus negative four is two, and their product is negative twenty-four.",
+          "ar": "مجموع ٦ وسالب ٤ يساوي ٢ وحاصل ضربهما سالب ٢٤.",
+          "arz": "٦ مع سالب ٤ مجموعهم ٢ وضربهم يطلع ناقص ٢٤."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u2.l3",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Special factoring patterns",
+      "ar": "تحليل الحالات الخاصة",
+      "arz": "حالات خاصة في تحليل المقادير"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a difference of squares from a perfect-square trinomial."
+      ],
+      "ar": [
+        "ميّز فرق المربعين من ثلاثية حدود تمثل مربعًا كاملًا."
+      ],
+      "arz": [
+        "فرّق بين فرق مربعين وتلات حدود بيعملوا مربع كامل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A² − B² factors as (A−B)(A+B). For a perfect-square trinomial A²+2AB+B², both factors are (A+B). Checking the middle term prevents confusion between the two patterns.",
+          "ar": "يتحلّل A² − B² إلى (A−B)(A+B). أما ثلاثية المربع الكامل A²+2AB+B² فعاملاها متساويان ويساوي كل منهما (A+B). ويفصل فحص الحد الأوسط بين الحالتين.",
+          "arz": "فرق المربعين A² − B² بيتحلّل لـ(A−B)(A+B). لو عندك مربع كامل A²+2AB+B²، القوسين زي بعض: (A+B). راجع الحد اللي في النص عشان ما تلخبطش بينهم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Factor 49x² − 4 as (7x−2)(7x+2). Compare with 49x² + 28x + 4, which gives (7x+2)² because 28x is twice 7x times 2.",
+          "ar": "حلّل 49x² − 4 إلى (7x−2)(7x+2). قارنه بـ49x² + 28x + 4، الذي يساوي (7x+2)² لأن 28x ضعف حاصل ضرب 7x في 2.",
+          "arz": "حلّل 49x² − 4 لـ(7x−2)(7x+2). قارنها بـ49x² + 28x + 4 اللي بتطلع (7x+2)²، لأن 28x ضعف 7x في 2."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The cross terms cancel and −9 times 9 gives −81.",
+          "ar": "يلغي الحدان المتقاطعان أحدهما الآخر، وحاصل ضرب سالب ٩ في ٩ هو سالب ٨١.",
+          "arz": "الحدّين اللي في النص بيلغوا بعض، وسالب ٩ في ٩ يطلع ناقص ٨١."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u2.l4",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "Factoring by grouping",
+      "ar": "التحليل بالتقسيم",
+      "arz": "نقسّم الحدود عشان نحلّلها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Group terms so that two groups expose the same bracket."
+      ],
+      "ar": [
+        "جمّع الحدود بحيث يظهر عامل قوسي مشترك بين المجموعتين."
+      ],
+      "arz": [
+        "جمّع الحدود بحيث يبان نفس القوس في المجموعتين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Grouping is useful when the whole expression has no common factor at first. Factor the groups separately and then take out a bracket shared by both. If the brackets differ, try regrouping or check the signs.",
+          "ar": "يفيد التقسيم حين لا يظهر عامل مشترك للتعبير كله أولًا. حلّل كل مجموعة ثم استخرج القوس المشترك. وإن اختلف القوسان فجرّب ترتيبًا آخر أو افحص الإشارات.",
+          "arz": "التقسيم بيفيد لما العامل المشترك للتعبير كله مش باين. حلّل كل مجموعة لوحدها وطلّع القوس اللي في الاتنين. لو القوسين مختلفين، جرّب تقسيمة تانية أو راجع الإشارات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Group 3ab + 6a + 5b + 10 as 3a(b+2) + 5(b+2). The shared bracket gives (3a+5)(b+2).",
+          "ar": "جمّع 3ab + 6a + 5b + 10 في الصورة 3a(b+2) + 5(b+2). ينتج عن القوس المشترك (3a+5)(b+2).",
+          "arz": "قسّم 3ab + 6a + 5b + 10 لـ3a(b+2) + 5(b+2). القوس المتكرر يخلّيها (3a+5)(b+2)."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Both groups have a factor of (b+2).",
+          "ar": "تحتوي كلتا المجموعتين على العامل (b+2).",
+          "arz": "المجموعتين فيهم العامل (b+2)."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u3.l1",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Triangle congruence",
+      "ar": "تطابق المثلثات",
+      "arz": "إمتى مثلثين يبقوا متطابقين؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use ordered correspondence and the side-angle-side criterion."
+      ],
+      "ar": [
+        "استعمل ترتيب التناظر وحالة ضلعين والزاوية المحصورة بينهما."
+      ],
+      "arz": [
+        "طابق الرؤوس بالترتيب واستخدم ضلعين والزاوية اللي بينهم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Congruent figures match in size and shape. For triangles, two corresponding sides and the angle between those sides are enough to establish congruence. The order of the letters tells you which vertices correspond.",
+          "ar": "يتساوى الشكلان المتطابقان في القياس والشكل. ويكفي في المثلثين تساوي ضلعين متناظرين والزاوية المحصورة بينهما لإثبات التطابق. ويعيّن ترتيب الحروف الرؤوس المتناظرة.",
+          "arz": "الشكلين المتطابقين نفس الشكل والحجم. في المثلثين يكفي ضلعين مقابلين قد بعض والزاوية اللي بين الضلعين. الحروف بالترتيب بتقول أنهي رأس يقابل أنهي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Suppose AB = PQ, AC = PR and ∠A = ∠P. Since both given angles lie between the given sides, ABC corresponds to PQR in that order.",
+          "ar": "افترض أن AB = PQ وAC = PR و∠A = ∠P. تقع الزاويتان بين الضلعين المعطيين، فيناظر ABC المثلث PQR بهذا الترتيب.",
+          "arz": "لو AB = PQ وAC = PR و∠A = ∠P، الزاويتين بين الضلعين المعطيين. يبقى ABC بيناظر PQR بالترتيب ده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "C is third in ABC and R is third in PQR.",
+          "ar": "يقع C ثالثًا في ABC ويقع R ثالثًا في PQR.",
+          "arz": "حرف C التالت في ABC، وحرف R التالت في PQR."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u3.l2",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Pythagoras and its converse",
+      "ar": "نظرية فيثاغورس وعكسها",
+      "arz": "نظرية فيثاغورس وإزاي نعكسها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Check whether a triangle with three given side lengths is right-angled."
+      ],
+      "ar": [
+        "تحقّق من قيام مثلث معطاة أطوال أضلاعه الثلاثة."
+      ],
+      "arz": [
+        "اتأكد المثلث قائم ولا لأ لما تعرف أطوال أضلاعه التلاتة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the legs. Conversely, if the square of the longest side equals that sum in a triangle, the triangle is right-angled.",
+          "ar": "في المثلث القائم يساوي مربع الوتر مجموع مربعي الضلعين الآخرين. وعكسًا، إذا تحققت هذه المساواة لأطول ضلع في مثلث فهو قائم الزاوية.",
+          "arz": "في المثلث القائم، مربع الوتر يساوي مجموع مربعي الضلعين التانيين. وبالعكس، لو مربع أطول ضلع ساوى مجموع المربعين في مثلث، يبقى المثلث قائم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For lengths 9, 12 and 15, compare 81 + 144 with 225. They are equal, so the angle opposite the side of length 15 is right.",
+          "ar": "للأطوال 9 و12 و15 قارن 81 + 144 بـ225. القيمتان متساويتان؛ فالزاوية المقابلة للضلع طوله 15 قائمة.",
+          "arz": "لو الأطوال ٩ و١٢ و١٥، قارن ٨١ زائد ١٤٤ بـ٢٢٥. الاتنين متساويين، فالزاوية قصاد ضلع ١٥ قائمة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "8² + 15² = 64 + 225 = 289 = 17².",
+          "ar": "مجموع ٦٤ و٢٢٥ يساوي ٢٨٩، وهو مربع ١٧.",
+          "arz": "تمانية تربيع مع خمستاشر تربيع يطلعوا ٢٨٩، زي سبعتاشر تربيع."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u3.l3",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Applications of parallel lines",
+      "ar": "تطبيقات التوازي",
+      "arz": "نستخدم التوازي في حساب الأطوال"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find a missing segment using proportional intercepts."
+      ],
+      "ar": [
+        "أوجد قطعة مجهولة من تناسب قطع القواطع."
+      ],
+      "arz": [
+        "هات طول قطعة ناقصة من التناسب على القواطع."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Three parallel lines cut two crossing lines into corresponding segments. The ratios of the first segment to the second segment agree on both crossing lines. Match segments by which pair of parallels bounds them.",
+          "ar": "تحدد ثلاثة مستقيمات متوازية قطعًا متناظرة على قاطعين. وتتساوى نسبة طول القطعة الأولى إلى الثانية على القاطعين. حدّد تناظر القطع من المستقيمين المتوازيين اللذين يحدّان كل قطعة.",
+          "arz": "تلات خطوط متوازية بتحدد قطع متناظرة على قاطعين. نسبة طول أول قطعة للتانية بتبقى واحدة على القاطعين. طابق القطع حسب أنهي خطين متوازيين بيحدّوا كل قطعة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Draw three parallel lines and mark the two consecutive segments on one crossing line 4 and 7. If the matching first segment on the other is 12, scale by 3, giving 21 for the second.",
+          "ar": "ارسم ثلاثة مستقيمات متوازية، وسمّ قطعتين متتاليتين على قاطع 4 و7. إذا كانت الأولى المناظرة على الآخر 12، فضاعف الأطوال ثلاث مرات لتجد الثانية 21.",
+          "arz": "ارسم تلات خطوط متوازية. على قاطع سمّي القطعتين اللي ورا بعض ٤ و٧. لو أول قطعة مقابلة على القاطع التاني ١٢، اضرب في ٣ فتطلع التانية ٢١."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The matching first piece doubled, so the second doubles from nine to eighteen.",
+          "ar": "تضاعفت القطعة الأولى، فتتضاعف الثانية من ٩ إلى ١٨.",
+          "arz": "أول قطعة اتضاعفت، فالتانية كمان تتضاعف من تسعة لتمنتاشر."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u3.l4",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u3",
+    "sortOrder": 4,
+    "title": {
+      "en": "Medians of a triangle",
+      "ar": "متوسطات المثلث",
+      "arz": "متوسطات المثلث بتتقابل فين؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Locate the midpoint end of a median and use the centroid ratio."
+      ],
+      "ar": [
+        "حدّد طرف المتوسط عند منتصف الضلع واستعمل نسبة نقطة التلاقي."
+      ],
+      "arz": [
+        "حدّد طرف المتوسط عند نص الضلع واستخدم النسبة عند نقطة التلاقي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A median joins a vertex to the midpoint of the opposite side. The three medians meet at a centroid. Along a median, the vertex-to-centroid part is twice as long as the centroid-to-midpoint part.",
+          "ar": "يصل المتوسط رأسًا بمنتصف الضلع المقابل. تتلاقى المتوسطات الثلاثة في نقطة تقسم كل متوسط بحيث تكون القطعة من الرأس إلى نقطة التلاقي ضعف القطعة منها إلى المنتصف.",
+          "arz": "المتوسط خط من الرأس لنص الضلع المقابل. التلات متوسطات بيتقابلوا في نقطة. من الرأس للنقطة دي المسافة ضعف اللي من النقطة لنص الضلع."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If median AM is 15 cm and G is the centroid, split 15 into three equal parts. AG has two parts, 10 cm, and GM has one part, 5 cm.",
+          "ar": "إذا كان المتوسط AM طوله 15 سم ونقطة التلاقي G، فاقسم 15 إلى ثلاثة أجزاء متساوية. يحصل AG على جزأين، 10 سم، وGM على جزء واحد، 5 سم.",
+          "arz": "لو المتوسط AM طوله ١٥ سم وG نقطة التلاقي، قسّم الطول تلات حصص زي بعض. AG حصتين يعني ١٠ سم، وGM حصة يعني ٥ سم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The vertex-to-centroid distance is two thirds of 21 cm.",
+          "ar": "المسافة من الرأس إلى نقطة التلاقي ثلثا ٢١ سم.",
+          "arz": "من الرأس لنقطة التلاقي بناخد تلتين ٢١ سم."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u3.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u3.l5",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u3",
+    "sortOrder": 5,
+    "title": {
+      "en": "Isosceles triangles",
+      "ar": "المثلث المتساوي الساقين",
+      "arz": "مثلث ضلعين فيه قد بعض"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use equal base angles to find a missing angle."
+      ],
+      "ar": [
+        "استعمل تساوي زاويتي القاعدة لإيجاد زاوية مجهولة."
+      ],
+      "arz": [
+        "استخدم إن زاويتي القاعدة قد بعض عشان تطلّع زاوية ناقصة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Equal sides lie opposite equal angles. In an isosceles triangle the two angles at the base are equal. Conversely, if two angles are equal then the sides opposite them are equal.",
+          "ar": "تقابل الأضلاع المتساوية زوايا متساوية. وتتساوى زاويتا القاعدة في المثلث المتساوي الساقين. وعكسًا، إذا تساوت زاويتان تساوى الضلعان المقابلان لهما.",
+          "arz": "الأضلاع اللي قد بعض بيقابلها زوايا قد بعض. في المثلث المتساوي الساقين زاويتي القاعدة زي بعض. وبالعكس، لو زاويتين قد بعض، الضلعين اللي قصادهم يبقوا قد بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For vertex angle 48°, the two base angles together are 180° − 48° = 132°. Since they are equal, each is 66°.",
+          "ar": "إذا كانت زاوية الرأس ٤٨° فمجموع زاويتي القاعدة ١٨٠° ناقص ٤٨° ويساوي ١٣٢°. وبما أنهما متساويتان، تكون كل منهما ٦٦°.",
+          "arz": "لو زاوية الرأس ٤٨ درجة، زاويتي القاعدة مع بعض ١٨٠ ناقص ٤٨ يعني ١٣٢. ونصها يطلع ٦٦ درجة لكل زاوية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Subtract both equal base angles from 180°: 180 − 72 − 72 = 36.",
+          "ar": "اطرح زاويتي القاعدة المتساويتين من ١٨٠° لتحصل على ٣٦°.",
+          "arz": "اطرح ٧٢ مرتين من ١٨٠. الباقي ٣٦ درجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u3.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u3.l6",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u3",
+    "sortOrder": 6,
+    "title": {
+      "en": "Interior and exterior polygon angles",
+      "ar": "الزوايا الداخلة والخارجة للمضلعات",
+      "arz": "زوايا المضلع جوّه وبرّه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find the interior angle sum and relate it to exterior turns."
+      ],
+      "ar": [
+        "أوجد مجموع الزوايا الداخلية واربطه بالدوران الخارجي."
+      ],
+      "arz": [
+        "احسب مجموع الزوايا اللي جوّه واربطه باللفات اللي برّه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A convex polygon with n sides can be partitioned from one vertex into n−2 triangles, so its interior angle sum is (n−2) × 180°. One exterior turn at each vertex, measured consistently as you go around, sums to 360°.",
+          "ar": "يمكن تقسيم مضلع محدب له n أضلاع من رأس واحد إلى n−2 مثلثًا، فمجموع الزوايا الداخلية (n−2) × 180°. ومجموع زاوية خارجية واحدة عند كل رأس في اتجاه دوران ثابت ٣٦٠°.",
+          "arz": "مضلع محدب فيه n ضلع ينفع تقسّمه من رأس واحدة لـn−2 مثلث. فمجموع زواياه اللي جوّه (n−2) × 180°. ومجموع اللفات البرّه في نفس الاتجاه حوالين المضلع ٣٦٠ درجة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A regular octagon has six triangles in this partition, so its interior sum is 1080°. Each interior angle is 135° and each exterior turn is 45°.",
+          "ar": "في المثمن المنتظم ستة مثلثات بهذا التقسيم، فالمجموع الداخلي ١٠٨٠°. وكل زاوية داخلية ١٣٥° والدوران الخارجي عند كل رأس ٤٥°.",
+          "arz": "المثمن المنتظم بيتقسم بالطريقة دي لست مثلثات، فزواياه جوّه مجموعها ١٠٨٠ درجة. كل واحدة ١٣٥ واللفة عند كل رأس ٤٥ درجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Five minus two equals three triangles, each contributing 180°.",
+          "ar": "خمسة ناقص اثنين يساوي ثلاثة مثلثات، ومجموع زوايا كل مثلث ١٨٠°.",
+          "arz": "خمسة ناقص اتنين يعني تلات مثلثات، كل واحد ليه ١٨٠ درجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u3.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u4.l1",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Ascending cumulative frequencies",
+      "ar": "الجدول التكراري المتجمع الصاعد",
+      "arz": "الجدول التكراري بنجمعه لفوق إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Build running totals and match them with upper class bounds."
+      ],
+      "ar": [
+        "احسب التكرارات المتجمعة واربطها بالحدود العليا للفئات."
+      ],
+      "arz": [
+        "اجمع التكرار أول بأول وحطه قصاد الحد الأعلى لكل فئة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Ascending cumulative frequency adds the current frequency to all previous class frequencies. For classes defined by a lower inclusive and upper exclusive bound, the total at the upper bound counts observations below that bound.",
+          "ar": "يجمع التكرار المتجمع الصاعد تكرار الفئة الحالية وما سبقها. وحين يكون الحد الأدنى داخل الفئة والأعلى خارجها، يبين المجموع عند الحد الأعلى عدد القيم الأقل منه.",
+          "arz": "التكرار المتجمع الصاعد بيجمع تكرار الفئة وتكرار كل اللي قبلها. لو الحد الأدنى جوّه الفئة والأعلى برّه، المجموع عند الحد الأعلى بيعدّ القيم اللي أصغر منه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For classes [0,4), [4,8), [8,12) with frequencies 3, 7 and 4, use 3, 10 and 14 as the running totals at 4, 8 and 12. Plot those three points on paper.",
+          "ar": "للفئات [0,4) و[4,8) و[8,12) ذات التكرارات 3 و7 و4، تكون المجاميع 3 و10 و14 عند 4 و8 و12. مثّل النقاط الثلاث ورقيًّا.",
+          "arz": "للفئات [0,4) و[4,8) و[8,12) بتكرارات ٣ و٧ و٤، المجاميع ٣ و١٠ و١٤ عند ٤ و٨ و١٢. ارسم التلات نقط على ورقة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Add both classes below 8, giving 3 + 7 = 10.",
+          "ar": "اجمع الفئتين اللتين تقعان تحت ٨: ٣ + ٧ = ١٠.",
+          "arz": "اجمع أول فئتين تحت ٨: تلاتة زائد سبعة يطلعوا عشرة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.prep2.u4.l2",
+    "subjectId": "math",
+    "gradeId": "prep-2",
+    "unitId": "math.prep2.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Central tendency from grouped data",
+      "ar": "مقاييس النزعة المركزية للبيانات المجمعة",
+      "arz": "نقدّر المتوسط من جدول فيه فئات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Estimate a mean using class midpoints and frequencies."
+      ],
+      "ar": [
+        "قدّر الوسط الحسابي باستعمال مراكز الفئات وتكراراتها."
+      ],
+      "arz": [
+        "قدّر المتوسط الحسابي بمراكز الفئات وتكرار كل فئة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "With grouped data, individual values are hidden. Estimate the mean by treating each value in a class as its midpoint: multiply midpoints by frequencies, sum those products, then divide by total frequency.",
+          "ar": "في البيانات المجمعة لا تظهر القيم الفردية. لتقدير الوسط، مثّل قيم الفئة بمركزها، واضرب كل مركز في تكراره، ثم اقسم مجموع النواتج على مجموع التكرارات.",
+          "arz": "في البيانات المجمعة مش شايف كل قيمة لوحدها. عشان تقدّر المتوسط، استخدم نص الفئة بدل كل قيمة فيها. اضرب كل مركز في التكرار، اجمع النواتج واقسم على إجمالي التكرارات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For [0,10) with frequency 2 and [10,20) with frequency 6, the midpoints are 5 and 15. The estimate is (2×5 + 6×15) ÷ 8 = 12.5.",
+          "ar": "للفئتين [0,10) بتكرار 2 و[10,20) بتكرار 6، المركزان 5 و15. يكون التقدير (2×5 + 6×15) ÷ 8 = 12.5.",
+          "arz": "للفئة [0,10) بتكرار ٢ و[10,20) بتكرار ٦، المركزين ٥ و١٥. اضرب واجمع واقسم على ٨، فتلاقي المتوسط التقديري ١٢ ونص."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Midpoints stand in for actual individual values, which could differ from them.",
+          "ar": "تحل مراكز الفئات محل القيم الفردية التي قد تختلف عنها.",
+          "arz": "استخدمنا مراكز الفئات مكان القيم الأصلية، وممكن القيم الأصلية تكون مختلفة عنها."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.prep2.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
