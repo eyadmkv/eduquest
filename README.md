@@ -24,6 +24,9 @@ Onboarding, grade-aware subjects, lessons, quizzes, quests, XP, levels, badges, 
 - [DECISIONS](DECISIONS.md) — decision log
 - [TESTPLAN](TESTPLAN.md) — test strategy
 - [SECURITY](SECURITY.md) — privacy and security baseline
+- [Content schema](CONTENT_SCHEMA.md) — proposed content-pack contract and validation
+- [Gamification](GAMIFICATION.md) — XP, levels, streaks, and badge rules
+- [Release](RELEASE.md) — build, signing, CI, and release checklist
 - [Architecture](docs/ARCHITECTURE.md) — proposed structure
 
 ## Important
