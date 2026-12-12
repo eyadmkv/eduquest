@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "pure_mathematics.prep3.u1.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the coefficient of x cubed in the expansion of (1+2x) to the fifth?",
+          "ar": "ما معامل x تكعيب في مفكوك (1+2x) أس خمسة؟",
+          "arz": "معامل x تكعيب في مفكوك (1+2x) أس خمسة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "80",
+              "ar": "80",
+              "arz": "80"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "40",
+              "ar": "40",
+              "arz": "40"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "10",
+              "ar": "10",
+              "arz": "10"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The term is the combination of five taken three, times two cubed, which is ten times eight.",
+          "ar": "الحد هو توافيق خمسة مأخوذة ثلاثة في 2 تكعيب، أي عشرة في ثمانية.",
+          "arz": "الحد هو توافيق خمسة مأخوذة تلاتة في 2 تكعيب، يعني عشرة في تمانية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How many terms does the expansion of (a+b) to the power n have?",
+          "ar": "كم حدًا في مفكوك (a+b) أس n؟",
+          "arz": "كام حد في مفكوك (a+b) أس n؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "n",
+              "ar": "n",
+              "arz": "n"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2n",
+              "ar": "2n",
+              "arz": "2n"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "n+1",
+              "ar": "n+1",
+              "arz": "n+1"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The powers run from n down to zero, so the count is n+1.",
+          "ar": "الأسس تجري من n إلى الصفر، فالعدد n+1.",
+          "arz": "الأسس بتمشي من n للصفر، فالعدد n+1."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the general term, what power of b appears in the term whose index is r?",
+          "ar": "في الحد العام، ما أُس b في الحد الذي رتبته r؟",
+          "arz": "في الحد العام، أس b في الحد اللي رتبته r كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "n",
+              "ar": "n",
+              "arz": "n"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "r",
+              "ar": "r",
+              "arz": "r"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "n-r",
+              "ar": "n-r",
+              "arz": "n-r"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The powers of a and b sum to n, so b carries r and a carries n-r.",
+          "ar": "مجموع أسي a وb هو n، فb يأخذ r وa يأخذ n-r.",
+          "arz": "مجموع أسي a وb هو n، فb بياخد r وa بياخد n-r."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u1.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the expansion of (x+2) to the sixth, what is the coefficient of x to the fourth?",
+          "ar": "في مفكوك (x+2) أس ستة، ما معامل x أس أربعة؟",
+          "arz": "في مفكوك (x+2) أس ستة، معامل x أس أربعة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "15",
+              "ar": "15",
+              "arz": "15"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "120",
+              "ar": "120",
+              "arz": "120"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "60",
+              "ar": "60",
+              "arz": "60"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The wanted term has r equal to two, so the coefficient is the combination of six taken two times four.",
+          "ar": "الحد المطلوب فيه r تساوي اثنين، فالمعامل توافيق ستة مأخوذة اثنين في أربعة.",
+          "arz": "الحد المطلوب فيه r بتساوي اتنين، فالمعامل توافيق ستة مأخوذة اتنين في أربعة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The exponent you get for x comes out as r equal to seven and a half. What does that mean?",
+          "ar": "يظهر أُس x بحيث تكون r سبعة ونصفًا. ماذا يعني ذلك؟",
+          "arz": "أس x بيطلع بحيث r سبعة ونص. ده معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The expansion must be redone with a larger n",
+              "ar": "يجب إعادة المفكوك بأُس أكبر",
+              "arz": "لازم نعيد المفكوك بأُس أكبر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The expansion has no term with that power of x",
+              "ar": "لا يوجد في المفكوك حد بهذه القوة من x",
+              "arz": "مافيش في المفكوك حد بالقوة دي من x"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The term exists twice",
+              "ar": "الحد موجود مرتين",
+              "arz": "الحد موجود مرتين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A whole number r is required, so no such term exists.",
+          "ar": "r يجب أن تكون عددًا صحيحًا، فلا يوجد هذا الحد.",
+          "arz": "r لازم تكون عدد صحيح، فمافيش الحد ده."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which step comes first when hunting one term?",
+          "ar": "أي خطوة تأتي أولًا عند البحث عن حد واحد؟",
+          "arz": "أنهي خطوة بتيجي الأول لما ندور على حد واحد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Writing the general term with both parts of the bracket",
+              "ar": "كتابة الحد العام بجزأي القوس",
+              "arz": "كتابة الحد العام بجزأي القوس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Expanding every term and comparing",
+              "ar": "فك كل الحدود والمقارنة",
+              "arz": "فك كل الحدود والمقارنة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Multiplying the coefficients first",
+              "ar": "ضرب المعاملات أولًا",
+              "arz": "ضرب المعاملات الأول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The general term is the tool that avoids the full expansion.",
+          "ar": "الحد العام هو الأداة التي تغني عن المفكوك الكامل.",
+          "arz": "الحد العام هو الأداة اللي بتغني عن المفكوك الكامل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u1.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When the ratio of a term to the one before it equals one, what is true?",
+          "ar": "عندما تساوي نسبة حد إلى الذي قبله واحدًا، فما الصحيح؟",
+          "arz": "لما نسبة حد لللي قبله تساوي واحد، الصح إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The expansion stops",
+              "ar": "المفكوك يتوقف",
+              "arz": "المفكوك بيقف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The two terms are equal",
+              "ar": "الحدان متساويان",
+              "arz": "الحدين متساويين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The second term is double the first",
+              "ar": "الحد الثاني ضعف الأول",
+              "arz": "الحد التاني ضعف الأول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Equal consecutive terms is exactly the case where the ratio is one.",
+          "ar": "تساوي الحدين المتتاليين هو بالضبط حالة النسبة الواحد.",
+          "arz": "تساوي الحدين المتتاليين هو بالظبط حالة النسبة الواحد."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a ratio greater than one between consecutive terms tell you?",
+          "ar": "ماذا تخبرك نسبة أكبر من واحد بين حدين متتاليين؟",
+          "arz": "نسبة أكبر من واحد بين حدين متتاليين بتقولك إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The terms are still increasing",
+              "ar": "الحدود ما زالت في تزايد",
+              "arz": "الحدود لسه بتزيد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The terms are decreasing",
+              "ar": "الحدود في تناقص",
+              "arz": "الحدود بتنقص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The terms are equal",
+              "ar": "الحدود متساوية",
+              "arz": "الحدود متساوية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A ratio above one means each term is larger than the one before.",
+          "ar": "نسبة أكبر من واحد تعني أن كل حد أكبر من سابقه.",
+          "arz": "نسبة أكبر من واحد معناها كل حد أكبر من اللي قبله."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the ratio between consecutive terms depend on?",
+          "ar": "على أي شيء تعتمد النسبة بين حدين متتاليين؟",
+          "arz": "النسبة بين حدين متتاليين بتعتمد على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "On the value of x only",
+              "ar": "على قيمة x وحدها",
+              "arz": "على قيمة x بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "On the number of terms only",
+              "ar": "على عدد الحدود وحده",
+              "arz": "على عدد الحدود بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "On r, on n and on the two parts of the bracket",
+              "ar": "على r وعلى n وعلى جزأي القوس",
+              "arz": "على r وعلى n وعلى جزأي القوس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The simplified ratio keeps r, n and the bracket parts.",
+          "ar": "النسبة بعد الاختصار تحتفظ ب r وn وجزأي القوس.",
+          "arz": "النسبة بعد الاختصار بتحتفظ بـr وn وجزأي القوس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u2.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the modulus of the complex number 3+4i?",
+          "ar": "ما مقياس العدد المركب 3+4i؟",
+          "arz": "مقياس العدد المركب 3+4i كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "7",
+              "ar": "7",
+              "arz": "7"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "25",
+              "ar": "25",
+              "arz": "25"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The modulus is the square root of nine plus sixteen.",
+          "ar": "المقياس هو جذر تسعة زائد ستة عشر.",
+          "arz": "المقياس هو جذر تسعة زائد ستة عشر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the argument of a complex number?",
+          "ar": "ما سعة العدد المركب؟",
+          "arz": "سعة العدد المركب إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its distance from the origin",
+              "ar": "بعده عن نقطة الأصل",
+              "arz": "بعده عن نقطة الأصل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The sum of its two parts",
+              "ar": "مجموع جزأيه",
+              "arz": "مجموع جزأيه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The angle its radius makes with the positive real axis",
+              "ar": "الزاوية التي يصنعها نصف قطره مع المحور الحقيقي الموجب",
+              "arz": "الزاوية اللي بيعملها نصف قطره مع المحور الحقيقي الموجب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The argument is the angle of the point seen from the origin.",
+          "ar": "السعة هي زاوية النقطة كما تُرى من نقطة الأصل.",
+          "arz": "السعة هي زاوية النقطة زي ما بتتشاف من نقطة الأصل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In trigonometric form, what multiplies the bracket of cosine and sine?",
+          "ar": "في الصورة المثلثية، ما الذي يضرب قوس الجيب والجيب التمام؟",
+          "arz": "في الصورة المثلثية، اللي بيضرب قوس الجيب والجيب التمام إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The imaginary part",
+              "ar": "الجزء التخيلي",
+              "arz": "الجزء التخيلي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The modulus",
+              "ar": "المقياس",
+              "arz": "المقياس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The argument",
+              "ar": "السعة",
+              "arz": "السعة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The modulus is the factor outside the bracket.",
+          "ar": "المقياس هو العامل خارج القوس.",
+          "arz": "المقياس هو العامل اللي برة القوس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u2.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does de Moivre do to the argument when the number is raised to n?",
+          "ar": "ماذا تفعل ديموافر بالسعة عند رفع العدد لقوة n؟",
+          "arz": "ديموافر بتعمل إيه في السعة لما نرفع العدد لقوة n؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It raises it to the power n",
+              "ar": "ترفعها للقوة n",
+              "arz": "بترفعها للقوة n"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It leaves it unchanged",
+              "ar": "تتركها كما هي",
+              "arz": "بتسيبها زي ما هي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It multiplies it by n",
+              "ar": "تضربها في n",
+              "arz": "بتضربها في n"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The argument is multiplied, the modulus is raised.",
+          "ar": "السعة تُضرب، والمقياس يُرفع.",
+          "arz": "السعة بتتضرب، والمقياس بيترفع."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is (cos30+isin30) raised to the sixth?",
+          "ar": "ما قيمة (cos30+isin30) أس ستة؟",
+          "arz": "(cos30+isin30) أس ستة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "cos30+isin30",
+              "ar": "cos30+isin30",
+              "arz": "cos30+isin30"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "cos180+isin180",
+              "ar": "cos180+isin180",
+              "arz": "cos180+isin180"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "cos36+isin36",
+              "ar": "cos36+isin36",
+              "arz": "cos36+isin36"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Multiplying the argument by six gives one hundred and eighty degrees.",
+          "ar": "ضرب السعة في ستة يعطي مئة وثمانين درجة.",
+          "arz": "ضرب السعة في ستة بيدي مية وتمانين درجة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens to the modulus in a negative power?",
+          "ar": "ماذا يحدث للمقياس في قوة سالبة؟",
+          "arz": "المقياس بيعمل إيه في قوة سالبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It goes to the same power in the denominator",
+              "ar": "يذهب إلى القوة نفسها في المقام",
+              "arz": "بيروح للقوة نفسها في المقام"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It becomes zero",
+              "ar": "يصير صفرًا",
+              "arz": "بيبقى صفر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays as it is",
+              "ar": "يبقى كما هو",
+              "arz": "بيفضل زي ما هو"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A negative power inverts the modulus power.",
+          "ar": "القوة السالبة تقلب قوة المقياس.",
+          "arz": "القوة السالبة بتقلب قوة المقياس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u2.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the sum of the three cube roots of unity?",
+          "ar": "ما مجموع الجذور التكعيبية الثلاثة للواحد؟",
+          "arz": "مجموع الجذور التكعيبية التلاتة للواحد كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Three",
+              "ar": "ثلاثة",
+              "arz": "تلاتة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Zero",
+              "ar": "صفر",
+              "arz": "صفر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One",
+              "ar": "واحد",
+              "arz": "واحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The three roots add to zero, which is used constantly in simplification.",
+          "ar": "مجموع الجذور الثلاثة صفر، ويُستخدم كثيرًا في التبسيط.",
+          "arz": "مجموع التلات جذور صفر، وبيتستخدم كتير في التبسيط."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the cube of any cube root of unity equal?",
+          "ar": "ما تكعيب أي جذر تكعيبي للواحد؟",
+          "arz": "تكعيب أي جذر تكعيبي للواحد بيساوي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One",
+              "ar": "واحد",
+              "arz": "واحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Zero",
+              "ar": "صفر",
+              "arz": "صفر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Minus one",
+              "ar": "سالب واحد",
+              "arz": "سالب واحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Every root returns to one when cubed.",
+          "ar": "كل جذر يعود إلى واحد عند التكعيب.",
+          "arz": "كل جذر بيرجع لواحد عند التكعيب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which relation does a complex cube root of unity satisfy?",
+          "ar": "أي علاقة يحققها الجذر التكعيبي المركب للواحد؟",
+          "arz": "أنهي علاقة بيحققها الجذر التكعيبي المركب للواحد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its square minus itself equals one",
+              "ar": "مربعه ناقص نفسه يساوي واحد",
+              "arz": "مربعه ناقص نفسه يساوي واحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its square equals minus one",
+              "ar": "مربعه يساوي سالب واحد",
+              "arz": "مربعه يساوي سالب واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its square plus itself plus one equals zero",
+              "ar": "مربعه زائد نفسه زائد واحد يساوي صفرًا",
+              "arz": "مربعه زائد نفسه زائد واحد يساوي صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The two complex roots satisfy that quadratic relation.",
+          "ar": "الجذران المركبان يحققان تلك العلاقة التربيعية.",
+          "arz": "الجذرين المركبين بيحققوا العلاقة التربيعية دي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u3.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the distance between the points (1,2,3) and (4,6,3)?",
+          "ar": "ما البعد بين النقطتين (1,2,3) و(4,6,3)؟",
+          "arz": "البعد بين النقطتين (1,2,3) و(4,6,3) كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "9",
+              "ar": "9",
+              "arz": "9"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "25",
+              "ar": "25",
+              "arz": "25"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The squares of the differences are nine, sixteen and zero.",
+          "ar": "مربعات الفروق تسعة وستة عشر وصفر.",
+          "arz": "مربعات الفروق تسعة وستة عشر وصفر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How many coordinates fix a point in space?",
+          "ar": "كم إحداثيًا يحدد نقطة في الفراغ؟",
+          "arz": "كام إحداثي بيحدد نقطة في الفراغ؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two",
+              "ar": "اثنان",
+              "arz": "اتنين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Four",
+              "ar": "أربعة",
+              "arz": "أربعة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Three",
+              "ar": "ثلاثة",
+              "arz": "تلاتة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Space needs one coordinate for each of its three axes.",
+          "ar": "الفراغ يحتاج إحداثيًا لكل محور من محاوره الثلاثة.",
+          "arz": "الفراغ محتاج إحداثي لكل محور من محاوره التلاتة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the midpoint coordinate in each direction?",
+          "ar": "ما إحداثي المنتصف في كل اتجاه؟",
+          "arz": "إحداثي المنتصف في كل اتجاه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The difference of the two coordinates",
+              "ar": "فرق الإحداثيين",
+              "arz": "فرق الإحداثيين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The average of the two endpoint coordinates",
+              "ar": "متوسط إحداثي الطرفين",
+              "arz": "متوسط إحداثي الطرفين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The larger of the two coordinates",
+              "ar": "أكبر الإحداثيين",
+              "arz": "أكبر الإحداثيين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The midpoint is halfway in every direction.",
+          "ar": "المنتصف في منتصف الطريق في كل اتجاه.",
+          "arz": "المنتصف في نص الطريق في كل اتجاه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u3.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the length of the vector with components (2,-1,2)?",
+          "ar": "ما طول المتجه ذي المركبات (2,-1,2)؟",
+          "arz": "طول المتجه اللي مركباته (2,-1,2) كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "9",
+              "ar": "9",
+              "arz": "9"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The squares are four, one and four, and their sum is nine.",
+          "ar": "المربعات أربعة وواحد وأربعة ومجموعها تسعة.",
+          "arz": "المربعات أربعة وواحد وأربعة ومجموعهم تسعة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How are two vectors added?",
+          "ar": "كيف يُجمع متجهان؟",
+          "arz": "المتجهين بيتجمعوا إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By taking the larger components only",
+              "ar": "بأخذ المركبات الأكبر فقط",
+              "arz": "بأخذ المركبات الأكبر بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Component by component",
+              "ar": "مركبًا مركبًا",
+              "arz": "مركب مركب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By multiplying their lengths",
+              "ar": "بضرب طوليهما",
+              "arz": "بضرب طوليهم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Addition works on matching components.",
+          "ar": "الجمع يعمل على المركبات المتناظرة.",
+          "arz": "الجمع بيعمل على المركبات المتناظرة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a unit vector?",
+          "ar": "ما متجه الوحدة؟",
+          "arz": "متجه الوحدة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A vector of length one in a given direction",
+              "ar": "متجه طوله واحد في اتجاه معطى",
+              "arz": "متجه طوله واحد في اتجاه معطى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Any vector with one component",
+              "ar": "أي متجه له مركبة واحدة",
+              "arz": "أي متجه ليه مركبة واحدة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A vector of length zero",
+              "ar": "متجه طوله صفر",
+              "arz": "متجه طوله صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Dividing a vector by its length gives the unit vector.",
+          "ar": "قسمة المتجه على طوله تعطي متجه الوحدة.",
+          "arz": "قسمة المتجه على طوله بتدي متجه الوحدة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u3.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the scalar product of (1,2,3) and (2,0,-1)?",
+          "ar": "ما الضرب القياسي للمتجهين (1,2,3) و(2,0,-1)؟",
+          "arz": "الضرب القياسي للمتجهين (1,2,3) و(2,0,-1) كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Five",
+              "ar": "خمسة",
+              "arz": "خمسة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Minus one",
+              "ar": "سالب واحد",
+              "arz": "سالب واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Zero",
+              "ar": "صفر",
+              "arz": "صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Two plus zero minus three gives minus one.",
+          "ar": "اثنان زائد صفر ناقص ثلاثة يساوي سالب واحد.",
+          "arz": "اتنين زائد صفر ناقص تلاتة يساوي سالب واحد."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When is the scalar product of two vectors zero?",
+          "ar": "متى يكون الضرب القياسي لمتجهين صفرًا؟",
+          "arz": "إمتى الضرب القياسي لمتجهين بيساوي صفر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When the two are perpendicular",
+              "ar": "عندما يكون المتجهان متعامدين",
+              "arz": "لما المتجهين يكونوا متعامدين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When the two are parallel",
+              "ar": "عندما يكون المتجهان متوازيين",
+              "arz": "لما المتجهين يكونوا متوازيين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When the two are equal",
+              "ar": "عندما يكون المتجهان متساويين",
+              "arz": "لما المتجهين يكونوا متساويين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The cosine of a right angle is zero.",
+          "ar": "جيب تمام الزاوية القائمة صفر.",
+          "arz": "جيب تمام الزاوية القائمة صفر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the vector product give?",
+          "ar": "ماذا يعطي الضرب الاتجاهي؟",
+          "arz": "الضرب الاتجاهي بيدي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A single number",
+              "ar": "عددًا واحدًا",
+              "arz": "عدد واحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The sum of the two lengths",
+              "ar": "مجموع الطولين",
+              "arz": "مجموع الطولين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A vector perpendicular to both",
+              "ar": "متجهًا عموديًا عليهما معًا",
+              "arz": "متجه عمودي عليهم الاتنين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The cross product produces a third vector normal to the plane of the first two.",
+          "ar": "الضرب الاتجاهي ينتج متجهًا ثالثًا عموديًا على مستوى الأولين.",
+          "arz": "الضرب الاتجاهي بينتج متجه تالت عمودي على مستوى الأولين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u4.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What two pieces of information fix a line in space?",
+          "ar": "ما المعلومتان اللتان تحددان مستقيمًا في الفراغ؟",
+          "arz": "إيه المعلومتين اللي بيحددوا مستقيم في الفراغ؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A point on it and a direction vector",
+              "ar": "نقطة عليه ومتجه اتجاه",
+              "arz": "نقطة عليه ومتجه اتجاه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Two points on different axes",
+              "ar": "نقطتان على محورين مختلفين",
+              "arz": "نقطتين على محورين مختلفين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its length and its slope",
+              "ar": "طوله وميله",
+              "arz": "طوله وميله"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The parametric form starts from a point and adds a multiple of the direction.",
+          "ar": "الصورة البارامترية تبدأ من نقطة وتضيف مضاعف الاتجاه.",
+          "arz": "الصورة البارامترية بتبدأ من نقطة وبتضيف مضاعف الاتجاه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When are two lines in space parallel?",
+          "ar": "متى يكون مستقيمان في الفراغ متوازيين؟",
+          "arz": "إمتى مستقيمين في الفراغ يكونوا متوازيين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When they share one point",
+              "ar": "عندما يشتركان في نقطة",
+              "arz": "لما يشتركوا في نقطة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When their scalar product is zero",
+              "ar": "عندما يكون ضربهما القياسي صفرًا",
+              "arz": "لما ضربهم القياسي صفر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When their direction vectors are multiples",
+              "ar": "عندما يكون متجها اتجاههما مضاعفين",
+              "arz": "لما متجهي اتجاههم يكونوا مضاعفين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Parallel lines have proportional directions.",
+          "ar": "المستقيمان المتوازيان اتجاهاهما متناسبان.",
+          "arz": "المستقيمين المتوازيين اتجاهيهم متناسبين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does eliminating the parameter give?",
+          "ar": "ماذا يعطي حذف البارامتر؟",
+          "arz": "حذف البارامتر بيدي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The length of the direction",
+              "ar": "طول الاتجاه",
+              "arz": "طول الاتجاه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The symmetric form of the line",
+              "ar": "الصورة المتماثلة للمستقيم",
+              "arz": "الصورة المتماثلة للمستقيم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The normal vector of a plane",
+              "ar": "المتجه العمودي على المستوى",
+              "arz": "المتجه العمودي على المستوى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Removing the parameter leaves ratios of coordinate differences to components.",
+          "ar": "حذف البارامتر يترك نسب فروق الإحداثيات إلى المركبات.",
+          "arz": "حذف البارامتر بيسيب نسب فروق الإحداثيات للمركبات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u4.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What fixes a plane in space together with one of its points?",
+          "ar": "ما الذي يحدد المستوى في الفراغ مع إحدى نقطه؟",
+          "arz": "إيه اللي بيحدد المستوى في الفراغ مع نقطة من نقطه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A vector lying in it",
+              "ar": "متجه يقع فيه",
+              "arz": "متجه واقع فيه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its area",
+              "ar": "مساحته",
+              "arz": "مساحته"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A vector perpendicular to it",
+              "ar": "متجه عمودي عليه",
+              "arz": "متجه عمودي عليه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The normal direction fixes the tilt of the plane.",
+          "ar": "الاتجاه العمودي يحدد ميل المستوى.",
+          "arz": "الاتجاه العمودي بيحدد ميل المستوى."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When are two planes perpendicular?",
+          "ar": "متى يكون مستويان متعامدين؟",
+          "arz": "إمتى مستويين يكونوا متعامدين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When they share a point",
+              "ar": "عندما يشتركان في نقطة",
+              "arz": "لما يشتركوا في نقطة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When their normals have zero scalar product",
+              "ar": "عندما يكون الضرب القياسي لعمودييهما صفرًا",
+              "arz": "لما الضرب القياسي لعموديهم صفر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When their normals are equal",
+              "ar": "عندما يتساوى عمودياهما",
+              "arz": "لما عموديهم يتساوى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The angle between planes is the angle between their normals.",
+          "ar": "الزاوية بين المستويين هي الزاوية بين عمودييهما.",
+          "arz": "الزاوية بين المستويين هي الزاوية بين عموديهم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the form of a plane equation?",
+          "ar": "ما صورة معادلة المستوى؟",
+          "arz": "صورة معادلة المستوى إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The sum of each coordinate times the matching normal component equals a constant",
+              "ar": "مجموع كل إحداثي مضروبًا في المركبة المناظرة من العمودي يساوي ثابتًا",
+              "arz": "مجموع كل إحداثي مضروب في المركبة المناظرة من العمودي يساوي ثابت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A single fraction of the coordinates",
+              "ar": "كسر واحد من الإحداثيات",
+              "arz": "كسر واحد من الإحداثيات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The product of the coordinates",
+              "ar": "حاصل ضرب الإحداثيات",
+              "arz": "حاصل ضرب الإحداثيات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The zero scalar product condition expands into that linear form.",
+          "ar": "شرط الضرب القياسي الصفري يتوسع إلى تلك الصورة الخطية.",
+          "arz": "شرط الضرب القياسي الصفري بيتوسع للصورة الخطية دي."
+        }
+      }
+    ]
+  }
+]

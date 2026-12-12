@@ -1,0 +1,684 @@
+[
+  {
+    "id": "pure_mathematics.prep3.u1.l1",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "The binomial theorem for a positive integer exponent",
+      "ar": "نظرية ذات الحدين بأُس صحيح موجب",
+      "arz": "نظرية ذات الحدين بأُس صحيح موجب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Expand a binomial power and write any single term of it."
+      ],
+      "ar": [
+        "يفك قوة ذات حدين ويكتب أي حد منها."
+      ],
+      "arz": [
+        "بيفك قوة ذات حدين وبيكتب أي حد منها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "For a positive integer n, the expansion of (a+b) raised to n has n+1 terms, the powers of a fall from n to zero while those of b rise from zero to n, and each coefficient is the combination of n taken at the term index. The general term is the combination of n taken r multiplied by a to the power n minus r and b to the power r, so any single term can be written without expanding the whole bracket.",
+          "ar": "لقوة ذات حدين بأُس صحيح موجب n مفكوك فيه n+1 حدًا، تنقص فيه أسس a من n إلى الصفر وتزيد أسس b من الصفر إلى n، ومعامل كل حد هو التوافيق على ترتيب الحد. والحد العام هو توافيق n مأخوذة r مضروبة في a أس n ناقص r وفي b أس r، فيمكن كتابة أي حد دون فك القوس كله.",
+          "arz": "لقوة ذات حدين بأُس صحيح موجب n المفكوك فيه n+1 حد، أسس a بتنقص من n للصفر وأسس b بتزيد من الصفر لـn، ومعامل كل حد هو التوافيق على ترتيب الحد. والحد العام توافيق n مأخوذة r مضروبة في a أس n ناقص r وفي b أس r، فممكن نكتب أي حد من غير ما نفك القوس كله."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student needs only the term in x cubed from a fifth power. Explain why the general term saves work and what r must be.",
+          "ar": "طالب يحتاج الحد المشتمل على x تكعيب فقط من قوة خامسة. فسر لماذا يوفر الحد العام الجهد وما قيمة r.",
+          "arz": "طالب محتاج الحد اللي فيه x تكعيب بس من قوة خامسة. فسّر ليه الحد العام بيوفر الشغل وقيمة r إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The term is the combination of five taken three, times two cubed, which is ten times eight.",
+          "ar": "الحد هو توافيق خمسة مأخوذة ثلاثة في 2 تكعيب، أي عشرة في ثمانية.",
+          "arz": "الحد هو توافيق خمسة مأخوذة تلاتة في 2 تكعيب، يعني عشرة في تمانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u1.l2",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "The term containing a given power of x",
+      "ar": "إيجاد الحد المشتمل على س ك من المفكوك",
+      "arz": "إيجاد الحد المشتمل على س ك من المفكوك"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find one named term without expanding the bracket."
+      ],
+      "ar": [
+        "يجد حدًا معينًا دون فك القوس."
+      ],
+      "arz": [
+        "بيلاقي حد معين من غير ما يفك القوس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "To find the term in a named power of x, write the general term with the two parts of the bracket in place, collect the powers of x into one exponent, then set that exponent equal to the wanted power and solve for r. The value of r must be a whole number between zero and n; if it is not, the bracket has no such term, which is itself the answer.",
+          "ar": "لإيجاد الحد المشتمل على قوة معينة من x نكتب الحد العام بعد وضع جزأي القوس، ثم نجمع أسس x في أس واحد، ونساويه بالقوة المطلوبة ونحل لإيجاد r. ويجب أن تكون r عددًا صحيحًا بين الصفر وn، وإلا فالمفكوك لا يحتوي هذا الحد، وهذا نفسه هو الجواب.",
+          "arz": "عشان نلاقي الحد اللي فيه قوة معينة من x بنكتب الحد العام بعد ما نحط جزأي القوس، وبعدين نجمع أسس x في أس واحد، ونساويه بالقوة المطلوبة ونحل عشان نجيب r. ولازم r تكون عدد صحيح بين الصفر وn، وإلا المفكوك مافيهوش الحد ده، وده نفسه الجواب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student sets the exponent equal to the wanted power and gets r equal to seven and a half. What should they conclude?",
+          "ar": "طالب ساوى الأس بالقوة المطلوبة فحصل على r تساوي سبعة ونصفًا. ماذا يستنتج؟",
+          "arz": "طالب ساوى الأس بالقوة المطلوبة فطلع r سبعة ونص. يستنتج إيه؟"
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The wanted term has r equal to two, so the coefficient is the combination of six taken two times four.",
+          "ar": "الحد المطلوب فيه r تساوي اثنين، فالمعامل توافيق ستة مأخوذة اثنين في أربعة.",
+          "arz": "الحد المطلوب فيه r بتساوي اتنين، فالمعامل توافيق ستة مأخوذة اتنين في أربعة."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u1.l3",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "The ratio between two consecutive terms",
+      "ar": "النسبة بين حدين متتاليين من المفكوك",
+      "arz": "النسبة بين حدين متتاليين من المفكوك"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use a ratio to order the terms of an expansion."
+      ],
+      "ar": [
+        "يستخدم النسبة لترتيب حدود المفكوك."
+      ],
+      "arz": [
+        "بيستخدم النسبة لترتيب حدود المفكوك."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The ratio of one term to the term before it is found by dividing their general forms, and after cancelling it reduces to a fraction that depends on r, on n and on the two parts of the bracket. When that ratio equals one the two terms are equal, above one the terms are still growing, and below one they are shrinking, so the ratio locates the greatest term.",
+          "ar": "تُوجد نسبة حد إلى الحد السابق عليه بقسمة صورتيهما العامتين، وبعد الاختصار تصير كسرًا يعتمد على r وعلى n وعلى جزأي القوس. فإذا ساوت النسبة الواحد تساوى الحدان، وإذا زادت فالحدود في تزايد، وإذا نقصت فالحدود في تناقص، فالنسبة تحدد أكبر حد.",
+          "arz": "نسبة حد للحد اللي قبله بتتوجد بقسمة صورتهم العامة، وبعد الاختصار بتبقى كسر بيعتمد على r وعلى n وعلى جزأي القوس. فلو النسبة ساوت واحد الحدين اتساووا، ولو زادت الحدود بتزيد، ولو نقصت الحدود بتنقص، فالنسبة بتحدد أكبر حد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student wants the greatest term of an expansion. Explain how the ratio between consecutive terms finds it.",
+          "ar": "طالب يريد أكبر حد في مفكوك. فسر كيف تجده النسبة بين حدين متتاليين.",
+          "arz": "طالب عايز أكبر حد في مفكوك. فسّر إزاي النسبة بين حدين متتاليين بتلاقيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Equal consecutive terms is exactly the case where the ratio is one.",
+          "ar": "تساوي الحدين المتتاليين هو بالضبط حالة النسبة الواحد.",
+          "arz": "تساوي الحدين المتتاليين هو بالظبط حالة النسبة الواحد."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u2.l1",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "The trigonometric form of a complex number",
+      "ar": "الصورة المثلثية للعدد المركب",
+      "arz": "الصورة المثلثية للعدد المركب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert between algebraic and trigonometric form."
+      ],
+      "ar": [
+        "يحول بين الصورة الجبرية والمثلثية."
+      ],
+      "arz": [
+        "بيحوّل بين الصورة الجبرية والمثلثية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A complex number written as a plus b i can be drawn as a point, and its distance from the origin is the modulus while the angle its radius makes with the positive real axis is the argument. In trigonometric form the number is the modulus multiplied by the cosine of the argument plus i sine of the same angle. Multiplication then multiplies the moduli and adds the arguments, and division divides the moduli and subtracts the arguments.",
+          "ar": "العدد المركب المكتوب a + b i يمكن رسمه نقطةً، وبعده عن نقطة الأصل هو المقياس، والزاوية التي يصنعها نصف قطره مع المحور الحقيقي الموجب هي السعة. وفي الصورة المثلثية يكون العدد المقياس مضروبًا في جيب تمام السعة زائد i جيب السعة نفسها. وعندئذ يضرب الضرب المقياسين ويجمع السعتين، ويقسم القسمة المقياسين ويطرح السعتين.",
+          "arz": "العدد المركب المكتوب a + b i ممكن نرسمه نقطة، وبعده عن نقطة الأصل هو المقياس، والزاوية اللي بيعملها نصف قطره مع المحور الحقيقي الموجب هي السعة. وفي الصورة المثلثية العدد هو المقياس مضروب في جيب تمام السعة زائد i جيب نفس السعة. وساعتها الضرب بيضرب المقياسين وبيجمع السعتين، والقسمة بتقسم المقياسين وبتطرح السعتين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two complex numbers are multiplied. Explain why the answer has the product of the moduli and the sum of the arguments.",
+          "ar": "يُضرب عددان مركبان. فسر لماذا يكون الجواب حاصل ضرب المقياسين ومجموع السعتين.",
+          "arz": "عددين مركبين بيتضربوا. فسّر ليه الجواب حاصل ضرب المقياسين ومجموع السعتين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The modulus is the square root of nine plus sixteen.",
+          "ar": "المقياس هو جذر تسعة زائد ستة عشر.",
+          "arz": "المقياس هو جذر تسعة زائد ستة عشر."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u2.l2",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "The theorem of de Moivre",
+      "ar": "نظرية ديموافر",
+      "arz": "نظرية ديموافر"
+    },
+    "learningObjectives": {
+      "en": [
+        "Raise a complex number to a power quickly."
+      ],
+      "ar": [
+        "يرفع عددًا مركبًا لقوة بسرعة."
+      ],
+      "arz": [
+        "بيرفع عدد مركب لقوة بسرعة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The theorem of de Moivre says that a complex number in trigonometric form raised to a whole power has its modulus raised to that power and its argument multiplied by it. The rule turns a long repeated multiplication into one step, and it works for negative powers too, where the modulus goes to the same power in the denominator.",
+          "ar": "تقول نظرية ديموافر إن العدد المركب في الصورة المثلثية إذا رُفع لقوة صحيحة ارتفع مقياسه لتلك القوة وضُربت سعته فيها. فتحول القاعدة ضربًا متكررًا طويلًا إلى خطوة واحدة، وتصلح للقوى السالبة أيضًا حيث يذهب المقياس إلى القوة نفسها في المقام.",
+          "arz": "نظرية ديموافر بتقول إن العدد المركب في الصورة المثلثية لو اترفع لقوة صحيحة مقياسه بيترفع للقوة دي وسعته بتتضرب فيها. فالقاعدة بتحول ضرب متكرر طويل لخطوة واحدة، وبتنفع للقوى السالبة كمان حيث المقياس بيروح للقوة نفسها في المقام."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student must compute a complex number to the twelfth power. Explain what de Moivre saves and what it does not change.",
+          "ar": "طالب عليه أن يحسب عددًا مركبًا أس اثني عشر. فسر ما توفره ديموافر وما لا تغيره.",
+          "arz": "طالب لازم يحسب عدد مركب أس اتناشر. فسّر ديموافر بتوفر إيه ومابتغيّرش إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The argument is multiplied, the modulus is raised.",
+          "ar": "السعة تُضرب، والمقياس يُرفع.",
+          "arz": "السعة بتتضرب، والمقياس بيترفع."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u2.l3",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "The cube roots of unity",
+      "ar": "الجذور التكعيبية للواحد الصحيح",
+      "arz": "الجذور التكعيبية للواحد الصحيح"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the roots of one to simplify powers."
+      ],
+      "ar": [
+        "يستخدم جذور الواحد لتبسيط القوى."
+      ],
+      "arz": [
+        "بيستخدم جذور الواحد لتبسيط القوى."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The equation of the cube of a number equal to one has three roots: one itself, and two complex roots that are the square of each other. The three roots add to zero, each of the two complex roots satisfies the relation that its square plus itself plus one is zero, and every cube of a root returns to one, so a high power can be reduced by dividing its exponent by three.",
+          "ar": "لمعادلة تكعيب العدد يساوي واحد ثلاثة جذور: الواحد نفسه، وجذران مركبان أحدهما مربع الآخر. ومجموع الجذور الثلاثة صفر، وكل من الجذرين المركبين يحقق أن مربعه زائد نفسه زائد واحد يساوي صفرًا، وتكعيب أي جذر يعود إلى واحد، فتُختصر القوة الكبيرة بقسمة أسها على ثلاثة.",
+          "arz": "معادلة تكعيب العدد يساوي واحد ليها تلات جذور: الواحد نفسه، وجذرين مركبين واحد منهم مربع التاني. ومجموع التلات جذور صفر، وكل جذر من المركبين بيحقق إن مربعه زائد نفسه زائد واحد يساوي صفر، وتكعيب أي جذر بيرجع لواحد، فالقوة الكبيرة بتتختصر بقسمة أسها على تلاتة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student meets the tenth power of a complex cube root of one. Explain how to reduce it without multiplying.",
+          "ar": "طالب يقابل القوة العاشرة لأحد الجذور التكعيبية المركبة للواحد. فسر كيف يختصرها دون ضرب.",
+          "arz": "طالب بيقابل القوة العاشرة لواحد من الجذور التكعيبية المركبة للواحد. فسّر إزاي يختصرها من غير ضرب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The three roots add to zero, which is used constantly in simplification.",
+          "ar": "مجموع الجذور الثلاثة صفر، ويُستخدم كثيرًا في التبسيط.",
+          "arz": "مجموع التلات جذور صفر، وبيتستخدم كتير في التبسيط."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u3.l1",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "The rectangular coordinate system in three dimensions",
+      "ar": "النظام الإحداثي المتعامد في ثلاثة أبعاد",
+      "arz": "النظام الإحداثي المتعامد في ثلاثة أبعاد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find a distance between two points in space."
+      ],
+      "ar": [
+        "يجد البعد بين نقطتين في الفراغ."
+      ],
+      "arz": [
+        "بيلاقي البعد بين نقطتين في الفراغ."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A point in space is fixed by three coordinates measured along three axes that meet at right angles. The distance between two points is the square root of the sum of the squares of the three differences of their coordinates, which is the same rule as in the plane with one more square added. The midpoint of a segment has for each coordinate the average of the two points.",
+          "ar": "تتحدد النقطة في الفراغ بثلاثة إحداثيات على ثلاثة محاور متعامدة. والبعد بين نقطتين هو جذر مجموع مربعات فروق الإحداثيات الثلاثة، وهي القاعدة نفسها في المستوى بزيادة مربع واحد. ومنتصف القطعة إحداثيه في كل اتجاه متوسط إحداثي الطرفين.",
+          "arz": "النقطة في الفراغ بتتحدد بتلات إحداثيات على تلات محاور متعامدة. والبعد بين نقطتين هو جذر مجموع مربعات فروق الإحداثيات التلاتة، وهي نفس القاعدة في المستوى بزيادة مربع واحد. ومنتصف القطعة إحداثيه في كل اتجاه متوسط إحداثي الطرفين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student measures a diagonal of a box. Explain why the space distance formula applies and what each difference represents.",
+          "ar": "طالب يقيس قطرًا في صندوق. فسر لماذا تنطبق قاعدة البعد في الفراغ وما الذي يمثله كل فرق.",
+          "arz": "طالب بيقيس قطر في صندوق. فسّر ليه قاعدة البعد في الفراغ بتنطبق وكل فرق بيمثل إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The squares of the differences are nine, sixteen and zero.",
+          "ar": "مربعات الفروق تسعة وستة عشر وصفر.",
+          "arz": "مربعات الفروق تسعة وستة عشر وصفر."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u3.l2",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Vectors in space",
+      "ar": "المتجهات في الفراغ",
+      "arz": "المتجهات في الفراغ"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write a vector in components and find its length."
+      ],
+      "ar": [
+        "يكتب متجهًا بمركباته ويجد طوله."
+      ],
+      "arz": [
+        "بيكتب متجه بمركباته وبيجيب طوله."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A vector in space is written as its three components along the axes, and two vectors are added or subtracted component by component. Its length is the square root of the sum of the squares of the components, and dividing it by that length gives a unit vector in the same direction. Multiplying by a scalar changes the length and may reverse the direction without changing the line it lies on.",
+          "ar": "يُكتب المتجه في الفراغ بمركباته الثلاث على المحاور، ويُجمع المتجهان أو يُطرحان مركبًا مركبًا. وطوله جذر مجموع مربعات مركباته، وقسمته على هذا الطول تعطي متجه وحدة في الاتجاه نفسه. والضرب في عدد قياسي يغير الطول وقد يعكس الاتجاه دون تغيير المستقيم الذي يقع عليه.",
+          "arz": "المتجه في الفراغ بيتكتب بمركباته التلاتة على المحاور، والمتجهين بيتجمعوا ولا بيتطرحوا مركب مركب. وطوله جذر مجموع مربعات مركباته، وقسمته على الطول ده بتدي متجه وحدة في نفس الاتجاه. والضرب في عدد قياسي بيغير الطول وممكن يعكس الاتجاه من غير ما يغير المستقيم اللي هو عليه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student needs a unit vector along a given direction. Explain the two steps and what the result tells you.",
+          "ar": "طالب يحتاج متجه وحدة في اتجاه معطى. فسر الخطوتين وما يخبرك به الناتج.",
+          "arz": "طالب محتاج متجه وحدة في اتجاه معطى. فسّر الخطوتين والناتج بيقولك إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The squares are four, one and four, and their sum is nine.",
+          "ar": "المربعات أربعة وواحد وأربعة ومجموعها تسعة.",
+          "arz": "المربعات أربعة وواحد وأربعة ومجموعهم تسعة."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u3.l3",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "The product of vectors",
+      "ar": "ضرب المتجهات",
+      "arz": "ضرب المتجهات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the two products and read what each tells you."
+      ],
+      "ar": [
+        "يستخدم الضربين ويقرأ ما يخبر به كل منهما."
+      ],
+      "arz": [
+        "بيستخدم الضربين ويقرا كل واحد بيقول إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Two vectors have two products. The scalar product multiplies matching components and adds, giving a number that is zero exactly when the two are perpendicular, and it equals the product of the lengths times the cosine of the angle between them. The vector product gives a new vector perpendicular to both, its length is the product of the lengths times the sine of the angle, and its direction follows the right hand rule.",
+          "ar": "للمتجهين ضربان. الضرب القياسي يضرب المركبات المتناظرة ويجمع فيعطي عددًا يساوي صفرًا إذا وفقط إذا كان المتجهان متعامدين، ويساوي حاصل ضرب الطولين في جيب تمام الزاوية بينهما. والضرب الاتجاهي يعطي متجهًا جديدًا عموديًا عليهما، وطوله حاصل ضرب الطولين في جيب الزاوية، واتجاهه وفق قاعدة اليد اليمنى.",
+          "arz": "للمتجهين ضربين. الضرب القياسي بيضرب المركبات المتناظرة وبيجمع فبيدي عدد بيساوي صفر لو وفقط لو المتجهين متعامدين، وبيساوي حاصل ضرب الطولين في جيب تمام الزاوية بينهم. والضرب الاتجاهي بيدي متجه جديد عمودي عليهم، وطوله حاصل ضرب الطولين في جيب الزاوية، واتجاهه حسب قاعدة اليد اليمنى."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two vectors are given and a student needs to know whether they are perpendicular. Which product answers that, and why?",
+          "ar": "متجهان معطيان ويحتاج طالب أن يعرف هل هما متعامدان. أي ضرب يجيب عن ذلك ولماذا؟",
+          "arz": "متجهين معطيين وطالب محتاج يعرف هما متعامدين ولا لأ. أنهي ضرب بيجاوب على كده وليه؟"
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two plus zero minus three gives minus one.",
+          "ar": "اثنان زائد صفر ناقص ثلاثة يساوي سالب واحد.",
+          "arz": "اتنين زائد صفر ناقص تلاتة يساوي سالب واحد."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u4.l1",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "The equation of a line in space",
+      "ar": "معادلة المستقيم في الفراغ",
+      "arz": "معادلة المستقيم في الفراغ"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write a line from a point and a direction."
+      ],
+      "ar": [
+        "يكتب معادلة مستقيم من نقطة واتجاه."
+      ],
+      "arz": [
+        "بيكتب معادلة مستقيم من نقطة واتجاه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A line in space is fixed by one point on it and one direction vector along it, and every point of the line is reached by starting at that point and adding a multiple of the direction. This gives the parametric form, and eliminating the parameter gives the symmetric form in which each coordinate difference is divided by its matching component of the direction. Two lines are parallel when their directions are multiples, and perpendicular when the scalar product of the directions is zero.",
+          "ar": "يُحدد المستقيم في الفراغ بنقطة عليه ومتجه اتجاه واحد، وتُبلَغ كل نقطة عليه بالبدء من تلك النقطة وإضافة مضاعف للاتجاه. وهذا يعطي الصورة البارامترية، وحذف البارامتر يعطي الصورة المتماثلة التي يُقسم فيها كل فرق إحداثي على المركبة المناظرة من الاتجاه. والمستقيمان متوازيان إذا كان اتجاهاهما مضاعفين، ومتعامدان إذا كان الضرب القياسي للاتجاهين صفرًا.",
+          "arz": "المستقيم في الفراغ بيتحدد بنقطة عليه ومتجه اتجاه واحد، وكل نقطة عليه بتتوصل بالبدء من النقطة دي وإضافة مضاعف للاتجاه. وده بيدي الصورة البارامترية، وحذف البارامتر بيدي الصورة المتماثلة اللي فيها كل فرق إحداثي بيتقسم على المركبة المناظرة من الاتجاه. والمستقيمين متوازيين لو اتجاهيهم مضاعفين، ومتعامدين لو الضرب القياسي للاتجاهين صفر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two lines are given by their equations. Explain how to decide whether they are parallel or perpendicular.",
+          "ar": "مستقيمان معطيان بمعادلتيهما. فسر كيف تحدد هل هما متوازيان أم متعامدان.",
+          "arz": "مستقيمين معطيين بمعادلتيهم. فسّر إزاي تحدد هما متوازيين ولا متعامدين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The parametric form starts from a point and adds a multiple of the direction.",
+          "ar": "الصورة البارامترية تبدأ من نقطة وتضيف مضاعف الاتجاه.",
+          "arz": "الصورة البارامترية بتبدأ من نقطة وبتضيف مضاعف الاتجاه."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u4.l2",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "The equation of a plane in space",
+      "ar": "معادلة المستوى في الفراغ",
+      "arz": "معادلة المستوى في الفراغ"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write a plane from a point and a normal."
+      ],
+      "ar": [
+        "يكتب معادلة مستوى من نقطة وعمودي."
+      ],
+      "arz": [
+        "بيكتب معادلة مستوى من نقطة وعمودي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A plane is fixed by one point on it and one vector perpendicular to it, called the normal. Every point of the plane satisfies the condition that the vector joining it to the fixed point has zero scalar product with the normal, which gives the equation in the form of the sum of the coordinate times the matching component of the normal equal to a constant. Two planes are parallel when their normals are multiples and perpendicular when those normals have zero scalar product.",
+          "ar": "يُحدد المستوى بنقطة عليه ومتجه عمودي عليه يسمى العمودي. وكل نقطة في المستوى تحقق أن المتجه الواصل منها إلى النقطة الثابتة ضربه القياسي في العمودي صفر، ومن ذلك معادلة على صورة مجموع الإحداثي مضروبًا في المركبة المناظرة من العمودي يساوي ثابتًا. والمستويان متوازيان إذا كان عمودياهما مضاعفين، ومتعامدان إذا كان ضربهما القياسي صفرًا.",
+          "arz": "المستوى بيتحدد بنقطة عليه ومتجه عمودي عليه اسمه العمودي. وكل نقطة في المستوى بتحقق إن المتجه الواصل منها للنقطة الثابتة ضربه القياسي في العمودي صفر، ومن ده معادلة على صورة مجموع الإحداثي مضروب في المركبة المناظرة من العمودي يساوي ثابت. والمستويين متوازيين لو عموديهم مضاعفين، ومتعامدين لو ضربهم القياسي صفر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A plane and a line are given. Explain which vector you would read off each equation before testing their relation.",
+          "ar": "مستوٍ ومستقيم معطيان. فسر أي متجه تقرأه من كل معادلة قبل اختبار العلاقة بينهما.",
+          "arz": "مستوى ومستقيم معطيين. فسّر أنهي متجه بتقراه من كل معادلة قبل ما تختبر العلاقة بينهم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The normal direction fixes the tilt of the plane.",
+          "ar": "الاتجاه العمودي يحدد ميل المستوى.",
+          "arz": "الاتجاه العمودي بيحدد ميل المستوى."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
