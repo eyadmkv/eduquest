@@ -68,6 +68,8 @@ data class ChallengeUiState(
     val extendedTime: Boolean = false,
     val result: ChallengeResult? = null,
     val masteryPercent: Int? = null,
+    /** Correct answers that pass this topic's mastery check, said on the entry screen. */
+    val masteryPassMark: Int = 0,
     /** Reviewed questions so far, and how many the gate asks for. */
     val reviewedQuestions: Int = 0,
     val neededQuestions: Int = 0,
@@ -153,6 +155,19 @@ fun ChallengeEntryScreen(
                 }
                 Spacer(Modifier.height(Space.sm))
                 ProgressRail(fraction = (percent ?: 0) / 100f)
+                Spacer(Modifier.height(Space.md))
+                // The pass mark for this topic, not a fixed seven: a short topic asks fewer
+                // questions and passes on the same share (D-024).
+                RuleRow(
+                    stringResource(
+                        R.string.challenge_mastery_pass_mark,
+                        // Passed as text, not as %d: the placeholders carry the locale's own
+                        // numerals, and a %d would put Latin digits in an Arabic sentence.
+                        EduQuestTheme.number(state.masteryPassMark),
+                        EduQuestTheme.number(state.questionCount),
+                    ),
+                    leading = null,
+                )
                 Spacer(Modifier.height(Space.lg))
                 Text(
                     stringResource(R.string.challenge_mastery_entry_note),

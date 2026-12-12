@@ -103,10 +103,12 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
                     .first()
                     .filter { it.questionCount > 0 }
                     .maxOfOrNull { (it.correctCount * 100) / it.questionCount }
+                val asked = ChallengeRules.drawSize(pool.size, ChallengeRules.MASTERY_DRAW_SIZE)
                 _state.value = ChallengeScreenState(
                     phase = if (ready) ChallengePhase.ENTRY else ChallengePhase.LOCKED,
                     ui = base.copy(
-                        questionCount = ChallengeRules.drawSize(pool.size, ChallengeRules.MASTERY_DRAW_SIZE),
+                        questionCount = asked,
+                        masteryPassMark = ChallengeRules.masteryPassMark(asked),
                         finishedLessons = gate.finishedLessons,
                         totalLessons = gate.totalLessons,
                         lessonTitles = lessons.map { it.title.resolve(languageTag) },

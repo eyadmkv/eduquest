@@ -1273,6 +1273,60 @@ class ScreenScreenshotTest {
         capture("17-about")
     }
 
+    /**
+     * The mastery entry screen fed by the pack's own titles, in Egyptian Arabic.
+     *
+     * The other challenge renders use fixed English state, which is right for layout and wrong for
+     * judging the product: a Latin topic name inside an Arabic screen is a fixture artefact, not
+     * what a learner sees. This test reads the topic and subject names out of the installed content
+     * in arz, asserts they are Arabic, and renders the screen a student would actually get.
+     */
+    @Test
+    @Config(sdk = [34], qualifiers = "b+arz+EG-w411dp-h891dp-night-xxhdpi")
+    fun masteryEntryUsesThePacksOwnArabicTitles() {
+        val state = runBlocking {
+            val unit = container.contentRepository.unitsForGrade("prep-1").first()
+                .first { it.id.endsWith(":math.prep1.fractions") }
+            val subject = container.contentRepository.subject(unit.subjectId).first()
+            val lessons = container.contentRepository.lessonsForUnit(unit.id).first()
+            val topicName = unit.title.resolve("arz")
+            val subjectName = subject!!.title.resolve("arz")
+            assertTrue(
+                "the pack's Egyptian Arabic topic name is not Arabic: $topicName",
+                topicName.any { it in '\u0600'..'\u06FF' },
+            )
+            assertTrue(
+                "the pack's Egyptian Arabic subject name is not Arabic: $subjectName",
+                subjectName.any { it in '\u0600'..'\u06FF' },
+            )
+            com.eyadmkv.eduquest.feature.challenge.ChallengeUiState(
+                kind = com.eyadmkv.eduquest.domain.model.ChallengeKind.MASTERY,
+                topicName = topicName,
+                subjectName = subjectName,
+                questionCount = 6,
+                masteryPassMark = 5,
+                masteryPercent = 62,
+                finishedLessons = lessons.size,
+                totalLessons = lessons.size,
+                lessonTitles = lessons.map { it.title.resolve("arz") },
+                reviewedQuestions = 6,
+                neededQuestions = 10,
+            )
+        }
+        composeRule.setContent {
+            TestTheme {
+                com.eyadmkv.eduquest.feature.challenge.ChallengeEntryScreen(
+                    state = state,
+                    onStart = {},
+                    onBack = {},
+                    onNotNow = {},
+                )
+            }
+        }
+        composeRule.waitForIdle()
+        composeRule.onRoot().captureRoboImage("build/screenshots/81-challenge-mastery-entry-arz-pack.png")
+    }
+
     @Test
     @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
     fun aboutArabicRtl() {

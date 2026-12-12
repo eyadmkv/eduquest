@@ -54,6 +54,13 @@ object ChallengeRules {
     fun masteryMet(correct: Int, total: Int): Boolean =
         total > 0 && correct.toLong() * MASTERY_DRAW_SIZE >= total.toLong() * MASTERY_PASS_CORRECT
 
+    /**
+     * The number of correct answers that passes a mastery check of [total] questions: the owner's
+     * seven-in-ten share, rounded up, so a learner is told the figure rather than left to find it.
+     */
+    fun masteryPassMark(total: Int): Int =
+        if (total <= 0) 0 else (total * MASTERY_PASS_CORRECT + MASTERY_DRAW_SIZE - 1) / MASTERY_DRAW_SIZE
+
     /** How many questions a run of [kind] actually asks, given a pool of [poolSize]. */
     fun drawSize(poolSize: Int, wanted: Int = MASTERY_DRAW_SIZE): Int = minOf(poolSize, wanted)
 

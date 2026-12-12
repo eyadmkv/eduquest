@@ -106,4 +106,25 @@ class ChallengeRulesTest {
         assertFalse(ChallengeRules.masteryMet(3, 5))
         assertFalse("no questions is not a pass", ChallengeRules.masteryMet(0, 0))
     }
+
+    /** The pass mark is stated for the questions actually asked, so the learner is not guessing. */
+    @Test
+    fun thePassMarkIsSaidForTheTopicInFrontOfTheLearner() {
+        assertEquals(7, ChallengeRules.masteryPassMark(10))
+        assertEquals(5, ChallengeRules.masteryPassMark(6))
+        assertEquals(4, ChallengeRules.masteryPassMark(5))
+        assertEquals(0, ChallengeRules.masteryPassMark(0))
+        for (total in 1..30) {
+            assertTrue(
+                "a pass mark of ${ChallengeRules.masteryPassMark(total)} of $total must pass",
+                ChallengeRules.masteryMet(ChallengeRules.masteryPassMark(total), total),
+            )
+            if (ChallengeRules.masteryPassMark(total) > 0) {
+                assertFalse(
+                    "one fewer than the pass mark must not pass on $total",
+                    ChallengeRules.masteryMet(ChallengeRules.masteryPassMark(total) - 1, total),
+                )
+            }
+        }
+    }
 }
