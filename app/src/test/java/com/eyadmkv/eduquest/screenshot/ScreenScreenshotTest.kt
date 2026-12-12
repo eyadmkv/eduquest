@@ -64,15 +64,26 @@ class ScreenScreenshotTest {
     private val app: EduQuestApplication get() = ApplicationProvider.getApplicationContext()
     private val container get() = app.container
 
-    private val mathLesson = "math.prep1.fractions.lesson-01"
-    private val scienceLesson = "science.prep1.matter.lesson-01"
+    // Content ids are stored namespaced by their pack, so the fixtures resolve them from the
+    // repository instead of hardcoding a bare id that only exists inside a pack file.
+    private fun lessonEndingWith(suffix: String): String = runBlocking {
+        container.contentRepository.lessonsForGrade("prep-1").first()
+            .first { it.id.endsWith(suffix) }.id
+    }
+
+    private fun subjectEndingWith(suffix: String): String = runBlocking {
+        container.contentRepository.subjectsOnce("prep-1").first { it.id.endsWith(suffix) }.id
+    }
+
+    private val mathLesson get() = lessonEndingWith(":math.prep1.fractions.lesson-01")
+    private val scienceLesson get() = lessonEndingWith(":science.prep1.matter.lesson-01")
 
     @Before
     fun seed() = runBlocking {
         container.contentRepository.install(
             AssetPackReader(app.assets).read("sample-pack"),
         )
-        container.preferencesRepository.completeOnboarding("preparatory", "prep-1", setOf("math"))
+        container.preferencesRepository.completeOnboarding("preparatory", "prep-1", setOf(subjectEndingWith(":math")))
 
         // A completed lesson and a part-finished one, written through the real repository.
         practice(mathLesson, answers = listOf(0, 1, 0, 0), markComplete = true)
@@ -224,7 +235,7 @@ class ScreenScreenshotTest {
         composeRule.setContent {
             EduQuestTheme(dynamicColor = false) {
                 SubjectDetailScreen(
-                    subjectId = "math",
+                    subjectId = subjectEndingWith(":math"),
                     viewModel = vm,
                     onBack = {},
                     onOpenLesson = {},
@@ -280,12 +291,12 @@ class ScreenScreenshotTest {
         val sessionId = runBlocking {
             val detail = container.contentRepository.lessonDetail(mathLesson).first()!!
             val quiz = detail.quiz!!
-            val session = container.progressRepository.startSession(quiz.id, mathLesson, "math", quiz.questions.size)
+            val session = container.progressRepository.startSession(quiz.id, mathLesson, subjectEndingWith(":math"), quiz.questions.size)
             var correct = 0
             quiz.questions.forEachIndexed { index, question ->
                 val option = if (index == 0) question.options.first { it.id !in question.correctOptionIds } else question.options.first { it.id in question.correctOptionIds }
                 val outcome = container.progressRepository.submitAnswer(
-                    session.id, quiz.id, mathLesson, "math", detail.lesson.unitId,
+                    session.id, quiz.id, mathLesson, subjectEndingWith(":math"), detail.lesson.unitId,
                     detail.lesson.contentVersion, question, option.id,
                 )
                 if (outcome is com.eyadmkv.eduquest.data.repository.SubmitOutcome.Recorded && outcome.feedback.isCorrect) correct++
@@ -329,7 +340,8 @@ class ScreenScreenshotTest {
     @Test
     fun learnEmptyGrade() {
         runBlocking {
-            container.preferencesRepository.updateStageAndGrade("secondary", "secondary-2")
+            // A grade no bundled pack covers, so the empty state is the real one.
+            container.preferencesRepository.updateStageAndGrade("secondary", "secondary-3")
         }
         val vm = LearnViewModel(container)
         composeRule.setContent {

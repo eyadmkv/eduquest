@@ -164,6 +164,25 @@ rather than in a string review.
 - **Consequences:** Nothing on a public page is presented as his words until he says it is.
 - **Owner / approver:** Product owner.
 
+### D-019 — Content ids are stored namespaced by their pack
+- **Status:** Accepted
+- **Date:** 2026-12-12
+- **Context:** A subject id only means something inside its pack. The sample pack and the
+  secondary-2 mathematics pack both define a subject called "math", and the subject table's key is
+  that id, so installing both left one of them destroyed. More packs will arrive with the same
+  habit, so this had to be fixed as a class rather than an instance.
+- **Options considered:** Namespace ids at install time; make the key a (pack id, content id) pair
+  with a schema migration; require every pack author to invent globally unique ids.
+- **Decision:** The installer writes every content id as `packId:contentId`, including the foreign
+  keys between subjects, units, lessons, quizzes, questions and options. That is the composite key
+  in practice without a migration. Pack authors keep writing plain ids; the app owns uniqueness.
+- **Consequences:** Two packs may define the same ids and both survive, with separate lessons and
+  separate progress. Progress recorded before this change referred to bare ids and no longer
+  matches, so it starts fresh; that was disposable demonstration data. `MultiPackInstallTest`
+  installs two packs that both define "math" and asserts both subjects and both progress rows stay
+  separate.
+- **Owner / approver:** Product owner.
+
 ## Decision record template
 
 ### D-XXX — Short decision title

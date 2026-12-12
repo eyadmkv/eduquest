@@ -26,7 +26,7 @@ fun SubjectGlyph(
     tint: Color,
     modifier: Modifier = Modifier,
 ) {
-    val key = subjectId.substringBefore('.')
+    val key = com.eyadmkv.eduquest.core.designsystem.theme.subjectKey(subjectId)
     Canvas(modifier) {
         val w = size.width
         val h = size.height
@@ -129,6 +129,37 @@ fun SubjectGlyph(
                 drawCircle(tint, radius = w * 0.13f, center = Offset(w * 0.34f, h * 0.74f), style = stroke)
                 drawLine(tint, Offset(w * 0.46f, h * 0.7f), Offset(w * 0.46f, h * 0.16f), w * 0.09f, StrokeCap.Round)
                 drawLine(tint, Offset(w * 0.46f, h * 0.18f), Offset(w * 0.76f, h * 0.3f), w * 0.09f, StrokeCap.Round)
+            }
+            "arabic" -> {
+                // Calligraphic nib over a baseline stroke.
+                drawLine(tint, Offset(w * 0.2f, h * 0.8f), Offset(w * 0.72f, h * 0.2f), w * 0.1f, StrokeCap.Round)
+                drawCircle(tint, radius = w * 0.1f, center = Offset(w * 0.24f, h * 0.76f), style = stroke)
+                drawLine(tint, Offset(w * 0.3f, h * 0.84f), Offset(w * 0.82f, h * 0.84f), w * 0.07f, StrokeCap.Round)
+            }
+            "chemistry" -> {
+                // Conical flask with a liquid line.
+                drawLine(tint, Offset(w * 0.38f, h * 0.14f), Offset(w * 0.38f, h * 0.4f), w * 0.08f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.62f, h * 0.14f), Offset(w * 0.62f, h * 0.4f), w * 0.08f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.38f, h * 0.4f), Offset(w * 0.2f, h * 0.82f), w * 0.08f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.62f, h * 0.4f), Offset(w * 0.8f, h * 0.82f), w * 0.08f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.2f, h * 0.82f), Offset(w * 0.8f, h * 0.82f), w * 0.08f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.33f, h * 0.6f), Offset(w * 0.67f, h * 0.6f), w * 0.06f, StrokeCap.Round)
+            }
+            "physics" -> {
+                // Nucleus with two orbits.
+                drawCircle(tint, radius = w * 0.09f, center = Offset(w * 0.5f, h * 0.5f))
+                drawOval(
+                    color = tint,
+                    topLeft = Offset(w * 0.1f, h * 0.3f),
+                    size = androidx.compose.ui.geometry.Size(w * 0.8f, h * 0.4f),
+                    style = stroke,
+                )
+                drawOval(
+                    color = tint,
+                    topLeft = Offset(w * 0.3f, h * 0.1f),
+                    size = androidx.compose.ui.geometry.Size(w * 0.4f, h * 0.8f),
+                    style = stroke,
+                )
             }
             "physical-education", "pe" -> {
                 // Ball with two seams.

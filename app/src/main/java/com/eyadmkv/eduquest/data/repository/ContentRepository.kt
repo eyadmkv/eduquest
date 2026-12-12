@@ -54,6 +54,16 @@ class PackInstaller(
     private val clock: AppClock,
 ) {
 
+    /**
+     * A content id only means something inside its pack, so the pack id is stored as part of every
+     * id this installer writes. Two packs may both define a subject "math"; with the pack in the
+     * id they are two subjects, which is what the pair identity means in practice.
+     *
+     * The cost is deliberate: progress recorded before this change referred to bare ids and no
+     * longer matches, so it starts fresh. That was disposable demonstration data.
+     */
+    private fun scoped(packId: String, id: String): String = "$packId:$id"
+
     suspend fun install(source: PackSource): InstallResult = withContext(Dispatchers.IO) {
         val report = validator.validate(source)
         val parsed = report.parsed
@@ -87,7 +97,7 @@ class PackInstaller(
 
         val subjects = parsed.subjects.map {
             SubjectEntity(
-                id = it.id,
+                id = scoped(manifest.packId, it.id),
                 packId = manifest.packId,
                 gradeId = it.gradeId,
                 sortOrder = it.sortOrder,
@@ -100,8 +110,8 @@ class PackInstaller(
         }
         val units = parsed.units.map {
             UnitEntity(
-                id = it.id,
-                subjectId = it.subjectId,
+                id = scoped(manifest.packId, it.id),
+                subjectId = scoped(manifest.packId, it.subjectId),
                 gradeId = it.gradeId,
                 sortOrder = it.sortOrder,
                 titleEn = it.title.en,
@@ -111,9 +121,9 @@ class PackInstaller(
         }
         val lessons = parsed.lessons.map {
             LessonEntity(
-                id = it.id,
-                unitId = it.unitId,
-                subjectId = it.subjectId,
+                id = scoped(manifest.packId, it.id),
+                unitId = scoped(manifest.packId, it.unitId),
+                subjectId = scoped(manifest.packId, it.subjectId),
                 gradeId = it.gradeId,
                 sortOrder = it.sortOrder,
                 titleEn = it.title.en,
@@ -128,7 +138,7 @@ class PackInstaller(
         val blocks = parsed.lessons.flatMap { lesson ->
             lesson.blocks.mapIndexed { index, block ->
                 LessonBlockEntity(
-                    lessonId = lesson.id,
+                    lessonId = scoped(manifest.packId, lesson.id),
                     id = block.id,
                     position = index,
                     type = block.type,
@@ -145,8 +155,8 @@ class PackInstaller(
         }
         val quizzes = parsed.quizzes.map {
             QuizEntity(
-                id = it.id,
-                lessonId = it.lessonId,
+                id = scoped(manifest.packId, it.id),
+                lessonId = scoped(manifest.packId, it.lessonId),
                 titleEn = it.title.en,
                 titleAr = it.title.ar,
                 titleArz = it.title.arz,
@@ -155,8 +165,8 @@ class PackInstaller(
         val questions = parsed.quizzes.flatMap { quiz ->
             quiz.questions.mapIndexed { index, question ->
                 QuestionEntity(
-                    quizId = quiz.id,
-                    id = question.id,
+                    quizId = scoped(manifest.packId, quiz.id),
+                    id = scoped(manifest.packId, question.id),
                     position = index,
                     type = question.type,
                     promptEn = question.prompt.en,
@@ -165,7 +175,9 @@ class PackInstaller(
                     explanationEn = question.explanation?.en?.takeIf { it.isNotBlank() },
                     explanationAr = question.explanation?.ar?.takeIf { it.isNotBlank() },
                     explanationArz = question.explanation?.arz?.takeIf { it.isNotBlank() },
-                    correctOptionIds = question.correctOptionIds.joinToString(","),
+                    correctOptionIds = question.correctOptionIds.joinToString(",") {
+                        scoped(manifest.packId, it)
+                    },
                 )
             }
         }
@@ -173,9 +185,9 @@ class PackInstaller(
             quiz.questions.flatMap { question ->
                 question.options.mapIndexed { index, option ->
                     QuestionOptionEntity(
-                        quizId = quiz.id,
-                        questionId = question.id,
-                        id = option.id,
+                        quizId = scoped(manifest.packId, quiz.id),
+                        questionId = scoped(manifest.packId, question.id),
+                        id = scoped(manifest.packId, option.id),
                         position = index,
                         textEn = option.text.en,
                         textAr = option.text.ar,

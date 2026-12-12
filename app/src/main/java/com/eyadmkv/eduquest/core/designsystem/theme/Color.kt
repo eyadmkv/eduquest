@@ -197,11 +197,17 @@ val EduQuestDarkScheme: ColorScheme = darkColorScheme(
 @Immutable
 data class SubjectTint(val container: Color, val onContainer: Color, val accent: Color)
 
+/** The subject a stored id belongs to: strip the pack namespace, then any dotted suffix. */
+fun subjectKey(subjectId: String): String =
+    subjectId.substringAfterLast(':').substringBefore('.').lowercase()
+
 object SubjectTints {
     val math = SubjectTint(Color(0xFFDEE4FF), Color(0xFF0A1440), Color(0xFF22377F))
     val science = SubjectTint(Color(0xFFCDEFE7), Color(0xFF04322B), Color(0xFF0F6E63))
     val english = SubjectTint(Color(0xFFF6E0EC), Color(0xFF3D1130), Color(0xFF9B2E74))
     val arabic = SubjectTint(Color(0xFFFFE2D2), Color(0xFF3F1600), Color(0xFFA8430A))
+    val chemistry = SubjectTint(Color(0xFFD6F0EA), Color(0xFF00201C), Color(0xFF14695C))
+    val physics = SubjectTint(Color(0xFFE3DDFB), Color(0xFF1B0F3D), Color(0xFF4B3393))
     val programming = SubjectTint(Color(0xFFD9E9FF), Color(0xFF001B3D), Color(0xFF1D5FA8))
     val history = SubjectTint(Color(0xFFF1E4D0), Color(0xFF322311), Color(0xFF7A5A2E))
     val geography = SubjectTint(Color(0xFFDDEEDA), Color(0xFF0C2A10), Color(0xFF2C6B36))
@@ -210,9 +216,11 @@ object SubjectTints {
     val physicalEducation = SubjectTint(Color(0xFFE3EEDC), Color(0xFF152A0C), Color(0xFF3F6B22))
     val neutral = SubjectTint(Color(0xFFEFECE3), Color(0xFF2B2A24), Color(0xFF5E5C50))
 
-    fun forSubject(subjectId: String): SubjectTint = when (subjectId.substringBefore('.')) {
+    fun forSubject(subjectId: String): SubjectTint = when (subjectKey(subjectId)) {
         "math", "mathematics" -> math
         "science" -> science
+        "chemistry" -> chemistry
+        "physics" -> physics
         "english" -> english
         "arabic" -> arabic
         "programming" -> programming
