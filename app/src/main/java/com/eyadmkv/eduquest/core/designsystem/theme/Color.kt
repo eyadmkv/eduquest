@@ -206,6 +206,9 @@ object SubjectTints {
     val science = SubjectTint(Color(0xFFCDEFE7), Color(0xFF04322B), Color(0xFF0F6E63))
     val english = SubjectTint(Color(0xFFF6E0EC), Color(0xFF3D1130), Color(0xFF9B2E74))
     val arabic = SubjectTint(Color(0xFFFFE2D2), Color(0xFF3F1600), Color(0xFFA8430A))
+    val business = SubjectTint(Color(0xFFE7E3D6), Color(0xFF2A2418), Color(0xFF6B5A2E))
+    val finance = SubjectTint(Color(0xFFDCEFE2), Color(0xFF0A2A18), Color(0xFF1F6B45))
+    val psychology = SubjectTint(Color(0xFFF6DEEA), Color(0xFF3A0F28), Color(0xFF8E2E63))
     val chemistry = SubjectTint(Color(0xFFD6F0EA), Color(0xFF00201C), Color(0xFF14695C))
     val physics = SubjectTint(Color(0xFFE3DDFB), Color(0xFF1B0F3D), Color(0xFF4B3393))
     val programming = SubjectTint(Color(0xFFD9E9FF), Color(0xFF001B3D), Color(0xFF1D5FA8))
@@ -220,6 +223,9 @@ object SubjectTints {
         "math", "mathematics" -> math
         "science" -> science
         "chemistry" -> chemistry
+        "business", "business-administration" -> business
+        "financial-literacy", "finance" -> finance
+        "psychology" -> psychology
         "physics" -> physics
         "english" -> english
         "arabic" -> arabic

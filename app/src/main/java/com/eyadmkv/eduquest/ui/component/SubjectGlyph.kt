@@ -130,6 +130,35 @@ fun SubjectGlyph(
                 drawLine(tint, Offset(w * 0.46f, h * 0.7f), Offset(w * 0.46f, h * 0.16f), w * 0.09f, StrokeCap.Round)
                 drawLine(tint, Offset(w * 0.46f, h * 0.18f), Offset(w * 0.76f, h * 0.3f), w * 0.09f, StrokeCap.Round)
             }
+            "business" -> {
+                // Briefcase: handle and body.
+                drawRoundRect(
+                    color = tint,
+                    topLeft = Offset(w * 0.14f, h * 0.34f),
+                    size = androidx.compose.ui.geometry.Size(w * 0.72f, h * 0.46f),
+                    cornerRadius = androidx.compose.ui.geometry.CornerRadius(w * 0.08f),
+                    style = stroke,
+                )
+                drawLine(tint, Offset(w * 0.38f, h * 0.34f), Offset(w * 0.38f, h * 0.22f), w * 0.07f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.62f, h * 0.34f), Offset(w * 0.62f, h * 0.22f), w * 0.07f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.38f, h * 0.22f), Offset(w * 0.62f, h * 0.22f), w * 0.07f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.14f, h * 0.56f), Offset(w * 0.86f, h * 0.56f), w * 0.05f, StrokeCap.Round)
+            }
+            "financial-literacy" -> {
+                // Coin with a rising line through it.
+                drawCircle(tint, radius = w * 0.32f, center = Offset(w * 0.46f, h * 0.56f), style = stroke)
+                drawLine(tint, Offset(w * 0.3f, h * 0.62f), Offset(w * 0.62f, h * 0.5f), w * 0.06f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.56f, h * 0.28f), Offset(w * 0.84f, h * 0.2f), w * 0.06f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.84f, h * 0.2f), Offset(w * 0.8f, h * 0.34f), w * 0.06f, StrokeCap.Round)
+            }
+            "psychology" -> {
+                // Head profile with a thought spiral.
+                drawCircle(tint, radius = w * 0.28f, center = Offset(w * 0.44f, h * 0.42f), style = stroke)
+                drawLine(tint, Offset(w * 0.3f, h * 0.62f), Offset(w * 0.3f, h * 0.82f), w * 0.07f, StrokeCap.Round)
+                drawLine(tint, Offset(w * 0.3f, h * 0.82f), Offset(w * 0.58f, h * 0.82f), w * 0.07f, StrokeCap.Round)
+                drawCircle(tint, radius = w * 0.05f, center = Offset(w * 0.44f, h * 0.42f))
+                drawLine(tint, Offset(w * 0.62f, h * 0.3f), Offset(w * 0.76f, h * 0.3f), w * 0.05f, StrokeCap.Round)
+            }
             "arabic" -> {
                 // Calligraphic nib over a baseline stroke.
                 drawLine(tint, Offset(w * 0.2f, h * 0.8f), Offset(w * 0.72f, h * 0.2f), w * 0.1f, StrokeCap.Round)
