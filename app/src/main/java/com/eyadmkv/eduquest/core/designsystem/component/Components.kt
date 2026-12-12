@@ -462,7 +462,7 @@ fun ErrorState(
                 color = MaterialTheme.colorScheme.onErrorContainer,
             )
             Spacer(Modifier.height(Space.lg))
-            EduSecondaryButton(retryLabel, onRetry)
+            EduPrimaryButton(retryLabel, onRetry)
         }
     }
 }
@@ -682,13 +682,14 @@ fun ListSkeleton(
     rows: Int = 3,
     modifier: Modifier = Modifier,
     heights: List<androidx.compose.ui.unit.Dp> = List(rows) { 96.dp },
+    spacing: androidx.compose.ui.unit.Dp = Space.md,
 ) {
     Column(
         modifier
             .fillMaxWidth()
             .padding(horizontal = Space.screenInset)
             .testTag("skeleton"),
-        verticalArrangement = Arrangement.spacedBy(Space.md),
+        verticalArrangement = Arrangement.spacedBy(spacing),
     ) {
         heights.forEach { rowHeight ->
             Box(
@@ -696,7 +697,7 @@ fun ListSkeleton(
                     .fillMaxWidth()
                     .height(rowHeight)
                     .clip(RoundedCornerShape(Radius.card))
-                    .background(MaterialTheme.colorScheme.surfaceContainerLow),
+                    .background(MaterialTheme.colorScheme.surfaceContainerHighest),
             )
         }
     }

@@ -85,6 +85,17 @@ fun QuizScreen(
             heights = listOf(16.dp, 140.dp, 64.dp, 64.dp, 64.dp, 64.dp),
             modifier = Modifier.fillMaxSize().padding(top = Space.xxl),
         )
+        state.hasError -> Column(Modifier.fillMaxSize()) {
+            IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
+                Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+            }
+            com.eyadmkv.eduquest.core.designsystem.component.ErrorState(
+                title = stringResource(R.string.error_load_title),
+                body = stringResource(R.string.error_load_body),
+                retryLabel = stringResource(R.string.common_retry),
+                onRetry = viewModel::retry,
+            )
+        }
         state.unavailable -> EmptyState(
             icon = AppIcons.Cancel,
             title = stringResource(R.string.quiz_no_questions),

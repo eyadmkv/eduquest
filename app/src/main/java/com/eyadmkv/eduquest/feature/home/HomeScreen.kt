@@ -75,7 +75,8 @@ fun HomeScreen(
     }
     if (state.isLoading) {
         ListSkeleton(
-            heights = listOf(150.dp, 96.dp, 96.dp),
+            heights = listOf(64.dp, 170.dp, 112.dp, 44.dp, 64.dp, 64.dp, 64.dp),
+            spacing = Space.lg,
             modifier = Modifier
                 .fillMaxSize()
                 .padding(contentPadding)

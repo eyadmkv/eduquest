@@ -68,6 +68,16 @@ fun SettingsScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
     var showReset by remember { mutableStateOf(false) }
 
+    if (state.hasError) {
+        com.eyadmkv.eduquest.core.designsystem.component.ErrorState(
+            title = stringResource(R.string.error_load_title),
+            body = stringResource(R.string.error_load_body),
+            retryLabel = stringResource(R.string.common_retry),
+            onRetry = viewModel::retry,
+            modifier = Modifier.padding(top = Space.lg),
+        )
+        return
+    }
     if (state.isLoading) {
         ListSkeleton(
             heights = listOf(72.dp, 72.dp, 72.dp, 72.dp),

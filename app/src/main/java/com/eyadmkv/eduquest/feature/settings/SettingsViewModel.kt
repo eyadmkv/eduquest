@@ -27,6 +27,7 @@ data class SettingsState(
     val packs: List<ContentPack> = emptyList(),
     val contentLocale: String = "en",
     val versionName: String = "",
+    val hasError: Boolean = false,
 ) {
     val stages: List<Stage> = GradeCatalogue.stages
     val grades: List<Grade> = GradeCatalogue.gradesFor(stageId)
@@ -39,8 +40,20 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
     private val _state = MutableStateFlow(SettingsState())
     val state: StateFlow<SettingsState> = _state.asStateFlow()
 
-    init {
-        viewModelScope.launch {
+    private var job: kotlinx.coroutines.Job? = null
+
+    init { start() }
+
+    fun retry() {
+        _state.value = SettingsState()
+        start()
+    }
+
+    private fun start() {
+        job?.cancel()
+        job = viewModelScope.launch {
+            try {
+            com.eyadmkv.eduquest.core.DebugHooks.beforeLoad()
             container.preferencesRepository.preferences.collect { preferences ->
                 val subjects = preferences.gradeId?.let { container.contentRepository.subjectsOnce(it) }.orEmpty()
                 _state.update {
@@ -55,6 +68,11 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
                         versionName = com.eyadmkv.eduquest.BuildConfig.VERSION_NAME,
                     )
                 }
+            }
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _state.value = SettingsState(isLoading = false, hasError = true)
             }
         }
         viewModelScope.launch {

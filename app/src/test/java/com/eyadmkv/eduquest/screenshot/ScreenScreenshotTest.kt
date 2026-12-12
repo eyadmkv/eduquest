@@ -689,6 +689,59 @@ class ScreenScreenshotTest {
     @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
     fun homeLoadErrorAndRetryArabic() = captureHomeError("57-home-error-ar")
 
+    /** A failed load on a tab: the tab's own view model is created after the fault is set. */
+    private fun captureTabError(name: String, tabRes: Int) {
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
+        com.eyadmkv.eduquest.core.DebugHooks.failLoads = true
+        openTab(app.getString(tabRes))
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.error_load_title))
+        assertEveryActionIsLabelled()
+        assertEveryActionIsReachable()
+        composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
+        com.eyadmkv.eduquest.core.DebugHooks.failLoads = false
+        composeRule.onNodeWithText(app.getString(com.eyadmkv.eduquest.R.string.common_retry)).performClick()
+        composeRule.waitUntil(15_000) {
+            composeRule.onAllNodesWithText(app.getString(com.eyadmkv.eduquest.R.string.error_load_title)).fetchSemanticsNodes().isEmpty()
+        }
+    }
+
+    @Test fun errorLearn() = captureTabError("60-error-learn", com.eyadmkv.eduquest.R.string.nav_learn)
+    @Test fun errorQuests() = captureTabError("61-error-quests", com.eyadmkv.eduquest.R.string.nav_quests)
+    @Test fun errorProgress() = captureTabError("62-error-progress", com.eyadmkv.eduquest.R.string.nav_progress)
+    @Test fun errorSettings() = captureTabError("63-error-settings", com.eyadmkv.eduquest.R.string.nav_settings)
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun errorLearnArabic() = captureTabError("64-error-learn-ar", com.eyadmkv.eduquest.R.string.nav_learn)
+
+    /** Failed loads on the three screens a learner reads and answers on, composed directly. */
+    private fun captureDetailError(name: String, content: @androidx.compose.runtime.Composable () -> Unit) {
+        com.eyadmkv.eduquest.core.DebugHooks.failLoads = true
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { content() } }
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.error_load_title))
+        assertEveryActionIsLabelled()
+        assertEveryActionIsReachable()
+        composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
+    }
+
+    @Test
+    fun errorSubject() = captureDetailError("65-error-subject") {
+        SubjectDetailScreen(subjectId = subjectEndingWith(":math"),
+            viewModel = com.eyadmkv.eduquest.feature.learn.SubjectDetailViewModel(container),
+            onBack = {}, onOpenLesson = {}, onStartPractice = {})
+    }
+
+    @Test
+    fun errorLesson() = captureDetailError("66-error-lesson") {
+        LessonScreen(lessonId = mathLesson, viewModel = LessonViewModel(container), onBack = {}, onStartPractice = {})
+    }
+
+    @Test
+    fun errorQuiz() = captureDetailError("67-error-quiz") {
+        QuizScreen(lessonId = mathLesson, viewModel = QuizViewModel(container), onBack = {}, onFinished = {})
+    }
+
     /** The pop: the destination leaves towards the end edge and the list returns from the start. */
     private fun capturePopMid(name: String) {
         composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }

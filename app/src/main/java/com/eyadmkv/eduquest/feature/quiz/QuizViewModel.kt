@@ -33,6 +33,7 @@ data class QuizState(
     val unavailable: Boolean = false,
     val finished: Boolean = false,
     val unitId: String? = null,
+    val hasError: Boolean = false,
 ) {
     val currentQuestion: Question? = quiz?.questions?.getOrNull(questionIndex)
     val total: Int = quiz?.questions?.size ?: 0
@@ -58,7 +59,19 @@ class QuizViewModel(private val container: AppContainer) : ViewModel() {
     fun start(lessonId: String) {
         if (loadedLessonId == lessonId) return
         loadedLessonId = lessonId
+        begin(lessonId)
+    }
+
+    fun retry() {
+        val id = loadedLessonId ?: return
+        _state.value = QuizState(isLoading = true)
+        begin(id)
+    }
+
+    private fun begin(lessonId: String) {
         viewModelScope.launch {
+            try {
+            com.eyadmkv.eduquest.core.DebugHooks.beforeLoad()
             val detail = container.contentRepository.lessonDetail(lessonId).first()
             if (detail?.quiz == null || detail.quiz.questions.isEmpty()) {
                 _state.value = QuizState(isLoading = false, unavailable = true, lesson = detail?.lesson)
@@ -78,6 +91,11 @@ class QuizViewModel(private val container: AppContainer) : ViewModel() {
                 contentLocale = AppLanguage.current().contentLocale,
                 unitId = detail.lesson.unitId,
             )
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _state.value = QuizState(isLoading = false, hasError = true)
+            }
         }
     }
 
