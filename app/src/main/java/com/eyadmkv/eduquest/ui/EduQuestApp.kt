@@ -14,6 +14,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -262,7 +263,15 @@ private fun MainShell(
                             }
                         },
                         icon = { Icon(destination.icon, contentDescription = null) },
-                        label = { Text(stringResource(destination.labelRes)) },
+                        // One line, shortened if it must be: a navigation label that wraps to a
+                        // second line at large text reads as a layout bug.
+                        label = {
+                            Text(
+                                stringResource(destination.labelRes),
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                            )
+                        },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = androidx.compose.material3.MaterialTheme.colorScheme.onPrimaryContainer,
                             selectedTextColor = androidx.compose.material3.MaterialTheme.colorScheme.onSurface,

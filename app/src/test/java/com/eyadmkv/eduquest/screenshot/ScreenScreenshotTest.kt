@@ -315,13 +315,28 @@ class ScreenScreenshotTest {
      * plural check still holds when every string is twice its size. A device pass is still the
      * real test, but this catches the layout that only breaks at large text.
      */
+    /**
+     * Home and progress at the font scales phones actually use.
+     *
+     * 1.5 is the harder case for a layout that just fits at 1.0 and just stacks at 2.0, so both
+     * are captured. A device pass is still the real test; this catches the layouts that only
+     * break when the text is turned up.
+     */
     @Test
-    fun largeText() {
-        org.robolectric.RuntimeEnvironment.setFontScale(2f)
+    fun largeText15() = captureLargeText(1.5f)
+
+    @Test
+    fun largeText20() = captureLargeText(2f)
+
+    private fun captureLargeText(scale: Float) {
+        org.robolectric.RuntimeEnvironment.setFontScale(scale)
         try {
             composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
             waitForText("Your subjects")
-            capture("15-home-large-text")
+            capture("15-home-large-text-$scale")
+            composeRule.onNodeWithText("Progress", useUnmergedTree = true).performClick()
+            waitForText("questions answered")
+            capture("16-progress-large-text-$scale")
         } finally {
             org.robolectric.RuntimeEnvironment.setFontScale(1f)
         }

@@ -27,6 +27,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -231,16 +232,34 @@ private fun ContinueCard(
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Spacer(Modifier.height(Space.lg))
-        Row(horizontalArrangement = Arrangement.spacedBy(Space.sm)) {
-            EduPrimaryButton(
-                text = stringResource(R.string.home_continue_cta),
-                onClick = onResume,
-                icon = AppIcons.ArrowForward,
-            )
-            com.eyadmkv.eduquest.core.designsystem.component.EduSecondaryButton(
-                text = stringResource(R.string.quiz_title),
-                onClick = onPractice,
-            )
+        // Side by side while the labels fit on one line each; stacked once the text is scaled up,
+        // because a button that wraps its own label is worse than a button that takes a row.
+        if (LocalDensity.current.fontScale >= 1.3f) {
+            Column(verticalArrangement = Arrangement.spacedBy(Space.sm)) {
+                EduPrimaryButton(
+                    text = stringResource(R.string.home_continue_cta),
+                    onClick = onResume,
+                    icon = AppIcons.ArrowForward,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                com.eyadmkv.eduquest.core.designsystem.component.EduSecondaryButton(
+                    text = stringResource(R.string.quiz_title),
+                    onClick = onPractice,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
+        } else {
+            Row(horizontalArrangement = Arrangement.spacedBy(Space.sm)) {
+                EduPrimaryButton(
+                    text = stringResource(R.string.home_continue_cta),
+                    onClick = onResume,
+                    icon = AppIcons.ArrowForward,
+                )
+                com.eyadmkv.eduquest.core.designsystem.component.EduSecondaryButton(
+                    text = stringResource(R.string.quiz_title),
+                    onClick = onPractice,
+                )
+            }
         }
     }
 }

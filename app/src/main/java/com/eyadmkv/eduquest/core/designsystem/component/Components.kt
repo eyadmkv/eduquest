@@ -17,6 +17,11 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Size
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -97,19 +102,28 @@ fun EduCard(
                 Modifier
             },
         )
-    Row(base.fillMaxWidth().height(androidx.compose.foundation.layout.IntrinsicSize.Min)) {
+    Box(base.fillMaxWidth()) {
         if (accent != null) {
-            // The tab is clipped to the card's own start corners so it can never jut past the
-            // rounded edge, whatever the row's height turns out to be.
+            // Painted rather than laid out: a stripe that participates in measurement forces the
+            // card to measure its content twice, and content whose intrinsic height is unknown
+            // (a wrapping row, for example) then gets clipped. The parent clip keeps the stripe
+            // inside the rounded corners.
             Box(
                 Modifier
-                    .width(5.dp)
-                    .fillMaxHeight()
-                    .clip(RoundedCornerShape(topStart = Radius.card, bottomStart = Radius.card))
-                    .background(accent),
+                    .matchParentSize()
+                    .drawBehind {
+                        drawRect(color = accent, size = Size(5.dp.toPx(), size.height))
+                    },
             )
         }
-        Column(Modifier.weight(1f).padding(contentPadding)) { content() }
+        Column(
+            Modifier.padding(
+                start = if (accent != null) 5.dp + contentPadding else contentPadding,
+                top = contentPadding,
+                end = contentPadding,
+                bottom = contentPadding,
+            ),
+        ) { content() }
     }
 }
 
@@ -249,19 +263,25 @@ fun StatBlock(
  * spacing them by their own width makes the row look broken. Each cell takes the same share of
  * the width and its label wraps inside it.
  */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun StatRow(
     items: List<StatItem>,
     modifier: Modifier = Modifier,
 ) {
-    Row(modifier.fillMaxWidth()) {
-        items.forEachIndexed { index, item ->
+    // Each stat takes the width its own text needs and the row wraps when they no longer fit.
+    // Forcing equal thirds squeezed labels until they broke mid-word at large font scale, which is
+    // a defect on a screen students read with the text turned up.
+    FlowRow(
+        modifier = modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(Space.xl),
+        verticalArrangement = Arrangement.spacedBy(Space.md),
+    ) {
+        items.forEach { item ->
             StatBlock(
                 value = item.value,
                 label = item.label,
-                modifier = Modifier
-                    .weight(1f)
-                    .then(if (index < items.lastIndex) Modifier.padding(end = Space.md) else Modifier),
+                modifier = Modifier.widthIn(min = 64.dp),
                 tint = item.tint ?: MaterialTheme.colorScheme.primary,
             )
         }
