@@ -118,7 +118,10 @@
 
     <string name="result_title">اكتمل التدريب</string>
     <string name="result_score">%1$d من %2$d صحيحة</string>
-    <string name="result_note">حُفظت إجاباتك على هذا الجهاز. المكافآت غير مفعّلة بعد، لذلك لم تُضف نقاط لهذا التدريب.</string>
+    <string name="result_note">إجاباتك محفوظة على هذا الجهاز.</string>
+    <string name="result_level">المستوى %1$d</string>
+    <string name="result_xp_total">%1$d نقطة خبرة</string>
+    <string name="result_xp_to_next_level">باقي %1$d نقطة خبرة للمستوى التالي</string>
     <string name="result_accuracy">الدقة %1$s%%</string>
     <string name="result_review_title">راجع هذه الأسئلة</string>
     <string name="result_no_review">كل الأسئلة كانت صحيحة.</string>

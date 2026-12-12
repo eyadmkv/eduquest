@@ -222,16 +222,78 @@ class CalendarStreakPolicy(
 /**
  * The single place the app reads progression policy from.
  *
- * Every value here is the unapproved implementation. Flipping one of these is the only code
- * change needed when the owner approves a policy, and the UI already renders the
- * "awaiting approval" state from [isApproved].
+ * XP values and the level curve are the owner's approved policy (2026-12-12). Badges are still
+ * the unapproved catalogue until their evidence is wired, and the UI renders that state from
+ * [isApproved].
  */
 object ProgressionRules {
-    val xpRules: XpRuleSet = UnapprovedXpRules
-    val levelCurve: LevelCurve = UnapprovedLevelCurve
+    val xpRules: XpRuleSet = ApprovedXpRules
+    val levelCurve: LevelCurve = FlatLevelCurve()
     val badgeCatalogue: BadgeCatalogue = UnapprovedBadgeCatalogue
-    val streakPolicy: StreakPolicy = UnapprovedStreakPolicy
+    val streakPolicy: StreakPolicy = ApprovedStreakPolicy
 
     val anyRuleUnapproved: Boolean
         get() = !xpRules.isApproved || !levelCurve.isApproved || !badgeCatalogue.isApproved || !streakPolicy.isApproved
+}
+
+/**
+ * The owner's approved XP policy, agreed on 2026-12-12:
+ * 10 XP for each correct answer, 20 XP for completing a lesson, and nothing for a lesson that
+ * was already completed. A replay pays nothing because the ledger key is the question or the
+ * lesson, so a second correct answer on the same question and a second completion of the same
+ * lesson both hit an existing row and write nothing.
+ */
+object ApprovedXpRules : XpRuleSet {
+    override val version: String = "v1-owner-2026-12-12"
+
+    override val isApproved: Boolean = true
+
+    override fun xpFor(type: XpEventType, context: XpContext): Int? = when (type) {
+        XpEventType.FIRST_CORRECT_ANSWER -> XP_PER_CORRECT_ANSWER
+        XpEventType.CORRECT_AFTER_RETRY -> XP_PER_CORRECT_ANSWER
+        XpEventType.LESSON_COMPLETION -> XP_PER_LESSON
+        XpEventType.QUIZ_COMPLETION -> null
+        XpEventType.DAILY_GOAL -> null
+    }
+
+    const val XP_PER_CORRECT_ANSWER: Int = 10
+    const val XP_PER_LESSON: Int = 20
+}
+
+/**
+ * One level every [xpPerLevel] XP, flat, with no curve. Level 1 starts at 0 XP, so a learner
+ * with 0 XP is level 1 with 100 to go, and 100 XP is level 2.
+ */
+class FlatLevelCurve(private val xpPerLevel: Int = 100) : LevelCurve {
+
+    init {
+        require(xpPerLevel > 0) { "xpPerLevel must be positive" }
+    }
+
+    override val version: String = "v1-owner-2026-12-12-flat-$xpPerLevel"
+    override val isApproved: Boolean = true
+
+    override fun levelFor(xp: Int): Int {
+        require(xp >= 0) { "xp must not be negative" }
+        return xp / xpPerLevel + 1
+    }
+
+    override fun xpIntoLevel(xp: Int): Int {
+        require(xp >= 0) { "xp must not be negative" }
+        return xp % xpPerLevel
+    }
+
+    override fun xpForNextLevel(xp: Int): Int {
+        require(xp >= 0) { "xp must not be negative" }
+        return xpPerLevel - xp % xpPerLevel
+    }
+}
+
+/** The owner's streak rule: a qualifying day is a day on which a lesson was finished. */
+object ApprovedStreakPolicy : StreakPolicy {
+    override val version: String = "v1-owner-2026-12-12"
+    override val isApproved: Boolean = true
+    override fun currentRun(qualifyingDays: List<LocalDate>, today: LocalDate): Int =
+        CalendarStreakPolicy(graceDays = 0, version = version, isApproved = true)
+            .currentRun(qualifyingDays, today)
 }

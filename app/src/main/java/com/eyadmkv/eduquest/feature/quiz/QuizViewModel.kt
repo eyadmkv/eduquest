@@ -11,6 +11,7 @@ import com.eyadmkv.eduquest.domain.model.Lesson
 import com.eyadmkv.eduquest.domain.model.Question
 import com.eyadmkv.eduquest.domain.model.Quiz
 import com.eyadmkv.eduquest.domain.model.Score
+import com.eyadmkv.eduquest.domain.rules.ProgressionRules
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.StateFlow
@@ -178,6 +179,7 @@ class QuizViewModel(private val container: AppContainer) : ViewModel() {
                 return@launch
             }
             val attempts = container.progressRepository.attemptsForSession(sessionId).first()
+            val xp = container.progressRepository.totalXp().first()
             val detail = container.contentRepository.lessonDetail(session.lessonId).first()
             _result.value = ResultState(
                 isLoading = false,
@@ -187,6 +189,10 @@ class QuizViewModel(private val container: AppContainer) : ViewModel() {
                 questions = detail?.quiz?.questions.orEmpty(),
                 lessonTitle = detail?.lesson?.title?.resolve(AppLanguage.current().contentLocale).orEmpty(),
                 contentLocale = AppLanguage.current().contentLocale,
+                totalXp = xp,
+                level = ProgressionRules.levelCurve.levelFor(xp),
+                xpIntoLevel = ProgressionRules.levelCurve.xpIntoLevel(xp) ?: 0,
+                xpForNextLevel = ProgressionRules.levelCurve.xpForNextLevel(xp),
             )
         }
     }
@@ -203,6 +209,11 @@ data class ResultState(
     val questions: List<Question> = emptyList(),
     val contentLocale: String = "en",
     val unavailable: Boolean = false,
+    /** Total XP in the ledger after this practice, and the level it puts the learner on. */
+    val totalXp: Int = 0,
+    val level: Int? = null,
+    val xpIntoLevel: Int = 0,
+    val xpForNextLevel: Int? = null,
 ) {
     val incorrect: List<Pair<Question, Attempt>> = questions.mapNotNull { question ->
         val attempt = attempts.firstOrNull { it.questionId == question.id } ?: return@mapNotNull null

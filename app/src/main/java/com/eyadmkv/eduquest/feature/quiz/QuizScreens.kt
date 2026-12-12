@@ -409,6 +409,26 @@ fun ResultScreen(
                     }
                 }
                 Spacer(Modifier.height(Space.md))
+                state.level?.let { level ->
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            stringResource(R.string.result_level, level),
+                            style = MaterialTheme.typography.titleSmall,
+                            color = MaterialTheme.colorScheme.onSurface,
+                        )
+                        Spacer(Modifier.width(Space.sm))
+                        MetaLabel(stringResource(R.string.result_xp_total, state.totalXp))
+                    }
+                    state.xpForNextLevel?.let { remaining ->
+                        Spacer(Modifier.height(Space.xs))
+                        Text(
+                            stringResource(R.string.result_xp_to_next_level, remaining),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                    Spacer(Modifier.height(Space.sm))
+                }
                 Text(
                     stringResource(R.string.result_note),
                     style = MaterialTheme.typography.bodySmall,
