@@ -310,6 +310,55 @@ class ScreenScreenshotTest {
         capture("07-subject-math")
     }
 
+    /**
+     * The provenance line in Arabic, on the two screens where content is studied. The sample pack
+     * is a demonstration, so the demonstration sentence is the one that should appear.
+     */
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun subjectDetailArabic() {
+        val vm = SubjectDetailViewModel(container)
+        composeRule.setContent {
+            TestTheme {
+                SubjectDetailScreen(
+                    subjectId = subjectEndingWith(":math"),
+                    viewModel = vm,
+                    onBack = {},
+                    onOpenLesson = {},
+                    onStartPractice = {},
+                )
+            }
+        }
+        waitForText("محتوى")
+        capture("13f-subject-ar")
+    }
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun lessonArabic() {
+        val vm = LessonViewModel(container)
+        composeRule.setContent {
+            TestTheme {
+                LessonScreen(lessonId = mathLesson, viewModel = vm, onBack = {}, onStartPractice = {})
+            }
+        }
+        waitForText("محتوى")
+        capture("13g-lesson-ar")
+    }
+
+    @Test
+    @Config(sdk = [34], qualifiers = "b+arz-rEG-w411dp-h891dp-xxhdpi")
+    fun lessonEgyptianArabic() {
+        val vm = LessonViewModel(container)
+        composeRule.setContent {
+            TestTheme {
+                LessonScreen(lessonId = mathLesson, viewModel = vm, onBack = {}, onStartPractice = {})
+            }
+        }
+        waitForText("محتوى")
+        capture("13h-lesson-arz")
+    }
+
     @Test
     fun lesson() {
         val vm = LessonViewModel(container)

@@ -145,6 +145,7 @@ fun LessonScreen(
                             MetaLabel(stringResource(R.string.lesson_completed), icon = AppIcons.CheckCircle)
                         }
                     }
+                    com.eyadmkv.eduquest.core.designsystem.component.PackMarkingNote(state.marking)
                     Spacer(Modifier.height(Space.lg))
                 }
 

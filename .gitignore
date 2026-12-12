@@ -15,3 +15,6 @@
 *.jks
 # Roborazzi renders are build output, not source
 /app/build/screenshots
+
+# Kotlin compiler session files
+.kotlin/

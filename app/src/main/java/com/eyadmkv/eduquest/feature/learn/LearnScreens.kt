@@ -268,6 +268,8 @@ fun SubjectDetailScreen(
                     )
                 }
             }
+            // Once, under the header. Not on each unit or lesson row.
+            com.eyadmkv.eduquest.core.designsystem.component.PackMarkingNote(state.marking)
             Spacer(Modifier.height(Space.md))
             ProgressRail(
                 fraction = if (state.total == 0) 0f else state.completed.toFloat() / state.total,

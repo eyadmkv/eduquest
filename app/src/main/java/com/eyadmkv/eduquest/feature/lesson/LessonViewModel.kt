@@ -10,6 +10,7 @@ import com.eyadmkv.eduquest.domain.model.Quiz
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 data class LessonState(
@@ -21,6 +22,8 @@ data class LessonState(
     val contentLocale: String = "en",
     val notFound: Boolean = false,
     val hasError: Boolean = false,
+    /** What the lesson's pack owes the learner: demonstration, unreviewed, or nothing to say. */
+    val marking: com.eyadmkv.eduquest.domain.model.PackMarking? = null,
 )
 
 class LessonViewModel(private val container: AppContainer) : ViewModel() {
@@ -55,12 +58,16 @@ class LessonViewModel(private val container: AppContainer) : ViewModel() {
                 } else {
                     val subject = container.contentRepository.subjectsOnce(detail.lesson.gradeId)
                         .firstOrNull { it.id == detail.lesson.subjectId }
+                    val marking = container.contentRepository.packMarkings().first()[
+                        detail.lesson.id.substringBefore(':'),
+                    ]
                     _state.value = LessonState(
                         isLoading = false,
                         lesson = detail.lesson,
                         quiz = detail.quiz,
                         subjectTitle = subject?.title?.resolve(AppLanguage.current().contentLocale).orEmpty(),
                         contentLocale = AppLanguage.current().contentLocale,
+                        marking = marking,
                     )
                 }
             }

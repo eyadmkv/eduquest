@@ -313,6 +313,10 @@ class ContentRepository(
 
     fun packs(): Flow<List<ContentPack>> = contentDao.packs().map { list -> list.map { it.toDomain() } }
 
+    /** How each installed pack must be described wherever its content is studied. */
+    fun packMarkings(): Flow<Map<String, com.eyadmkv.eduquest.domain.model.PackMarking>> =
+        packs().map { packs -> packs.associate { it.packId to com.eyadmkv.eduquest.domain.model.PackMarking.of(it) } }
+
     suspend fun packsOnce(): List<ContentPack> = contentDao.packsOnce().map { it.toDomain() }
 
     /** Subjects on the device, keyed by pack, so the pack list can say what each pack teaches. */

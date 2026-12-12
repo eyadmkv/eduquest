@@ -702,3 +702,30 @@ fun ListSkeleton(
         }
     }
 }
+
+/**
+ * One calm line of provenance, used once per screen.
+ *
+ * A demonstration pack and an unreviewed one are different facts, so they say different things,
+ * and a reviewed pack says nothing at all: that silence is what gives the other two meaning.
+ * Deliberately a sentence rather than a badge, because a warning repeated down a list stops
+ * being read.
+ */
+@Composable
+fun PackMarkingNote(
+    marking: com.eyadmkv.eduquest.domain.model.PackMarking?,
+    modifier: androidx.compose.ui.Modifier = androidx.compose.ui.Modifier,
+) {
+    if (marking == null || !marking.saysSomething) return
+    Text(
+        text = androidx.compose.ui.res.stringResource(
+            when (marking) {
+                com.eyadmkv.eduquest.domain.model.PackMarking.DEMO -> com.eyadmkv.eduquest.R.string.marking_demo
+                else -> com.eyadmkv.eduquest.R.string.marking_unreviewed
+            },
+        ),
+        style = androidx.compose.material3.MaterialTheme.typography.bodySmall,
+        color = androidx.compose.material3.MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = modifier,
+    )
+}

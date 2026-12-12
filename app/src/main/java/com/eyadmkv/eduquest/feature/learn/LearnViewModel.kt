@@ -33,6 +33,8 @@ data class LearnState(
     val subjects: List<LearnSubject> = emptyList(),
     val contentLocale: String = "en",
     val hasError: Boolean = false,
+    /** What each pack's content owes the learner, keyed by pack id. */
+    val markings: Map<String, com.eyadmkv.eduquest.domain.model.PackMarking> = emptyMap(),
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -66,7 +68,8 @@ class LearnViewModel(private val container: AppContainer) : ViewModel() {
                             container.contentRepository.subjects(gradeId),
                             container.contentRepository.lessonsForGrade(gradeId),
                             container.progressRepository.lessonProgress(),
-                        ) { subjects, lessons, progress ->
+                            container.contentRepository.packMarkings(),
+                        ) { subjects, lessons, progress, markings ->
                             LearnState(
                                 isLoading = false,
                                 grade = grade,
@@ -81,6 +84,7 @@ class LearnViewModel(private val container: AppContainer) : ViewModel() {
                                     )
                                 },
                                 contentLocale = AppLanguage.current().contentLocale,
+                                markings = markings,
                             )
                         }
                     }
@@ -107,6 +111,7 @@ data class SubjectDetailState(
     val progress: Map<String, LessonProgress> = emptyMap(),
     val contentLocale: String = "en",
     val hasError: Boolean = false,
+    val marking: com.eyadmkv.eduquest.domain.model.PackMarking? = null,
 ) {
     val firstLesson: Lesson? = units.flatMap { it.lessons }.firstOrNull()
     val completed: Int = units.flatMap { it.lessons }.count { progress[it.id]?.status == LessonStatus.COMPLETED }
@@ -146,7 +151,8 @@ class SubjectDetailViewModel(private val container: AppContainer) : ViewModel() 
                 container.contentRepository.units(subjectId),
                 container.contentRepository.lessonsForSubject(subjectId),
                 container.progressRepository.lessonProgress(),
-            ) { subject, units, lessons, progress ->
+                container.contentRepository.packMarkings(),
+            ) { subject, units, lessons, progress, markings ->
                 SubjectDetailState(
                     isLoading = false,
                     subject = subject,
@@ -155,6 +161,7 @@ class SubjectDetailViewModel(private val container: AppContainer) : ViewModel() 
                     },
                     progress = progress,
                     contentLocale = AppLanguage.current().contentLocale,
+                    marking = subject?.let { markings[it.packId] },
                 )
             }.collect { _state.value = it }
             } catch (e: kotlinx.coroutines.CancellationException) {
