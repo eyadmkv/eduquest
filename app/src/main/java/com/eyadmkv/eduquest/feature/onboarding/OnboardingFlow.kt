@@ -24,6 +24,15 @@ import androidx.compose.material3.Icon
 import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
+import com.eyadmkv.eduquest.core.designsystem.theme.LocalMotionEnabled
+import com.eyadmkv.eduquest.core.designsystem.theme.Motion
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -65,24 +74,44 @@ fun OnboardingFlow(
         Spacer(Modifier.height(Space.xl))
         StepRail(current = state.step, total = OnboardingViewModel.TOTAL_STEPS)
         Spacer(Modifier.height(Space.xl))
-        if (state.step == 0) {
-            // The welcome step composes to the full height instead of scrolling: it has one
-            // idea to land, and a scrollable column cannot distribute that space.
-            Box(Modifier.weight(1f)) { WelcomeStep() }
-        } else {
-            Column(
-                Modifier
-                    .weight(1f)
-                    .verticalScroll(rememberScrollState()),
-            ) {
-                when (state.step) {
-                    1 -> LanguageStep(state, viewModel)
-                    2 -> StageStep(state, viewModel)
-                    3 -> GradeStep(state, viewModel)
-                    4 -> SubjectStep(state, viewModel)
-                    else -> ReviewStep(state, viewModel)
+        val motionOn = LocalMotionEnabled.current
+        // Steps move in the direction you are travelling: forward pushes in from the end edge,
+        // back comes from the start edge, so the rail and the motion agree.
+        AnimatedContent(
+            targetState = state.step,
+            transitionSpec = {
+                val forward = targetState > initialState
+                val d = if (motionOn) Motion.Medium else 0
+                val fade = if (motionOn) Motion.Short else 0
+                (fadeIn(tween(d)) + slideInHorizontally(tween(d, easing = Motion.Emphasis)) {
+                    if (forward) it / 10 else -it / 10
+                }) togetherWith
+                    (fadeOut(tween(fade)) + slideOutHorizontally(tween(fade)) {
+                        if (forward) -it / 20 else it / 20
+                    })
+            },
+            modifier = Modifier.weight(1f),
+            label = "onboardingStep",
+        ) { step ->
+            if (step == 0) {
+                // The welcome step composes to the full height instead of scrolling: it has one
+                // idea to land, and a scrollable column cannot distribute that space.
+                Box(Modifier.fillMaxSize()) { WelcomeStep() }
+            } else {
+                Column(
+                    Modifier
+                        .fillMaxSize()
+                        .verticalScroll(rememberScrollState()),
+                ) {
+                    when (step) {
+                        1 -> LanguageStep(state, viewModel)
+                        2 -> StageStep(state, viewModel)
+                        3 -> GradeStep(state, viewModel)
+                        4 -> SubjectStep(state, viewModel)
+                        else -> ReviewStep(state, viewModel)
+                    }
+                    Spacer(Modifier.height(Space.xxl))
                 }
-                Spacer(Modifier.height(Space.xxl))
             }
         }
         Hairline()

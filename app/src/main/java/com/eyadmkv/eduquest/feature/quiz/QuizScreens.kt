@@ -38,6 +38,13 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.animation.core.animateFloatAsState
+import kotlin.math.roundToInt
 import androidx.compose.ui.res.stringResource
 import com.eyadmkv.eduquest.core.designsystem.theme.Motion
 import androidx.compose.ui.unit.dp
@@ -146,16 +153,27 @@ fun QuizScreen(
                         Spacer(Modifier.height(Space.sm))
                     }
 
-                    state.feedback?.let { feedback ->
-                        Spacer(Modifier.height(Space.md))
-                        FeedbackCard(
-                            isCorrect = feedback.isCorrect,
-                            correctAnswer = question.options
-                                .firstOrNull { it.id in question.correctOptionIds }
-                                ?.text?.resolve(state.contentLocale)
-                                .orEmpty(),
-                            explanation = feedback.explanation?.resolve(state.contentLocale),
-                        )
+                    val feedbackMotion = if (motionOn) Motion.Medium else 0
+                    AnimatedVisibility(
+                        visible = state.feedback != null,
+                        enter = fadeIn(tween(feedbackMotion)) +
+                            expandVertically(tween(feedbackMotion, easing = Motion.Emphasis)),
+                        exit = fadeOut(tween(if (motionOn) Motion.Short else 0)) +
+                            shrinkVertically(tween(if (motionOn) Motion.Short else 0)),
+                    ) {
+                        state.feedback?.let { feedback ->
+                            Column {
+                                Spacer(Modifier.height(Space.md))
+                                FeedbackCard(
+                                    isCorrect = feedback.isCorrect,
+                                    correctAnswer = question.options
+                                        .firstOrNull { it.id in question.correctOptionIds }
+                                        ?.text?.resolve(state.contentLocale)
+                                        .orEmpty(),
+                                    explanation = feedback.explanation?.resolve(state.contentLocale),
+                                )
+                            }
+                        }
                     }
 
                     Spacer(Modifier.height(Space.xl))
@@ -231,6 +249,16 @@ private fun FeedbackCard(isCorrect: Boolean, correctAnswer: String, explanation:
 private fun ScoreRing(percent: Int) {
     val track = MaterialTheme.colorScheme.surfaceVariant
     val arc = MaterialTheme.colorScheme.primary
+    // The ring fills and the number counts up together, driven by the same float, so the number
+    // can never disagree with the arc. Both are zero-length when motion is off.
+    val sweep by animateFloatAsState(
+        targetValue = percent.coerceIn(0, 100).toFloat(),
+        animationSpec = tween(
+            if (EduQuestTheme.motionEnabled) Motion.Long * 2 else 0,
+            easing = Motion.Emphasis,
+        ),
+        label = "scoreSweep",
+    )
     Box(Modifier.size(92.dp), contentAlignment = Alignment.Center) {
         Canvas(Modifier.fillMaxSize()) {
             val stroke = 8.dp.toPx()
@@ -248,7 +276,7 @@ private fun ScoreRing(percent: Int) {
             drawArc(
                 color = arc,
                 startAngle = -90f,
-                sweepAngle = 360f * (percent.coerceIn(0, 100) / 100f),
+                sweepAngle = 360f * (sweep / 100f),
                 useCenter = false,
                 topLeft = Offset(inset, inset),
                 size = arcSize,
@@ -256,7 +284,7 @@ private fun ScoreRing(percent: Int) {
             )
         }
         Text(
-            "$percent%",
+            "${sweep.roundToInt()}%",
             style = numericStyle(24, EduQuestTheme.isArabic),
             color = MaterialTheme.colorScheme.onSurface,
         )
