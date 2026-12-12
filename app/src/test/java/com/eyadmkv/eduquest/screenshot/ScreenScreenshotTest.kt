@@ -797,6 +797,38 @@ class ScreenScreenshotTest {
     }
 
     /**
+     * A first-time practice pays, and the screen says so. The replay case is captured in
+     * 11-result: same layout, "No new XP", because the owner's rule is that a replay pays nothing.
+     */
+    @Test
+    fun resultFirstTimeEarns() {
+        val vm = QuizViewModel(container)
+        val sessionId = runBlocking {
+            val lesson = lessonEndingWith(":math.prep1.fractions.lesson-02")
+            val detail = container.contentRepository.lessonDetail(lesson).first()!!
+            val quiz = detail.quiz!!
+            val session = container.progressRepository.startSession(quiz.id, lesson, detail.lesson.subjectId, quiz.questions.size)
+            quiz.questions.forEach { question ->
+                val option = question.options.first { it.id in question.correctOptionIds }
+                container.progressRepository.submitAnswer(
+                    session.id, quiz.id, lesson, detail.lesson.subjectId, detail.lesson.unitId,
+                    detail.lesson.contentVersion, question, option.id,
+                )
+            }
+            container.progressRepository.markLessonCompleted(lesson)
+            container.progressRepository.completeSession(session.id, com.eyadmkv.eduquest.domain.model.Score(quiz.questions.size, quiz.questions.size))
+            session.id
+        }
+        composeRule.setContent {
+            TestTheme {
+                ResultScreen(sessionId = sessionId, viewModel = vm, onRetry = {}, onBackToSubject = {})
+            }
+        }
+        waitForText("Practice complete")
+        capture("11b-result-first-time")
+    }
+
+    /**
      * Removing a pack asks first. The dialog is driven through the real screen: tap Remove on the
      * first pack, then capture the confirmation that appears.
      */
