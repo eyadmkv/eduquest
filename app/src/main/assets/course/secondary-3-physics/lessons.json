@@ -1,0 +1,994 @@
+[
+  {
+    "id": "physics.prep3.u1.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Current, potential difference and resistance",
+      "ar": "شدة التيار وفرق الجهد والمقاومة",
+      "arz": "شدة التيار وفرق الجهد والمقاومة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Relate current, charge, potential difference and resistance."
+      ],
+      "ar": [
+        "يربط شدة التيار والشحنة وفرق الجهد والمقاومة."
+      ],
+      "arz": [
+        "بيربط شدة التيار والشحنة وفرق الجهد والمقاومة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Current is the charge crossing a section in one second, so a current of two amperes means two coulombs each second. Potential difference is the energy transferred per unit charge between two points, and for a conductor at constant temperature the ratio of potential difference to current is constant, which is Ohm law. A conductor that keeps this ratio at every value is ohmic, and its resistance depends on length, area and the material resistivity.",
+          "ar": "شدة التيار هي الشحنة التي تعبر مقطعًا في الثانية، فتيار شدته أمبيران يعني كولومين كل ثانية. وفرق الجهد هو الطاقة المنقولة لكل وحدة شحنة بين نقطتين، ولموصل عند درجة حرارة ثابتة تكون نسبة فرق الجهد إلى شدة التيار ثابتة، وهذا هو قانون أوم. والموصل الذي يحفظ هذه النسبة عند كل قيمة أومي، وتتوقف مقاومته على الطول والمساحة والنوعية.",
+          "arz": "شدة التيار هي الشحنة اللي بتعدي مقطع في الثانية، فتيار شدته 2 أمبير يعني 2 كولوم كل ثانية. وفرق الجهد هو الطاقة المنقولة لكل وحدة شحنة بين نقطتين، ولموصل عند درجة حرارة ثابتة نسبة فرق الجهد لشدة التيار ثابتة، وده قانون أوم. والموصل اللي بيحفظ النسبة دي عند كل قيمة أومي، ومقاومته بتتوقف على الطول والمساحة والنوعية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A wire carries 0.5 amperes for 4 minutes. Find the charge passed, then find its resistance if the potential difference across it is 6 volts and state whether the wire is ohmic if the ratio stays the same at 12 volts.",
+          "ar": "سلك يمر به تيار 0.5 أمبير لمدة 4 دقائق. أوجد الشحنة المارة، ثم أوجد مقاومته إذا كان فرق الجهد بين طرفيه 6 فولت، وبيّن هل السلك أومي إذا بقيت النسبة نفسها عند 12 فولت.",
+          "arz": "سلك بيمر بيه تيار 0.5 أمبير لمدة 4 دقايق. لاقي الشحنة المارة، وبعدين لاقي مقاومته لو فرق الجهد بين طرفيه 6 فولت، وبيّن هل السلك أومي لو النسبة فضلت زي ما هي عند 12 فولت."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Current is charge per unit time.",
+          "ar": "شدة التيار هي الشحنة لكل وحدة زمن.",
+          "arz": "شدة التيار هي الشحنة في وحدة الزمن."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u1.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Resistors in series and parallel, Kirchhoff laws",
+      "ar": "توصيل المقاومات وقانونا كيرشوف",
+      "arz": "توصيل المقاومات وقانونا كيرشوف"
+    },
+    "learningObjectives": {
+      "en": [
+        "Solve a circuit with internal resistance."
+      ],
+      "ar": [
+        "يحل دائرة بها مقاومة داخلية."
+      ],
+      "arz": [
+        "بيحل دايرة فيها مقاومة داخلية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In series the same current passes through each resistor and the resistances add, while in parallel the potential difference is the same and the reciprocals add. A real source has internal resistance, so the terminal voltage is the electromotive force minus the current times that resistance. Kirchhoff laws generalise this: the sum of currents at a junction is zero, and the sum of potential differences round any closed loop is zero.",
+          "ar": "في التوصيل على التوالي يمر التيار نفسه في كل مقاومة وتجمع المقاومات، وفي التوازي يتساوى فرق الجهد وتجمع مقلوبات المقاومات. وللمصدر الحقيقي مقاومة داخلية، فجهد طرفيه يساوي القوة الدافعة الكهربية ناقص شدة التيار مضروبة في هذه المقاومة. ويعمم قانونا كيرشوف ذلك: مجموع شدات التيار عند نقطة تفرع صفر، ومجموع فروق الجهد حول أي مسار مغلق صفر.",
+          "arz": "على التوالي التيار نفسه بيمر في كل مقاومة والمقاومات بتتجمع، وعلى التوازي فرق الجهد بيتساوى ومقلوبات المقاومات بتتجمع. والمصدر الحقيقي ليه مقاومة داخلية، فجهد طرفيه = القوة الدافعة الكهربية ناقص شدة التيار في المقاومة دي. وقانونا كيرشوف بيعمموا ده: مجموع شدات التيار عند نقطة تفرع = صفر، ومجموع فروق الجهد حول أي مسار مغلق = صفر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A battery of 12 volts with internal resistance 1 ohm is connected to two 4 ohm resistors in parallel. Find the total current, the terminal voltage and the current in each resistor.",
+          "ar": "بطارية 12 فولت ومقاومتها الداخلية 1 أوم موصولة بمقاومتين 4 أوم على التوازي. أوجد التيار الكلي وجهد الطرفين والتيار في كل مقاومة.",
+          "arz": "بطارية 12 فولت ومقاومتها الداخلية 1 أوم موصولة بمقاومتين 4 أوم على التوازي. لاقي التيار الكلي وجهد الطرفين والتيار في كل مقاومة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The internal resistance carries the same current, so it takes a share of the voltage.",
+          "ar": "المقاومة الداخلية يحملها التيار نفسه فتأخذ نصيبًا من الجهد.",
+          "arz": "المقاومة الداخلية بيحملها نفس التيار فبتاخد نصيب من الجهد."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u2.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Magnetic field of a current",
+      "ar": "المجال المغناطيسي للتيار الكهربي",
+      "arz": "المجال المغناطيسي للتيار الكهربي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find the field of a wire, a loop and a solenoid."
+      ],
+      "ar": [
+        "يوجد مجال سلك وملف دائري وملف لولبي."
+      ],
+      "arz": [
+        "بيلاقي مجال سلك وملف دايرة وملف لولبي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A current produces a magnetic field around it, and the field lines form circles whose direction follows the right hand rule. The flux density at a distance from a long straight wire falls with that distance, a circular coil concentrates the field at its centre, and a solenoid with many turns produces a nearly uniform field inside it. The magnetic flux through an area is the product of the flux density and the area when the field is perpendicular to it.",
+          "ar": "ينتج التيار مجالًا مغناطيسيًا حوله، وخطوط المجال دوائر يحدد اتجاهها قاعدة اليد اليمنى. وتقل كثافة الفيض على بعد من سلك طويل مستقيم مع هذا البعد، ويركز الملف الدائري المجال في مركزه، ويعطي الملف اللولبي متعدد اللفات مجالًا شبه منتظم في داخله. والفيض المغناطيسي عبر مساحة هو حاصل ضرب كثافة الفيض في المساحة عندما يكون المجال عموديًا عليها.",
+          "arz": "التيار بيطلع مجال مغناطيسي حواليه، وخطوط المجال دواير اتجاهها بقاعدة اليد اليمنى. وكثافة الفيض على بعد من سلك طويل مستقيم بتقل مع البعد ده، والملف الدائري بيركّز المجال في مركزه، والملف اللولبي كتير اللفات بيدّي مجال شبه منتظم جوّه. والفيض المغناطيسي عبر مساحة = كثافة الفيض في المساحة لما المجال عمودي عليها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A long straight wire carries 10 amperes. Describe how the flux density changes at twice the distance, and how a solenoid differs from the straight wire in the shape of its field.",
+          "ar": "سلك طويل مستقيم يمر به تيار 10 أمبير. صف كيف تتغير كثافة الفيض عند ضعف البعد، وكيف يختلف الملف اللولبي عن السلك المستقيم في شكل مجاله.",
+          "arz": "سلك طويل مستقيم بيمر بيه تيار 10 أمبير. صف إزاي كثافة الفيض بتتغير عند ضعف البعد، وإزاي الملف اللولبي بيختلف عن السلك المستقيم في شكل مجاله."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The thumb points with the current and the curled fingers give the field.",
+          "ar": "الإبهام مع التيار والأصابع الملتوية تعطي المجال.",
+          "arz": "الإبهام مع التيار والصوابع الملتوية بتدّي المجال."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u2.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Galvanometer, ammeter, voltmeter and ohmmeter",
+      "ar": "الجلفانومتر والأميتر والفولتميتر والأوميتر",
+      "arz": "الجلفانومتر والأميتر والفولتميتر والأوميتر"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert a galvanometer into each meter."
+      ],
+      "ar": [
+        "يحول الجلفانومتر إلى كل جهاز."
+      ],
+      "arz": [
+        "بيحوّل الجلفانومتر لكل جهاز."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A moving coil galvanometer deflects in proportion to the current through it, and its full scale deflection current is small. An ammeter is a galvanometer with a low shunt resistance in parallel, which carries most of the current, while a voltmeter is a galvanometer with a high resistance in series, which limits the current and lets it read the potential difference. An ohmmeter uses a series resistance and an internal cell, and its scale is non uniform.",
+          "ar": "ينحرف الجلفانومتر ذو الملف المتحرك بتناسب مع التيار المار فيه، وتيار الانحراف الكامل له صغير. والأميتر جلفانومتر مع مقاومة مجزئ صغيرة على التوازي تحمل معظم التيار، أما الفولتميتر فجلفانومتر مع مقاومة عالية على التوالي تحد التيار وتتيح له قراءة فرق الجهد. ويستخدم الأوميتر مقاومة على التوالي وخلايا داخلية، وتدرجه غير منتظم.",
+          "arz": "الجلفانومتر بملف متحرك بينحرف بتناسب مع التيار المار فيه، وتيار الانحراف الكامل بتاعه صغير. والأميتر جلفانومتر مع مقاومة مجزئ صغيرة على التوازي بتحمل معظم التيار، أما الفولتميتر فجلفانومتر مع مقاومة عالية على التوالي بتحّد التيار وبتخليه يقرا فرق الجهد. والأوميتر بيستخدم مقاومة على التوالي وخلايا جوّه، وتدرجه مش منتظم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A galvanometer of resistance 50 ohms gives full scale deflection at 1 milliampere. Explain why a shunt is needed to read 1 ampere and why a series resistance is needed to read 10 volts.",
+          "ar": "جلفانومتر مقاومته 50 أوم ينحرف انحرافًا كاملًا عند 1 مللي أمبير. بيّن لماذا يلزم مجزئ لقراءة 1 أمبير ولماذا تلزم مقاومة على التوالي لقراءة 10 فولت.",
+          "arz": "جلفانومتر مقاومته 50 أوم بينحرف انحراف كامل عند 1 مللي أمبير. بيّن ليه لازم مجزئ عشان يقرا 1 أمبير وليه لازم مقاومة على التوالي عشان يقرا 10 فولت."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The shunt keeps the coil current small while the circuit current is large.",
+          "ar": "المجزئ يبقي تيار الملف صغيرًا والتيار الكلي كبيرًا.",
+          "arz": "المجزئ بيخلّي تيار الملف صغير والتيار الكلي كبير."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u3.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Faraday law and Lenz law",
+      "ar": "قانون فاراداي وقاعدة لنز",
+      "arz": "قانون فاراداي وقاعدة لنز"
+    },
+    "learningObjectives": {
+      "en": [
+        "Predict the induced emf and its direction."
+      ],
+      "ar": [
+        "يتوقع القوة الدافعة المستحثة واتجاهها."
+      ],
+      "arz": [
+        "بيتوقّع القوة الدافعة المستحثة واتجاهها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An induced emf appears whenever the magnetic flux through a coil changes, and its magnitude is proportional to the rate of change of flux and to the number of turns. Lenz law fixes the direction: the induced current produces a field that opposes the change that caused it, which is a statement of energy conservation. Induction also happens in the same coil when its own current changes, which is self induction and is measured by the coefficient of self inductance.",
+          "ar": "تظهر قوة دافعة مستحثة كلما تغير الفيض المغناطيسي عبر ملف، ويكون مقدارها متناسبًا مع معدل تغير الفيض ومع عدد اللفات. وتحدد قاعدة لنز الاتجاه: فالتيار المستحث ينتج مجالًا يعارض التغير الذي أحدثه، وهي صياغة لحفظ الطاقة. ويحدث الحث في الملف نفسه عندما يتغير تياره، وهو الحث الذاتي ويقاس بمعامل الحث الذاتي.",
+          "arz": "قوة دافعة مستحثة بتظهر كل ما الفيض المغناطيسي عبر ملف اتغير، ومقدارها بيتناسب مع معدل تغير الفيض ومع عدد اللفات. وقاعدة لنز بتحدد الاتجاه: التيار المستحث بيعمل مجال بيعارض التغير اللي سببه، وده صياغة لحفظ الطاقة. والحث بيحصل في نفس الملف لما تياره يتغير، وده الحث الذاتي وبيتقاس بمعامل الحث الذاتي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A coil of 200 turns has its flux reversed in 0.2 seconds. Explain why the induced emf depends on the number of turns and why Lenz law fixes its direction rather than its size.",
+          "ar": "ملف 200 لفة ينعكس فيضه في 0.2 ثانية. بيّن لماذا تتوقف القوة الدافعة المستحثة على عدد اللفات ولماذا تحدد قاعدة لنز اتجاهها لا مقدارها.",
+          "arz": "ملف 200 لفة فيضه بينعكس في 0.2 ثانية. بيّن ليه القوة الدافعة المستحثة بتتوقف على عدد اللفات وليه قاعدة لنز بتحدد اتجاهها مش مقدارها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The induced effect always opposes the change, which conserves energy.",
+          "ar": "التأثير المستحث يعارض التغير دائمًا، وهو ما يحفظ الطاقة.",
+          "arz": "التأثير المستحث بيعارض التغير دايمًا، وده اللي بيحفظ الطاقة."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u3.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Generator, transformer and power transmission",
+      "ar": "المولد والمحول ونقل القدرة",
+      "arz": "المولد والمحول ونقل القدرة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the transformer relation and explain high voltage transmission."
+      ],
+      "ar": [
+        "يستخدم علاقة المحول ويفسر النقل بجهد عال."
+      ],
+      "arz": [
+        "بيستخدم علاقة المحول ويفسر النقل بجهد عالي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A coil rotating in a magnetic field has a flux that changes continuously, so it produces an alternating emf whose maximum value depends on the flux density, the area and the number of turns. A transformer changes an alternating voltage by the ratio of its turns, and in an ideal transformer the power in the primary equals the power in the secondary. Transmitting power at a high voltage keeps the current low, and the loss in the cables falls with the square of the current.",
+          "ar": "ملف يدور في مجال مغناطيسي يتغير فيضه باستمرار، فينتج قوة دافعة مترددة تعتمد قيمتها العظمى على كثافة الفيض والمساحة وعدد اللفات. ويغير المحول الجهد المتردد بنسبة عدد لفاته، وفي المحول المثالي تتساوى القدرة في الابتدائي والثانوي. ونقل القدرة بجهد عال يبقي التيار صغيرًا، وتقل الفقد في الكابلات بمربع شدة التيار.",
+          "arz": "ملف بيلف في مجال مغناطيسي فيضه بيتغير باستمرار، فبيطلع قوة دافعة مترددة قيمتها العظمى بتعتمد على كثافة الفيض والمساحة وعدد اللفات. والمحول بيغير الجهد المتردد بنسبة لفاته، وفي المحول المثالي القدرة في الابتدائي = القدرة في الثانوي. ونقل القدرة بجهد عالي بيخلّي التيار صغير، والفقد في الكابلات بيقل بمربع شدة التيار."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A transformer has 500 primary turns and 50 secondary turns and is fed with 220 volts. Find the secondary voltage, then explain why the country transmits power at very high voltage.",
+          "ar": "محول عدد لفاته الابتدائية 500 والثانوية 50 ويغذى بجهد 220 فولت. أوجد جهد الثانوي، ثم بيّن لماذا تنقل الدولة القدرة بجهد عال جدًا.",
+          "arz": "محول لفاته الابتدائية 500 والثانوية 50 وبيتغذى بـ 220 فولت. لاقي جهد الثانوي، وبعدين بيّن ليه البلد بتنقل القدرة بجهد عالي جدًا."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Loss falls with the square of the current, so a lower current saves energy.",
+          "ar": "الفقد يتناسب مع مربع التيار، فتيار أقل يوفر الطاقة.",
+          "arz": "الفقد بيتناسب مع مربع التيار، فتيار أقل بيوفر الطاقة."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u4.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Alternating current in a resistor, inductor and capacitor",
+      "ar": "التيار المتردد في مقاومة وملف ومكثف",
+      "arz": "التيار المتردد في مقاومة وملف ومكثف"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe phase and reactance."
+      ],
+      "ar": [
+        "يصف الطور والمفاعلة."
+      ],
+      "arz": [
+        "بيوصف الطور والمفاعلة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An alternating source gives a potential difference that varies sinusoidally, and the current follows it. In a pure resistor the current is in phase with the voltage, in an inductor the current lags by a quarter cycle because the coil opposes change of current, and in a capacitor the current leads because the capacitor charges and discharges. The inductive reactance rises with frequency while the capacitive reactance falls with it.",
+          "ar": "يعطي المصدر المتردد فرق جهد يتغير جيبيًا ويتبعه التيار. ففي مقاومة خالصة يكون التيار في الطور مع الجهد، وفي ملف حثي يتأخر التيار بربع دورة لأن الملف يعارض تغير التيار، وفي مكثف يتقدم التيار لأن المكثف يشحن ويفرغ. وتزداد المفاعلة الحثية مع التردد بينما تقل المفاعلة السعوية معه.",
+          "arz": "المصدر المتردد بيدّي فرق جهد بيتغير جيبيًا والتيار بيتبعه. في مقاومة خالصة التيار في الطور مع الجهد، وفي ملف حثي التيار بيتأخر بربع دورة لأن الملف بيعارض تغير التيار، وفي مكثف التيار بيتقدم لأن المكثف بيشحن ويفرغ. والمفاعلة الحثية بتزيد مع التردد بينما المفاعلة السعوية بتقل معاه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A coil and a capacitor are each connected alone to the same alternating supply. State which current leads and which lags, and say what happens to each reactance when the frequency is doubled.",
+          "ar": "ملف ومكثف يوصل كل منهما وحده بنفس المصدر المتردد. بيّن أيهما يتقدم تياره وأيهما يتأخر، وما يحدث لكل مفاعلة إذا تضاعف التردد.",
+          "arz": "ملف ومكثف بيتوصل كل واحد لوحده بنفس المصدر المتردد. بيّن أنهي واحد تياره بيتقدم وأنهي بيتأخر، وإيه اللي يحصل لكل مفاعلة لو التردد اتضاعف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A capacitor charges ahead of the applied voltage, so the current leads.",
+          "ar": "المكثف يشحن قبل الجهد المطبق فيتقدم التيار.",
+          "arz": "المكثف بيشحن قبل الجهد المطبق فالتيار بيتقدم."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u4.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Series RLC circuit, resonance and power factor",
+      "ar": "دائرة التوالي والرنين ومعامل القدرة",
+      "arz": "دايرة التوالي والرنين ومعامل القدرة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compute impedance and resonance."
+      ],
+      "ar": [
+        "يحسب المعاوقة والرنين."
+      ],
+      "arz": [
+        "بيحسب المعاوقة والرنين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In a series circuit with resistance, inductance and capacitance the impedance combines the resistance with the net reactance, so the current is largest when the two reactances cancel. That condition is resonance, and it occurs at a frequency that falls as the inductance or capacitance rises. The power in an alternating circuit is the product of the effective current, the effective voltage and the cosine of the phase angle, which is why a large phase difference wastes power.",
+          "ar": "في دائرة التوالي التي تضم مقاومة وحثًا وسعة تتحد المعاوقة من المقاومة مع المفاعلة الصافية، فيكون التيار أكبر ما يمكن عندما تتساوى المفاعلتان وتلغى إحداهما الأخرى. وهذا الشرط هو الرنين، ويحدث عند تردد يقل بزيادة الحث أو السعة. والقدرة في دائرة مترددة هي حاصل ضرب التيار الفعال والجهد الفعال وجيب تمام زاوية الطور، ولذلك تضيع قدرة كبيرة عند فرق طور كبير.",
+          "arz": "في دايرة توالي فيها مقاومة وحث وسعة المعاوقة بتتكوّن من المقاومة مع المفاعلة الصافية، فالتيار بيبقى أكبر ما يمكن لما المفاعلتين يتساووا ويلغوا بعض. والشرط ده هو الرنين، وبيحصل عند تردد بيقل بزيادة الحث أو السعة. والقدرة في دايرة مترددة = التيار الفعال × الجهد الفعال × جيب تمام زاوية الطور، وعشان كده فرق طور كبير بيضيّع قدرة كبيرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A series circuit has a 30 ohm resistor, a 40 ohm inductive reactance and a 40 ohm capacitive reactance. Find the impedance and the current at 100 volts, and explain why the power factor is one at this point.",
+          "ar": "دائرة توالي بها مقاومة 30 أوم ومفاعلة حثية 40 أوم ومفاعلة سعوية 40 أوم. أوجد المعاوقة والتيار عند 100 فولت، وبيّن لماذا يساوي معامل القدرة الواحد عند هذه النقطة.",
+          "arz": "دايرة توالي فيها مقاومة 30 أوم ومفاعلة حثية 40 أوم ومفاعلة سعوية 40 أوم. لاقي المعاوقة والتيار عند 100 فولت، وبيّن ليه معامل القدرة بيساوي واحد عند النقطة دي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The reactances cancel, leaving only resistance in the circuit.",
+          "ar": "تلغي المفاعلتان إحداهما الأخرى فتبقى المقاومة وحدها.",
+          "arz": "المفاعلتين بيلغوا بعض فبتفضل المقاومة لوحدها."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u5.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "Black body radiation and the photoelectric effect",
+      "ar": "إشعاع الجسم الأسود والظاهرة الكهروضوئية",
+      "arz": "إشعاع الجسم الأسود والظاهرة الكهروضوئية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the photon equation."
+      ],
+      "ar": [
+        "يستخدم معادلة الفوتون."
+      ],
+      "arz": [
+        "بيستخدم معادلة الفوتون."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Classical wave theory could not explain the spectrum of a black body, so Planck proposed that energy is emitted in quanta whose energy is the product of the Planck constant and the frequency. Light is then a stream of photons. In the photoelectric effect a photon gives its energy to an electron in a metal, part of it is used to escape the surface as the work function and the rest becomes kinetic energy, so no emission occurs below a threshold frequency whatever the intensity.",
+          "ar": "لم تستطع النظرية الموجية الكلاسيكية تفسير طيف الجسم الأسود، فاقترح بلانك أن الطاقة تنبعث في كمات طاقتها حاصل ضرب ثابت بلانك في التردد. والضوء بعد ذلك سيل من الفوتونات. وفي الظاهرة الكهروضوئية يعطي الفوتون طاقته لإلكترون في الفلز، فيُستخدم جزء منها للخروج من السطح كدالة شغل والباقي طاقة حركة، فلا انبعاث تحت تردد العتبة مهما كانت الشدة.",
+          "arz": "النظرية الموجية الكلاسيكية ماقدرتش تفسّر طيف الجسم الأسود، فبلانك اقترح إن الطاقة بتطلع في كمات طاقتها = ثابت بلانك × التردد. والضوء بعد كده سيل فوتونات. وفي الظاهرة الكهروضوئية الفوتون بيدّي طاقته لإلكترون في الفلز، جزء منها بيتصرف للخروج من السطح كدالة شغل والباقي طاقة حركة، فمفيش انبعاث تحت تردد العتبة مهما كانت الشدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Light of frequency 6 times ten to the fourteenth hertz falls on a metal whose work function is 2 electron volts. Explain why increasing the intensity alone cannot start emission if the frequency is below the threshold, and say what increasing the frequency does.",
+          "ar": "ضوء تردده 6 في عشرة أس 14 هرتز يسقط على فلز دالة شغله 2 إلكترون فولت. بيّن لماذا لا تبدأ الشدة وحدها الانبعاث إذا كان التردد أقل من العتبة، وما الذي تفعله زيادة التردد.",
+          "arz": "ضوء تردده 6 في 10 أس 14 هرتز بيقع على فلز دالة شغله 2 إلكترون فولت. بيّن ليه الشدة لوحدها مابتبدأش الانبعاث لو التردد أقل من العتبة، وإيه اللي بتعمله زيادة التردد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Emission depends on the energy of a single photon, not on how many arrive.",
+          "ar": "الانبعاث يتوقف على طاقة الفوتون الواحد لا على عدد الفوتونات.",
+          "arz": "الانبعاث بيتوقف على طاقة الفوتون الواحد مش على عدد الفوتونات."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u5.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "Compton effect and de Broglie waves",
+      "ar": "تأثير كومبتون وموجات دي برولي",
+      "arz": "تأثير كومبتون وموجات دي برولي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply the de Broglie relation."
+      ],
+      "ar": [
+        "يطبق علاقة دي برولي."
+      ],
+      "arz": [
+        "بيطبّق علاقة دي برولي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "When X-rays scatter from matter their wavelength increases, which can only be explained if the photon carries momentum and gives part of it to an electron, so light behaves as a particle as well as a wave. De Broglie reversed the idea: a particle with momentum has an associated wavelength equal to the Planck constant divided by that momentum, which is why electrons diffract through crystals and why the electron microscope can resolve finer detail than a light microscope.",
+          "ar": "عندما تتشتت أشعة إكس على المادة يزداد طولها الموجي، ولا يمكن تفسير ذلك إلا إذا حمل الفوتون كمية حركة وأعطى جزءًا منها لإلكترون، فيسلك الضوء سلوك الجسيم كما يسلك سلوك الموجة. وعكس دي برولي الفكرة: للجسيم ذي كمية الحركة طول موجي مرتبط يساوي ثابت بلانك مقسومًا على كمية الحركة، ولذلك تنحرف الإلكترونات عبر البلورات ويمكن للمجهر الإلكتروني أن يميز تفاصيل أدق من المجهر الضوئي.",
+          "arz": "لما أشعة إكس بتتشتت على المادة طولها الموجي بيزيد، وده مش بيتفسّر إلا لو الفوتون شايل كمية حركة وبياخد جزء منها لإلكترون، فالضوء بيسلك سلوك جسيم زي ما بيسلك موجة. ودي برولي عكس الفكرة: للجسيم اللي ليه كمية حركة طول موجي مرتبط = ثابت بلانك ÷ كمية الحركة، وعشان كده الإلكترونات بتنحرف عبر البلورات والمجهر الإلكتروني بيميّز تفاصيل أدق من الضوئي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "An electron and a proton move with the same speed. Explain which has the longer de Broglie wavelength and why an electron microscope can resolve smaller details.",
+          "ar": "إلكترون وبروتون يتحركان بالسرعة نفسها. بيّن أيهما أطول طولًا موجيًا لدي برولي ولماذا يميز المجهر الإلكتروني تفاصيل أصغر.",
+          "arz": "إلكترون وبروتون بيتحركوا بنفس السرعة. بيّن أنهي واحد أطول في طول دي برولي وليه المجهر الإلكتروني بيميّز تفاصيل أصغر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Wavelength is Planck constant over momentum, so the lighter particle has the longer wave.",
+          "ar": "الطول الموجي يساوي ثابت بلانك على كمية الحركة، فالأخف أطول موجيًا.",
+          "arz": "الطول الموجي = ثابت بلانك ÷ كمية الحركة، فالأخف أطول موجيًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u6.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "Bohr model and the hydrogen spectrum",
+      "ar": "نموذج بور وطيف الهيدروجين",
+      "arz": "نموذج بور وطيف الهيدروجين"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain spectral lines with energy levels."
+      ],
+      "ar": [
+        "يفسر الخطوط الطيفية بمستويات الطاقة."
+      ],
+      "arz": [
+        "بيفسّر الخطوط الطيفية بمستويات الطاقة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Bohr assumed that an electron in a hydrogen atom moves in allowed orbits without radiating, and that light is emitted or absorbed only when the electron moves between two levels, with photon energy equal to the difference. This explains why the spectrum is a set of lines rather than a continuous band, and the lines fall into series that end on a common lower level. The model works for hydrogen but fails for atoms with more than one electron.",
+          "ar": "افترض بور أن إلكترون ذرة الهيدروجين يتحرك في مدارات مسموحة دون أن يشع، وأن الضوء ينبعث أو يمتص فقط عندما ينتقل الإلكترون بين مستويين، وطاقة الفوتون تساوي الفرق بينهما. ويفسر ذلك لماذا يكون الطيف مجموعة خطوط لا حزمة متصلة، وتقع الخطوط في متسلسلات تنتهي عند مستوى سفلي مشترك. وينجح النموذج للهيدروجين ويفشل في الذرات متعددة الإلكترونات.",
+          "arz": "بور افترض إن إلكترون ذرة الهيدروجين بيتحرك في مدارات مسموحة من غير ما يشع، والضوء بينبعث أو بيتمتص بس لما الإلكترون ينتقل بين مستويين، وطاقة الفوتون = الفرق بينهم. وده بيفسّر ليه الطيف مجموعة خطوط مش حزمة متصلة، والخطوط بتقع في متسلسلات بتخلص عند مستوى سفلي مشترك. والنموذج بينجح للهيدروجين وبيفشل في الذرات اللي فيها أكتر من إلكترون."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Explain why a hydrogen atom emits lines of only certain wavelengths, and why the model fails for helium.",
+          "ar": "بيّن لماذا تشع ذرة الهيدروجين أطوالًا موجية معينة فقط، ولماذا يفشل النموذج في الهيليوم.",
+          "arz": "بيّن ليه ذرة الهيدروجين بتشع أطوال موجية معينة بس، وليه النموذج بيفشل في الهيليوم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Allowed orbits mean only definite energy gaps, so only definite photon energies appear.",
+          "ar": "المدارات المسموحة تعني فروق طاقة محددة، فلا تظهر إلا طاقات فوتون محددة.",
+          "arz": "المدارات المسموحة معناها فروق طاقة محددة، فمابيظهرش غير طاقات فوتون محددة."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u6.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u6",
+    "sortOrder": 2,
+    "title": {
+      "en": "X ray spectra and Moseley law",
+      "ar": "أطياف الأشعة السينية وقانون موزلي",
+      "arz": "أطياف الأشعة السينية وقانون موزلي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish continuous and characteristic X-rays."
+      ],
+      "ar": [
+        "يفرق بين الأشعة السينية المتصلة والمميزة."
+      ],
+      "arz": [
+        "بيفرّق بين الأشعة السينية المتصلة والمميزة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "X-rays are produced when fast electrons strike a heavy target. The continuous part comes from the deceleration of the electrons in the target and its shortest wavelength depends on the accelerating voltage, while the sharp peaks come from electrons knocked out of the inner shells, so their wavelengths are characteristic of the element. Moseley found that the square root of the frequency of a characteristic line rises steadily with the atomic number, which fixed the meaning of atomic number.",
+          "ar": "تنتج الأشعة السينية عندما تصطدم إلكترونات سريعة بهدف ثقيل. والجزء المتصل يأتي من تباطؤ الإلكترونات في الهدف وأقصر طول موجي فيه يتوقف على جهد التعجيل، أما القمم الحادة فتأتي من إلكترونات تُطرد من الأغلفة الداخلية، فأطوالها الموجية مميزة للعنصر. ووجد موزلي أن الجذر التربيعي لتردد خط مميز يزداد بانتظام مع العدد الذري، فثبت معنى العدد الذري.",
+          "arz": "أشعة إكس بتنتج لما إلكترونات سريعة تخبط في هدف تقيل. والجزء المتصل بييجي من تباطؤ الإلكترونات في الهدف وأقصر طول موجي فيه بيتوقف على جهد التعجيل، أما القمم الحادة فبتيجي من إلكترونات بتتطرد من الأغلفة الداخلية، فأطوالها الموجية مميزة للعنصر. وموزلي لقى إن جذر تردد الخط المميز بيزيد بانتظام مع العدد الذري، فثبت معنى العدد الذري."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Explain why the characteristic lines of a target metal do not change when the accelerating voltage is raised, while the shortest wavelength does.",
+          "ar": "بيّن لماذا لا تتغير الخطوط المميزة لفلز الهدف عند رفع جهد التعجيل بينما يتغير أقصر طول موجي.",
+          "arz": "بيّن ليه الخطوط المميزة لفلز الهدف ماببتتغيرش لما نرفع جهد التعجيل بينما أقصر طول موجي بيتغير."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "They come from inner shell gaps, which are fixed for each element.",
+          "ar": "تأتي من فراغات الأغلفة الداخلية وهي محددة لكل عنصر.",
+          "arz": "بتيجي من فراغات الأغلفة الداخلية وهي محددة لكل عنصر."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u6.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u7.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u7",
+    "sortOrder": 1,
+    "title": {
+      "en": "Spontaneous and stimulated emission",
+      "ar": "الانبعاث التلقائي والانبعاث المستحث",
+      "arz": "الانبعاث التلقائي والانبعاث المستحث"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain the conditions for laser action."
+      ],
+      "ar": [
+        "يشرح شروط عمل الليزر."
+      ],
+      "arz": [
+        "بيشرح شروط عمل الليزر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An atom in an excited state falls back spontaneously after a short lifetime and emits a photon in a random direction. If a photon of the same energy passes an atom that is already excited, it can stimulate emission of a second photon identical in frequency, phase and direction, so the light is amplified. Laser action needs more atoms in the excited state than in the ground state, which is a population inversion, and that needs a metastable level and pumping.",
+          "ar": "تعود الذرة المثارة إلى حالتها تلقائيًا بعد عمر قصير وتشع فوتونًا في اتجاه عشوائي. وإذا مر فوتون بالطاقة نفسها بذرة مثارة أصلًا استحث انبعاث فوتون ثان مطابق في التردد والطور والاتجاه، فيتضخم الضوء. ويحتاج عمل الليزر إلى عدد أكبر من الذرات في الحالة المثارة منه في الحالة الأرضية، وهو الانقلاب السكاني، ويحتاج إلى مستوى شبه مستقر وإلى ضخ.",
+          "arz": "الذرة المثارة بترجع لحالتها تلقائيًا بعد عمر قصير وبتشع فوتون في اتجاه عشوائي. ولو فوتون بنفس الطاقة عدّى على ذرة مثارة أصلًا بيستحث انبعاث فوتون تاني مطابق في التردد والطور والاتجاه، فالضوء بيتضخم. وعمل الليزر محتاج ذرات في الحالة المثارة أكتر من الأرضية، وده الانقلاب السكاني، ومحتاج مستوى شبه مستقر وضخ."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Explain why ordinary light from a lamp is not amplified the way laser light is, using the ideas of spontaneous emission and population inversion.",
+          "ar": "بيّن لماذا لا يتضخم ضوء مصباح عادي كما يتضخم ضوء الليزر، باستخدام فكرتي الانبعاث التلقائي والانقلاب السكاني.",
+          "arz": "بيّن ليه ضوء لمبة عادية ما بيتضخمش زي ضوء الليزر، باستخدام فكرتي الانبعاث التلقائي والانقلاب السكاني."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Amplification needs the excited state to outnumber the ground state.",
+          "ar": "التضخيم يحتاج أن تزيد الذرات المثارة على الأرضية.",
+          "arz": "التضخيم محتاج الذرات المثارة تزيد على الأرضية."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u7.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u7.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u7",
+    "sortOrder": 2,
+    "title": {
+      "en": "Laser types, properties and uses",
+      "ar": "أنواع الليزر وخواصه واستخداماته",
+      "arz": "أنواع الليزر وخواصه واستخداماته"
+    },
+    "learningObjectives": {
+      "en": [
+        "Match a laser property to an application."
+      ],
+      "ar": [
+        "يوفق خاصية الليزر مع تطبيقه."
+      ],
+      "arz": [
+        "بيوفّق خاصية الليزر مع تطبيقه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The first laser used a ruby rod pumped by a flash lamp, and later gas lasers such as helium neon gave a continuous beam. Laser light is coherent, nearly monochromatic and travels in a narrow beam, which is why it can be focused to a small spot and carries information over long distances. These properties are used in surgery, cutting and welding, distance measurement, compact disc reading, fibre optic communication and holography.",
+          "ar": "استخدم أول ليزر قضيب ياقوت يُضخ بمصباح وميض، ثم أعطت ليزرات الغاز مثل الهيليوم نيون حزمة مستمرة. وضوء الليزر مترابط وشبه أحادي اللون ويسير في حزمة ضيقة، ولذلك يمكن تركيزه في بقعة صغيرة ويحمل معلومات لمسافات طويلة. وتُستخدم هذه الخواص في الجراحة والقطع واللحام وقياس المسافات وقراءة الأقراص المدمجة والاتصالات بالألياف الضوئية والتصوير المجسم.",
+          "arz": "أول ليزر استخدم قضيب ياقوت بيتضخ بمصباح وميض، وبعدين ليزرات الغاز زي الهيليوم نيون ادّت حزمة مستمرة. وضوء الليزر مترابط وشبه أحادي اللون وبيمشي في حزمة ضيقة، وعشان كده ممكن يتركز في بقعة صغيرة ويحمل معلومات لمسافات طويلة. والخواص دي بتتستخدم في الجراحة والقطع واللحام وقياس المسافات وقراءة الأقراص المدمجة والاتصالات بالألياف الضوئية والتصوير المجسم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A surgeon uses a laser instead of a blade. Name two properties of laser light that make this possible and one industrial use of the same properties.",
+          "ar": "جراح يستخدم الليزر بدل المشرط. اذكر خاصيتين لضوء الليزر تتيحان ذلك واستخدامًا صناعيًا للخاصيتين.",
+          "arz": "جراح بيستخدم الليزر بدل المشرط. اذكر خاصيتين لضوء الليزر بتتيحوا ده واستخدام صناعي للخاصيتين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Coherence keeps the waves in step so they focus together.",
+          "ar": "الترابط يبقي الموجات متوافقة فتتركز معًا.",
+          "arz": "الترابط بيخلّي الموجات متوافقة فتتركز مع بعض."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u7.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u8.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u8",
+    "sortOrder": 1,
+    "title": {
+      "en": "Semiconductors and the p n junction",
+      "ar": "أشباه الموصلات والوصلة الثنائية",
+      "arz": "أشباه الموصلات والوصلة الثنائية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain doping and rectification."
+      ],
+      "ar": [
+        "يشرح التشويب والتقويم."
+      ],
+      "arz": [
+        "بيشرح التشويب والتقويم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A semiconductor conducts better than an insulator but worse than a metal, and its conductivity rises with temperature. Doping with a pentavalent element gives extra electrons and an n type material, while a trivalent element gives holes and a p type material. At the junction between them a depletion region forms, and the junction conducts easily in one direction only, so a diode rectifies alternating current.",
+          "ar": "شبه الموصل يوصل أفضل من العازل وأضعف من الفلز، وتزداد توصيليته مع ارتفاع درجة الحرارة. والتشويب بعنصر خماسي التكافؤ يعطي إلكترونات زائدة ومادة من النوع السالب، والعنصر ثلاثي التكافؤ يعطي فراغات ومادة من النوع الموجب. وعند الوصلة بينهما تتكون منطقة نضبة، وتوصل الوصلة بسهولة في اتجاه واحد فقط، فيقوّم الدايود التيار المتردد.",
+          "arz": "شبه الموصل بيوصل أحسن من العازل وأضعف من الفلز، وتوصيليته بتزيد مع ارتفاع درجة الحرارة. والتشويب بعنصر خماسي التكافؤ بيدّي إلكترونات زيادة ومادة من النوع السالب، والعنصر ثلاثي التكافؤ بيدّي فراغات ومادة من النوع الموجب. وعند الوصلة بينهم بتتكوّن منطقة نضبة، والوصلة بتوصل بسهولة في اتجاه واحد بس، فالدايود بيقوّم التيار المتردد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Explain why a p n junction conducts in one direction, and why a diode is used in a rectifier.",
+          "ar": "بيّن لماذا توصل الوصلة الثنائية في اتجاه واحد، ولماذا يستخدم الدايود في المقوم.",
+          "arz": "بيّن ليه الوصلة الثنائية بتوصل في اتجاه واحد، وليه الدايود بيتستخدم في المقوّم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Dopants supply extra electrons or holes that carry current.",
+          "ar": "عناصر التشويب توفر إلكترونات أو فراغات زائدة تحمل التيار.",
+          "arz": "عناصر التشويب بتوفر إلكترونات أو فراغات زيادة بتحمل التيار."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u8.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.prep3.u8.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-3",
+    "unitId": "physics.prep3.u8",
+    "sortOrder": 2,
+    "title": {
+      "en": "Transistors and modern electronics",
+      "ar": "الترانزستور والإلكترونيات الحديثة",
+      "arz": "الترانزستور والإلكترونيات الحديثة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain amplification and switching."
+      ],
+      "ar": [
+        "يشرح التضخيم والتبديل."
+      ],
+      "arz": [
+        "بيشرح التضخيم والتبديل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A transistor is made of three doped regions in the order n p n or p n p, with three terminals called emitter, base and collector. A small current into the base controls a much larger current in the collector, so the transistor amplifies, and at the extremes of that control it acts as a switch that is either on or off. Combining many transistors on one chip gives an integrated circuit, which is what makes computers, phones and digital control possible.",
+          "ar": "يتكون الترانزستور من ثلاث مناطق مشوبة بترتيب سالب موجب سالب أو موجب سالب موجب، وله ثلاثة أطراف هي الباعث والقاعدة والمجمع. ويتحكم تيار صغير في القاعدة في تيار أكبر بكثير في المجمع، فيضخم الترانزستور، وعند طرفي هذا التحكم يعمل مفتاحًا مفتوحًا أو مغلقًا. وضم عدد كبير من الترانزستورات على شريحة واحدة يعطي دائرة متكاملة، وهي ما يتيح الحاسبات والهواتف والتحكم الرقمي.",
+          "arz": "الترانزستور بيتكوّن من تلات مناطق مشوبة بترتيب سالب موجب سالب أو موجب سالب موجب، وله تلات أطراف: الباعث والقاعدة والمجمع. وتيار صغير في القاعدة بيتحكم في تيار أكبر بكتير في المجمع، فالترانزستور بيضخم، وعند طرفي التحكم ده بيشتغل مفتاح مفتوح أو مقفول. وضم عدد كبير من الترانزستورات على شريحة واحدة بيدّي دايرة متكاملة، وهي اللي بتتيح الحاسبات والهواتف والتحكم الرقمي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Explain how the same transistor can work as an amplifier in a radio and as a switch in a computer circuit.",
+          "ar": "بيّن كيف يعمل الترانزستور نفسه مضخمًا في راديو ومفتاحًا في دائرة حاسب.",
+          "arz": "بيّن إزاي نفس الترانزستور بيشتغل مضخم في راديو ومفتاح في دايرة كمبيوتر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Base current controls collector current, which is amplification.",
+          "ar": "تيار القاعدة يتحكم في تيار المجمع، وهذا هو التضخيم.",
+          "arz": "تيار القاعدة بيتحكم في تيار المجمع، وده التضخيم."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.prep3.u8.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

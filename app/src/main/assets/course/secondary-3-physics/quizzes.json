@@ -1,0 +1,866 @@
+[
+  {
+    "id": "physics.prep3.u1.l1.quiz",
+    "lessonId": "physics.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a current of 2 amperes mean?",
+          "ar": "ماذا يعني تيار شدته 2 أمبير؟",
+          "arz": "تيار شدته 2 أمبير معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two coulombs of charge pass each second",
+              "ar": "يمر كولومان من الشحنة كل ثانية",
+              "arz": "بيعدي 2 كولوم شحنة كل ثانية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Two volts across each metre",
+              "ar": "فولتان على كل متر",
+              "arz": "فولتين على كل متر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Two ohms of resistance",
+              "ar": "أومان من المقاومة",
+              "arz": "2 أوم مقاومة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Current is charge per unit time.",
+          "ar": "شدة التيار هي الشحنة لكل وحدة زمن.",
+          "arz": "شدة التيار هي الشحنة في وحدة الزمن."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u1.l2.quiz",
+    "lessonId": "physics.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is the terminal voltage of a real battery less than its electromotive force?",
+          "ar": "لماذا يكون جهد طرفي بطارية حقيقية أقل من قوتها الدافعة الكهربية؟",
+          "arz": "ليه جهد طرفي بطارية حقيقية أقل من قوتها الدافعة الكهربية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because the battery loses charge",
+              "ar": "لأن البطارية تفقد شحنة",
+              "arz": "لأن البطارية بتفقد شحنة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because resistance adds in parallel",
+              "ar": "لأن المقاومة تجمع على التوازي",
+              "arz": "لأن المقاومة بتتجمع على التوازي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because part of the electromotive force is dropped across the internal resistance",
+              "ar": "لأن جزءًا من القوة الدافعة يسقط على المقاومة الداخلية",
+              "arz": "لأن جزء من القوة الدافعة بيقع على المقاومة الداخلية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The internal resistance carries the same current, so it takes a share of the voltage.",
+          "ar": "المقاومة الداخلية يحملها التيار نفسه فتأخذ نصيبًا من الجهد.",
+          "arz": "المقاومة الداخلية بيحملها نفس التيار فبتاخد نصيب من الجهد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u2.l1.quiz",
+    "lessonId": "physics.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which rule gives the direction of the field around a straight current?",
+          "ar": "أي قاعدة تحدد اتجاه المجال حول تيار مستقيم؟",
+          "arz": "أنهي قاعدة بتحدد اتجاه المجال حوالين تيار مستقيم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Lenz law",
+              "ar": "قاعدة لنز",
+              "arz": "قاعدة لنز بتحدد المقدار"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The right hand rule",
+              "ar": "قاعدة اليد اليمنى",
+              "arz": "قاعدة اليد اليمين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The law of mass action",
+              "ar": "قانون فعل الكتلة",
+              "arz": "قانون فعل الكتلة هو اللي بيحكم المجال"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The thumb points with the current and the curled fingers give the field.",
+          "ar": "الإبهام مع التيار والأصابع الملتوية تعطي المجال.",
+          "arz": "الإبهام مع التيار والصوابع الملتوية بتدّي المجال."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u2.l2.quiz",
+    "lessonId": "physics.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does an ammeter need a low resistance shunt in parallel?",
+          "ar": "لماذا يحتاج الأميتر مقاومة مجزئ صغيرة على التوازي؟",
+          "arz": "ليه الأميتر محتاج مقاومة مجزئ صغيرة على التوازي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To carry most of the current so the meter reads a small share of it",
+              "ar": "لتحمل معظم التيار فيقرأ الجهاز جزءًا صغيرًا منه",
+              "arz": "عشان تحمل معظم التيار فالجهاز يقرا جزء صغير منه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To increase the voltage across the coil",
+              "ar": "لزيادة الجهد على الملف",
+              "arz": "عشان تزوّد الجهد على الملف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To stop the current completely",
+              "ar": "لمنع التيار تمامًا",
+              "arz": "عشان تمنع التيار خالص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The shunt keeps the coil current small while the circuit current is large.",
+          "ar": "المجزئ يبقي تيار الملف صغيرًا والتيار الكلي كبيرًا.",
+          "arz": "المجزئ بيخلّي تيار الملف صغير والتيار الكلي كبير."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u3.l1.quiz",
+    "lessonId": "physics.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does Lenz law determine about an induced current?",
+          "ar": "ماذا تحدد قاعدة لنز في التيار المستحث؟",
+          "arz": "قاعدة لنز بتحدد إيه في التيار المستحث؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its magnitude only",
+              "ar": "مقداره فقط",
+              "arz": "مقداره بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its frequency",
+              "ar": "تردده",
+              "arz": "تردده بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its direction, which opposes the change that caused it",
+              "ar": "اتجاهه الذي يعارض التغير المسبب له",
+              "arz": "اتجاهه اللي بيعارض التغير اللي سببه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The induced effect always opposes the change, which conserves energy.",
+          "ar": "التأثير المستحث يعارض التغير دائمًا، وهو ما يحفظ الطاقة.",
+          "arz": "التأثير المستحث بيعارض التغير دايمًا، وده اللي بيحفظ الطاقة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u3.l2.quiz",
+    "lessonId": "physics.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is power transmitted at high voltage?",
+          "ar": "لماذا تنقل القدرة بجهد عال؟",
+          "arz": "ليه بننقل القدرة بجهد عالي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because transformers need direct current",
+              "ar": "لأن المحولات تحتاج تيارًا مستمرًا",
+              "arz": "لأن المحولات محتاجة تيار مستمر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the current is smaller, so cable losses are smaller",
+              "ar": "لأن التيار أقل فتقل الفقد في الكابلات",
+              "arz": "لأن التيار أقل فالفقد في الكابلات بيقل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it makes the wires shorter",
+              "ar": "لأنه يجعل الأسلاك أقصر",
+              "arz": "لأنه بيخلّي الأسلاك أقصر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Loss falls with the square of the current, so a lower current saves energy.",
+          "ar": "الفقد يتناسب مع مربع التيار، فتيار أقل يوفر الطاقة.",
+          "arz": "الفقد بيتناسب مع مربع التيار، فتيار أقل بيوفر الطاقة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u4.l1.quiz",
+    "lessonId": "physics.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In which component does the current lead the voltage?",
+          "ar": "في أي مكون يتقدم التيار على الجهد؟",
+          "arz": "في أنهي مكوّن التيار بيتقدم على الجهد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "In a capacitor",
+              "ar": "في المكثف",
+              "arz": "جوه المكثف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In an inductor",
+              "ar": "في الملف الحثي",
+              "arz": "جوه الملف الحثي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "In a pure resistor",
+              "ar": "في المقاومة الخالصة",
+              "arz": "جوه المقاومة الخالصة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A capacitor charges ahead of the applied voltage, so the current leads.",
+          "ar": "المكثف يشحن قبل الجهد المطبق فيتقدم التيار.",
+          "arz": "المكثف بيشحن قبل الجهد المطبق فالتيار بيتقدم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u4.l2.quiz",
+    "lessonId": "physics.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "At resonance, what is the phase angle between current and voltage?",
+          "ar": "عند الرنين، ما زاوية الطور بين التيار والجهد؟",
+          "arz": "عند الرنين، زاوية الطور بين التيار والجهد قد إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ninety degrees",
+              "ar": "تسعون درجة",
+              "arz": "تسعين درجة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One hundred and eighty degrees",
+              "ar": "مائة وثمانون درجة",
+              "arz": "مية وتمانين درجة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Zero, so the power factor is one",
+              "ar": "صفر، فيكون معامل القدرة واحدًا",
+              "arz": "صفر، فمعامل القدرة بيبقى واحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The reactances cancel, leaving only resistance in the circuit.",
+          "ar": "تلغي المفاعلتان إحداهما الأخرى فتبقى المقاومة وحدها.",
+          "arz": "المفاعلتين بيلغوا بعض فبتفضل المقاومة لوحدها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u5.l1.quiz",
+    "lessonId": "physics.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does light below the threshold frequency give no photoelectrons however intense it is?",
+          "ar": "لماذا لا يعطي الضوء تحت تردد العتبة إلكترونات ضوئية مهما كانت شدته؟",
+          "arz": "ليه الضوء تحت تردد العتبة مابيدّيش إلكترونات ضوئية مهما كانت شدته؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because the electrons are too heavy",
+              "ar": "لأن الإلكترونات ثقيلة جدًا",
+              "arz": "لأن الإلكترونات تقيلة جدًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because each photon carries too little energy to overcome the work function",
+              "ar": "لأن كل فوتون يحمل طاقة أقل من دالة الشغل",
+              "arz": "لأن كل فوتون شايل طاقة أقل من دالة الشغل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because the metal reflects all the light",
+              "ar": "لأن الفلز يعكس كل الضوء",
+              "arz": "لأن الفلز بيعكس كل الضوء"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Emission depends on the energy of a single photon, not on how many arrive.",
+          "ar": "الانبعاث يتوقف على طاقة الفوتون الواحد لا على عدد الفوتونات.",
+          "arz": "الانبعاث بيتوقف على طاقة الفوتون الواحد مش على عدد الفوتونات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u5.l2.quiz",
+    "lessonId": "physics.prep3.u5.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which particle has the longer de Broglie wavelength at the same speed?",
+          "ar": "أي الجسيمين أطول طولًا موجيًا لدي برولي عند السرعة نفسها؟",
+          "arz": "أنهي جسيم أطول في طول دي برولي عند نفس السرعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The lighter one, because its momentum is smaller",
+              "ar": "الأخف لأن كمية حركته أصغر",
+              "arz": "الأخف عشان كمية حركته أصغر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The heavier one, because its mass is larger",
+              "ar": "الأثقل لأن كتلته أكبر",
+              "arz": "الأتقل عشان كتلته أكبر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They are equal",
+              "ar": "متساويان",
+              "arz": "متساويين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Wavelength is Planck constant over momentum, so the lighter particle has the longer wave.",
+          "ar": "الطول الموجي يساوي ثابت بلانك على كمية الحركة، فالأخف أطول موجيًا.",
+          "arz": "الطول الموجي = ثابت بلانك ÷ كمية الحركة، فالأخف أطول موجيًا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u6.l1.quiz",
+    "lessonId": "physics.prep3.u6.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does hydrogen give a line spectrum rather than a continuous one?",
+          "ar": "لماذا يعطي الهيدروجين طيفًا خطيًا لا متصلًا؟",
+          "arz": "ليه الهيدروجين بيدّي طيف خطي مش متصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it contains only one proton",
+              "ar": "لأنه يحتوي بروتونًا واحدًا",
+              "arz": "لأنه فيه بروتون واحد بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it is a gas",
+              "ar": "لأنه غاز",
+              "arz": "عشان هو غاز"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because only fixed energy differences are allowed between its levels",
+              "ar": "لأن فروق الطاقة المسموحة بين مستوياته محددة",
+              "arz": "لأن فروق الطاقة المسموحة بين مستوياته ثابتة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Allowed orbits mean only definite energy gaps, so only definite photon energies appear.",
+          "ar": "المدارات المسموحة تعني فروق طاقة محددة، فلا تظهر إلا طاقات فوتون محددة.",
+          "arz": "المدارات المسموحة معناها فروق طاقة محددة، فمابيظهرش غير طاقات فوتون محددة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u6.l2.quiz",
+    "lessonId": "physics.prep3.u6.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What do the characteristic X-ray lines depend on?",
+          "ar": "على أي شيء تتوقف خطوط الأشعة السينية المميزة؟",
+          "arz": "الخطوط المميزة لأشعة إكس بتتوقف على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "On the tube current only",
+              "ar": "على تيار الأنبوبة فقط",
+              "arz": "على تيار الأنبوبة بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "On the energy levels of the target element",
+              "ar": "على مستويات طاقة عنصر الهدف",
+              "arz": "على مستويات طاقة العنصر الهدف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "On the accelerating voltage only",
+              "ar": "على جهد التعجيل فقط",
+              "arz": "على جهد التعجيل بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "They come from inner shell gaps, which are fixed for each element.",
+          "ar": "تأتي من فراغات الأغلفة الداخلية وهي محددة لكل عنصر.",
+          "arz": "بتيجي من فراغات الأغلفة الداخلية وهي محددة لكل عنصر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u7.l1.quiz",
+    "lessonId": "physics.prep3.u7.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a population inversion?",
+          "ar": "ما الانقلاب السكاني؟",
+          "arz": "الانقلاب السكاني إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "More atoms in the excited state than in the ground state",
+              "ar": "ذرات أكثر في الحالة المثارة منها في الأرضية",
+              "arz": "ذرات أكتر في الحالة المثارة منها في الأرضية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Equal numbers in both states",
+              "ar": "أعداد متساوية في الحالتين",
+              "arz": "نفس العدد في الحالتين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "All atoms in the ground state",
+              "ar": "كل الذرات في الحالة الأرضية",
+              "arz": "الذرات كلها في الحالة الأرضية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Amplification needs the excited state to outnumber the ground state.",
+          "ar": "التضخيم يحتاج أن تزيد الذرات المثارة على الأرضية.",
+          "arz": "التضخيم محتاج الذرات المثارة تزيد على الأرضية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u7.l2.quiz",
+    "lessonId": "physics.prep3.u7.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can laser light be focused to a very small spot?",
+          "ar": "لماذا يمكن تركيز ضوء الليزر في بقعة صغيرة جدًا؟",
+          "arz": "ليه ممكن نور الليزر يتركز في بقعة صغيرة جدًا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it contains many wavelengths",
+              "ar": "لأنه يحتوي أطوالًا موجية كثيرة",
+              "arz": "لأنه فيه أطوال موجية كتير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it spreads in all directions",
+              "ar": "لأنه ينتشر في كل الاتجاهات",
+              "arz": "لأنه بينتشر في كل الاتجاهات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it is coherent and nearly parallel",
+              "ar": "لأنه مترابط وشبه متواز",
+              "arz": "لأنه مترابط وشبه متوازي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Coherence keeps the waves in step so they focus together.",
+          "ar": "الترابط يبقي الموجات متوافقة فتتركز معًا.",
+          "arz": "الترابط بيخلّي الموجات متوافقة فتتركز مع بعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u8.l1.quiz",
+    "lessonId": "physics.prep3.u8.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does doping a semiconductor increase its conductivity?",
+          "ar": "لماذا يزيد التشويب توصيلية شبه الموصل؟",
+          "arz": "ليه التشويب بيزيد توصيلية شبه الموصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it removes all resistance",
+              "ar": "لأنه يزيل كل مقاومة",
+              "arz": "لأنه بيشيل كل مقاومة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it adds free charge carriers",
+              "ar": "لأنه يضيف حاملات شحنة حرة",
+              "arz": "لأنه بيضيف حاملات شحنة حرة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it raises the melting point",
+              "ar": "لأنه يرفع درجة الانصهار",
+              "arz": "لأنه بيرفع درجة الانصهار"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Dopants supply extra electrons or holes that carry current.",
+          "ar": "عناصر التشويب توفر إلكترونات أو فراغات زائدة تحمل التيار.",
+          "arz": "عناصر التشويب بتوفر إلكترونات أو فراغات زيادة بتحمل التيار."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.prep3.u8.l2.quiz",
+    "lessonId": "physics.prep3.u8.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a small base current control in a transistor?",
+          "ar": "ماذا يتحكم فيه تيار القاعدة الصغير في الترانزستور؟",
+          "arz": "تيار القاعدة الصغير بيتحكم في إيه في الترانزستور؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A much larger collector current",
+              "ar": "تيار مجمع أكبر بكثير",
+              "arz": "تيار مجمع أكبر بكتير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The supply voltage only",
+              "ar": "جهد المصدر فقط",
+              "arz": "جهد المصدر بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Nothing at all",
+              "ar": "لا شيء على الإطلاق",
+              "arz": "ولا حاجة خالص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Base current controls collector current, which is amplification.",
+          "ar": "تيار القاعدة يتحكم في تيار المجمع، وهذا هو التضخيم.",
+          "arz": "تيار القاعدة بيتحكم في تيار المجمع، وده التضخيم."
+        }
+      }
+    ]
+  }
+]
