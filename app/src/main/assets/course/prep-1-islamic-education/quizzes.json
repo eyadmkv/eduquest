@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "islamic-education.prep1.u1.l1.quiz",
+    "lessonId": "islamic-education.prep1.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which meaning fits Al-Mughith?",
+          "ar": "أي معنى يلائم اسم المغيث؟",
+          "arz": "أنهي معنى يناسب اسم المغيث؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Giving relief in distress",
+              "ar": "إغاثة المكروب",
+              "arz": "نجدة اللي في ضيق"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Measuring time",
+              "ar": "قياس الزمن",
+              "arz": "عدّ الوقت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Hiding a mistake",
+              "ar": "إخفاء الخطأ",
+              "arz": "تخبّي الغلط"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The name is connected to relief when someone is in distress.",
+          "ar": "يرتبط الاسم بإغاثة من اشتد عليه الكرب.",
+          "arz": "الاسم مرتبط بالنجدة وقت الضيق."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u1.l2.quiz",
+    "lessonId": "islamic-education.prep1.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What checks memorization as well as reading?",
+          "ar": "ما الذي يختبر الحفظ إضافة إلى القراءة؟",
+          "arz": "إيه اللي يختبر الحفظ كمان، مش القراية بس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Look only at the chapter title.",
+              "ar": "انظر إلى عنوان السورة وحده.",
+              "arz": "بص على اسم السورة بس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Read a different verse instead.",
+              "ar": "اقرأ آية أخرى بدلًا منها.",
+              "arz": "اقرا آية تانية بدلها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Recall it without looking, then compare.",
+              "ar": "استظهر دون نظر ثم قارن.",
+              "arz": "سمّع من غير ما تبص وبعدين راجع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Recall checks retrieval, and comparison catches errors.",
+          "ar": "يختبر الاستظهار الاسترجاع وتكشف المقارنة مواطن الخطأ.",
+          "arz": "التسميع يختبر الحفظ والمراجعة تطلع الغلط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u1.l3.quiz",
+    "lessonId": "islamic-education.prep1.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which feedback directly helps tajwid practice?",
+          "ar": "أي ملاحظة تعين مباشرة على تدريب التجويد؟",
+          "arz": "أنهي ملاحظة تفيد التجويد على طول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The notebook size",
+              "ar": "حجم الكراسة",
+              "arz": "الكراسة كبيرة قد إيه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Feedback on how a letter was pronounced",
+              "ar": "تصحيح طريقة نطق حرف",
+              "arz": "حد يصحح لك الحرف اتنطق إزاي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The page colour",
+              "ar": "لون الصفحة",
+              "arz": "الصفحة لونها إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Articulating the letters is part of recitation practice.",
+          "ar": "إخراج الحروف جزء من تدريب التلاوة.",
+          "arz": "نطق الحروف جزء من التمرّن على التلاوة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u1.l4.quiz",
+    "lessonId": "islamic-education.prep1.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is central to the funeral prayer?",
+          "ar": "أي فعل محوري في صلاة الجنازة؟",
+          "arz": "إيه من أهم الحاجات في صلاة الجنازة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Supplication for the deceased",
+              "ar": "الدعاء للميت",
+              "arz": "الدعاء للي توفّى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Counting a new set of prostrations",
+              "ar": "عدّ سجدات جديدة",
+              "arz": "نعدّ سجدات زيادة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Reading a written eulogy",
+              "ar": "إلقاء كلمة رثاء",
+              "arz": "إلقاء كلمة رثاء قدّام الناس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The prayer includes asking Allah to show mercy to the deceased.",
+          "ar": "تتضمن الصلاة طلب الرحمة للميت من الله.",
+          "arz": "في الصلاة دي بندعي ربنا يرحم اللي توفّى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u1.l5.quiz",
+    "lessonId": "islamic-education.prep1.u1.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Who conveyed revelation in this account?",
+          "ar": "من نقل الوحي في هذا الخبر؟",
+          "arz": "مين المَلَك اللي بلّغ الوحي في القصة دي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Yusuf",
+              "ar": "يوسف",
+              "arz": "سيدنا يوسف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ayyub",
+              "ar": "أيوب",
+              "arz": "سيدنا أيوب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Jibril",
+              "ar": "جبريل",
+              "arz": "المَلَك جبريل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Jibril is the angel in the account.",
+          "ar": "جبريل هو المَلَك في الخبر.",
+          "arz": "جبريل هو المَلَك المذكور في القصة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u1.l6.quiz",
+    "lessonId": "islamic-education.prep1.u1.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What response shows integrity in the made-up case?",
+          "ar": "أي رد يظهر الأمانة في المثال المؤلف؟",
+          "arz": "أنهي رد فيه أمانة في موقف القلم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Return it secretly without mentioning the damage.",
+              "ar": "أعده سرًّا دون ذكر تلفه.",
+              "arz": "رجّع القلم من غير ما تقول إنه اتكسر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Tell the owner what happened and offer to put it right.",
+              "ar": "أخبر صاحب القلم بما وقع واعرض إصلاحه.",
+              "arz": "قول لصاحب القلم اللي حصل واعرض تصلّح الموضوع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Blame somebody who was not there.",
+              "ar": "ألق اللوم على شخص لم يحضر.",
+              "arz": "لوم حد ماكانش موجود."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Honesty and a willingness to repair harm demonstrate responsibility.",
+          "ar": "يدل الصدق والسعي للإصلاح على تحمل المسؤولية.",
+          "arz": "الصدق ومجهودك تصلّح اللي حصل بيبينوا إنك متحمّل المسؤولية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u1.l7.quiz",
+    "lessonId": "islamic-education.prep1.u1.l7",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which response is most likely to reduce the conflict fairly?",
+          "ar": "أي استجابة ترجّح تخفيف الخلاف بإنصاف؟",
+          "arz": "إيه اللي ممكن يهدّي الخلاف بشكل منصف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Hear both needs and agree on turns.",
+              "ar": "استمع للطرفين واتفق معهما على التناوب.",
+              "arz": "اسمع الاتنين واتفق معاهم على الدور."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Call one pupil selfish before listening.",
+              "ar": "صف أحدهما بالأنانية قبل الإصغاء.",
+              "arz": "قول لواحد إنت أناني قبل ما تسمعه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Hide the book so neither can use it.",
+              "ar": "أخف المرجع ليُحرم منه الطرفان.",
+              "arz": "خبّي الكتاب عشان محدش يستعمله."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Both pupils are heard and have a way to use the book.",
+          "ar": "يسمع الاقتراح التلميذين ويتيح لهما الانتفاع بالكتاب.",
+          "arz": "الاتنين هيتسمعوا وكل واحد له فرصة يستعمل الكتاب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u2.l1.quiz",
+    "lessonId": "islamic-education.prep1.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an example of considerate generosity?",
+          "ar": "أي موقف يمثل كرمًا يراعي مشاعر الآخرين؟",
+          "arz": "أنهي تصرّف فيه كرم ومراعاة لغيرك؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Make help conditional on praise.",
+              "ar": "اشترط المديح مقابل المساعدة.",
+              "arz": "اشترط إن الناس تمدحك عشان تساعد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Announce what someone cannot afford.",
+              "ar": "أعلن عجز شخص عن الشراء.",
+              "arz": "قول للناس إن فلان مش قادر يشتري."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Offer spare paper quietly.",
+              "ar": "اعرض أوراقًا زائدة بهدوء.",
+              "arz": "اعرض ورق زيادة بينك وبينه."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Helping quietly can preserve the other person’s dignity.",
+          "ar": "تقديم العون بهدوء يحفظ كرامة الآخر.",
+          "arz": "المساعدة من غير إعلان بتجنّب غيرك الإحراج."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u2.l2.quiz",
+    "lessonId": "islamic-education.prep1.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What note helps you find an example again?",
+          "ar": "أي ملاحظة تعينك على العودة إلى مثال في المقطع؟",
+          "arz": "تكتب إيه عشان تلاقي المثال تاني؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "How many pupils attended",
+              "ar": "عدد الطلاب الحاضرين",
+              "arz": "كام طالب حضر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its verse number",
+              "ar": "رقم الآية",
+              "arz": "رقم الآية اللي فيها المثال"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The colour of your pen",
+              "ar": "لون قلمك",
+              "arz": "القلم كان لونه إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A verse number points to a specific place in the assigned passage.",
+          "ar": "يدل رقم الآية على موضع محدد في المقطع.",
+          "arz": "رقم الآية بيرجّعك للمكان المقصود في الجزء."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u2.l3.quiz",
+    "lessonId": "islamic-education.prep1.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pair consists of throat letters?",
+          "ar": "أي زوج يتألف من حرفين حلقيين؟",
+          "arz": "أنهي حرفين الاتنين مخرجهم من الحلق؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "ع and ح",
+              "ar": "العين والحاء",
+              "arz": "حرف العين وحرف الحاء"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "م and ب",
+              "ar": "الميم والباء",
+              "arz": "حرف الميم وحرف الباء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "ل and ن",
+              "ar": "اللام والنون",
+              "arz": "حرف اللام وحرف النون"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Both ع and ح are among the six throat letters.",
+          "ar": "العين والحاء من حروف الحلق الستة.",
+          "arz": "العين والحاء الاتنين من حروف الحلق."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u2.l4.quiz",
+    "lessonId": "islamic-education.prep1.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In a class example where water is unavailable and the other conditions are met, which concession is being discussed?",
+          "ar": "في مثال دراسي لا يتوفر فيه الماء مع تحقق باقي الشروط، ما الرخصة المقصودة؟",
+          "arz": "في مثال مافيهوش ميّه وباقي الشروط متحققة، المقصود أنهي رخصة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Wiping over khuff",
+              "ar": "المسح على الخفين",
+              "arz": "رخصة المسح على الخفين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Neither, because the two terms mean the same thing",
+              "ar": "لا واحدة منهما لأن الاسمين مترادفان",
+              "arz": "ولا واحدة، عشان الاتنين نفس المعنى"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Tayammum",
+              "ar": "التيمم",
+              "arz": "رخصة التيمم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The example points to tayammum; wiping over khuff is a separate concession.",
+          "ar": "يشير المثال إلى التيمم، أما المسح على الخفين فرخصة أخرى.",
+          "arz": "المثال عن التيمم، والمسح على الخفين رخصة تانية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u2.l5.quiz",
+    "lessonId": "islamic-education.prep1.u2.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sequence is correct?",
+          "ar": "أي ترتيب صحيح؟",
+          "arz": "أنهي ترتيب صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Second pledge, first pledge, Hijrah",
+              "ar": "البيعة الثانية ثم الأولى ثم الهجرة",
+              "arz": "التانية قبل الأولى وبعدهم الهجرة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "First pledge, second pledge, Hijrah",
+              "ar": "البيعة الأولى ثم الثانية ثم الهجرة",
+              "arz": "الأولى وبعدين التانية وبعدهم الهجرة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Hijrah, first pledge, second pledge",
+              "ar": "الهجرة ثم البيعة الأولى فالثانية",
+              "arz": "الهجرة وبعدين البيعة الأولى فالتانية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Both pledges preceded the Hijrah, with the first pledge occurring before the second.",
+          "ar": "سبقت البيعتان الهجرة ووقعت الأولى قبل الثانية.",
+          "arz": "البيعتين قبل الهجرة، والأولى حصلت قبل التانية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u2.l6.quiz",
+    "lessonId": "islamic-education.prep1.u2.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action can fit patience during hardship?",
+          "ar": "أي فعل ينسجم مع الصبر وقت الشدة؟",
+          "arz": "أنهي تصرف ينفع مع الصبر وقت الشدة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Acknowledge the difficulty and take a useful step.",
+              "ar": "اعترف بالصعوبة واتخذ خطوة نافعة.",
+              "arz": "اعترف إن الموضوع صعب وخد خطوة مفيدة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pretend nothing is wrong.",
+              "ar": "تظاهر بأن لا مشكلة.",
+              "arz": "اعمل نفسك إن مافيش حاجة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Mock someone who asks for support.",
+              "ar": "اسخر ممن يطلب الدعم.",
+              "arz": "اتريق على اللي يطلب مساعدة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Patience is compatible with facing the problem and seeking help.",
+          "ar": "يجتمع الصبر ومواجهة المشكلة وطلب العون.",
+          "arz": "ينفع تصبر وفي نفس الوقت تواجه المشكلة وتطلب مساعدة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u2.l7.quiz",
+    "lessonId": "islamic-education.prep1.u2.l7",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which measurement checks whether the reuse tray is being used?",
+          "ar": "أي قياس يبين انتفاع الطلاب بوعاء إعادة الاستخدام؟",
+          "arz": "تقيس إيه عشان تعرف الطلبة بيستخدموا صينية الورق؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The length of the class timetable",
+              "ar": "طول جدول الحصص",
+              "arz": "جدول الحصص طويل قد إيه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The colour of the tray",
+              "ar": "لون الوعاء",
+              "arz": "الصينية لونها إيه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "How many clean sheets pupils took to reuse",
+              "ar": "عدد الأوراق النظيفة التي أخذها التلاميذ لإعادة الاستعمال",
+              "arz": "كام ورقة نضيفة الطلبة خدوها عشان يستعملوها تاني"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The count measures the behaviour the tray was meant to encourage.",
+          "ar": "يقيس العدد السلوك الذي خُصص له الوعاء.",
+          "arz": "العدد بيقيس التصرف اللي الصينية معمول عشان تشجّعه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u3.l1.quiz",
+    "lessonId": "islamic-education.prep1.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which meaning fits Al-Hakim?",
+          "ar": "أي معنى يلائم اسم الحكيم؟",
+          "arz": "أنهي معنى يناسب اسم الحكيم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Public praise",
+              "ar": "مديح الناس",
+              "arz": "الناس تمدح"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Perfect wisdom",
+              "ar": "الحكمة الكاملة",
+              "arz": "كمال الحكمة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Physical distance",
+              "ar": "المسافة المكانية",
+              "arz": "البُعد بين مكانين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Al-Hakim is connected to divine wisdom.",
+          "ar": "يرتبط اسم الحكيم بحكمة الله.",
+          "arz": "الاسم بيدل على حكمة ربنا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u3.l2.quiz",
+    "lessonId": "islamic-education.prep1.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which assigned range should this lesson use?",
+          "ar": "ما نطاق الآيات المقرر في هذا الدرس؟",
+          "arz": "أنهي آيات مطلوبة للدرس ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "At-Talaq, verses 1–7",
+              "ar": "الطلاق، الآيات ١–٧",
+              "arz": "الطلاق من آية ١ لآية ٧"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "At-Tahrim, verses 1–5",
+              "ar": "التحريم، الآيات ١–٥",
+              "arz": "التحريم من آية ١ لآية ٥"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "At-Talaq, just verse 7",
+              "ar": "الطلاق، الآية ٧ فقط",
+              "arz": "الطلاق آية ٧ بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The assigned passage takes the first seven verses of At-Talaq.",
+          "ar": "المقرر هو الآيات السبع الأولى من سورة الطلاق.",
+          "arz": "الجزء المطلوب هو أول سبع آيات من سورة الطلاق."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u3.l3.quiz",
+    "lessonId": "islamic-education.prep1.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is a tongue letter?",
+          "ar": "أي الحروف الآتية يخرج من اللسان؟",
+          "arz": "أنهي حرف هنا مخرجه من اللسان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "ح",
+              "ar": "الحاء",
+              "arz": "حرف الحاء"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "ع",
+              "ar": "العين",
+              "arz": "حرف العين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "ل",
+              "ar": "اللام",
+              "arz": "حرف اللام"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The tongue helps articulate ل; ح and ع are throat letters.",
+          "ar": "يسهم اللسان في إخراج اللام، والحاء والعين حلقيتان.",
+          "arz": "اللام من اللسان، والحاء والعين من الحلق."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u3.l4.quiz",
+    "lessonId": "islamic-education.prep1.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How is bowing classified in the usual daily prayer?",
+          "ar": "كيف يصنّف الركوع في الصلاة اليومية المعتادة؟",
+          "arz": "الركوع في الصلاة اليومية المعتادة يتصنّف إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A recommended act that is not a pillar",
+              "ar": "فعل مستحب لا يعد ركنًا",
+              "arz": "حاجة مستحبة مش ركن"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A pillar",
+              "ar": "ركن",
+              "arz": "ركن من أركانها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A condition outside the prayer",
+              "ar": "شرط خارج الصلاة",
+              "arz": "شرط برّه الصلاة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Bowing is a required part of the prayer itself in this classroom example.",
+          "ar": "الركوع جزء لازم من الصلاة نفسها في هذا المثال الدراسي.",
+          "arz": "الركوع جزء أساسي جوّه الصلاة نفسها في المثال ده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u3.l5.quiz",
+    "lessonId": "islamic-education.prep1.u3.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which decision uses consultation?",
+          "ar": "أي قرار يقوم على الشورى؟",
+          "arz": "أنهي قرار اتاخد بالشورى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Hear the people involved before agreeing on duties.",
+              "ar": "استمع إلى المعنيين قبل الاتفاق على المهام.",
+              "arz": "اسمع اللي ليهم دور قبل الاتفاق على المهام."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pick duties in secret and ignore concerns.",
+              "ar": "وزع المهام سرًّا وتجاهل الاعتراضات.",
+              "arz": "وزّع الأدوار في السر وما تسمعش الاعتراضات."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Give one pupil all the work without asking.",
+              "ar": "كلّف تلميذًا واحدًا بالعمل كله دون سؤاله.",
+              "arz": "حمّل طالب واحد كل الشغل من غير ما تسأله."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Consultation brings the people affected into the decision.",
+          "ar": "تُشرك الشورى المتأثرين بالقرار فيه.",
+          "arz": "الشورى بتدخل في القرار الناس اللي القرار هيأثر عليهم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u3.l6.quiz",
+    "lessonId": "islamic-education.prep1.u3.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should you do with an unsupported detail?",
+          "ar": "كيف تتصرف في تفصيل غير مستند إلى القراءة؟",
+          "arz": "تعمل إيه بتفصيلة ملهاش دليل في القراءة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Pick the most exciting answer.",
+              "ar": "اختر الجواب الأكثر إثارة.",
+              "arz": "اختار الإجابة اللي فيها تشويق أكتر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Repeat the first answer you hear.",
+              "ar": "كرّر أول جواب تسمعه.",
+              "arz": "ردد أول إجابة تسمعها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Leave it open instead of stating it as fact.",
+              "ar": "اتركه مفتوحًا ولا تجزم به.",
+              "arz": "سيبها مفتوحة وما تقولهاش كحقيقة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A retelling can be accurate without deciding unknown details.",
+          "ar": "يمكن أن يصح السرد دون حسم التفاصيل المجهولة.",
+          "arz": "ممكن تحكي القصة صح من غير ما تحسم تفاصيل مش معروفة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep1.u3.l7.quiz",
+    "lessonId": "islamic-education.prep1.u3.l7",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which reply corrects the date courteously?",
+          "ar": "أي رد يصحح الموعد بأسلوب مؤدب؟",
+          "arz": "أنهي رد بيصحّح الميعاد بأدب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Everyone should laugh at that mistake.",
+              "ar": "ليضحك الجميع من هذا الخطأ.",
+              "arz": "يلا كله يضحك على الغلطة دي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Can we check the teacher’s note together?",
+              "ar": "هل نراجع توجيه المعلم معًا؟",
+              "arz": "نبصّ على اللي المدرّس قاله سوا؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "You never pay attention.",
+              "ar": "أنت لا تنتبه أبدًا.",
+              "arz": "إنت عمرك ما بتركّز."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Checking together addresses the date without insulting your friend.",
+          "ar": "تعالج المراجعة المشتركة الالتباس في الموعد دون إهانة الصديق.",
+          "arz": "لما تراجعوا سوا بتصلّحوا الميعاد من غير ما تجرح صاحبك."
+        }
+      }
+    ]
+  }
+]
