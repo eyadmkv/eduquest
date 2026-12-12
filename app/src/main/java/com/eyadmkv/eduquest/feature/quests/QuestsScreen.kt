@@ -30,6 +30,7 @@ import com.eyadmkv.eduquest.AppContainer
 import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
 import com.eyadmkv.eduquest.core.designsystem.component.Hairline
+import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.ScreenHeader
 import com.eyadmkv.eduquest.core.designsystem.component.StatItem
@@ -102,7 +103,13 @@ fun QuestsScreen(
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     if (state.isLoading) {
-        LoadingState(Modifier.padding(contentPadding))
+        ListSkeleton(
+            heights = listOf(120.dp, 96.dp, 96.dp),
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(contentPadding)
+                .padding(top = Space.lg),
+        )
         return
     }
     val summary = state.summary

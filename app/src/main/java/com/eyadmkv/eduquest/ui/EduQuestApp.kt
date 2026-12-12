@@ -72,7 +72,7 @@ private data class MainDestination(
 @Composable
 fun EduQuestApp(container: AppContainer) {
     val navController = rememberNavController()
-    val factory = EduQuestViewModelFactory(container)
+    val factory = androidx.compose.runtime.remember(container) { EduQuestViewModelFactory(container) }
     val rootViewModel: RootViewModel = viewModel(factory = factory)
     val rootState by rootViewModel.state.collectAsStateWithLifecycle()
     val motionEnabled = com.eyadmkv.eduquest.core.designsystem.theme.LocalMotionEnabled.current

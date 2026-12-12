@@ -45,6 +45,7 @@ import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
 import com.eyadmkv.eduquest.core.designsystem.component.Hairline
+import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
 import com.eyadmkv.eduquest.core.designsystem.component.ScreenHeader
@@ -68,7 +69,10 @@ fun SettingsScreen(
     var showReset by remember { mutableStateOf(false) }
 
     if (state.isLoading) {
-        LoadingState()
+        ListSkeleton(
+            heights = listOf(72.dp, 72.dp, 72.dp, 72.dp),
+            modifier = Modifier.fillMaxSize().padding(top = Space.lg),
+        )
         return
     }
 

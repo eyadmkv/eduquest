@@ -534,11 +534,11 @@ class ScreenScreenshotTest {
         composeRule.mainClock.autoAdvance = true
     }
 
-    private fun captureTabMid(name: String) {
+    private fun captureTabMid(name: String, tabRes: Int = com.eyadmkv.eduquest.R.string.nav_learn) {
         composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
         composeRule.mainClock.autoAdvance = false
-        composeRule.onNodeWithText(app.getString(com.eyadmkv.eduquest.R.string.nav_learn)).performClick()
+        composeRule.onNodeWithText(app.getString(tabRes)).performClick()
         // Fade-through: at 150 ms the outgoing tab is gone and the incoming one is arriving.
         repeat(4) { composeRule.mainClock.advanceTimeByFrame() }
         composeRule.mainClock.advanceTimeBy(150)
@@ -559,6 +559,27 @@ class ScreenScreenshotTest {
     @Test
     @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
     fun navTabMidTransitionArabic() = captureTabMid("41-nav-tab-mid-ar")
+
+    @Test
+    fun navTabQuestsMid() = captureTabMid("44-nav-tab-quests-mid", com.eyadmkv.eduquest.R.string.nav_quests)
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun navTabQuestsMidArabic() = captureTabMid("45-nav-tab-quests-mid-ar", com.eyadmkv.eduquest.R.string.nav_quests)
+
+    @Test
+    fun navTabProgressMid() = captureTabMid("46-nav-tab-progress-mid", com.eyadmkv.eduquest.R.string.nav_progress)
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun navTabProgressMidArabic() = captureTabMid("47-nav-tab-progress-mid-ar", com.eyadmkv.eduquest.R.string.nav_progress)
+
+    @Test
+    fun navTabSettingsMid() = captureTabMid("48-nav-tab-settings-mid", com.eyadmkv.eduquest.R.string.nav_settings)
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun navTabSettingsMidArabic() = captureTabMid("49-nav-tab-settings-mid-ar", com.eyadmkv.eduquest.R.string.nav_settings)
 
     /** The pop: the destination leaves towards the end edge and the list returns from the start. */
     private fun capturePopMid(name: String) {

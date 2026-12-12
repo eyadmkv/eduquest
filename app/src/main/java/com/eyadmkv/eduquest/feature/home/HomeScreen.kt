@@ -35,6 +35,7 @@ import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
 import com.eyadmkv.eduquest.core.designsystem.component.EduPrimaryButton
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
+import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.ProgressRail
 import com.eyadmkv.eduquest.core.designsystem.component.SectionHeader
@@ -62,7 +63,13 @@ fun HomeScreen(
     val locale = state.grade?.let { _ -> null }
 
     if (state.isLoading) {
-        LoadingState(Modifier.padding(contentPadding), stringResource(R.string.home_loading))
+        ListSkeleton(
+            heights = listOf(150.dp, 96.dp, 96.dp),
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(contentPadding)
+                .padding(top = Space.lg),
+        )
         return
     }
 

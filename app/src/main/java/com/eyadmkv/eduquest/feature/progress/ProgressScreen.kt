@@ -36,6 +36,7 @@ import com.eyadmkv.eduquest.AppContainer
 import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
+import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
 import com.eyadmkv.eduquest.core.designsystem.component.ProgressRail
@@ -103,7 +104,13 @@ fun ProgressScreen(
     val summary = state.summary
 
     if (state.isLoading) {
-        LoadingState(Modifier.padding(contentPadding))
+        ListSkeleton(
+            heights = listOf(120.dp, 160.dp, 96.dp),
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(contentPadding)
+                .padding(top = Space.lg),
+        )
         return
     }
 

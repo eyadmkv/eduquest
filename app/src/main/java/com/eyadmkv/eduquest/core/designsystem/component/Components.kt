@@ -661,6 +661,7 @@ fun semanticsValue(value: String, content: @Composable () -> Unit) {
 fun ListSkeleton(
     rows: Int = 3,
     modifier: Modifier = Modifier,
+    heights: List<androidx.compose.ui.unit.Dp> = List(rows) { 96.dp },
 ) {
     Column(
         modifier
@@ -668,11 +669,11 @@ fun ListSkeleton(
             .padding(horizontal = Space.screenInset),
         verticalArrangement = Arrangement.spacedBy(Space.md),
     ) {
-        repeat(rows) {
+        heights.forEach { rowHeight ->
             Box(
                 Modifier
                     .fillMaxWidth()
-                    .height(96.dp)
+                    .height(rowHeight)
                     .clip(RoundedCornerShape(Radius.card))
                     .background(MaterialTheme.colorScheme.surfaceContainerLow),
             )
