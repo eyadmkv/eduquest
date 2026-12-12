@@ -1,0 +1,650 @@
+[
+  {
+    "id": "psychology.prep3.u1.l1.quiz",
+    "lessonId": "psychology.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did Gardner reject?",
+          "ar": "ما الذي رفضه جاردنر؟",
+          "arz": "جاردنر رفض إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The idea of a single intelligence measured by one score",
+              "ar": "فكرة ذكاء واحد يقيسه اختبار واحد",
+              "arz": "فكرة ذكاء واحد بيقيسه اختبار واحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The study of learning",
+              "ar": "دراسة التعلم",
+              "arz": "دراسة التعلم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The use of practice in schools",
+              "ar": "استخدام التدريب في المدارس",
+              "arz": "استخدام التدريب في المدارس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "He argued for several relatively independent intelligences.",
+          "ar": "نادى بذكاءات متعددة مستقلة إلى حد كبير.",
+          "arz": "نادى بذكاءات متعددة مستقلة نسبيًا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u1.l2.quiz",
+    "lessonId": "psychology.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens when the conditioned stimulus is repeated without the natural stimulus?",
+          "ar": "ماذا يحدث عندما يتكرر المثير الشرطي دون المثير الطبيعي؟",
+          "arz": "بيحصل إيه لما المثير الشرطي يتكرر من غير المثير الطبيعي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The response becomes permanent",
+              "ar": "تصبح الاستجابة دائمة",
+              "arz": "الاستجابة بتبقى دايمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The natural stimulus disappears",
+              "ar": "يختفي المثير الطبيعي",
+              "arz": "المثير الطبيعي بيختفي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The conditioned response weakens and extinguishes",
+              "ar": "تضعف الاستجابة الشرطية وتنطفئ",
+              "arz": "الاستجابة الشرطية بتضعف وتنطفئ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Repeated presentation without the natural stimulus produces extinction.",
+          "ar": "التكرار دون المثير الطبيعي يؤدي إلى الانطفاء.",
+          "arz": "التكرار من غير المثير الطبيعي بيوصل للانطفاء."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u2.l1.quiz",
+    "lessonId": "psychology.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which principle of growth explains that rate differs between people while the order stays the same?",
+          "ar": "أي مبدأ من مبادئ النمو يفسر اختلاف المعدل بين الأفراد مع ثبات الترتيب؟",
+          "arz": "أنهي مبدأ من مبادئ النمو بيفسّر اختلاف المعدل بين الناس مع ثبات الترتيب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Growth is only increase in size",
+              "ar": "النمو زيادة في الحجم فقط",
+              "arz": "النمو زيادة في الحجم بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Individual differences in rate with a constant sequence",
+              "ar": "الفروق الفردية في المعدل مع ثبات التسلسل",
+              "arz": "الفروق الفردية في المعدل مع ثبات التسلسل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Growth stops at adolescence",
+              "ar": "النمو يتوقف عند المراهقة",
+              "arz": "النمو بيتوقف عند المراهقة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Rate varies between individuals, but the order of stages does not.",
+          "ar": "المعدل يختلف بين الأفراد لكن ترتيب المراحل لا يتغير.",
+          "arz": "المعدل بيختلف بين الناس لكن ترتيب المراحل مبيتغيرش."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u2.l2.quiz",
+    "lessonId": "psychology.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How do heredity and environment work together in growth?",
+          "ar": "كيف تعمل الوراثة والبيئة معًا في النمو؟",
+          "arz": "الوراثة والبيئة بيشتغلوا مع بعض إزاي في النمو؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Heredity sets the limits and environment decides the position inside them",
+              "ar": "الوراثة تضع الحدود والبيئة تحدد الموضع داخلها",
+              "arz": "الوراثة بتحط الحدود والبيئة بتحدد المكان جوّاها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Heredity alone decides everything",
+              "ar": "الوراثة وحدها تحدد كل شيء",
+              "arz": "الوراثة لوحدها بتحدد كل حاجة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Environment alone decides everything",
+              "ar": "البيئة وحدها تحدد كل شيء",
+              "arz": "البيئة لوحدها بتحدد كل حاجة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The two interact: limits from heredity, position from environment.",
+          "ar": "يتفاعل العاملان: حدود من الوراثة وموضع من البيئة.",
+          "arz": "الاتنين بيتفاعلوا: حدود من الوراثة ومكان من البيئة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u3.l1.quiz",
+    "lessonId": "psychology.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which definition of personality explains consistency across situations?",
+          "ar": "أي تعريف للشخصية يفسر ثبات السلوك عبر المواقف؟",
+          "arz": "أنهي تعريف للشخصية بيفسّر ثبات السلوك في المواقف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Personality as a stimulus only",
+              "ar": "الشخصية كمثير فقط",
+              "arz": "الشخصية كمثير بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Personality as a response only",
+              "ar": "الشخصية كاستجابة فقط",
+              "arz": "الشخصية كاستجابة بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Personality as an internal organisation mediating between stimulus and response",
+              "ar": "الشخصية كتنظيم داخلي وسيط بين المثير والاستجابة",
+              "arz": "الشخصية كتنظيم داخلي وسيط بين المثير والاستجابة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "An internal organisation accounts for stable behaviour across settings.",
+          "ar": "التنظيم الداخلي يفسر ثبات السلوك في المواقف المختلفة.",
+          "arz": "التنظيم الداخلي بيفسّر ثبات السلوك في المواقف المختلفة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u3.l2.quiz",
+    "lessonId": "psychology.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a healthy way of adjusting to a difficult subject?",
+          "ar": "أي هذه طرق توافق سليمة مع مادة صعبة؟",
+          "arz": "أنهي واحدة من دول طريقة توافق سليمة مع مادة صعبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Blaming the class for being noisy",
+              "ar": "لوم الفصل على الضوضاء",
+              "arz": "تلوم الفصل على الدوشة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Asking the teacher for help and changing the study plan",
+              "ar": "طلب المساعدة من المعلم وتغيير خطة الدراسة",
+              "arz": "تطلب مساعدة المدرس وتغيّر خطة المذاكرة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Saying the subject is useless",
+              "ar": "القول بأن المادة بلا فائدة",
+              "arz": "تقول المادة مالهاش لازمة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Healthy adjustment changes the situation or the plan rather than avoiding it.",
+          "ar": "التوافق السليم يغيّر الموقف أو الخطة لا يتهرب منها.",
+          "arz": "التوافق السليم بيغيّر الموقف أو الخطة مش بيهرب منها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u4.l1.quiz",
+    "lessonId": "psychology.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did Durkheim require of a social phenomenon?",
+          "ar": "ماذا اشترط دوركايم في الظاهرة الاجتماعية؟",
+          "arz": "دوركايم اشترط إيه في الظاهرة الاجتماعية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That it be external to the individual, general and binding",
+              "ar": "أن تكون خارجية عن الفرد وعامة وملزمة",
+              "arz": "إنها تكون برّه الفرد وعامة وملزمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That it be a personal choice",
+              "ar": "أن تكون اختيارًا شخصيًا",
+              "arz": "إنها تكون اختيار شخصي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That it be rare in society",
+              "ar": "أن تكون نادرة في المجتمع",
+              "arz": "إنها تكون نادرة في المجتمع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Externality, generality and constraint are his three marks.",
+          "ar": "الخارجية والعمومية والإلزام علاماته الثلاث.",
+          "arz": "الخارجية والعمومية والإلزام علاماته التلاتة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u4.l2.quiz",
+    "lessonId": "psychology.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What distinguishes competition from conflict?",
+          "ar": "ما الذي يميز التنافس عن الصراع؟",
+          "arz": "إيه اللي بيفرّق التنافس عن الصراع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Competition always ends in violence",
+              "ar": "التنافس ينتهي دائمًا بالعنف",
+              "arz": "التنافس دايما بينتهي بالعنف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Competition has no goal",
+              "ar": "التنافس بلا هدف",
+              "arz": "التنافس من غير هدف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Competition seeks the same goal without intending harm",
+              "ar": "التنافس يطلب الهدف نفسه دون قصد الإضرار",
+              "arz": "التنافس بيطلب نفس الهدف من غير قصد إضرار"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Competition is goal-directed and non-harmful, while conflict aims to harm or block.",
+          "ar": "التنافس موجه لهدف وغير ضار، أما الصراع فيقصد الإضرار أو الإعاقة.",
+          "arz": "التنافس موجّه لهدف ومش ضار، أما الصراع فبيقصد الإضرار أو التعطيل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u5.l1.quiz",
+    "lessonId": "psychology.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can the same money fail to develop two places?",
+          "ar": "لماذا يمكن أن يفشل المال نفسه في تنمية مكانين؟",
+          "arz": "ليه نفس الفلوس ممكن تفشل في تنمية مكانين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because plans are always identical",
+              "ar": "لأن الخطط متطابقة دائمًا",
+              "arz": "لأن الخطط دايمًا زي بعض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because social conditions such as education, trust and participation differ",
+              "ar": "لأن الشروط الاجتماعية كالتعليم والثقة والمشاركة تختلف",
+              "arz": "لأن الشروط الاجتماعية زي التعليم والثقة والمشاركة بتختلف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because money has no effect anywhere",
+              "ar": "لأن المال لا أثر له في أي مكان",
+              "arz": "لأن الفلوس مالهاش أثر في أي مكان"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Development depends on social conditions, not on capital alone.",
+          "ar": "التنمية تعتمد على الشروط الاجتماعية لا على رأس المال وحده.",
+          "arz": "التنمية بتعتمد على الشروط الاجتماعية مش على رأس المال بس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u5.l2.quiz",
+    "lessonId": "psychology.prep3.u5.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What separates planning from performance in free work?",
+          "ar": "ما الذي يفصل التخطيط عن الأداء في العمل الحر؟",
+          "arz": "إيه اللي بيفصل التخطيط عن الأداء في العمل الحر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Writing the plan before starting to carry it out",
+              "ar": "كتابة الخطة قبل البدء في تنفيذها",
+              "arz": "كتابة الخطة قبل ما تبدأ تنفّذها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Doing the work first and planning later",
+              "ar": "تنفيذ العمل أولًا والتخطيط بعده",
+              "arz": "تنفّذ الأول وتخطط بعدين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ignoring the market",
+              "ar": "إهمال السوق",
+              "arz": "تتجاهل السوق"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Planning is decided in advance and performance follows it.",
+          "ar": "التخطيط يُحسم مقدمًا ويتبعه الأداء.",
+          "arz": "التخطيط بيتحسم من الأول والأداء بيتبعه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u6.l1.quiz",
+    "lessonId": "psychology.prep3.u6.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How is a community issue analysed in this unit?",
+          "ar": "كيف تُحلل القضية المجتمعية في هذه الوحدة؟",
+          "arz": "القضية المجتمعية بتتحلل إزاي في الوحدة دي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By counting the people who complain",
+              "ar": "بعدّ الناس الذين يشكون",
+              "arz": "بعدّ الناس اللي بيشكوا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "By comparing it with other countries only",
+              "ar": "بمقارنتها بالبلاد الأخرى فقط",
+              "arz": "بمقارنتها بالبلاد التانية بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By separating causes, effects and the institutions that can act",
+              "ar": "بفصل الأسباب والآثار والمؤسسات القادرة على العمل",
+              "arz": "بفصل الأسباب والآثار والمؤسسات اللي تقدر تعمل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The unit treats an issue through causes, effects and institutions.",
+          "ar": "الوحدة تعالج القضية بأسبابها وآثارها والمؤسسات.",
+          "arz": "الوحدة بتعالج القضية بأسبابها وآثارها والمؤسسات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "psychology.prep3.u6.l2.quiz",
+    "lessonId": "psychology.prep3.u6.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When does population growth become a problem?",
+          "ar": "متى يصبح النمو السكاني مشكلة؟",
+          "arz": "النمو السكاني بيبقى مشكلة إمتى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Only when the population falls",
+              "ar": "فقط عندما ينخفض السكان",
+              "arz": "بس لما السكان يقلّوا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When it outruns the resources and services available",
+              "ar": "عندما يتجاوز الموارد والخدمات المتاحة",
+              "arz": "لما يتجاوز الموارد والخدمات المتاحة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "As soon as any increase happens",
+              "ar": "بمجرد حدوث أي زيادة",
+              "arz": "أول ما يحصل أي زيادة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The problem is the relation between numbers and resources, not numbers alone.",
+          "ar": "المشكلة في العلاقة بين الأعداد والموارد لا في الأعداد وحدها.",
+          "arz": "المشكلة في العلاقة بين الأعداد والموارد مش في الأعداد لوحدها."
+        }
+      }
+    ]
+  }
+]

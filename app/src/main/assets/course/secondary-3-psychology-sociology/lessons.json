@@ -1,0 +1,746 @@
+[
+  {
+    "id": "psychology.prep3.u1.l1",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Multiple intelligences",
+      "ar": "الذكاءات المتعددة",
+      "arz": "الذكاءات المتعددة"
+    },
+    "learningObjectives": {
+      "en": [
+        "State Gardner theory and name its kinds."
+      ],
+      "ar": [
+        "يذكر نظرية جاردنر ويسمي أنواعها."
+      ],
+      "arz": [
+        "بيذكر نظرية جاردنر ويسمّي أنواعها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Gardner rejected the idea of one intelligence measured by a single score and argued for several relatively independent intelligences, among them the linguistic, logical mathematical, visual spatial, bodily kinesthetic, musical, social and personal. Each has its own features and can be developed by practice. A learner strong in one is not necessarily strong in another, which is why one test score cannot describe a person.",
+          "ar": "رفض جاردنر فكرة ذكاء واحد يقيسه اختبار واحد، ونادى بذكاءات متعددة مستقلة نسبيًا، منها اللغوي والمنطقي الرياضي والبصري المكاني والجسمي الحركي والموسيقي والاجتماعي والشخصي. ولكل منها خصائصه ويمكن تنميته بالتدريب. والمتفوق في أحدها ليس بالضرورة متفوقًا في غيره، ولهذا لا يصف اختبار واحد إنسانًا.",
+          "arz": "جاردنر رفض فكرة ذكاء واحد بيقيسه اختبار واحد، ونادى بذكاءات متعددة مستقلة نسبيًا، منها اللغوي والمنطقي الرياضي والبصري المكاني والجسمي الحركي والموسيقي والاجتماعي والشخصي. وكل واحد ليه خصائصه وممكن يتنمّى بالتدريب. واللي شاطر في واحد مش لازم شاطر في التاني، وعشان كده اختبار واحد مش بيوصف إنسان."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Choose two intelligences you consider your strongest, give one piece of evidence for each, and write one activity that would develop the weakest.",
+          "ar": "اختر ذكاءين تعدهما أقوى ما لديك، واذكر دليلًا على كل منهما، واكتب نشاطًا ينمي أضعف الذكاءات عندك.",
+          "arz": "اختار ذكاءين شايفهم أقوى حاجة عندك، واذكر دليل على كل واحد، واكتب نشاط ينمّي أضعف ذكاء عندك."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "He argued for several relatively independent intelligences.",
+          "ar": "نادى بذكاءات متعددة مستقلة إلى حد كبير.",
+          "arz": "نادى بذكاءات متعددة مستقلة نسبيًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u1.l2",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Learning and classical conditioning",
+      "ar": "التعلم والاشتراط الكلاسيكي",
+      "arz": "التعلم والاشتراط الكلاسيكي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a conditioned response is acquired and lost."
+      ],
+      "ar": [
+        "يشرح كيف تُكتسب الاستجابة الشرطية وكيف تنطفئ."
+      ],
+      "arz": [
+        "بيشرح إزاي الاستجابة الشرطية بتتكسب وإزاي بتنطفئ."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Classical conditioning pairs a neutral stimulus with a natural one until the neutral stimulus alone brings the response: the neutral becomes conditioned and the response becomes conditioned. If the conditioned stimulus is repeated without the natural one, the response weakens and extinguishes, and it may return spontaneously after a rest. Reinforcement, in later theories, keeps a behaviour going.",
+          "ar": "يربط الاشتراط الكلاسيكي مثيرًا محايدًا بمثير طبيعي حتى يصبح المحايد وحده مثيره للاستجابة: فيصير شرطيًا وتصير الاستجابة شرطية. وإذا تكرر المثير الشرطي دون الطبيعي ضعفت الاستجابة وانطفأت، وقد تعود تلقائيًا بعد راحة. ويحفظ التدعيم السلوك في النظريات اللاحقة.",
+          "arz": "الاشتراط الكلاسيكي بيربط مثير محايد بمثير طبيعي لحد ما المحايد لوحده يجيب الاستجابة: فيبقى شرطي والاستجابة تبقى شرطية. ولو المثير الشرطي اتكرر من غير الطبيعي الاستجابة بتضعف وتنطفئ، وممكن ترجع تلقائيًا بعد راحة. والتدعيم بيحفظ السلوك في النظريات اللي بعدها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A teacher rings a bell before every dictation. After a month the class tenses at the bell alone. Name each element of the situation, then explain what would weaken the reaction.",
+          "ar": "يرن المعلم جرسًا قبل كل إملاء. بعد شهر يتوتر الفصل من الجرس وحده. سمِّ كل عنصر في الموقف، ثم بيّن ما يضعف هذا التفاعل.",
+          "arz": "المدرس بيرن جرس قبل كل إملاء. بعد شهر الفصل بيتوتر من الجرس لوحده. سمّي كل عنصر في الموقف، وبعدين بيّن إيه اللي بيضعّف التفاعل ده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Repeated presentation without the natural stimulus produces extinction.",
+          "ar": "التكرار دون المثير الطبيعي يؤدي إلى الانطفاء.",
+          "arz": "التكرار من غير المثير الطبيعي بيوصل للانطفاء."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u2.l1",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "The concept and principles of growth",
+      "ar": "مفهوم النمو ومبادئه",
+      "arz": "مفهوم النمو ومبادئه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain growth as a continuous organised process."
+      ],
+      "ar": [
+        "يشرح النمو عملية مستمرة منظمة."
+      ],
+      "arz": [
+        "بيشرح النمو عملية مستمرة منظمة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Growth is a continuous change in the body, the mind and the social relations of a person, and it is not only increase in size. It follows principles: it is continuous from conception to death, it proceeds in stages, its rate differs between stages, it follows a direction from head to foot and from the centre outward, and each person differs in rate while the sequence stays the same.",
+          "ar": "النمو تغير مستمر في الجسم والعقل والعلاقات الاجتماعية للإنسان، وليس مجرد زيادة في الحجم. ويتبع مبادئ: أنه مستمر من التكوين إلى الموت، ويمر بمراحل، ويختلف معدله بين المراحل، ويسير في اتجاه من الرأس إلى القدم ومن المركز إلى الأطراف، ويختلف الأفراد في المعدل مع ثبات التسلسل.",
+          "arz": "النمو تغير مستمر في الجسم والعقل والعلاقات الاجتماعية، ومش مجرد زيادة في الحجم. وبيتبع مبادئ: إنه مستمر من التكوين للموت، وبيمر بمراحل، ومعدله بيختلف بين المراحل، وبيمشي من الراس للقدم ومن المركز للأطراف، والناس بتختلف في المعدل مع ثبات التسلسل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A child of six writes his name shakily while his sister of nine writes neatly. Which principle explains this, and which principle is not affected by the difference?",
+          "ar": "طفل في السادسة يكتب اسمه بخط مرتجف وأخته في التاسعة تكتب بخط مرتب. أي مبدأ يفسر ذلك، وأي مبدأ لا يتأثر بهذا الاختلاف؟",
+          "arz": "طفل عنده ست سنين بيكتب اسمه بخط مرتجف وأخته عنده تسع سنين بتكتب بخط مرتب. أنهي مبدأ بيفسّر ده، وأنهي مبدأ مش بيتأثر بالاختلاف ده؟"
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Rate varies between individuals, but the order of stages does not.",
+          "ar": "المعدل يختلف بين الأفراد لكن ترتيب المراحل لا يتغير.",
+          "arz": "المعدل بيختلف بين الناس لكن ترتيب المراحل مبيتغيرش."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u2.l2",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Stages of growth and the factors that shape it",
+      "ar": "مراحل النمو والعوامل المؤثرة فيه",
+      "arz": "مراحل النمو والعوامل المؤثرة فيه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Relate heredity and environment to a stage of growth."
+      ],
+      "ar": [
+        "يربط الوراثة والبيئة بمرحلة من مراحل النمو."
+      ],
+      "arz": [
+        "بيربط الوراثة والبيئة بمرحلة من مراحل النمو."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Growth is described in stages, infancy, early childhood, middle childhood, adolescence and adulthood, and each has its tasks in the body, the mind and the emotions. Heredity sets limits and environment decides where inside those limits a person reaches, so neither works alone. Nutrition, health, family relations, school and culture are the environmental factors the study names.",
+          "ar": "يوصف النمو بمراحل: الطفولة المبكرة والوسطى والمراهقة والرشد، ولكل مرحلة مهامها في الجسم والعقل والانفعال. وتضع الوراثة الحدود وتحدد البيئة موضع الشخص داخلها، فلا يعمل أحدهما وحده. والتغذية والصحة والعلاقات الأسرية والمدرسة والثقافة هي العوامل البيئية التي تذكرها الدراسة.",
+          "arz": "النمو بيتوصف بمراحل: الطفولة المبكرة والوسطى والمراهقة والرشد، وكل مرحلة ليها مهامها في الجسم والعقل والانفعال. والوراثة بتحط الحدود والبيئة بتحدد مكان الشخص جوّاها، فمفيش واحد بيشتغل لوحده. والتغذية والصحة والعلاقات الأسرية والمدرسة والثقافة هي العوامل البيئية اللي الدراسة بتذكرها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Pick one stage of growth, name one of its tasks and one environmental factor that helps or hinders it, then write one line on what heredity contributes.",
+          "ar": "اختر مرحلة من مراحل النمو، واذكر مهمة من مهامها وعاملًا بيئيًا يعين عليها أو يعوقها، ثم اكتب سطرًا عمّا تسهم به الوراثة.",
+          "arz": "اختار مرحلة من مراحل النمو، واذكر مهمة من مهامها وعامل بيئي بيساعد أو بيعوّق، وبعدين اكتب سطر عن اللي الوراثة بتساهم بيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The two interact: limits from heredity, position from environment.",
+          "ar": "يتفاعل العاملان: حدود من الوراثة وموضع من البيئة.",
+          "arz": "الاتنين بيتفاعلوا: حدود من الوراثة ومكان من البيئة."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u3.l1",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Definitions of personality",
+      "ar": "مفهوم الشخصية",
+      "arz": "مفهوم الشخصية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare the three ways of defining personality."
+      ],
+      "ar": [
+        "يقارن بين الطرق الثلاث لتعريف الشخصية."
+      ],
+      "arz": [
+        "بيقارن بين التلات طرق لتعريف الشخصية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Personality has been defined as a stimulus, as a response, and as an internal organisation mediating between the two. The first looks at the impression a person leaves on others, the second at the behaviour others observe, and the third at the stable system inside that produces consistent behaviour. The third is the fullest because it explains why the same person behaves similarly across situations.",
+          "ar": "عُرّفت الشخصية كمثير، وكاستجابة، وكتنظيم داخلي وسيط بينهما. فالأول ينظر إلى الأثر الذي يتركه الشخص في غيره، والثاني إلى السلوك الذي يلاحظه الآخرون، والثالث إلى النظام الثابت في الداخل الذي ينتج سلوكًا متسقًا. والثالث أتمها لأنه يفسر تشابه سلوك الشخص نفسه في المواقف المختلفة.",
+          "arz": "الشخصية اتعرّفت كمثير، وكاستجابة، وكتنظيم داخلي وسيط بينهم. الأول بيبص للأثر اللي الشخص بيسيبه في غيره، والتاني للسلوك اللي الناس بتلاحظه، والتالت للنظام الثابت جوّه اللي بيطلع سلوك متسق. والتالت أتمهم لأنه بيفسّر تشابه سلوك الشخص في مواقف مختلفة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A classmate is described as calm in every lesson and with every teacher. Which definition of personality explains that best, and why?",
+          "ar": "يوصف زميل بالهدوء في كل حصة ومع كل معلم. أي تعريف للشخصية يفسر ذلك أفضل، ولماذا؟",
+          "arz": "زميل بيتوصف بالهدوء في كل حصة ومع كل مدرس. أنهي تعريف للشخصية بيفسّر ده أحسن، وليه؟"
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An internal organisation accounts for stable behaviour across settings.",
+          "ar": "التنظيم الداخلي يفسر ثبات السلوك في المواقف المختلفة.",
+          "arz": "التنظيم الداخلي بيفسّر ثبات السلوك في المواقف المختلفة."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u3.l2",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Adjustment and its methods",
+      "ar": "التوافق وأساليبه",
+      "arz": "التوافق وأساليبه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish healthy adjustment from defensive escape."
+      ],
+      "ar": [
+        "يفرق بين التوافق السليم والهروب الدفاعي."
+      ],
+      "arz": [
+        "بيفرّق بين التوافق السليم والهروب الدفاعي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Adjustment is the effort to meet one needs and the demands of the situation at the same time, and it can be healthy or defensive. Healthy methods change the situation or the plan: studying harder, asking for help, accepting a limit. Defensive methods protect the self without solving the problem, such as denial, projection or blaming others, and used often they increase the difficulty.",
+          "ar": "التوافق جهد لإشباع حاجات الفرد ومطالب الموقف معًا، وقد يكون سليمًا أو دفاعيًا. فالأساليب السليمة تغيّر الموقف أو خطة الشخص: مزيد من الدراسة، وطلب المساعدة، وقبول حد. والأساليب الدفاعية تحمي الذات دون حل المشكلة، كالإنكار والإسقاط وإلقاء اللوم على الآخرين، ويؤدي تكرارها إلى زيادة الصعوبة.",
+          "arz": "التوافق جهد لإشباع حاجات الشخص ومطالب الموقف مع بعض، وممكن يبقى سليم أو دفاعي. فالأساليب السليمة بتغيّر الموقف أو خطة الشخص: مذاكرة أكتر، وطلب مساعدة، وقبول حد. والأساليب الدفاعية بتحمي الذات من غير ما تحل المشكلة، زي الإنكار والإسقاط ورمي اللوم على الناس، وتكرارها بيزوّد الصعوبة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student fails a test and says the exam was unfair, then stops studying. Name the defensive method and write a healthy alternative for the same situation.",
+          "ar": "طالب يرسب في اختبار فيقول إن الاختبار كان ظالمًا ثم يتوقف عن الدراسة. سمِّ الأسلوب الدفاعي واكتب بديلًا سليمًا للموقف نفسه.",
+          "arz": "طالب رسب في اختبار فقال إن الاختبار كان ظالم وبعدها بطّل يذاكر. سمّي الأسلوب الدفاعي واكتب بديل سليم لنفس الموقف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Healthy adjustment changes the situation or the plan rather than avoiding it.",
+          "ar": "التوافق السليم يغيّر الموقف أو الخطة لا يتهرب منها.",
+          "arz": "التوافق السليم بيغيّر الموقف أو الخطة مش بيهرب منها."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u4.l1",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Sociological theory and the social phenomenon",
+      "ar": "النظرية في علم الاجتماع والظاهرة الاجتماعية",
+      "arz": "النظرية في علم الاجتماع والظاهرة الاجتماعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "State what a sociological theory does and what marks a social phenomenon."
+      ],
+      "ar": [
+        "يذكر وظيفة النظرية في علم الاجتماع وخصائص الظاهرة الاجتماعية."
+      ],
+      "arz": [
+        "بيذكر وظيفة النظرية في علم الاجتماع وخصائص الظاهرة الاجتماعية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A sociological theory is a set of connected statements that explains why social life takes the form it does and lets the researcher predict. Durkheim required a social phenomenon to be external to the individual, general in the society and binding on the individual, so a personal habit is not one while a shared practice is. These marks separate what sociology studies from what psychology studies.",
+          "ar": "النظرية في علم الاجتماع مجموعة عبارات مترابطة تفسر لماذا يأخذ الاجتماع البشري صورته وتتيح للباحث التنبؤ. واشترط دوركايم في الظاهرة الاجتماعية أن تكون خارجية عن الفرد وعامة في المجتمع وملزمة له، فعادة فردية ليست ظاهرة اجتماعية وممارسة مشتركة هي كذلك. وهذه العلامات تفصل موضوع علم الاجتماع عن موضوع علم النفس.",
+          "arz": "النظرية في علم الاجتماع مجموعة عبارات مترابطة بتفسّر ليه الاجتماع البشري بياخد شكله وبتخلي الباحث يتوقع. ودوركايم اشترط في الظاهرة الاجتماعية إنها تكون برّه الفرد وعامة في المجتمع وملزمة له، فعادة فردية مش ظاهرة اجتماعية وممارسة مشتركة هي كذلك. والعلامات دي بتفصل موضوع علم الاجتماع عن موضوع علم النفس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Decide whether these are social phenomena and why: a student private habit of revising at night, and the whole town gathering for a weekly market.",
+          "ar": "بيّن هل هذان ظاهرتان اجتماعيتان ولماذا: عادة خاصة لطالب بالمراجعة ليلًا، واجتماع أهل البلدة كلها في سوق أسبوعي.",
+          "arz": "بيّن إذا كان دول ظاهرتين اجتماعيتين وليه: عادة خاصة لطالب بيذاكر بالليل، واجتماع أهل البلد كلها في سوق أسبوعي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Externality, generality and constraint are his three marks.",
+          "ar": "الخارجية والعمومية والإلزام علاماته الثلاث.",
+          "arz": "الخارجية والعمومية والإلزام علاماته التلاتة."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u4.l2",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Social processes",
+      "ar": "العمليات الاجتماعية",
+      "arz": "العمليات الاجتماعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain cooperation and conflict as social processes."
+      ],
+      "ar": [
+        "يشرح التعاون والصراع عمليتين اجتماعيتين."
+      ],
+      "arz": [
+        "بيشرح التعاون والصراع كعمليتين اجتماعيتين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Social processes are the repeated forms of interaction between people and groups, and they are studied as patterns rather than single events. Cooperation joins efforts toward a shared goal, competition seeks the same limited goal without harming the other, conflict seeks to harm or block, and accommodation settles a conflict while assimilation blends groups. A society carries several at once, and a conflict may end in accommodation.",
+          "ar": "العمليات الاجتماعية صور متكررة للتفاعل بين الأفراد والجماعات، وتُدرس أنماطًا لا أحداثًا منفردة. فالتعاون يجمع الجهود نحو هدف مشترك، والتنافس يطلب الهدف المحدود نفسه دون إضرار، والصراع يقصد الإضرار أو الإعاقة، والتوافق يحل الصراع، والتمازج يمزج الجماعات. ويحمل المجتمع عدة عمليات معًا، وقد ينتهي الصراع إلى توافق.",
+          "arz": "العمليات الاجتماعية صور متكررة للتفاعل بين الناس والجماعات، وبتتدرس أنماط مش أحداث منفردة. فالتعاون بيجمع المجهود لهدف مشترك، والتنافس بيطلب نفس الهدف المحدود من غير إضرار، والصراع بيقصد الإضرار أو التعطيل، والتوافق بيحل الصراع، والتمازج بيمزج الجماعات. والمجتمع بيشيل كذا عملية مع بعض، والصراع ممكن ينتهي بتوافق."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two football teams play a match, and two classes compete for a science prize. Classify each process, then say what would turn the second into cooperation.",
+          "ar": "فريقان يلعبان مباراة، وفصلان يتنافسان على جائزة علمية. صنف كل عملية، ثم بيّن ما يجعل الثانية تعاونًا.",
+          "arz": "فريقين بيلعبوا ماتش، وفصلين بيتنافسوا على جايزة علمية. صنّف كل عملية، وبعدين بيّن إيه اللي يخلّي التانية تعاون."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Competition is goal-directed and non-harmful, while conflict aims to harm or block.",
+          "ar": "التنافس موجه لهدف وغير ضار، أما الصراع فيقصد الإضرار أو الإعاقة.",
+          "arz": "التنافس موجّه لهدف ومش ضار، أما الصراع فبيقصد الإضرار أو التعطيل."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u5.l1",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "Development and its social conditions",
+      "ar": "التنمية وشروطها الاجتماعية",
+      "arz": "التنمية وشروطها الاجتماعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect development to social change."
+      ],
+      "ar": [
+        "يربط التنمية بالتغير الاجتماعي."
+      ],
+      "arz": [
+        "بيربط التنمية بالتغير الاجتماعي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Development is a planned change in the economy and the society together, so building a factory without training people or changing habits does not develop a community. Its social conditions include education, health, participation in decisions and a law that people trust. Sociology studies why plans succeed in one place and fail in another with the same money.",
+          "ar": "التنمية تغير مخطط في الاقتصاد والمجتمع معًا، فبناء مصنع دون تدريب الناس أو تغيير العادات لا ينمّي مجتمعًا. ومن شروطها الاجتماعية التعليم والصحة والمشاركة في القرار وقانون يثق به الناس. ويدرس علم الاجتماع لماذا تنجح الخطط في مكان وتفشل في آخر بالمال نفسه.",
+          "arz": "التنمية تغيير مخطط في الاقتصاد والمجتمع مع بعض، فبناء مصنع من غير تدريب الناس أو تغيير العادات مش بينمّي مجتمع. ومن شروطها الاجتماعية التعليم والصحة والمشاركة في القرار وقانون الناس بتثق فيه. وعلم الاجتماع بيدرس ليه الخطط بتنجح في مكان وتفشل في تاني بنفس الفلوس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A village receives a new irrigation canal. Write two social conditions that decide whether it raises incomes, then one condition that would block it.",
+          "ar": "قرية تحصل على ترعة جديدة. اكتب شرطين اجتماعيين يحددان هل ترفع الدخول، ثم شرطًا يعوق ذلك.",
+          "arz": "قرية خدت ترعة جديدة. اكتب شرطين اجتماعيين بيحددوا إذا كانت هترفع الدخل، وبعدين شرط بيعوّق ده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Development depends on social conditions, not on capital alone.",
+          "ar": "التنمية تعتمد على الشروط الاجتماعية لا على رأس المال وحده.",
+          "arz": "التنمية بتعتمد على الشروط الاجتماعية مش على رأس المال بس."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u5.l2",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "Free work and its requirements",
+      "ar": "العمل الحر ومتطلباته",
+      "arz": "العمل الحر ومتطلباته"
+    },
+    "learningObjectives": {
+      "en": [
+        "List the requirements of free work and its advantages."
+      ],
+      "ar": [
+        "يعدد متطلبات العمل الحر ومزاياه."
+      ],
+      "arz": [
+        "بيعدّد متطلبات العمل الحر ومزاياه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Free work is self-employment, and its requirements include a skill that people pay for, a plan that separates planning from performance, knowledge of the market, capital or access to it, and legal registration. Its advantages are independence, a share in what is earned, and the freedom to choose the field; its risks are unstable income and the need to manage time and money alone.",
+          "ar": "العمل الحر هو العمل لحساب النفس، ومن متطلباته مهارة يدفع الناس مقابلها، وخطة تفصل التخطيط عن الأداء، ومعرفة بالسوق، ورأس مال أو طريق إليه، وتسجيل قانوني. ومزاياه الاستقلال ونصيب من العائد وحرية اختيار المجال؛ ومخاطره تقلب الدخل والحاجة إلى إدارة الوقت والمال وحده.",
+          "arz": "العمل الحر هو الشغل لحساب نفسك، ومن متطلباته مهارة الناس بتدفع مقابلها، وخطة بتفصل التخطيط عن الأداء، ومعرفة بالسوق، ورأس مال أو طريق ليه، وتسجيل قانوني. ومزاياه الاستقلال ونصيب من العائد وحرية اختيار المجال؛ ومخاطره تقلّب الدخل وإنك تدير الوقت والفلوس لوحدك."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Take a skill you have, and write what you would need before offering it as free work: one skill, one plan step and one legal step.",
+          "ar": "خُذ مهارة لديك، واكتب ما تحتاجه قبل أن تقدمها عملًا حرًا: مهارة، وخطوة تخطيطية، وخطوة قانونية.",
+          "arz": "خُد مهارة عندك، واكتب اللي محتاجه قبل ما تقدّمها عمل حر: مهارة، وخطوة تخطيط، وخطوة قانونية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Planning is decided in advance and performance follows it.",
+          "ar": "التخطيط يُحسم مقدمًا ويتبعه الأداء.",
+          "arz": "التخطيط بيتحسم من الأول والأداء بيتبعه."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u6.l1",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "Community issues: unemployment and migration",
+      "ar": "القضايا المجتمعية: البطالة والهجرة",
+      "arz": "القضايا المجتمعية: البطالة والهجرة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Analyse a community issue by cause and effect."
+      ],
+      "ar": [
+        "يحلل قضية مجتمعية بالسبب والنتيجة."
+      ],
+      "arz": [
+        "بيحلل قضية مجتمعية بالسبب والنتيجة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A community issue is studied by separating its causes, its effects and the institutions that can act on it. Unemployment has economic causes, such as a market that does not absorb graduates, and social causes, such as a mismatch between what is taught and what is needed; its effects include poverty, migration and loss of skills. Migration follows work, and it changes both the place left and the place reached.",
+          "ar": "تُدرس القضية المجتمعية بفصل أسبابها وآثارها والمؤسسات القادرة على معالجتها. وللبطالة أسباب اقتصادية كسوق لا يستوعب الخريجين، وأسباب اجتماعية كعدم التوافق بين ما يُدرَّس وما يحتاج إليه العمل؛ ومن آثارها الفقر والهجرة وفقدان المهارات. والهجرة تتبع العمل، وتغيّر المكان المتروك والمكان المقصود معًا.",
+          "arz": "القضية المجتمعية بتتدرس بفصل أسبابها وآثارها والمؤسسات اللي تقدر تعالجها. والبطالة ليها أسباب اقتصادية زي سوق مش بيستوعب الخريجين، وأسباب اجتماعية زي عدم التوافق بين اللي بيتدرّس واللي العمل محتاجه؛ ومن آثارها الفقر والهجرة وفقدان المهارات. والهجرة بتتبع الشغل، وبتغيّر المكان اللي اتساب والمكان اللي اتقصد مع بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Choose one community issue from your town, write two causes and two effects, then name one institution that could act on it.",
+          "ar": "اختر قضية مجتمعية من بلدك، واكتب سببين وأثرين، ثم سمِّ مؤسسة تستطيع معالجتها.",
+          "arz": "اختار قضية مجتمعية من بلدك، واكتب سببين وأثرين، وبعدين سمّي مؤسسة تقدر تعالجها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The unit treats an issue through causes, effects and institutions.",
+          "ar": "الوحدة تعالج القضية بأسبابها وآثارها والمؤسسات.",
+          "arz": "الوحدة بتعالج القضية بأسبابها وآثارها والمؤسسات."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "psychology.prep3.u6.l2",
+    "subjectId": "psychology",
+    "gradeId": "secondary-3",
+    "unitId": "psychology.prep3.u6",
+    "sortOrder": 2,
+    "title": {
+      "en": "Community issues: population and the environment",
+      "ar": "القضايا المجتمعية: السكان والبيئة",
+      "arz": "القضايا المجتمعية: السكان والبيئة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Relate population growth to resources and environment."
+      ],
+      "ar": [
+        "يربط النمو السكاني بالموارد والبيئة."
+      ],
+      "arz": [
+        "بيربط النمو السكاني بالموارد والبيئة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Population growth is not a problem by itself; it becomes one when it outruns the resources and services a society can provide. Its effects appear in housing, schools, water and waste, and they fall hardest on the poorest districts. Sociologists study how awareness, education, health services and planning change the rate and how a society distributes what it has.",
+          "ar": "النمو السكاني ليس مشكلة في ذاته؛ يصبح مشكلة إذا تجاوز الموارد والخدمات التي يستطيع المجتمع توفيرها. وتظهر آثاره في الإسكان والمدارس والمياه والنفايات، وتقع أشدها على أفقر الأحياء. ويدرس علماء الاجتماع كيف يغيّر الوعي والتعليم والخدمات الصحية والتخطيط المعدل، وكيف يوزع المجتمع ما لديه.",
+          "arz": "النمو السكاني مش مشكلة لوحده؛ بيبقى مشكلة لما يتجاوز الموارد والخدمات اللي المجتمع يقدر يوفّرها. وآثاره بتظهر في الإسكان والمدارس والمية والزبالة، وبتقع أشدها على أفقر الأحياء. وعلماء الاجتماع بيدرسوا إزاي الوعي والتعليم والخدمات الصحية والتخطيط بيغيّروا المعدل، وإزاي المجتمع بيوزّع اللي عنده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A district doubles its population in ten years. Write two services that come under pressure and one planning measure that would reduce the pressure.",
+          "ar": "يتضاعف سكان حي في عشر سنوات. اكتب خدمتين تتعرضان للضغط وإجراءً تخطيطيًا يقلل الضغط.",
+          "arz": "سكان حي بيتضاعفوا في عشر سنين. اكتب خدمتين بيتعرضوا للضغط وإجراء تخطيطي بيقلل الضغط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The problem is the relation between numbers and resources, not numbers alone.",
+          "ar": "المشكلة في العلاقة بين الأعداد والموارد لا في الأعداد وحدها.",
+          "arz": "المشكلة في العلاقة بين الأعداد والموارد مش في الأعداد لوحدها."
+        }
+      }
+    ],
+    "quizIds": [
+      "psychology.prep3.u6.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
