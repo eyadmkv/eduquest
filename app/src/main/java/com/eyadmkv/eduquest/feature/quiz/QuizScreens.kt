@@ -21,6 +21,7 @@ import androidx.compose.material3.Icon
 import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -367,6 +368,7 @@ fun ResultScreen(
 ) {
     LaunchedEffect(sessionId) { viewModel.loadResult(sessionId) }
     val state by viewModel.result.collectAsStateWithLifecycle()
+    val motionOn = LocalMotionEnabled.current
 
     if (state.isLoading) {
         ListSkeleton(
@@ -410,15 +412,46 @@ fun ResultScreen(
                 }
                 Spacer(Modifier.height(Space.md))
                 state.level?.let { level ->
+                    // What this practice earned comes first and stands alone: the running total
+                    // underneath is a different fact and used to be read as this practice's pay.
+                    Text(
+                        // A replay earns nothing by the owner's rule, and "+0 XP" would read as
+                        // a bug. Say why instead.
+                        if (state.xpEarned > 0) {
+                            stringResource(R.string.result_xp_earned, state.xpEarned)
+                        } else {
+                            stringResource(R.string.result_xp_none)
+                        },
+                        style = MaterialTheme.typography.titleSmall,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                    Spacer(Modifier.height(Space.md))
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(
                             stringResource(R.string.result_level, level),
                             style = MaterialTheme.typography.titleSmall,
                             color = MaterialTheme.colorScheme.onSurface,
                         )
-                        Spacer(Modifier.width(Space.sm))
+                        Spacer(Modifier.weight(1f))
                         MetaLabel(stringResource(R.string.result_xp_total, state.totalXp))
                     }
+                    Spacer(Modifier.height(Space.sm))
+                    val progress by animateFloatAsState(
+                        targetValue = (state.xpIntoLevel / 100f).coerceIn(0f, 1f),
+                        animationSpec = tween(if (motionOn) Motion.Medium else 0, easing = Motion.Emphasis),
+                        label = "xp-progress",
+                    )
+                    LinearProgressIndicator(
+                        progress = { progress },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(8.dp)
+                            .clip(RoundedCornerShape(4.dp)),
+                        color = MaterialTheme.colorScheme.primary,
+                        trackColor = MaterialTheme.colorScheme.surfaceContainerHighest,
+                        drawStopIndicator = {},
+                        gapSize = 0.dp,
+                    )
                     state.xpForNextLevel?.let { remaining ->
                         Spacer(Modifier.height(Space.xs))
                         Text(

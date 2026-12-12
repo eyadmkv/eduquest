@@ -77,6 +77,16 @@ class ProgressRepository(
 
     suspend fun session(sessionId: String): PracticeSessionEntity? = progressDao.session(sessionId)
 
+    /**
+     * XP this practice earned, not the running total. The two are different facts and the result
+     * screen shows both, because a learner reading "3 of 4 correct" beside a lifetime balance
+     * would read the balance as this practice's reward.
+     */
+    suspend fun xpEarnedInSession(sessionId: String): Int {
+        val session = progressDao.session(sessionId) ?: return 0
+        return progressDao.xpBetween(session.startedAt, session.completedAt ?: Long.MAX_VALUE)
+    }
+
     suspend fun submitAnswer(
         sessionId: String,
         quizId: String,

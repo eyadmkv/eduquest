@@ -358,6 +358,10 @@ interface ProgressDao {
         if (event != null) insertProgressEvent(event)
     }
 
+    /** XP written inside one session's window: what that practice actually earned. */
+    @Query("SELECT COALESCE(SUM(xpDelta), 0) FROM progress_event WHERE occurredAt >= :from AND occurredAt <= :to")
+    suspend fun xpBetween(from: Long, to: Long): Int
+
     @Query("SELECT COALESCE(SUM(xpDelta), 0) FROM progress_event")
     fun totalXp(): Flow<Int>
 

@@ -48,3 +48,18 @@ Use Android resources for interface strings. Validate locale resource qualifiers
 
 ## Future extension
 Content downloads, user-controlled backup, optional sync, teacher/parent tools, and moderated social learning are future possibilities, not initial requirements. Do not add a backend or account system merely to appear scalable.
+
+## Quiz option order
+
+Options are shuffled per session before they are rendered (`domain/rules/OptionOrder.kt`),
+seeded from the session id and the question id so the order is stable while a learner reads a
+question and different the next time they practise it. Answers are recorded by option id, so the
+shuffle changes only what is on screen.
+
+**Do not remove it as cosmetic.** Across the 800 authored questions in this tree the single
+correct option sits in the second position 64.8% of the time (first 24.6%, third 10.2%, fourth
+0.4%), and the Grade 10 and Grade 11 content branches show the same bias over another 824
+questions (63.8% second). Without the shuffle a learner who always taps the second row scores
+about two thirds without reading, and every accuracy number the app reports becomes meaningless.
+The authored packs are not reordered on purpose: the shuffle makes their order irrelevant, and
+rewriting the JSON risks breaking correct answers.

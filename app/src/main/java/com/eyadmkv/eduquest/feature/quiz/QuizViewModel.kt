@@ -190,6 +190,7 @@ class QuizViewModel(private val container: AppContainer) : ViewModel() {
                 lessonTitle = detail?.lesson?.title?.resolve(AppLanguage.current().contentLocale).orEmpty(),
                 contentLocale = AppLanguage.current().contentLocale,
                 totalXp = xp,
+                xpEarned = container.progressRepository.xpEarnedInSession(sessionId),
                 level = ProgressionRules.levelCurve.levelFor(xp),
                 xpIntoLevel = ProgressionRules.levelCurve.xpIntoLevel(xp) ?: 0,
                 xpForNextLevel = ProgressionRules.levelCurve.xpForNextLevel(xp),
@@ -211,6 +212,8 @@ data class ResultState(
     val unavailable: Boolean = false,
     /** Total XP in the ledger after this practice, and the level it puts the learner on. */
     val totalXp: Int = 0,
+    /** What this practice earned, as opposed to the running total below it. */
+    val xpEarned: Int = 0,
     val level: Int? = null,
     val xpIntoLevel: Int = 0,
     val xpForNextLevel: Int? = null,
