@@ -61,6 +61,7 @@ fun SettingsScreen(
     viewModel: SettingsViewModel,
     onBack: () -> Unit,
     onOpenPacks: () -> Unit,
+    onOpenAbout: () -> Unit,
     onPreferencesChanged: () -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
@@ -264,6 +265,39 @@ fun SettingsScreen(
                         stringResource(R.string.settings_sample_notice),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
+        }
+
+        item { SectionHeader(stringResource(R.string.settings_about)) }
+        item {
+            EduCard(onClick = onOpenAbout) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        AppIcons.Info,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.size(20.dp),
+                    )
+                    Spacer(Modifier.width(Space.md))
+                    Column(Modifier.weight(1f)) {
+                        Text(
+                            stringResource(R.string.about_title),
+                            style = MaterialTheme.typography.titleSmall,
+                            color = MaterialTheme.colorScheme.onSurface,
+                        )
+                        Text(
+                            stringResource(R.string.about_settings_subtitle),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                    Icon(
+                        AppIcons.ArrowForward,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.size(18.dp),
                     )
                 }
             }

@@ -18,6 +18,7 @@ object Routes {
     const val PROGRESS = "progress"
     const val SETTINGS = "settings"
     const val PACKS = "packs"
+    const val ABOUT = "about"
 
     const val ARG_SUBJECT_ID = "subjectId"
     const val ARG_LESSON_ID = "lessonId"

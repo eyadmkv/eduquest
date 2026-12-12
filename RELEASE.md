@@ -144,3 +144,23 @@ Google Play is a possible channel, not an approved decision. Before distribution
 ## Definition of done
 
 A release is ready only when mandatory checklist items are complete, the artifact is reproducible from a clean checkout, and the release owner can point to test and review evidence. A successful build alone is not release approval.
+
+## The one thing needed before Play
+
+Release builds are signed with the Android debug key today. That produces an APK that installs on
+a phone, which is what the release workflow publishes, but Play will not accept it and the key is
+shared with every debug build in the world.
+
+A real upload key is a decision, not a chore: if it is lost, the app can never be updated under
+the same listing. When the owner is ready:
+
+1. Generate the key once, on a machine he controls, and keep the file out of the repository:
+   `keytool -genkeypair -v -keystore eduquest-upload.jks -keyalg RSA -keysize 4096 -validity 10000 -alias eduquest`
+2. Store the keystore in the vault and add four GitHub Actions secrets: `KEYSTORE_BASE64`,
+   `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`.
+3. Replace `signingConfig = signingConfigs.getByName("debug")` in `app/build.gradle.kts` with a
+   `signingConfigs` block that reads those secrets from the environment, and decode the keystore
+   in the release workflow before the build.
+4. Keep debug signing for local builds only.
+
+Until then the published APK is honest about what it is: installable, not uploadable.

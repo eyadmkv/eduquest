@@ -291,4 +291,17 @@
         <item quantity="one">%1$d min</item>
         <item quantity="other">%1$d min</item>
     </plurals>
+    <string name="about_title">About</string>
+    <string name="about_settings_subtitle">Who made this, and what it is</string>
+    <string name="about_monogram">EM</string>
+    <string name="about_maker_name">Eyad Mohammed</string>
+    <string name="about_maker_role">Designer and developer of EDUQUEST</string>
+    <string name="about_maker_note">I built EDUQUEST so a student can see what they actually answered instead of a number that flatters them. Every figure in this app comes from work done on this device.</string>
+    <string name="about_portfolio_cta">See my portfolio</string>
+    <string name="about_portfolio_url">https://eyadmkv.vercel.app</string>
+    <string name="about_what_title">What this app is</string>
+    <string name="about_what_body">EDUQUEST ships with original demonstration content written for the app. It is not an official curriculum, and it is not affiliated with, endorsed by or aligned to any ministry, school or examination board. The lessons show the shape of the product; they are not a study plan.</string>
+    <string name="about_version_title">This build</string>
+    <string name="about_version_line">Version %1$s (build %2$d)</string>
+    <string name="about_offline">Works offline. No account, no ads, no tracking, and nothing leaves the device.</string>
 </resources>

@@ -307,7 +307,7 @@ class ScreenScreenshotTest {
         val vm = SettingsViewModel(container)
         composeRule.setContent {
             EduQuestTheme(dynamicColor = false) {
-                SettingsScreen(viewModel = vm, onBack = {}, onOpenPacks = {}, onPreferencesChanged = {})
+                SettingsScreen(viewModel = vm, onBack = {}, onOpenPacks = {}, onOpenAbout = {}, onPreferencesChanged = {})
             }
         }
         waitForText("Language")
@@ -372,6 +372,17 @@ class ScreenScreenshotTest {
         } finally {
             org.robolectric.RuntimeEnvironment.setFontScale(1f)
         }
+    }
+
+    @Test
+    fun about() {
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                com.eyadmkv.eduquest.feature.about.AboutScreen(onBack = {})
+            }
+        }
+        waitForText("Eyad Mohammed")
+        capture("17-about")
     }
 
 }

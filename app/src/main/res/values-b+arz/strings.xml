@@ -322,4 +322,17 @@
         <item quantity="many">%1$d دقيقة</item>
         <item quantity="other">%1$d دقيقة</item>
     </plurals>
+    <string name="about_title">عن التطبيق</string>
+    <string name="about_settings_subtitle">مين عمله، وهو إيه</string>
+    <string name="about_monogram">إ.م</string>
+    <string name="about_maker_name">إياد محمد</string>
+    <string name="about_maker_role">مصمم ومطور EDUQUEST</string>
+    <string name="about_maker_note">عملت EDUQUEST عشان الطالب يشوف اللي جاوبه فعلًا، مش رقم بيجامله. كل رقم في التطبيق ده جاي من شغل اتعمل على الجهاز ده.</string>
+    <string name="about_portfolio_cta">شوف شغلي</string>
+    <string name="about_portfolio_url">https://eyadmkv.vercel.app</string>
+    <string name="about_what_title">التطبيق ده إيه</string>
+    <string name="about_what_body">EDUQUEST بييجي بمحتوى توضيحي أصلي اتكتب للتطبيق. مش منهج رسمي، ومش تابع لأي وزارة أو مدرسة أو جهة امتحانات ولا بياخد موافقتها. الدروس بتوري شكل المنتج، مش خطة دراسية.</string>
+    <string name="about_version_title">النسخة دي</string>
+    <string name="about_version_line">الإصدار %1$s (بناء %2$d)</string>
+    <string name="about_offline">بيشتغل من غير نت. من غير حساب، من غير إعلانات، من غير تتبع، ومفيش حاجة بتطلع من الجهاز.</string>
 </resources>

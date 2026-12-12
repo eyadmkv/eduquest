@@ -215,8 +215,13 @@ fun EduQuestApp(container: AppContainer) {
                     viewModel = vm,
                     onBack = { navController.popBackStack() },
                     onOpenPacks = { navController.navigate(Routes.PACKS) },
+                    onOpenAbout = { navController.navigate(Routes.ABOUT) },
                     onPreferencesChanged = { rootViewModel.refresh() },
                 )
+            }
+
+            composable(Routes.ABOUT) {
+                com.eyadmkv.eduquest.feature.about.AboutScreen(onBack = { navController.popBackStack() })
             }
 
             composable(Routes.PACKS) {

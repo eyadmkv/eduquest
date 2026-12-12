@@ -29,6 +29,10 @@ android {
             versionNameSuffix = "-debug"
         }
         release {
+            // Signed with the debug key on purpose: the APK installs on a phone and the About
+            // screen names the build it is. A real upload key is the one thing needed before Play
+            // and is not created here, because losing it would make the app unupdatable.
+            signingConfig = signingConfigs.getByName("debug")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(
