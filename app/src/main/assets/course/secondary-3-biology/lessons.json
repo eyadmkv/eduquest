@@ -6,19 +6,19 @@
     "unitId": "biology.prep3.u1",
     "sortOrder": 1,
     "title": {
-      "en": "Support and movement in living things",
-      "ar": "الدعامة والحركة في الكائنات الحية",
-      "arz": "الدعامة والحركة في الكائنات الحية"
+      "en": "Support in plants",
+      "ar": "الدعامة في النبات",
+      "arz": "الدعامة في النبات"
     },
     "learningObjectives": {
       "en": [
-        "Explain how a plant and an animal each hold their shape and move."
+        "Explain how a soft plant and a woody plant each hold themselves up."
       ],
       "ar": [
-        "يفسر كيف يحفظ النبات والحيوان شكلهما وكيف يتحركان."
+        "يفسر كيف ينتصب النبات الغض والنبات الخشبي كل على حدة."
       ],
       "arz": [
-        "بيفسر إزاي النبات والحيوان بيحافظوا على شكلهم وإزاي بيتحركوا."
+        "بيفسر إزاي النبات الطري والنبات الخشبي كل واحد فيهم بيقف."
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -27,18 +27,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "A living thing keeps its shape either by the pressure of water inside its cells or by a firm framework. A herbaceous plant stands because its cells are full, and it wilts when it loses that water, while a woody plant adds a hard wall. An animal with a skeleton has bone, cartilage and joints, and it moves when muscles pull on the bones across those joints, so the skeletal, muscular and nervous systems work as one.",
-          "ar": "يحفظ الكائن شكله إما بضغط الماء داخل خلاياه أو بهيكل صلب. فالنبات العشبي ينتصب لامتلاء خلاياه بالماء ويذبل عند فقدانه، أما النبات الخشبي فيضيف جدارًا صلبًا. والحيوان ذو الهيكل له عظم وغضروف ومفاصل، ويتحرك عندما تشد العضلات العظام عبر المفاصل، فتتعاون الأجهزة الهيكلي والعضلي والعصبي معًا.",
-          "arz": "بيحافظ الكائن على شكله إما بضغط الماية جوه خلاياه أو بهيكل صلب. فالنبات العشبي بينتصب لامتلاء خلاياه بالماية وبيذبل لما يخسرها، أما النبات الخشبي فبيضيف جدار صلب. والحيوان اللي ليه هيكل عنده عضم وغضروف ومفاصل، وبيتحرك لما العضلات بتشد العضم عبر المفاصل، فالأجهزة الهيكلي والعضلي والعصبي بتتعاون مع بعض."
+          "en": "A plant holds itself up in one of two ways. A soft green stem stands because its cells are full of water and push outward on their walls, so the whole tissue is firm. A woody plant adds a second kind of support: long fibres with thick walls stiffened by lignin, which stay firm even after the living contents die. Take the water away and the soft plant falls over; a woody plant stands for years.",
+          "ar": "يقف النبات بإحدى طريقتين. فالساق الخضراء الغضة تنتصب لأن خلاياها ممتلئة بالماء فتضغط على جدرها من الداخل فيتماسك النسيج كله. ويضيف النبات الخشبي دعامة ثانية: ألياف طويلة جدرها سميكة مقواة باللجنين تبقى صلبة حتى بعد موت محتواها الحي. فإن فقد الماء انهار النبات الغض، أما الخشبي فيقف سنين.",
+          "arz": "النبات بيقف بواحدة من طريقتين. الساق الخضرا الطرية بتنتصب عشان خلاياها مليانة ماية فبتضغط على حيطتها من جوه فالنسيج كله بيبقى متماسك. والنبات الخشبي بيضيف دعامة تانية: ألياف طويلة حيطانها تخينة ومتصلبة باللجنين وبتفضل صلبة حتى بعد ما اللي جواها يموت. لو الماية راحت النبات الطري بيقع، والنبات الخشبي بيقف سنين."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A stem of a young bean plant is left without water for a day and bends over. Explain what changed inside the cells and why the bending is a support problem rather than a growth problem.",
-          "ar": "يُترك ساق نبات فول صغير دون ماء يومًا فينحني. فسر ما تغير داخل الخلايا ولماذا الانحناء مشكلة دعامة لا مشكلة نمو.",
-          "arz": "ساق نبات فول صغير بيفضل من غير ماية يوم فبينحني. فسّر إيه اللي اتغير جوه الخلايا وليه الانحناء مشكلة دعامة مش مشكلة نمو."
+          "en": "A bean seedling in a pot is watered with very salty water. The soil is wet all day, yet the seedling droops by evening. Explain why the water did not help it stand.",
+          "ar": "يُسقى نبات فول صغير في أصيص بماء شديد الملوحة، فالتربة مبللة طوال اليوم ومع ذلك يذبل النبات بحلول المساء. فسر لماذا لم يساعده الماء على الانتصاب.",
+          "arz": "نبات فول صغير في أصيص بيتسقي بماية فيها ملح كتير، فالتربة مبللة طول اليوم وبرضه النبات بيذبل على المغرب. فسّر ليه الماية ما ساعدتوش ينتصب."
         }
       },
       {
@@ -46,14 +46,510 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "A herbaceous stem is held up by turgor, so losing water removes the support and the stem bends.",
-          "ar": "الساق العشبية تنتصب بضغط الامتلاء، وفقد الماء يزيل الدعامة فينحني الساق.",
-          "arz": "الساق العشبية بتنتصب بضغط الامتلاء، وفقد الماية بيشيل الدعامة فالساق بينحني."
+          "en": "Support by water is quick and cheap, and it is the first thing a plant loses under stress.",
+          "ar": "الدعامة بالماء سريعة ورخيصة، وهي أول ما يفقده النبات عند الإجهاد.",
+          "arz": "الدعامة بالماية سريعة وبتكلفة قليلة، وهي أول حاجة النبات بيخسرها لما يتعب."
         }
       }
     ],
     "quizIds": [
       "biology.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u1.l2",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "The human skeleton: axial and appendicular",
+      "ar": "الهيكل العظمي في الإنسان: المحوري والطرفي",
+      "arz": "الهيكل العظمي عند الإنسان: المحوري والطرفي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Sort the bones of the skeleton into its two parts and state the job of each part."
+      ],
+      "ar": [
+        "يوزع عظام الهيكل على جزأيه ويبين وظيفة كل جزء."
+      ],
+      "arz": [
+        "بيوزع عضم الهيكل على جزئينه ويقول وظيفة كل جزء."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The skeleton is the framework of bone that gives the body its shape, protects the organs and gives muscles something to pull against. It has two parts. The axial skeleton runs along the middle of the body and is the skull, the vertebral column and the rib cage, with the chest bone in front. The appendicular skeleton is everything hanging from it: the shoulder girdle with the two arms, and the pelvic girdle with the two legs.",
+          "ar": "الهيكل العظمي إطار من العظم يمنح الجسم شكله ويحمي أعضاءه ويعطي العضلات ما تشد عليه. وله جزءان: الهيكل المحوري ويمتد في وسط الجسم، وهو الجمجمة والعمود الفقري والقص الصدري. والهيكل الطرفي هو كل ما يتعلق به: الحزام الصدري مع الطرفين العلويين، والحزام الحوضي مع الطرفين السفليين.",
+          "arz": "الهيكل العظمي إطار من العضم بيدي الجسم شكله وبيحمي أعضاه وبيدي العضلات حاجة تشد عليها. وليه جزئين: الهيكل المحوري وماشي في نص الجسم، وهو الجمجمجة والعمود الفقري والقفص الصدري. والهيكل الطرفي هو كل حاجة متعلقة بيه: الحزام الصدري مع الدراعين، والحزام الحوضي مع الرجلين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A vertebra taken from the middle of the back is drawn with a hole through its middle. Name the part of the skeleton it belongs to and say what the hole is for.",
+          "ar": "تُرسم فقرة مأخوذة من منتصف الظهر وبها ثقب في وسطها. حدد الجزء الذي تنتمي إليه من الهيكل وبين الغرض من الثقب.",
+          "arz": "فقرة متاخدة من نص الضهر مرسومة وفيها خرم في نصها. حدد الجزء اللي هي تابعة له في الهيكل وقول الخرم بتاع إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The axial skeleton is the axis of the body; the limbs and their girdles hang from it.",
+          "ar": "الهيكل المحوري هو محور الجسم، والأطراف وأحزمتها معلقة به.",
+          "arz": "الهيكل المحوري هو محور الجسم، والأطراف وأحزمتها معلقة بيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u1.l3",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Cartilage",
+      "ar": "الغضاريف",
+      "arz": "الغضاريف"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe where cartilage is found and why it heals slowly."
+      ],
+      "ar": [
+        "يصف مواضع الغضاريف ولماذا يبطؤ التئامها."
+      ],
+      "arz": [
+        "بيوصف الغضاريف موجودة فين وليه بتلتئم ببطء."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Cartilage is a firm but bendable tissue: its cells sit in a rubbery matrix instead of a hard mineral one. It has no blood vessels, so its cells are fed by material seeping through the matrix, and that is why a torn cartilage mends far more slowly than a broken bone. Three kinds are found in the body: hyaline, which caps the ends of bones and lines the windpipe, elastic, which gives the ear and the epiglottis their spring, and fibrous, which forms the pads between the vertebrae.",
+          "ar": "الغضروف نسيج صلب قابل للانثناء: خلاياه تقع في مادة هلامية لا في مادة معدنية صلبة. وليس له أوعية دموية، فتتغذى خلاياه بنفاذ المواد خلال المادة الهلامية، ولهذا يلتئم الغضروف الممزق أبطأ كثيرًا من العظم المكسور. وله ثلاثة أنواع: زجاجي يغطي أطراف العظام ويبطن القصبة الهوائية، ومرن يمنح الأذن ولسان المزمار مرونتهما، وليفي يشكل الوسائد بين الفقرات.",
+          "arz": "الغضروف نسيج صلب بس بينثني: خلاياه قاعدة في مادة مطاطية مش مادة معدنية صلبة. وما لوش أوعية دموية، فخلاياه بتتغذى بنفاذ المواد جوه المادة المطاطية، عشان كده الغضروف المقطوع بيلتئم أبطأ بكتير من العضم المكسور. وليه تلات أنواع: زجاجي بيغطي أطراف العضم ويبطّن القصبة الهوائية، ومرن بيدي الودن ولسان المزمار مرونته، وليفي بيعمل الوسايد بين الفقرات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A footballer tears the cartilage pad in the knee. The doctor says it will take months while a small crack in a nearby bone would heal in weeks. Explain the difference.",
+          "ar": "يمزق لاعب كرة قدم وسادة غضروفية في الركبة، فيقول الطبيب إنها تحتاج شهورًا بينما يشفي شرخ صغير في عظم مجاور في أسابيع. فسر الفرق.",
+          "arz": "لاعب كرة قدم بيمزق وسادة غضروفية في الركبة، فالدكتور بيقول هتاخد شهور، وفي نفس الوقت شرخ صغير في عضم جنبها بيخف في أسابيع. فسّر الفرق."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "No blood vessels means food arrives by slow diffusion, so repair is slow.",
+          "ar": "غياب الأوعية الدموية يعني وصول الغذاء بالانتشار البطيء، فيكون الإصلاح بطيئًا.",
+          "arz": "ما دام مفيش أوعية دموية فالغذا بيوصل بالانتشار البطيء، فالترميم بطيء."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u1.l4",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Joints",
+      "ar": "المفاصل",
+      "arz": "المفاصل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify joints by the movement they allow and give one example of each kind of movable joint."
+      ],
+      "ar": [
+        "يصنف المفاصل حسب الحركة التي تسمح بها ويعطي مثالًا لكل نوع متحرك."
+      ],
+      "arz": [
+        "بيصنف المفاصل حسب الحركة اللي بتسمح بيها وبيقول مثال لكل نوع متحرك."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A joint is where two bones meet. A fibrous joint has the bones knitted by tough tissue and does not move, like the seams between the bones of the skull. A cartilaginous joint allows a little movement, like the joints between the vertebrae. A synovial joint moves freely: the bone ends are capped with cartilage, a capsule holds them together, and the space inside holds a fluid that keeps friction low. Movable joints are named for the movement they allow: a hinge at the elbow, a ball and socket at the shoulder, a pivot where the head turns on the neck, and gliding joints between the small bones of the wrist.",
+          "ar": "المفصل موضع التقاء عظمين. فالمفصل الليفي تلتحم فيه العظام بنسيج متين فلا يتحرك، كدرزات عظام الجمجمة. والمفصل الغضروفي يسمح بحركة قليلة، كمفاصل الفقرات. والمفصل الزلالي يتحرك بحرية: أطراف العظام مغطاة بالغضروف، ومحفظة تربطها، والحيز داخلها يحوي سائلًا يقلل الاحتكاك. وتسمى المفاصل المتحركة بحسب حركتها: رزي في المرفق، وكروي في الكتف، ومحوري حيث يدور الرأس على الرقبة، وانزلاقي بين عظام الرسغ الصغيرة.",
+          "arz": "المفصل هو مكان التقاء عضمين. المفصل الليفي العضام بتلتحم فيه بنسيج متين فمش بيتحرك، زي درزات عضم الجمجمجة. والمفصل الغضروفي بيسمح بحركة قليلة، زي مفاصل الفقرات. والمفصل الزلالي بيتحرك بحرية: أطراف العضم مغطاة بالغضروف، ومحفظة بتربطهم، والفراغ اللي جوه فيه سايل بيقلل الاحتكاك. والمفاصل المتحركة بتتسمى على حسب حركتها: رزي في الكوع، وكروي في الكتف، ومحوري لما الراس بيلف على الرقبة، وانزلاقي بين عضم الرسغ الصغير."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A boy turns his head to look behind him without moving his shoulders. Name the joint he used and say why it is not a hinge.",
+          "ar": "يدير ولد رأسه لينظر خلفه دون أن يحرك كتفيه. سم المفصل الذي استخدمه وبين لماذا ليس رزيًا.",
+          "arz": "ولد بيلف راسه يبص وراه من غير ما يحرك كتافه. سمّي المفصل اللي استخدمه وقول ليه مش رزي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The shape of the bone ends decides the movement; fluid and cartilage only reduce the wear.",
+          "ar": "شكل أطراف العظام هو الذي يحدد الحركة، أما السائل والغضروف فيقللان التآكل فقط.",
+          "arz": "شكل أطراف العضم هو اللي بيحدد الحركة، أما السايل والغضروف فبيقللوا التآكل بس."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u1.l5",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u1",
+    "sortOrder": 5,
+    "title": {
+      "en": "Ligaments and tendons",
+      "ar": "الأربطة والأوتار",
+      "arz": "الأربطة والأوتار"
+    },
+    "learningObjectives": {
+      "en": [
+        "Tell a ligament from a tendon by the two things each one joins."
+      ],
+      "ar": [
+        "يفرق بين الرباط والوتر بالمكانين الذين يصل بينهما كل منهما."
+      ],
+      "arz": [
+        "بيفرق بين الرباط والوتر بالمكانين اللي كل واحد فيهم بيوصل بينهم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Both are bands of tough white tissue, and the difference is what each one connects. A ligament runs from one bone to the next across a joint: it holds the joint together and stops it bending further than it should. A tendon runs from a muscle to a bone: it carries the pull of the muscle to the bone. Ligaments and tendons are strong and only slightly stretchy, and because they carry few blood vessels they mend slowly. A torn ligament is a sprain; a torn tendon is a strain.",
+          "ar": "كلاهما شريط من نسيج أبيض متين، والفرق في ما يصل بينه كل منهما. فالرباط يمتد من عظم إلى عظم عبر المفصل: يمسك المفصل ويمنعه من الانثناء أكثر من حده. والوتر يمتد من عضلة إلى عظم: ينقل شد العضلة إلى العظم. والأربطة والأوتار قوية قليلة التمدد، ولأنها تحمل أوعية دموية قليلة فإنها تلتئم ببطء. فتمزق الرباط التواء، وتمزق الوتر شد عضلي.",
+          "arz": "الاتنين شريط من نسيج أبيض متين، والفرق في كل واحد بيوصل إيه بإيه. الرباط بيمتد من عضم لعضم عبر المفصل: بيمسك المفصل وبيمنعه ينثني أكتر من حده. والوتر بيمتد من عضلة لعضم: بينقل شد العضلة للعضم. والأربطة والأوتار قوية وبتتمدد قليل، وعشان فيها أوعية دموية قليلة فبتلتئم ببطء. تمزق الرباط اسمه التواء، وتمزق الوتر اسمه شد عضلي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A player twists an ankle and the doctor says a ligament is torn. A second player feels a sharp snap while sprinting and the doctor says a tendon is torn. For each one, say which movement becomes impossible and why.",
+          "ar": "يلتوي كاحل لاعب فيقول الطبيب إن رباطًا تمزق. ويشعر لاعب آخر بطرقة حادة أثناء العدو فيقول الطبيب إن وترًا تمزق. بين لكل منهما أي حركة تصبح مستحيلة ولماذا.",
+          "arz": "لاعب بيلتوي كاحله فالدكتور بيقول رباط اتقطع. ولاعب تاني بيحس بطرقة وهو بيجري فالدكتور بيقول وتر اتقطع. قول لكل واحد فيهم أنهي حركة بقت مستحيلة وليه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Ligament: bone to bone, it limits the joint. Tendon: muscle to bone, it delivers the pull.",
+          "ar": "الرباط من عظم إلى عظم ويحد من حركة المفصل، والوتر من عضلة إلى عظم وينقل الشد.",
+          "arz": "الرباط من عضم لعضم وبيحدد حركة المفصل، والوتر من عضلة لعضم وبينقل الشد."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u1.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u1.l6",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u1",
+    "sortOrder": 6,
+    "title": {
+      "en": "Movement in plants",
+      "ar": "الحركة في النبات",
+      "arz": "الحركة في النبات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the kinds of plant movement and explain why a bend towards light is growth."
+      ],
+      "ar": [
+        "يصف أنواع حركة النبات ويفسر لماذا يكون الانحناء نحو الضوء نموًا."
+      ],
+      "arz": [
+        "بيوصف أنواع حركة النبات ويفسّر ليه الانحناء ناحية النور نمو."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A plant cannot walk, but its parts move. A tropism is a growth movement whose direction is set by the stimulus: the shoot grows towards light, the root grows towards gravity and towards water, and a tendril coils around whatever it touches, which is a response to contact. Because a tropism works by one side of an organ growing longer than the other, it is slow and it is permanent. A quicker movement comes from the cytoplasm streaming round inside the cell, and from cells losing water and shrinking on one side.",
+          "ar": "لا يستطيع النبات أن يسير، لكن أجزاءه تتحرك. فالانتحاء حركة نمو يتحدد اتجاهها بالمؤثر: الساق تنمو نحو الضوء، والجذر ينمو نحو الجاذبية ونحو الماء، والمحلاق يلتف حول ما يلمسه استجابة للملامسة. ولأن الانتحاء يحدث بأن يطول أحد جانبي العضو أكثر من الآخر فإنه بطيء ودائم. أما الحركة الأسرع فمن دوران الستوبلازم داخل الخلية، ومن فقد الخلايا الماء وتقلصها في أحد الجانبين.",
+          "arz": "النبات ما يقدرش يمشي، بس أجزاه بتتحرك. الانتحاء حركة نمو اتجاهها بيحدده المؤثر: الساق بتنمو ناحية النور، والجذر بينمو ناحية الجاذبية وناحية الماية، والمحلاق بيلف حوالين أي حاجة يلمسها وده رد فعل للملامسة. وعشان الانتحاء بيحصل بإن ناحية من العضو تطول أكتر من التانية، فهو بطيء ودائم. أما الحركة الأسرع فبتحصل من دوران الستوبلازم جوه الخلية، ومن إن الخلايا تخسر الماية وتتقلص في ناحية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A potted plant is laid on its side near a window. After three days the shoot has bent up and the root has bent down. Explain both bends using the same idea.",
+          "ar": "يُوضع نبات في أصيص على جانبه قرب نافذة. بعد ثلاثة أيام تنحني الساق لأعلى وينحني الجذر لأسفل. فسر الانحناءين بالفكرة نفسها.",
+          "arz": "نبات في أصيص بيتحط على جنبه جنب الشباك. بعد تلات أيام الساق بتنحني لفوق والجذر بينحني لتحت. فسّر الانحناءين بنفس الفكرة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A tropism is unequal growth, so the organ stays bent after the stimulus is gone.",
+          "ar": "الانتحاء نمو غير متساو، فيبقى العضو منحنيًا بعد زوال المؤثر.",
+          "arz": "الانتحاء نمو غير متساوي، فالعضو بيفضل منحني بعد ما المؤثر يروح."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u1.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u1.l7",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u1",
+    "sortOrder": 7,
+    "title": {
+      "en": "Movement in man and the muscular system",
+      "ar": "الحركة في الإنسان والجهاز العضلي",
+      "arz": "الحركة في الإنسان والجهاز العضلي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the three kinds of muscle, say where each is found and describe the parts of a skeletal muscle fibre."
+      ],
+      "ar": [
+        "يسمي أنواع العضلات الثلاثة وموضع كل منها ويصف أجزاء الليف العضلي الهيكلي."
+      ],
+      "arz": [
+        "بيسمي أنواع العضلات التلاتة ومكان كل واحد ويوصف أجزاء الليف العضلي الهيكلي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The body has three kinds of muscle. Skeletal muscle is striped, works when we decide and is fixed to bone by tendons. Smooth muscle is unstriped, works without our decision, and is found in the walls of the gut, the bladder and the blood vessels. Cardiac muscle is striped like skeletal muscle but works without our decision and forms the wall of the heart. A skeletal muscle is a bundle of fibres; each fibre holds myofibrils, and each myofibril is built of thin actin filaments and thick myosin filaments laid side by side. The stretch between two neighbouring cross walls of a myofibril is one sarcomere, the unit that shortens.",
+          "ar": "في الجسم ثلاثة أنواع من العضلات. العضلة الهيكلية مخططة، تعمل بإرادتنا، وتثبت على العظم بالأوتار. والعضلة الملساء غير مخططة، تعمل دون إرادتنا، وتوجد في جدر الأمعاء والمثانة والأوعية الدموية. والعضلة القلبية مخططة كالهيكلية لكنها تعمل دون إرادتنا وتشكل جدار القلب. والعضلة الهيكلية حزمة من الألياف، وكل ليف يحوي ليفيات عضلية، وكل ليفية مبنية من خيوط رقيقة من الأكتين وخيوط سميكة من الميوسين متجاورة. والمسافة بين حاجزين متجاورين في الليفية هي القطعة العضلية، وهي وحدة التقاصر.",
+          "arz": "في الجسم تلات أنواع عضلات. العضلة الهيكلية مخططة، بتشتغل بإرادتنا، وبتتثبت على العضم بالأوتار. والعضلة الملسا مش مخططة، بتشتغل من غير إرادتنا، وموجودة في حيطان الأمعا والمثانة والأوعية الدموية. والعضلة القلبية مخططة زي الهيكلية بس بتشتغل من غير إرادتنا وبتعمل حيطة القلب. والعضلة الهيكلية حزمة ألياف، وكل ليف فيه ليفيات عضلية، وكل ليفية معمولة من خيوط رفيعة أكتين وخيوط تخينة ميوسين جنب بعض. والمسافة بين حاجزين جنب بعض في الليفية هي القطعة العضلية، وهي وحدة التقاصر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two pieces of muscle are cut open under the microscope: one from the wall of the intestine and one from the upper arm. Give two differences a student would see, and say which one the owner cannot move by choice.",
+          "ar": "يُقطع نسيجان عضليان تحت المجهر: أحدهما من جدار الأمعاء والآخر من العضد. اذكر فرقين يراهما الطالب، وبين أيهما لا يستطيع صاحبه تحريكه بالإرادة.",
+          "arz": "بيتقطع نسيجين عضليين تحت الميكروسكوب: واحد من حيطة الأمعا وواحد من العضد. قول فرقين الطالب هيشوفهم، وقول أنهي واحد صاحبه ما يقدرش يحركه بإرادته."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Muscles only pull. The movement back needs another muscle on the other side.",
+          "ar": "العضلات تشد فقط، والحركة العكسية تحتاج عضلة أخرى في الجهة المقابلة.",
+          "arz": "العضلات بتشد بس، والحركة العكسية محتاجة عضلة تانية في الناحية التانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u1.l7.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u1.l8",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u1",
+    "sortOrder": 8,
+    "title": {
+      "en": "The mechanism of muscle contraction",
+      "ar": "آلية الانقباض العضلي",
+      "arz": "آلية الانقباض العضلي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Follow the steps from a nerve impulse to a sliding filament and say what ends the contraction."
+      ],
+      "ar": [
+        "يتتبع خطوات الانقباض من السيال العصبي إلى انزلاق الخيوط ويبين ما ينهي الانقباض."
+      ],
+      "arz": [
+        "بيتتبع خطوات الانقباض من السيال العصبي لحد انزلاق الخيوط ويقول إيه اللي بينهي الانقباض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A nerve impulse arrives at the place where the nerve ending meets the muscle fibre and releases a chemical messenger, acetylcholine, into the narrow gap. The impulse then spreads over the surface of the fibre and inward, and it makes the fibre release calcium ions from its stores. The calcium uncovers the places on the actin where myosin can grip. Myosin heads then tilt and pull the actin filaments towards the middle of the sarcomere, and each tilt uses the energy of a molecule of ATP. The sarcomere shortens, the whole muscle shortens. When the calcium is pumped back into store the grip is lost, and the muscle relaxes.",
+          "ar": "يصل السيال العصبي إلى موضع التقاء نهاية العصب بالليف العضلي ويحرر مرسالًا كيميائيًا هو الأستيل كولين في الفجوة الضيقة. ثم ينتشر السيال على سطح الليف وإلى داخله، فيجعل الليف يحرر أيونات الكالسيوم من مخازنه. والكالسيوم يكشف مواضع الارتباط على الأكتين ليتمكن الميوسين من الإمساك به. ثم تميل رؤوس الميوسين وتشد خيوط الأكتين نحو وسط القطعة العضلية، وكل ميل يستهلك طاقة جزيء من ثلاثي فوسفات الأدينوزين. فتقصر القطعة العضلية ويقصر العضل كله. وعندما يعاد ضخ الكالسيوم إلى مخزنه ينفلت الإمساك فيرتخي العضل.",
+          "arz": "السيال العصبي بيوصل للمكان اللي نهاية العصب فيه بتقابل الليف العضلي وبيحرر مرسال كيميائي اسمه الأستيل كولين في الفجوة الضيقة. بعد كده السيال بينتشر على سطح الليف ولجوه، فبيخلي الليف يحرر أيونات الكالسيوم من مخازنه. والكالسيوم بيكشف الأماكن اللي الميوسين يقدر يمسك بيها الأكتين. بعدها روس الميوسين بتميل وتشد خيوط الأكتين ناحية نص القطعة العضلية، وكل ميل بيستهلك طاقة جزيء من ثلاثي فوسفات الأدينوزين. فالقطعة العضلية بتقصر والعضل كله بيقصر. ولما الكالسيوم يرجع يتضخ لمخزنه الإمساك بيفلت والعضل بيرتخي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A drug stops calcium from being released inside a muscle fibre but leaves the nerve and the messenger working. Predict what the arm does when the person tries to lift a cup, and explain why.",
+          "ar": "دواء يمنع تحرر الكالسيوم داخل الليف العضلي ويترك العصب والمرسال يعملان. توقع ما تفعله الذراع حين يحاول الشخص رفع كوب، وفسر السبب.",
+          "arz": "دوا بيمنع تحرر الكالسيوم جوه الليف العضلي وبيسيب العصب والمرسال شغالين. توقّع الدراع هتعمل إيه لما الشخص يحاول يرفع كوباية، وفسّر ليه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Calcium is the switch, ATP is the fuel, and removing the calcium switches the muscle off.",
+          "ar": "الكالسيوم هو المفتاح وثلاثي فوسفات الأدينوزين هو الوقود، وسحب الكالسيوم يطفئ العضلة.",
+          "arz": "الكالسيوم هو المفتاح وثلاثي فوسفات الأدينوزين هو الوقود، وسحب الكالسيوم بيطفي العضلة."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u1.l8.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u1.l9",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u1",
+    "sortOrder": 9,
+    "title": {
+      "en": "Muscle fatigue",
+      "ar": "إجهاد العضلة",
+      "arz": "إجهاد العضلة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what fatigue is, what causes it and how oxygen removes it."
+      ],
+      "ar": [
+        "يفسر ماهية الإجهاد وسببه وكيف يزيله الأكسجين."
+      ],
+      "arz": [
+        "بيفسّر إيه هو الإجهاد وسببه وإزاي الأكسجين بيشيله."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A muscle that works hard for a long time without enough oxygen burns fuel partly without it, and lactic acid collects inside the fibres. The acid lowers the internal conditions the filaments need, so the fibres respond more weakly and then fail to respond: that is fatigue. The muscle is not damaged and it has not lost fibres; it recovers when the acid is removed. Removing it needs oxygen, which is why a person breathes hard for minutes after the effort. The oxygen used afterwards to clear the acid is called the oxygen debt.",
+          "ar": "العضلة التي تعمل بجهد طويل دون أكسجين كاف تحرق وقودها جزئيًا بدونه، فيتراكم حمض اللاكتيك داخل أليافها. والحمض يخفض الظروف الداخلية التي تحتاجها الخيوط، فتستجيب الألياف أضعف ثم تعجز عن الاستجابة، وهذا هو الإجهاد. والعضلة لم تتلف ولم تفقد أليافها، بل تتعافى عند إزالة الحمض. وإزالة الحمض تحتاج أكسجين، ولهذا يتنفس الشخص بجهد دقائق بعد المجهود. والأكسجين الذي يُستهلك بعد المجهود لإزالة الحمض يسمى الدين الأكسجيني.",
+          "arz": "العضلة اللي بتشتغل مجهود طويل من غير أكسجين كفاية بتحرق وقودها جزء منه بدونه، فبيتراكم حمض اللاكتيك جوه أليافها. والحمض بيوطّي الظروف اللي الخيوط محتاجاها، فالألياف بتستجيب أضعف وبعدين بتعجز عن الاستجابة، وده هو الإجهاد. العضلة ما اتلفتش وما خسرتش أليافها، بس بتتعافى لما الحمض يتشال. وشيل الحمض محتاج أكسجين، عشان كده الشخص بيتنفس بجهد دقايق بعد المجهود. والأكسجين اللي بيتستهلك بعد المجهود لشيل الحمض اسمه الدين الأكسجيني."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A man climbs ten floors and his legs shake; he sits, breathes hard for five minutes and then walks normally. Explain what the shaking was and what the hard breathing did.",
+          "ar": "يصعد رجل عشرة طوابق فترتجف ساقاه، ثم يجلس ويتنفس بجهد خمس دقائق فيعود يمشي طبيعيًا. فسر ما كان عليه الرجفان وماذا فعل التنفس الجهد.",
+          "arz": "راجل بيطلع عشرة أدوار فرجليه بترجف، بيقعد ويتنفس بجهد خمس دقايق وبعدين بيمشي عادي. فسّر الرجفة كانت إيه والتنفس بجهد عمل إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Fatigue is a chemical condition inside the fibre, not a lack of muscle.",
+          "ar": "الإجهاد حالة كيميائية داخل الليف لا نقص في العضلة.",
+          "arz": "الإجهاد حالة كيميائية جوه الليف مش نقص في العضلة."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u1.l9.quiz"
     ],
     "review": {
       "status": "draft",
@@ -68,19 +564,19 @@
     "unitId": "biology.prep3.u2",
     "sortOrder": 1,
     "title": {
-      "en": "Hormonal coordination in living things",
-      "ar": "التنسيق الهرموني في الكائنات الحية",
-      "arz": "التنسيق الهرموني في الكائنات الحية"
+      "en": "Hormones and their discovery",
+      "ar": "الهرمونات واكتشافها",
+      "arz": "الهرمونات واكتشافها"
     },
     "learningObjectives": {
       "en": [
-        "Say how a hormone reaches its target and name the main human glands."
+        "Define a hormone, name the route it travels and say how the first one was found."
       ],
       "ar": [
-        "يذكر كيف يصل الهرمون إلى هدفه ويسمي أهم الغدد في الإنسان."
+        "يعرف الهرمون ويسمي مساره ويبين كيف اكتُشف أول هرمون."
       ],
       "arz": [
-        "بيقول إزاي الهرمون بيوصل لهدفه وبيسمي أهم الغدد في الإنسان."
+        "بيعرف الهرمون ويسمي طريقه ويقول أول واحد اتكشف إزاي."
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -89,18 +585,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "A hormone is a chemical made in one place that travels in the blood and changes the work of another organ. Ductless glands pour their hormones straight into the blood, while glands with ducts send their secretion through a tube. The pituitary controls other glands, the thyroid sets the rate of metabolism, the parathyroids set calcium, the adrenals prepare the body for effort, and the pancreas keeps blood glucose steady with insulin and glucagon.",
-          "ar": "الهرمون مادة كيميائية تُفرز في مكان وتنتقل بالدم فتغير عمل عضو آخر. والغدد الصماء تصب هرموناتها في الدم مباشرة، أما الغدد ذات القنوات فترسل إفرازها في أنبوب. والغدة النخامية تتحكم في غيرها، والدرقية تحدد معدل الأيض، والجار درقية تنظم الكالسيوم، والكظريتان تهيئان الجسم للجهد، والبنكرياس يضبط جلوكوز الدم بالإنسولين والجلوكاجون.",
-          "arz": "الهرمون مادة كيميائية بتتفرز في مكان وبتنتقل بالدم فبتغير شغل عضو تاني. والغدد الصماء بتحط هرموناتها في الدم على طول، أما الغدد اللي ليها قنوات فبتبعت إفرازها في أنبوبة. والنخامية بتتحكم في غيرها، والدرقية بتحدد معدل الأيض، والجار درقية بتنظم الكالسيوم، والكظريتين بيهيّئوا الجسم للجهد، والبنكرياس بيضبط جلوكوز الدم بالإنسولين والجلوكاجون."
+          "en": "A hormone is a chemical messenger made in very small amounts by a gland without a duct, poured into the blood and carried to cells somewhere else in the body, where it changes how those cells work. Starling found the first one: acid in the small intestine makes its lining release a substance into the blood, and that substance makes the pancreas pour out its juice although the nerve to the pancreas is cut. He named such messengers hormones. Plants make them too: auxin is formed in the growing tip and makes the cells on the shaded side of a shoot stretch more, so the shoot bends towards the light.",
+          "ar": "الهرمون مرسال كيميائي يُفرز بكميات ضئيلة من غدة بلا قناة، ويُصب في الدم ليُحمل إلى خلايا في موضع آخر من الجسم فيغير عملها. وقد اكتشف ستارلنج أول هرمون: حمض في الأمعاء الدقيقة يجعل بطانتها تفرز مادة في الدم، وهذه المادة تجعل البنكرياس يفرغ عصارته رغم قطع العصب المغذي له. وأطلق على هذه الرسائل اسم الهرمونات. والنبات يفرزها أيضًا: يتكون الأوكسين في القمة النامية فيجعل خلايا الجانب المظلم من الساق تستطيل أكثر، فتنحني الساق نحو الضوء.",
+          "arz": "الهرمون مرسال كيميائي بيتفرز بكميات صغيرة جدًا من غدة من غير قناة، وبيتصب في الدم فيتاخد لخلايا في مكان تاني في الجسم فيغير شغلها. وستارلنج كشف أول واحد: حمض في الأمعاء الدقيقة بيخلي بطانتها تفرز مادة في الدم، والمادة دي بتخلي البنكرياس يفرغ عصارته مع إن العصب المغذي ليه مقطوع. وسمّى الرسايل دي هرمونات. والنبات بيفرزها كمان: الأوكسين بيتكون في القمة النامية فبيخلي خلايا الناحية المظلمة من الساق تستطيل أكتر، فالساق بتنحني ناحية النور."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A patient has a gland removed and now needs a daily tablet of a hormone. Explain what the gland used to do and why the hormone is taken as a tablet.",
-          "ar": "استُؤصلت غدة من مريض فأصبح يحتاج قرصًا يوميًا من هرمون. فسر ما كانت تفعله الغدة ولماذا يؤخذ الهرمون في صورة قرص.",
-          "arz": "غدة اتشالت من مريض فبقى محتاج قرص كل يوم من هرمون. فسّر الغدة كانت بتعمل إيه وليه الهرمون بيتاخد في صورة قرص."
+          "en": "A shoot is growing towards a lamp. The growing tip is cut off and the shoot stops bending although it keeps growing. Explain why, using what auxin does.",
+          "ar": "ساق تنمو نحو مصباح، فتُقطع قمتها النامية فتتوقف عن الانحناء مع استمرار نموها. فسر ذلك بما يفعله الأوكسين.",
+          "arz": "ساق بتنمو ناحية لمبة، فبتتقطع قمتها النامية فبتبطّل تنحني مع إنها بتكمل نمو. فسّر ده بالأوكسين بيعمل إيه."
         }
       },
       {
@@ -108,14 +604,386 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The pituitary hormones control the work of several other glands.",
-          "ar": "هرمونات النخامية تتحكم في عمل عدة غدد أخرى.",
-          "arz": "هرمونات النخامية بتتحكم في شغل كذا غدة تانية."
+          "en": "A hormone is made in one place and acts in another, which is why the blood is its road.",
+          "ar": "الهرمون يُفرز في موضع ويعمل في موضع آخر، ولهذا كان الدم طريقه.",
+          "arz": "الهرمون بيتفرز في مكان وبيشتغل في مكان تاني، عشان كده الدم هو طريقه."
         }
       }
     ],
     "quizIds": [
       "biology.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u2.l2",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Glands and how hormonal control differs from nervous control",
+      "ar": "الغدد والفرق بين التنظيم الهرموني والعصبي",
+      "arz": "الغدد والفرق بين التنظيم الهرموني والعصبي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Sort glands into the three kinds and contrast hormonal control with nervous control."
+      ],
+      "ar": [
+        "يصنف الغدد إلى أنواعها الثلاثة ويقارن التنظيم الهرموني بالعصبي."
+      ],
+      "arz": [
+        "بيصنف الغدد لتلات أنواع وبيقارن التنظيم الهرموني بالعصبي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A gland with a duct pours its product onto a surface or into a cavity, like the salivary and sweat glands. A gland without a duct pours its product into the blood, and that product is a hormone. A mixed gland does both: the pancreas sends digestive juice through a duct to the small intestine and also sends insulin and glucagon into the blood, and the gonads make sex cells and sex hormones. Hormonal control is slower to start than a nerve impulse and its effect lasts much longer, because the messenger has to travel in the blood and act on cells that carry its receptor.",
+          "ar": "الغدة ذات القناة تفرغ إفرازها على سطح أو في تجويف، كالغدد اللعابية والعرقية. والغدة بلا قناة تفرغ إفرازها في الدم، وهذا الإفراز هرمون. والغدة المختلطة تفعل الأمرين: فالبنكرياس يرسل عصارة هضمية عبر قناة إلى الأمعاء الدقيقة ويرسل الأنسولين والجلوكاجون إلى الدم، والمناسل تكوّن الأمشاج والهرمونات الجنسية. والتنظيم الهرموني أبطأ بدءًا من السيال العصبي وأطول أثرًا، لأن المرسال لابد أن يسير في الدم ويؤثر في خلايا تحمل مستقبله.",
+          "arz": "الغدة اللي فيها قناة بترمي إفرازها على سطح أو في تجويف، زي الغدد اللعابية والعرقية. والغدة اللي من غير قناة بترمي إفرازها في الدم، والإفراز ده هرمون. والغدة المختلطة بتعمل الاتنين: البنكرياس بيبعت عصارة هضمية في قناة للأمعاء الدقيقة وبيبعت أنسولين وجلوكاجون للدم، والمناسل بتكوّن أمشاج وهرمونات جنسية. والتنظيم الهرموني أبطأ في البداية من السيال العصبي وأثره بيفضل أطول، عشان المرسال لازم يمشي في الدم ويأثر في خلايا فيها مستقبله."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student is asked to classify the pancreas and says it is a gland with a duct. What is missing, and which other organ has the same double nature?",
+          "ar": "يُسأل طالب عن تصنيف البنكرياس فيقول إنه غدة ذات قناة. ما الناقص، وأي عضو آخر له الطبيعة المزدوجة نفسها؟",
+          "arz": "طالب بيتسأل يصنف البنكرياس فيقول غدة فيها قناة. إيه الناقص، وأنهي عضو تاني ليه نفس الطبيعة المزدوجة؟"
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Slow, long and widespread is the hormonal pattern; fast, brief and pinpointed is the nervous one.",
+          "ar": "النمط الهرموني بطيء طويل المدى واسع الأثر، والعصبي سريع قصير محدد.",
+          "arz": "النمط الهرموني بطيء وطويل الأثر وواسع، والعصبي سريع وقصير ومحدد."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u2.l3",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "The pituitary gland",
+      "ar": "الغدة النخامية",
+      "arz": "الغدة النخامية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the two parts of the pituitary and the hormone of each part that acts on another gland or on the kidney."
+      ],
+      "ar": [
+        "يسمي جزأي الغدة النخامية وهرمون كل جزء الذي يؤثر في غدة أخرى أو في الكلية."
+      ],
+      "arz": [
+        "بيسمي جزئين الغدة النخامية وهرمون كل جزء اللي بيأثر في غدة تانية أو في الكلية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The pituitary sits at the base of the brain and is called the master gland because several of its hormones order other glands to work. It has two parts. The front part makes growth hormone, which lengthens the bones of a child, and the stimulating hormones that drive the thyroid, the adrenal cortex and the gonads, together with prolactin for milk. The back part stores and releases two hormones made in the brain above it: antidiuretic hormone, which makes the kidney tubules take water back so the urine is small and concentrated, and oxytocin, which makes the womb contract at birth and pushes milk out of the breast.",
+          "ar": "تقع الغدة النخامية عند قاعدة المخ وتسمى الغدة الرئيسية لأن عدة هرمونات منها تأمر غددًا أخرى بالعمل. ولها جزءان: الجزء الأمامي يفرز هرمون النمو الذي يطيل عظام الطفل، والهرمونات المنشطة للغدة الدرقية وقشرة الكظرية والمناسل، مع البرولاكتين لإدرار اللبن. والجزء الخلفي يخزن ويفرز هرمونين يُصنعان في المخ فوقه: الهرمون المضاد لإدرار البول الذي يجعل أنابيب الكلية تعيد امتصاص الماء فيقل البول ويتركز، والأوكسيتوسين الذي يقبض الرحم عند الولادة ويدفع اللبن من الثدي.",
+          "arz": "الغدة النخامية قاعدة المخ وبتتسمى الغدة الرئيسية عشان كذا هرمون منها بيأمر غدد تانية تشتغل. وليها جزئين: الجزء الأمامي بيفرز هرمون النمو اللي بيطوّل عضم الطفل، والهرمونات المنشطة للغدة الدرقية وقشرة الكظرية والمناسل، مع البرولاكتين للبن. والجزء الخلفي بيخزن وبيفرز هرمونين بيتصنعوا في المخ فوقه: الهرمون المضاد لإدرار البول اللي بيخلي أنابيب الكلية ترجع تمتص الماية فيقل البول ويبقى مركز، والأوكسيتوسين اللي بيقبض الرحم وقت الولادة وبيزق اللبن من الثدي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A man crosses a desert and drinks nothing for a day. By evening he passes very little urine and it is dark and concentrated. Name the hormone responsible, its part of the pituitary and its exact action.",
+          "ar": "يعبر رجل صحراء ولا يشرب يومًا، فبحلول المساء يخرج بول قليل داكن مركز. سم الهرمون المسؤول وجزء الغدة النخامية وعمله المحدد.",
+          "arz": "راجل بيعدي صحرا وما بيشربش يوم، فبالليل البول بيبقى قليل وغامق ومركز. سمّي الهرمون المسؤول وجزء الغدة النخامية وعمله بالتحديد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The back part of the pituitary stores hormones; it does not make them.",
+          "ar": "الجزء الخلفي من الغدة النخامية يخزن الهرمونات ولا يصنعها.",
+          "arz": "الجزء الخلفي من الغدة النخامية بيخزن الهرمونات وما بيصنعهاش."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u2.l4",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "The thyroid gland",
+      "ar": "الغدة الدرقية",
+      "arz": "الغدة الدرقية"
+    },
+    "learningObjectives": {
+      "en": [
+        "State what thyroxine needs and does, and match the three thyroid disorders to their cause."
+      ],
+      "ar": [
+        "يبين ما يحتاجه الثيروكسين وما يفعله ويطابق اضطرابات الدرقية الثلاثة بأسبابها."
+      ],
+      "arz": [
+        "بيقول الثيروكسين محتاج إيه وبيعمل إيه ويطابق اضطرابات الدرقية التلاتة بأسبابها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The thyroid lies in the neck and makes thyroxine, which needs iodine to be built and which sets the speed at which the cells of the body burn fuel. It also makes calcitonin, which lowers the calcium of the blood by pushing it into bone. When iodine is short the gland cannot make enough thyroxine, so it grows larger in the attempt and the neck swells: this is simple goitre. A shortage in childhood stunts growth and damages mental development, and a shortage in an adult slows the whole body, adds weight and dries the skin. Too much thyroxine speeds the heart, thins the body and makes the eyes bulge.",
+          "ar": "تقع الغدة الدرقية في الرقبة وتفرز الثيروكسين، ويحتاج اليود لتصنيعه، وهو يحدد سرعة حرق خلايا الجسم للوقود. وتفرز أيضًا الكالسيتونين الذي يخفض كالسيوم الدم بدفعه إلى العظم. وعند نقص اليود تعجز الغدة عن تصنيع ما يكفي من الثيروكسين فتتضخم محاولةً لذلك فيتورم العنق، وهذا هو التضخم البسيط. ونقصه في الطفولة يعوق النمو ويضر النمو العقلي، ونقصه في الكبير يبطئ الجسم كله ويزيد الوزن ويجفف الجلد. وزيادته تسرع القلب وتنحف الجسم وتجعل العينين تبرزان.",
+          "arz": "الغدة الدرقية في الرقبة وبتفرز الثيروكسين، ومحتاج يود عشان يتصنع، وهو بيحدد سرعة حرق خلايا الجسم للوقود. وبتفرز كمان الكالسيتونين اللي بيوطّي كالسيوم الدم بإنه يدفعه للعضم. ولما اليود يقل الغدة ما تقدرش تصنع ثيروكسين كفاية فبتكبر وهي بتحاول فيتورّم الرقبة، وده التضخم البسيط. ونقصه في الطفولة بيعوّق النمو وبيضر النمو العقلي، ونقصه عند الكبير بيبطّأ الجسم كله وبيزود الوزن وبيجفف الجلد. وزيادته بتسرّع القلب وبتنحّف الجسم وبتخلي العينين تبرز."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In a mountain village far from the sea many people have swollen necks, and children there grow slowly. Name the missing element, explain the swelling and give the cheap public health measure that prevents it.",
+          "ar": "في قرية جبلية بعيدة عن البحر كثير من الناس ذوو أعناق متورمة، والأطفال هناك ينمون ببطء. سم العنصر الناقص وفسر التورم واذكر الإجراء الصحي العام الرخيص الذي يمنعه.",
+          "arz": "في قرية على جبل بعيدة عن البحر ناس كتير رقبتهم متورمة، والأطفال هناك بينموا ببطء. سمّي العنصر الناقص وفسّر التورم وقول الإجراء الصحي الرخيص اللي بيمنعه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Iodine in the diet is the whole prevention of simple goitre, and salt is the easiest carrier.",
+          "ar": "اليود في الغذاء هو كل الوقاية من التضخم البسيط، والملح أسهل حامل له.",
+          "arz": "اليود في الأكل هو كل الوقاية من التضخم البسيط، والملح أسهل حاجة نشيله فيها."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u2.l5",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u2",
+    "sortOrder": 5,
+    "title": {
+      "en": "The parathyroid and adrenal glands",
+      "ar": "الغدد جارات الدرقية والغدة الكظرية",
+      "arz": "الغدد جارات الدرقية والغدة الكظرية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how blood calcium is held steady and describe the two hormones of the emergency response."
+      ],
+      "ar": [
+        "يفسر ثبات كالسيوم الدم ويصف هرموني استجابة الطوارئ."
+      ],
+      "arz": [
+        "بيفسّر إزاي كالسيوم الدم بيفضل ثابت ويوصف هرمونات استجابة الطوارئ."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Four small glands behind the thyroid make parathormone, which raises the calcium of the blood by taking it from bone, by increasing its absorption from the intestine and by cutting its loss in urine. Too little of it drops the blood calcium and the muscles twitch and cramp, which is tetany. The adrenal gland sits on top of the kidney. Its outer layer makes glucocorticoids, which raise blood glucose and calm inflammation, and mineralocorticoids, which keep sodium in the body and let potassium go. Its inner part makes adrenaline and noradrenaline, which in a fright speed the heart, raise blood glucose, widen the air passages and the pupils and send more blood to the muscles.",
+          "ar": "أربع غدد صغيرة خلف الدرقية تفرز الهرمون الجاردرقي الذي يرفع كالسيوم الدم بأخذه من العظم، وبزيادة امتصاصه من الأمعاء، وبتقليل فقده في البول. ونقصه يخفض كالسيوم الدم فترتجف العضلات وتتشنج، وهذا هو التكزز. وتقع الغدة الكظرية فوق الكلية. طبقتها الخارجية تفرز القشرانيات السكرية التي ترفع جلوكوز الدم وتهدئ الالتهاب، والقشرانيات المعدنية التي تحتفظ بالصوديوم وتسمح بخروج البوتاسيوم. وجزؤها الداخلي يفرز الأدرينالين والنورأدرينالين، وهما عند الخوف يسرعان القلب ويرفعان جلوكوز الدم ويوسعان المسالك الهوائية وحدقة العين ويدفعان مزيدًا من الدم إلى العضلات.",
+          "arz": "أربع غدد صغيرة ورا الدرقية بتفرز الهرمون الجاردرقي اللي بيرفع كالسيوم الدم بإنه ياخده من العضم، وبيزود امتصاصه من الأمعا، وبيقلل فقده في البول. ولما يقل كالسيوم الدم بترتجف العضلات وتتشنج، وده التكزز. والغدة الكظرية فوق الكلية. طبقتها البرانية بتفرز القشرانيات السكرية اللي بترفع جلوكوز الدم وبتهدي الالتهاب، والقشرانيات المعدنية اللي بتحافظ على الصوديوم وبتسيب البوتاسيوم يخرج. وجزؤها الجواني بيفرز الأدرينالين والنورأدرينالين، وهما وقت الخوف بيسرعوا القلب وبيرفعوا جلوكوز الدم وبيوسعوا المسالك الهوائية وحدقة العين وبيودّوا دم أكتر للعضلات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A man is startled by a loud bang: his heart pounds, his palms sweat and his breathing deepens. Name the part of the adrenal gland and its two hormones, and give one benefit of each change.",
+          "ar": "يُفزع رجل بطرقة عالية: فيسرع قلبه وتعرق كفاه ويتعمق تنفسه. سم جزء الغدة الكظرية وهرمونيها، واذكر فائدة لكل تغير.",
+          "arz": "راجل بيتفزع من صوت عالي: قلبه بيسرع وكفوفه بتتعرق ونفسه بيتعمق. سمّي جزء الغدة الكظرية وهرموناتها، وقول فايدة لكل تغير."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Parathormone and calcitonin pull in opposite directions, and that is how calcium stays steady.",
+          "ar": "الهرمون الجاردرقي والكالسيتونين يعملان في اتجاهين متعاكسين، وبهذا يبقى الكالسيوم ثابتًا.",
+          "arz": "الهرمون الجاردرقي والكالسيتونين بيشتغلوا في اتجاهين متعاكسين، وبكده الكالسيوم بيفضل ثابت."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u2.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u2.l6",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u2",
+    "sortOrder": 6,
+    "title": {
+      "en": "The pancreas and diabetes",
+      "ar": "البنكرياس والبول السكري",
+      "arz": "البنكرياس والبول السكري"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how insulin and glucagon keep blood glucose steady and describe what happens when insulin is missing."
+      ],
+      "ar": [
+        "يفسر كيف يحفظ الأنسولين والجلوكاجون ثبات جلوكوز الدم ويصف ما يحدث عند غياب الأنسولين."
+      ],
+      "arz": [
+        "بيفسّر إزاي الأنسولين والجلوكاجون بيحافظوا على جلوكوز الدم ثابت وبيوصف بيحصل إيه لما الأنسولين يغيب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Scattered in the pancreas are small groups of cells that pour their hormones straight into the blood. The beta cells make insulin, which makes muscle and liver cells take glucose in and store it as glycogen, so the glucose of the blood falls. The alpha cells make glucagon, which breaks glycogen down again and lets it out as glucose, so the blood glucose rises. The two pull against each other and keep the level steady. When insulin is missing or the cells stop answering it, glucose stays high after a meal, spills into the urine, drags water out with it, and the person passes much urine and is always thirsty, loses weight and grows weak. This is diabetes mellitus, and because insulin is a protein it must be injected, not swallowed.",
+          "ar": "في البنكرياس مجموعات صغيرة من الخلايا تصب هرموناتها في الدم مباشرة. خلايا بيتا تفرز الأنسولين الذي يجعل خلايا العضلات والكبد تدخل الجلوكوز وتخزنه جليكوجينًا، فيهبط جلوكوز الدم. وخلايا ألفا تفرز الجلوكاجون الذي يحلل الجليكوجين ويعيده جلوكوزًا، فيرتفع جلوكوز الدم. ويعمل الهرمونان في اتجاهين متعاكسين فيبقى المستوى ثابتًا. وعندما يغيب الأنسولين أو تكف الخلايا عن الاستجابة له يبقى الجلوكوز مرتفعًا بعد الأكل، ويسيل في البول ويجر الماء معه، فيكثر بول الشخص ويعطش دائمًا وينقص وزنه ويضعف. وهذا هو البول السكري، ولأن الأنسولين بروتين فإنه يُحقن ولا يُبلع.",
+          "arz": "في البنكرياس مجموعات صغيرة من الخلايا بترمي هرموناتها في الدم على طول. خلايا بيتا بتفرز الأنسولين اللي بيخلي خلايا العضل والكبد تدخل الجلوكوز وتخزنه جليكوجين، فجلوكوز الدم بيهبط. وخلايا ألفا بتفرز الجلوكاجون اللي بيحلل الجليكوجين ويرجّعه جلوكوز، فجلوكوز الدم بيعلى. والهرمونين بيشتغلوا في اتجاهين متعاكسين فالمستوى بيفضل ثابت. ولما الأنسولين يغيب أو الخلايا تبطّل تستجيب له الجلوكوز بيفضل عالي بعد الأكل، وبيسيل في البول وبيجر الماية معاه، فالشخص بيبوّل كتير وبيعطش على طول ووزنه بيقل وبيضعف. وده البول السكري، وعشان الأنسولين بروتين لازم يتاخد بالحقن مش بالبلع."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A patient passes large amounts of urine that ants gather round, drinks water all day and is losing weight. Follow the chain from the missing hormone to each of these three signs.",
+          "ar": "مريض يخرج كميات كبيرة من بول تتجمع حولها النملات، ويشرب الماء طوال اليوم ويفقد وزنه. تتبع السلسلة من الهرمون الغائب إلى كل علامة من الثلاث.",
+          "arz": "مريض بيخرج كميات كبيرة من بول والنمل بيتجمع حواليه، وبيشرب ماية طول اليوم ووزنه بيقل. تتبّع السلسلة من الهرمون الغايب لكل علامة من التلاتة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Insulin lowers, glucagon raises, and the liver is the store that both of them act on.",
+          "ar": "الأنسولين يخفض والجلوكاجون يرفع، والكبد هو المخزن الذي يعمل عليه كلاهما.",
+          "arz": "الأنسولين بيوطّي والجلوكاجون بيرفع، والكبد هو المخزن اللي الاتنين بيشتغلوا عليه."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u2.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u2.l7",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u2",
+    "sortOrder": 7,
+    "title": {
+      "en": "The gonads and the gut hormones",
+      "ar": "الغدد التناسلية وهرمونات القناة الهضمية",
+      "arz": "الغدد التناسلية وهرمونات القناة الهضمية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the main sex hormones and their jobs, and give two hormones of the gut with their actions."
+      ],
+      "ar": [
+        "يسمي الهرمونات الجنسية الرئيسية وأعمالها ويذكر هرمونين من الأمعاء وأثرهما."
+      ],
+      "arz": [
+        "بيسمي الهرمونات الجنسية الأساسية وشغلها ويقول هرمونين من الأمعا وأثرهم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The testes make testosterone, which builds the sperm and gives a boy the male characters of adult life: a deeper voice, a beard, wider shoulders and stronger muscles. The ovaries make oestrogen, which gives a girl the female characters and builds up the lining of the womb each month, and progesterone, which holds that lining in place through pregnancy. The lining of the gut also makes hormones, which pass into the blood and come back to the gut itself: gastrin starts the stomach making acid, secretin makes the pancreas send out a watery juice rich in bicarbonate that neutralises the acid arriving from the stomach, and cholecystokinin squeezes the gall bladder and makes the pancreas send its enzymes.",
+          "ar": "تفرز الخصيتان التستوستيرون الذي يبني الحيوانات المنوية ويمنح الصبي صفات الذكورة في الرشد: صوتًا أغلظ ولحية وكتفين أعرض وعضلات أقوى. ويُفرز المبيضان الإستروجين الذي يمنح الفتاة صفات الأنوثة ويبني بطانة الرحم كل شهر، والبروجستيرون الذي يثبت هذه البطانة خلال الحمل. وبطانة الأمعاء تفرز هي أيضًا هرمونات تمر إلى الدم وتعود إلى الأمعاء نفسها: فالجاسترين يبدأ إفراز حمض المعدة، والسيكريتين يجعل البنكرياس يرسل عصارة مائية غنية بالبيكربونات تعادل الحمض القادم من المعدة، وكوليسيستوكينين يعصر المرارة ويجعل البنكرياس يرسل إنزيماته.",
+          "arz": "الخصية بتفرز التستوستيرون اللي بيبني الحيوانات المنوية وبيدي الصبي صفات الذكورة في الرشد: صوت أغلظ ودقن وكتاف أعرض وعضلات أقوى. والمبيض بيفرز الإستروجين اللي بيدي البنت صفات الأنوثة وبيبني بطانة الرحم كل شهر، والبروجستيرون اللي بيثبّت البطانة دي طول الحمل. وبطانة الأمعا كمان بتفرز هرمونات بتعدي للدم وبترجع للأمعا نفسها: الجاسترين بيبدأ إفراز حمض المعدة، والسيكريتين بيخلي البنكرياس يبعت عصارة مايية فيها بيكربونات كتير بتعادل الحمض اللي جاي من المعدة، وكوليسيستوكينين بيعصر المرارة وبيخلي البنكرياس يبعت إنزيماته."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A woman is given a drug that stops progesterone acting during early pregnancy. Predict the result and explain why the same drug does not harm a man.",
+          "ar": "تُعطى امرأة دواء يوقف عمل البروجستيرون في أول الحمل. توقع النتيجة وفسر لماذا لا يضر الدواء نفسه رجلًا.",
+          "arz": "ست بتتاخد دوا بيوقف عمل البروجستيرون في أول الحمل. توقّع النتيجة وفسّر ليه نفس الدوا ما بيضرش راجل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A hormone made in the gut lining can still travel in the blood and act back on the gut.",
+          "ar": "الهرمون الذي تصنعه بطانة الأمعاء يمكن أن يسير في الدم ويؤثر في الأمعاء نفسها.",
+          "arz": "الهرمون اللي بتصنعه بطانة الأمعا ممكن يمشي في الدم ويأثر في الأمعا نفسها."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u2.l7.quiz"
     ],
     "review": {
       "status": "draft",
@@ -130,19 +998,19 @@
     "unitId": "biology.prep3.u3",
     "sortOrder": 1,
     "title": {
-      "en": "Reproduction in living things",
-      "ar": "التكاثر في الكائنات الحية",
-      "arz": "التكاثر في الكائنات الحية"
+      "en": "Why living things reproduce",
+      "ar": "أهمية التكاثر وطرقه",
+      "arz": "أهمية التكاثر وطرقه"
     },
     "learningObjectives": {
       "en": [
-        "Compare asexual and sexual reproduction and follow one life cycle."
+        "State what reproduction does for a species and name the two main routes it takes."
       ],
       "ar": [
-        "يقارن بين التكاثر اللاجنسي والجنسي ويتتبع دورة حياة."
+        "يبين ما يفعله التكاثر للنوع ويسمي طريقيه الرئيسيين."
       ],
       "arz": [
-        "بيقارن بين التكاثر اللاجنسي والجنسي وبيتبع دورة حياة."
+        "بيقول التكاثر بيعمل إيه للنوع ويسمي طريقه الرئيسيين."
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -151,18 +1019,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "In asexual reproduction one parent gives offspring that are alike, as when a cell divides or a yeast buds, while sexual reproduction joins two gametes so the offspring differ. In flowering plants the pollen grain carries the male gamete to the ovule, the ovule becomes the seed and the ovary becomes the fruit. In man the sperm and the egg join, the zygote divides, and hormones of the menstrual cycle prepare the uterus.",
-          "ar": "في التكاثر اللاجنسي يُنتج أب واحد نسلًا متشابهًا كما في انقسام الخلية أو تبرعم الخميرة، أما التكاثر الجنسي فيضم عرسين فيختلف النسل. وفي النبات الزهري تحمل حبة اللقاح العرس الذكري إلى البويضة، فتصير البويضة بذرة ويصير المبيض ثمرة. وفي الإنسان يلتحم الحيوان المنوي بالبويضة، وينقسم الزيجوت، وتهيئ هرمونات الدورة الرحم للتعشيش.",
-          "arz": "في التكاثر اللاجنسي أب واحد بيطلّع نسل متشابه زي انقسام الخلية أو تبرعم الخميرة، أما التكاثر الجنسي فبيضم عرسين فبيختلف النسل. وفي النبات الزهري حبة اللقاح بتحمل العرس الذكري للبويضة، فالبويضة بتبقى بذرة والمبيض بيبقى ثمرة. وفي الإنسان الحيوان المنوي بيلتحم بالبويضة، والزيجوت بينقسم، وهرمونات الدورة بتهيّئ الرحم للتعشيش."
+          "en": "Reproduction is the one function that keeps a kind of living thing in existence after the individual that carries it has died. A single living thing has a limit, but offspring carry the same plan forward. There are two routes. In asexual reproduction one parent gives rise to offspring that are copies of it, which is quick and needs no partner. In sexual reproduction two parents each contribute a sex cell, the two cells fuse, and the offspring mixes the features of both, which gives the species variation to survive a changing world. The two routes differ in speed, in the number of parents and in the variation they produce.",
+          "ar": "التكاثر هو الوظيفة الوحيدة التي تُبقي نوع الكائن الحي موجودًا بعد موت الفرد الذي يحمله. فللفرد نهاية، لكن النسل يحمل الخطة نفسها إلى الأمام. وله طريقان: في التكاثر اللاجنسي يُنتج أب واحد نسلًا يماثله، وهو سريع ولا يحتاج شريكًا. وفي التكاثر الجنسي يسهم أبوان كل بمشيج، ويندمج المشيجان، فيجمع النسل صفات الأبوين، وهذا يمنح النوع تنوعًا يعينه على البقاء في عالم متغير. والطريقان يختلفان في السرعة وعدد الآباء والتنوع الناتج.",
+          "arz": "التكاثر هو الوظيفة الوحيدة اللي بتخلي نوع الكائن الحي موجود بعد ما الفرد اللي شايله يموت. الفرد ليه نهاية، بس النسل بياخد نفس الخطة لقدام. وليه طريقين: في التكاثر اللاجنسي أب واحد بيعمل نسل شبهه، وده سريع وما محتاجش شريك. وفي التكاثر الجنسي أبين كل واحد بيدّي مشيج، والمشيجين بيدوبوا في بعض، فالنسل بياخد صفات الأبين، وده بيدي النوع تنوع بيساعده يعيش في دنيا بتتغير. والطريقين بيختلفوا في السرعة وعدد الآباء والتنوع الناتج."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A gardener wants the seeds of a red-flowered plant to keep the same colour every year. Explain why seeds may give different colours and what the gardener could do instead.",
-          "ar": "يريد بستاني أن تحفظ بذور نبات أحمر الزهر اللون نفسه كل عام. فسر لماذا قد تعطي البذور ألوانًا مختلفة وما البديل أمام البستاني.",
-          "arz": "بستاني عايز بذور نبات أحمر الزهر تحافظ على نفس اللون كل سنة. فسّر ليه البذور ممكن تدّي ألوان مختلفة وإيه البديل قدام البستاني."
+          "en": "A farmer grows a field of one variety of wheat. A disease arrives and wipes out almost the whole field. Explain the link between how the crop was produced and how fast it was lost.",
+          "ar": "يزرع مزارع حقلًا من صنف واحد من القمح، فيصل مرض فيقضي على الحقل كله تقريبًا. فسر الصلة بين طريقة إنتاج المحصول وسرعة خسارته.",
+          "arz": "مزارع بيزرع حقل من صنف واحد قمح، فييجي مرض فبيمسح الحقل كله تقريبًا. فسّر الصلة بين طريقة إنتاج المحصول وسرعة خسارته."
         }
       },
       {
@@ -170,14 +1038,510 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "Budding uses one parent and copies it, with no joining of gametes.",
-          "ar": "التبرعم بأب واحد وينسخه دون التحام عرسين.",
-          "arz": "التبرعم بأب واحد وبيعمل نسخة منه من غير التحام عرسين."
+          "en": "Sexual reproduction is slow and wasteful, and it buys variation; asexual reproduction is fast and buys numbers.",
+          "ar": "التكاثر الجنسي بطيء ومكلف لكنه يشتري التنوع، واللاجنسي سريع ويشتري الأعداد.",
+          "arz": "التكاثر الجنسي بطيء ومكلف بس بيشتري التنوع، واللاجنسي سريع وبيشتري الأعداد."
         }
       }
     ],
     "quizIds": [
       "biology.prep3.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u3.l2",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Asexual reproduction",
+      "ar": "التكاثر اللاجنسي",
+      "arz": "التكاثر اللاجنسي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the kinds of asexual reproduction and match each one to the living thing that uses it."
+      ],
+      "ar": [
+        "يسمي أنواع التكاثر اللاجنسي ويطابق كل نوع بالكائن الذي يستخدمه."
+      ],
+      "arz": [
+        "بيسمي أنواع التكاثر اللاجنسي ويطابق كل نوع بالكائن اللي بيستخدمه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Asexual reproduction takes several forms. In binary fission one cell splits into two, as an amoeba does. In budding a small outgrowth forms on the parent and drops off, as in yeast. In regeneration a lost part is rebuilt into a whole animal, as in a planarian or a starfish arm. In spore formation the parent makes many small cells with a hard wall that scatter and grow, as in bread mould. In parthenogenesis an egg develops without being fertilised, as in the drone of a bee. In tissue culture a few cells taken from a plant are grown on a sterile medium into many complete plantlets, which is how a single valuable plant is multiplied.",
+          "ar": "للتكاثر اللاجنسي صور عدة. في الانشطار الثنائي تنقسم الخلية إلى خليتين كالأميبا. وفي التبرعم ينشأ نمو صغير على الأب ثم ينفصل كالخميرة. وفي التجدد يُبنى الجزء المفقود حتى يصير حيوانًا كاملًا كالبلاناريا وذراع نجم البحر. وفي التكاثر بالجراثيم يكوّن الأب خلايا صغيرة كثيرة بجدار صلب تنتشر وتنمو كعفن الخبز. وفي التوالد البكري تنمو البيضة دون إخصاب كما في ذكر النحل. وفي زراعة الأنسجة تُنمى خلايا قليلة مأخوذة من نبات على وسط معقم حتى تصير نُبيتات كاملة كثيرة، وبهذا يُضاعف نبات واحد نفيس.",
+          "arz": "التكاثر اللاجنسي ليه صور كتير. في الانشطار الثنائي الخلية بتنقسم لخليتين زي الأميبا. وفي التبرعم بيطلع نمو صغير على الأب وبعدين بينفصل زي الخميرة. وفي التجدد الجزء المفقود بيتبني لحد ما يبقى حيوان كامل زي البلاناريا ودراع نجم البحر. وفي التكاثر بالجراثيم الأب بيكوّن خلايا صغيرة كتير حيطتها صلبة بتنتشر وبتنمو زي عفن العيش. وفي التوالد البكري البيضة بتنمو من غير إخصاب زي ذكر النحل. وفي زراعة الأنسجة خلايا قليلة من نبات بتتنمى على وسط معقم لحد ما تبقى نبيتات كاملة كتير، وبكده نبات واحد غالي بيتضاعف."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A bee keeper finds that the drones in his hive have no father. Explain how that is possible and say which kind of reproduction it is.",
+          "ar": "يجد مربي نحل أن ذكور الخلية بلا أب. فسر كيف يكون ذلك ومثل أي نوع من التكاثر هو.",
+          "arz": "مربي نحل بيلاقي إن ذكور الخلية من غير أب. فسّر إزاي ده ممكن وقول ده أنهي نوع من التكاثر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Every asexual route skips the fusion of two sex cells, so the offspring is a copy of the parent.",
+          "ar": "كل طريق لاجنسي يتخطى اندماج مشيجين، فالنسل نسخة من الأب.",
+          "arz": "كل طريق لاجنسي بيتخطى اندماج مشيجين، فالنسل نسخة من الأب."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u3.l3",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Sexual reproduction and alternation of generations",
+      "ar": "التكاثر الجنسي وتعاقب الأجيال",
+      "arz": "التكاثر الجنسي وتعاقب الأجيال"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe conjugation and explain what alternation of generations means in one organism."
+      ],
+      "ar": [
+        "يصف الاقتران ويفسر معنى تعاقب الأجيال في كائن واحد."
+      ],
+      "arz": [
+        "بيوصف الاقتران ويفسّر معنى تعاقب الأجيال في كائن واحد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In sexual reproduction two sex cells fuse, and their nuclei join to make one nucleus with a double set of chromosomes. In some simple organisms the two cells look alike and both move, and the meeting is called conjugation: two Spirogyra threads lay themselves side by side, a bridge of cytoplasm forms between them, and the contents of a cell in one thread pass into a cell of the other. Where the two sex cells are unlike, the small moving one is the male gamete and the large stored one is the female gamete. In several organisms the two routes follow one another in a single life: the plant or animal that makes sex cells is one generation, and the one that makes spores is the next, and the two alternate, which is what alternation of generations means.",
+          "ar": "في التكاثر الجنسي يندمج مشيجان وتتحد نواتاهما فتكوّنان نواة واحدة بمجموعة مزدوجة من الكروموسومات. وفي بعض الكائنات البسيطة يتشابه المشيجان وكلاهما متحرك، ويسمى لقاؤهما اقترانًا: فيضع خيطا إسبيروجيرا نفسيهما جنبًا إلى جنب، ويتكون بينهما جسر من السيتوبلازم، وينتقل محتوى خلية في أحد الخيطين إلى خلية في الآخر. وحيث يختلف المشيجان يكون الصغير المتحرك مشيجًا مذكرًا والكبير المخزون مشيجًا مؤنثًا. وفي كائنات عدة يتعاقب الطريقان في حياة واحدة: فالنبات أو الحيوان الذي يكوّن أمشاجًا جيل، والذي يكوّن جراثيم جيل آخر، ويتعاقب الجيلان، وهذا معنى تعاقب الأجيال.",
+          "arz": "في التكاثر الجنسي مشيجين بيدوبوا في بعض ونواتهم بتتحد فبتكوّن نواة واحدة بمجموعة مضاعفة من الكروموسومات. وفي بعض الكائنات البسيطة المشيجين بيتشابهوا والاتنين متحركين، ولقاءهم اسمه اقتران: خيطين إسبيروجيرا بيقفوا جنب بعض، وبيتكوّن بينهم كوبري من السيتوبلازم، واللي في خلية من خيط بيمشي لخلية في الخيط التاني. ولما المشيجين يختلفوا، الصغير المتحرك بيبقى مشيج مذكر والكبير المخزون بيبقى مشيج مؤنث. وفي كائنات كتير الطريقين بيتعاقبوا في حياة واحدة: النبات أو الحيوان اللي بيكوّن أمشاج جيل، واللي بيكوّن جراثيم جيل تاني، والجيلين بيتعاقبوا، وده معنى تعاقب الأجيال."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two Spirogyra threads are seen under the microscope with a tube joining a cell of one to a cell of the other. Explain what is happening and why the result is not called a new individual formed by budding.",
+          "ar": "يُرى خيطا إسبيروجيرا تحت المجهر وأنبوب يصل خلية من أحدهما بخلية من الآخر. فسر ما يحدث ولماذا لا يسمى الناتج فردًا جديدًا بالتبرعم.",
+          "arz": "خيطين إسبيروجيرا بيتشافوا تحت الميكروسكوب وأنبوبة بتوصل خلية من واحد بخلية من التاني. فسّر بيحصل إيه وليه الناتج مش بنسميه فرد جديد بالتبرعم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Conjugation joins the contents of two cells; budding grows a new one from a single parent.",
+          "ar": "الاقتران يضم محتوى خليتين، والتبرعم ينمّي فردًا جديدًا من أب واحد.",
+          "arz": "الاقتران بيضم محتوى خليتين، والتبرعم بينمّي فرد جديد من أب واحد."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u3.l4",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u3",
+    "sortOrder": 4,
+    "title": {
+      "en": "The flower and the making of the sex cells",
+      "ar": "تركيب الزهرة وتكوين الأمشاج",
+      "arz": "تركيب الزهرة وتكوين الأمشاج"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the four sets of flower parts and trace how the pollen grain and the egg are formed."
+      ],
+      "ar": [
+        "يسمي مجموعات أجزاء الزهرة الأربع ويتتبع تكوين حبة اللقاح والبويضة."
+      ],
+      "arz": [
+        "بيسمي مجموعات أجزاء الزهرة الأربعة ويتتبع تكوين حبة اللقاح والبيضة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A flower carries four sets of parts, one inside the other. The calyx is the outer ring of green sepals that protected the bud. The corolla is the ring of coloured petals that attracts the visitor. The stamens are the male parts: each has an anther on a filament, and inside the anther cells divide to make pollen grains, each with two nuclei. The carpel is the female part: its swollen base is the ovary, holding one or more ovules, and inside each ovule a cell divides to make the egg and two polar nuclei. The pollen grain and the egg are the two sex cells of the flower, and they are made in different parts of the same flower.",
+          "ar": "تحمل الزهرة أربع مجموعات من الأجزاء بعضها داخل بعض. الكأس هو الحلقة الخارجية من سبلات خضراء حمت البرعم. والتويج حلقة البتلات الملونة التي تجذب الزائر. والطلع هو الجزء المذكر: لكل سداة متك تعلوه، وفي المتك تنقسم خلايا فتكوّن حبوب لقاح، في كل حبة نواتان. والمتاع هو الجزء المؤنث: قاعدته المتضخمة هي المبيض، ويحوي بويضة أو أكثر، وفي كل بويضة تنقسم خلية فتكوّن البيضة ونواتين قطبيتين. فحبة اللقاح والبيضة هما مشيجا الزهرة، وهما يتكونان في جزأين مختلفين من الزهرة نفسها.",
+          "arz": "الزهرة شايلة أربع مجموعات من الأجزاء جوه بعض. الكأس هو الحلقة البرانية من سبلات خضرا حمت البرعم. والتويج حلقة البتلات الملونة اللي بتجذب الزائر. والطلع هو الجزء المذكر: كل سداة فيها متك فوق خيط، وجوه المتك خلايا بتنقسم فبتكوّن حبوب لقاح، وكل حبة فيها نواتين. والمتاع هو الجزء المؤنث: قاعدته المنتفخة هي المبيض، وفيه بويضة أو أكتر، وجوه كل بويضة خلية بتنقسم فبتكوّن البيضة ونواتين قطبيتين. فحبة اللقاح والبيضة هما مشيجين الزهرة، وبيتكوّنوا في جزئين مختلفين من نفس الزهرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A gardener removes the stamens from a flower before it opens and covers it with a paper bag. Later the flower forms no seed. Explain both facts.",
+          "ar": "يزيل بستاني الطلع من زهرة قبل تفتحها ويغطيها بكيس ورقي، فلا تكوّن الزهرة بذورًا بعد ذلك. فسر الأمرين.",
+          "arz": "بستاني بيشيل الطلع من زهرة قبل ما تتفتح وبيغطيها بكيس ورقي، فالزهرة ما بتكوّنش بذور بعد كده. فسّر الاتنين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Pollen is made in the anther and the egg in the ovule, so the two sex cells of one flower are never in the same place.",
+          "ar": "يتكون اللقاح في المتك والبيضة في البويضة، فمشيجا الزهرة الواحدة لا يكونان في المكان نفسه.",
+          "arz": "اللقاح بيتكوّن في المتك والبيضة في البويضة، فمشيجين الزهرة الواحدة مش في نفس المكان."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u3.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u3.l5",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u3",
+    "sortOrder": 5,
+    "title": {
+      "en": "Pollination, fertilisation and the making of the fruit",
+      "ar": "التلقيح والإخصاب وتكوين البذرة والثمرة",
+      "arz": "التلقيح والإخصاب وتكوين البذرة والثمرة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Trace the pollen tube to the egg and say what each part of the flower becomes after fertilisation."
+      ],
+      "ar": [
+        "يتتبع أنبوب اللقاح إلى البيضة ويبين ما يصير إليه كل جزء من الزهرة بعد الإخصاب."
+      ],
+      "arz": [
+        "بيتتبع أنبوبة اللقاح لحد البيضة ويقول كل جزء من الزهرة بيبقى إيه بعد الإخصاب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Pollination is the transfer of pollen from an anther to a stigma, either on the same flower or on another flower of the same kind. A grain that lands on a stigma of the right kind germinates: it sends out a pollen tube that grows down through the style to the ovule. Two male nuclei travel in the tube. One fuses with the egg to give the zygote, and the other fuses with the two polar nuclei to give the food store. This double fusion is why flowering plants are said to show double fertilisation. Afterwards the ovule becomes the seed, the ovary becomes the fruit, the petals and stamens fall, and the style dries. A fruit that forms without fertilisation, as in the banana, is called parthenocarpic and holds no seed.",
+          "ar": "التلقيح هو انتقال اللقاح من متك إلى ميسم، سواء في الزهرة نفسها أو في زهرة أخرى من النوع نفسه. والحبة التي تسقط على ميسم مناسب تنبت: ترسل أنبوب لقاح ينمو نزولًا عبر القلم حتى البويضة. وتسير في الأنبوب نواتان مذكرتان. تتحد إحداهما بالبيضة فتكوّن اللاقحة، وتتحد الأخرى بالنواتين القطبيتين فتكوّن مخزون الغذاء. وهذا الاندماج المزدوج هو سبب القول بأن النباتات الزهرية تُظهر إخصابًا مزدوجًا. وبعد ذلك تصير البويضة بذرة، ويصير المبيض ثمرة، وتسقط البتلات والطلع، ويجف القلم. والثمرة التي تتكون بلا إخصاب، كما في الموز، تسمى عذرية ولا تحمل بذورًا.",
+          "arz": "التلقيح هو انتقال اللقاح من متك لميسم، سواء في نفس الزهرة أو في زهرة تانية من نفس النوع. والحبة اللي بتحط على ميسم مناسب بتنبت: بتبعت أنبوبة لقاح بتنمو لتحت في القلم لحد البويضة. وفي الأنبوبة بتمشي نواتين مذكرتين. واحدة بتتحد بالبيضة فبتكوّن اللاقحة، والتانية بتتحد بالنواتين القطبيتين فبتكوّن مخزون الأكل. والاندماج المزدوج ده هو سبب إننا بنقول إن النباتات الزهرية فيها إخصاب مزدوج. وبعد كده البويضة بتبقى بذرة، والمبيض بيبقى ثمرة، والبتلات والطلع بيقعوا، والقلم بيجف. والثمرة اللي بتتكوّن من غير إخصاب، زي الموز، اسمها عذرية وما فيهاش بذور."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A grower wants seedless grapes and sprays the flowers with a growth substance before they open, without adding any pollen. Explain how fruit forms although no seed does.",
+          "ar": "يريد مزارع عنبًا بلا بذور، فيرش الأزهار بمادة نمو قبل تفتحها دون إضافة أي لقاح. فسر كيف تتكون الثمرة دون بذرة.",
+          "arz": "مزارع عايز عنب من غير بذور، فبيرش الأزهار بمادة نمو قبل ما تتفتح من غير ما يضيف لقاح. فسّر إزاي الثمرة بتتكوّن من غير بذرة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The ovary becomes the fruit and the ovule becomes the seed; nothing else in the flower turns into either.",
+          "ar": "المبيض يصير ثمرة والبويضة تصير بذرة، ولا شيء آخر في الزهرة يصير إلى أحدهما.",
+          "arz": "المبيض بيبقى ثمرة والبويضة بتبقى بذرة، وما فيش حاجة تانية في الزهرة بتبقى واحدة منهم."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u3.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u3.l6",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u3",
+    "sortOrder": 6,
+    "title": {
+      "en": "The male reproductive system",
+      "ar": "الجهاز التناسلي الذكري",
+      "arz": "الجهاز التناسلي الذكري"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the parts of the male system, their jobs and the stages that make a sperm cell."
+      ],
+      "ar": [
+        "يسمي أجزاء الجهاز الذكري ووظائفها والمراحل التي تكوّن الحيوان المنوي."
+      ],
+      "arz": [
+        "بيسمي أجزاء الجهاز الذكري ووظايفه والمراحل اللي بتكوّن الحيوان المنوي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The two testes lie outside the body in a sac, where the temperature is a little lower than inside, which the forming sperm needs. Each testis is a set of fine tubes; their walls make sperm, and the cells between the tubes make testosterone. The sperm pass to the epididymis, where they finish maturing and are stored, then along the sperm duct. Two seminal vesicles and the prostate gland add fluid that feeds and carries the sperm, and the mixture is semen. In the wall of a testis the cells pass through four stages: they multiply by division, they grow, they divide twice so that each cell keeps half the chromosomes, and they are reshaped into the small head, the neck, the middle piece full of mitochondria and the tail that drives the cell forward.",
+          "ar": "تقع الخصيتان خارج الجسم في كيس درجة حرارته أقل قليلًا من الداخل، وهذا ما تحتاجه الحيوانات المنوية أثناء تكوّنها. وكل خصية مجموعة أنابيب دقيقة تصنع جدرها الحيوانات المنوية، وتصنع الخلايا بين الأنابيب التستوستيرون. وتنتقل الحيوانات المنوية إلى البربخ حيث تُتم نضجها وتُخزن، ثم في الوعاء الناقل. ويضيف الحويصلان المنويان وغدة البروستاتا سائلًا يغذي الحيوانات المنوية ويحملها، والمزيج هو المنَيّ. وفي جدار الخصية تمر الخلايا بأربعة أطوار: تتضاعف بالانقسام، وتنمو، وتنقسم مرتين فتحتفظ كل خلية بنصف الكروموسومات، ثم تُعاد صياغتها إلى رأس صغير وعنق وقطعة وسطى مليئة بالميتوكوندريا وذيل يدفع الخلية للأمام.",
+          "arz": "الخصيتين برة الجسم في كيس حرارته أقل شوية من جوه، والحيوانات المنوية وهي بتتكوّن محتاجة كده. وكل خصية مجموعة أنابيب رفيعة حيطانها بتصنع الحيوانات المنوية، والخلايا اللي بين الأنابيب بتصنع التستوستيرون. والحيوانات المنوية بتروح للبربخ وهناك بتكمّل نضجها وبتتخزن، وبعدين في الوعاء الناقل. والحويصلتين المنويتين وغدة البروستاتا بيضيفوا سايل بيغذي الحيوانات المنوية ويشيلها، والخلطة دي هي المنَيّ. وفي حيطة الخصية الخلايا بتعدي بأربع أطوار: بتتضاعف بالانقسام، وبتنمو، وبتنقسم مرتين فكل خلية بتاخد نص الكروموسومات، وبعدين بتتشكل من جديد لراس صغير ورقبة وقطعة وسطى مليانة ميتوكوندريا وذيل بيزق الخلية لقدام."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A man has a blocked sperm duct on both sides but normal testes. Say which of these remains normal and which stops: sperm formation, testosterone, and the volume of the semen.",
+          "ar": "رجل مسدود عنده الوعاء الناقل في الجهتين وخصيتاه سليمتان. بين أي مما يلي يبقى طبيعيًا وأيهما يتوقف: تكوين الحيوانات المنوية، والتستوستيرون، وحجم المنَيّ.",
+          "arz": "راجل عنده الوعاء الناقل مسدود في الاتنين وخصيتاه سليمة. قول أنهي من دول بيفضل طبيعي وأنهي بيقف: تكوين الحيوانات المنوية، والتستوستيرون، وحجم المنَيّ."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The testes make the cells and the glands behind them only add the fluid, so a block stops delivery, not production.",
+          "ar": "الخصيتان تصنعان الخلايا والغدد خلفهما تضيف السائل فقط، فالسد يوقف التوصيل لا الإنتاج.",
+          "arz": "الخصيتين بتصنعوا الخلايا والغدد اللي وراهم بتضيف السايل بس، فالسد بيوقف التوصيل مش الإنتاج."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u3.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u3.l7",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u3",
+    "sortOrder": 7,
+    "title": {
+      "en": "The female reproductive system and the menstrual cycle",
+      "ar": "الجهاز التناسلي الأنثوي ودورة الطمث",
+      "arz": "الجهاز التناسلي الأنثوي ودورة الطمث"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the parts of the female system and follow the changes of one menstrual cycle."
+      ],
+      "ar": [
+        "يسمي أجزاء الجهاز الأنثوي ويتتبع تغيرات دورة طمث واحدة."
+      ],
+      "arz": [
+        "بيسمي أجزاء الجهاز الأنثوي ويتتبع تغيرات دورة طمث واحدة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The two ovaries hold the eggs a woman is born with. Each month one follicle grows, and around the middle of the cycle it releases its egg, which is ovulation. The open end of the fallopian tube takes the egg in, and the tube is where fertilisation happens, because the sperm swim up to meet the egg there. The uterus is a muscular bag lined with a thick layer that is built up each month and shed if no pregnancy starts. The cycle is run by hormones: oestrogen from the growing follicle builds the lining, a surge of pituitary hormone triggers ovulation, and progesterone from the remains of the follicle holds the lining for about two weeks. If no embryo implants, that body withers, progesterone falls, and the lining comes away as menstruation.",
+          "ar": "يحمل المبيضان البويضات التي تولد بها المرأة. وكل شهر ينمو جريب واحد ويحرر بويضته في منتصف الدورة تقريبًا، وهذا هو التبويض. وتلتقط النهاية المفتوحة لقناة فالوب البويضة، وفي القناة يحدث الإخصاب لأن الحيوانات المنوية تصعد للقاء البويضة هناك. والرحم كيس عضلي مبطن بطبقة سميكة تُبنى كل شهر وتُطرح إن لم يبدأ حمل. وتُدار الدورة بالهرمونات: فالإستروجين من الجريب النامي يبني البطانة، وارتفاع مفاجئ في هرمون النخامية يثير التبويض، والبروجستيرون من بقايا الجريب يثبت البطانة نحو أسبوعين. فإن لم ينغرس جنين ذبل هذا الجسم وهبط البروجستيرون وانفصلت البطانة طمثًا.",
+          "arz": "المبيضين فيهم البويضات اللي الست بتتولد بيها. وكل شهر جريب واحد بيكبر وبيحرر بويضته في نص الدورة تقريبًا، وده التبويض. وفتحة قناة فالوب بتاخد البويضة، وفي القناة بيحصل الإخصاب عشان الحيوانات المنوية بتطلع تقابل البويضة هناك. والرحم كيس عضلي مبطن بطبقة تخينة بتتبني كل شهر وبتتطرح لو ما بدأش حمل. والدورة بتحركها الهرمونات: الإستروجين من الجريب النامي بيبني البطانة، وطلعة مفاجئة في هرمون النخامية بتحرض التبويض، والبروجستيرون من بقايا الجريب بيثبّت البطانة حوالي أسبوعين. ولو ما انغرزش جنين الجسم ده بيذبل والبروجستيرون بيهبط والبطانة بتنفصل طمث."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A woman has both fallopian tubes blocked but her ovaries and uterus are normal. Explain which of these can still happen: ovulation, menstruation, fertilisation, pregnancy.",
+          "ar": "امرأة مسدود عندها قناتا فالوب ومبيضاها ورحمها سليمان. فسر أي مما يلي يمكن أن يحدث: التبويض، والطمث، والإخصاب، والحمل.",
+          "arz": "ست قناتين فالوب عندها مسدودين ومبيضها ورحمها سليمين. فسّر أنهي من دول ممكن يحصل: التبويض، والطمث، والإخصاب، والحمل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Fertilisation happens in the tube, not in the uterus, so a blocked tube stops the meeting but not the cycle.",
+          "ar": "الإخصاب يحدث في القناة لا في الرحم، فسد القناة يمنع اللقاء لا الدورة.",
+          "arz": "الإخصاب بيحصل في القناة مش في الرحم، فسد القناة بيمنع اللقاء مش الدورة."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u3.l7.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u3.l8",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u3",
+    "sortOrder": 8,
+    "title": {
+      "en": "Fertilisation, pregnancy and birth",
+      "ar": "الإخصاب والحمل والولادة",
+      "arz": "الإخصاب والحمل والولادة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe what happens from fertilisation to birth and name the membranes that protect and feed the embryo."
+      ],
+      "ar": [
+        "يصف ما يحدث من الإخصاب إلى الولادة ويسمي الأغشية التي تحمي الجنين وتغذيه."
+      ],
+      "arz": [
+        "بيوصف اللي بيحصل من الإخصاب للولادة ويسمي الأغشية اللي بتحمي الجنين وتغذيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "One sperm fuses with the egg in the tube and the zygote begins to divide as it travels to the uterus. After a few days it is a hollow ball that settles into the lining: this is implantation. Two membranes form around it. The amnion fills with fluid, so the embryo floats and is protected from knocks. The chorion grows into the wall of the uterus and with tissue from the mother forms the placenta, where the blood of the mother and the blood of the embryo come close without mixing, so food and oxygen pass in and waste passes out. A cord carries the blood between the embryo and the placenta. The embryo passes through three stages of growth, and at birth the muscles of the uterus contract under oxytocin and push the baby out.",
+          "ar": "يندمج حيوان منوي واحد بالبيضة في القناة وتبدأ اللاقحة في الانقسام وهي في طريقها إلى الرحم. وبعد أيام تصير كرة مجوفة تستقر في البطانة، وهذا هو الانغراس. ويتكون حولها غشاءان: يمتلئ الرهل بسائل فيطفو الجنين ويُحمى من الصدمات، وينمو الكوريون في جدار الرحم ويكوّن مع نسيج من الأم المشيمة، حيث يقترب دم الأم من دم الجنين دون أن يختلطا، فينتقل الغذاء والأكسجين إلى الداخل والفضلات إلى الخارج. ويحمل حبل الدم بين الجنين والمشيمة. ويمر الجنين بثلاث مراحل من النمو، وعند الولادة تنقبض عضلات الرحم بفعل الأوكسيتوسين فتخرج الطفل.",
+          "arz": "حيوان منوي واحد بيدوب في البويضة في القناة واللاقحة بتبدأ تنقسم وهي في طريقها للرحم. وبعد كام يوم بتبقى كورة مجوفة بتستقر في البطانة، وده الانغراس. وبيتكوّن حواليها غشاءين: الرهل بيتملى بسايل فالجنين بيعوم ويتحمى من الخبطات، والكوريون بينمو في حيطة الرحم وبيكوّن مع نسيج من الأم المشيمة، وهناك دم الأم بيقرب من دم الجنين من غير ما يختلطوا، فالغذا والأكسجين بيدخلوا والفضلات بتخرج. وحبل بيشيل الدم بين الجنين والمشيمة. والجنين بيعدي بتلات مراحل نمو، ووقت الولادة عضلات الرحم بتنقبض بالأوكسيتوسين فبتخرج الطفل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A pregnant woman is told her placenta is not working well. Predict two effects on the embryo and explain each by what the placenta does.",
+          "ar": "يُقال لامرأة حامل إن مشيمتها لا تعمل جيدًا. توقع أثرين على الجنين وفسر كلًا منهما بعمل المشيمة.",
+          "arz": "ست حامل بيقولولها إن مشيمتها ما بتشتغلش كويس. توقّع أثرين على الجنين وفسّر كل واحد بعمل المشيمة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Mother and embryo never share blood; the placenta lets materials cross while the two streams stay apart.",
+          "ar": "الأم والجنين لا يتشاركان الدم، فالمشيمة تسمح بمرور المواد ويبقى التياران منفصلين.",
+          "arz": "الأم والجنين ما بيتشاركوش الدم، فالمشيمة بتسمح بمرور المواد والتيارين بيفضلوا منفصلين."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u3.l8.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u3.l9",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u3",
+    "sortOrder": 9,
+    "title": {
+      "en": "Contraception, multiple births and assisted reproduction",
+      "ar": "وسائل منع الحمل وتعدد المواليد وأطفال الأنابيب",
+      "arz": "وسائل منع الحمل وتعدد المواليد وأطفال الأنابيب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how contraception works, why some twins are identical, and what is done in IVF."
+      ],
+      "ar": [
+        "يفسر عمل وسائل منع الحمل ولماذا يتشابه بعض التوائم وما يُفعل في أطفال الأنابيب."
+      ],
+      "arz": [
+        "بيفسّر إزاي وسايل منع الحمل بتشتغل وليه بعض التوائم متشابهين وبيعملوا إيه في أطفال الأنابيب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Contraception blocks one step of the way to pregnancy. A barrier keeps the sperm from meeting the egg, hormonal pills stop the pituitary surge that causes ovulation, and a coil in the uterus stops an embryo implanting. Twins arise in two ways. If one fertilised egg divides into two separate embryos, the two children are identical, come from one egg and one sperm, and are always of the same sex. If two eggs are released and each is fertilised by a different sperm, the children are not identical and may be of different sexes. In IVF the eggs are collected after hormonal treatment, fertilised with sperm in the laboratory, and one or more early embryos are placed back in the uterus.",
+          "ar": "تمنع وسائل منع الحمل خطوة من خطوات الوصول إلى الحمل. فالحاجز يمنع لقاء الحيوان المنوي بالبويضة، والحبوب الهرمونية توقف ارتفاع هرمون النخامية الذي يسبب التبويض، واللولب في الرحم يمنع انغراس الجنين. والتوائم تنشأ بطريقتين: فإن انقسمت لاقحة واحدة إلى جنينين منفصلين كان الطفلان متماثلين، من بيضة واحدة وحيوان منوي واحد، وكانا دائمًا من الجنس نفسه. وإن تحررت بويضتان ولُقحت كل منهما بحيوان منوي مختلف لم يكونا متماثلين وقد يختلف جنسهما. وفي أطفال الأنابيب تُجمع البويضات بعد معالجة هرمونية وتُلقح بالحيوانات المنوية في المعمل ثم يُعاد جنين أو أكثر إلى الرحم.",
+          "arz": "وسايل منع الحمل بتمنع خطوة من خطوات الوصول للحمل. الحاجز بيمنع لقاء الحيوان المنوي بالبويضة، والحبوب الهرمونية بتوقف طلعة هرمون النخامية اللي بتعمل التبويض، واللولب في الرحم بيمنع انغراس الجنين. والتوائم بتيجي بطريقتين: لو لاقحة واحدة انقسمت لجنينين منفصلين فالطفلين متماثلين، من بيضة واحدة وحيوان منوي واحد، ودايمًا نفس الجنس. ولو بويضتين اتحرروا وكل واحدة اتلقحت بحيوان منوي مختلف فمش متماثلين وممكن يختلف جنسهم. وفي أطفال الأنابيب البويضات بتتجمع بعد علاج هرموني وبتتلقح بالحيوانات المنوية في المعمل وبعدين جنين أو أكتر بيرجع للرحم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A woman gives birth to a boy and a girl who are not identical. Say how many eggs and how many sperm were involved, and why the same answer would be impossible for identical twins.",
+          "ar": "تلد امرأة ولدًا وبنتًا غير متماثلين. بين عدد البويضات وعدد الحيوانات المنوية التي اشتركت، ولماذا يستحيل الجواب نفسه في التوائم المتماثلة.",
+          "arz": "ست بتولد ولد وبنت مش متماثلين. قول كام بويضة وكام حيوان منوي اشتركوا، وليه نفس الإجابة مستحيلة في التوائم المتماثلة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "One egg split gives identical twins; two eggs fertilised gives twins that differ.",
+          "ar": "بويضة واحدة تنقسم تعطي توأمين متماثلين، وبويضتان ملقحتان تعطيان توأمين مختلفين.",
+          "arz": "بويضة واحدة بتنقسم بتدي توأمين متماثلين، وبويضتين ملقحتين بتدي توأمين مختلفين."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u3.l9.quiz"
     ],
     "review": {
       "status": "draft",
@@ -192,19 +1556,19 @@
     "unitId": "biology.prep3.u4",
     "sortOrder": 1,
     "title": {
-      "en": "Immunity in living things",
-      "ar": "المناعة في الكائنات الحية",
-      "arz": "المناعة في الكائنات الحية"
+      "en": "Immunity in plants",
+      "ar": "المناعة في النبات",
+      "arz": "المناعة في النبات"
     },
     "learningObjectives": {
       "en": [
-        "Tell the two lines of defence apart and say what makes immunity specific."
+        "Describe the three lines by which a plant keeps a microbe out or stops it spreading."
       ],
       "ar": [
-        "يفرق بين خطي الدفاع ويبين ما يجعل المناعة نوعية."
+        "يصف الخطوط الثلاثة التي يمنع بها النبات دخول الميكروب أو انتشاره."
       ],
       "arz": [
-        "بيفرّق بين خطي الدفاع وبيّن إيه اللي بيخلي المناعة نوعية."
+        "بيوصف التلات خطوط اللي النبات بيمنع بيها الميكروب يدخل أو ينتشر."
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -213,18 +1577,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "An animal body meets a pathogen first with fixed barriers and general responses such as skin, mucus and inflammation, and later with a specific response built by lymphocytes that make antibodies against one invader. A plant answers with a hard wall, resins and chemical compounds. Immunity gained after an infection or a vaccine is acquired, and it is specific and remembered.",
-          "ar": "يقابل جسم الحيوان المسبب المرضي أولًا بحواجز ثابتة واستجابات عامة كالجلد والمخاط والالتهاب، ثم باستجابة نوعية تبنيها الخلايا الليمفاوية التي تصنع أجسامًا مضادة ضد مهاجم بعينه. والنبات يجيب بجدار صلب وراتنجات ومركبات كيميائية. والمناعة المكتسبة بعد العدوى أو التطعيم نوعية وتحفظ الذاكرة.",
-          "arz": "جسم الحيوان بيقابل الميكروب الأول بحواجز ثابتة واستجابات عامة زي الجلد والمخاط والالتهاب، وبعدين باستجابة نوعية بتبنيها الخلايا الليمفاوية اللي بتصنع أجسام مضادة ضد مهاجم معين. والنبات بيرد بجدار صلب وراتنجات ومركبات كيميائية. والمناعة المكتسبة بعد العدوى أو التطعيم نوعية وبتحفظ الذاكرة."
+          "en": "A plant has no white blood cells, so its immunity is built into its body. The first line is structural and always there: a waxy cuticle, a thick cellulose wall and the bark keep most microbes out. The second line is structural too, but it is made after the attack: the plant lays down cork, blocks the vessels with outgrowths called tyloses, pours gum into the wound, and lets the infected patch of tissue die so the microbe is walled in. The third line is chemical: the plant makes phenols, glycosides and non-protein amino acids that are poisonous to microbes, and enzymes that destroy their toxins. A plant that survives an attack often keeps a stronger answer ready for the next one.",
+          "ar": "ليس للنبات كرات دم بيضاء، فمناعته مبنية في جسمه. فالخط الأول تركيبي موجود دائمًا: طبقة كيوتين شمعية وجدار سليلوزي سميك ولحاء تمنع معظم الميكروبات. والخط الثاني تركيبي أيضًا لكنه يُبنى بعد الهجوم: يضع النبات الفلين، ويسد الأوعية بنموات تسمى التيلوزات، ويصب الصمغ في الجرح، ويترك البقعة المصابة من النسيج تموت فيُحاط الميكروب بجدار. والخط الثالث كيميائي: يصنع النبات فينولات وجليكوزيدات وأحماضًا أمينية غير بروتينية سامة للميكروبات، وإنزيمات تهدم سمومها. والنبات الذي ينجو من هجوم كثيرًا ما يبقى مستعدًا بجواب أقوى للهجوم التالي.",
+          "arz": "النبات ما عندوش كرات دم بيضا، فمناعته مبنية في جسمه. الخط الأول تركيبي وموجود على طول: طبقة كيوتين شمعية وحيطة سليلوز تخينة ولحا بيمنعوا معظم الميكروبات. والخط التاني تركيبي كمان بس بيتعمل بعد الهجوم: النبات بيحط فلين، وبيسد الأوعية بنموات اسمها تيلوزات، وبيصب صمغ في الجرح، وبيسيب البقعة المصابة من النسيج تموت فيتحوط الميكروب بحيطة. والخط التالت كيميائي: النبات بيصنع فينولات وجليكوزيدات وأحماض أمينية غير بروتينية سامة للميكروبات، وإنزيمات بتهدم سمومها. والنبات اللي بينجو من هجوم كتير بيبقى مستعد بجواب أقوى للهجوم اللي بعده."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A child who had measles once does not catch it again, but still catches colds. Explain the difference using the two kinds of immunity.",
-          "ar": "طفل أصيب بالحصبة مرة لا يصاب بها ثانية لكنه يصاب بالبرد. فسر الفرق بنوعي المناعة.",
-          "arz": "طفل جاله الحصبة مرة مابيجيلوش تاني بس بيجيله برد. فسّر الفرق بنوعي المناعة."
+          "en": "A cut in a tree trunk is sealed with a dark gum and the wood around it darkens and hardens. Explain which of the plant lines of defence is at work and what it achieves.",
+          "ar": "يُغلق جرح في جذع شجرة بصمغ داكن، ويغمق الخشب حوله ويتصلب. فسر أي خطوط دفاع النبات يعمل هنا وما يحققه.",
+          "arz": "جرح في جزع شجرة بيتقفل بصمغ غامق، والخشب حواليه بيغمق ويتصلب. فسّر أنهي خط من خطوط دفاع النبات شغال هنا وبيحقق إيه."
         }
       },
       {
@@ -232,14 +1596,262 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "Barriers are innate and act before any specific antibody is made.",
-          "ar": "الحواجز فطرية وتعمل قبل تكوين أي جسم مضاد نوعي.",
-          "arz": "الحواجز فطرية وبتعمل قبل تكوين أي جسم مضاد نوعي."
+          "en": "A plant defends by structure first, by a quick structural repair second, and by poison third.",
+          "ar": "يدافع النبات بالتركيب أولًا، وبإصلاح تركيبي سريع ثانيًا، وبالسم ثالثًا.",
+          "arz": "النبات بيدافع بالتركيب الأول، وبإصلاح تركيبي سريع التاني، وبالسم التالت."
         }
       }
     ],
     "quizIds": [
       "biology.prep3.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u4.l2",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Lymph organs and white blood cells",
+      "ar": "الأعضاء الليمفاوية وخلايا الدم البيضاء",
+      "arz": "الأعضاء الليمفاوية وخلايا الدم البيضاء"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the lymph organs and the kinds of white cell with the job of each."
+      ],
+      "ar": [
+        "يسمي الأعضاء الليمفاوية وأنواع خلايا الدم البيضاء ووظيفة كل منها."
+      ],
+      "arz": [
+        "بيسمي الأعضاء الليمفاوية وأنواع خلايا الدم البيضاء وشغل كل واحد فيهم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "White cells are made in the bone marrow and are finished and stored in the lymph organs. The thymus behind the breastbone is where T cells learn to tell the body own cells from foreign ones, and it makes the hormone thymosin. The spleen filters the blood and removes worn-out red cells. The tonsils guard the entrance of the throat and the patches of Payer guard the wall of the intestine. The lymph nodes, strung along the lymph vessels, trap microbes and start the response, which is why they swell in an infection. Of the white cells, the lymphocytes are the specialists: B cells make antibodies, helper T cells switch the response on, killer T cells destroy infected cells, suppressor T cells switch the response off, and natural killer cells kill without being told which cell to attack.",
+          "ar": "تتكون خلايا الدم البيضاء في نخاع العظام وتُتم وتُخزن في الأعضاء الليمفاوية. فالغدة التيموسية خلف عظمة الثدي هي حيث تتعلم الخلايا التائية تمييز خلايا الجسم عن الغريبة، وتفرز هرمون الثيموسين. والطحال يرشح الدم ويزيل كرات الدم الحمراء التالفة. واللوزتان تحرسان مدخل الحلق، وبقع باير تحرس جدار الأمعاء. والعقد الليمفاوية الممتدة على الأوعية الليمفاوية تحتجز الميكروبات وتبدأ الاستجابة، ولهذا تتورم في العدوى. ومن خلايا الدم البيضاء تكون الخلايا الليمفاوية هي المتخصصة: فخلايا B تصنع الأجسام المضادة، وخلايا T المساعدة تشعل الاستجابة، والقاتلة تهدم الخلايا المصابة، والمثبطة تطفئ الاستجابة، والقاتلة الطبيعية تقتل دون أن يُقال لها أي خلية تهاجم.",
+          "arz": "خلايا الدم البيضا بتتكوّن في نخاع العضم وبتتم وتتخزن في الأعضاء الليمفاوية. الغدة التيموسية ورا عظمة الصدر هي المكان اللي الخلايا التائية بتتعلم فيه تفرق خلايا الجسم عن الغريبة، وبتفرز هرمون الثيموسين. والطحال بيرشح الدم وبيشيل كرات الدم الحمرا التالفة. واللوزتين بيحرسوا مدخل الحلق، وبقع باير بتحرس حيطة الأمعا. والعقد الليمفاوية الممتدة على الأوعية الليمفاوية بتحتجز الميكروبات وبتدي بداية الاستجابة، عشان كده بتتورّم في العدوى. ومن خلايا الدم البيضا الخلايا الليمفاوية هي المتخصصة: خلايا B بتصنع الأجسام المضادة، وخلايا T المساعدة بتشعل الاستجابة، والقاتلة بتهدم الخلايا المصابة، والمثبطة بتطفي الاستجابة، والقاتلة الطبيعية بتقتل من غير ما حد يقولها تهاجم أنهي خلية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A child has a swelling the size of a bean in the neck after a throat infection. Name the structure, say which cells are multiplying inside it and why the swelling is useful.",
+          "ar": "يظهر عند طفل تورم بحجم حبة الفول في الرقبة بعد التهاب في الحلق. سم التركيب، وبين أي الخلايا تتكاثر داخله ولماذا التورم مفيد.",
+          "arz": "طفل بيظهر عنده ورم بحجم حبة الفول في رقبته بعد التهاب حلق. سمّي التركيب، وقول أنهي خلايا بتتكاثر جواه وليه التورم مفيد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A lymph node is a filter with an army inside it; swelling is the army growing, not the disease spreading.",
+          "ar": "العقدة الليمفاوية مرشح وفيها جيش، والتورم نمو الجيش لا انتشار المرض.",
+          "arz": "العقدة الليمفاوية مرشح وجواها جيش، والتورم نمو الجيش مش انتشار المرض."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u4.l3",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u4",
+    "sortOrder": 3,
+    "title": {
+      "en": "Macrophages, helper chemicals and antibodies",
+      "ar": "البلعميات والمواد المساعدة والأجسام المضادة",
+      "arz": "البلعميات والمواد المساعدة والأجسام المضادة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe how a macrophage presents a microbe and how the five kinds of antibody work."
+      ],
+      "ar": [
+        "يصف كيف تعرض البلعمية الميكروب وكيف تعمل الأنماط الخمسة للأجسام المضادة."
+      ],
+      "arz": [
+        "بيوصف إزاي البلعمية بتعرض الميكروب وإزاي الأنماط الخمسة للأجسام المضادة بتشتغل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A macrophage is a large white cell that takes a microbe in and digests it, and then displays a piece of it on its surface, where a helper T cell can read it. The helper cell answers by releasing chemical messengers: chemokines call more white cells to the spot, interleukins make other cells multiply, the complement chain drills holes in bacterial walls, and interferons make neighbouring cells resist a virus. An antibody is a protein shaped like the letter Y, made of four chains, with two identical gripping ends that fit one antigen exactly. The body makes five kinds: the commonest in the blood, the one in secretions, the large one made first in an infection, the one fixed to mast cells in allergy, and the one on the surface of B cells. Antibodies neutralise a toxin, clump microbes together, precipitate soluble antigen, break the microbe open with complement, and mark it for a phagocyte.",
+          "ar": "البلعمية خلية بيضاء كبيرة تبتلع الميكروب وتهضمه، ثم تعرض قطعة منه على سطحها حيث تقرأها خلية تائية مساعدة. وتجيب الخلية المساعدة بإطلاق رسائل كيميائية: الكيموكينات تدعو مزيدًا من الخلايا البيضاء إلى الموضع، والإنترلوكينات تجعل خلايا أخرى تتكاثر، وسلسلة المتممات تحفر ثقوبًا في جدر البكتيريا، والإنترفيرونات تجعل الخلايا المجاورة تقاوم الفيروس. والجسم المضاد بروتين في شكل حرف Y مكون من أربع سلاسل، وله طرفان متماثلان يطابق كل منهما مولد ضد واحدًا بدقة. ويصنع الجسم خمسة أنماط: أكثرها في الدم، ونمط في الإفرازات، ونمط كبير يتكون أولًا في العدوى، ونمط يثبت على الخلايا الصارية في الحساسية، ونمط على سطح خلايا B. وتعادل الأجسام المضادة السم، وتلزق الميكروبات معًا، وترسب المولد الذائب، وتفتح الميكروب بالمتممات، وتضع عليه علامة للبلعمية.",
+          "arz": "البلعمية خلية بيضا كبيرة بتبلع الميكروب وتهضمه، وبعدين بتعرض قطعة منه على سطحها عشان خلية تائية مساعدة تقراها. والخلية المساعدة بترد بإطلاق رسايل كيميائية: الكيموكينات بتنده خلايا بيضا أكتر للمكان، والإنترلوكينات بتخلي خلايا تانية تتكاثر، وسلسلة المتممات بتحفر خروق في حيطان البكتيريا، والإنترفيرونات بتخلي الخلايا المجاورة تقاوم الفيروس. والجسم المضاد بروتين على شكل حرف Y من أربع سلاسل، وليه طرفين متشابهين كل واحد يطابق مولد ضد واحد بالظبط. والجسم بيصنع خمس أنماط: أكترهم في الدم، ونمط في الإفرازات، ونمط كبير بيتكوّن الأول في العدوى، ونمط بيثبت على الخلايا الصارية في الحساسية، ونمط على سطح خلايا B. والأجسام المضادة بتعادل السم، وبتلزق الميكروبات ببعض، وبترسب المولد الذائب، وبتفتح الميكروب بالمتممات، وبتحط عليه علامة للبلعمية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A patient is given a drug that stops macrophages from displaying pieces of the microbe. Predict what fails next and why the failure is not in the macrophage alone.",
+          "ar": "يُعطى مريض دواء يمنع البلعميات من عرض قطع الميكروب. توقع ما يفشل بعد ذلك ولماذا لا يكون الفشل في البلعمية وحدها.",
+          "arz": "مريض بياخد دوا بيمنع البلعميات تعرض قطع الميكروب. توقّع إيه اللي هيفشل بعد كده وليه الفشل مش في البلعمية لوحدها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The macrophage reads the enemy and the helper cell calls the army; neither does the other job.",
+          "ar": "البلعمية تقرأ العدو والخلية المساعدة تستدعي الجيش، ولا واحدة تؤدي عمل الأخرى.",
+          "arz": "البلعمية بتقرا العدو والخلية المساعدة بتنده الجيش، ولا واحدة بتعمل شغل التانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u4.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u4.l4",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u4",
+    "sortOrder": 4,
+    "title": {
+      "en": "Natural immunity",
+      "ar": "المناعة الطبيعية",
+      "arz": "المناعة الطبيعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the two lines of natural immunity and the signs of inflammation."
+      ],
+      "ar": [
+        "يصف خطي المناعة الطبيعية وعلامات الالتهاب."
+      ],
+      "arz": [
+        "بيوصف خطين المناعة الطبيعية وعلامات الالتهاب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Natural immunity is there from birth, works the same against every microbe and does not improve with practice. Its first line is the cover of the body: the skin, the wax of the ear, the tears that wash the eye, the mucus that lines the air passages and traps dust, the saliva, and the acid of the stomach that kills what is swallowed. Its second line works once a microbe has got through. The damaged tissue and the white cells release histamine, which widens the small blood vessels, so more blood arrives and more white cells leave it. The patch becomes red, hot, swollen and painful, and this is inflammation. A high temperature is part of the same answer, because many microbes work badly at the higher heat.",
+          "ar": "المناعة الطبيعية موجودة منذ الولادة، وتعمل العمل نفسه ضد كل ميكروب، ولا تتحسن بالتمرين. وخطها الأول غلاف الجسم: الجلد، وصملاخ الأذن، والدموع التي تغسل العين، والمخاط الذي يبطن المسالك الهوائية ويحتجز الغبار، واللعاب، وحمض المعدة الذي يقتل ما يُبلع. وخطها الثاني يعمل بعد نفاذ الميكروب. فالنسيج التالف وخلايا الدم البيضاء تفرز الهيستامين الذي يوسع الأوعية الدموية الصغيرة، فيصل دم أكثر وتخرج منه خلايا بيضاء أكثر. فيصير الموضع أحمر حارًا متورمًا مؤلمًا، وهذا هو الالتهاب. وارتفاع الحرارة جزء من الجواب نفسه، لأن كثيرًا من الميكروبات يعمل عملًا سيئًا في الحرارة الأعلى.",
+          "arz": "المناعة الطبيعية موجودة من الولادة، وبتشتغل نفس الشغل ضد كل ميكروب، وما بتتحسنش بالتمرين. وخطها الأول غلاف الجسم: الجلد، وصملاخ الودن، والدموع اللي بتغسل العين، والمخاط اللي بيبطّن المسالك الهوائية وبيحتجز التراب، واللعاب، وحمض المعدة اللي بيقتل اللي بيتبلع. وخطها التاني بيشتغل بعد ما الميكروب ينفذ. فالنسيج التالف وخلايا الدم البيضا بتفرز الهيستامين اللي بيوسع الأوعية الدموية الصغيرة، فبيوصل دم أكتر وبتخرج منه خلايا بيضا أكتر. فالمكان بيبقى أحمر وسخن ومتورّم ومؤلم، وده الالتهاب. وطلوع الحرارة جزء من نفس الجواب، لأن ميكروبات كتير شغلها بيبقى وحش في الحرارة الأعلى."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A child gets a splinter and the skin around it becomes red, hot and painful within hours. Explain each of the three signs by what happens in the small blood vessels.",
+          "ar": "يدخل شظية في جلد طفل فيصير الجلد حولها أحمر حارًا مؤلمًا في ساعات. فسر كل علامة من الثلاث بما يحدث في الأوعية الدموية الصغيرة.",
+          "arz": "شظية بتدخل جلد طفل فبيبقى الجلد حواليها أحمر وسخن ومؤلم في كام ساعة. فسّر كل علامة من التلاتة باللي بيحصل في الأوعية الدموية الصغيرة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The first line keeps microbes out; the second makes the place hot, red and crowded once they are in.",
+          "ar": "الخط الأول يمنع دخول الميكروب، والثاني يجعل الموضع حارًا أحمر مزدحمًا بعد دخوله.",
+          "arz": "الخط الأول بيمنع دخول الميكروب، والتاني بيخلي المكان سخن وأحمر ومزدحم بعد ما يدخل."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u4.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u4.l5",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u4",
+    "sortOrder": 5,
+    "title": {
+      "en": "Acquired immunity and its stages",
+      "ar": "المناعة المكتسبة ومراحلها",
+      "arz": "المناعة المكتسبة ومراحلها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish the humoral from the cellular answer and explain the primary and secondary responses."
+      ],
+      "ar": [
+        "يفرق بين الاستجابة الخلطية والخلوية ويفسر الاستجابتين الأولية والثانوية."
+      ],
+      "arz": [
+        "بيفرق بين الاستجابة الخلطية والخلوية ويفسّر الاستجابتين الأولية والثانوية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Acquired immunity is built against one particular microbe and it remembers it. It has two arms. In the humoral arm a B cell that meets its antigen multiplies into cells that pour antibodies into the blood and lymph, and these antibodies deal with microbes that are outside the cells. In the cellular arm a helper T cell that has read the antigen releases cytokines that set the killer T cells working, and these destroy the body own cells that a virus has taken over, because antibodies cannot reach inside a cell. A suppressor T cell then damps the answer down when the microbe is gone. The first meeting gives a slow primary response; the memory cells left behind give a much faster and stronger secondary response at the next meeting, which is exactly what a vaccine uses.",
+          "ar": "المناعة المكتسبة تُبنى ضد ميكروب بعينه وتتذكره. ولها جناحان: في الجناح الخلطي تتكاثر خلية B التي قابلت مولدها إلى خلايا تصب أجسامًا مضادة في الدم واللمف، وهذه الأجسام تتعامل مع الميكروبات خارج الخلايا. وفي الجناح الخلوي تفرز خلية T مساعدة قرأت المولد سيتوكينات تشغّل الخلايا التائية القاتلة، وهذه تهدم خلايا الجسم التي استولى عليها فيروس، لأن الأجسام المضادة لا تصل إلى داخل الخلية. ثم تخفف خلية T مثبطة الجواب بعد زوال الميكروب. فاللقاء الأول يعطي استجابة أولية بطيئة، وخلايا الذاكرة الباقية تعطي استجابة ثانوية أسرع وأقوى كثيرًا في اللقاء التالي، وهذا بالضبط ما يستخدمه اللقاح.",
+          "arz": "المناعة المكتسبة بتتبني ضد ميكروب معين وبتفتكره. وليها جناحين: في الجناح الخلطي خلية B اللي قابلت مولدها بتتكاثر لخلايا بتصب أجسام مضادة في الدم واللمف، والأجسام دي بتتعامل مع الميكروبات اللي برة الخلايا. وفي الجناح الخلوي خلية T مساعدة قرأت المولد بتفرز سيتوكينات بتشغّل الخلايا التائية القاتلة، ودي بتهدم خلايا الجسم اللي فيروس استولى عليها، لأن الأجسام المضادة ما بتوصلش لجوه الخلية. وبعدين خلية T مثبطة بتهدي الجواب لما الميكروب يروح. فاللقاء الأول بيدي استجابة أولية بطيئة، وخلايا الذاكرة اللي بتفضل بتدي استجابة ثانوية أسرع وأقوى بكتير في اللقاء اللي بعده، وده بالظبط اللي اللقاح بيستخدمه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A virus hides inside liver cells where antibodies cannot reach. Explain which arm of acquired immunity must deal with it and why the other arm cannot.",
+          "ar": "يتخفى فيروس داخل خلايا الكبد حيث لا تصل الأجسام المضادة. فسر أي جناح من المناعة المكتسبة يجب أن يتعامل معه ولماذا لا يستطيع الجناح الآخر.",
+          "arz": "فيروس بيتخبى جوه خلايا الكبد حيث الأجسام المضادة ما بتوصلش. فسّر أنهي جناح من المناعة المكتسبة لازم يتعامل معاه وليه الجناح التاني ما يقدرش."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Antibodies work in the blood and lymph; a microbe inside a cell must be dealt with by a killer T cell.",
+          "ar": "الأجسام المضادة تعمل في الدم واللمف، والميكروب داخل الخلية لابد أن تتعامل معه خلية تائية قاتلة.",
+          "arz": "الأجسام المضادة بتشتغل في الدم واللمف، والميكروب جوه الخلية لازم تتعامل معاه خلية تائية قاتلة."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u4.l5.quiz"
     ],
     "review": {
       "status": "draft",
@@ -254,19 +1866,19 @@
     "unitId": "biology.prep3.u5",
     "sortOrder": 1,
     "title": {
-      "en": "The nuclear DNA and genetic information",
-      "ar": "الحمض النووي DNA والمعلومات الوراثية",
-      "arz": "الحمض النووي DNA والمعلومات الوراثية"
+      "en": "The evidence that DNA carries the genes",
+      "ar": "الأدلة على أن DNA هو المادة الوراثية",
+      "arz": "الأدلة على أن DNA هو المادة الوراثية"
     },
     "learningObjectives": {
       "en": [
-        "Describe the DNA molecule and how it copies itself."
+        "Describe the three experiments that showed the genetic material is DNA."
       ],
       "ar": [
-        "يصف جزيء DNA وكيف ينسخ نفسه."
+        "يصف التجارب الثلاث التي بينت أن المادة الوراثية هي DNA."
       ],
       "arz": [
-        "بيوصف جزيء DNA وإزاي بينسخ نفسه."
+        "بيوصف التلات تجارب اللي بينت إن المادة الوراثية هي DNA."
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -275,18 +1887,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "DNA is a double chain twisted into a spiral, and each unit of it is a phosphate, a sugar and one of four bases. The bases pair in a fixed way, so each strand can serve as a pattern for the other, which is how the molecule copies itself before a cell divides. A gene is a stretch of the chain that carries the information for one trait, and a change in its bases is a mutation.",
-          "ar": "DNA سلسلتان ملتفتان في صورة حلزون، ووحدته فوسفات وسكر وقاعدة من أربع قواعد. وتتقابل القواعد تقابلًا ثابتًا، فتصلح كل سلسلة قالبًا للأخرى، وبهذا ينسخ الجزيء نفسه قبل انقسام الخلية. والجين قطعة من السلسلة تحمل معلومات صفة واحدة، وتغير قواعده طفرة.",
-          "arz": "DNA سلسلتين ملتفتين في شكل حلزون، ووحدته فوسفات وسكر وقاعدة من أربع قواعد. والقواعد بتتقابل بشكل ثابت، فكل سلسلة بتصلح قالب للتانية، وبكده الجزيء بينسخ نفسه قبل انقسام الخلية. والجين قطعة من السلسلة شايلة معلومات صفة واحدة، وتغير قواعده طفرة."
+          "en": "For a long time the proteins were the favourite, because they are made of twenty different units while DNA is made of four. Griffith gave the first clue in 1928: a harmless kind of pneumonia bacterium and a deadly kind that had been killed by heat were injected together, and the mice died with living deadly bacteria in them, so something from the dead cells had changed the harmless ones. Avery, MacLeod and McCarty then took the cell extract and destroyed one component at a time; destroying the protein changed nothing, while destroying the DNA stopped the change, so the DNA was the carrier. Hershey and Chase settled it in 1952: they grew a virus in bacteria fed with radioactive phosphorus, which goes into DNA, or radioactive sulphur, which goes into protein, and only the phosphorus entered the next bacteria.",
+          "ar": "ظلت البروتينات هي المرشح المفضل زمنًا طويلًا، لأنها مبنية من عشرين وحدة مختلفة بينما DNA مبني من أربع. وقد أعطى جريفيث أول دليل سنة 1928: حُقن نوع غير ضار من بكتيريا الالتهاب الرئوي مع نوع قاتل قُتل بالحرارة، فماتت الفئران وفيها بكتيريا قاتلة حية، فشيء من الخلايا الميتة غيّر الخلايا غير الضارة. ثم أخذ أفري وماكلويد وماكارتي خلاصة الخلايا وأهلكوا مكونًا واحدًا في كل مرة: إهلاك البروتين لم يغير شيئًا، أما إهلاك DNA فأوقف التغير، فكان DNA هو الحامل. وحسم هيرشي وتشيس الأمر سنة 1952: نمّيا فيروسًا في بكتيريا غذيت بفوسفور مشع يدخل في DNA، أو بكبريت مشع يدخل في البروتين، فلم يدخل البكتيريا التالية إلا الفوسفور.",
+          "arz": "البروتينات فضلت المرشح المفضل فترة طويلة، لأنها معمولة من عشرين وحدة مختلفة بينما DNA معمول من أربع. وجريفيث إدى أول دليل سنة 1928: اتحقن نوع مش ضار من بكتيريا الالتهاب الرئوي مع نوع قاتل اتقتل بالحرارة، فماتت الفئران وفيها بكتيريا قاتلة حية، يعني حاجة من الخلايا الميتة غيرت الخلايا اللي مش ضارة. وبعدين أفري وماكلويد وماكارتي خدوا خلاصة الخلايا ودمّروا مكون واحد كل مرة: تدمير البروتين ما غيّرش حاجة، أما تدمير DNA فوقف التغير، فكان DNA هو الحامل. وهيرشي وتشيس حسموا الموضوع سنة 1952: نمّوا فيروس في بكتيريا اتغذت بفوسفور مشع بيدخل في DNA، أو بكبريت مشع بيدخل في البروتين، فما دخلش البكتيريا اللي بعدها غير الفوسفور."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "One strand of a DNA segment reads A T G C. Write the bases of the other strand and explain the rule you used.",
-          "ar": "إحدى سلسلتي قطعة DNA تقرأ A T G C. اكتب قواعد السلسلة الأخرى وفسر القاعدة التي استخدمتها.",
-          "arz": "سلسلة من الاتنين في قطعة DNA بتقرا A T G C. اكتب قواعد السلسلة التانية وفسّر القاعدة اللي استخدمتها."
+          "en": "A student repeats the Griffith experiment but adds an enzyme that destroys DNA to the heat-killed extract. Predict the result and say which earlier experiment is supported.",
+          "ar": "يعيد طالب تجربة جريفيث لكنه يضيف إلى الخلاصة المقتولة بالحرارة إنزيمًا يهدم DNA. توقع النتيجة وبين أي تجربة سابقة يدعمها ذلك.",
+          "arz": "طالب بيعيد تجربة جريفيث بس بيضيف للخلاصة المقتولة بالحرارة إنزيم بيهدم DNA. توقّع النتيجة وقول ده بيدعم أنهي تجربة سابقة."
         }
       },
       {
@@ -294,14 +1906,200 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The sugar of DNA is deoxyribose, while RNA carries ribose.",
-          "ar": "سكر DNA هو الديوكسي رايبوز، أما RNA فيحمل الرايبوز.",
-          "arz": "سكر DNA هو الديوكسي رايبوز، أما RNA فبيشيل الرايبوز."
+          "en": "The test of a genetic material is whether removing it stops inheritance, and whether it is the thing that enters the next cell.",
+          "ar": "اختبار المادة الوراثية هو: هل إزالتها توقف التوريث، وهل هي الشيء الذي يدخل الخلية التالية.",
+          "arz": "اختبار المادة الوراثية هو: هل إزالتها بتوقف التوريث، وهل هي الحاجة اللي بتدخل الخلية اللي بعدها."
         }
       }
     ],
     "quizIds": [
       "biology.prep3.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u5.l2",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "The structure of DNA, its replication and its repair",
+      "ar": "تركيب DNA وتضاعفه وإصلاح عيوبه",
+      "arz": "تركيب DNA وتضاعفه وإصلاح عيوبه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the double helix and the rule of base pairing, and explain semiconservative replication."
+      ],
+      "ar": [
+        "يصف اللولب المزدوج وقاعدة ارتباط القواعد ويفسر التضاعف النصفي المحافظ."
+      ],
+      "arz": [
+        "بيوصف اللولب المزدوج وقاعدة ارتباط القواعد ويفسّر التضاعف النصفي المحافظ."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "DNA is two long strands wound round each other in a double helix. Each strand is a chain of nucleotides, and each nucleotide is a sugar called deoxyribose, a phosphate and one of four bases: adenine, thymine, guanine and cytosine. The two strands are held by hydrogen bonds between the bases, and the pairing is fixed: adenine always faces thymine, and guanine always faces cytosine. That rule is what allows a copy to be made. The two strands separate, each one acts as a pattern, and an enzyme adds the matching nucleotides to build a new partner for it, so each new molecule is one old strand plus one new one, which is why the copying is called semiconservative. A second set of enzymes patrols the new DNA and cuts out a wrong base, because an error left in place becomes a mutation.",
+          "ar": "DNA خيطان طويلان ملتفان حول بعضهما في لولب مزدوج. وكل خيط سلسلة من نيوكليوتيدات، وكل نيوكليوتيد سكر يسمى ديوكسي ريبوز وفوسفات وقاعدة من أربع: الأدينين والثايمين والجوانين والسيتوزين. ويشد الخيطين روابط هيدروجينية بين القواعد، والارتباط ثابت: الأدينين يقابل الثايمين دائمًا، والجوانين يقابل السيتوزين دائمًا. وهذه القاعدة هي التي تتيح عمل نسخة. فينفصل الخيطان، ويعمل كل منهما قالبًا، ويضيف إنزيم النيوكليوتيدات المطابقة ليبني له شريكًا جديدًا، فتكون كل جزيئة جديدة خيطًا قديمًا وخيطًا جديدًا، ولهذا يسمى التضاعف نصفي المحافظة. وطائفة ثانية من الإنزيمات تجوب DNA الجديد وتقتلع القاعدة الخاطئة، لأن خطأ يبقى في مكانه يصير طفرة.",
+          "arz": "DNA خيطين طويلين ملتفين حوالين بعض في لولب مزدوج. وكل خيط سلسلة نيوكليوتيدات، وكل نيوكليوتيد سكر اسمه ديوكسي ريبوز وفوسفات وقاعدة من أربع: الأدينين والثايمين والجوانين والسيتوزين. والخيطين متمسكين بروابط هيدروجينية بين القواعد، والارتباط ثابت: الأدينين بيقابل الثايمين دايمًا، والجوانين بيقابل السيتوزين دايمًا. والقاعدة دي هي اللي بتخلي عمل نسخة ممكن. فالخيطين بينفصلوا، وكل واحد بيبقى قالب، وإنزيم بيضيف النيوكليوتيدات المطابقة عشان يبني له شريك جديد، فكل جزيء جديد خيط قديم وخيط جديد، عشان كده التضاعف اسمه نصفي المحافظة. وفيه طايفة تانية من الإنزيمات بتلف على DNA الجديد وتشيل القاعدة الغلط، لأن خطأ بيفضل مكانه بيبقى طفرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A sample of DNA is found to contain 30 per cent adenine. Work out the percentage of thymine, guanine and cytosine, and explain the step you used.",
+          "ar": "وُجد في عينة DNA نسبة 30 في المئة من الأدينين. احسب نسبة الثايمين والجوانين والسيتوزين، وفسر الخطوة التي استخدمتها.",
+          "arz": "اتلاقى في عينة DNA نسبة 30 في المية أدينين. احسب نسبة الثايمين والجوانين والسيتوزين، وفسّر الخطوة اللي استخدمتها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "One strand is the pattern for the other, which is why the percentages of A and T, and of G and C, always match.",
+          "ar": "أحد الخيطين قالب للآخر، ولهذا تتساوى دائمًا نسب A و T ونسب G و C.",
+          "arz": "خيط من الاتنين قالب للتاني، عشان كده نسب A و T ونسب G و C بتتساوى دايمًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u5.l3",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u5",
+    "sortOrder": 3,
+    "title": {
+      "en": "How DNA is packed, and what the genome is",
+      "ar": "تكاثف DNA والمحتوى الجيني",
+      "arz": "تكاثف DNA والمحتوى الجيني"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a very long DNA molecule is packed into a nucleus and what the genome and a promoter are."
+      ],
+      "ar": [
+        "يفسر كيف يُحزم جزيء DNA الطويل جدًا داخل النواة وما المحتوى الجيني والمحفز."
+      ],
+      "arz": [
+        "بيفسّر إزاي جزيء DNA الطويل جدًا بيتحزم جوه النواة وإيه المحتوى الجيني والمحفز."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The DNA of one human cell would be about two metres long if it were stretched out, so it must be packed. It winds round balls of protein called histones, about two turns to each ball, and the bead so formed is a nucleosome. The string of beads is coiled again and again, and by the time the cell divides the whole has been folded into the short thick bodies we call chromosomes. In a bacterium the DNA is different: it is one circular molecule lying free in the cytoplasm with no histones, and it carries small separate rings called plasmids that pass from one bacterium to another. The genome is all the genetic material an organism holds, and a promoter is the stretch of DNA in front of a gene where the copying enzyme lands and starts.",
+          "ar": "لو مُدّ DNA خلية بشرية واحدة لبلغ طوله نحو مترين، فلابد من حزمه. فهو يلتف حول كرات من بروتين يسمى الهيستونات، نحو لفّتين لكل كرة، والحبة الناتجة هي النيكليوسوم. ثم يُلَفّ شريط الحبات مرارًا، وحين تنقسم الخلية يكون الكل قد طُوي في أجسام قصيرة سميكة هي الكروموسومات. أما في البكتيريا فـ DNA مختلف: جزيء حلقي واحد حر في السيتوبلازم بلا هيستونات، ويحمل حلقات صغيرة منفصلة هي البلازميدات تنتقل من بكتيريا إلى أخرى. والمحتوى الجيني هو كل المادة الوراثية التي يحملها الكائن، والمحفز هو قطعة DNA أمام الجين يهبط عليها إنزيم النسخ فيبدأ.",
+          "arz": "لو مدّينا DNA خلية بشرية واحدة بيبقى طوله حوالي مترين، فلازم يتحزم. فهو بيلف حوالين كور من بروتين اسمه هيستونات، حوالي لفتين لكل كورة، والحبة اللي بتنتج هي النيكليوسوم. وبعدين شريط الحبات بيتلف مرات كتير، ولما الخلية تنقسم يكون الكل اتطوى في أجسام قصيرة تخينة هي الكروموسومات. أما في البكتيريا فـ DNA مختلف: جزيء حلقي واحد حر في السيتوبلازم من غير هيستونات، وشايل حلقات صغيرة منفصلة هي البلازميدات بتنتقل من بكتيريا لبكتيريا. والمحتوى الجيني هو كل المادة الوراثية اللي الكائن شايلها، والمحفز هو قطعة DNA قدام الجين إنزيم النسخ بيهبط عليها فيبدأ."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A bacterium receives a plasmid from another bacterium and begins to make a protein it could not make before. Explain where the new gene was and why no histone was involved.",
+          "ar": "تستقبل بكتيريا بلازميدًا من بكتيريا أخرى فتبدأ في تصنيع بروتين لم تكن تصنعه. فسر أين كان الجين الجديد ولماذا لم يكن للهيستونات دور.",
+          "arz": "بكتيريا بتاخد بلازميد من بكتيريا تانية فبتبدأ تصنع بروتين ما كانتش بتصنعه. فسّر الجين الجديد كان فين وليه الهيستونات مالها دور."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Packing is the answer to a two-metre molecule in a nucleus a few micrometres wide.",
+          "ar": "الحزم هو الجواب عن جزيء بطول مترين داخل نواة عرضها ميكرومترات قليلة.",
+          "arz": "الحزم هو الجواب عن جزيء طوله مترين جوه نواة عرضها ميكرومترات قليلة."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u5.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u5.l4",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u5",
+    "sortOrder": 4,
+    "title": {
+      "en": "Mutations",
+      "ar": "الطفرات",
+      "arz": "الطفرات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish gene mutations from chromosome mutations and say how a mutation can be neutral, harmful or useful."
+      ],
+      "ar": [
+        "يفرق بين الطفرات الجينية والكروموسومية ويبين كيف تكون الطفرة محايدة أو ضارة أو نافعة."
+      ],
+      "arz": [
+        "بيفرق بين الطفرات الجينية والكروموسومية ويقول إزاي الطفرة تكون محايدة أو ضارة أو نافعة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A mutation is a change in the amount or the arrangement of the genetic material, and it is copied on to every cell that descends from the changed one. A gene mutation changes the order of the bases in one gene: one base may be swapped for another, or one may be lost, or one may be inserted, and because the code is read three bases at a time, a loss shifts every codon after it. A chromosome mutation changes a whole chromosome: the number may change, as when one extra chromosome is present, or the structure may change by a piece being lost, doubled, turned round or moved to another chromosome. Mutations arise from mistakes in copying, from radiation, from chemicals and from some viruses. Most are neutral or harmful, a very few give an advantage, and all of them are the raw material of variation.",
+          "ar": "الطفرة تغير في كمية المادة الوراثية أو ترتيبها، وتُنسخ إلى كل خلية تنحدر من الخلية المتغيرة. والطفرة الجينية تغير ترتيب القواعد في جين واحد: فقد تُستبدل قاعدة بأخرى، أو تُفقد قاعدة، أو تُضاف قاعدة، ولأن الشفرة تُقرأ ثلاث قواعد في المرة فإن الفقد يزحزح كل كودون بعده. والطفرة الكروموسومية تغير كروموسومًا كاملًا: فقد يتغير العدد كوجود كروموسوم زائد، أو يتغير التركيب بفقد قطعة أو مضاعفتها أو قلبها أو نقلها إلى كروموسوم آخر. وتنشأ الطفرات من أخطاء النسخ، ومن الإشعاع، ومن المواد الكيميائية، ومن بعض الفيروسات. وأكثرها محايد أو ضار، وقليل جدًا منها يمنح ميزة، وكلها مادة التنوع الخام.",
+          "arz": "الطفرة تغيير في كمية المادة الوراثية أو ترتيبها، وبتتنسخ لكل خلية نازلة من الخلية اللي اتغيرت. والطفرة الجينية بتغير ترتيب القواعد في جين واحد: ممكن قاعدة تتبدل بقاعدة، أو قاعدة تضيع، أو قاعدة تتضاف، وعشان الشفرة بتتقرا تلات قواعد في المرة، الفقد بيزحزح كل كودون بعده. والطفرة الكروموسومية بتغير كروموسوم كامل: ممكن العدد يتغير زي وجود كروموسوم زايد، أو التركيب يتغير بفقد قطعة أو مضاعفتها أو قلبها أو نقلها لكروموسوم تاني. والطفرات بتيجي من أخطاء النسخ، ومن الإشعاع، ومن مواد كيميائية، ومن فيروسات معينة. وأكترها محايد أو ضار، وقليل جدًا منها بيدي ميزة، وكلها مادة التنوع الخام."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A gene loses one base near its beginning. Explain why the protein made from it is changed along its whole length and not only at one point.",
+          "ar": "يفقد جين قاعدة واحدة قرب بدايته. فسر لماذا يتغير البروتين الناتج منه على طوله كله لا في نقطة واحدة فقط.",
+          "arz": "جين بيفقد قاعدة واحدة قرب بدايته. فسّر ليه البروتين اللي بيتعمل منه بيتغير على طوله كله مش في نقطة واحدة بس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Reading in threes means one lost base shifts every codon that follows it.",
+          "ar": "القراءة ثلاثًا تعني أن قاعدة مفقودة تزحزح كل كودون بعدها.",
+          "arz": "القراءة تلاتات معناها إن قاعدة ضايعة بتزحزح كل كودون بعدها."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u5.l4.quiz"
     ],
     "review": {
       "status": "draft",
@@ -316,19 +2114,19 @@
     "unitId": "biology.prep3.u6",
     "sortOrder": 1,
     "title": {
-      "en": "Nucleic acids and protein synthesis",
-      "ar": "الأحماض النووية وتخليق البروتين",
-      "arz": "الأحماض النووية وتخليق البروتين"
+      "en": "Proteins and the three kinds of RNA",
+      "ar": "البروتينات وأنواع RNA",
+      "arz": "البروتينات وأنواع RNA"
     },
     "learningObjectives": {
       "en": [
-        "Follow the path from a gene to a protein."
+        "Say what a protein is built from and give the job of each kind of RNA."
       ],
       "ar": [
-        "يتتبع الطريق من الجين إلى البروتين."
+        "يبين مما يُبنى البروتين ويذكر وظيفة كل نوع من RNA."
       ],
       "arz": [
-        "بيتبع الطريق من الجين للبروتين."
+        "بيقول البروتين بيتبني من إيه ووظيفة كل نوع من RNA."
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -337,18 +2135,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "RNA differs from DNA in its sugar and in carrying one strand, and it works in three forms: a copy that carries the message out of the nucleus, a form that builds the ribosome, and a form that carries amino acids. The message is copied from the DNA in the nucleus, then read at the ribosome three bases at a time, and each triplet names one amino acid, so the chain is built in the order the gene sets. Genetic engineering moves a gene from one organism to another.",
-          "ar": "يختلف RNA عن DNA في سكره وفي أنه سلسلة واحدة، ويعمل في ثلاث صور: نسخة تحمل الرسالة خارج النواة، وصورة تبني الريبوسوم، وصورة تحمل الأحماض الأمينية. وتُنسخ الرسالة من DNA في النواة، ثم تُقرأ في الريبوسوم ثلاثة قواعد في المرة، وكل ثلاثية تحدد حمضًا أمينيًا، فتُبنى السلسلة بترتيب الجين. والهندسة الوراثية تنقل جينًا من كائن إلى آخر.",
-          "arz": "RNA بيختلف عن DNA في سكره وفي إنه سلسلة واحدة، وبيشتغل في تلات صور: نسخة بتحمل الرسالة برة النواة، وصورة بتبني الريبوسوم، وصورة بتحمل الأحماض الأمينية. والرسالة بتتنسخ من DNA في النواة، وبعدين بتتقرا في الريبوسوم تلات قواعد كل مرة، وكل ثلاثية بتحدد حمض أميني، فالسلسلة بتتبني بترتيب الجين. والهندسة الوراثية بتنقل جين من كائن لكائن تاني."
+          "en": "A protein is a chain of amino acids joined by peptide bonds, and the order of the amino acids decides what the protein can do. Structural proteins build the body, such as collagen and keratin, while functional proteins do the work, such as enzymes and hormones. The instructions for the order are held in DNA in the nucleus, but the building site is the ribosome in the cytoplasm, so a copy has to be carried out. That copy is RNA, a single strand with ribose sugar and uracil in place of thymine. Three kinds are made: messenger RNA carries the message from the gene to the ribosome, ribosomal RNA is part of the ribosome itself, and transfer RNA brings one amino acid at a time and reads the codon with its own three bases, the anticodon.",
+          "ar": "البروتين سلسلة من أحماض أمينية تربطها روابط ببتيدية، وترتيب الأحماض هو الذي يحدد ما يستطيع البروتين فعله. فالبروتينات التركيبية تبني الجسم كالكولاجين والكيراتين، والوظيفية تؤدي العمل كالإنزيمات والهرمونات. والتعليمات الخاصة بالترتيب محفوظة في DNA داخل النواة، أما موقع البناء فهو الريبوسوم في السيتوبلازم، فلابد من نقل نسخة إلى الخارج. وتلك النسخة هي RNA، وهو خيط واحد بسكر الريبوز واليوراسيل بدل الثايمين. ويُصنع منه ثلاثة أنواع: الرسول يحمل الرسالة من الجين إلى الريبوسوم، والريبوسومي جزء من الريبوسوم نفسه، والناقل يجلب حمضًا أمينيًا واحدًا في المرة ويقرأ الكودون بقواعده الثلاث، وهي مضاد الكودون.",
+          "arz": "البروتين سلسلة أحماض أمينية بتربطها روابط ببتيدية، وترتيب الأحماض هو اللي بيحدد البروتين يقدر يعمل إيه. البروتينات التركيبية بتبني الجسم زي الكولاجين والكيراتين، والوظيفية بتعمل الشغل زي الإنزيمات والهرمونات. والتعليمات بتاعة الترتيب محفوظة في DNA جوه النواة، أما مكان البناء فهو الريبوسوم في السيتوبلازم، فلازم نسخة تتنقل لبرة. والنسخة دي هي RNA، خيط واحد بسكر الريبوز واليوراسيل بدل الثايمين. وبيتصنع منه تلات أنواع: الرسول بيشيل الرسالة من الجين للريبوسوم، والريبوسومي جزء من الريبوسوم نفسه، والناقل بيجيب حمض أميني واحد في المرة وبيقرا الكودون بقواعده التلاتة، وهي مضاد الكودون."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A cell stops making one protein after a drug blocks the ribosomes. Explain which step of protein synthesis was stopped and why the message itself was not the problem.",
-          "ar": "توقف خلية عن تصنيع بروتين بعد أن أوقف دواء الريبوسومات. فسر أي خطوة توقفت ولماذا لم تكن الرسالة نفسها المشكلة.",
-          "arz": "خلية بطلت تصنع بروتين بعد ما دواء وقف الريبوسومات. فسّر أنهي خطوة اتوقفت وليه الرسالة نفسها ما كانتش المشكلة."
+          "en": "A cell is given a substance that blocks the transfer RNA from carrying its amino acid. Predict which step of protein building stops and why the messenger RNA is still made.",
+          "ar": "تُعطى خلية مادة تمنع RNA الناقل من حمل حمضه الأميني. توقع أي خطوة من بناء البروتين تتوقف ولماذا يظل RNA الرسول يُصنع.",
+          "arz": "خلية بتاخد مادة بتمنع RNA الناقل من إنه يشيل حمضه الأميني. توقّع أنهي خطوة من بناء البروتين بتقف وليه RNA الرسول بيتصنع برضه."
         }
       },
       {
@@ -356,14 +2154,200 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The transfer form matches an amino acid to the triplet it reads.",
-          "ar": "الصورة الناقلة تطابق حمضًا أمينيًا مع الثلاثية التي تقرأها.",
-          "arz": "الصورة الناقلة بتطابق حمض أميني مع الثلاثية اللي بتقراها."
+          "en": "DNA stays in the nucleus and RNA is the working copy that leaves it.",
+          "ar": "DNA يبقى في النواة وRNA هو النسخة العاملة التي تخرج منها.",
+          "arz": "DNA بيفضل في النواة وRNA هو النسخة الشغالة اللي بتخرج منها."
         }
       }
     ],
     "quizIds": [
       "biology.prep3.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u6.l2",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u6",
+    "sortOrder": 2,
+    "title": {
+      "en": "The genetic code and protein synthesis",
+      "ar": "الشفرة الوراثية وتخليق البروتين",
+      "arz": "الشفرة الوراثية وتخليق البروتين"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why the code is read in threes and follow translation at the ribosome."
+      ],
+      "ar": [
+        "يفسر لماذا تُقرأ الشفرة ثلاثًا ويتتبع الترجمة عند الريبوسوم."
+      ],
+      "arz": [
+        "بيفسّر ليه الشفرة بتتقرا تلاتات ويتتبع الترجمة عند الريبوسوم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The message is written in four letters, and a protein needs twenty amino acids, so one letter cannot name one amino acid and two letters give only sixteen combinations. Three letters give sixty four combinations, which is more than enough, and the code is therefore read as triplets called codons. Sixty one of them name an amino acid, one is the start codon AUG, and three are stop codons that end the chain. The code is almost the same in every living thing, which is why a human gene can be read by a bacterium. At the ribosome the messenger is held and the transfer RNAs arrive in turn, each reading the codon with its anticodon. The ribosome joins the amino acids with peptide bonds, then moves one codon along, and a single messenger is often read by several ribosomes at once.",
+          "ar": "الرسالة مكتوبة بأربعة حروف، والبروتين يحتاج عشرين حمضًا أمينيًا، فالحرف الواحد لا يكفي لتسمية حمض، والحرفان يعطيان ست عشرة تركيبة فقط. أما ثلاثة حروف فتعطي أربعًا وستين تركيبة، وهي أكثر من الكفاية، ولذلك تُقرأ الشفرة ثلاثيات تسمى كودونات. منها واحد وستون تسمي حمضًا أمينيًا، وواحد هو كودون البدء AUG، وثلاثة كودونات وقف تنهي السلسلة. والشفرة تكاد تكون واحدة في كل كائن حي، ولهذا يستطيع جين بشري أن يُقرأ في بكتيريا. وعند الريبوسوم يُمسك الرسول وتأتي جزيئات RNA الناقل واحدًا بعد آخر، ويقرأ كل منها الكودون بمضاد كودونه. ويصل الريبوسوم الأحماض الأمينية بروابط ببتيدية ثم يتحرك كودونًا واحدًا، وكثيرًا ما يقرأ رسول واحد عدة ريبوسومات في وقت واحد.",
+          "arz": "الرسالة مكتوبة بأربع حروف، والبروتين محتاج عشرين حمض أميني، فالحرف الواحد ما يكفيش لتسمية حمض، والحرفين بيدوا ستاشر تركيبة بس. أما تلات حروف فبيدوا أربعة وستين تركيبة، وهي أكتر من الكفاية، عشان كده الشفرة بتتقرا تلاتات اسمها كودونات. منها واحد وستين بتسمي حمض أميني، وواحد هو كودون البدء AUG، وتلاتة كودونات وقف بتنهي السلسلة. والشفرة تقريبًا واحدة في كل كائن حي، عشان كده جين بشري ممكن يتقرا في بكتيريا. وعند الريبوسوم الرسول بيتمسك وجزيئات RNA الناقل بتيجي واحد ورا التاني، وكل واحد بيقرا الكودون بمضاد كودونه. والريبوسوم بيوصل الأحماض الأمينية بروابط ببتيدية وبعدين بيتحرك كودون واحد، وكثير من الأوقات رسول واحد بتقراه كذا ريبوسوم في نفس الوقت."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A messenger RNA is 300 bases long including the stop codon. Work out the greatest number of amino acids in the protein it can make, and explain why the answer is not 300.",
+          "ar": "طول RNA الرسول 300 قاعدة بما فيها كودون الوقف. احسب أكبر عدد من الأحماض الأمينية في البروتين الذي يمكن أن يصنعه، وفسر لماذا لا تكون الإجابة 300.",
+          "arz": "طول RNA الرسول 300 قاعدة ومنهم كودون الوقف. احسب أكبر عدد أحماض أمينية في البروتين اللي ممكن يعمله، وفسّر ليه الإجابة مش 300."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Three bases name one amino acid, so divide the length by three and stop at the stop codon.",
+          "ar": "ثلاث قواعد تسمي حمضًا أمينيًا واحدًا، فاقسم الطول على ثلاثة وتوقف عند كودون الوقف.",
+          "arz": "تلات قواعد بتسمي حمض أميني واحد، فاقسم الطول على تلاتة وقف عند كودون الوقف."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u6.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u6.l3",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u6",
+    "sortOrder": 3,
+    "title": {
+      "en": "Molecular technology: hybridisation",
+      "ar": "التكنولوجيا الجزيئية وتهجين DNA",
+      "arz": "التكنولوجيا الجزيئية وتهجين DNA"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what DNA hybridisation is and give two uses that depend on it."
+      ],
+      "ar": [
+        "يفسر ما تهجين DNA ويذكر استخدامين يعتمدان عليه."
+      ],
+      "arz": [
+        "بيفسّر إيه تهجين DNA ويقول استخدامين بيعتمدوا عليه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Molecular technology means working on the genetic material itself instead of on the whole organism. The basic tool is hybridisation: because adenine always pairs with thymine and guanine with cytosine, a short labelled single strand will join only to a strand whose bases match it. If a sample holds a matching sequence, the label shows it, so a particular gene can be looked for in a mixture. This is how a probe finds the gene of a disease in a patient sample, how two samples are compared to see how alike their DNA is, and how the presence of a microbe is confirmed without growing it in a dish.",
+          "ar": "التكنولوجيا الجزيئية تعني العمل على المادة الوراثية نفسها لا على الكائن كله. والأداة الأساسية هي التهجين: فلأن الأدينين يقابل الثايمين دائمًا والجوانين يقابل السيتوزين، فإن خيطًا مفردًا قصيرًا موسومًا يرتبط فقط بخيط تطابق قواعده. فإن حملت العينة تسلسلًا مطابقًا ظهر الوسم، فيمكن البحث عن جين بعينه في خليط. وبهذا يجد المسبار جين مرض في عينة مريض، وتُقارن عينتان لمعرفة مدى تشابه DNA فيهما، ويُتأكد من وجود ميكروب دون تنميته في طبق.",
+          "arz": "التكنولوجيا الجزيئية معناها الشغل على المادة الوراثية نفسها مش على الكائن كله. والأداة الأساسية هي التهجين: عشان الأدينين بيقابل الثايمين دايمًا والجوانين بيقابل السيتوزين، فخيط مفرد قصير موسوم بيرتبط بس بخيط قواعده بتطابقه. فلو العينة فيها تسلسل مطابق الوسم بيبان، فممكن ندور على جين معين في خليط. وبكده المسبار بيلاقي جين مرض في عينة مريض، وبيتقارن عينتين لمعرفة قد إيه DNA فيهم متشابه، وبيتأكد من وجود ميكروب من غير ما ننميه في طبق."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two samples of DNA are heated so the strands separate, then mixed and cooled. The amount of double strand that forms is high for one pair of samples and low for another. Explain what the difference measures.",
+          "ar": "تُسخَّن عينتان من DNA فينفصل الخيطان، ثم تُخلطان وتُبرَّدان. فتكون كمية الخيط المزدوج المتكونة عالية في زوج من العينات ومنخفضة في زوج آخر. فسر ما يقيسه هذا الفرق.",
+          "arz": "عينتين DNA بيتسخنوا فخيطهم بينفصل، وبعدين بيتخلطوا ويتبردوا. فكمية الخيط المزدوج اللي بتتكون عالية في زوج من العينات وواطية في زوج تاني. فسّر الفرق ده بيقيس إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A probe finds its partner only where the bases match, so a label is a test of sequence.",
+          "ar": "المسبار يجد شريكه فقط حيث تطابق القواعد، فالوسم اختبار للتسلسل.",
+          "arz": "المسبار بيلاقي شريكه بس حيث القواعد بتطابق، فالوسم اختبار للتسلسل."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u6.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u6.l4",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u6",
+    "sortOrder": 4,
+    "title": {
+      "en": "Restriction enzymes, cloning and recombinant DNA",
+      "ar": "إنزيمات القصر والاستنساخ وDNA معاد الاتحاد",
+      "arz": "إنزيمات القصر والاستنساخ وDNA معاد الاتحاد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a gene is cut out, copied and put into another organism, with two products of the method."
+      ],
+      "ar": [
+        "يفسر كيف يُقطع جين ويُنسخ ويُوضع في كائن آخر، مع منتجين لهذه الطريقة."
+      ],
+      "arz": [
+        "بيفسّر إزاي جين بيتقطع ويتنسخ ويتحط في كائن تاني، مع منتجين للطريقة دي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A restriction enzyme cuts DNA at one short recognised sequence and nowhere else, and the cut ends are sticky, so they can join to any other end cut by the same enzyme. That is how a gene is taken out of a long chromosome. The gene is joined into a plasmid, which is the carrier, and the plasmid is put back into a bacterium. The bacterium now reads the foreign gene and makes its protein as it divides, so the gene is copied along with the bacterium. The polymerase chain reaction does the copying without any cell: the DNA is heated so the strands part, cooled so a primer can attach, and a heat-stable polymerase builds the new strands, and the cycle repeats so the amount doubles each time. Insulin for diabetics, interferon, and crops that resist pests are all made this way.",
+          "ar": "إنزيم القصر يقطع DNA عند تسلسل قصير معروف ولا يقطع في غيره، ونهايات القطع لاصقة فتستطيع الارتباط بأي نهاية أخرى قطعها الإنزيم نفسه. وبهذا يُستخرج جين من كروموسوم طويل. ويُوصل الجين في بلازميد هو الحامل، ويُعاد البلازميد إلى بكتيريا. فتقرأ البكتيريا الجين الغريب وتصنع بروتينه وهي تنقسم، فيُنسخ الجين معها. أما تفاعل البلمرة المتسلسل فينسخ دون أي خلية: يُسخَّن DNA فينفصل الخيطان، ويُبرَّد فيرتبط بادئ، ويبني إنزيم بلمرة مقاوم للحرارة الخيطين الجديدين، وتتكرر الدورة فتتضاعف الكمية في كل مرة. والأنسولين لمرضى السكري، والإنترفيرون، ومحاصيل تقاوم الآفات، كلها تُصنع بهذه الطريقة.",
+          "arz": "إنزيم القصر بيقطع DNA عند تسلسل قصير معروف ومش بيقطع في غيره، ونهايات القطع لاصقة فبتقدر ترتبط بأي نهاية تانية قطعها نفس الإنزيم. وبكده بنستخرج جين من كروموسوم طويل. والجين بيتوصل في بلازميد هو الحامل، والبلازميد بيرجع لبكتيريا. فالبكتيريا بتقرا الجين الغريب وبتصنع بروتينه وهي بتنقسم، فالجين بيتنسخ معاها. أما تفاعل البلمرة المتسلسل فبينسخ من غير أي خلية: DNA بيتسخن فخيطه بينفصل، وبيتبرد فبادئ بيرتبط، وإنزيم بلمرة مقاوم للحرارة بيبني الخيطين الجداد، والدورة بتتكرر فالكمية بتتضاعف كل مرة. والأنسولين لمرضى السكري، والإنترفيرون، ومحاصيل بتقاوم الآفات، كلهم بيتعملوا بالطريقة دي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A bacterium carrying a human gene makes the human protein although the two organisms are very different. Explain what makes that possible and why the product must be purified before use.",
+          "ar": "بكتيريا تحمل جينًا بشريًا تصنع البروتين البشري مع أن الكائنين مختلفان جدًا. فسر ما يتيح ذلك ولماذا يجب تنقية الناتج قبل استخدامه.",
+          "arz": "بكتيريا شايلة جين بشري بتصنع البروتين البشري مع إن الكائنين مختلفين جدًا. فسّر إيه اللي بيخلي ده ممكن وليه الناتج لازم يتنقى قبل الاستخدام."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "One enzyme cuts, another joins, and the cell does the copying; the code is shared so the message reads the same.",
+          "ar": "إنزيم يقطع وآخر يلحم والخلية تقوم بالنسخ، والشفرة مشتركة فتُقرأ الرسالة نفسها.",
+          "arz": "إنزيم بيقطع والتاني بيلحم والخلية بتنسخ، والشفرة مشتركة فالرسالة بتتقرا زي ما هي."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u6.l4.quiz"
     ],
     "review": {
       "status": "draft",
@@ -378,19 +2362,19 @@
     "unitId": "biology.prep3.u7",
     "sortOrder": 1,
     "title": {
-      "en": "Biology and earth sciences",
-      "ar": "الأحياء وعلوم الأرض",
-      "arz": "الأحياء وعلوم الأرض"
+      "en": "The matter of the Earth and the branches of geology",
+      "ar": "مادة الأرض وفروع الجيولوجيا ومكونات الكوكب",
+      "arz": "مادة الأرض وفروع الجيولوجيا ومكونات الكوكب"
     },
     "learningObjectives": {
       "en": [
-        "Read a rock by how it formed and place it in the rock cycle."
+        "Say what geology studies, name three of its branches, and describe the layers of the Earth."
       ],
       "ar": [
-        "يقرأ الصخر بنشأته ويضعه في دورة الصخور."
+        "يبين ما تدرسه الجيولوجيا ويسمي ثلاثة من فروعها ويصف طبقات الأرض."
       ],
       "arz": [
-        "بيقرا الصخر بنشأته وبيحطه في دورة الصخور."
+        "بيقول الجيولوجيا بتدرس إيه ويسمي تلات فروع منها ويوصف طبقات الأرض."
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -399,18 +2383,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "Geology matters to biology because soil, water and the minerals of life all come from rock. Rock is igneous when it cooled from melt, sedimentary when its grains were carried, laid down and pressed together, and metamorphic when heat and pressure changed an older rock. A mineral is a natural solid with a fixed composition and known properties, and the rock cycle moves material between the three kinds.",
-          "ar": "الجيولوجيا تهم الأحياء لأن التربة والماء والمعادن اللازمة للحياة كلها من الصخور. والصخر ناري إذا برد من مصهور، ورسوبي إذا حُملت حبيباته وترسبت وانضغطت، ومتحول إذا غيره الحرارة والضغط من صخر أقدم. والمعدن جسم صلب طبيعي ثابت التركيب معلوم الخواص، ودورة الصخور تنقل المادة بين الأنواع الثلاثة.",
-          "arz": "الجيولوجيا بتهم الأحياء لأن التربة والماية والمعادن اللي الحياة محتاجاها كلها من الصخور. والصخر ناري لو برد من مصهور، ورسوبي لو حبيباته اتحملت واترسبت واتضغطت، ومتحول لو الحرارة والضغط غيروه من صخر أقدم. والمعدن جسم صلب طبيعي ثابت التركيب معلوم الخواص، ودورة الصخور بتنقل المادة بين التلات أنواع."
+          "en": "Geology is the study of the solid Earth: what it is made of, how it changed, and how those changes affect the living things on it. It has grown into branches, among them the study of minerals and crystals, the study of rock layers and what they record, the study of fossils, the study of groundwater, and the branches that serve engineering and the search for petroleum. The body of the Earth is in three shells. The crust is thin, between about eight and twelve kilometres under the oceans and up to about sixty under the continents. The mantle reaches about 2900 kilometres down and makes up most of the volume, and its upper part is soft enough to flow slowly. The core is the heaviest part, an outer liquid shell and a solid inner ball of iron and nickel.",
+          "ar": "الجيولوجيا دراسة الأرض الصلبة: مم تتكون، وكيف تغيرت، وكيف تؤثر تلك التغيرات في الكائنات الحية عليها. وقد نمت فروعًا، منها دراسة المعادن والبلورات، ودراسة طبقات الصخور وما تسجله، ودراسة الأحافير، ودراسة المياه الأرضية، وفروع تخدم الهندسة والبحث عن البترول. وجسم الأرض ثلاث قشور: القشرة رقيقة، بين نحو ثمانية واثني عشر كيلومترًا تحت المحيطات وحتى نحو ستين تحت القارات. والوشاح يبلغ نحو 2900 كيلومتر في العمق ويشكل معظم الحجم، وجزؤه الأعلى لدن بما يكفي للجريان البطيء. واللب أثقل الأجزاء، وهو قشرة خارجية سائلة وكرة داخلية صلبة من الحديد والنيكل.",
+          "arz": "الجيولوجيا دراسة الأرض الصلبة: معمولة من إيه، وإزاي اتغيرت، وإزاي التغيرات دي بتأثر في الكائنات الحية عليها. ونمت فروع، منها دراسة المعادن والبلورات، ودراسة طبقات الصخور واللي بتسجله، ودراسة الأحافير، ودراسة الماية الأرضية، وفروع بتخدم الهندسة والبحث عن البترول. وجسم الأرض تلات قشور: القشرة رقيقة، بين حوالي تمانية واتناشر كيلومتر تحت المحيطات ولحد حوالي ستين تحت القارات. والوشاح بيوصل حوالي 2900 كيلومتر في العمق وبيعمل معظم الحجم، وجزؤه الأعلى طري بما يكفي إنه يجري ببطء. واللب أتقل الأجزاء، وهو قشرة برانية سايلة وكورة جوانية صلبة من الحديد والنيكل."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A layer of limestone full of sea shells is found high on a mountain. Explain how it formed and what had to happen for it to be there.",
-          "ar": "توجد طبقة من الحجر الجيري مليئة بأصداف بحرية عاليًا على جبل. فسر كيف تكونت وما الذي حدث لتصل إلى هناك.",
-          "arz": "طبقة حجر جيري مليانة أصداف بحرية موجودة عالي على جبل. فسّر إزاي اتكوّنت وإيه اللي حصل عشان توصل هناك."
+          "en": "A borehole 40 kilometres deep is drilled in one place under the ocean and in another on a continent. Explain what the drill is passing through in each case and why the depth differs.",
+          "ar": "يُحفر بئر بعمق 40 كيلومترًا في موضع تحت المحيط وفي آخر على قارة. فسر ما تعبره المثقاب في كل حالة ولماذا يختلف العمق.",
+          "arz": "بيتحفر بير بعمق 40 كيلومتر في مكان تحت المحيط وفي مكان تاني على قارة. فسّر المثقاب بيعدي على إيه في كل حالة وليه العمق بيختلف."
         }
       },
       {
@@ -418,14 +2402,324 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "Cooling from melt is the mark of igneous rock.",
-          "ar": "التبريد من المصهور علامة الصخر الناري.",
-          "arz": "التبريد من المصهور علامة الصخر الناري."
+          "en": "Crust under an ocean is thin and crust under a continent is thick, and both sit on the mantle.",
+          "ar": "القشرة تحت المحيط رقيقة وتحت القارة سميكة، وكلتاهما تجلس على الوشاح.",
+          "arz": "القشرة تحت المحيط رقيقة وتحت القارة تخينة، والاتنين قاعدين على الوشاح."
         }
       }
     ],
     "quizIds": [
       "biology.prep3.u7.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u7.l2",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u7",
+    "sortOrder": 2,
+    "title": {
+      "en": "Geological structures",
+      "ar": "التراكيب الجيولوجية",
+      "arz": "التراكيب الجيولوجية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Tell a fold from a fault and give the kinds of each."
+      ],
+      "ar": [
+        "يفرق بين الطية والصدع ويذكر أنواع كل منهما."
+      ],
+      "arz": [
+        "بيفرق بين الطية والصدع ويقول أنواع كل واحد فيهم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A structure is what the rocks look like after the forces inside the Earth have acted on them. Primary structures are made as the rock is laid down: crossed bedding, ripple marks, mud cracks and a graded layer all record the surface at the time. Secondary structures are made afterwards, when the rock is squeezed or pulled. A fold is a bend, and it forms when the layers are squeezed slowly so they bend instead of breaking; each fold has two limbs, an axis and an axial plane, and it is an anticline when it arches upward and a syncline when it sags. A fault is a break along which the rock has moved, and it is normal when the hanging wall drops, reverse when it rises, a thrust when the movement is great and shallow, and horizontal when the two sides slide past each other. A joint is a break with no movement.",
+          "ar": "التركيب هو ما تبدو عليه الصخور بعد أن تؤثر فيها القوى داخل الأرض. فالتراكيب الأولية تتكون أثناء ترسيب الصخر: التطبق المتقاطع وعلامات النيم والتشققات الطينية والطبقة المتدرجة كلها تسجل السطح حينها. والتراكيب الثانوية تتكون بعد ذلك حين يُضغط الصخر أو يُشد. والطية انثناء، وتتكون حين تُضغط الطبقات ببطء فتنثني لا تتكسر؛ ولكل طية جناحان ومحور ومستوى محوري، وهي محدبة إذا تقوست لأعلى ومقعرة إذا هبطت. والصدع كسر تحرك الصخر على امتداده، وهو عادي إذا هبط الحائط العلوي، ومعكوس إذا ارتفع، ودسر إذا كانت الحركة كبيرة قليلة الميل، وأفقي إذا انزلق الجانبان متجاورين. والفواصل كسور بلا حركة.",
+          "arz": "التركيب هو شكل الصخور بعد ما القوى جوه الأرض اشتغلت عليها. التراكيب الأولية بتتكون وقت ترسيب الصخر: التطبق المتقاطع وعلامات النيم والتشققات الطينية والطبقة المتدرجة كلهم بيسجلوا السطح وقتها. والتراكيب الثانوية بتتكون بعد كده لما الصخر يتضغط أو يتشد. والطية انثناء، وبتتكون لما الطبقات تتضغط ببطء فتنثني مش تتكسر؛ وكل طية ليها جناحين ومحور ومستوى محوري، وهي محدبة لو تقوست لفوق ومقعرة لو هبطت. والصدع كسر الصخر اتحرك على امتداده، وهو عادي لو الحيط العلوي هبط، ومعكوس لو طلع، ودسر لو الحركة كبيرة وميلها قليل، وأفقي لو الجانبين اتزحلقوا جنب بعض. والفواصل كسور من غير حركة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A layer of sandstone is cut by a break. On one side the same layer lies 30 metres lower than on the other, and the break is inclined. Name the structure, its type and the part that moved down.",
+          "ar": "تقطع طبقة من الحجر الرملي كسر. ففي جانب تقع الطبقة نفسها 30 مترًا أخفض من الجانب الآخر، والكسر مائل. سم التركيب ونوعه والجزء الذي نزل.",
+          "arz": "طبقة حجر رملي بيقطعها كسر. في ناحية الطبقة نفسها واقعة 30 متر أوطى من الناحية التانية، والكسر مايل. سمّي التركيب ونوعه والجزء اللي نزل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Squeeze bends a rock slowly into a fold; a quick break with movement is a fault.",
+          "ar": "الضغط البطيء يثني الصخر طية، والكسر السريع مع حركة صدع.",
+          "arz": "الضغط البطيء بيثني الصخر طية، والكسر السريع مع حركة صدع."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u7.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u7.l3",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u7",
+    "sortOrder": 3,
+    "title": {
+      "en": "Minerals, crystals and their properties",
+      "ar": "المعادن والبلورات وخواصها",
+      "arz": "المعادن والبلورات وخواصها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Define a mineral, explain how crystals are classed and name the properties used to identify one."
+      ],
+      "ar": [
+        "يعرف المعدن ويفسر تصنيف البلورات ويسمي الخواص المستخدمة في التعرف على المعدن."
+      ],
+      "arz": [
+        "بيعرف المعدن ويفسّر تصنيف البلورات ويسمي الخواص اللي بنتعرف بيها على المعدن."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A mineral is a natural solid with a fixed chemical make-up and a regular internal arrangement of atoms; a rock is a mixture of one or more minerals. Minerals form when magma cools, when a solution evaporates, or when heat and pressure rebuild an older mineral. Because the atoms are stacked in order, a mineral that grows freely takes a crystal shape, and crystals are grouped into seven systems by the length of their three axes and the angles between them: cubic, tetragonal, orthorhombic, monoclinic, triclinic, hexagonal and trigonal. To identify a mineral a geologist uses its physical properties: the way it shines, its colour and the colour of its powder, its hardness on the scale from talc to diamond, the way it splits along flat planes, whether it can be hammered into a sheet or drawn into a wire, its density, and whether a magnet attracts it.",
+          "ar": "المعدن جسم صلب طبيعي له تركيب كيميائي ثابت وترتيب داخلي منتظم للذرات؛ والصخر خليط من معدن أو أكثر. وتتكون المعادن عند تبريد الصهارة، أو تبخر محلول، أو إعادة بناء معدن قديم بالحرارة والضغط. ولأن الذرات مرتبة في نظام، فالمعدن الذي ينمو بحرية يأخذ شكلًا بلوريًا، وتُصنف البلورات في سبعة أنظمة حسب أطوال محاورها الثلاثة والزوايا بينها: المكعب والرباعي والمعيني القائم وأحادي الميل وثلاثي الميل والسداسي والثلاثي. وللتعرف على المعدن يستخدم الجيولوجي خواصه الفيزيائية: بريقه، ولونه ولون مسحوقه، وصلادته على مقياس من التلك إلى الماس، وطريقة انفصاله على مستويات مستوية، وهل يُطرق إلى صفيحة أو يُسحب إلى سلك، وكثافته، وهل يجذبه المغناطيس.",
+          "arz": "المعدن جسم صلب طبيعي ليه تركيب كيميائي ثابت وترتيب داخلي منتظم للذرات؛ والصخر خلطة من معدن أو أكتر. والمعادن بتتكون لما الصهارة تبرد، أو محلول يتبخر، أو معدن قديم يتبني من جديد بالحرارة والضغط. وعشان الذرات مرتبة في نظام، فالمعدن اللي بينمو بحرية بياخد شكل بلوري، والبلورات بتتصنف في سبع أنظمة حسب أطوال محاورها التلاتة والزوايا بينهم: المكعب والرباعي والمعيني القايم وأحادي الميل وتلاتي الميل والسداسي والتلاتي. وعشان يتعرف على المعدن، الجيولوجي بيستخدم خواصه الفيزيائية: بريقه، ولونه ولون مسحوقه، وصلادته على مقياس من التلك للماس، وطريقة انفصاله على مستويات مستوية، وهل بيتطرق لصفيحة ولا بيتسحب لسلك، وكثافته، وهل المغناطيس بيجذبه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two specimens are both white and both soft. One leaves a white streak and splits into flat sheets, the other leaves no streak and breaks into irregular pieces. Explain which property settles the identification.",
+          "ar": "عيّنتان كلتاهما بيضاء وطرية. إحداهما تترك مسحوقًا أبيض وتنفصل إلى صفائح مستوية، والأخرى لا تترك مسحوقًا وتتكسر إلى قطع غير منتظمة. فسر أي خاصية تحسم التعرف.",
+          "arz": "عينتين الاتنين بيض وطريين. واحدة بتسيب مسحوق أبيض وبتنفصل لصفايح مستوية، والتانية ما بتسيبش مسحوق وبتتكسر لقطع مش منتظمة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Colour is the least reliable property and the streak, hardness and cleavage are the ones that decide.",
+          "ar": "اللون أقل الخواص موثوقية، والمسحوق والصلادة والانفصام هي التي تحسم.",
+          "arz": "اللون أقل خاصية تتوثق بيها، والمسحوق والصلادة والانفصام هما اللي بيحسموا."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u7.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u7.l4",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u7",
+    "sortOrder": 4,
+    "title": {
+      "en": "Igneous rocks",
+      "ar": "الصخور النارية",
+      "arz": "الصخور النارية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how igneous rocks are classed by their minerals and by where they cooled."
+      ],
+      "ar": [
+        "يفسر تصنيف الصخور النارية بمكوناتها المعدنية وبمكان تبريدها."
+      ],
+      "arz": [
+        "بيفسّر تصنيف الصخور النارية بمعادنها وبمكان تبريدها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Igneous rocks are the first rocks, and the others are made from them. They form when magma cools and solidifies, and the slower the cooling the larger the crystals. By mineral make-up they are divided by how much silica they hold: rock with less than about 45 per cent silica is ultrabasic and dark, between 45 and 55 per cent is basic and dark coloured, between 55 and 66 per cent is intermediate, and above 66 per cent is acidic, light coloured and rich in quartz. By place of cooling, rock that cooled deep underground cooled slowly and is coarse grained, rock that cooled on its way up is intermediate, and rock poured out at the surface cooled fast and is fine grained or glassy. A lava that cools at once gives a glass with no crystals at all.",
+          "ar": "الصخور النارية هي الصخور الأولى، ومنها تتكون غيرها. وتتكون عند تبريد الصهارة وتصلبها، وكلما كان التبريد أبطأ كانت البلورات أكبر. وتُقسم حسب تركيبها المعدني بنسبة السليكا فيها: فالصخر الذي تقل سليكاه عن نحو 45 في المئة فوق قاعدي داكن، وما بين 45 و55 قاعدي داكن اللون، وما بين 55 و66 متوسط، وما زاد على 66 حامضي فاتح غني بالكوارتز. وتُقسم حسب مكان التبريد: فما برد في العمق برد ببطء وهو خشن النسيج، وما برد في طريقه لأعلى متوسط، وما انسكب على السطح برد سريعًا فهو ناعم النسيج أو زجاجي. واللافا التي تبرد فورًا تعطي زجاجًا بلا بلورات.",
+          "arz": "الصخور النارية هي الصخور الأولى، ومنها بتتكون غيرها. وبتتكون لما الصهارة تبرد وتتصلب، وكل ما التبريد يبقى أبطأ البلورات تبقى أكبر. وبتتقسم حسب تركيبها المعدني بنسبة السليكا فيها: الصخر اللي سليكاه أقل من حوالي 45 في المية فوق قاعدي غامق، واللي بين 45 و55 قاعدي غامق، واللي بين 55 و66 متوسط، واللي فوق 66 حامضي فاتح وغني بالكوارتز. وبتتقسم حسب مكان التبريد: اللي برد في العمق برد ببطء فهو خشن النسيج، واللي برد وهو طالع متوسط، واللي انسكب على السطح برد بسرعة فهو ناعم النسيج أو زجاجي. واللافا اللي بتبرد على طول بتدي زجاج من غير بلورات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two igneous rocks have the same mineral make-up, but one is coarse grained and the other is fine grained. Explain what differed in their history, and say which one cooled at the surface.",
+          "ar": "صخران ناريان لهما التركيب المعدني نفسه، لكن أحدهما خشن النسيج والآخر ناعمه. فسر ما اختلف في تاريخهما وبين أيهما برد على السطح.",
+          "arz": "صخرين ناريين تركيبهم المعدني واحد، بس واحد خشن النسيج والتاني ناعم. فسّر إيه اللي اختلف في تاريخهم وقول أنهي واحد برد على السطح."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Slow cooling underground gives big crystals; fast cooling at the surface gives small ones or none.",
+          "ar": "التبريد البطيء في العمق يعطي بلورات كبيرة، والتبريد السريع على السطح يعطي بلورات صغيرة أو لا شيء.",
+          "arz": "التبريد البطيء في العمق بيدي بلورات كبيرة، والتبريد السريع على السطح بيدي بلورات صغيرة أو مفيش."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u7.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u7.l5",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u7",
+    "sortOrder": 5,
+    "title": {
+      "en": "Sedimentary rocks and the energy they hold",
+      "ar": "الصخور الرسوبية ومصادر الطاقة",
+      "arz": "الصخور الرسوبية ومصادر الطاقة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a sedimentary rock forms and give one rock of each of its three classes."
+      ],
+      "ar": [
+        "يفسر كيف يتكون الصخر الرسوبي ويذكر صخرًا واحدًا من كل صنف من أصنافه الثلاثة."
+      ],
+      "arz": [
+        "بيفسّر إزاي الصخر الرسوبي بيتكون ويقول صخر واحد من كل صنف من أصنافه التلاتة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A sedimentary rock forms in steps. An older rock is broken up by weathering, the pieces are carried by water, wind or ice, they are dropped where the carrying agent loses its power, and they are pressed and cemented into rock. Sedimentary rocks cover about three quarters of the land surface yet make up only a small share of the crust. They are classed by how they formed. Clastic rocks are made of pieces sorted by size: gravel with rounded pebbles, then sand into sandstone, then silt and clay into mudstone and shale. Chemical rocks come out of solution, such as rock salt from evaporating water and limestone from calcium carbonate. Organic rocks are built by living things, such as limestone from shells and coral, and flint from the silica skeletons of tiny organisms. Coal, petroleum and natural gas are the stored energy of buried plant and animal remains.",
+          "ar": "يتكون الصخر الرسوبي على خطوات: يُفتَّت صخر قديم بالتجوية، وتُحمل القطع بالماء أو الريح أو الجليد، وتُسقط حيث يفقد الناقل قوته، ثم تُضغط وتُلحَّم صخرًا. وتغطي الصخور الرسوبية نحو ثلاثة أرباع سطح اليابسة مع أنها لا تشكل إلا نسبة صغيرة من القشرة. وتُصنف بحسب طريقة تكوينها: فالفتاتية مبنية من قطع مرتبة بالحجم: الحصى بالجلاميد المستديرة، ثم الرمل في الحجر الرملي، ثم الغرين والطين في الحجر الطيني والطفل. والكيميائية تخرج من المحلول، كملح الصخر من تبخر الماء والحجر الجيري من كربونات الكالسيوم. والعضوية بناها كائنات حية، كالحجر الجيري من الأصداف والمرجان، والصوان من هياكل السليكا لكائنات دقيقة. والفحم والبترول والغاز الطبيعي طاقة مخزونة في بقايا نبات وحيوان مدفونة.",
+          "arz": "الصخر الرسوبي بيتكون على خطوات: صخر قديم بيتفتت بالتجوية، والقطع بتتحمل بالماية أو الهوا أو التلج، وبتتسقط لما الناقل يخسر قوته، وبعدين بتتضغط وتتلحم صخر. والصخور الرسوبية بتغطي حوالي تلات أرباع سطح اليابسة مع إنها ما بتعملش غير نسبة صغيرة من القشرة. وبتتصنف على حسب طريقة تكوينها: الفتاتية معمولة من قطع مرتبة بالحجم: الزلط بالحصى المستدير، وبعدين الرمل في الحجر الرملي، وبعدين الغرين والطين في الحجر الطيني والطفل. والكيميائية بتطلع من المحلول، زي ملح الصخر من تبخر الماية والحجر الجيري من كربونات الكالسيوم. والعضوية بناها كائنات حية، زي الحجر الجيري من الأصداف والمرجان، والصوان من هياكل السليكا لكائنات دقيقة. والفحم والبترول والغاز الطبيعي طاقة مخزونة في بقايا نبات وحيوان مدفون."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Layers of gravel are found at the bottom of a cliff, then sand, then fine clay at the top. Explain what the order says about how the water that carried them changed.",
+          "ar": "توجد طبقات حصى في أسفل جرف، ثم رمل، ثم طين ناعم في أعلاه. فسر ما يقوله الترتيب عن تغير الماء الذي حملها.",
+          "arz": "طبقات زلط في تحت جرف، وبعدين رمل، وبعدين طين ناعم فوق. فسّر الترتيب ده بيقول إيه عن تغير الماية اللي شالتهم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Big pieces need fast water and fine mud needs still water, so the size of a layer records the strength of the current.",
+          "ar": "القطع الكبيرة تحتاج ماءً سريعًا والطين الناعم يحتاج ماءً ساكنًا، فحجم الطبقة يسجل قوة التيار.",
+          "arz": "القطع الكبيرة محتاجة ماية سريعة والطين الناعم محتاج ماية ساكنة، فحجم الطبقة بيسجل قوة التيار."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u7.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u7.l6",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u7",
+    "sortOrder": 6,
+    "title": {
+      "en": "Metamorphic rocks and the rock cycle",
+      "ar": "الصخور المتحولة ودورة الصخور",
+      "arz": "الصخور المتحولة ودورة الصخور"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what makes a rock metamorphic and follow the steps of the rock cycle."
+      ],
+      "ar": [
+        "يفسر ما يجعل الصخر متحولًا ويتتبع خطوات دورة الصخور."
+      ],
+      "arz": [
+        "بيفسّر إيه اللي بيخلي الصخر متحول ويتتبع خطوات دورة الصخور."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A metamorphic rock is an older rock, igneous or sedimentary, that has been changed by great heat, great pressure, or both, without melting. The change is shown in a new mineral make-up, a new texture, and crystals that grew in a direction set by the pressure, so many metamorphic rocks split into sheets. Two kinds are named. Non-foliated rocks have no layered look, such as marble, which comes from limestone, and quartzite, which comes from sandstone. Foliated rocks have their minerals in parallel sheets, such as slate from shale, which splits into thin plates, and schist, whose mica has grown into visible flakes. The rock cycle ties the three kinds together: rock at the surface is weathered and laid down as sediment, buried sediment becomes sedimentary rock, deeper burial or heat changes it to metamorphic rock, melting gives magma, and cooling gives igneous rock again.",
+          "ar": "الصخر المتحول صخر أقدم، ناري أو رسوبي، غيّرته حرارة عظيمة أو ضغط عظيم أو هما معًا دون أن ينصهر. ويظهر التغير في تركيب معدني جديد ونسيج جديد وبلورات نمت في اتجاه يحدده الضغط، فتنفصل كثير من الصخور المتحولة إلى صفائح. ويُسمى نوعان: غير المتورقة وليس لها مظهر طبقي، كالرخام الناتج من الحجر الجيري والكوارتزيت الناتج من الحجر الرملي. والمتورقة معادنها في صفائح متوازية، كالإردواز الناتج من الطفل والذي ينفصل إلى ألواح رقيقة، والشيست الذي كبرت فيه الميكا إلى رقائق مرئية. ودورة الصخور تربط الأنواع الثلاثة: فالصخر على السطح يتعرض للتجوية ويترسب رسوبًا، والرسوب المدفون يصير صخرًا رسوبيًا، وزيادة الدفن أو الحرارة تحوله إلى متحول، والانصهار يعطي صهارة، والتبريد يعيد الصخر ناريًا.",
+          "arz": "الصخر المتحول صخر أقدم، ناري أو رسوبي، غيرته حرارة كبيرة أو ضغط كبير أو الاتنين مع بعض من غير ما ينصهر. والتغير بيبان في تركيب معدني جديد ونسيج جديد وبلورات نمت في اتجاه بيحدده الضغط، فصخور متحولة كتير بتتفصل لصفايح. وفيه نوعين: غير المتورقة ومظهرها مش طبقي، زي الرخام اللي جاي من الحجر الجيري والكوارتزيت اللي جاي من الحجر الرملي. والمتورقة معادنها في صفايح متوازية، زي الإردواز اللي جاي من الطفل وبيتفصل لألواح رفيعة، والشيست اللي الميكا كبرت فيه لرقايق باينة. ودورة الصخور بتربط التلات أنواع: الصخر على السطح بيتعرض للتجوية وبيترسب رسوب، والرسوب المدفون بيبقى صخر رسوبي، وزيادة الدفن أو الحرارة بتحوله لمتحول، والانصهار بيدي صهارة، والتبريد بيرجع الصخر ناري."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A bed of limestone is baked by a nearby body of magma and becomes marble, while a bed of shale in the same place becomes slate. Explain why the two products look so different.",
+          "ar": "تُخبز طبقة من الحجر الجيري بجوار جسم صهاري فتصير رخامًا، وتصير طبقة طفل في المكان نفسه إردوازًا. فسر لماذا يختلف الناتجان هذا الاختلاف.",
+          "arz": "طبقة حجر جيري بتتخبز جنب جسم صهاري فبتبقى رخام، وطبقة طفل في نفس المكان بتبقى إردواز. فسّر ليه الناتجين مختلفين كده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Heat alone gives a massive rock; heat with directed pressure lines the minerals up in sheets.",
+          "ar": "الحرارة وحدها تعطي صخرًا كتليًا، والحرارة مع ضغط موجه تصف المعادن في صفائح.",
+          "arz": "الحرارة لوحدها بتدي صخر كتلي، والحرارة مع ضغط موجه بتصف المعادن في صفايح."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u7.l6.quiz"
     ],
     "review": {
       "status": "draft",
