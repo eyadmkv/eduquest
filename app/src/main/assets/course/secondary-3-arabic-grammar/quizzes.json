@@ -1,0 +1,650 @@
+[
+  {
+    "id": "arabic_grammar.prep3.u1.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sign shows that a word is a noun?",
+          "ar": "أي علامة تدل على أن الكلمة اسم؟",
+          "arz": "أنهي علامة بتدل إن الكلمة اسم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It accepts the definite article and the tanwin",
+              "ar": "يقبل أداة التعريف والتنوين",
+              "arz": "بيقبل أداة التعريف والتنوين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It accepts قد",
+              "ar": "يقبل قد",
+              "arz": "بيقبل قد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It takes a subject",
+              "ar": "يأخذ فاعلًا",
+              "arz": "بياخد فاعل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The article, the tanwin and the preposition belong to nouns only.",
+          "ar": "التعريف والتنوين والجر من خواص الأسماء وحدها.",
+          "arz": "التعريف والتنوين والجر من خواص الأسماء لوحدها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u2.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What kind of noun is a word ending in a long ya with a kasra before it?",
+          "ar": "ما نوع الاسم المنتهي بياء ساكنة قبلها كسرة؟",
+          "arz": "الاسم اللي بينتهي بياء ساكنة قبلها كسرة نوعه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An extended noun",
+              "ar": "اسم ممدود",
+              "arz": "اسم ممدود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A short noun",
+              "ar": "اسم مقصور",
+              "arz": "اسم مقصور"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A defective noun",
+              "ar": "اسم منقوص",
+              "arz": "اسم منقوص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A final ya with a kasra before it marks the defective noun.",
+          "ar": "الياء الساكنة المكسور ما قبلها علامة الاسم المنقوص.",
+          "arz": "الياء الساكنة اللي قبلها كسرة علامة الاسم المنقوص."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u3.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What makes a verb rigid rather than flexible?",
+          "ar": "ما الذي يجعل الفعل جامدًا لا متصرفًا؟",
+          "arz": "إيه اللي بيخلّي الفعل جامد مش متصرف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It takes no subject",
+              "ar": "لا يأخذ فاعلًا",
+              "arz": "مابياخدش فاعل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It does not form past, present and imperative from one root",
+              "ar": "لا يأتي منه الماضي والمضارع والأمر من جذر واحد",
+              "arz": "مابيجيش منه الماضي والمضارع والأمر من جذر واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has more than three letters",
+              "ar": "له أكثر من ثلاثة حروف",
+              "arz": "ليه أكتر من تلات حروف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The rigid verb lacks the full set of derived forms.",
+          "ar": "الفعل الجامد لا تأتي منه الصيغ كلها.",
+          "arz": "الفعل الجامد مابيجيش منه الصيغ كلها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u4.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How is a diptote noun marked in the genitive?",
+          "ar": "كيف يُعلم جر الاسم الممنوع من الصرف؟",
+          "arz": "إزاي بيتعرف جر الاسم الممنوع من الصرف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "With a fatha",
+              "ar": "بالفتحة",
+              "arz": "بالفتحة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "With a kasra",
+              "ar": "بالكسرة",
+              "arz": "بالكسرة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "With a waw",
+              "ar": "بالواو",
+              "arz": "بالواو"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A diptote takes a fatha instead of a kasra.",
+          "ar": "الممنوع من الصرف يأخذ الفتحة بدل الكسرة.",
+          "arz": "الممنوع من الصرف بياخد الفتحة بدل الكسرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u5.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What case does the predicate of كان take?",
+          "ar": "ما إعراب خبر كان؟",
+          "arz": "خبر كان إعرابه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nominative",
+              "ar": "مرفوع",
+              "arz": "مرفوع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Genitive",
+              "ar": "مجرور",
+              "arz": "مجرور"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Accusative",
+              "ar": "منصوب",
+              "arz": "منصوب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "كان leaves the subject nominative and makes the predicate accusative.",
+          "ar": "كان تبقي الاسم مرفوعًا وتنصب الخبر.",
+          "arz": "كان بتبقي الاسم مرفوع وبتنصب الخبر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u6.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u6.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the object of reason express?",
+          "ar": "ماذا يعبر عنه المفعول لأجله؟",
+          "arz": "المفعول لأجله بيعبر عن إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The state of the doer",
+              "ar": "حال الفاعل",
+              "arz": "حال الفاعل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The cause of the action",
+              "ar": "سبب الفعل",
+              "arz": "سبب الفعل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The time of the action",
+              "ar": "زمن الفعل",
+              "arz": "زمن الفعل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It states why the action happened.",
+          "ar": "بيّن لماذا حدث الفعل.",
+          "arz": "بيّن ليه الفعل حصل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u7.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u7.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What case does the second term of an annexation take?",
+          "ar": "ما إعراب المضاف إليه؟",
+          "arz": "المضاف إليه إعرابه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Genitive",
+              "ar": "مجرور",
+              "arz": "مجرور"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Accusative",
+              "ar": "منصوب",
+              "arz": "منصوب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Nominative",
+              "ar": "مرفوع",
+              "arz": "مرفوع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The annexed noun is always genitive; the first term follows its own place.",
+          "ar": "المضاف إليه مجرور دائمًا، والمضاف يتبع موقعه.",
+          "arz": "المضاف إليه مجرور دايمًا، والمضاف بيتبع موقعه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u8.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u8.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a follower take the case of the word before it?",
+          "ar": "لماذا يأخذ التابع إعراب ما قبله؟",
+          "arz": "ليه التابع بياخد إعراب اللي قبله؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it always follows a verb",
+              "ar": "لأنه يتبع فعلًا دائمًا",
+              "arz": "لأنه بيتبع فعل دايمًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it is always definite",
+              "ar": "لأنه معرفة دائمًا",
+              "arz": "لأنه معرفة دايمًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it completes it and shares its position",
+              "ar": "لأنه يتممه ويشاركه موقعه",
+              "arz": "لأنه بيكمله وبيشاركه موقعه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The follower has no position of its own, so it copies the case.",
+          "ar": "التابع لا موقع له بنفسه فيأخذ الإعراب تبعًا.",
+          "arz": "التابع مالوش موقع لوحده فبياخد الإعراب تبع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u9.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u9.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the conditional particle do to its two verbs?",
+          "ar": "ماذا تفعل أداة الشرط بفعليها؟",
+          "arz": "أداة الشرط بتعمل إيه بفعليها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It changes nothing",
+              "ar": "لا تغير شيئًا",
+              "arz": "مابتغيرش حاجة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It makes both jussive",
+              "ar": "تجزمهما",
+              "arz": "بتجزمهم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It makes both accusative",
+              "ar": "تنصبهما",
+              "arz": "بتنصبهم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The conditional tool governs both verbs and jussives them.",
+          "ar": "أداة الشرط تعمل في الفعلين فتجزمان.",
+          "arz": "أداة الشرط بتعمل في الفعلين فبيتجزمون."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u10.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u10.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When does a clause have no place in parsing?",
+          "ar": "متى لا يكون للجملة محل من الإعراب؟",
+          "arz": "إمتى الجملة مالهاش محل من الإعراب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When it cannot stand in place of a single word",
+              "ar": "عندما لا تصلح أن تحل محل كلمة مفردة",
+              "arz": "لما ماتنفعش تحل محل كلمة مفردة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When it starts with a verb",
+              "ar": "عندما تبدأ بفعل",
+              "arz": "لما بتبدأ بفعل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When it is long",
+              "ar": "عندما تكون طويلة",
+              "arz": "لما تكون طويلة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Place depends on whether one word could replace the clause.",
+          "ar": "المحل يتوقف على إمكان أن يحل مفرد محل الجملة.",
+          "arz": "المحل بيتوقف على إمكان إن مفرد يحل محل الجملة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u11.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u11.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the morphological balance use as its base?",
+          "ar": "ما الأساس الذي يقوم عليه الميزان الصرفي؟",
+          "arz": "الميزان الصرفي قايم على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The added letters",
+              "ar": "الحروف الزائدة",
+              "arz": "الحروف الزايدة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The vowel pattern only",
+              "ar": "حركات الكلمة فقط",
+              "arz": "حركات الكلمة بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The three root letters, written as فعل",
+              "ar": "الحروف الأصلية الثلاثة مكتوبة فعل",
+              "arz": "الحروف الأصلية التلاتة مكتوبة فعل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The balance weighs the root as فعل and places additions around it.",
+          "ar": "الميزان يزن الجذر فعلًا ويضع الزوائد حوله.",
+          "arz": "الميزان بيزن الجذر فعل وبيحط الزوايد حواليه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic_grammar.prep3.u12.l1.quiz",
+    "lessonId": "arabic_grammar.prep3.u12.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which hamza is dropped when speech continues?",
+          "ar": "أي همزة تسقط عند وصل الكلام؟",
+          "arz": "أنهي همزة بتسقط لما الكلام يوصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Neither",
+              "ar": "لا هذه ولا تلك",
+              "arz": "ولا دي ولا دي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "همزة الوصل",
+              "ar": "همزة الوصل",
+              "arz": "همزة الوصل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "همزة القطع",
+              "ar": "همزة القطع",
+              "arz": "همزة القطع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Hamzat al wasl is pronounced only at the beginning.",
+          "ar": "همزة الوصل تُنطق في الابتداء فقط.",
+          "arz": "همزة الوصل بتتنطق في الابتداء بس."
+        }
+      }
+    ]
+  }
+]

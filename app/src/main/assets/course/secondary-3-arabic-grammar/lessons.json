@@ -1,0 +1,746 @@
+[
+  {
+    "id": "arabic_grammar.prep3.u1.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Speech, the word and its parts",
+      "ar": "الكلام المفيد وأقسام الكلمة",
+      "arz": "الكلام المفيد وأقسام الكلمة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Tell a noun, a verb and a particle apart by their signs."
+      ],
+      "ar": [
+        "يفرق بين الاسم والفعل والحرف بعلامات كل منها."
+      ],
+      "arz": [
+        "بيفرّق بين الاسم والفعل والحرف بعلامات كل واحد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Speech is a meaningful utterance built of words, and every word is a noun, a verb or a particle. A noun accepts the definite article, the tanwin and the preposition, a verb accepts قد and the signs of tense and takes a subject, and a particle has no meaning on its own but links what follows it to what precedes.",
+          "ar": "الكلام لفظ مفيد مؤلف من كلمات، وكل كلمة اسم أو فعل أو حرف. فالاسم يقبل أداة التعريف والتنوين وحرف الجر، والفعل يقبل قد وعلامات الزمن ويأخذ فاعلًا، والحرف لا معنى له وحده لكنه يربط ما بعده بما قبله.",
+          "arz": "الكلام لفظ مفيد متكوّن من كلمات، وكل كلمة اسم ولا فعل ولا حرف. فالاسم بيقبل أداة التعريف والتنوين وحرف الجر، والفعل بيقبل قد وعلامات الزمن وبياخد فاعل، والحرف مالهوش معنى لوحده بس بيربط اللي بعده باللي قبله."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Classify each word in من قرأ الدرس في المكتبة, and give the sign that proves each classification.",
+          "ar": "صنف كل كلمة في من قرأ الدرس في المكتبة، واذكر العلامة التي تثبت التصنيف.",
+          "arz": "صنّف كل كلمة في من قرأ الدرس في المكتبة، واذكر العلامة اللي بتثبت التصنيف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The article, the tanwin and the preposition belong to nouns only.",
+          "ar": "التعريف والتنوين والجر من خواص الأسماء وحدها.",
+          "arz": "التعريف والتنوين والجر من خواص الأسماء لوحدها."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u2.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "The noun and its divisions",
+      "ar": "أقسام الاسم",
+      "arz": "أقسام الاسم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify a noun by gender, number, definiteness and form."
+      ],
+      "ar": [
+        "يصنف الاسم بحسب الجنس والعدد والتعريف والبنية."
+      ],
+      "arz": [
+        "بيصنّف الاسم حسب الجنس والعدد والتعريف والبنية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A noun is masculine or feminine, and the feminine is marked by a taa, an alif or by usage. It is singular, dual or plural, and the plural is sound or broken. It is definite by the article, a pronoun, a proper name or annexation, and indefinite otherwise. By form it is short, defective or extended, and each of these takes its case markers differently.",
+          "ar": "الاسم مذكر أو مؤنث، وتُعلم الأنوثة بالتاء أو الألف أو بالسماع. وهو مفرد أو مثنى أو جمع، والجمع سالم أو مكسر. وهو معرفة بأداة التعريف أو الضمير أو العلم أو الإضافة، ونكرة فيما عدا ذلك. وبحسب البنية يكون مقصورًا أو منقوصًا أو ممدودًا، ولكل منها علامات إعراب مختلفة.",
+          "arz": "الاسم مذكر ولا مؤنث، والأنوثة بتتعرف بالتاء أو الألف أو بالسماع. وهو مفرد ولا مثنى ولا جمع، والجمع سالم ولا مكسر. ومعرفة بأداة التعريف ولا الضمير ولا العلم ولا الإضافة، ونكرة في غير كده. وحسب البنية بيبقى مقصور ولا منقوص ولا ممدود، وكل واحد ليه علامات إعراب مختلفة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Classify القاضي, الفتاة, مصابيح and عصا by gender, number and form.",
+          "ar": "صنف القاضي والفتاة والمصابيح وعصا بحسب الجنس والعدد والبنية.",
+          "arz": "صنّف القاضي والفتاة والمصابيح وعصا حسب الجنس والعدد والبنية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A final ya with a kasra before it marks the defective noun.",
+          "ar": "الياء الساكنة المكسور ما قبلها علامة الاسم المنقوص.",
+          "arz": "الياء الساكنة اللي قبلها كسرة علامة الاسم المنقوص."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u3.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "The verb and its divisions",
+      "ar": "أقسام الفعل",
+      "arz": "أقسام الفعل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify a verb from several angles at once."
+      ],
+      "ar": [
+        "يصنف الفعل من عدة أوجه معًا."
+      ],
+      "arz": [
+        "بيصنّف الفعل من كذا وجه مع بعض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A verb is past, present or imperative by time, sound or weak by its letters, rigid or flexible by the extent of its derivation, transitive or intransitive by its object, and simple or augmented by its structure. A noun of action such as هيهات does the work of a verb while keeping the form of a noun.",
+          "ar": "الفعل ماض أو مضارع أو أمر بحسب الزمن، وصحيح أو معتل بحسب حروفه، وجامد أو متصرف بحسب مقدار اشتقاقه، ولازم أو متعدٍ بحسب معموله، ومجرد أو مزيد بحسب بنائه. واسم الفعل مثل هيهات يعمل عمل الفعل ويبقى على صورة الاسم.",
+          "arz": "الفعل ماضي ولا مضارع ولا أمر حسب الزمن، وصحيح ولا معتل حسب حروفه، وجامد ولا متصرف حسب مقدار اشتقاقه، ولازم ولا متعدي حسب معموله، ومجرد ولا مزيد حسب بنائه. واسم الفعل زي هيهات بيعمل عمل الفعل ويفضل على صورة الاسم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Classify استخرج, نام, هيهات and كتب by time, soundness, flexibility and transitivity.",
+          "ar": "صنف استخرج ونام وهيهات وكتب بحسب الزمن والصحة والتصرف والتعدي.",
+          "arz": "صنّف استخرج ونام وهيهات وكتب حسب الزمن والصحة والتصرف والتعدي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The rigid verb lacks the full set of derived forms.",
+          "ar": "الفعل الجامد لا تأتي منه الصيغ كلها.",
+          "arz": "الفعل الجامد مابيجيش منه الصيغ كلها."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u4.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Inflected and indeclinable nouns and verbs",
+      "ar": "المعرب والمبني",
+      "arz": "المعرب والمبني"
+    },
+    "learningObjectives": {
+      "en": [
+        "Decide whether a word changes its ending."
+      ],
+      "ar": [
+        "يقرر هل تتغير نهاية الكلمة."
+      ],
+      "arz": [
+        "بيقرر هل نهاية الكلمة بتتغير."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An inflected word changes its ending with its place in the sentence, while an indeclinable word keeps one ending whatever its place. Among nouns the five nouns take letters as markers and the diptote takes a fatha in the genitive; among verbs the past and the imperative are built on a fixed ending, the five verbs take the nun or its loss as marker, and a present verb is jussive in the answer to a command.",
+          "ar": "المعرب تتغير نهايته بتغير موقعه في الجملة، والمبني يلزم نهاية واحدة في كل موقع. فمن الأسماء: الأسماء الخمسة تعرب بالحروف، والممنوع من الصرف يأخذ الفتحة في الجر. ومن الأفعال: الماضي والأمر مبنيان على نهاية ثابتة، والأفعال الخمسة تعرب بثبوت النون أو حذفها، ويجزم المضارع في جواب الطلب.",
+          "arz": "المعرب نهايته بتتغير بتغير موقعه في الجملة، والمبني بيلزم نهاية واحدة في كل موقع. فمن الأسماء: الأسماء الخمسة بتتعرب بالحروف، والممنوع من الصرف بياخد الفتحة في الجر. ومن الأفعال: الماضي والأمر مبنيين على نهاية ثابتة، والأفعال الخمسة بتتعرب بثبوت النون أو حذفها، والمضارع بيتجزم في جواب الطلب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Explain why أخوك is inflected by letters while هذا is indeclinable, and what marker the five verbs take in the accusative.",
+          "ar": "بيّن لماذا يُعرب أخوك بالحروف بينما هذا مبني، وما علامة الأفعال الخمسة في النصب.",
+          "arz": "بيّن ليه أخوك بيتعرب بالحروف بينما هذا مبني، وإيه علامة الأفعال الخمسة في النصب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A diptote takes a fatha instead of a kasra.",
+          "ar": "الممنوع من الصرف يأخذ الفتحة بدل الكسرة.",
+          "arz": "الممنوع من الصرف بياخد الفتحة بدل الكسرة."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u5.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "Nominative nouns",
+      "ar": "مرفوعات الأسماء",
+      "arz": "مرفوعات الأسماء"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the nominative positions and their governors."
+      ],
+      "ar": [
+        "يسمي المواقع المرفوعة وعواملها."
+      ],
+      "arz": [
+        "بيسمي المواقع المرفوعة وعواملها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The nominative covers the subject and predicate of a nominal sentence, the subject and predicate of كان, the subject of إن, the subject of a verb, its deputy, and the noun of لا that negates the genus. كان keeps the subject nominative and makes the predicate accusative, إن does the opposite, and verbs of approach, hope and beginning take a predicate that is a verbal sentence.",
+          "ar": "يشمل الرفع المبتدأ والخبر، واسم كان وخبرها، واسم إن، والفاعل، ونائب الفاعل، واسم لا النافية للجنس. وكان تبقي المبتدأ مرفوعًا وتنصب الخبر، وإن تعكس ذلك، وأفعال المقاربة والرجاء والشروع خبرها جملة فعلية.",
+          "arz": "يشمل الرفع المبتدأ والخبر، واسم كان وخبرها، واسم إن، والفاعل، ونائب الفاعل، واسم لا النافية للجنس. وكان بتبقي المبتدأ مرفوع وبتنصب الخبر، وإن بتعمل العكس، وأفعال المقاربة والرجاء والشروع خبرها جملة فعلية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In كان الطالب مجتهدًا and إن الطالب مجتهد, name the case of each noun and the work of each particle.",
+          "ar": "في كان الطالب مجتهدًا وإن الطالب مجتهد، بيّن إعراب كل اسم وعمل كل أداة.",
+          "arz": "في كان الطالب مجتهدًا وإن الطالب مجتهد، وضّح إعراب كل اسم والشغل اللي بيعمله كل حرف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "كان leaves the subject nominative and makes the predicate accusative.",
+          "ar": "كان تبقي الاسم مرفوعًا وتنصب الخبر.",
+          "arz": "كان بتبقي الاسم مرفوع وبتنصب الخبر."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u6.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "Accusative nouns",
+      "ar": "منصوبات الأسماء",
+      "arz": "منصوبات الأسماء"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify an accusative by its function."
+      ],
+      "ar": [
+        "يعين المنصوب بوظيفته."
+      ],
+      "arz": [
+        "بيعيّن المنصوب بوظيفته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The accusatives include the direct object, the absolute object that emphasises or describes the action, the object of reason that gives the cause, the object of accompaniment, the adverbs of time and place, the circumstantial state, the excepted noun, the vocative and the specification. Each is recognised by the question it answers rather than by its ending, and the absolute object may replace the verb to emphasise it.",
+          "ar": "تشمل المنصوبات المفعول به، والمفعول المطلق الذي يؤكد الفعل أو يبين نوعه، والمفعول لأجله الذي يبين السبب، والمفعول معه، وظرفي الزمان والمكان، والحال، والمستثنى، والمنادى، والتمييز. ويُعرف كل منها بالسؤال الذي يجيب عنه لا بنهايته، وقد ينوب المفعول المطلق عن الفعل في تأكيده.",
+          "arz": "تشمل المنصوبات المفعول به، والمفعول المطلق اللي بيأكد الفعل أو يبين نوعه، والمفعول لأجله اللي بيبين السبب، والمفعول معه، وظرفي الزمان والمكان، والحال، والمستثنى، والمنادى، والتمييز. وكل واحد بيتعرف بالسؤال اللي بيجاوب عنه مش بنهايته، والمفعول المطلق ممكن ينوب عن الفعل في تأكيده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In سافر الطالب بحثًا عن العلم صباحًا مسرورًا, name each accusative and the question it answers.",
+          "ar": "في سافر الطالب بحثًا عن العلم صباحًا مسرورًا، بيّن كل منصوب والسؤال الذي يجيب عنه.",
+          "arz": "في سافر الطالب بحثًا عن العلم صباحًا مسرورًا، بيّن كل منصوب والسؤال اللي بيجاوب عنه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "It states why the action happened.",
+          "ar": "بيّن لماذا حدث الفعل.",
+          "arz": "بيّن ليه الفعل حصل."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u7.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u7",
+    "sortOrder": 1,
+    "title": {
+      "en": "Genitive nouns",
+      "ar": "مجرورات الأسماء",
+      "arz": "مجرورات الأسماء"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a preposition from an annexation."
+      ],
+      "ar": [
+        "يفرق بين حرف الجر والإضافة."
+      ],
+      "arz": [
+        "بيفرّق بين حرف الجر والإضافة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A noun is genitive after a preposition or as the second term of an annexation. The preposition governs one noun and gives it a meaning such as place, time or instrument, while annexation joins two nouns so that the first is defined or specified by the second, and the first term takes the case its own position requires.",
+          "ar": "يُجر الاسم بعد حرف الجر أو إذا كان مضافًا إليه. فحرف الجر يعمل في اسم واحد ويعطيه معنى كالمكان أو الزمان أو الآلة، أما الإضافة فتضم اسمين فيكتسب الأول التعريف أو التخصيص من الثاني، ويأخذ المضاف الإعراب الذي يقتضيه موقعه.",
+          "arz": "الاسم بيُجر بعد حرف الجر أو لو كان مضاف إليه. فحرف الجر بيعمل في اسم واحد وبيغنيه معنى زي المكان أو الزمان أو الآلة، أما الإضافة فبتضم اسمين فالأول بيكتسب التعريف أو التخصيص من التاني، والمضاف بياخد الإعراب اللي موقعه بيقتضيه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In كتاب الطالب الجديد على المكتب, explain which nouns are genitive and by what.",
+          "ar": "في كتاب الطالب الجديد على المكتب، بيّن الأسماء المجرورة وبأي شيء.",
+          "arz": "في كتاب الطالب الجديد على المكتب، بيّن الأسماء المجرورة وبإيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The annexed noun is always genitive; the first term follows its own place.",
+          "ar": "المضاف إليه مجرور دائمًا، والمضاف يتبع موقعه.",
+          "arz": "المضاف إليه مجرور دايمًا، والمضاف بيتبع موقعه."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u7.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u8.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u8",
+    "sortOrder": 1,
+    "title": {
+      "en": "Followers",
+      "ar": "التوابع",
+      "arz": "التوابع"
+    },
+    "learningObjectives": {
+      "en": [
+        "Match each follower to what it does."
+      ],
+      "ar": [
+        "يوفق كل تابع لما يفعله."
+      ],
+      "arz": [
+        "بيوفّق كل تابع لللي بيعمله."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A follower takes the case of the word before it. The adjective describes a quality of its noun, the conjunction joins two words or sentences through a particle that carries the meaning of joining, emphasis repeats the word to remove doubt, and the substitute replaces the word while keeping its case.",
+          "ar": "التابع يأخذ إعراب ما قبله. فالنعت يصف صفة في منعوته، والعطف يضم كلمة أو جملة إلى أخرى بحرف يفيد الربط، والتوكيد يكرر اللفظ لإزالة الشك، والبدل يحل محل اللفظ ويأخذ إعرابه.",
+          "arz": "التابع بياخد إعراب اللي قبله. فالنعت بيوصف صفة في منعوته، والعطف بيضم كلمة أو جملة لتانية بحرف بيفيد الربط، والتوكيد بيكرر اللفظ عشان يشيل الشك، والبدل بيحل محل اللفظ وبياخد إعرابه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In جاء الطالب المجتهد نفسه, identify each follower by kind and say why all of them share one case.",
+          "ar": "في جاء الطالب المجتهد نفسه، عيّن كل تابع بنوعه وبيّن لماذا تشترك كلها في إعراب واحد.",
+          "arz": "في جاء الطالب المجتهد نفسه، عيّن كل تابع بنوعه وبيّن ليه كلهم بيتشاركوا في إعراب واحد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The follower has no position of its own, so it copies the case.",
+          "ar": "التابع لا موقع له بنفسه فيأخذ الإعراب تبعًا.",
+          "arz": "التابع مالوش موقع لوحده فبياخد الإعراب تبع."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u8.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u9.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u9",
+    "sortOrder": 1,
+    "title": {
+      "en": "Sentence patterns",
+      "ar": "الأساليب",
+      "arz": "الأساليب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognise a pattern by its particle."
+      ],
+      "ar": [
+        "يتعرف الأسلوب بأداته."
+      ],
+      "arz": [
+        "بيتعرف الأسلوب بأداته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Each pattern has its own tools and its own parsing: the conditional has two verbs and a particle that makes them jussive, the oath has a particle and an answer, praise and blame have specified verbs with a subject, wonder has two fixed forms, warning and incitement use the accusative noun, specification brings a pronoun then a specified noun, and the interrogative asks with a particle or a hamza.",
+          "ar": "لكل أسلوب أدواته وإعرابه: فالشرط فيه فعلان وأداة تجزمهما، والقسم فيه أداة وجواب، والمدح والذم فيهما فعلان مخصوصان وفاعل، والتعجب له صيغتان ثابتتان، والإغراء والتحذير بالمفعول به المنصوب، والاختصاص بضمير ثم اسم مختص، والاستفهام بأداة أو همزة.",
+          "arz": "كل أسلوب ليه أدواته وإعرابه: فالشرط فيه فعلين وأداة بتجزمهم، والقسم فيه أداة وجواب، والمدح والذم فيهم فعلين مخصوصين وفاعل، والتعجب ليه صيغتين ثابتتين، والإغراء والتحذير بالمفعول به المنصوب، والاختصاص بضمير وبعده اسم مختص، والاستفهام بأداة ولا همزة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In إن تذاكر تنجح and ما أجمل السماء, name each pattern, its tools and the parsing of the words that follow.",
+          "ar": "في إن تذاكر تنجح وما أجمل السماء، سمِّ كل أسلوب وأداته وإعراب ما بعده.",
+          "arz": "في إن تذاكر تنجح وما أجمل السماء، سمّي كل أسلوب وأداته وإعراب اللي بعده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The conditional tool governs both verbs and jussives them.",
+          "ar": "أداة الشرط تعمل في الفعلين فتجزمان.",
+          "arz": "أداة الشرط بتعمل في الفعلين فبيتجزمون."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u9.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u10.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u10",
+    "sortOrder": 1,
+    "title": {
+      "en": "Clauses with and without a place in parsing",
+      "ar": "الجمل التي لها محل والتي ليس لها محل",
+      "arz": "الجمل التي لها محل والتي ليس لها محل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Decide whether a clause has a grammatical place."
+      ],
+      "ar": [
+        "يقرر هل للجملة محل إعرابي."
+      ],
+      "arz": [
+        "بيقرر هل للجملة محل إعرابي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A clause has a place in parsing when it fills the role of a single word, as a predicate, an object, an adjective or a circumstantial state, and it has no place when it merely continues the speech, as an opening clause, a clause after a non descriptive noun, or a clause in the place of a sentence that cannot be replaced by one word.",
+          "ar": "للجملة محل من الإعراب إذا كانت في موضع كلمة مفردة، كأن تكون خبرًا أو مفعولًا أو نعتًا أو حالًا، ولا محل لها إذا جاءت استئنافًا أو بعد اسم لا وصف له أو في موضع لا يصح أن يحل فيه مفرد.",
+          "arz": "للجملة محل من الإعراب لو كانت في موضع كلمة مفردة، زي ما تكون خبر ولا مفعول ولا نعت ولا حال، ومالهاش محل لو جت استئناف أو بعد اسم مالوش وصف أو في موضع مايصحش يحل فيه مفرد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In زيد قام أبوه, say whether the clause has a place and why.",
+          "ar": "في زيد قام أبوه، بيّن هل للجملة محل ولماذا.",
+          "arz": "في زيد قام أبوه، بيّن هل للجملة محل وليه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Place depends on whether one word could replace the clause.",
+          "ar": "المحل يتوقف على إمكان أن يحل مفرد محل الجملة.",
+          "arz": "المحل بيتوقف على إمكان إن مفرد يحل محل الجملة."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u10.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u11.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u11",
+    "sortOrder": 1,
+    "title": {
+      "en": "Morphological balance, sources and derivatives",
+      "ar": "الميزان الصرفي والمصدر والمشتقات",
+      "arz": "الميزان الصرفي والمصدر والمشتقات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Weigh a word and give a derivative its work."
+      ],
+      "ar": [
+        "يزن الكلمة ويعطي المشتق عمله."
+      ],
+      "arz": [
+        "بيزن الكلمة وبيّدي المشتق عمله."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The morphological balance weighs a word against three root letters, so the root is written as فعل and the added letters are placed as they occur. A word is looked up in a dictionary by its root after dropping the additions. The source names the event without time, and the derivatives, the active participle, the passive participle, the intensive forms, the assimilate adjective, the comparative, the nouns of time, place and instrument, may govern like their verbs.",
+          "ar": "الميزان الصرفي يزن الكلمة على ثلاثة حروف أصلية، فيكتب الجذر فعلًا وتوضع الحروف الزائدة في مواضعها. وتُبحث الكلمة في المعجم بجذرها بعد حذف الزوائد. والمصدر يدل على الحدث دون زمن، والمشتقات: اسم الفاعل واسم المفعول وصيغ المبالغة والصفة المشبهة واسم التفضيل واسما الزمان والمكان واسم الآلة، وقد تعمل عمل أفعالها.",
+          "arz": "الميزان الصرفي بيزن الكلمة على تلات حروف أصلية، فالجذر بيتكتب فعل والحروف الزايدة بتتحط في مواضعها. والكلمة بتتدور في المعجم بجذرها بعد حذف الزوايد. والمصدر بيدل على الحدث من غير زمن، والمشتقات: اسم الفاعل واسم المفعول وصيغ المبالغة والصفة المشبهة واسم التفضيل واسما الزمان والمكان واسم الآلة، وممكن تعمل عمل أفعالها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Weigh استخراج and كاتب on the morphological balance, then say whether كاتب can take an object.",
+          "ar": "زن استخراج وكاتب على الميزان الصرفي، ثم بيّن وزن كل منهما وهل يأخذ كاتب مفعولًا.",
+          "arz": "زن استخراج وكاتب على الميزان الصرفي، وبعدين بيّن وزن كل واحد وهل كاتب بياخد مفعول."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The balance weighs the root as فعل and places additions around it.",
+          "ar": "الميزان يزن الجذر فعلًا ويضع الزوائد حوله.",
+          "arz": "الميزان بيزن الجذر فعل وبيحط الزوايد حواليه."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u11.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic_grammar.prep3.u12.l1",
+    "subjectId": "arabic_grammar",
+    "gradeId": "secondary-3",
+    "unitId": "arabic_grammar.prep3.u12",
+    "sortOrder": 1,
+    "title": {
+      "en": "The two hamzas and punctuation",
+      "ar": "همزتا الوصل والقطع وعلامات الترقيم",
+      "arz": "همزتا الوصل والقطع وعلامات الترقيم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Choose the right hamza and the right mark."
+      ],
+      "ar": [
+        "يختار الهمزة الصحيحة والعلامة الصحيحة."
+      ],
+      "arz": [
+        "بيختار الهمزة الصح والعلامة الصح."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Hamzat al wasl is pronounced at the beginning and dropped inside speech, and it is written as a bare alif, while hamzat al qat is pronounced in both positions and carries its sign. Punctuation marks organise the written sentence: the full stop closes it, the comma separates its parts, the colon introduces a list or an explanation, and the question and exclamation marks match the pattern of the sentence.",
+          "ar": "همزة الوصل تُنطق في الابتداء وتسقط في الوصل وتُكتب ألفًا بلا همزة، وهمزة القطع تُنطق في الحالين وتُكتب بعلامتها. وعلامات الترقيم تنظم الجملة المكتوبة: فالنقطة تختمها، والفاصلة تفصل أجزاءها، والنقطتان تعرضان تفصيلًا أو تفسيرًا، وعلامتا الاستفهام والتعجب توافقان نوع الجملة.",
+          "arz": "همزة الوصل بتتنطق في الابتداء وبتسقط في الوصل وبتتكتب ألف من غير همزة، وهمزة القطع بتتنطق في الحالتين وبتتكتب بعلامتها. وعلامات الترقيم بتنظم الجملة المكتوبة: النقطة بتختمها، والفاصلة بتفصل أجزاها، والنقطتين بتعرضوا تفصيل ولا تفسير، وعلامتي الاستفهام والتعجب بتوافقوا نوع الجملة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write the hamza of استمع and إكرام and explain the difference, then place the marks in a sentence of three clauses.",
+          "ar": "اكتب همزة استمع وإكرام وبيّن الفرق، ثم ضع العلامات في جملة من ثلاث فقرات.",
+          "arz": "اكتب همزة استمع وإكرام وبيّن الفرق، وبعدين حط العلامات في جملة من تلات فقرات."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Hamzat al wasl is pronounced only at the beginning.",
+          "ar": "همزة الوصل تُنطق في الابتداء فقط.",
+          "arz": "همزة الوصل بتتنطق في الابتداء بس."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic_grammar.prep3.u12.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
