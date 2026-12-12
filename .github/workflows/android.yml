@@ -54,6 +54,33 @@ jobs:
       - name: Unit tests and render captures
         run: ./gradlew :app:testDebugUnitTest --stacktrace
 
+      # Gradle prints "N tests completed" only when something fails, so a green run says nothing
+      # about how much actually ran. The count is read back from the JUnit XML and written to the
+      # job summary, so a green report can be checked against the run rather than taken on trust.
+      - name: Report executed test count
+        if: always()
+        run: |
+          python3 - <<'PYEOF'
+          import glob, os, xml.etree.ElementTree as ET
+          files = glob.glob("app/build/test-results/testDebugUnitTest/TEST-*.xml")
+          tests = failures = errors = skipped = 0
+          for f in files:
+              root = ET.parse(f).getroot()
+              tests += int(root.get("tests", 0))
+              failures += int(root.get("failures", 0))
+              errors += int(root.get("errors", 0))
+              skipped += int(root.get("skipped", 0))
+          line = (
+              f"Executed {tests} tests in {len(files)} classes: "
+              f"{failures} failed, {errors} errored, {skipped} skipped."
+          )
+          print(line)
+          summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary:
+              with open(summary, "a", encoding="utf-8") as fh:
+                  fh.write(line + "\n")
+          PYEOF
+
       - name: Lint
         run: ./gradlew :app:lintDebug --stacktrace
 
