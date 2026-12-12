@@ -33,18 +33,26 @@ The `Android` workflow runs, in this order:
 
 and then uploads the render captures, the test report, the lint report and the release APK as artifacts. A green run therefore means: the debug APK assembled, all unit tests passed, lint ran with no errors, and the R8 release build assembled.
 
-## 2. Published build
+## 2. Published releases
 
-| Item | Value |
-| --- | --- |
-| Release | `v0.2.0-2` ("EDUQUEST 0.2.0") |
-| Asset | `eduquest-v0.2.0-2.apk` |
-| Size | 5,005,234 bytes |
-| Published | 12 December 2026, 15:10 UTC |
-| Signing | Android debug key (installs on a device, not a Play upload) |
-| Previous release | `v0.1.0-1`, `eduquest-v0.1.0-1.apk`, 4,509,526 bytes |
+Read from the GitHub releases API on 12 December 2026. This is the complete list: there are two releases, both public, both with a downloadable asset.
 
-The APK exists as a published asset. It has not been installed on a physical device by me, and no document here claims otherwise. **[APPLICANT]** Installing it on a phone and recording that is one of his tasks before the video.
+| Tag | Release title | Published (UTC) | Tagged commit | `versionCode` / `versionName` at that commit | Asset filename | Bytes | Downloads |
+| --- | --- | --- | --- | --- | --- | ---: | ---: |
+| `v0.2.0-2` | EDUQUEST 0.2.0 | 2026-12-12 15:10:27 | `415016ac29a586f5d40af787a0b3d5563cf21218` | 2 / 0.2.0 | `eduquest-v0.2.0-2.apk` | 5,005,234 | 6 |
+| `v0.1.0-1` | EDUQUEST 0.1.0 | 2026-12-12 13:25:36 | `a2defa7bc99344fae0c47a1cc862cfc53cd961d4` | 1 / 0.1.0 | `eduquest-v0.1.0-1.apk` | 4,509,526 | 3 |
+
+Both assets are signed with the Android debug key, which installs on a device and is not a Play upload (`DECISIONS.md` D-017).
+
+**What this list does and does not mean.**
+
+- `v0.2.0-2` is built from `415016a`, which is `main` and the commit this folder is pinned to. Its asset is therefore a real build of the code described in `TECHNICAL_OVERVIEW.md`, not of some other tree.
+- `v0.1.0-1` is built from an earlier commit on `main` and is superseded. Do not point anyone at it.
+- **The working branch is ahead of both and has no release.** At `feat/mascot-instrumented` (`0e470dd`, 12 December 2026) the tree reads `versionCode = 3`, `versionName = "1.0.0"`, with no tag and no published asset, because the release workflow only runs on a push to `main` that changes `app/build.gradle.kts`, and nothing has been pushed to `main` since `415016a`.
+- So the newest APK anyone can download today is from the pinned commit, and it is **not** the build the project is currently working on. Any material that presents `v0.2.0-2` as the final submission build would be describing an older tree than the one being finished.
+- Nothing in this folder depends on a final release being published. If one is made, replace this table with its tag, tagged commit, asset name and byte size. If none is made, this table stays and the paragraph above is what a reader needs. Either way, a build of the final tree is obtainable without a release: the `Android` workflow uploads the release APK as a run artifact on every push (`app/build/outputs/apk/release/*.apk`), so the run page for the final commit holds an installable build even when no tag exists.
+
+Download page for the current asset: https://github.com/eyadmkv/eduquest/releases/tag/v0.2.0-2
 
 ## 3. What the test suite covers
 
@@ -114,8 +122,8 @@ Each number above can be reproduced. Nothing here was estimated.
 | --- | --- | --- | --- |
 | Evidence commit | `415016ac29a586f5d40af787a0b3d5563cf21218` | `git` | `git -C eduquest rev-parse HEAD` on `main` |
 | CI conclusions and run links | success / failure per run | GitHub Actions API | `curl -sS 'https://api.github.com/repos/eyadmkv/eduquest/actions/runs?branch=main&per_page=6'` |
-| Release asset and size | `eduquest-v0.2.0-2.apk`, 5,005,234 bytes | GitHub Releases API | `curl -sS 'https://api.github.com/repos/eyadmkv/eduquest/releases?per_page=3'` |
-| Previous release and size | `eduquest-v0.1.0-1.apk`, 4,509,526 bytes | GitHub Releases API | same call |
+| Release assets, sizes, dates, tagged commits | two releases, see section 2 | GitHub Releases API and `git ls-remote --tags` | `curl -sS 'https://api.github.com/repos/eyadmkv/eduquest/releases?per_page=20'` and `git ls-remote --tags origin` |
+| Version at each tag | 2 / 0.2.0 and 1 / 0.1.0 | the tag commits | `git show <tag>:app/build.gradle.kts | grep version` |
 | Total tests | 44 | `app/src/test` | `grep -rh '@Test' app/src/test | wc -l` |
 | `RulesAndValidationTest` | 21 | same | `grep -c '@Test' app/src/test/java/com/eyadmkv/eduquest/domain/RulesAndValidationTest.kt` |
 | `ScreenScreenshotTest` | 17 | same | `grep -c '@Test' app/src/test/java/com/eyadmkv/eduquest/screenshot/ScreenScreenshotTest.kt` |

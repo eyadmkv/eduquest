@@ -105,7 +105,7 @@ A pack is a folder with five JSON files: `manifest.json`, `subjects.json`, `unit
 - **Large text:** the same screens are rendered at font scale 1.5 and 2.0.
 - **CI, `Android` workflow:** on every push to `main` and every pull request, it runs `:app:assembleDebug`, `:app:testDebugUnitTest`, `:app:lintDebug` and `:app:assembleRelease`, then uploads the captures and reports. The workflow file is `.github/workflows/android.yml`.
 - **CI, `Release` workflow:** runs when `app/build.gradle.kts` changes on `main`, builds the release APK, and publishes it as a GitHub release asset.
-- **Published build:** release `v0.2.0-2`, asset `eduquest-v0.2.0-2.apk`, 5,005,234 bytes, published 12 December 2026, signed with the Android debug key. It installs on a device; it is not a Play upload (`DECISIONS.md` D-017, `RELEASE.md`).
+- **Published build:** release `v0.2.0-2`, asset `eduquest-v0.2.0-2.apk`, 5,005,234 bytes, published 12 December 2026, signed with the Android debug key. It installs on a device; it is not a Play upload (`DECISIONS.md` D-017, `RELEASE.md`). It is built from `415016a`, the commit this document describes. The working branch is at versionCode 3, versionName 1.0.0, and has no tag or published asset, so no downloadable APK exists yet for the newer tree (`TEST_RESULTS.md` section 2).
 - **What CI does not do:** there is no emulator and no device in the build environment, so instrumented tests, a real TalkBack pass, process-recreation testing and performance profiling have not run. `TEST_RESULTS.md` records this without softening it.
 
 ## 10. Privacy and security

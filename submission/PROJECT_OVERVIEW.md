@@ -109,7 +109,7 @@ Stated here so that no submission document implies otherwise:
 | Relevant field | Smart education and skills development |
 | Platform | Native Android |
 | Minimum Android version | Android 11 (API 30) |
-| Installable build | GitHub release `v0.2.0-2`, asset `eduquest-v0.2.0-2.apk`, 5,005,234 bytes, published 12 December 2026, debug-signed (see `TECHNICAL_OVERVIEW.md`, section 9) |
+| Installable build | GitHub release `v0.2.0-2`, asset `eduquest-v0.2.0-2.apk`, 5,005,234 bytes, published 12 December 2026, debug-signed, built from `415016a`, which is the commit this folder documents. The working branch (versionCode 3, version 1.0.0) has no published asset yet; see `TEST_RESULTS.md` section 2 |
 
 ## 10. Open items owned by the applicant
 
