@@ -1,0 +1,434 @@
+[
+  {
+    "id": "ict.prep2.u1.l1.quiz",
+    "lessonId": "ict.prep2.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which comparison gives useful evidence of water saving?",
+          "ar": "أي مقارنة تقدّم دليلًا على توفير الماء؟",
+          "arz": "أنهي مقارنة تقول لنا إن ممكن يكون فيه توفير ميّه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Litres used under comparable conditions",
+              "ar": "اللترات المستخدمة في ظروف متقاربة",
+              "arz": "كام لتر اتستخدم والظروف شبه بعض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Colours of the sensor and the hose",
+              "ar": "لونا الحساس والخرطوم",
+              "arz": "لون الحساس ولون الخرطوم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Which setup has the newest name",
+              "ar": "أي النظامين يحمل اسمًا أحدث",
+              "arz": "أنهي نظام اسمه أحدث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Comparable conditions help separate the system effect from unrelated differences.",
+          "ar": "تساعد الظروف المتقاربة على عزل أثر النظام من الفروق الأخرى.",
+          "arz": "لما الظروف تبقى شبه بعض بنعرف نفرّق أثر النظام عن حاجات تانية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep2.u1.l2.quiz",
+    "lessonId": "ict.prep2.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should you do first in this example?",
+          "ar": "ماذا تفعل أولًا في هذا المثال؟",
+          "arz": "تعمل إيه الأول في المثال ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Open it because the logo looks familiar.",
+              "ar": "افتحه لأن الشعار مألوف.",
+              "arz": "افتح الزر عشان عارف الشعار."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Send your password to check if they are real.",
+              "ar": "أرسل كلمة مرورك لتختبر صدقهم.",
+              "arz": "ابعت كلمة السر عشان تعرف هم حقيقيين ولا لأ."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Verify separately without opening the button.",
+              "ar": "تحقّق على نحو مستقل دون فتح الزر.",
+              "arz": "اتأكد من طريق تاني من غير ما تدوس على الزر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Independent verification avoids relying on the suspicious message itself.",
+          "ar": "يمنع التحقق المستقل الاعتماد على الرسالة المشبوهة نفسها.",
+          "arz": "التحقق من طريق تاني بيخلّيك ما تعتمدش على نفس الرسالة المشكوك فيها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep2.u1.l3.quiz",
+    "lessonId": "ict.prep2.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which feature is illustrated by having counts, pictures and text together?",
+          "ar": "أي خاصية تتجلى في اجتماع أعداد وصور ونصوص؟",
+          "arz": "وجود أرقام وصور وكلام مع بعض بيوضّح أنهي خاصية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Only accuracy",
+              "ar": "الدقة وحدها",
+              "arz": "الدقة بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Variety",
+              "ar": "تنوع البيانات",
+              "arz": "البيانات بأكتر من شكل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Only speed",
+              "ar": "السرعة وحدها",
+              "arz": "سرعة الوصول بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Variety describes different forms of data in the same task.",
+          "ar": "يصف التنوع اختلاف أشكال البيانات في المهمة الواحدة.",
+          "arz": "التنوع يعني أشكال مختلفة من البيانات في نفس المهمة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep2.u1.l4.quiz",
+    "lessonId": "ict.prep2.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which evidence best checks whether the model works at weekends?",
+          "ar": "أي دليل يختبر أداء النموذج في العطلة الأسبوعية؟",
+          "arz": "أنهي دليل يختبر النموذج في عطلة الأسبوع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Test on weekend examples not used to fit it.",
+              "ar": "اختبره على أمثلة من العطلة لم تدخل في تدريبه.",
+              "arz": "جرّبه على أمثلة من عطلة الأسبوع ماشافهاش في التدريب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Count the number of letters in the model name.",
+              "ar": "عدّ حروف اسم النموذج.",
+              "arz": "عدّ حروف اسم النموذج ده."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Repeat the same training examples and assume success.",
+              "ar": "كرّر الأمثلة نفسها وافترض نجاحه.",
+              "arz": "كرّر أمثلة التدريب نفسها وافترض إنه شغّال."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The new test checks the intended situation separately from training.",
+          "ar": "يفحص الاختبار الوضع المقصود بمعزل عن التدريب.",
+          "arz": "الاختبار الجديد بيجرّب الظروف المطلوبة بعيد عن بيانات التدريب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep2.u2.l1.quiz",
+    "lessonId": "ict.prep2.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which label makes the meeting time easiest to find?",
+          "ar": "أي تسمية تسهّل العثور على موعد الاجتماع؟",
+          "arz": "أنهي اسم يسهّل تلاقي ميعاد الاجتماع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Stuff",
+              "ar": "أشياء",
+              "arz": "حاجات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Click here",
+              "ar": "اضغط هنا",
+              "arz": "دوس هنا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Club meeting time",
+              "ar": "موعد اجتماع النادي",
+              "arz": "ميعاد اجتماع النادي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A descriptive label tells the reader what to expect before selecting it.",
+          "ar": "تخبر التسمية الواضحة القارئ بما سيجده قبل اختيارها.",
+          "arz": "الاسم الواضح يقول للقارئ هيلاقي إيه قبل ما يختار."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep2.u2.l2.quiz",
+    "lessonId": "ict.prep2.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a style change rather than a structure change?",
+          "ar": "أي اختيار يغيّر التنسيق دون البنية؟",
+          "arz": "أنهي اختيار بيغيّر الشكل مش البنية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Remove a heading from the page.",
+              "ar": "احذف عنوانًا من الصفحة.",
+              "arz": "شيل عنوان من الصفحة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Make paragraph text dark blue.",
+              "ar": "اجعل نص الفقرة أزرق داكنًا.",
+              "arz": "خلّي كلام الفقرة أزرق غامق."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Add a new paragraph to the page.",
+              "ar": "أضف فقرة جديدة إلى الصفحة.",
+              "arz": "زوّد فقرة جديدة في الصفحة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Changing colour leaves the paragraph and its place in the page intact.",
+          "ar": "لا يغيّر اللون وجود الفقرة أو موضعها في بنية الصفحة.",
+          "arz": "اللون بيتغيّر، بس الفقرة ومكانها في بنية الصفحة زي ما هم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep2.u2.l3.quiz",
+    "lessonId": "ict.prep2.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which belongs in this safe mock-up?",
+          "ar": "أي اختيار يناسب هذا النموذج الآمن؟",
+          "arz": "إيه ينفع يتحط في النموذج الآمن ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An invented reading club announcement",
+              "ar": "إعلان مؤلف لنادٍ للقراءة",
+              "arz": "إعلان لنادي قراية خيالي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A real pupil’s phone number",
+              "ar": "رقم هاتف تلميذ حقيقي",
+              "arz": "رقم تليفون طالب حقيقي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A photograph roster of actual pupils",
+              "ar": "قائمة صور لطلاب حقيقيين",
+              "arz": "قائمة بصور طلبة حقيقيين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Invented content lets you test the page without exposing anyone’s private information.",
+          "ar": "تتيح البيانات المؤلفة اختبار الصفحة دون كشف معلومات خاصة بأحد.",
+          "arz": "التفاصيل الخيالية تخلّيك تجرّب الصفحة من غير ما تكشف معلومات خاصة عن حد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ict.prep2.u2.l4.quiz",
+    "lessonId": "ict.prep2.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the right next step after receiving an AI suggestion?",
+          "ar": "ما الخطوة المناسبة بعد تلقي اقتراح من الأداة؟",
+          "arz": "تعمل إيه بعد ما الأداة تقترح عليك صفحة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Publish it immediately without reading it.",
+              "ar": "انشرها فورًا دون قراءتها.",
+              "arz": "انشرها على طول من غير قراية."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Add private school data so the draft looks real.",
+              "ar": "أضف بيانات مدرسية خاصة ليبدو النموذج واقعيًّا.",
+              "arz": "حط بيانات مدرسة خاصة عشان المسودة تبان حقيقية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Check facts and usability before reuse.",
+              "ar": "تحقّق من الحقائق وسهولة الاستخدام قبل الاستعمال.",
+              "arz": "اتأكد من الكلام وسهولة الاستخدام قبل ما تستعملها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A generated draft still needs human checking; it does not establish accuracy or permission.",
+          "ar": "تظل المسودة المولّدة بحاجة إلى مراجعة بشرية ولا تثبت الصحة أو الإذن.",
+          "arz": "المسودة اللي الأداة عملتها لسه محتاجة حد يراجع، ومش دليل إن المعلومات صح أو مسموح تستخدمها."
+        }
+      }
+    ]
+  }
+]

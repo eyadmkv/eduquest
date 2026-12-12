@@ -1,0 +1,498 @@
+[
+  {
+    "id": "ict.prep2.u1.l1",
+    "subjectId": "ict",
+    "gradeId": "prep-2",
+    "unitId": "ict.prep2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Smart systems and climate",
+      "ar": "الأنظمة الذكية والتغير المناخي",
+      "arz": "الأنظمة الذكية والمناخ"
+    },
+    "learningObjectives": {
+      "en": [
+        "Trace readings, decisions and results in a simple resource-saving system."
+      ],
+      "ar": [
+        "تتبّع القراءات والقرارات والنتائج في نظام بسيط لتوفير الموارد."
+      ],
+      "arz": [
+        "تابع القياس والقرار والنتيجة في نظام بسيط بيوفّر الموارد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A smart system connects sensors, rules or models, and actions. In a school garden, moisture readings can help avoid unnecessary watering. The system itself uses resources, so measure the outcome before claiming a benefit.",
+          "ar": "يربط النظام الذكي الحساسات بقواعد أو نماذج وأفعال. وقد تساعد قراءات الرطوبة على الحد من الري الزائد في حديقة المدرسة. لكن النظام يستهلك موارد أيضًا، لذا قِس أثره قبل ادعاء فائدة.",
+          "arz": "النظام الذكي بيربط الحساسات بقواعد أو نماذج وبأفعال. رطوبة التربة ممكن تساعدنا ما نسقيش جنينة المدرسة زيادة. والنظام نفسه بيستهلك موارد، فقيس النتيجة قبل ما تقول إنه وفّر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "With made-up readings, compare litres used by fixed watering and sensor-guided watering over similar weeks. Record one possible outside factor, such as rainfall.",
+          "ar": "باستخدام قراءات افتراضية، قارن كمية الماء باللتر في ري ثابت وري موجّه بالحساسات خلال أسابيع متشابهة. سجّل عاملًا خارجيًّا محتملًا مثل المطر.",
+          "arz": "بقراءات خيالية، قارن كام لتر اتستخدم في ري بميعاد ثابت وري حسب الحساس في أسابيع ظروفها شبه بعض. اكتب عامل خارجي زي المطر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Comparable conditions help separate the system effect from unrelated differences.",
+          "ar": "تساعد الظروف المتقاربة على عزل أثر النظام من الفروق الأخرى.",
+          "arz": "لما الظروف تبقى شبه بعض بنعرف نفرّق أثر النظام عن حاجات تانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep2.u1.l2",
+    "subjectId": "ict",
+    "gradeId": "prep-2",
+    "unitId": "ict.prep2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Advanced cyber threats: defensive decisions",
+      "ar": "التهديدات السيبرانية المتقدمة: الوقاية",
+      "arz": "نحمي نفسنا من التهديدات الرقمية المتقدمة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Choose a safe verification and reporting action when a message looks suspicious."
+      ],
+      "ar": [
+        "اختر خطوة آمنة للتحقق والإبلاغ حين تشتبه في رسالة."
+      ],
+      "arz": [
+        "اختار خطوة آمنة تتأكد بيها وتبلّغ لو رسالة شكلها مش مطمّن."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A very convincing message can still be false. Logos, a familiar display name and a realistic voice are not proof of identity. Verify through a separate contact route you already know, and report suspicious activity to a trusted adult or school support.",
+          "ar": "قد تكون الرسالة المقنعة مزيفة. فالشعار والاسم المألوف والصوت الواقعي لا تثبت الهوية. تحقّق عبر وسيلة اتصال مستقلة تعرفها من قبل، وأبلغ بالغًا موثوقًا أو دعم المدرسة عن النشاط المريب.",
+          "arz": "الرسالة حتى لو مقنعة ممكن تبقى مزيفة. الشعار والاسم اللي تعرفه والصوت اللي شبه الحقيقي مش دليل على الهوية. اتأكد من طريق تاني تعرفه من قبل، وبلّغ شخص كبير موثوق أو دعم المدرسة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A fictional message says a class account will close unless you open its button now. Write a safe response: leave the button alone and ask the teacher through the usual class channel.",
+          "ar": "تزعم رسالة افتراضية أن حساب الصف سيغلق إن لم تفتح زرّها فورًا. اكتب تصرفًا آمنًا: لا تفتح الزر واسأل المعلم عبر قناة الصف المعتادة.",
+          "arz": "رسالة خيالية بتقول حساب الفصل هيتقفل لو ما ضغطتش الزر دلوقتي. اكتب تصرف آمن: سيب الزر واسأل المدرّس من طريق الفصل اللي بتستخدمه عادة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Independent verification avoids relying on the suspicious message itself.",
+          "ar": "يمنع التحقق المستقل الاعتماد على الرسالة المشبوهة نفسها.",
+          "arz": "التحقق من طريق تاني بيخلّيك ما تعتمدش على نفس الرسالة المشكوك فيها."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep2.u1.l3",
+    "subjectId": "ict",
+    "gradeId": "prep-2",
+    "unitId": "ict.prep2.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Big data",
+      "ar": "البيانات الضخمة",
+      "arz": "إمتى نسميها بيانات ضخمة؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why scale, speed and variety can affect how data are handled."
+      ],
+      "ar": [
+        "اشرح أثر الحجم والسرعة والتنوع في التعامل مع البيانات."
+      ],
+      "arz": [
+        "قول حجم البيانات وسرعتها وتنوعها بيغيّروا التعامل معاها إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Some datasets arrive in large amounts, quickly and in different forms. Numbers in a table are structured; free text and pictures may not fit the same table. Data quality matters as well as how much data there is.",
+          "ar": "تصل بعض مجموعات البيانات بكميات كبيرة وسرعة عالية وأشكال مختلفة. فالأرقام في الجدول مهيكلة، وقد لا تلائم الصور والنصوص الحرة الجدول نفسه. وتهم جودة البيانات كما تهم كميتها.",
+          "arz": "بعض البيانات بتوصل بكميات كبيرة وبسرعة وبأشكال مختلفة. الأرقام في جدول منظمة، لكن الصور والكلام الحر ممكن ماينفعوش في نفس الجدول. الجودة مهمة زي الكمية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare a small table of fictional bus counts with a stream of daily counts and street images from many places. Name two features that make the second dataset harder to handle.",
+          "ar": "قارن جدولًا صغيرًا لأعداد حافلات افتراضية بتدفق أعداد يومية وصور شوارع من مواقع عديدة. اذكر خاصيتين تصعّبان إدارة المجموعة الثانية.",
+          "arz": "قارن جدول صغير بأعداد أتوبيسات خيالية مع تدفق أعداد يومية وصور شوارع من أماكن كتير. قول حاجتين بيخلّوا التانية أصعب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Variety describes different forms of data in the same task.",
+          "ar": "يصف التنوع اختلاف أشكال البيانات في المهمة الواحدة.",
+          "arz": "التنوع يعني أشكال مختلفة من البيانات في نفس المهمة."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep2.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep2.u1.l4",
+    "subjectId": "ict",
+    "gradeId": "prep-2",
+    "unitId": "ict.prep2.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "How big data relates to AI",
+      "ar": "علاقة البيانات الضخمة بالذكاء الاصطناعي",
+      "arz": "الذكاء الاصطناعي بيستفيد إزاي من البيانات الضخمة؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why a model needs data that represent the situation where it will be used."
+      ],
+      "ar": [
+        "بيّن لماذا يحتاج النموذج بيانات تمثل مجال استخدامه."
+      ],
+      "arz": [
+        "قول ليه النموذج محتاج بيانات شبه الظروف اللي هيشتغل فيها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An AI model can learn patterns from examples, then be tested on examples it has not seen. Even a very large dataset can miss important cases. Verify what the data cover before relying on a model somewhere new.",
+          "ar": "قد يتعلم نموذج الذكاء الاصطناعي أنماطًا من الأمثلة ثم يُختبر على أمثلة لم يرها. وقد تغيب حالات مهمة حتى عن بيانات كبيرة جدًا. تحقّق من التغطية قبل الاعتماد على النموذج في سياق جديد.",
+          "arz": "نموذج الذكاء الاصطناعي بيتعلّم أنماط من أمثلة، وبعدين نجربه على أمثلة ماشافهاش. حتى البيانات الكتير ممكن تفوّت حالات مهمة. شوف غطّت إيه قبل ما تعتمد عليه في مكان جديد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A made-up queue model only saw weekday data. Suggest a separate test before it predicts weekend queues and explain why it matters.",
+          "ar": "تعلّم نموذج طوابير افتراضي من أيام العمل فقط. اقترح اختبارًا مستقلًا قبل استعماله لتوقع طوابير العطلة الأسبوعية وبيّن سبب أهميته.",
+          "arz": "نموذج طوابير خيالي شاف بيانات أيام الشغل بس. اقترح اختبار منفصل قبل ما تستخدمه لتوقّع الزحمة في الويك إند وقل ليه ده مهم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The new test checks the intended situation separately from training.",
+          "ar": "يفحص الاختبار الوضع المقصود بمعزل عن التدريب.",
+          "arz": "الاختبار الجديد بيجرّب الظروف المطلوبة بعيد عن بيانات التدريب."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep2.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep2.u2.l1",
+    "subjectId": "ict",
+    "gradeId": "prep-2",
+    "unitId": "ict.prep2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Designing clear website interfaces",
+      "ar": "تصميم واجهات مواقع واضحة",
+      "arz": "نخلّي واجهة الموقع مفهومة إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish interface choices from how easy it is to finish a task."
+      ],
+      "ar": [
+        "ميّز اختيارات الواجهة من سهولة إتمام المهمة."
+      ],
+      "arz": [
+        "فرّق بين اختيارات شكل الواجهة وسهولة إنك تخلّص مهمة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The interface is what people see and interact with. User experience includes whether they can do what they came to do. Clear labels, readable text and consistent navigation help people find things without guessing.",
+          "ar": "الواجهة ما يراه المستخدم ويتفاعل معه. وتشمل تجربة الاستخدام قدرته على إتمام غرضه. وتساعد التسميات الواضحة والنص المقروء والتنقل المتسق على العثور على المطلوب دون تخمين.",
+          "arz": "الواجهة هي اللي الناس بتشوفها وبتتعامل معاها. تجربة الاستخدام فيها هل قدروا يعملوا اللي دخلوا عشانه. الأسامي الواضحة والخط المقروء وطريقة تنقّل ثابتة بتسهّل عليهم الوصول."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Sketch a school club page on paper. Ask a classmate to find the meeting time without hints. If they choose the wrong link, improve the label and try again.",
+          "ar": "ارسم صفحة لنادٍ مدرسي على ورقة. اطلب من زميل العثور على موعد الاجتماع دون تلميح. إذا اختار رابطًا خطأ فحسّن التسمية وجرّب مجددًا.",
+          "arz": "ارسم صفحة لنادي المدرسة على ورقة. خلّي زميلك يدور على ميعاد الاجتماع من غير تلميح. لو اختار رابط غلط، وضّح اسمه وجرّب تاني."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A descriptive label tells the reader what to expect before selecting it.",
+          "ar": "تخبر التسمية الواضحة القارئ بما سيجده قبل اختيارها.",
+          "arz": "الاسم الواضح يقول للقارئ هيلاقي إيه قبل ما يختار."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep2.u2.l2",
+    "subjectId": "ict",
+    "gradeId": "prep-2",
+    "unitId": "ict.prep2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Formatting web pages",
+      "ar": "تنسيق صفحات الويب",
+      "arz": "ننسّق صفحة الموقع إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what a style rule selects and what it changes."
+      ],
+      "ar": [
+        "اشرح ما الذي تستهدفه قاعدة التنسيق وما الذي تعدّله."
+      ],
+      "arz": [
+        "قول قاعدة التنسيق بتختار إيه وبتغيّر فيه إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Markup describes the structure, such as headings and paragraphs. A stylesheet controls presentation. A rule selects elements and lists properties with values, such as setting the text colour of headings.",
+          "ar": "يصف الترميز بنية المستند مثل العناوين والفقرات. وتضبط ورقة الأنماط عرضه. وتختار القاعدة عناصر وتحدّد خصائص وقيمًا لها، مثل لون نص العناوين.",
+          "arz": "الترميز بيحدّد بنية الصفحة زي العناوين والفقرات. ورقة الأنماط بتظبط شكل العرض. القاعدة بتختار عناصر وبتدي خصائصها قيم، زي لون نص العناوين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "On paper, write a rule in words: pick all paragraphs and set their text to dark blue. Then list one structure edit and one style edit, without mixing them.",
+          "ar": "اكتب قاعدة بالكلمات: اختر الفقرات كلها واجعل لون نصها أزرق داكنًا. ثم اذكر تعديلًا في البنية وآخر في التنسيق دون الخلط بينهما.",
+          "arz": "اكتب قاعدة على الورق بالكلام: اختار كل الفقرات وخلّي نصها أزرق غامق. بعدين قول تغيير في البنية وتغيير في الشكل من غير ما تخلط بينهم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Changing colour leaves the paragraph and its place in the page intact.",
+          "ar": "لا يغيّر اللون وجود الفقرة أو موضعها في بنية الصفحة.",
+          "arz": "اللون بيتغيّر، بس الفقرة ومكانها في بنية الصفحة زي ما هم."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep2.u2.l3",
+    "subjectId": "ict",
+    "gradeId": "prep-2",
+    "unitId": "ict.prep2.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "A school website mock-up",
+      "ar": "مشروعي الرقمي لمدرستي",
+      "arz": "مشروع صفحة لمدرستي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Plan a one-page school mock-up without using personal details."
+      ],
+      "ar": [
+        "خطط لنموذج صفحة مدرسية دون بيانات شخصية."
+      ],
+      "arz": [
+        "خطّط لصفحة مدرسة تجريبية من غير بيانات شخصية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Start with one audience and one goal. Use a heading, sections and descriptive links to organize the page. Use invented details while prototyping; leave out contact lists, student pictures and private timetables.",
+          "ar": "ابدأ بجمهور واحد وهدف واحد. نظّم الصفحة بعنوان وأقسام وروابط واضحة. واستخدم بيانات مخترعة للنموذج، دون قوائم اتصال أو صور طلاب أو جداول خاصة.",
+          "arz": "ابدأ بناس محددين وهدف واحد. رتّب الصفحة بعنوان وأقسام وروابط أساميها واضحة. للنموذج استخدم تفاصيل من خيالك، من غير قوائم تواصل أو صور طلبة أو جداول خاصة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Design a paper page for a fictional school reading club. Use invented dates and a section called What to Bring. Ask a friend to find that section without assistance.",
+          "ar": "صمّم صفحة ورقية لنادٍ للقراءة في مدرسة افتراضية. استعمل تواريخ مؤلفة وقسمًا بعنوان ما ينبغي إحضاره. اطلب من صديق العثور عليه دون مساعدتك.",
+          "arz": "اعمل صفحة على الورق لنادي قراية في مدرسة خيالية. حط تواريخ من عندك وقسم اسمه هتجيب إيه معاك. خلّي صاحبك يلاقي القسم من غير مساعدتك."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Invented content lets you test the page without exposing anyone’s private information.",
+          "ar": "تتيح البيانات المؤلفة اختبار الصفحة دون كشف معلومات خاصة بأحد.",
+          "arz": "التفاصيل الخيالية تخلّيك تجرّب الصفحة من غير ما تكشف معلومات خاصة عن حد."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep2.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.prep2.u2.l4",
+    "subjectId": "ict",
+    "gradeId": "prep-2",
+    "unitId": "ict.prep2.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "Using AI suggestions for a website",
+      "ar": "إنشاء موقع بمساعدة الذكاء الاصطناعي",
+      "arz": "نراجع اقتراحات الذكاء الاصطناعي لصفحة الموقع"
+    },
+    "learningObjectives": {
+      "en": [
+        "Review a suggested page before trusting its content or design."
+      ],
+      "ar": [
+        "راجع صفحة مقترحة قبل الوثوق بمحتواها أو تصميمها."
+      ],
+      "arz": [
+        "راجع اقتراح الصفحة قبل ما تعتمد على الكلام أو الشكل اللي فيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An AI tool can suggest structure or wording. It can also invent information or produce an unreadable layout. Check accuracy, accessibility, permissions and private data before using the suggestion. This exercise does not require an account or a live website.",
+          "ar": "قد تقترح الأداة بنية أو صياغة وقد تختلق معلومات أو تنتج تصميمًا يصعب قراءته. افحص الصحة وسهولة الوصول والأذونات والبيانات الخاصة قبل استعمال المقترح. لا يلزم حساب ولا موقع منشور لهذا التدريب.",
+          "arz": "الأداة ممكن تقترح ترتيب أو كلام، وممكن كمان تألف معلومات أو تطلع شكل صعب القراية. قبل ما تستخدمه راجع الصحّة وسهولة الاستخدام والأذونات والبيانات الخاصة. التدريب مش محتاج حساب ولا موقع منشور."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "On paper, review a pretend generated page with a fake meeting time and pale text. Replace the time with the example’s supplied time and increase contrast before treating the draft as ready.",
+          "ar": "راجع على الورق صفحة افتراضية فيها موعد اجتماع مختلق ونص باهت. استبدل الموعد بما يورده المثال وزد التباين قبل اعتماد المسودة.",
+          "arz": "راجع صفحة تجريبية على الورق فيها ميعاد متألف وكلام لونه باهت. حط الميعاد اللي المثال ادّاهولك وخلّي الكلام أوضح قبل ما تعتبر المسودة جاهزة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A generated draft still needs human checking; it does not establish accuracy or permission.",
+          "ar": "تظل المسودة المولّدة بحاجة إلى مراجعة بشرية ولا تثبت الصحة أو الإذن.",
+          "arz": "المسودة اللي الأداة عملتها لسه محتاجة حد يراجع، ومش دليل إن المعلومات صح أو مسموح تستخدمها."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.prep2.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

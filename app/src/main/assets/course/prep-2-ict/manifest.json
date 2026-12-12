@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.prep2.ict.2026",
+  "packVersion": "1.0.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.preparatory-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "preparatory",
+  "gradeIds": [
+    "prep-2"
+  ],
+  "subjectIds": [
+    "ict"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Information and communication technology - Prep 2, Term 1",
+    "ar": "تكنولوجيا المعلومات والاتصالات - الصف الثاني الإعدادي، الفصل الأول",
+    "arz": "تكنولوجيا المعلومات والاتصالات في حياتنا - تانية إعدادي، الترم الأول"
+  },
+  "notes": "Draft, original supplementary practice for Term 1 only. Source: ICT_ARABIC_Prp2_TR1.pdf in the Ministry library 2026/2027 Term 1 collection. Checked PDF contents p. 3 and openings pp. 6, 23, 30, 37, 45, 59, 68 and 79; p. 30 is the Big Data opening despite p. 33 in the contents. The cybersecurity lesson is defensive only. The pack uses simulated data and paper mock-ups, not real accounts, real school data, publication, or the textbook’s implementation walkthroughs. App scores do not contribute marks or determine official pass/fail. Not an official textbook or Ministry-approved material. Term 2, book text, illustrations and exercises are not reproduced."
+}
