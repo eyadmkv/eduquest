@@ -84,4 +84,26 @@ class ChallengeRulesTest {
         assertTrue(ChallengeRules.isExpired(300, 300))
         assertTrue(ChallengeRules.isExpired(300, 900))
     }
+
+    /**
+     * A topic with fewer questions than the draw size is challenged on the questions it has. The
+     * pool size is what decides it, and the pass mark keeps the owner's seven-in-ten share (D-021)
+     * rather than a fixed seven that a six-question topic could never reach.
+     */
+    @Test
+    fun aShortPoolDrawsWhatItHasAndPassesOnTheSameShare() {
+        assertEquals(10, ChallengeRules.drawSize(24))
+        assertEquals(6, ChallengeRules.drawSize(6))
+        assertEquals(0, ChallengeRules.drawSize(0))
+
+        assertTrue(ChallengeRules.masteryMet(7, 10))
+        assertFalse(ChallengeRules.masteryMet(6, 10))
+        // Six questions: four of six is 66%, five is 83%, so five passes.
+        assertFalse(ChallengeRules.masteryMet(4, 6))
+        assertTrue(ChallengeRules.masteryMet(5, 6))
+        // Five questions: 3.5 rounds up to four.
+        assertTrue(ChallengeRules.masteryMet(4, 5))
+        assertFalse(ChallengeRules.masteryMet(3, 5))
+        assertFalse("no questions is not a pass", ChallengeRules.masteryMet(0, 0))
+    }
 }

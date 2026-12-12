@@ -1,6 +1,9 @@
 package com.eyadmkv.eduquest.feature.challenge
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.systemBars
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -126,7 +129,9 @@ fun ChallengeEntryScreen(
                 Spacer(Modifier.height(Space.md))
                 RuleRow(stringResource(R.string.challenge_rule_score), leading = null)
             } else {
-                val percent = state.masteryPercent ?: 0
+                // A figure the learner has not earned yet is said in words, not printed as a bare
+                // zero: in Arabic-Indic digits zero is a dot, so "0%" reads as a stray percent sign.
+                val percent = state.masteryPercent
                 Row(
                     Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween,
@@ -137,10 +142,17 @@ fun ChallengeEntryScreen(
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
-                    Text(EduQuestTheme.percent(percent), style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        text = if (percent == null) {
+                            stringResource(R.string.challenge_mastery_not_measured)
+                        } else {
+                            EduQuestTheme.percent(percent)
+                        },
+                        style = MaterialTheme.typography.titleMedium,
+                    )
                 }
                 Spacer(Modifier.height(Space.sm))
-                ProgressRail(fraction = percent / 100f)
+                ProgressRail(fraction = (percent ?: 0) / 100f)
                 Spacer(Modifier.height(Space.lg))
                 Text(
                     stringResource(R.string.challenge_mastery_entry_note),
@@ -417,6 +429,9 @@ private fun ChallengeScaffold(
     Column(
         Modifier
             .fillMaxSize()
+            // The app draws edge to edge, so a screen that does not take the system bars draws its
+            // header under the status bar clock.
+            .windowInsetsPadding(WindowInsets.systemBars)
             .verticalScroll(rememberScrollState())
             .padding(horizontal = Space.screenInset),
     ) {

@@ -88,6 +88,10 @@ class ProgressRepository(
     fun masteryKept(unitId: String): Flow<Boolean> =
         progressDao.masteryCountForTopic(unitId).map { it > 0 }
 
+    /** Finished attempts on one topic, newest first, for the mastery figure on the entry screen. */
+    fun challengeAttempts(unitId: String, kind: String): Flow<List<ChallengeAttemptEntity>> =
+        progressDao.challengeAttemptsForTopic(unitId).map { rows -> rows.filter { it.kind == kind } }
+
     /** Records a finished attempt. Only finished attempts are written (D-023). */
     suspend fun recordChallengeAttempt(attempt: ChallengeAttemptEntity) {
         progressDao.insertChallengeAttempt(attempt)

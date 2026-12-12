@@ -48,6 +48,9 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
     private var ticker: Job? = null
     private var loadedKey: String? = null
     private var attemptCount = 0
+    /** The topic's own id, kept beside its display name: attempts and gates key on the id. */
+    private var unitId: String = ""
+    private var subjectId: String = ""
 
     /**
      * Loads the gate for one topic and one kind. Called once per screen entry; a second call with
@@ -68,6 +71,8 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
             val totalLessons = container.contentRepository.lessonsForUnit(unitId).first().size
             this@ChallengeViewModel.topicName = topicName
             this@ChallengeViewModel.subjectName = subjectName
+            this@ChallengeViewModel.unitId = unitId
+            this@ChallengeViewModel.subjectId = unit?.subjectId.orEmpty()
             val base = ChallengeUiState(
                 kind = kind,
                 topicName = topicName,
@@ -90,14 +95,24 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
                 val pool = questionsFor(unitId, null)
                 questions = pool
                 val ready = gate.unlocked && pool.isNotEmpty()
+                // What the learner has actually shown on this topic so far: the best finished
+                // mastery run, as a share of the questions it asked. Null, not zero, when no run
+                // has happened yet, so the screen can say that instead of printing an empty 0%.
+                val best = container.progressRepository
+                    .challengeAttempts(unitId, ChallengeKind.MASTERY.name)
+                    .first()
+                    .filter { it.questionCount > 0 }
+                    .maxOfOrNull { (it.correctCount * 100) / it.questionCount }
                 _state.value = ChallengeScreenState(
                     phase = if (ready) ChallengePhase.ENTRY else ChallengePhase.LOCKED,
                     ui = base.copy(
+                        questionCount = ChallengeRules.drawSize(pool.size, ChallengeRules.MASTERY_DRAW_SIZE),
                         finishedLessons = gate.finishedLessons,
                         totalLessons = gate.totalLessons,
                         lessonTitles = lessons.map { it.title.resolve(languageTag) },
                         reviewedQuestions = pool.size,
                         neededQuestions = ChallengeRules.MASTERY_DRAW_SIZE,
+                        masteryPercent = best,
                     ),
                 )
             }
@@ -126,9 +141,13 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
         val ui = _state.value.ui
         val pool = questions.keys.sorted()
         if (pool.isEmpty()) return
-        val size = if (ui.kind == ChallengeKind.TIMED) ChallengeRules.DRAW_SIZE else ChallengeRules.MASTERY_DRAW_SIZE
+        // A topic with fewer questions than the draw size is challenged on the questions it has.
+        // Returning here instead is what made the start button do nothing on a topic with six
+        // questions: the entry screen appeared, the tap was accepted, and nothing moved.
+        val wanted = if (ui.kind == ChallengeKind.TIMED) ChallengeRules.DRAW_SIZE else ChallengeRules.MASTERY_DRAW_SIZE
+        val size = ChallengeRules.drawSize(pool.size, wanted)
         val drawn = ChallengeRules.draw(pool, attemptCount, size)
-        if (drawn.size < size) return
+        if (drawn.isEmpty()) return
         val limit = ChallengeRules.limitSeconds(fontScale)
         val session = ChallengeSession(
             topicId = ui.topicName,
@@ -200,8 +219,8 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
             container.progressRepository.recordChallengeAttempt(
                 ChallengeAttemptEntity(
                     id = UUID.randomUUID().toString(),
-                    unitId = _state.value.ui.topicName,
-                    subjectId = _state.value.ui.subjectName,
+                    unitId = this@ChallengeViewModel.unitId,
+                    subjectId = this@ChallengeViewModel.subjectId,
                     kind = result.kind.name,
                     startedAt = ended.startedAtMillis,
                     finishedAt = ended.finishedAtMillis ?: now,
@@ -211,7 +230,8 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
                     correctCount = result.correct,
                     wrongCount = result.wrong,
                     skippedCount = result.skipped,
-                    masteryMet = result.kind == ChallengeKind.MASTERY && result.correct >= MASTERY_THRESHOLD,
+                    masteryMet = result.kind == ChallengeKind.MASTERY &&
+                        ChallengeRules.masteryMet(result.correct, result.total),
                 ),
             )
         }
@@ -257,8 +277,6 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
     private companion object {
         const val TICK_MILLIS = 1_000L
 
-        /** The share of a mastery check that marks the topic mastered. Owner decision, D-021. */
-        const val MASTERY_THRESHOLD = 7
     }
 }
 

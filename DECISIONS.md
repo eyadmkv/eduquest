@@ -256,6 +256,27 @@ rather than in a string review.
   time away, a clock that jumps backwards, and the fixed deadline of an extended attempt.
 - **Owner / approver:** Product owner.
 
+## D-024 — A short topic is challenged on the questions it has
+- **Status:** Accepted
+- **Date:** 2026-12-13
+- **Context:** D-020 and D-021 set a draw of ten questions and a pass at seven of ten. The
+  demonstration pack gives some topics fewer than ten questions. The start button computed a draw of
+  ten, compared it with what the pool could fill, and returned without changing the screen, so the
+  challenge appeared to do nothing. The same arithmetic would have made a six-question topic
+  impossible to master even if it started.
+- **Options considered:** (a) keep the ten-question draw and lock the challenge on a short topic;
+  (b) pad the draw by repeating questions; (c) draw what the topic has and keep the owner's share as
+  the pass mark.
+- **Decision:** (c). `ChallengeRules.drawSize` takes the smaller of the pool and the wanted size, so
+  a six-question topic asks six. `ChallengeRules.masteryMet` keeps the owner's seven-in-ten share
+  rather than a fixed seven, so six questions need five and five need four. The entry screen states
+  the number it will actually ask.
+- **Consequences:** A short topic is playable and masterable, and the pass mark stays the same
+  standard expressed as a share. Repeating questions was rejected: a mastery check that asks the
+  same question twice measures memory of the screen, not the topic. The owner's numbers are not
+  changed; only their application to a pool smaller than the draw.
+- **Owner / approver:** Engineering, applying D-020 and D-021.
+
 ## Decision record template
 
 ### D-XXX — Short decision title

@@ -21,6 +21,9 @@ object ChallengeRules {
     /** Questions one mastery check draws. */
     const val MASTERY_DRAW_SIZE = 10
 
+    /** Correct answers that pass a mastery check out of [MASTERY_DRAW_SIZE]. Owner's number, D-021. */
+    const val MASTERY_PASS_CORRECT = 7
+
     /** Base limit for a timed challenge, in seconds. The owner's number, not a guess. */
     const val BASE_LIMIT_SECONDS = 300
 
@@ -41,6 +44,18 @@ object ChallengeRules {
      */
     fun masteryUnlocked(finishedLessons: Int, totalLessons: Int): Boolean =
         totalLessons > 0 && finishedLessons >= totalLessons
+
+    /**
+     * A mastery check passes at seven of ten, the owner's number (D-021). A topic whose pool is
+     * smaller than the draw size is checked on what it has, and the same seven-in-ten share decides
+     * it: six questions need five, five need four. Without this a six-question topic could never be
+     * mastered, which is not a rule the owner made, it is arithmetic he never saw.
+     */
+    fun masteryMet(correct: Int, total: Int): Boolean =
+        total > 0 && correct.toLong() * MASTERY_DRAW_SIZE >= total.toLong() * MASTERY_PASS_CORRECT
+
+    /** How many questions a run of [kind] actually asks, given a pool of [poolSize]. */
+    fun drawSize(poolSize: Int, wanted: Int = MASTERY_DRAW_SIZE): Int = minOf(poolSize, wanted)
 
     /** The limit a run gets, given the font scale in force when it starts. */
     fun limitSeconds(fontScale: Float): Int =

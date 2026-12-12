@@ -3,7 +3,11 @@ package com.eyadmkv.eduquest.feature.about
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.systemBars
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -17,6 +21,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -26,6 +31,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -42,6 +49,13 @@ import com.eyadmkv.eduquest.core.designsystem.theme.numericStyle
 import com.eyadmkv.eduquest.ui.component.AppIcons
 
 /**
+ * The portrait on the About card, or null to draw the monogram instead. Kept as one nullable
+ * constant so the fallback is a real code path rather than dead weight: clear it and the card
+ * shows the initials.
+ */
+private val AboutPortrait: Int? = R.drawable.about_portrait
+
+/**
  * Who made this and what it is.
  *
  * The credit and the honesty belong on the same screen: the person who built the app is also the
@@ -53,7 +67,9 @@ fun AboutScreen(onBack: () -> Unit) {
     val portfolioUrl = stringResource(R.string.about_portfolio_url)
 
     LazyColumn(
-        modifier = Modifier.fillMaxSize(),
+        modifier = Modifier
+            .fillMaxSize()
+            .windowInsetsPadding(WindowInsets.systemBars),
         contentPadding = PaddingValues(
             start = Space.screenInset,
             end = Space.screenInset,
@@ -77,15 +93,27 @@ fun AboutScreen(onBack: () -> Unit) {
                     Box(
                         Modifier
                             .size(60.dp)
-                            .clip(RoundedCornerShape(Radius.button))
+                            .clip(CircleShape)
                             .background(MaterialTheme.colorScheme.primaryContainer),
                         contentAlignment = Alignment.Center,
                     ) {
-                        Text(
-                            stringResource(R.string.about_monogram),
-                            style = numericStyle(20, EduQuestTheme.isArabic),
-                            color = MaterialTheme.colorScheme.onPrimaryContainer,
-                        )
+                        val portrait = AboutPortrait
+                        if (portrait != null) {
+                            Image(
+                                painter = painterResource(portrait),
+                                contentDescription = stringResource(R.string.about_portrait_cd),
+                                contentScale = ContentScale.Crop,
+                                modifier = Modifier.fillMaxSize(),
+                            )
+                        } else {
+                            // The fallback, not a placeholder: with no picture set the card still
+                            // says who made the app.
+                            Text(
+                                stringResource(R.string.about_monogram),
+                                style = numericStyle(20, EduQuestTheme.isArabic),
+                                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                            )
+                        }
                     }
                     Spacer(Modifier.width(Space.md))
                     Column {

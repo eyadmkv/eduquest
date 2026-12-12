@@ -156,4 +156,10 @@ class ChallengeScreenshotTest {
     fun timedLockedArabic() = render("79-challenge-timed-locked-ar") {
         ChallengeLockedScreen(timed, onGoToUnit = {}, onBack = {})
     }
+
+    @Test
+    @Config(sdk = [34], qualifiers = "b+arz+EG-w411dp-h891dp-night-xxhdpi")
+    fun masteryEntryArabicDark() = render("80-challenge-mastery-entry-arz-dark") {
+        ChallengeEntryScreen(mastery.copy(masteryPercent = null), onStart = {}, onBack = {}, onNotNow = {})
+    }
 }

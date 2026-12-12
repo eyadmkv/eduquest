@@ -5,6 +5,9 @@ import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.printToString
+import kotlinx.coroutines.flow.first
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -66,6 +69,45 @@ class OnDeviceScreensTest {
         }
     }
 
+    /**
+     * The mastery challenge, on the device, from the topic's own button to the first question.
+     *
+     * The entry screen appearing is not proof that the challenge works: the start button could be
+     * accepted and do nothing. This walks the tap and waits for the question, which is the only
+     * evidence that the run actually started. It also records the whole semantics tree of the
+     * entry screen, so the app bar can be read from the device rather than guessed at.
+     */
+    @Test
+    fun masteryChallengeStartsAndAsksAQuestion() {
+        awaitContent()
+        // Finish one topic's lessons so its mastery check is open, which is the state he was in.
+        val topicName = runBlocking {
+            val units = container.contentRepository.unitsForGrade("prep-1").first()
+            val unit = units.first()
+            container.contentRepository.lessonsForUnit(unit.id).first()
+                .forEach { container.progressRepository.markLessonCompleted(it.id) }
+            unit.title.resolve("en")
+        }
+        ActivityScenario.launch(MainActivity::class.java).use {
+            waitForText("Home")
+            compose.onNodeWithText("Learn").performClick()
+            compose.waitForIdle()
+            compose.onNodeWithText("Mathematics", substring = true).performClick()
+            compose.waitForIdle()
+            waitForText(topicName)
+            compose.onAllNodesWithText("Start mastery challenge", substring = true)[0].performClick()
+            compose.waitForIdle()
+            // The entry screen, with the app bar as the device draws it.
+            waitForText("Topic mastery")
+            capture("07-mastery-entry")
+            File(outDir, "07-mastery-entry-tree.txt").writeText(compose.onRoot().printToString())
+            // The tap that has to move: the button on the entry screen.
+            compose.onAllNodesWithText("Start mastery challenge", substring = true)[0].performClick()
+            waitForText("Question 1 of")
+            capture("08-mastery-question")
+        }
+    }
+
     @Test
     fun everyScreenCanBeOpenedAndCaptured() {
         awaitContent()
@@ -78,6 +120,15 @@ class OnDeviceScreensTest {
                     compose.onNodeWithText(tab).performClick()
                     compose.waitForIdle()
                     capture(name)
+                    if (tab == "Settings") {
+                        // About is the screen where the portrait shows, so it is captured too.
+                        if (compose.onAllNodesWithText("About", substring = true).fetchSemanticsNodes().isNotEmpty()) {
+                            compose.onAllNodesWithText("About", substring = true)[0].performClick()
+                            compose.waitForIdle()
+                            waitForText("Eyad Mohammed")
+                            capture("09-about")
+                        }
+                    }
                 }
 
             // A subject, its lessons, and the two challenge entries that sit with each topic.
