@@ -87,6 +87,9 @@ Maintain a matrix covering Android 11/API 30, a current Android version, a compa
   two; all three are fixed.
 - Static: `:app:lintDebug` runs with 0 errors. The remaining warnings are unused resources and
   version-availability notices.
+- CI: the `Android` workflow runs the debug build, the tests and captures, lint and the R8 release
+  build on every push, and uploads the captures as artifacts. The `Release` workflow publishes a
+  debug-signed APK when the version changes. A red run is the same signal as a red local build.
 - Schema: `DatabaseSchemaTest` fails when the database version moves ahead of the exported schema,
   when a version between 1 and the current one has no schema, or when a version above 1 arrives
   without a migration. That is the guard the brief's no-destructive-migration rule needs; real

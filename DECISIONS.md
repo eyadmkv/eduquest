@@ -137,6 +137,33 @@ rather than in a string review.
   is the experience of hearing the app, so TESTPLAN still requires a device pass before release.
 - **Owner / approver:** Implementation by the build agent; device pass owed by the product owner.
 
+### D-017 — Release APKs are debug-signed until the owner creates an upload key
+- **Status:** Accepted
+- **Date:** 2026-12-12
+- **Context:** The release workflow needs to publish something a person can install. A real upload
+  key is a decision with a permanent consequence: lose it and the app can never be updated on Play
+  under that listing.
+- **Options considered:** Generate a keystore and keep it in the vault plus Actions secrets; sign
+  release builds with the debug key for now; ship unsigned APKs.
+- **Decision:** Sign release builds with the debug key, publish that APK, and leave the keystore
+  step written down in RELEASE.md as the one thing needed before Play.
+- **Consequences:** The download installs on a phone today and cannot be uploaded to Play. The
+  decision that carries risk stays with the owner instead of being made by the build.
+- **Owner / approver:** Product owner.
+
+### D-018 — The About screen describes the maker, it does not speak as him
+- **Status:** Accepted
+- **Date:** 2026-12-12
+- **Context:** The app is public. A paragraph in the first person reads as the owner's own
+  statement, which nobody had confirmed for a public page.
+- **Options considered:** Keep the first-person voice; write it as the app describing him; leave the
+  paragraph out until he confirms the wording.
+- **Decision:** Keep the words, move them to the third person, so the screen credits him without
+  putting an unconfirmed sentence in his mouth. If he wants it as his own statement, the first
+  person can come back with his approval.
+- **Consequences:** Nothing on a public page is presented as his words until he says it is.
+- **Owner / approver:** Product owner.
+
 ## Decision record template
 
 ### D-XXX — Short decision title

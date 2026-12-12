@@ -5,7 +5,9 @@
 
 Native Android learning app for school students across primary, preparatory, and secondary stages. EDUQUEST combines structured learning and practice with motivating game mechanics.
 
-**Status:** application implemented through the learning flow. Content is demonstration content
+**Status:** application implemented through the learning flow, with CI that builds, tests, lints
+and renders every push, and a release workflow that publishes an installable APK when the version
+changes. Content is demonstration content
 only; the curriculum, reward rules and brand decisions are still open (see DECISIONS.md).
 
 Verified on this machine: debug and release builds succeed, 34 unit and screenshot tests pass,

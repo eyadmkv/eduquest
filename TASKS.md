@@ -10,7 +10,7 @@ Status: [ ] Not started · [~] In progress · [x] Complete. No task is complete 
 - [x] Create Kotlin/Compose Android Studio project.
 - [x] Set minSdk 30 and reproducible Gradle build.
 - [x] Add Material 3 theme, dynamic colour, and fallback palette.
-- [~] Add unit-test, lint, and CI baseline. (34 unit and screenshot tests pass; lint reports 0 errors and 101 warnings; CI pending)
+- [x] Add unit-test, lint, and CI baseline. (39 tests pass; lint reports 0 errors; Android and Release workflows are green on main)
 - [x] Configure versioning and release builds without committing signing secrets.
 Exit: clean API 30+ debug build and CI baseline; product/content scope documented.
 
@@ -58,7 +58,7 @@ Acceptance: displayed totals reconcile with stored events; review suggestions ex
 - [ ] Refine expressive Material 3 system.
 - [~] Add loading/empty/error/success states. (loading, empty and error done; success states partly)
 - [ ] Add purposeful motion and reduced-motion consideration.
-- [~] Complete TalkBack, keyboard, and switch-access review. (semantics done: every action labelled, answer states and progress values exposed, feedback announced; a spoken device pass is still required)
+- [~] Complete TalkBack, keyboard, and switch-access review. (semantics done and enforced by a render-gate assertion: every action labelled, answer states and progress values exposed, feedback announced as a live region; a spoken device pass is still required)
 - [ ] Test compact and expanded layouts.
 - [ ] Test API 30 and current Android devices.
 - [ ] Profile startup, scrolling, and database operations.
