@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.chemistry.2026",
+  "packVersion": "1.0.0",
+  "subject": "chemistry",
+  "gradeId": "secondary-3",
+  "academicYear": "2026/2027",
+  "packTitle": {
+    "en": "Chemistry - Secondary 3",
+    "ar": "الكيمياء - الصف الثالث الثانوي",
+    "arz": "الكيمياء - تالتة ثانوي"
+  },
+  "scopeSummary": "Chemistry for Secondary 3, covering the whole volume: five chapters (transition elements, chemical analysis, equilibrium, electrochemistry, organic chemistry), each built on the topic list its own objectives page names, in book order. The objectives pages were read as images; the chapter body pages have not been opened, so the teaching detail is ours and still needs a page check.",
+  "coverageLevel": "the topic list printed on each chapter objectives page",
+  "sourceBook": {
+    "file": "Chemistry_Arabic_Sec3.pdf",
+    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+    "textLayer": "none (scanned images)",
+    "pagesRead": "the contents page (PDF 4) and the objectives page of each of the five chapters (PDF 6, 30, 50, 76 and 105), read as images",
+    "pagesNotRead": "the chapter body pages",
+    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
+  },
+  "covered": {
+    "units": 5,
+    "lessons": 16,
+    "questions": 16,
+    "questionDepth": "one question per lesson; the three per lesson backfill is still to come",
+    "unitList": [
+      {
+        "id": "chemistry.prep3.u1",
+        "title": {
+          "en": "Transition elements",
+          "ar": "العناصر الانتقالية",
+          "arz": "العناصر الانتقالية"
+        },
+        "lessonCount": 2,
+        "lessons": [
+          {
+            "id": "chemistry.prep3.u1.l1",
+            "title": {
+              "en": "Electronic configuration and oxidation states",
+              "ar": "التوزيع الإلكتروني وحالات التأكسد",
+              "arz": "التوزيع الإلكتروني وحالات التأكسد"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u1.l2",
+            "title": {
+              "en": "Colour, magnetism, catalysis and iron",
+              "ar": "اللون والمغناطيسية والحفز وخامات الحديد",
+              "arz": "اللون والمغناطيسية والحفز وخامات الحديد"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "chemistry.prep3.u2",
+        "title": {
+          "en": "Chemical analysis",
+          "ar": "التحليل الكيميائي",
+          "arz": "التحليل الكيميائي"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "chemistry.prep3.u2.l1",
+            "title": {
+              "en": "Qualitative analysis",
+              "ar": "التحليل النوعي",
+              "arz": "التحليل النوعي"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u2.l2",
+            "title": {
+              "en": "Quantitative analysis: precipitation and titration",
+              "ar": "التحليل الكمي: الترسيب والمعايرة",
+              "arz": "التحليل الكمي: الترسيب والمعايرة"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u2.l3",
+            "title": {
+              "en": "Testing for anions and cations",
+              "ar": "الكشف عن الشقوق الحامضية والقاعدية",
+              "arz": "الكشف عن الشقوق الحامضية والقاعدية"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u2.l4",
+            "title": {
+              "en": "Acid base titration and laboratory accuracy",
+              "ar": "معايرة الحمض والقاعدة ودقة الأدوات",
+              "arz": "معايرة الحمض والقاعدة ودقة الأدوات"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "chemistry.prep3.u3",
+        "title": {
+          "en": "Chemical equilibrium",
+          "ar": "الاتزان الكيميائي",
+          "arz": "الاتزان الكيميائي"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "chemistry.prep3.u3.l1",
+            "title": {
+              "en": "The equilibrium constant",
+              "ar": "ثابت الاتزان",
+              "arz": "ثابت الاتزان"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u3.l2",
+            "title": {
+              "en": "Le Chatelier principle and ionic equilibrium",
+              "ar": "قاعدة لوشاتيليه والاتزان الأيوني",
+              "arz": "قاعدة لوشاتيليه والاتزان الأيوني"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u3.l3",
+            "title": {
+              "en": "Ionic equilibrium: water, pH and solubility product",
+              "ar": "الاتزان الأيوني: الماء والأس الهيدروجيني وحاصل الإذابة",
+              "arz": "الاتزان الأيوني: المية والأس الهيدروجيني وحاصل الإذابة"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "chemistry.prep3.u4",
+        "title": {
+          "en": "Electrochemistry",
+          "ar": "الكيمياء الكهربية",
+          "arz": "الكيمياء الكهربية"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "chemistry.prep3.u4.l1",
+            "title": {
+              "en": "Galvanic cells",
+              "ar": "الخلايا الجلفانية",
+              "arz": "الخلايا الجلفانية"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u4.l2",
+            "title": {
+              "en": "Electrolysis and corrosion",
+              "ar": "التحليل الكهربي والتآكل",
+              "arz": "التحليل الكهربي والتآكل"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u4.l3",
+            "title": {
+              "en": "Faraday laws and electrolysis products",
+              "ar": "قانون فاراداي ونواتج التحليل الكهربي",
+              "arz": "قانون فاراداي ونواتج التحليل الكهربي"
+            },
+            "questions": 1
+          }
+        ]
+      },
+      {
+        "id": "chemistry.prep3.u5",
+        "title": {
+          "en": "Organic chemistry",
+          "ar": "الكيمياء العضوية",
+          "arz": "الكيمياء العضوية"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "chemistry.prep3.u5.l1",
+            "title": {
+              "en": "Hydrocarbons and isomerism",
+              "ar": "الهيدروكربونات والتصاوغ",
+              "arz": "الهيدروكربونات والتصاوغ"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u5.l2",
+            "title": {
+              "en": "Functional groups and polymers",
+              "ar": "المجموعات الوظيفية والبوليمرات",
+              "arz": "المجموعات الوظيفية والبوليمرات"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u5.l3",
+            "title": {
+              "en": "Alcohols and phenols",
+              "ar": "الكحولات والفينولات",
+              "arz": "الكحولات والفينولات"
+            },
+            "questions": 1
+          },
+          {
+            "id": "chemistry.prep3.u5.l4",
+            "title": {
+              "en": "Carboxylic acids and esters",
+              "ar": "الأحماض الكربوكسيلية والإسترات",
+              "arz": "الأحماض الكربوكسيلية والإسترات"
+            },
+            "questions": 1
+          }
+        ]
+      }
+    ]
+  },
+  "missing": [
+    {
+      "item": "the lesson body pages are not read yet",
+      "why": "the pack was built from the contents and heading pages, so the detail is ours",
+      "status": "named gap; the pack stays draft until the pages are read"
+    },
+    {
+      "item": "the printed worked examples, tables and exercises are not reproduced",
+      "why": "printed matter that is not a lesson list",
+      "status": "read or known and deliberately not reproduced"
+    }
+  ],
+  "sourcesConsulted": [
+    "the book PDF named above, at the pages listed",
+    "the pack own page or heading notes kept while reading"
+  ],
+  "needsVerification": [
+    "figures, dates and values should be checked against the current print run before classroom use",
+    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
+    "the lesson body pages must be read before this pack leaves draft"
+  ],
+  "licence": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "teacherReviewed": false,
+  "teacherReviewNote": "no qualified teacher has reviewed this pack",
+  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry"
+}
