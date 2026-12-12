@@ -138,7 +138,7 @@ def timed_entry(t):
   <div class="eyebrow">{t['eyebrow']}</div>
   <h2 class="display">{t['title']}</h2>
   <p class="body">{t['body']}</p>
-  {rules_block([(t['n1'], t['r1']), (t['n2'], t['r2']), ("✓", t['r3'])])}
+  {rules_block([(t['n1'], t['r1']), (t['n2'], t['r2']), ("•", t['r3'])])}
 </div>
 <div class="card tight" style="margin-top:12px;background:var(--paper100);border-color:var(--paper200)">
   <p class="note">{t['a11y']}</p>
@@ -257,6 +257,7 @@ def mastery_result(t):
   <h2 class="display" style="font-size:25px;line-height:32px;margin-top:16px">{t['title']}</h2>
   <p class="body">{t['body']}</p>
   <div class="ledger">
+    <div class="row"><span>{t['correct']}</span><b>{t['correctN']}</b></div>
     <div class="row"><span>{t['threshold']}</span><b>{t['thresholdN']}</b></div>
     <div class="row"><span>{t['time']}</span><b>{t['timeN']}</b></div>
   </div>
@@ -334,7 +335,7 @@ EN = {
 AR = {
     "timed_entry": dict(
         bar="تحدٍّ موقوت", eyebrow="الكسور · الرياضيات", title="تحدي الكسور الموقوت",
-        body="أجب عن أكبر عدد من الأسئلة قبل انتهاء الوقت. تبدأ الساعة عند الضغط على ابدأ، وتستمر في الجريان وأنت تفكر.",
+        body="أجب عن أكبر عدد من الأسئلة قبل انتهاء الوقت. تبدأ الساعة عند الضغط على ابدأ، ولا تتوقف وأنت تفكر.",
         r1="أسئلة في هذا التحدي", r2="على الساعة", r3="درجتك هي الإجابات الصحيحة",
         n1="١٠", n2="٥:٠٠",
         a11y="يظهر الوقت المتبقي دائمًا بالكلمات والأرقام، لا كشريط فقط. ومع تكبير الخط تحصل على وقت إضافي مقداره مرة ونصف، فيبقى التحدي كما هو.",
@@ -352,7 +353,7 @@ AR = {
     "timed_locked": dict(
         bar="تحدٍّ موقوت", title="هذا التحدي مغلق",
         body="يُفتح التحدي الموقوت عندما يصبح في الكسور ١٠ أسئلة مراجَعة. لديك ٥ حتى الآن.",
-        have="أسئلة مراجَعة", haveN="٥ / ١٠", go="انتقل إلى الوحدة"),
+        have="أسئلة مراجَعة", haveN="٥ من ١٠", go="انتقل إلى الوحدة"),
     "mastery_entry": dict(
         bar="إتقان الموضوع", eyebrow="الكسور · الرياضيات", title="أثبت إتقانك للموضوع",
         masteryLabel="إتقان الموضوع", pct="٦٢٪", body="يجمع تحدّي الإتقان أسئلة من كل دروس الموضوع. اجتَزه ليُسجَّل الموضوع متقَنًا.",

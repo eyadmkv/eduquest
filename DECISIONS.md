@@ -214,6 +214,23 @@ rather than in a string review.
   entry state.
 - **Owner / approver:** Product owner.
 
+### D-022 — A timed challenge gives 1.5x the time automatically when large text is on
+- **Status:** Accepted
+- **Date:** 2026-12-12
+- **Context:** FR-024 asks for accessible timing feedback. Reading the time out is not enough if
+  the clock itself is the barrier: at a large font scale the same question takes longer to read.
+- **Options considered:** A setting that turns the timer off; a setting that adds time; extra time
+  applied automatically whenever the system font scale is at or above 1.5x.
+- **Decision:** Extra time is automatic, at 1.5x the challenge's limit, whenever the system font
+  scale is at or above 1.5x. There is no toggle, and the in-progress screen says that extra time is
+  on so the learner knows.
+- **Consequences:** The rule needs no discovery, so nobody has to know a setting exists to benefit
+  from it, and it cannot be used to game a challenge by turning a timer off and thinking without
+  limit. The challenge's stored limit stays the base limit; the extension is derived from the
+  font scale at the time the attempt starts, and it is written into the attempt so a later font
+  scale change cannot shorten or extend a run already in progress.
+- **Owner / approver:** Product owner.
+
 ## Decision record template
 
 ### D-XXX — Short decision title
