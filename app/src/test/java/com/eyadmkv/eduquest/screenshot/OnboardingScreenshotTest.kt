@@ -22,7 +22,7 @@ import org.robolectric.annotation.GraphicsMode
  * the screenshots are produced by the same composables the app ships, not by a mock-up.
  */
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [34], qualifiers = "w411dp-h891dp-xxhdpi")
+@Config(sdk = [34], qualifiers = "en-rGB-w411dp-h891dp-xxhdpi")
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 class OnboardingScreenshotTest {
 
@@ -31,6 +31,17 @@ class OnboardingScreenshotTest {
 
     private fun container() =
         ApplicationProvider.getApplicationContext<EduQuestApplication>().container
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun welcomeArabicRtl() {
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                OnboardingFlow(viewModel = OnboardingViewModel(container()), onFinished = {})
+            }
+        }
+        composeRule.onRoot().captureRoboImage("build/screenshots/02-onboarding-welcome-ar.png")
+    }
 
     @Test
     fun welcome() {
