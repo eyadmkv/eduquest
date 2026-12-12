@@ -3,6 +3,7 @@ package com.eyadmkv.eduquest
 import android.os.Bundle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.launch
@@ -23,10 +24,23 @@ import com.eyadmkv.eduquest.ui.EduQuestApp
 class MainActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        // The starting theme is installed before the first frame, and the bundled packs are read
+        // and installed off the main thread. Holding the splash until that finishes means the
+        // first thing drawn is a real screen rather than an empty one, and the exit is the
+        // system's own animation, not a timer in an activity.
+        val container = (application as EduQuestApplication).container
+        val splash = installSplashScreen()
+        splash.setKeepOnScreenCondition { !container.contentReady.value }
+        splash.setOnExitAnimationListener { provider ->
+            provider.view.animate()
+                .alpha(0f)
+                .setDuration(160L)
+                .withEndAction { provider.remove() }
+                .start()
+        }
+
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-
-        val container = (application as EduQuestApplication).container
 
         setContent {
             EduQuestTheme {

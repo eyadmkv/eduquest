@@ -47,6 +47,7 @@ import com.eyadmkv.eduquest.core.designsystem.theme.SubjectTints
 import com.eyadmkv.eduquest.domain.model.Lesson
 import com.eyadmkv.eduquest.domain.model.LessonProgress
 import com.eyadmkv.eduquest.domain.model.LessonStatus
+import com.eyadmkv.eduquest.ui.component.MascotSlot
 import com.eyadmkv.eduquest.ui.component.SubjectGlyph
 
 @Composable
@@ -106,15 +107,15 @@ private fun SubjectCard(item: LearnSubject, contentLocale: String, onClick: () -
     val tint = SubjectTints.forSubject(item.subject.id)
     EduCard(onClick = onClick, accent = tint.accent) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Box(
-                Modifier
-                    .size(48.dp)
-                    .clip(RoundedCornerShape(Radius.button))
-                    .background(tint.container),
-                contentAlignment = Alignment.Center,
-            ) {
-                SubjectGlyph(item.subject.id, tint.onContainer, Modifier.size(24.dp))
-            }
+            // The mascot slot draws the real mascot when its art is bundled, and the subject
+            // glyph in a tinted disc when it is not. No screen ever shows a broken image.
+            MascotSlot(
+                subjectId = item.subject.id,
+                label = item.subject.title.resolve(contentLocale),
+                tint = tint.onContainer,
+                container = tint.container,
+                modifier = Modifier.size(48.dp),
+            )
             Spacer(Modifier.width(Space.md))
             Column(Modifier.weight(1f)) {
                 Text(

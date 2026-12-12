@@ -50,6 +50,9 @@ import com.eyadmkv.eduquest.core.designsystem.theme.Motion
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.eyadmkv.eduquest.R
+import com.eyadmkv.eduquest.core.designsystem.component.Hairline
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.rememberScrollState
 import com.eyadmkv.eduquest.core.designsystem.component.AnswerOption
 import com.eyadmkv.eduquest.core.designsystem.component.AnswerVisualState
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
@@ -85,13 +88,12 @@ fun QuizScreen(
         )
         else -> {
             val question = state.currentQuestion ?: return
-            Column(
-                Modifier
-                    .fillMaxSize()
-                    .padding(horizontal = Space.screenInset),
-            ) {
+            Column(Modifier.fillMaxSize()) {
                 Spacer(Modifier.height(Space.md))
-                Row(verticalAlignment = Alignment.CenterVertically) {
+                Row(
+                    Modifier.padding(horizontal = Space.screenInset),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
                     IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
                         Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
                     }
@@ -106,12 +108,19 @@ fun QuizScreen(
                     }
                 }
                 Spacer(Modifier.height(Space.md))
-                ProgressRail(fraction = (state.questionIndex + 1).toFloat() / state.total)
+                ProgressRail(
+                    fraction = (state.questionIndex + 1).toFloat() / state.total,
+                    modifier = Modifier.padding(horizontal = Space.screenInset),
+                )
                 Spacer(Modifier.height(Space.xl))
 
                 // The question, its answers and the action are one composed block, optically
                 // centred between the header and the bottom edge. The button sits next to what it
                 // acts on instead of being stranded at the foot of the screen.
+                // The question and its feedback scroll; the action does not. The feedback grows
+                // with the explanation, and an explanation must never be able to push the button
+                // that ends the question off the screen. The bar is a sibling of the scrolling
+                // area, not an overlay, so no card can end up underneath it either.
                 val motionOn = LocalMotionEnabled.current
                 androidx.compose.animation.AnimatedContent(
                     // The question itself is the animated content, so the fade runs when the
@@ -127,56 +136,66 @@ fun QuizScreen(
                     label = "question",
                     modifier = Modifier.weight(1f),
                 ) { current ->
-                Column(Modifier.fillMaxSize()) {
-                    // Top-anchored: the eye arrives under the progress bar and reads down. The
-                    // action follows the answers directly; the bottom holds the spare space.
-                    Text(
-                        current.prompt.resolve(state.contentLocale),
-                        style = MaterialTheme.typography.titleLarge,
-                        color = MaterialTheme.colorScheme.onSurface,
-                    )
-                    Spacer(Modifier.height(Space.xl))
-                    current.options.forEach { option ->
-                        val visual = when {
-                            state.feedback == null -> AnswerVisualState.Idle
-                            option.id in current.correctOptionIds -> AnswerVisualState.Correct
-                            option.id == state.feedback?.selectedOptionId -> AnswerVisualState.Incorrect
-                            else -> AnswerVisualState.Idle
-                        }
-                        AnswerOption(
-                            label = option.text.resolve(state.contentLocale),
-                            selected = state.selectedOptionId == option.id,
-                            onClick = { viewModel.select(option.id) },
-                            state = visual,
-                            enabled = state.feedback == null,
-                        )
-                        Spacer(Modifier.height(Space.sm))
-                    }
-
-                    val feedbackMotion = if (motionOn) Motion.Medium else 0
-                    AnimatedVisibility(
-                        visible = state.feedback != null,
-                        enter = fadeIn(tween(feedbackMotion)) +
-                            expandVertically(tween(feedbackMotion, easing = Motion.Emphasis)),
-                        exit = fadeOut(tween(if (motionOn) Motion.Short else 0)) +
-                            shrinkVertically(tween(if (motionOn) Motion.Short else 0)),
+                    // A fresh scroll state per question: arriving at question two halfway down
+                    // question one's explanation would be disorienting.
+                    Column(
+                        Modifier
+                            .fillMaxSize()
+                            .verticalScroll(rememberScrollState())
+                            .padding(horizontal = Space.screenInset),
                     ) {
-                        state.feedback?.let { feedback ->
-                            Column {
-                                Spacer(Modifier.height(Space.md))
-                                FeedbackCard(
-                                    isCorrect = feedback.isCorrect,
-                                    correctAnswer = question.options
-                                        .firstOrNull { it.id in question.correctOptionIds }
-                                        ?.text?.resolve(state.contentLocale)
-                                        .orEmpty(),
-                                    explanation = feedback.explanation?.resolve(state.contentLocale),
-                                )
+                        Text(
+                            current.prompt.resolve(state.contentLocale),
+                            style = MaterialTheme.typography.titleLarge,
+                            color = MaterialTheme.colorScheme.onSurface,
+                        )
+                        Spacer(Modifier.height(Space.xl))
+                        current.options.forEach { option ->
+                            val visual = when {
+                                state.feedback == null -> AnswerVisualState.Idle
+                                option.id in current.correctOptionIds -> AnswerVisualState.Correct
+                                option.id == state.feedback?.selectedOptionId -> AnswerVisualState.Incorrect
+                                else -> AnswerVisualState.Idle
+                            }
+                            AnswerOption(
+                                label = option.text.resolve(state.contentLocale),
+                                selected = state.selectedOptionId == option.id,
+                                onClick = { viewModel.select(option.id) },
+                                state = visual,
+                                enabled = state.feedback == null,
+                            )
+                            Spacer(Modifier.height(Space.sm))
+                        }
+
+                        val feedbackMotion = if (motionOn) Motion.Medium else 0
+                        AnimatedVisibility(
+                            visible = state.feedback != null,
+                            enter = fadeIn(tween(feedbackMotion)) +
+                                expandVertically(tween(feedbackMotion, easing = Motion.Emphasis)),
+                            exit = fadeOut(tween(if (motionOn) Motion.Short else 0)) +
+                                shrinkVertically(tween(if (motionOn) Motion.Short else 0)),
+                        ) {
+                            state.feedback?.let { feedback ->
+                                Column {
+                                    Spacer(Modifier.height(Space.md))
+                                    FeedbackCard(
+                                        isCorrect = feedback.isCorrect,
+                                        correctAnswer = question.options
+                                            .firstOrNull { it.id in question.correctOptionIds }
+                                            ?.text?.resolve(state.contentLocale)
+                                            .orEmpty(),
+                                        explanation = feedback.explanation?.resolve(state.contentLocale),
+                                    )
+                                }
                             }
                         }
+                        // Breathing room at the end of the scroll, so the last card is not
+                        // jammed against the bar when the content is scrolled all the way down.
+                        Spacer(Modifier.height(Space.xxl))
                     }
+                }
 
-                    Spacer(Modifier.height(Space.xl))
+                PinnedActionBar {
                     if (state.feedback == null) {
                         EduPrimaryButton(
                             text = stringResource(R.string.quiz_submit),
@@ -193,13 +212,33 @@ fun QuizScreen(
                         )
                     }
                 }
-                }
-
-                Spacer(Modifier.height(Space.xl))
             }
         }
     }
 }
+
+/**
+ * The one action a screen offers, pinned to the foot of the screen.
+ *
+ * It is a sibling of the scrolling content rather than an overlay, so nothing can hide under
+ * it, and it carries the navigation-bar inset itself so a gesture bar cannot cover the button.
+ */
+@Composable
+private fun PinnedActionBar(content: @Composable () -> Unit) {
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .background(MaterialTheme.colorScheme.background)
+            .navigationBarsPadding()
+            .padding(horizontal = Space.screenInset),
+    ) {
+        Hairline()
+        Spacer(Modifier.height(Space.md))
+        content()
+        Spacer(Modifier.height(Space.md))
+    }
+}
+
 
 @Composable
 private fun FeedbackCard(isCorrect: Boolean, correctAnswer: String, explanation: String?) {

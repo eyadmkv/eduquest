@@ -43,6 +43,7 @@ import com.eyadmkv.eduquest.core.designsystem.component.Hairline
 import com.eyadmkv.eduquest.core.designsystem.component.LessonCallout
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
+import com.eyadmkv.eduquest.ui.component.MascotSlot
 import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
 import com.eyadmkv.eduquest.core.designsystem.theme.Radius
 import com.eyadmkv.eduquest.core.designsystem.theme.Space
@@ -92,11 +93,24 @@ fun LessonScreen(
                         MetaLabel(state.subjectTitle)
                     }
                     Spacer(Modifier.height(Space.md))
-                    Text(
-                        lesson.title.resolve(state.contentLocale),
-                        style = MaterialTheme.typography.headlineMedium,
-                        color = MaterialTheme.colorScheme.onSurface,
-                    )
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        val lessonTint = com.eyadmkv.eduquest.core.designsystem.theme.SubjectTints
+                            .forSubject(lesson.subjectId)
+                        MascotSlot(
+                            subjectId = lesson.subjectId,
+                            label = state.subjectTitle,
+                            tint = lessonTint.onContainer,
+                            container = lessonTint.container,
+                            modifier = Modifier.size(40.dp),
+                        )
+                        Spacer(Modifier.width(Space.md))
+                        Text(
+                            lesson.title.resolve(state.contentLocale),
+                            style = MaterialTheme.typography.headlineMedium,
+                            color = MaterialTheme.colorScheme.onSurface,
+                            modifier = Modifier.weight(1f),
+                        )
+                    }
                     Spacer(Modifier.height(Space.sm))
                     Row(horizontalArrangement = Arrangement.spacedBy(Space.md)) {
                         MetaLabel(

@@ -30,6 +30,8 @@ data class OnboardingState(
 
     val canContinue: Boolean
         get() = when (step) {
+            // Step one is the language choice, which always has a value; the welcome after it has
+            // nothing to answer, so both are always continuable.
             0 -> true
             1 -> true
             2 -> stageId != null

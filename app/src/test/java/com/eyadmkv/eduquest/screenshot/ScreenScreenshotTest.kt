@@ -1,11 +1,13 @@
 package com.eyadmkv.eduquest.screenshot
 
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
@@ -176,6 +178,56 @@ class ScreenScreenshotTest {
         assertTrue("unlabelled clickable nodes: $unlabelled", unlabelled.isEmpty())
     }
 
+    /**
+     * Every tappable thing must be reachable without scrolling.
+     *
+     * A screen that lays a primary action out below variable-length content pushes that action
+     * past the bottom edge, where it is composed but cannot be tapped. That is invisible to a
+     * unit test and to a single-viewport screenshot, so it is checked here against the real
+     * bounds of every clickable node that has no scrollable ancestor to rescue it.
+     */
+    private fun assertEveryActionIsReachable() {
+        val root = composeRule.onRoot().fetchSemanticsNode()
+        val rootBounds = root.boundsInRoot
+        val offenders = mutableListOf<String>()
+
+        fun label(node: androidx.compose.ui.semantics.SemanticsNode): String =
+            node.config.getOrNull(SemanticsProperties.Text)?.joinToString(" ") { it.text }
+                ?: node.config.getOrNull(SemanticsProperties.ContentDescription)?.joinToString(" ")
+                ?: "unlabelled node ${node.id}"
+
+        fun walk(node: androidx.compose.ui.semantics.SemanticsNode, insideScroll: Boolean) {
+            val config = node.config
+            val scrollable = insideScroll ||
+                config.contains(SemanticsProperties.VerticalScrollAxisRange) ||
+                config.contains(SemanticsProperties.HorizontalScrollAxisRange)
+            if (!scrollable && config.contains(SemanticsActions.OnClick)) {
+                val bounds = node.boundsInRoot
+                if (bounds.bottom > rootBounds.bottom + 1f || bounds.top < rootBounds.top - 1f) {
+                    offenders.add("\"${label(node)}\" at $bounds, screen is $rootBounds")
+                }
+            }
+            node.children.forEach { child -> walk(child, scrollable) }
+        }
+
+        walk(root, false)
+        assertTrue("actions pushed off the screen: $offenders", offenders.isEmpty())
+    }
+
+    private fun waitForContentDescription(id: Int, timeoutMs: Long = 20_000) {
+        val text = app.getString(id)
+        composeRule.waitUntil(timeoutMs) {
+            composeRule.onAllNodesWithContentDescription(text).fetchSemanticsNodes().isNotEmpty()
+        }
+    }
+
+    private fun waitForResourceText(id: Int, timeoutMs: Long = 20_000) {
+        val text = app.getString(id)
+        composeRule.waitUntil(timeoutMs) {
+            composeRule.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty()
+        }
+    }
+
     /** Taps a bottom-navigation tab, waiting for the bar to exist before touching it. */
     private fun openTab(label: String) {
         composeRule.waitUntil(10_000) {
@@ -189,6 +241,7 @@ class ScreenScreenshotTest {
         composeRule.waitForIdle()
         assertNoPluralBugs()
         assertEveryActionIsLabelled()
+        assertEveryActionIsReachable()
         composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
     }
 
@@ -287,6 +340,94 @@ class ScreenScreenshotTest {
         composeRule.onNodeWithText("Check answer", useUnmergedTree = true).performClick()
         capture("10-practice-feedback")
     }
+
+    /**
+     * The answered state on a short screen, which is the state that reached him broken: the
+     * wrong-answer banner, the correct-answer line and the explanation card all appear at once,
+     * and the action has to still be on screen and tappable.
+     */
+    private fun captureAnsweredPractice(name: String) {
+        val vm = QuizViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                QuizScreen(lessonId = mathLesson, viewModel = vm, onBack = {}, onFinished = {})
+            }
+        }
+        // The screen renders nothing until the first question is loaded, so the back control is
+        // the signal that the question is on screen. Waiting on a plain state value does not pump
+        // the main looper under Robolectric the way a semantics query does.
+        waitForContentDescription(com.eyadmkv.eduquest.R.string.cd_back)
+        composeRule.waitForIdle()
+        val locale = vm.state.value.contentLocale
+        val question = vm.state.value.currentQuestion!!
+        val wrong = question.options.first { it.id !in question.correctOptionIds }
+        composeRule.onNodeWithText(wrong.text.resolve(locale), useUnmergedTree = true).performClick()
+        composeRule.onNodeWithText(app.getString(com.eyadmkv.eduquest.R.string.quiz_submit), useUnmergedTree = true).performClick()
+        waitForResourceText(com.eyadmkv.eduquest.R.string.quiz_incorrect)
+        composeRule.waitForIdle()
+        // The action after feedback must be visible, not below the fold.
+        composeRule.onNodeWithText(app.getString(com.eyadmkv.eduquest.R.string.quiz_next), useUnmergedTree = true)
+            .assertIsDisplayed()
+        capture(name)
+    }
+
+    @Test
+    @Config(sdk = [34], qualifiers = "en-rGB-w411dp-h600dp-xxhdpi")
+    fun practiceAnsweredShortScreen() = captureAnsweredPractice("23-practice-answered-short")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h600dp-xxhdpi")
+    fun practiceAnsweredShortScreenArabic() = captureAnsweredPractice("24-practice-answered-short-ar")
+
+    // ---- splash and onboarding: the launch experience, in both languages ----
+
+    private fun onboardingStep(step: Int, name: String, marker: String) {
+        val vm = com.eyadmkv.eduquest.feature.onboarding.OnboardingViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                com.eyadmkv.eduquest.feature.onboarding.OnboardingFlow(viewModel = vm, onFinished = {})
+            }
+        }
+        composeRule.waitForIdle()
+        vm.goTo(step)
+        waitForText(marker)
+        capture(name)
+    }
+
+    @Test
+    fun splash() {
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { com.eyadmkv.eduquest.ui.component.SplashMock() } }
+        composeRule.waitForIdle()
+        composeRule.onRoot().captureRoboImage("build/screenshots/25-splash.png")
+    }
+
+    @Test
+    fun onboardingLanguage() = onboardingStep(0, "26-onboarding-language", "Choose your language")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun onboardingLanguageArabic() = onboardingStep(0, "27-onboarding-language-ar", "اختر لغتك")
+
+    @Test
+    fun onboardingWelcome() = onboardingStep(1, "28-onboarding-welcome", "Study with a plan")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun onboardingWelcomeArabic() = onboardingStep(1, "29-onboarding-welcome-ar", "ادرس بخطة")
+
+    @Test
+    fun onboardingStage() = onboardingStep(2, "30-onboarding-stage", "Which stage are you in?")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun onboardingStageArabic() = onboardingStep(2, "31-onboarding-stage-ar", "في أي مرحلة")
+
+    @Test
+    fun onboardingGrade() = onboardingStep(3, "32-onboarding-grade", "Which grade?")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun onboardingGradeArabic() = onboardingStep(3, "33-onboarding-grade-ar", "أي صف")
 
     @Test
     fun result() {

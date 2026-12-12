@@ -17,7 +17,7 @@
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:enableOnBackInvokedCallback="true"
-        android:theme="@style/Theme.EduQuest">
+        android:theme="@style/Theme.EduQuest.Starting">
 
         <activity
             android:name=".MainActivity"
