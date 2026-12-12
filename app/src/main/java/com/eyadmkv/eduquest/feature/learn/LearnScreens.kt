@@ -16,12 +16,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.ArrowBack
-import androidx.compose.material.icons.automirrored.rounded.ArrowForward
-import androidx.compose.material.icons.outlined.Inventory2
-import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material3.Icon
+import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -89,7 +85,7 @@ fun LearnScreen(
         if (state.subjects.isEmpty()) {
             item {
                 EmptyState(
-                    icon = Icons.Outlined.Inventory2,
+                    icon = AppIcons.Inventory,
                     title = stringResource(R.string.subjects_empty_title),
                     body = stringResource(R.string.subjects_empty_body),
                     actionLabel = stringResource(R.string.home_empty_action),
@@ -140,7 +136,7 @@ private fun SubjectCard(item: LearnSubject, contentLocale: String, onClick: () -
             }
             Spacer(Modifier.width(Space.sm))
             Icon(
-                Icons.AutoMirrored.Rounded.ArrowForward,
+                AppIcons.ArrowForward,
                 contentDescription = null,
                 tint = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.size(18.dp),
@@ -179,7 +175,7 @@ fun SubjectDetailScreen(
         item {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
-                    Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                    Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
                 }
                 Spacer(Modifier.width(Space.xs))
                 MetaLabel(stringResource(R.string.subjects_title))
@@ -220,7 +216,7 @@ fun SubjectDetailScreen(
         if (state.units.isEmpty()) {
             item {
                 EmptyState(
-                    icon = Icons.Outlined.Inventory2,
+                    icon = AppIcons.Inventory,
                     title = stringResource(R.string.subjects_empty_title),
                     body = stringResource(R.string.subject_empty_lessons),
                 )
@@ -268,7 +264,7 @@ private fun LessonRow(
             ) {
                 if (status == LessonStatus.COMPLETED) {
                     Icon(
-                        Icons.Rounded.CheckCircle,
+                        AppIcons.CheckCircle,
                         contentDescription = null,
                         tint = EduQuestTheme.colors.onSuccessContainer,
                         modifier = Modifier.size(18.dp),
@@ -306,7 +302,7 @@ private fun LessonRow(
                 )
             } else {
                 Icon(
-                    Icons.AutoMirrored.Rounded.ArrowForward,
+                    AppIcons.ArrowForward,
                     contentDescription = null,
                     tint = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.size(18.dp),

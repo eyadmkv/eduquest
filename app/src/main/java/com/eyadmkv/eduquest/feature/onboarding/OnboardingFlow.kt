@@ -20,13 +20,8 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.ArrowForward
-import androidx.compose.material.icons.rounded.Block
-import androidx.compose.material.icons.rounded.Check
-import androidx.compose.material.icons.rounded.CloudOff
-import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material3.Icon
+import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -114,7 +109,7 @@ fun OnboardingFlow(
                     }
                 },
                 enabled = state.canContinue && !state.isSaving,
-                icon = if (isLast) null else Icons.AutoMirrored.Rounded.ArrowForward,
+                icon = if (isLast) null else AppIcons.ArrowForward,
             )
         }
     }
@@ -167,17 +162,17 @@ private fun WelcomeStep() {
             )
             Spacer(Modifier.height(Space.lg))
             ClaimRow(
-                icon = Icons.Rounded.Lock,
+                icon = AppIcons.Lock,
                 title = stringResource(R.string.ob_claim_account),
                 body = stringResource(R.string.ob_claim_account_body),
             )
             ClaimRow(
-                icon = Icons.Rounded.Block,
+                icon = AppIcons.Block,
                 title = stringResource(R.string.ob_claim_ads),
                 body = stringResource(R.string.ob_claim_ads_body),
             )
             ClaimRow(
-                icon = Icons.Rounded.CloudOff,
+                icon = AppIcons.CloudOff,
                 title = stringResource(R.string.ob_claim_offline),
                 body = stringResource(R.string.ob_claim_offline_body),
                 last = true,
@@ -434,7 +429,7 @@ private fun SelectableRow(
         }
         if (selected) {
             Icon(
-                Icons.Rounded.Check,
+                AppIcons.Check,
                 contentDescription = null,
                 tint = MaterialTheme.colorScheme.onPrimaryContainer,
                 modifier = Modifier.size(20.dp),

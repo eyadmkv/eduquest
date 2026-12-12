@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -16,13 +17,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.ArrowBack
-import androidx.compose.material.icons.automirrored.rounded.ArrowForward
-import androidx.compose.material.icons.rounded.Cancel
-import androidx.compose.material.icons.rounded.CheckCircle
-import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material3.Icon
+import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -32,7 +28,15 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.Canvas
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.res.stringResource
+import com.eyadmkv.eduquest.core.designsystem.theme.Motion
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.eyadmkv.eduquest.R
@@ -47,6 +51,7 @@ import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
 import com.eyadmkv.eduquest.core.designsystem.component.ProgressRail
 import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
+import com.eyadmkv.eduquest.core.designsystem.theme.LocalMotionEnabled
 import com.eyadmkv.eduquest.core.designsystem.theme.Radius
 import com.eyadmkv.eduquest.core.designsystem.theme.Space
 import com.eyadmkv.eduquest.core.designsystem.theme.numericStyle
@@ -64,7 +69,7 @@ fun QuizScreen(
     when {
         state.isLoading -> LoadingState()
         state.unavailable -> EmptyState(
-            icon = Icons.Rounded.Cancel,
+            icon = AppIcons.Cancel,
             title = stringResource(R.string.quiz_no_questions),
             body = stringResource(R.string.lesson_practice_unavailable),
         )
@@ -78,7 +83,7 @@ fun QuizScreen(
                 Spacer(Modifier.height(Space.md))
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
-                        Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                        Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
                     }
                     Spacer(Modifier.width(Space.xs))
                     Column {
@@ -97,19 +102,34 @@ fun QuizScreen(
                 // The question, its answers and the action are one composed block, optically
                 // centred between the header and the bottom edge. The button sits next to what it
                 // acts on instead of being stranded at the foot of the screen.
-                Column(Modifier.weight(1f)) {
+                val motionOn = LocalMotionEnabled.current
+                androidx.compose.animation.AnimatedContent(
+                    // The question itself is the animated content, so the fade runs when the
+                    // question changes and not when feedback for the same question arrives.
+                    targetState = question,
+                    transitionSpec = {
+                        val d = if (motionOn) Motion.Medium else 0
+                        (androidx.compose.animation.fadeIn(tween(d)) +
+                            androidx.compose.animation.slideInHorizontally(tween(d, easing = Motion.Emphasis)) { it / 10 }) togetherWith
+                            (androidx.compose.animation.fadeOut(tween(d)) +
+                                androidx.compose.animation.slideOutHorizontally(tween(d)) { -it / 10 })
+                    },
+                    label = "question",
+                    modifier = Modifier.weight(1f),
+                ) { current ->
+                Column(Modifier.fillMaxSize()) {
                     // Top-anchored: the eye arrives under the progress bar and reads down. The
                     // action follows the answers directly; the bottom holds the spare space.
                     Text(
-                        question.prompt.resolve(state.contentLocale),
+                        current.prompt.resolve(state.contentLocale),
                         style = MaterialTheme.typography.titleLarge,
                         color = MaterialTheme.colorScheme.onSurface,
                     )
                     Spacer(Modifier.height(Space.xl))
-                    question.options.forEach { option ->
+                    current.options.forEach { option ->
                         val visual = when {
                             state.feedback == null -> AnswerVisualState.Idle
-                            option.id in question.correctOptionIds -> AnswerVisualState.Correct
+                            option.id in current.correctOptionIds -> AnswerVisualState.Correct
                             option.id == state.feedback?.selectedOptionId -> AnswerVisualState.Incorrect
                             else -> AnswerVisualState.Idle
                         }
@@ -148,10 +168,12 @@ fun QuizScreen(
                             text = if (state.isLastQuestion) stringResource(R.string.quiz_finish) else stringResource(R.string.quiz_next),
                             onClick = { viewModel.next(onFinished) },
                             modifier = Modifier.fillMaxWidth(),
-                            icon = Icons.AutoMirrored.Rounded.ArrowForward,
+                            icon = AppIcons.ArrowForward,
                         )
                     }
                 }
+                }
+
                 Spacer(Modifier.height(Space.xl))
             }
         }
@@ -171,13 +193,8 @@ private fun FeedbackCard(isCorrect: Boolean, correctAnswer: String, explanation:
                 .padding(Space.lg),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Icon(
-                if (isCorrect) Icons.Rounded.CheckCircle else Icons.Rounded.Cancel,
-                contentDescription = null,
-                tint = onContainer,
-                modifier = Modifier.size(20.dp),
-            )
-            Spacer(Modifier.width(Space.sm))
+            // No icon here: the answer option above already shows the tick or the cross, and the
+            // banner only has to say what the result was.
             Text(
                 stringResource(if (isCorrect) R.string.quiz_correct else R.string.quiz_incorrect),
                 style = MaterialTheme.typography.titleSmall,
@@ -197,11 +214,47 @@ private fun FeedbackCard(isCorrect: Boolean, correctAnswer: String, explanation:
             LessonCallout(
                 toneLabel = stringResource(R.string.quiz_explanation),
                 body = explanation,
-                icon = Icons.Rounded.Lightbulb,
+                icon = AppIcons.Lightbulb,
                 container = MaterialTheme.colorScheme.surfaceContainerHigh,
                 onContainer = MaterialTheme.colorScheme.onSurface,
             )
         }
+    }
+}
+
+@Composable
+private fun ScoreRing(percent: Int) {
+    val track = MaterialTheme.colorScheme.surfaceVariant
+    val arc = MaterialTheme.colorScheme.primary
+    Box(Modifier.size(92.dp), contentAlignment = Alignment.Center) {
+        Canvas(Modifier.fillMaxSize()) {
+            val stroke = 8.dp.toPx()
+            val inset = stroke / 2f
+            val arcSize = Size(size.width - stroke, size.height - stroke)
+            drawArc(
+                color = track,
+                startAngle = 0f,
+                sweepAngle = 360f,
+                useCenter = false,
+                topLeft = Offset(inset, inset),
+                size = arcSize,
+                style = Stroke(width = stroke),
+            )
+            drawArc(
+                color = arc,
+                startAngle = -90f,
+                sweepAngle = 360f * (percent.coerceIn(0, 100) / 100f),
+                useCenter = false,
+                topLeft = Offset(inset, inset),
+                size = arcSize,
+                style = Stroke(width = stroke, cap = StrokeCap.Round),
+            )
+        }
+        Text(
+            "$percent%",
+            style = numericStyle(24, EduQuestTheme.isArabic),
+            color = MaterialTheme.colorScheme.onSurface,
+        )
     }
 }
 
@@ -220,13 +273,14 @@ fun ResultScreen(
         return
     }
 
+    Column(Modifier.fillMaxSize()) {
     LazyColumn(
-        modifier = Modifier.fillMaxSize(),
+        modifier = Modifier.weight(1f),
         contentPadding = PaddingValues(
             start = Space.screenInset,
             end = Space.screenInset,
             top = Space.xxl,
-            bottom = Space.xxxl,
+            bottom = Space.lg,
         ),
         verticalArrangement = Arrangement.spacedBy(Space.md),
     ) {
@@ -239,21 +293,9 @@ fun ResultScreen(
                 color = MaterialTheme.colorScheme.onSurface,
             )
             Spacer(Modifier.height(Space.lg))
-            EduCard {
+            EduCard(elevated = true) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Box(
-                        Modifier
-                            .size(84.dp)
-                            .clip(CircleShape)
-                            .background(MaterialTheme.colorScheme.primaryContainer),
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        Text(
-                            "${state.score.percent}%",
-                            style = numericStyle(26, EduQuestTheme.isArabic),
-                            color = MaterialTheme.colorScheme.onPrimaryContainer,
-                        )
-                    }
+                    ScoreRing(percent = state.score.percent)
                     Spacer(Modifier.width(Space.lg))
                     Column {
                         Text(
@@ -261,23 +303,11 @@ fun ResultScreen(
                             style = MaterialTheme.typography.titleMedium,
                             color = MaterialTheme.colorScheme.onSurface,
                         )
-                        Spacer(Modifier.height(2.dp))
-                        Text(
-                            stringResource(R.string.result_accuracy, state.score.percent.toString()),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
                     }
                 }
                 Spacer(Modifier.height(Space.md))
                 Text(
-                    stringResource(R.string.result_saved),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                Spacer(Modifier.height(Space.xs))
-                Text(
-                    stringResource(R.string.result_reward_note),
+                    stringResource(R.string.result_note),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -337,19 +367,28 @@ fun ResultScreen(
             }
         }
 
-        item {
-            Spacer(Modifier.height(Space.sm))
-            EduPrimaryButton(
-                text = stringResource(R.string.result_back_to_subject),
-                onClick = onBackToSubject,
-                modifier = Modifier.fillMaxWidth(),
-            )
-            Spacer(Modifier.height(Space.sm))
-            EduSecondaryButton(
-                text = stringResource(R.string.result_retry),
-                onClick = { state.lessonId?.let(onRetry) },
-                modifier = Modifier.fillMaxWidth(),
-            )
-        }
+    }
+
+    // The two actions stay at the foot of the screen, so the score and the review list scroll
+    // under them instead of leaving a block of empty paper below the buttons.
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .navigationBarsPadding()
+            .padding(horizontal = Space.screenInset)
+            .padding(top = Space.sm, bottom = Space.lg),
+    ) {
+        EduPrimaryButton(
+            text = stringResource(R.string.result_back_to_subject),
+            onClick = onBackToSubject,
+            modifier = Modifier.fillMaxWidth(),
+        )
+        Spacer(Modifier.height(Space.sm))
+        EduSecondaryButton(
+            text = stringResource(R.string.result_retry),
+            onClick = { state.lessonId?.let(onRetry) },
+            modifier = Modifier.fillMaxWidth(),
+        )
+    }
     }
 }

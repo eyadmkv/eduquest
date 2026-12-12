@@ -3,13 +3,8 @@ package com.eyadmkv.eduquest.ui
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.Home
-import androidx.compose.material.icons.outlined.Insights
-import androidx.compose.material.icons.outlined.MenuBook
-import androidx.compose.material.icons.outlined.Settings
-import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material3.Icon
+import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationBarItemDefaults
@@ -25,6 +20,12 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import com.eyadmkv.eduquest.core.designsystem.theme.Motion
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
@@ -69,6 +70,7 @@ fun EduQuestApp(container: AppContainer) {
     val factory = EduQuestViewModelFactory(container)
     val rootViewModel: RootViewModel = viewModel(factory = factory)
     val rootState by rootViewModel.state.collectAsStateWithLifecycle()
+    val motionEnabled = com.eyadmkv.eduquest.core.designsystem.theme.LocalMotionEnabled.current
 
     when {
         rootState.isLoading -> LoadingState(Modifier.fillMaxSize())
@@ -76,6 +78,24 @@ fun EduQuestApp(container: AppContainer) {
             navController = navController,
             startDestination = if (rootState.onboardingCompleted) Routes.HOME else Routes.ONBOARDING,
             modifier = Modifier.fillMaxSize(),
+            // Designed entries instead of hard cuts: a short fade with a small push in the
+            // reading direction. Both collapse to zero under reduced motion.
+            enterTransition = {
+                val d = if (motionEnabled) Motion.Medium else 0
+                fadeIn(tween(d)) + slideInHorizontally(tween(d, easing = Motion.Emphasis)) { it / 12 }
+            },
+            exitTransition = {
+                val d = if (motionEnabled) Motion.Short else 0
+                fadeOut(tween(d)) + slideOutHorizontally(tween(d)) { -it / 24 }
+            },
+            popEnterTransition = {
+                val d = if (motionEnabled) Motion.Medium else 0
+                fadeIn(tween(d)) + slideInHorizontally(tween(d, easing = Motion.Emphasis)) { -it / 12 }
+            },
+            popExitTransition = {
+                val d = if (motionEnabled) Motion.Short else 0
+                fadeOut(tween(d)) + slideOutHorizontally(tween(d)) { it / 24 }
+            },
         ) {
             composable(Routes.ONBOARDING) {
                 val vm: OnboardingViewModel = viewModel(factory = factory)
@@ -215,10 +235,10 @@ private fun MainShell(
     content: @Composable (androidx.compose.foundation.layout.PaddingValues) -> Unit,
 ) {
     val destinations = listOf(
-        MainDestination(Routes.HOME, R.string.nav_home, Icons.Outlined.Home),
-        MainDestination(Routes.LEARN, R.string.nav_learn, Icons.Outlined.MenuBook),
-        MainDestination(Routes.QUESTS, R.string.nav_quests, Icons.Rounded.EmojiEvents),
-        MainDestination(Routes.PROGRESS, R.string.nav_progress, Icons.Outlined.Insights),
+        MainDestination(Routes.HOME, R.string.nav_home, AppIcons.Home),
+        MainDestination(Routes.LEARN, R.string.nav_learn, AppIcons.Book),
+        MainDestination(Routes.QUESTS, R.string.nav_quests, AppIcons.Trophy),
+        MainDestination(Routes.PROGRESS, R.string.nav_progress, AppIcons.Insights),
     )
     val backStackEntry by navController.currentBackStackEntryAsState()
     Scaffold(

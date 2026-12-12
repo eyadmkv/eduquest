@@ -74,9 +74,12 @@ fun eduQuestTypography(isArabic: Boolean): Typography {
         displayLarge = style(44, 50, FontWeight.SemiBold, displayTrack, display),
         displayMedium = style(36, 42, FontWeight.SemiBold, displayTrack, display),
         displaySmall = style(30, 37, FontWeight.SemiBold, displayTrack, display),
-        headlineLarge = style(30, 37, FontWeight.SemiBold, track, display),
-        headlineMedium = style(26, 33, FontWeight.SemiBold, track, display),
-        headlineSmall = style(23, 30, FontWeight.SemiBold, track, display),
+        // Headlines are interface, not editorial: Inter keeps screens feeling like an app.
+        // The serif is reserved for display roles (welcome, screen titles that carry voice,
+        // score numerals) where it earns its place.
+        headlineLarge = style(28, 35, FontWeight.SemiBold, track, text),
+        headlineMedium = style(25, 32, FontWeight.SemiBold, track, text),
+        headlineSmall = style(22, 29, FontWeight.SemiBold, track, text),
         titleLarge = style(20, 27, FontWeight.SemiBold, track, text),
         titleMedium = style(17, 24, FontWeight.SemiBold, 0f, text),
         titleSmall = style(15, 21, FontWeight.SemiBold, 0f, text),

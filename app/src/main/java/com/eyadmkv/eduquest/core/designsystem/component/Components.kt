@@ -7,6 +7,8 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -26,19 +28,19 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
+import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.Cancel
-import androidx.compose.material.icons.rounded.CheckCircle
-import androidx.compose.material.icons.rounded.Warning
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -49,6 +51,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
+import com.eyadmkv.eduquest.core.designsystem.theme.Elevation
 import com.eyadmkv.eduquest.core.designsystem.theme.Motion
 import com.eyadmkv.eduquest.core.designsystem.theme.Radius
 import com.eyadmkv.eduquest.core.designsystem.theme.Space
@@ -70,15 +73,31 @@ fun EduCard(
     onClick: (() -> Unit)? = null,
     contentPadding: Dp = Space.lg,
     container: Color = MaterialTheme.colorScheme.surface,
+    elevated: Boolean = false,
     content: ColumnScopeContent,
 ) {
     val shape = RoundedCornerShape(Radius.card)
+    val interaction = remember { MutableInteractionSource() }
+    val pressed by interaction.collectIsPressedAsState()
+    val scale by animateFloatAsState(
+        targetValue = if (pressed && EduQuestTheme.motionEnabled) 0.985f else 1f,
+        animationSpec = tween(if (EduQuestTheme.motionEnabled) 90 else 0),
+        label = "cardPress",
+    )
     val base = modifier
+        .graphicsLayer { scaleX = scale; scaleY = scale }
+        .then(if (elevated) Modifier.shadow(Elevation.raised, shape, clip = false) else Modifier)
         .clip(shape)
         .background(container)
-        .border(1.dp, EduQuestTheme.colors.hairline, shape)
-        .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier)
-    Row(base.height(androidx.compose.foundation.layout.IntrinsicSize.Min)) {
+        .border(1.dp, EduQuestTheme.hairlineFor(container), shape)
+        .then(
+            if (onClick != null) {
+                Modifier.clickable(interactionSource = interaction, indication = null, onClick = onClick)
+            } else {
+                Modifier
+            },
+        )
+    Row(base.fillMaxWidth().height(androidx.compose.foundation.layout.IntrinsicSize.Min)) {
         if (accent != null) {
             // The tab is clipped to the card's own start corners so it can never jut past the
             // rounded edge, whatever the row's height turns out to be.
@@ -90,7 +109,7 @@ fun EduCard(
                     .background(accent),
             )
         }
-        Column(Modifier.padding(contentPadding)) { content() }
+        Column(Modifier.weight(1f).padding(contentPadding)) { content() }
     }
 }
 
@@ -379,7 +398,7 @@ fun ErrorState(
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Icon(
-            Icons.Rounded.Warning,
+            AppIcons.Warning,
             contentDescription = null,
             tint = MaterialTheme.colorScheme.error,
             modifier = Modifier.size(32.dp),
@@ -474,13 +493,13 @@ fun AnswerOption(
         )
         when (state) {
             AnswerVisualState.Correct -> Icon(
-                Icons.Rounded.CheckCircle,
+                AppIcons.CheckCircle,
                 contentDescription = null,
                 tint = EduQuestTheme.colors.success,
                 modifier = Modifier.size(22.dp),
             )
             AnswerVisualState.Incorrect -> Icon(
-                Icons.Rounded.Cancel,
+                AppIcons.Cancel,
                 contentDescription = null,
                 tint = MaterialTheme.colorScheme.error,
                 modifier = Modifier.size(22.dp),

@@ -17,11 +17,8 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.ArrowForward
-import androidx.compose.material.icons.outlined.Inventory2
-import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material3.Icon
+import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -107,7 +104,7 @@ fun HomeScreen(
         if (state.subjects.isEmpty()) {
             item {
                 EmptyState(
-                    icon = Icons.Outlined.Inventory2,
+                    icon = AppIcons.Inventory,
                     title = stringResource(R.string.home_empty_title),
                     body = stringResource(R.string.home_empty_body),
                     actionLabel = stringResource(R.string.home_empty_action),
@@ -151,7 +148,7 @@ fun HomeScreen(
                     EduCard(accent = MaterialTheme.colorScheme.secondary) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Icon(
-                                Icons.Rounded.Refresh,
+                                AppIcons.Refresh,
                                 contentDescription = null,
                                 tint = MaterialTheme.colorScheme.secondary,
                                 modifier = Modifier.size(18.dp),
@@ -238,7 +235,7 @@ private fun ContinueCard(
             EduPrimaryButton(
                 text = stringResource(R.string.home_continue_cta),
                 onClick = onResume,
-                icon = Icons.AutoMirrored.Rounded.ArrowForward,
+                icon = AppIcons.ArrowForward,
             )
             com.eyadmkv.eduquest.core.designsystem.component.EduSecondaryButton(
                 text = stringResource(R.string.quiz_title),
@@ -278,7 +275,7 @@ private fun StartCard(
         EduPrimaryButton(
             text = stringResource(R.string.home_start_cta),
             onClick = onOpen,
-            icon = Icons.AutoMirrored.Rounded.ArrowForward,
+            icon = AppIcons.ArrowForward,
         )
     }
 }

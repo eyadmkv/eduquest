@@ -93,6 +93,20 @@ object EduQuestTheme {
     val motionEnabled: Boolean
         @Composable get() = LocalMotionEnabled.current
 
+    /**
+     * Border colour for a card. On a tinted container the plain hairline disappears, so the
+     * border leans on the container's own outline instead.
+     */
+    @Composable
+    fun hairlineFor(container: androidx.compose.ui.graphics.Color): androidx.compose.ui.graphics.Color {
+        val base = colors.hairline
+        return if (container == androidx.compose.material3.MaterialTheme.colorScheme.surface) {
+            base
+        } else {
+            base.copy(alpha = 0.6f)
+        }
+    }
+
     /** Formats an integer with the current locale's digits. */
     @Composable
     fun number(value: Int): String = LocalNumberFormat.current.format(value)

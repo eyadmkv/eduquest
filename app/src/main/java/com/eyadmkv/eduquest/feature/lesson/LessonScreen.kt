@@ -17,14 +17,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.ArrowBack
-import androidx.compose.material.icons.automirrored.rounded.ArrowForward
-import androidx.compose.material.icons.rounded.CheckCircle
-import androidx.compose.material.icons.rounded.Info
-import androidx.compose.material.icons.rounded.Lightbulb
-import androidx.compose.material.icons.rounded.Warning
 import androidx.compose.material3.Icon
+import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -70,10 +64,10 @@ fun LessonScreen(
         state.isLoading -> LoadingState()
         state.notFound || state.lesson == null -> Column(Modifier.fillMaxSize()) {
             IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
-                Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
             }
             EmptyState(
-                icon = Icons.Rounded.Info,
+                icon = AppIcons.Info,
                 title = stringResource(R.string.lesson_not_found_title),
                 body = stringResource(R.string.lesson_not_found_body),
             )
@@ -92,7 +86,7 @@ fun LessonScreen(
                 item {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
-                            Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                            Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
                         }
                         Spacer(Modifier.width(Space.xs))
                         MetaLabel(state.subjectTitle)
@@ -107,10 +101,10 @@ fun LessonScreen(
                     Row(horizontalArrangement = Arrangement.spacedBy(Space.md)) {
                         MetaLabel(
                             stringResource(R.string.lesson_read_time, "${lesson.estimatedDurationSeconds / 60}"),
-                            icon = Icons.Rounded.Info,
+                            icon = AppIcons.Info,
                         )
                         if (state.completed) {
-                            MetaLabel(stringResource(R.string.lesson_completed), icon = Icons.Rounded.CheckCircle)
+                            MetaLabel(stringResource(R.string.lesson_completed), icon = AppIcons.CheckCircle)
                         }
                     }
                     Spacer(Modifier.height(Space.lg))
@@ -166,7 +160,7 @@ fun LessonScreen(
                             text = stringResource(R.string.lesson_start_practice),
                             onClick = { onStartPractice(lesson.id) },
                             modifier = Modifier.fillMaxWidth(),
-                            icon = Icons.AutoMirrored.Rounded.ArrowForward,
+                            icon = AppIcons.ArrowForward,
                         )
                     } else {
                         Text(
@@ -193,19 +187,19 @@ private fun LessonBlockView(block: LessonBlock, contentLocale: String) {
             val (label, icon, container, onContainer) = when (block.tone) {
                 CalloutTone.WARNING -> CalloutVisuals(
                     stringResource(R.string.lesson_block_warning),
-                    Icons.Rounded.Warning,
+                    AppIcons.Warning,
                     EduQuestTheme.colors.warningContainer,
                     EduQuestTheme.colors.onWarningContainer,
                 )
                 CalloutTone.NOTE -> CalloutVisuals(
                     stringResource(R.string.lesson_block_note),
-                    Icons.Rounded.Info,
+                    AppIcons.Info,
                     MaterialTheme.colorScheme.surfaceContainerHigh,
                     MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 else -> CalloutVisuals(
                     stringResource(R.string.lesson_block_tip),
-                    Icons.Rounded.Lightbulb,
+                    AppIcons.Lightbulb,
                     MaterialTheme.colorScheme.secondaryContainer,
                     MaterialTheme.colorScheme.onSecondaryContainer,
                 )
