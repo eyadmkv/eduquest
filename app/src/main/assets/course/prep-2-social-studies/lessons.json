@@ -1,0 +1,684 @@
+[
+  {
+    "id": "social-studies.prep2.u1.l1",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Location and landforms of Asia and Europe",
+      "ar": "موقع ومظاهر سطح آسيا وأوروبا",
+      "arz": "آسيا وأوروبا مكانهم فين وسطحهم شكله إيه؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use map symbols to compare relative location and relief."
+      ],
+      "ar": [
+        "استعمل رموز الخريطة لمقارنة الموقع النسبي والتضاريس."
+      ],
+      "arz": [
+        "استخدم رموز الخريطة عشان تقارن المكان بالنسبة لغيره وشكل السطح."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Asia and Europe are connected on the Eurasian landmass. The Ural Mountains are a conventional part of the boundary, rather than an ocean separating the continents. A relief map uses a legend to show elevation, not political borders.",
+          "ar": "تتصل آسيا وأوروبا في كتلة أوراسيا اليابسة. وتمثل جبال الأورال جزءًا متعارفًا عليه من الحد الفاصل، لا محيطًا يفصل القارتين. ويبيّن مفتاح خريطة التضاريس الارتفاع لا الحدود السياسية.",
+          "arz": "آسيا وأوروبا متصلين في يابسة أوراسيا. جبال الأورال جزء متعارف عليه من الحد بينهم، مش محيط فاصل. ومفتاح خريطة التضاريس بيوضح الارتفاع مش حدود الدول."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "On a school atlas, mark the Urals, the Alps and the North European Plain. For each, use the legend to describe the landform and give a relative location.",
+          "ar": "عيّن في أطلس مدرسي الأورال والألب والسهل الأوروبي الشمالي. صف تضاريس كل موضع بالمفتاح وحدد موقعه النسبي.",
+          "arz": "على أطلس المدرسة، علّم على الأورال والألب وسهل شمال أوروبا. استخدم مفتاح الخريطة عشان تقول شكل كل مكان وموقعه بالنسبة لغيره."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Use the map legend to translate colours into elevation ranges.",
+          "ar": "يترجم مفتاح الخريطة الألوان إلى نطاقات ارتفاع.",
+          "arz": "مفتاح الخريطة بيحوّل كل لون لمدى ارتفاع."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "social-studies.prep2.u1.l2",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Minerals and energy in Asia and Europe",
+      "ar": "المعادن ومصادر الطاقة في آسيا وأوروبا",
+      "arz": "موارد المعادن والطاقة في القارتين"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a mineral raw material from a source used to generate energy."
+      ],
+      "ar": [
+        "ميّز خامًا معدنيًّا من مورد يُستخدم لإنتاج الطاقة."
+      ],
+      "arz": [
+        "فرّق بين خام معدن ومصدر بنستخدمه عشان نولّد طاقة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Iron ore supplies material for making steel. Coal and petroleum are fossil energy sources; wind and solar energy are renewable. Matching a resource with its use avoids treating all symbols on a resources map as the same kind.",
+          "ar": "يوفّر خام الحديد مادة لصنع الفولاذ. والفحم والنفط مصدران أحفوريان للطاقة، بينما الرياح والشمس مصدران متجددان. وتمنع مطابقة المورد باستخدامه الخلط بين رموز خريطة الموارد.",
+          "arz": "خام الحديد بيدي مادة لصناعة الصلب. الفحم والبترول مصادر طاقة أحفورية، والرياح والشمس متجددة. لما توصل كل مورد باستخدامه ما تخلطش بين رموز خريطة الموارد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Draw a key with different symbols for an iron ore mine, an oil field and a wind farm. Explain one reason you would not use the same category for all three.",
+          "ar": "ارسم مفتاحًا برموز مختلفة لمنجم حديد وحقل نفط ومزرعة رياح. اذكر سببًا لعدم وضع الثلاثة في فئة واحدة.",
+          "arz": "ارسم مفتاح برمز لمنجم حديد ورمز لحقل بترول ورمز لمزرعة رياح. قول سبب يخليك ما تحطّش التلاتة في مجموعة واحدة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Using wind to generate power does not consume a finite stock of fossil fuel.",
+          "ar": "لا يستهلك توليد الطاقة بالرياح مخزونًا محدودًا من الوقود الأحفوري.",
+          "arz": "توليد الطاقة من الرياح مش بياكل من مخزون وقود أحفوري محدود."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "social-studies.prep2.u2.l1",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Civilizations of the ancient Near East",
+      "ar": "نماذج للحضارات القديمة بالشرق الأدنى",
+      "arz": "أمثلة من حضارات الشرق الأدنى القديم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare evidence from Mesopotamia and Phoenicia without treating them as one society."
+      ],
+      "ar": [
+        "قارن شواهد من بلاد الرافدين وفينيقيا دون جمعهما في مجتمع واحد."
+      ],
+      "arz": [
+        "قارن شواهد من بلاد الرافدين وفينيقيا من غير ما تعتبرهم مجتمع واحد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Mesopotamia developed around the Tigris and Euphrates, and clay tablets are one source for its history. Phoenician settlements lay along the eastern Mediterranean coast and are studied in connection with seaborne trade. Geography shapes opportunities, but objects and records help test a claim.",
+          "ar": "نشأت حضارات بلاد الرافدين حول دجلة والفرات، والألواح الطينية من مصادر تاريخها. وتقع مراكز فينيقيا على ساحل شرق المتوسط وتُدرس صلتها بالتجارة البحرية. ويهيئ الموقع فرصًا، وتساعد الآثار والسجلات في اختبار الادعاءات.",
+          "arz": "بلاد الرافدين اتطورت حوالي دجلة والفرات، والألواح الطينية مصدر من مصادر تاريخها. مراكز فينيقيا على ساحل شرق المتوسط وندرسها مع التجارة البحرية. الموقع بيهيّئ فرص، والآثار والسجلات تساعدنا نختبر اللي بنقوله."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare a drawing of a tablet with a map of coastal ports. State one thing each source can show and one claim it could not establish alone.",
+          "ar": "قارن رسم لوح بخريطة موانئ ساحلية. اذكر أمرًا يمكن لكل مصدر إظهاره وادعاءً لا يمكنه إثباته وحده.",
+          "arz": "قارن رسمة لوح بخريطة مواني على الساحل. قول كل مصدر ممكن يوضّح إيه وإيه اللي ما يثبتوش لوحده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A labelled map directly locates places relative to each other.",
+          "ar": "تبيّن الخريطة المسمّاة مواقع الأماكن بعضها إلى بعض مباشرة.",
+          "arz": "الخريطة اللي عليها أسامي بتحدّد المواني بالنسبة لبعض."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "social-studies.prep2.u2.l2",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Civilizations of ancient Yemen",
+      "ar": "نماذج لحضارات بلاد اليمن القديم",
+      "arz": "حضارات قامت في اليمن زمان"
+    },
+    "learningObjectives": {
+      "en": [
+        "Relate a water structure and a trading location to different needs."
+      ],
+      "ar": [
+        "اربط منشأة مائية وموقعًا تجاريًّا بحاجتين مختلفتين."
+      ],
+      "arz": [
+        "اربط منشأة للميّه وموقع للتجارة باحتياجين مختلفين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Ancient Yemen was linked to trade routes near the southern entrance to the Red Sea. The Ma’rib Dam is an example of water management in the region. Access to trade routes and supplying water for crops solve different problems.",
+          "ar": "ارتبط اليمن القديم بطرق التجارة قرب المدخل الجنوبي للبحر الأحمر. وسد مأرب شاهد على إدارة المياه في المنطقة. ويعالج الوصول إلى طرق التجارة وتوفير مياه الزراعة حاجتين مختلفتين.",
+          "arz": "اليمن القديم كان متصل بطرق التجارة عند مدخل البحر الأحمر من الجنوب. سد مأرب مثال لتنظيم الميّه. الوصول لطريق تجارة وحصول الزرع على ميّه بيحلّوا مشكلتين مختلفتين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Give each source a label: a sketch of a dam, and a map of the waters near Bab al-Mandab. Explain which could support a claim about irrigation versus shipping geography.",
+          "ar": "ضع عنوانًا لكل مصدر: رسم لسد وخريطة للمياه قرب باب المندب. بيّن أيهما يفيد في دراسة الري وأيهما في جغرافية الملاحة.",
+          "arz": "سمّي رسم السد وخريطة الميّه جنب باب المندب. قول أنهي واحد يفيدك في موضوع الري وأنهي في مكان طرق السفن."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A dam and channels provide evidence about storing and directing water.",
+          "ar": "يقدّم السد والقنوات دليلًا على حجز المياه وتوجيهها.",
+          "arz": "السد والقنوات دليل إن الناس كانوا بيحجزوا الميّه ويوجّهوها."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "social-studies.prep2.u2.l3",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Ancient Indian and Chinese civilizations",
+      "ar": "نماذج لحضارات قديمة في الهند والصين",
+      "arz": "أمثلة من الهند والصين زمان"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare two river settings with evidence, not broad labels."
+      ],
+      "ar": [
+        "قارن بيئتين نهريتين بالشواهد لا بالتعميم."
+      ],
+      "arz": [
+        "قارن مكانين حوالين نهر باستخدام دليل مش وصف عام."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The Indus Valley is one setting for the urban civilization studied under ancient India. The Yellow River is an important setting in accounts of early China. Use those as two distinct cases; a shared feature does not make their languages, towns or histories identical.",
+          "ar": "وادي السند من بيئات الحضارة الحضرية المدروسة في الهند القديمة. والنهر الأصفر موضع مهم في أخبار الصين المبكرة. ادرسهما حالتين متميزتين؛ فاشتراكهما في سمة لا يجعل لغاتهما أو مدنهما أو تاريخهما واحدًا.",
+          "arz": "وادي السند مكان من أماكن الحضارة اللي بندرسها في الهند زمان، والنهر الأصفر مهم في تاريخ الصين المبكّر. خد كل واحدة كحالة لوحدها؛ التشابه في حاجة ما يخلّيش اللغات والمدن والتاريخ زي بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Mark both rivers on an atlas. Write one plausible geographical advantage of a river and separately list evidence you would need before claiming that a particular town used it in that way.",
+          "ar": "حدّد النهرين في الأطلس. اذكر ميزة جغرافية محتملة للنهر، ثم دليلًا تحتاجه قبل الزعم أن بلدة بعينها استعملته على هذا الوجه.",
+          "arz": "علّم على النهرين في الأطلس. قول ميزة جغرافية محتملة للنهر، وبعدين اكتب دليل محتاجه قبل ما تقول إن مدينة معينة استخدمته بالطريقة دي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A map supports a location pattern, not a claim about language or identical buildings.",
+          "ar": "تدعم الخريطة ملاحظة عن الموقع ولا تثبت اللغة أو تماثل المباني.",
+          "arz": "الخريطة بتدعم كلام عن المكان، مش عن اللغة أو إن المباني نسخة من بعض."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "social-studies.prep2.u2.l4",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "Exchange in Islamic civilization",
+      "ar": "التبادل المعرفي في الحضارة الإسلامية",
+      "arz": "إزاي المعرفة اتنقلت في الحضارة الإسلامية؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how translation and study can move ideas across communities."
+      ],
+      "ar": [
+        "اشرح دور الترجمة والدراسة في انتقال الأفكار بين المجتمعات."
+      ],
+      "arz": [
+        "اشرح الترجمة والدراسة بينقلوا الأفكار من مجتمع للتاني إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Scholars working in Islamic civilization translated and studied works from several traditions. They could compare ideas and add observations. A translation is evidence of contact between languages, but it does not by itself tell you who first developed each idea.",
+          "ar": "ترجم علماء في الحضارة الإسلامية مؤلفات من تقاليد متعددة ودرسوها، فقارنوا الأفكار وأضافوا ملاحظات. والترجمة شاهد على اتصال لغوي، لكنها لا تحسم وحدها من توصّل أولًا إلى كل فكرة.",
+          "arz": "علماء في الحضارة الإسلامية ترجموا ودرسوا كتب من تقاليد مختلفة. قدروا يقارنوا أفكار ويضيفوا ملاحظات. الترجمة دليل على تواصل بين لغات، بس مش دليل لوحدها على مين أول واحد قال كل فكرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Make a flow chart from a text to a translation to a later commentary. Mark where the writer can introduce an observation different from the source text.",
+          "ar": "ارسم مخططًا يبدأ بمؤلف ثم ترجمة ثم شرح لاحق. عيّن الموضع الذي قد يضيف فيه الكاتب ملاحظة تختلف عما في الأصل.",
+          "arz": "اعمل رسم يبدأ بكتاب وبعدين ترجمة وبعدين شرح بعده. علّم فين الكاتب ممكن يضيف ملاحظة مش موجودة في الأصل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The manuscript directly identifies a link from one language to another.",
+          "ar": "يبيّن المخطوط صلة مباشرة بين لغة وأخرى.",
+          "arz": "المخطوطة بتبين الصلة بين اللغتين بشكل مباشر."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "social-studies.prep2.u3.l1",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Forest ecosystems",
+      "ar": "نظم الغابات في آسيا وأوروبا",
+      "arz": "أنواع الغابات في آسيا وأوروبا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use climate evidence to compare two forest ecosystems."
+      ],
+      "ar": [
+        "استعمل شواهد المناخ لمقارنة نظامين غابيين."
+      ],
+      "arz": [
+        "استخدم دلائل من المناخ عشان تقارن نوعين من الغابات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Warm, rainy conditions support tropical rainforest in parts of Asia. Forests around the Mediterranean face dry summers and wetter cool seasons. A forest name is more useful when you can connect it to conditions such as rainfall timing.",
+          "ar": "يدعم الدفء وغزارة المطر الغابات المدارية المطيرة في أجزاء من آسيا. وتواجه غابات المتوسط صيفًا جافًّا ومواسم أبرد أكثر مطرًا. ويسهل فهم اسم النظام عند ربطه بموعد المطر وظروفه.",
+          "arz": "الدفا والمطر الكتير بيساعدوا الغابات المدارية المطيرة في أجزاء من آسيا. غابات المتوسط عندها صيف ناشف ومواسم أبرد فيها مطر أكتر. اسم الغابة يفيد أكتر لما تربطه بالمطر بينزل إمتى والظروف عاملة إزاي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A fictional chart shows rain through the year at site A and very little summer rain at site B. Identify the pattern more consistent with a Mediterranean site and state one fact still missing.",
+          "ar": "يبين رسم افتراضي المطر على مدار العام في أ وقلة المطر صيفًا في ب. عيّن النمط الأقرب إلى موقع متوسطي واذكر معلومة ما زالت غائبة.",
+          "arz": "رسم خيالي بيبيّن مطر طول السنة في أ ومطر قليل قوي في الصيف في ب. قول أنهي نمط أقرب لموقع مناخُه متوسطي وإيه معلومة لسه ناقصة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The seasonal dry period is the useful clue, rather than an isolated day of weather.",
+          "ar": "القرينة المفيدة هي فترة الجفاف الموسمية لا طقس يوم واحد.",
+          "arz": "فترة الجفاف اللي بتتكرر في الموسم هي العلامة المفيدة، مش طقس يوم لوحده."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "social-studies.prep2.u3.l2",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Grasslands and deserts",
+      "ar": "نظم الحشائش والصحاري",
+      "arz": "بيئات الحشائش والصحرا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect patterns of moisture and temperature to the plants a region can support."
+      ],
+      "ar": [
+        "اربط أنماط الرطوبة والحرارة بالنباتات التي تستطيع المنطقة إعالتها."
+      ],
+      "arz": [
+        "اربط الميّه والحرارة بالنباتات اللي تقدر تعيش في المكان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Temperate grasslands such as Eurasian steppe generally have enough moisture for grasses but less tree cover than nearby forests. Deserts have very limited precipitation and can be cold or hot. Temperature alone does not define a desert.",
+          "ar": "تتوافر في الحشائش المعتدلة مثل سهوب أوراسيا رطوبة تكفي للحشائش عمومًا، لكن غطاءها الشجري أقل من الغابات المجاورة. ويقل الهطول كثيرًا في الصحاري، وقد تكون باردة أو حارة. فلا تحدّد الحرارة وحدها الصحراء.",
+          "arz": "حشائش معتدلة زي سهوب أوراسيا فيها رطوبة تكفي للحشائش في العادة، بس الشجر أقل من الغابات القريبة. الصحرا المطر فيها قليل قوي وممكن تبقى باردة أو حر. الحرارة لوحدها ما بتعرّفش الصحرا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare fictional sites with equally cold winters but different annual precipitation. Describe what the wetter site could support and name one more factor to check, such as soil or seasonality.",
+          "ar": "قارن موقعين افتراضيين يتساويان في برودة الشتاء ويختلفان في الهطول السنوي. صف ما قد ينمو في الأكثر رطوبة واذكر عاملًا آخر لفحصه مثل التربة أو المواسم.",
+          "arz": "قارن مكانين من خيالنا، الشتا فيهم ساقع زي بعض بس المطر السنوي مختلف. قول إيه ممكن ينمو في المكان الأرطب وإيه عامل كمان تراجعه زي التربة أو الموسم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Long-term scarcity of precipitation is more relevant than one season’s temperature.",
+          "ar": "قلة الهطول على المدى الطويل أهم من حرارة موسم واحد.",
+          "arz": "قلة المطر على مدى طويل أهم من درجة حرارة موسم واحد."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "social-studies.prep2.u3.l3",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Aquatic ecosystems",
+      "ar": "النظم البيئية المائية",
+      "arz": "البيئات اللي الكائنات بتعيش فيها في الميّه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish freshwater and marine settings and trace one source of pollution."
+      ],
+      "ar": [
+        "ميّز البيئات العذبة والبحرية وتتبّع مصدر تلوث واحدًا."
+      ],
+      "arz": [
+        "فرّق بين بيئة الميّه العذبة والبحر وتابع مصدر تلوّث واحد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Rivers such as the Mekong and Danube are examples of freshwater systems along much of their course; coastal seas contain salt water. What enters a river upstream can affect habitats farther downstream, even outside the area where it entered.",
+          "ar": "يمثّل ميكونغ والدانوب نظمًا للمياه العذبة على امتداد معظم مجراهما، بينما تحوي البحار الساحلية مياهًا مالحة. وقد تؤثر المواد الداخلة أعلى المجرى في موائل أسفله خارج منطقة دخولها.",
+          "arz": "الميكونغ والدانوب أمثلة على الميّه العذبة في أغلب مجراهم، والبحار عند السواحل ميّتها مالحة. اللي يدخل النهر فوق ممكن يأثر على بيوت الكائنات تحت بعيد عن مكان دخوله."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Draw three checkpoints along an imaginary river and show the direction of flow. If a spill occurs at the middle checkpoint, identify which of the other points you would check first for a direct downstream effect.",
+          "ar": "ارسم ثلاث نقاط رصد على نهر افتراضي وبيّن اتجاه الجريان. إذا حدث تسرّب عند الوسط، عيّن أي النقطتين الأخريين تُفحص أولًا بحثًا عن أثر مباشر أسفل المجرى.",
+          "arz": "ارسم تلات نقاط متابعة على نهر خيالي وعلّم اتجاه الميّه. لو حصل تسرّب عند النقطة اللي في النص، تقول تراجع أنهي نقطة من الاتنين الأول عشان تدور على أثر تحت المجرى؟"
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "River flow transports dissolved material downstream in this simple model.",
+          "ar": "ينقل جريان النهر المادة الذائبة نحو أسفل المجرى في هذا النموذج المبسط.",
+          "arz": "التيار بياخد المادة اللي دابت لتحت المجرى في النموذج البسيط ده."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "social-studies.prep2.u4.l1",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Greek civilization and Egypt",
+      "ar": "الحضارة اليونانية وعلاقتها بمصر",
+      "arz": "اليونان القديمة وإيه صلتها بمصر"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the Mediterranean setting to explain a possible route for exchange."
+      ],
+      "ar": [
+        "استعمل موقع المتوسط لتفسير طريق محتمل للتبادل."
+      ],
+      "arz": [
+        "استخدم مكان البحر المتوسط عشان تفسّر طريق ممكن للتبادل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Greek civilization included distinct communities such as Athens and Sparta. Maritime movement linked Greek-speaking regions with Egypt. Alexandria is an example of a city in Egypt connected with the period following Alexander and with Ptolemaic rule.",
+          "ar": "ضمّت الحضارة اليونانية مجتمعات متميزة، مثل أثينا وإسبرطة. ووصلت الملاحة بين المناطق الناطقة باليونانية ومصر. والإسكندرية مثال لمدينة مصرية مرتبطة بمرحلة ما بعد الإسكندر وبحكم البطالمة.",
+          "arz": "الحضارة اليونانية كان فيها مجتمعات مختلفة زي أثينا وإسبرطة. السفر في البحر وصل مناطق بتتكلم يوناني بمصر. الإسكندرية مثال لمدينة في مصر مرتبطة بالمرحلة بعد الإسكندر وحكم البطالمة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Find mainland Greece and Alexandria on a map. Write one question about what could have moved between them by sea, then state what evidence might answer the question.",
+          "ar": "حدّد البر اليوناني والإسكندرية على خريطة. صغ سؤالًا عما أمكن نقله بحرًا بينهما، ثم عيّن دليلًا قد يجيب عنه.",
+          "arz": "هات اليونان والإسكندرية على الخريطة. اكتب سؤال عن إيه ممكن يكون اتنقل بينهم في البحر، وبعدين قول دليل ممكن يجاوبك."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Both the Egyptian north coast and Greek shores are part of the Mediterranean world.",
+          "ar": "الساحل المصري الشمالي والشواطئ اليونانية جزء من عالم المتوسط.",
+          "arz": "ساحل مصر في الشمال وسواحل اليونان الاتنين على البحر المتوسط."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "social-studies.prep2.u4.l2",
+    "subjectId": "social-studies",
+    "gradeId": "prep-2",
+    "unitId": "social-studies.prep2.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Roman civilization and Egypt",
+      "ar": "الحضارة الرومانية وعلاقتها بمصر",
+      "arz": "الرومان ومصر في العالم القديم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish Roman rule in Egypt from the earlier Ptolemaic period."
+      ],
+      "ar": [
+        "ميّز الحكم الروماني في مصر من العصر البطلمي السابق."
+      ],
+      "arz": [
+        "فرّق بين الحكم الروماني في مصر والعصر البطلمي اللي قبله."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Rome developed into an empire linked by Mediterranean routes. Egypt came under Roman rule after the Ptolemaic period. A timeline helps keep the political sequence separate from evidence that cultural practices continued or changed more gradually.",
+          "ar": "أصبحت روما إمبراطورية تصلها طرق البحر المتوسط. وخضعت مصر للحكم الروماني بعد العصر البطلمي. ويفصل الخط الزمني تتابع الحكم عن الشواهد على استمرار بعض الممارسات الثقافية أو تغيرها تدريجيًّا.",
+          "arz": "روما بقت إمبراطورية بتربطها طرق المتوسط. مصر دخلت تحت حكم الرومان بعد البطالمة. خط الزمن بيفصّل ترتيب الحكم عن الدليل إن عادات معينة فضلت موجودة أو اتغيرت واحدة واحدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Draw two bands on a timeline, Ptolemaic rule followed by Roman rule. Put a hypothetical dated artifact on the correct band, then explain why dating the object does not settle who used it.",
+          "ar": "ارسم شريطين متتابعين للحكم البطلمي فالروماني. ضع أثرًا افتراضيًّا مؤرخًا في موضعه، وفسّر لماذا لا يكفي تاريخ الأثر لتحديد مستعمله.",
+          "arz": "على خط زمني حط شريط للبطالمة وبعده للرومان. حط أثر خيالي تاريخه معروف في الشريط الصح، وقول ليه التاريخ مش كفاية نعرف مين استخدمه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The Ptolemaic period precedes Roman rule in this timeline.",
+          "ar": "يسبق العصر البطلمي الحكم الروماني في هذا الخط الزمني.",
+          "arz": "عصر البطالمة قبل حكم الرومان على خط الزمن ده."
+        }
+      }
+    ],
+    "quizIds": [
+      "social-studies.prep2.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

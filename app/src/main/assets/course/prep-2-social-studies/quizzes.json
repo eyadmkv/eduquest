@@ -1,0 +1,596 @@
+[
+  {
+    "id": "social-studies.prep2.u1.l1.quiz",
+    "lessonId": "social-studies.prep2.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does elevation shading on a relief map typically show?",
+          "ar": "ما الذي يبينه تظليل الارتفاعات في خريطة تضاريس عادة؟",
+          "arz": "تدرّج الألوان في خريطة التضاريس بيوضّح إيه عادة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Differences in land height",
+              "ar": "اختلاف ارتفاع سطح الأرض",
+              "arz": "الأرض بتعلى وتوطى فين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Which country has the largest population",
+              "ar": "أكبر الدول سكانًا",
+              "arz": "أنهي بلد فيها أكبر عدد ناس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The age of a city",
+              "ar": "عمر المدينة",
+              "arz": "المدينة اتأسست من قد إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Use the map legend to translate colours into elevation ranges.",
+          "ar": "يترجم مفتاح الخريطة الألوان إلى نطاقات ارتفاع.",
+          "arz": "مفتاح الخريطة بيحوّل كل لون لمدى ارتفاع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep2.u1.l2.quiz",
+    "lessonId": "social-studies.prep2.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a renewable energy source?",
+          "ar": "أي مورد مصدر متجدد للطاقة؟",
+          "arz": "أنهي مورد مصدر طاقة متجددة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Coal",
+              "ar": "الفحم",
+              "arz": "طاقة من الفحم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Petroleum",
+              "ar": "النفط",
+              "arz": "البترول"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Wind",
+              "ar": "الرياح",
+              "arz": "الطاقة اللي من الرياح"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Using wind to generate power does not consume a finite stock of fossil fuel.",
+          "ar": "لا يستهلك توليد الطاقة بالرياح مخزونًا محدودًا من الوقود الأحفوري.",
+          "arz": "توليد الطاقة من الرياح مش بياكل من مخزون وقود أحفوري محدود."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep2.u2.l1.quiz",
+    "lessonId": "social-studies.prep2.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which source is more direct evidence for the location of several ports?",
+          "ar": "أي مصدر أدل مباشرة على مواقع موانئ متعددة؟",
+          "arz": "إيه المصدر اللي يبيّن أماكن كذا مينا بشكل مباشر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A modern weather forecast",
+              "ar": "نشرة جوية حديثة",
+              "arz": "توقّع الطقس بتاع النهارده"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A map marking the ports",
+              "ar": "خريطة تعيّن الموانئ",
+              "arz": "خريطة متعلّم عليها المواني"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An unidentified piece of pottery",
+              "ar": "قطعة فخار مجهولة",
+              "arz": "حتة فخار مصدرها مش معروف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A labelled map directly locates places relative to each other.",
+          "ar": "تبيّن الخريطة المسمّاة مواقع الأماكن بعضها إلى بعض مباشرة.",
+          "arz": "الخريطة اللي عليها أسامي بتحدّد المواني بالنسبة لبعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep2.u2.l2.quiz",
+    "lessonId": "social-studies.prep2.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which evidence is more relevant to a claim about moving water to fields?",
+          "ar": "أي دليل أوثق صلة بادعاء نقل المياه إلى الحقول؟",
+          "arz": "إيه الدليل الأقرب لكلام عن توصيل الميّه للغيطان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Remains of a dam and irrigation channels",
+              "ar": "آثار سد وقنوات ري",
+              "arz": "بقايا سد ومجاري ري"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A list of names of seas only",
+              "ar": "قائمة بأسماء البحار وحدها",
+              "arz": "قائمة أسامي بحار وبس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The height of a distant mountain without context",
+              "ar": "ارتفاع جبل بعيد دون سياق",
+              "arz": "ارتفاع جبل بعيد من غير تفاصيل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A dam and channels provide evidence about storing and directing water.",
+          "ar": "يقدّم السد والقنوات دليلًا على حجز المياه وتوجيهها.",
+          "arz": "السد والقنوات دليل إن الناس كانوا بيحجزوا الميّه ويوجّهوها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep2.u2.l3.quiz",
+    "lessonId": "social-studies.prep2.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What can you reasonably infer from both maps showing settlements near rivers?",
+          "ar": "ما الاستنتاج المعقول من خريطتين تظهران مستوطنات قريبة من الأنهار؟",
+          "arz": "إيه اللي ينفع تستنتجه لو الخريطتين فيهم تجمعات سكنية جنب الأنهار؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The two groups must have spoken the same language.",
+              "ar": "لا بد أن المجموعتين تكلمتا اللغة نفسها.",
+              "arz": "يبقى المجموعتين أكيد بيتكلموا نفس اللغة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Every settlement had identical buildings.",
+              "ar": "كانت المباني متماثلة في جميع المستوطنات.",
+              "arz": "كل الأماكن كان فيها نفس المباني بالضبط."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Access to water is a possible factor worth checking.",
+              "ar": "قد يكون القرب من الماء عاملًا يستحق التحقق.",
+              "arz": "القرب من الميّه ممكن يكون عامل يستاهل نتحقق منه."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A map supports a location pattern, not a claim about language or identical buildings.",
+          "ar": "تدعم الخريطة ملاحظة عن الموقع ولا تثبت اللغة أو تماثل المباني.",
+          "arz": "الخريطة بتدعم كلام عن المكان، مش عن اللغة أو إن المباني نسخة من بعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep2.u2.l4.quiz",
+    "lessonId": "social-studies.prep2.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which object best supports a claim of translation between two languages?",
+          "ar": "أي أثر أوفق شاهدًا على الترجمة بين لغتين؟",
+          "arz": "أنهي حاجة دليل أقوى إن كان فيه ترجمة بين لغتين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A modern traveller’s lunch receipt",
+              "ar": "إيصال غداء لمسافر معاصر",
+              "arz": "إيصال غدا لمسافر دلوقتي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A manuscript that identifies the original language and its translation",
+              "ar": "مخطوط يحدّد اللغة الأصلية والترجمة",
+              "arz": "مخطوطة بتقول اللغة الأصلية واللغة اللي اتترجمت لها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A stone of unknown origin with no writing",
+              "ar": "حجر مجهول المصدر بلا كتابة",
+              "arz": "حجر مافيش عليه كتابة ومش عارفين جاي منين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The manuscript directly identifies a link from one language to another.",
+          "ar": "يبيّن المخطوط صلة مباشرة بين لغة وأخرى.",
+          "arz": "المخطوطة بتبين الصلة بين اللغتين بشكل مباشر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep2.u3.l1.quiz",
+    "lessonId": "social-studies.prep2.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which clue best fits a Mediterranean forest climate?",
+          "ar": "أي قرينة أنسب لمناخ غابات المتوسط؟",
+          "arz": "أنهي علامة أقرب لمناخ غابات المتوسط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A regular dry summer",
+              "ar": "صيف جاف بانتظام",
+              "arz": "الصيف يبقى ناشف بشكل متكرر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "No sunlight all year",
+              "ar": "غياب ضوء الشمس طوال العام",
+              "arz": "مافيش شمس طول السنة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The same rainfall every day without change",
+              "ar": "كمية المطر نفسها كل يوم دون تغير",
+              "arz": "نفس كمية المطر كل يوم من غير تغيير"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The seasonal dry period is the useful clue, rather than an isolated day of weather.",
+          "ar": "القرينة المفيدة هي فترة الجفاف الموسمية لا طقس يوم واحد.",
+          "arz": "فترة الجفاف اللي بتتكرر في الموسم هي العلامة المفيدة، مش طقس يوم لوحده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep2.u3.l2.quiz",
+    "lessonId": "social-studies.prep2.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Can a region with a cold winter be a desert?",
+          "ar": "هل تكون منطقة باردة الشتاء صحراء؟",
+          "arz": "ينفع مكان شتاه ساقع يبقى صحرا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "No, every desert must be hot.",
+              "ar": "لا، فلا بد أن تكون كل صحراء حارة.",
+              "arz": "لأ، كل الصحاري لازم تبقى حر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Yes, but only if it contains no rock.",
+              "ar": "نعم بشرط ألا تحتوي على صخور.",
+              "arz": "آه، بس لو مافيهاش صخور."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Yes, if long-term precipitation is very low.",
+              "ar": "نعم إذا كان الهطول قليلًا جدًا على المدى الطويل.",
+              "arz": "آه، لو المطر والهطول قليلين قوي على مدى طويل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Long-term scarcity of precipitation is more relevant than one season’s temperature.",
+          "ar": "قلة الهطول على المدى الطويل أهم من حرارة موسم واحد.",
+          "arz": "قلة المطر على مدى طويل أهم من درجة حرارة موسم واحد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep2.u3.l3.quiz",
+    "lessonId": "social-studies.prep2.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which direction normally carries a dissolved substance away from a river spill?",
+          "ar": "أي اتجاه يحمل عادة مادة ذائبة بعيدًا عن موضع تسرّب في نهر؟",
+          "arz": "مادة دابت في الميّه عند تسرّب في النهر، عادة هتروح في أنهي اتجاه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Always north, regardless of the river",
+              "ar": "شمالًا دائمًا بصرف النظر عن المجرى",
+              "arz": "ناحية الشمال دايمًا مهما كان اتجاه النهر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Downstream with the current",
+              "ar": "أسفل المجرى مع التيار",
+              "arz": "مع التيار لتحت المجرى"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Upstream against the current",
+              "ar": "أعلى المجرى عكس التيار",
+              "arz": "لفوق المجرى عكس التيار"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "River flow transports dissolved material downstream in this simple model.",
+          "ar": "ينقل جريان النهر المادة الذائبة نحو أسفل المجرى في هذا النموذج المبسط.",
+          "arz": "التيار بياخد المادة اللي دابت لتحت المجرى في النموذج البسيط ده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep2.u4.l1.quiz",
+    "lessonId": "social-studies.prep2.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sea directly links the Egyptian coast with the wider ancient Greek maritime world?",
+          "ar": "أي بحر يصل الساحل المصري مباشرة بالعالم البحري اليوناني القديم الأوسع؟",
+          "arz": "أنهي بحر بيربط ساحل مصر بعالم الملاحة عند اليونان زمان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The Mediterranean",
+              "ar": "البحر المتوسط",
+              "arz": "البحر الأبيض المتوسط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The Baltic",
+              "ar": "بحر البلطيق",
+              "arz": "البحر اللي اسمه البلطيق"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Caribbean",
+              "ar": "البحر الكاريبي",
+              "arz": "بحر الكاريبي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Both the Egyptian north coast and Greek shores are part of the Mediterranean world.",
+          "ar": "الساحل المصري الشمالي والشواطئ اليونانية جزء من عالم المتوسط.",
+          "arz": "ساحل مصر في الشمال وسواحل اليونان الاتنين على البحر المتوسط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "social-studies.prep2.u4.l2.quiz",
+    "lessonId": "social-studies.prep2.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which political period came first in this comparison?",
+          "ar": "أي العصرين السياسيين أسبق حسب المقارنة؟",
+          "arz": "أنهي فترة حكم كانت الأول في المقارنة دي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Roman rule in Egypt",
+              "ar": "الحكم الروماني في مصر",
+              "arz": "حكم الرومان لمصر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Both began at the same time.",
+              "ar": "بدأ الاثنان في الوقت نفسه.",
+              "arz": "الاتنين ابتدوا مع بعض."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ptolemaic rule in Egypt",
+              "ar": "الحكم البطلمي في مصر",
+              "arz": "حكم البطالمة لمصر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The Ptolemaic period precedes Roman rule in this timeline.",
+          "ar": "يسبق العصر البطلمي الحكم الروماني في هذا الخط الزمني.",
+          "arz": "عصر البطالمة قبل حكم الرومان على خط الزمن ده."
+        }
+      }
+    ]
+  }
+]
