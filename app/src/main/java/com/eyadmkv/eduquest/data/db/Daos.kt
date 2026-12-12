@@ -64,6 +64,10 @@ interface ContentDao {
     @Query("DELETE FROM content_pack WHERE packId = :packId")
     suspend fun deletePack(packId: String)
 
+    /** Every subject on the device, grouped by pack by the caller: a pack is named for its subject. */
+    @Query("SELECT * FROM subject ORDER BY packId, sortOrder, id")
+    fun allSubjects(): Flow<List<SubjectEntity>>
+
     @Query("SELECT * FROM subject WHERE gradeId = :gradeId ORDER BY sortOrder, id")
     fun subjectsForGrade(gradeId: String): Flow<List<SubjectEntity>>
 

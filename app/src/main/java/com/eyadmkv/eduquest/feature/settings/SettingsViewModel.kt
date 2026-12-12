@@ -14,6 +14,7 @@ import com.eyadmkv.eduquest.domain.model.Subject
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
@@ -115,6 +116,9 @@ class SettingsViewModel(private val container: AppContainer) : ViewModel() {
 data class PacksState(
     val isLoading: Boolean = true,
     val packs: List<ContentPack> = emptyList(),
+    /** What each pack teaches, already resolved to the learner's language, keyed by pack id. */
+    val subjectsByPack: Map<String, List<String>> = emptyMap(),
+    val contentLocale: String = "en",
     val busy: Boolean = false,
     val lastResult: String? = null,
 )
@@ -125,9 +129,25 @@ class ContentPacksViewModel(private val container: AppContainer) : ViewModel() {
     val state: StateFlow<PacksState> = _state.asStateFlow()
 
     init {
+        val contentLocale = AppLanguage.current().contentLocale
         viewModelScope.launch {
-            container.contentRepository.packs().collect { packs ->
-                _state.update { it.copy(isLoading = false, packs = packs) }
+            // A pack is named for the subject it teaches, so the two lists are read together.
+            combine(
+                container.contentRepository.packs(),
+                container.contentRepository.subjectsByPack(),
+            ) { packs, byPack ->
+                packs to byPack
+            }.collect { (packs, byPack) ->
+                _state.update {
+                    it.copy(
+                        isLoading = false,
+                        packs = packs,
+                        contentLocale = contentLocale,
+                        subjectsByPack = byPack.mapValues { (_, subjects) ->
+                            subjects.map { subject -> subject.title.resolve(contentLocale) }
+                        },
+                    )
+                }
             }
         }
     }

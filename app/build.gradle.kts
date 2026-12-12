@@ -17,10 +17,30 @@ android {
         applicationId = "com.eyadmkv.eduquest"
         minSdk = 30
         targetSdk = 35
-        versionCode = 2
-        versionName = "0.2.0"
+        versionCode = 3
+        versionName = "1.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables { useSupportLibrary = true }
+    }
+
+    // The release key is EduQuest's own copy of the Tessera key, kept outside the repository.
+    // The build reads it from the environment so the file and its passwords never sit in the tree;
+    // with no variables set the release falls back to the debug key, which is what CI does.
+    val releaseStorePath = System.getenv("EDUQUEST_KEYSTORE")
+    val releaseStorePassword = System.getenv("EDUQUEST_KEYSTORE_PASSWORD")
+    val releaseKeyAlias = System.getenv("EDUQUEST_KEY_ALIAS") ?: "tessera"
+    val releaseKeyPassword = System.getenv("EDUQUEST_KEY_PASSWORD") ?: releaseStorePassword
+    val hasReleaseKey = releaseStorePath != null && releaseStorePassword != null
+
+    signingConfigs {
+        if (hasReleaseKey) {
+            create("release") {
+                storeFile = file(releaseStorePath!!)
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+            }
+        }
     }
 
     buildTypes {
@@ -29,10 +49,14 @@ android {
             versionNameSuffix = "-debug"
         }
         release {
-            // Signed with the debug key on purpose: the APK installs on a phone and the About
-            // screen names the build it is. A real upload key is the one thing needed before Play
-            // and is not created here, because losing it would make the app unupdatable.
-            signingConfig = signingConfigs.getByName("debug")
+            // Signed with the real key whenever one is supplied, so an install updates in place
+            // instead of needing an uninstall. Without it the debug key keeps CI green, and that
+            // build is not one to hand out.
+            signingConfig = if (hasReleaseKey) {
+                signingConfigs.getByName("release")
+            } else {
+                signingConfigs.getByName("debug")
+            }
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(

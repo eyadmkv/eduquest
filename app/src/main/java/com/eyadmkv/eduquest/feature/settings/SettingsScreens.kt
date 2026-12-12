@@ -33,6 +33,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -55,6 +56,8 @@ import com.eyadmkv.eduquest.core.designsystem.theme.Radius
 import com.eyadmkv.eduquest.core.designsystem.theme.Space
 import com.eyadmkv.eduquest.core.localization.AppLanguage
 import com.eyadmkv.eduquest.domain.model.ContentPack
+import com.eyadmkv.eduquest.domain.model.PackHeading
+import com.eyadmkv.eduquest.domain.model.PackHeadings
 import com.eyadmkv.eduquest.domain.model.ReviewStatus
 
 @Composable
@@ -481,7 +484,11 @@ fun ContentPacksScreen(
                 }
             } else {
                 items(state.packs, key = { it.packId }) { pack ->
-                    PackCard(pack, onRemove = { pendingRemoval = pack.packId })
+                    PackCard(
+                        pack = pack,
+                        subjects = state.subjectsByPack[pack.packId].orEmpty(),
+                        onRemove = { pendingRemoval = pack.packId },
+                    )
                 }
             }
 
@@ -534,16 +541,23 @@ fun ContentPacksScreen(
 }
 
 @Composable
-private fun PackCard(pack: ContentPack, onRemove: () -> Unit) {
+private fun PackCard(pack: ContentPack, subjects: List<String>, onRemove: () -> Unit) {
+    val heading = remember(pack.packId, pack.curriculumId, pack.region, pack.academicYear) {
+        PackHeadings.of(pack)
+    }
+    // The card is what a learner reads; the ids, versions and rights are what a maintainer reads.
+    // They stay one tap away rather than gone, so provenance is never hidden.
+    var detailsShown by rememberSaveable(pack.packId) { mutableStateOf(false) }
+    val needsReimport = pack.layoutVersion < com.eyadmkv.eduquest.data.repository.CONTENT_LAYOUT_VERSION
     EduCard(accent = if (pack.isSample) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.primary) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(
-                pack.packId,
+                packTitle(heading, subjects),
                 style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.colorScheme.onSurface,
                 modifier = Modifier.weight(1f),
             )
-            if (pack.layoutVersion < com.eyadmkv.eduquest.data.repository.CONTENT_LAYOUT_VERSION) {
+            if (needsReimport) {
                 // Honest, not silent: these rows were written by an older content layout and only
                 // the original pack file can produce correct ones.
                 Badge(stringResource(R.string.packs_reimport_badge), MaterialTheme.colorScheme.errorContainer, MaterialTheme.colorScheme.onErrorContainer)
@@ -555,7 +569,7 @@ private fun PackCard(pack: ContentPack, onRemove: () -> Unit) {
                 Badge(stringResource(R.string.packs_approved_badge), EduQuestTheme.colors.successContainer, EduQuestTheme.colors.onSuccessContainer)
             }
         }
-        if (pack.layoutVersion < com.eyadmkv.eduquest.data.repository.CONTENT_LAYOUT_VERSION) {
+        if (needsReimport) {
             Spacer(Modifier.height(Space.sm))
             Text(
                 stringResource(R.string.packs_reimport_body),
@@ -563,44 +577,86 @@ private fun PackCard(pack: ContentPack, onRemove: () -> Unit) {
                 color = MaterialTheme.colorScheme.onSurface,
             )
         }
+        contextLine(heading)?.let { context ->
+            Spacer(Modifier.height(2.dp))
+            MetaLabel(context)
+        }
         Spacer(Modifier.height(Space.sm))
-        MetaLabel(stringResource(R.string.packs_version, pack.packVersion))
-        Spacer(Modifier.height(2.dp))
-        MetaLabel(stringResource(R.string.packs_region, pack.region))
-        Spacer(Modifier.height(2.dp))
-        MetaLabel(
-            stringResource(
-                R.string.packs_curriculum,
-                pack.curriculumId.ifBlank { stringResource(R.string.packs_unconfirmed) },
-            ),
-        )
-        Spacer(Modifier.height(2.dp))
-        MetaLabel(
-            stringResource(
-                R.string.packs_rights,
-                pack.license.ifBlank { stringResource(R.string.packs_unconfirmed) },
-            ),
-        )
-        Spacer(Modifier.height(2.dp))
-        MetaLabel(stringResource(R.string.packs_locales, pack.locales.joinToString(", ")))
+        MetaLabel(pluralStringResource(R.plurals.noun_pack_items, pack.itemCount, pack.itemCount))
         Spacer(Modifier.height(Space.md))
         Row(verticalAlignment = Alignment.CenterVertically) {
-            MetaLabel(pluralStringResource(R.plurals.noun_pack_items, pack.itemCount, pack.itemCount))
-            Spacer(Modifier.width(Space.md))
+            TextButton(
+                onClick = { detailsShown = !detailsShown },
+                contentPadding = PaddingValues(horizontal = Space.sm, vertical = Space.xs),
+            ) {
+                Text(
+                    stringResource(if (detailsShown) R.string.packs_details_hide else R.string.packs_details_show),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.primary,
+                )
+            }
+            Spacer(Modifier.weight(1f))
             TextButton(onClick = onRemove) {
                 Text(stringResource(R.string.packs_remove), color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.labelMedium)
             }
         }
-        if (pack.warningCount > 0) {
+        if (detailsShown) {
             Spacer(Modifier.height(Space.xs))
-            Text(
-                stringResource(R.string.packs_warnings_title) + ": " + pack.warningCount,
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            DetailLine(stringResource(R.string.packs_version, pack.packVersion))
+            DetailLine(
+                stringResource(
+                    R.string.packs_curriculum,
+                    pack.curriculumId.ifBlank { stringResource(R.string.packs_unconfirmed) },
+                ),
             )
+            DetailLine(stringResource(R.string.packs_pack_id, pack.packId))
+            DetailLine(stringResource(R.string.packs_region, pack.region.ifBlank { stringResource(R.string.packs_unconfirmed) }))
+            DetailLine(
+                stringResource(
+                    R.string.packs_rights,
+                    pack.license.ifBlank { stringResource(R.string.packs_unconfirmed) },
+                ),
+            )
+            DetailLine(stringResource(R.string.packs_locales, pack.locales.joinToString(", ").ifBlank { stringResource(R.string.packs_unconfirmed) }))
         }
     }
 }
+
+/**
+ * The pack's own name in a learner's words: the grade it covers, then the curriculum and years.
+ * The grade leads because it is what tells two packs of the same curriculum apart.
+ * Falls back to a plain noun rather than to an id when the metadata gives nothing usable.
+ */
+@Composable
+private fun packTitle(heading: PackHeading, subjects: List<String>): String {
+    // A pack teaches one subject, so the subject is its name. The grade and curriculum go
+    // underneath, because that is the part a learner already knows.
+    if (subjects.isNotEmpty()) return subjects.joinToString(" · ")
+    return contextLine(heading) ?: stringResource(R.string.packs_untitled)
+}
+
+/** Grade and curriculum in a learner's words, or null when the pack carried neither. */
+@Composable
+private fun contextLine(heading: PackHeading): String? {
+    val regionName = when (heading.region.uppercase()) {
+        "EG" -> stringResource(R.string.packs_country_eg)
+        else -> heading.region.ifBlank { null }
+    }
+    val curriculum = heading.curriculum?.let { listOfNotNull(it, heading.year).joinToString(" ") }
+    val parts = listOfNotNull(heading.stage, curriculum ?: regionName)
+    return if (parts.isEmpty()) null else parts.joinToString(" · ")
+}
+
+/** One line of the details panel. Long dotted ids break at their dots, never mid-word. */
+@Composable
+private fun DetailLine(text: String) {
+    Spacer(Modifier.height(2.dp))
+    MetaLabel(breakableId(text))
+}
+
+/** Inserts a zero-width space after each separator so a long id wraps at a boundary. */
+internal fun breakableId(text: String): String =
+    text.replace(".", ".\u200B").replace("/", "/\u200B").replace("-", "-\u200B")
 
 @Composable
 private fun Badge(text: String, container: androidx.compose.ui.graphics.Color, content: androidx.compose.ui.graphics.Color) {

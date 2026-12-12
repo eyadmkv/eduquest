@@ -168,5 +168,6 @@ fun ContentPackEntity.toDomain() = ContentPack(
     installedAt = installedAt,
     itemCount = itemCount,
     warningCount = warningCount,
+    gradeIds = gradeIds.split(',').map { it.trim() }.filter { it.isNotBlank() },
     layoutVersion = layoutVersion,
 )

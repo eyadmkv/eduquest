@@ -290,6 +290,10 @@ class ContentRepository(
 
     suspend fun packsOnce(): List<ContentPack> = contentDao.packsOnce().map { it.toDomain() }
 
+    /** Subjects on the device, keyed by pack, so the pack list can say what each pack teaches. */
+    fun subjectsByPack(): Flow<Map<String, List<Subject>>> =
+        contentDao.allSubjects().map { list -> list.map { it.toDomain() }.groupBy { it.packId } }
+
     fun subjects(gradeId: String): Flow<List<Subject>> =
         contentDao.subjectsForGrade(gradeId).map { list -> list.map { it.toDomain() } }
 

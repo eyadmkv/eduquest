@@ -903,6 +903,24 @@ class ScreenScreenshotTest {
         capture("13-content-packs")
     }
 
+    /**
+     * The technical fields are one tap away, not gone: the card shows what the pack is, and this
+     * opens the ids, version and rights for anyone who needs to trace where the content came from.
+     */
+    @Test
+    fun contentPackDetails() {
+        val vm = ContentPacksViewModel(container)
+        composeRule.setContent {
+            TestTheme {
+                ContentPacksScreen(viewModel = vm, onBack = {})
+            }
+        }
+        waitForText("Details")
+        composeRule.onAllNodesWithText("Details")[0].performClick()
+        waitForText("Hide details")
+        capture("13c-pack-details")
+    }
+
     @Test
     fun learnEmptyGrade() {
         runBlocking {

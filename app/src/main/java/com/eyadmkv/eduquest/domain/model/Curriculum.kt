@@ -186,6 +186,8 @@ data class ContentPack(
     val installedAt: Long,
     val itemCount: Int,
     val warningCount: Int,
+    /** Grades the pack covers, e.g. `secondary-1`. Empty when the pack did not say. */
+    val gradeIds: List<String> = emptyList(),
     /** The content layout this pack's rows were written with; older means it needs re-importing. */
     val layoutVersion: Int = 0,
 )
