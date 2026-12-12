@@ -33,6 +33,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
+import com.eyadmkv.eduquest.core.designsystem.component.EduTextButton
 import com.eyadmkv.eduquest.core.designsystem.component.EduPrimaryButton
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
 import com.eyadmkv.eduquest.core.designsystem.component.ErrorState
@@ -200,6 +201,17 @@ fun HomeScreen(
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
+                        state.reviewPracticeLessonId?.let { lessonId ->
+                            androidx.compose.foundation.layout.Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.End,
+                            ) {
+                                EduTextButton(
+                                    text = stringResource(R.string.lesson_start_practice),
+                                    onClick = { onStartPractice(lessonId) },
+                                )
+                            }
+                        }
                     }
                 }
             }

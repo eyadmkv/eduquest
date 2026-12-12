@@ -35,6 +35,7 @@ import androidx.lifecycle.viewModelScope
 import com.eyadmkv.eduquest.AppContainer
 import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
+import com.eyadmkv.eduquest.core.designsystem.component.EduTextButton
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
 import com.eyadmkv.eduquest.core.designsystem.component.ErrorState
 import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
@@ -57,6 +58,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import java.time.LocalDate
@@ -66,6 +68,8 @@ data class ProgressScreenState(
     val summary: ProgressSummary? = null,
     val contentLocale: String = "en",
     val hasError: Boolean = false,
+    /** Unit to the lesson its practice card should open. */
+    val practiceLessons: Map<String, String> = emptyMap(),
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -95,9 +99,14 @@ class ProgressViewModel(private val container: AppContainer) : ViewModel() {
                         flowOf(ProgressScreenState(isLoading = false))
                     } else {
                         container.progressRepository.summary(gradeId).map { summary ->
+                            val practice = summary.reviewSuggestions.mapNotNull { s ->
+                                container.contentRepository.lessonsForUnit(s.unitId).first()
+                                    .firstOrNull()?.let { s.unitId to it.id }
+                            }.toMap()
                             ProgressScreenState(
                                 isLoading = false,
                                 summary = summary,
+                                practiceLessons = practice,
                                 contentLocale = com.eyadmkv.eduquest.core.localization.AppLanguage.current().contentLocale,
                             )
                         }
@@ -256,6 +265,17 @@ fun ProgressScreen(
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
+                    state.practiceLessons[suggestion.unitId]?.let { lessonId ->
+                        androidx.compose.foundation.layout.Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.End,
+                        ) {
+                            EduTextButton(
+                                text = stringResource(R.string.lesson_start_practice),
+                                onClick = { onPractise(lessonId) },
+                            )
+                        }
+                    }
                 }
             }
         } else {

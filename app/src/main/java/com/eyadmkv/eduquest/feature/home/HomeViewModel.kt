@@ -15,6 +15,7 @@ import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.map
@@ -36,6 +37,8 @@ data class HomeState(
     val suggestedSubject: Subject? = null,
     val summary: ProgressSummary? = null,
     val reviewSuggestion: ReviewSuggestion? = null,
+    /** The lesson to practise when the learner takes the review card's own action. */
+    val reviewPracticeLessonId: String? = null,
     val greeting: GreetingSlot = GreetingSlot.MORNING,
     val hasError: Boolean = false,
 )
@@ -96,7 +99,7 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
         }
     }
 
-    private fun buildState(data: HomeData): HomeState {
+    private suspend fun buildState(data: HomeData): HomeState {
         val ordered = data.subjects.sortedWith(
             compareByDescending<Subject> { it.id in data.selectedSubjectIds }
                 .thenBy { it.sortOrder },
@@ -113,6 +116,10 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
         val nextUnstarted = data.lessons.firstOrNull {
             (data.lessonProgress[it.id]?.status ?: LessonStatus.NOT_STARTED) == LessonStatus.NOT_STARTED
         }
+        val suggestion = data.summary.reviewSuggestions.firstOrNull()
+        val reviewLessonId = suggestion?.let { s ->
+            container.contentRepository.lessonsForUnit(s.unitId).first().firstOrNull()?.id
+        }
         return HomeState(
             isLoading = false,
             grade = data.grade,
@@ -122,7 +129,8 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
             suggestedLesson = if (inProgress == null) nextUnstarted else null,
             suggestedSubject = if (inProgress == null) nextUnstarted?.let { l -> data.subjects.firstOrNull { it.id == l.subjectId } } else null,
             summary = data.summary,
-            reviewSuggestion = data.summary.reviewSuggestions.firstOrNull(),
+            reviewSuggestion = suggestion,
+            reviewPracticeLessonId = reviewLessonId,
             greeting = greetingSlot(),
         )
     }
