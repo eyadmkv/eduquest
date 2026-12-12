@@ -215,7 +215,7 @@
     <string name="packs_approved_badge">Reviewed</string>
     <string name="packs_warnings_title">Validation notes</string>
     <string name="packs_install">Install a content pack</string>
-    <string name="packs_install_hint">Pick a pack\'s manifest.json file. EDUQUEST validates the whole pack before anything is installed.</string>
+    <string name="packs_install_hint">What is installed on this device. Content ships inside the app, and every pack is validated before anything from it is saved.</string>
     <string name="packs_install_success">Pack installed: %1$s</string>
     <string name="packs_install_failed">Pack rejected. Nothing was installed.</string>
     <string name="packs_install_errors">Problems found</string>

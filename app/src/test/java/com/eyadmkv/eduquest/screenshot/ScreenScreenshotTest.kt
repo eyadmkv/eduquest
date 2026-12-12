@@ -429,6 +429,60 @@ class ScreenScreenshotTest {
     @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
     fun onboardingGradeArabic() = onboardingStep(3, "33-onboarding-grade-ar", "أي صف")
 
+    /**
+     * Settings has to be reachable from the app itself, not only from a link on two screens.
+     * This drives the real shell: tap the Settings destination in the bottom bar.
+     */
+    @Test
+    fun settingsFromTheBottomBar() {
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        waitForText("Your subjects")
+        openTab("Settings")
+        // The first section is the language list; the reset row is further down the lazy list and
+        // is not composed until it is scrolled to, so it cannot be the arrival signal.
+        waitForText("Language")
+        capture("34-settings-destination")
+    }
+
+    /**
+     * Each year is its own list. Two years of content ship together, so the screen has to group
+     * them by the grade the learner is in rather than dump seventeen subjects into one list.
+     */
+    private fun captureLearnForYear(gradeId: String, name: String, expectedSubjects: Int) {
+        val outcomes = runBlocking {
+            val reader = AssetPackReader(app.assets)
+            val roots = com.eyadmkv.eduquest.data.repository.BundledPack.roots(app.assets)
+            val results = roots.map { root -> root to container.contentRepository.install(reader.read(root)) }
+            container.preferencesRepository.completeOnboarding("secondary", gradeId, emptySet())
+            results
+        }
+        val rejected = outcomes.filter { it.second !is com.eyadmkv.eduquest.data.repository.InstallResult.Installed }
+        org.junit.Assert.assertTrue(
+            "packs not installed: " + rejected.joinToString { "${it.first} -> ${it.second}" },
+            rejected.isEmpty(),
+        )
+        val subjects = runBlocking { container.contentRepository.subjectsOnce(gradeId) }
+        org.junit.Assert.assertEquals(
+            "subjects for " + gradeId + ": " + subjects.map { it.id },
+            expectedSubjects,
+            subjects.size,
+        )
+        val vm = LearnViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                LearnScreen(viewModel = vm, contentPadding = PaddingValues(0.dp), onOpenSubject = {}, onOpenSettings = {})
+            }
+        }
+        waitForText(subjects.first().title.resolve("en"))
+        capture(name)
+    }
+
+    @Test
+    fun learnSecondary1() = captureLearnForYear("secondary-1", "35-learn-secondary-1", 7)
+
+    @Test
+    fun learnSecondary2() = captureLearnForYear("secondary-2", "36-learn-secondary-2", 10)
+
     @Test
     fun result() {
         val vm = QuizViewModel(container)
@@ -575,7 +629,9 @@ class ScreenScreenshotTest {
         val installed = outcomes.filter { it.second is com.eyadmkv.eduquest.data.repository.InstallResult.Installed }
         org.junit.Assert.assertEquals("installed " + installed.map { it.first }, outcomes.size, installed.size)
         val subjects = runBlocking { container.contentRepository.subjectsOnce("secondary-2") }
-        org.junit.Assert.assertEquals("subjects=" + subjects.map { it.id }, outcomes.size - 1, subjects.size)
+        // Seventeen packs ship now: ten for secondary-2 and seven for secondary-1. This screen is
+        // the secondary-2 year, so it shows ten subjects, not one per pack.
+        org.junit.Assert.assertEquals("subjects=" + subjects.map { it.id }, 10, subjects.size)
         val vm = LearnViewModel(container)
         composeRule.setContent {
             EduQuestTheme(dynamicColor = false) {

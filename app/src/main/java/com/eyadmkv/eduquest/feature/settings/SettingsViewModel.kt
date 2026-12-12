@@ -118,27 +118,6 @@ class ContentPacksViewModel(private val container: AppContainer) : ViewModel() {
      * Installs a pack read from a user-chosen directory. The whole pack is validated first; a
      * rejected pack writes nothing and reports every problem it found.
      */
-    fun installFrom(files: Map<String, String>, assetPaths: Set<String>) {
-        viewModelScope.launch {
-            _state.update { it.copy(busy = true) }
-            val source = com.eyadmkv.eduquest.data.content.PackSource(
-                files = files,
-                assetPaths = assetPaths,
-                totalBytes = files.values.sumOf { it.toByteArray().size.toLong() },
-            )
-            val result = container.contentRepository.install(source)
-            _state.update {
-                it.copy(
-                    busy = false,
-                    lastResult = when (result) {
-                        is com.eyadmkv.eduquest.data.repository.InstallResult.Installed -> "installed:${result.packId}"
-                        is com.eyadmkv.eduquest.data.repository.InstallResult.Rejected ->
-                            "rejected:" + result.report.errors.take(3).joinToString("; ") { issue -> issue.toString() }
-                    },
-                )
-            }
-        }
-    }
 
     fun removePack(packId: String) {
         viewModelScope.launch {

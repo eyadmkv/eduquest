@@ -210,14 +210,18 @@ fun EduQuestApp(container: AppContainer) {
             }
 
             composable(Routes.SETTINGS) {
-                val vm: SettingsViewModel = viewModel(factory = factory)
-                SettingsScreen(
-                    viewModel = vm,
-                    onBack = { navController.popBackStack() },
-                    onOpenPacks = { navController.navigate(Routes.PACKS) },
-                    onOpenAbout = { navController.navigate(Routes.ABOUT) },
-                    onPreferencesChanged = { rootViewModel.refresh() },
-                )
+                MainShell(navController, Routes.SETTINGS, container, factory) { padding ->
+                    val vm: SettingsViewModel = viewModel(factory = factory)
+                    Box(Modifier.padding(padding)) {
+                        SettingsScreen(
+                            viewModel = vm,
+                            onBack = { navController.popBackStack() },
+                            onOpenPacks = { navController.navigate(Routes.PACKS) },
+                            onOpenAbout = { navController.navigate(Routes.ABOUT) },
+                            onPreferencesChanged = { rootViewModel.refresh() },
+                        )
+                    }
+                }
             }
 
             composable(Routes.ABOUT) {
@@ -245,6 +249,10 @@ private fun MainShell(
         MainDestination(Routes.LEARN, R.string.nav_learn, AppIcons.Book),
         MainDestination(Routes.QUESTS, R.string.nav_quests, AppIcons.Trophy),
         MainDestination(Routes.PROGRESS, R.string.nav_progress, AppIcons.Insights),
+        // Settings is a destination, not a hidden route: language, stage, grade, installed
+        // content, the privacy note, the reset and About all live behind it, so it needs a door
+        // on the same shelf as the tabs rather than only a link from two screens.
+        MainDestination(Routes.SETTINGS, R.string.nav_settings, AppIcons.Settings),
     )
     val backStackEntry by navController.currentBackStackEntryAsState()
     Scaffold(

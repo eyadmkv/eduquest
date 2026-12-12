@@ -115,11 +115,16 @@ fun OnboardingFlow(
                 // idea to land, and a scrollable column cannot distribute that space.
                 Box(Modifier.fillMaxSize()) { WelcomeStep() }
             } else {
+                // A step starts at the top. Centring is only right when the block nearly fills
+                // the space, which is the welcome and not these: a short question with three
+                // tiles floating in the middle of the page reads as a layout accident, not as
+                // air. A tall step simply fills the column and scrolls.
                 Column(
                     Modifier
                         .fillMaxSize()
                         .verticalScroll(rememberScrollState()),
                 ) {
+                    Spacer(Modifier.height(Space.xxl))
                     when (step) {
                         0 -> LanguageStep(state, viewModel)
                         2 -> StageStep(state, viewModel)
@@ -182,21 +187,27 @@ private fun StepRail(current: Int, total: Int) {
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
 private fun WelcomeStep() {
-    Column(Modifier.fillMaxSize()) {
-        Spacer(Modifier.height(Space.lg))
-        // The focal point: the launcher mark in a marigold halo on a paper disc. One object to
-        // look at, drawn from the app's own artwork and palette rather than an emoji or an
-        // imported illustration.
-        Box(Modifier.fillMaxWidth().height(206.dp), contentAlignment = Alignment.Center) {
+    // The whole block is centred between the rail and the footer, and scrolls if a short screen
+    // cannot hold it, so there is neither a dead band under the copy nor clipped content.
+    Column(
+        Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState()),
+        verticalArrangement = Arrangement.Center,
+    ) {
+        // The focal point: the launcher mark in a marigold halo on a paper disc. It is sized to
+        // carry the height of the page, so the page has one object to look at rather than a
+        // heading with a hole beneath it.
+        Box(Modifier.fillMaxWidth().height(248.dp), contentAlignment = Alignment.Center) {
             Box(
                 Modifier
-                    .size(190.dp)
+                    .size(224.dp)
                     .clip(CircleShape)
                     .background(MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.55f)),
             )
             Box(
                 Modifier
-                    .size(146.dp)
+                    .size(168.dp)
                     .clip(CircleShape)
                     .background(MaterialTheme.colorScheme.surface)
                     .border(1.dp, MaterialTheme.colorScheme.outlineVariant, CircleShape),
@@ -204,7 +215,7 @@ private fun WelcomeStep() {
             androidx.compose.foundation.Image(
                 painter = androidx.compose.ui.res.painterResource(R.drawable.ic_splash_icon),
                 contentDescription = null,
-                modifier = Modifier.size(112.dp),
+                modifier = Modifier.size(128.dp),
             )
         }
         Spacer(Modifier.height(Space.xl))
@@ -231,9 +242,6 @@ private fun WelcomeStep() {
             ClaimPill(AppIcons.Block, stringResource(R.string.ob_claim_ads))
             ClaimPill(AppIcons.CloudOff, stringResource(R.string.ob_claim_offline))
         }
-        // The spare height sits below the promises rather than between the copy and them, so the
-        // page has one block of content and one block of air instead of a hole in the middle.
-        Spacer(Modifier.weight(1f))
         Spacer(Modifier.height(Space.md))
     }
 }
