@@ -1,0 +1,704 @@
+[
+  {
+    "id": "applied_mathematics.prep3.u1.l1.quiz",
+    "lessonId": "applied_mathematics.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When is the moment of a force about a point zero?",
+          "ar": "متى يكون عزم قوة بالنسبة لنقطة صفرًا؟",
+          "arz": "إمتى عزم قوة بالنسبة لنقطة بيبقى صفر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When its line of action passes through the point",
+              "ar": "عندما يمر خط عملها بالنقطة",
+              "arz": "لما خط عملها بيعدي بالنقطة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When the force is very large",
+              "ar": "عندما تكون القوة كبيرة جدًا",
+              "arz": "لما القوة تبقى كبيرة جدًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When the distance is measured along the force",
+              "ar": "عندما تقاس المسافة في اتجاه القوة",
+              "arz": "لما المسافة تتقاس في اتجاه القوة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Moment is force times perpendicular distance, which vanishes at zero distance.",
+          "ar": "العزم قوة في مسافة عمودية، وتنعدم عند انعدام المسافة.",
+          "arz": "العزم قوة في مسافة عمودية، وبيبقى صفر لما المسافة صفر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u2.l1.quiz",
+    "lessonId": "applied_mathematics.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where does the resultant of two unlike parallel forces lie?",
+          "ar": "أين تقع محصلة قوتين متوازيتين متضادتين؟",
+          "arz": "فين بتقع محصلة قوتين متوازيتين متضادتين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Between the two forces",
+              "ar": "بين القوتين",
+              "arz": "بين القوتين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "At the midpoint always",
+              "ar": "عند المنتصف دائمًا",
+              "arz": "عند المنتصف دايمًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Outside the two forces, on the side of the larger",
+              "ar": "خارج القوتين من ناحية الأكبر",
+              "arz": "برّه القوتين من ناحية الأكبر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Unlike forces combine to a resultant outside them near the larger force.",
+          "ar": "القوتان المتضادتان تعطيان محصلة خارجهما قرب القوة الأكبر.",
+          "arz": "القوتين المتضادتين بيدّوا محصلة برّهم قريبة من الأكبر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u2.l2.quiz",
+    "lessonId": "applied_mathematics.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which two conditions are enough for equilibrium of a rigid body in a plane?",
+          "ar": "أي شرطين يكفيان لاتزان جسم صلب في مستوى؟",
+          "arz": "أنهي شرطين كفاية لاتزان جسم صلب في مستوى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Zero velocity and zero acceleration",
+              "ar": "انعدام السرعة والعجلة",
+              "arz": "صفر السرعة والعجلة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Zero sum of forces in two directions and zero sum of moments",
+              "ar": "انعدام مجموع القوى في اتجاهين وانعدام مجموع العزوم",
+              "arz": "صفر مجموع القوى في اتجاهين وصفر مجموع العزوم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Zero sum of moments about one point only",
+              "ar": "انعدام مجموع العزوم حول نقطة واحدة فقط",
+              "arz": "صفر مجموع العزوم حول نقطة واحدة بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Both force and moment conditions are needed for a rigid body.",
+          "ar": "شرطا القوى والعزوم لازمان معًا للجسم الصلب.",
+          "arz": "شرطي القوى والعزوم لازمين مع بعض للجسم الصلب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u3.l1.quiz",
+    "lessonId": "applied_mathematics.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a couple produce rotation without translation?",
+          "ar": "لماذا يحدث الازدواج دورانًا دون انتقال؟",
+          "arz": "ليه الازدواج بيعمل دوران من غير انتقال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because its two forces are equal and opposite, so their resultant force is zero",
+              "ar": "لأن قوتيه متساويتان ومتضادتان فمحصلتهما صفر",
+              "arz": "لأن قوتيه متساويتين ومتضادتين فمحصلتهم صفر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the two forces are parallel",
+              "ar": "لأن القوتين متوازيتان",
+              "arz": "لأن القوتين متوازيتين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because its moment is zero",
+              "ar": "لأن عزمه صفر",
+              "arz": "لأن عزمه صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Equal opposite forces cancel in translation but leave a net moment.",
+          "ar": "القوتان المتساويتان المتضادتان تتلاشيان في الانتقال وتبقى عزمًا صافيًا.",
+          "arz": "القوتين المتساويتين المتضادتين بيتلغوا في الانتقال ويفضل عزم صافي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u3.l2.quiz",
+    "lessonId": "applied_mathematics.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the moment of the resultant of several couples?",
+          "ar": "ما عزم محصلة عدة ازدواجات؟",
+          "arz": "عزم محصلة كذا ازدواج إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The largest of their moments",
+              "ar": "أكبر عزومها",
+              "arz": "أكبر عزم فيهم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Zero always",
+              "ar": "صفر دائمًا",
+              "arz": "صفر دايمًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The algebraic sum of their moments",
+              "ar": "المجموع الجبري لعزومها",
+              "arz": "المجموع الجبري لعزومهم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Couples add as signed moments because they have no resultant force.",
+          "ar": "الازدواجات تجمع كعزوم بإشارات لأنها بلا محصلة قوة.",
+          "arz": "الازدواجات بتتجمع كعزوم بإشارات لأن مالهاش محصلة قوة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u4.l1.quiz",
+    "lessonId": "applied_mathematics.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does differentiating the position vector with respect to time give?",
+          "ar": "ماذا يعطي تفاضل متجه الموضع بالنسبة للزمن؟",
+          "arz": "تفاضل متجه الموضع بالنسبة للزمن بيدّي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The displacement only",
+              "ar": "الإزاحة فقط",
+              "arz": "الإزاحة بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The velocity vector",
+              "ar": "متجه السرعة",
+              "arz": "متجه السرعة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The acceleration directly",
+              "ar": "العجلة مباشرة",
+              "arz": "العجلة على طول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The first derivative of position is velocity, the second is acceleration.",
+          "ar": "المشتقة الأولى للموضع سرعة والثانية عجلة.",
+          "arz": "المشتقة الأولى للموضع سرعة والتانية عجلة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u4.l2.quiz",
+    "lessonId": "applied_mathematics.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does integrating acceleration need an initial condition?",
+          "ar": "لماذا يحتاج تكامل العجلة إلى شرط ابتدائي؟",
+          "arz": "ليه تكامل العجلة محتاج شرط ابتدائي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because the integral contains an arbitrary constant fixed by the starting velocity",
+              "ar": "لأن التكامل يحتوي ثابتًا يحدده السرعة الابتدائية",
+              "arz": "لأن التكامل فيه ثابت بيحدده السرعة الابتدائية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because acceleration is constant",
+              "ar": "لأن العجلة ثابتة",
+              "arz": "لأن العجلة ثابتة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because velocity is a scalar",
+              "ar": "لأن السرعة كمية قياسية",
+              "arz": "لأن السرعة كمية قياسية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Integration adds a constant that the initial state determines.",
+          "ar": "التكامل يضيف ثابتًا يحدده الحالة الابتدائية.",
+          "arz": "التكامل بيضيف ثابت بيحدده الحالة الابتدائية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u5.l1.quiz",
+    "lessonId": "applied_mathematics.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the general form of Newton second law equate force to?",
+          "ar": "بماذا يساوي الشكل العام لقانون نيوتن الثاني القوة؟",
+          "arz": "الشكل العام لقانون نيوتن التاني بيساوي القوة بإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The mass only",
+              "ar": "الكتلة فقط",
+              "arz": "الكتلة بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The velocity only",
+              "ar": "السرعة فقط",
+              "arz": "السرعة بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The rate of change of momentum",
+              "ar": "معدل تغير كمية الحركة",
+              "arz": "معدل تغير كمية الحركة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Force equals the rate of change of momentum, covering changing mass.",
+          "ar": "القوة تساوي معدل تغير كمية الحركة، ويشمل تغير الكتلة.",
+          "arz": "القوة = معدل تغير كمية الحركة، وبيشمل تغير الكتلة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u5.l2.quiz",
+    "lessonId": "applied_mathematics.prep3.u5.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why do two bodies joined by an inextensible string have the same magnitude of acceleration?",
+          "ar": "لماذا يكون لجسمين موصولين بخيط غير قابل للتمدد مقدار العجلة نفسه؟",
+          "arz": "ليه جسمين موصولين بخيط مش بيتمدد ليهم نفس مقدار العجلة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because their masses are equal",
+              "ar": "لأن كتلتيهما متساويتان",
+              "arz": "لأن كتلتيهم متساويين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the string length is fixed, so their displacements match",
+              "ar": "لأن طول الخيط ثابت فتتساوى إزاحتهما",
+              "arz": "لأن طول الخيط ثابت فإزاحتهم بتتساوى"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because the pulley is smooth",
+              "ar": "لأن البكرة ملساء",
+              "arz": "لأن البكرة ملساء"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A fixed string length forces equal displacements and so equal accelerations.",
+          "ar": "طول الخيط الثابت يفرض إزاحات متساوية وبالتالي عجلات متساوية.",
+          "arz": "طول الخيط الثابت بيفرض إزاحات متساوية وبالتالي عجلات متساوية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u5.l3.quiz",
+    "lessonId": "applied_mathematics.prep3.u5.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a safety belt reduce the force on a passenger?",
+          "ar": "لماذا يقلل حزام الأمان القوة الواقعة على الراكب؟",
+          "arz": "ليه حزام الأمان بيقلل القوة على الراكب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it lengthens the time over which momentum changes",
+              "ar": "لأنه يطيل الزمن الذي تتغير فيه كمية الحركة",
+              "arz": "لأنه بيطوّل الزمن اللي كمية الحركة بتتغير فيه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it reduces the momentum change to zero",
+              "ar": "لأنه يجعل تغير كمية الحركة صفرًا",
+              "arz": "لأنه بيخلّي تغير كمية الحركة صفر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it increases the passenger mass",
+              "ar": "لأنه يزيد كتلة الراكب",
+              "arz": "لأنه بيزيد كتلة الراكب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The same impulse spread over a longer time gives a smaller force.",
+          "ar": "الدفع نفسه موزعًا على زمن أطول يعطي قوة أصغر.",
+          "arz": "الدفع نفسه موزع على زمن أطول بيدّي قوة أصغر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u6.l1.quiz",
+    "lessonId": "applied_mathematics.prep3.u6.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When is the work done by a force zero?",
+          "ar": "متى يكون الشغل المبذول بقوة صفرًا؟",
+          "arz": "إمتى الشغل اللي بتعمله قوة بيبقى صفر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When the force is largest",
+              "ar": "عندما تكون القوة أكبر ما يمكن",
+              "arz": "لما القوة تبقى أكبر ما يمكن"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When the displacement is along the force",
+              "ar": "عندما تكون الإزاحة في اتجاه القوة",
+              "arz": "لما الإزاحة تبقى في اتجاه القوة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When the force is perpendicular to the displacement",
+              "ar": "عندما تكون القوة عمودية على الإزاحة",
+              "arz": "لما القوة تبقى عمودية على الإزاحة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Only the component along the displacement does work.",
+          "ar": "المركبة في اتجاه الإزاحة وحدها تبذل شغلًا.",
+          "arz": "المركبة في اتجاه الإزاحة بس هي اللي بتعمل شغل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u6.l2.quiz",
+    "lessonId": "applied_mathematics.prep3.u6.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens to mechanical energy when friction acts?",
+          "ar": "ماذا يحدث للطاقة الميكانيكية عند وجود احتكاك؟",
+          "arz": "بيحصل إيه للطاقة الميكانيكية لما يكون فيه احتكاك؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It stays exactly the same",
+              "ar": "تبقى كما هي تمامًا",
+              "arz": "بتفضل زي ما هي بالظبط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Part of it becomes heat, so the mechanical total falls",
+              "ar": "يتحول جزء منها إلى حرارة فيقل المجموع الميكانيكي",
+              "arz": "جزء منها بيتحول لحرارة فالمجموع الميكانيكي بيقل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is created from nothing",
+              "ar": "تُخلق من العدم",
+              "arz": "بتتخلق من العدم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Friction dissipates mechanical energy as heat.",
+          "ar": "الاحتكاك يبدد الطاقة الميكانيكية حرارة.",
+          "arz": "الاحتكاك بيبدد الطاقة الميكانيكية حرارة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "applied_mathematics.prep3.u6.l3.quiz",
+    "lessonId": "applied_mathematics.prep3.u6.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does power equal for a body moving at constant speed?",
+          "ar": "ماذا تساوي القدرة لجسم يتحرك بسرعة ثابتة؟",
+          "arz": "القدرة بتساوي إيه لجسم بيتحرك بسرعة ثابتة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Force multiplied by speed",
+              "ar": "القوة مضروبة في السرعة",
+              "arz": "القوة × السرعة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Force multiplied by time",
+              "ar": "القوة مضروبة في الزمن",
+              "arz": "القوة × الزمن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Mass multiplied by speed",
+              "ar": "الكتلة مضروبة في السرعة",
+              "arz": "الكتلة × السرعة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Work per unit time becomes force times speed at constant velocity.",
+          "ar": "الشغل لكل وحدة زمن يصير قوة في سرعة عند السرعة الثابتة.",
+          "arz": "الشغل لكل وحدة زمن بيبقى قوة × سرعة عند السرعة الثابتة."
+        }
+      }
+    ]
+  }
+]

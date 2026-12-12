@@ -1,0 +1,808 @@
+[
+  {
+    "id": "applied_mathematics.prep3.u1.l1",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Moment of a force about a point",
+      "ar": "عزم قوة بالنسبة لنقطة",
+      "arz": "عزم قوة بالنسبة لنقطة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compute a moment with the correct sign."
+      ],
+      "ar": [
+        "يحسب العزم بالإشارة الصحيحة."
+      ],
+      "arz": [
+        "بيحسب العزم بالإشارة الصح."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The moment of a force about a point measures its turning effect and equals the force multiplied by the perpendicular distance from the point to its line of action. In a two dimensional coordinate system a counterclockwise moment is taken positive and a clockwise moment negative, and the moment of a force whose line of action passes through the point is zero because the distance is zero. The moment of several forces about the same point is the algebraic sum of their moments.",
+          "ar": "عزم قوة بالنسبة لنقطة يقيس أثره الدوراني ويساوي القوة مضروبة في المسافة العمودية من النقطة إلى خط عملها. وفي نظام إحداثي ثنائي الأبعاد يُعد العزم عكس اتجاه عقارب الساعة موجبًا ومع عقاربها سالبًا، وعزم قوة يمر خط عملها بالنقطة صفر لأن المسافة صفر. وعزم عدة قوى بالنسبة للنقطة نفسها هو المجموع الجبري لعزومها.",
+          "arz": "عزم قوة بالنسبة لنقطة بيقيس أثرها الدوراني وبيساوي القوة في المسافة العمودية من النقطة لخط عملها. وفي نظام إحداثي ثنائي الأبعاد العزم عكس عقارب الساعة موجب ومع عقاربها سالب، وعزم قوة خط عملها بيعدي بالنقطة = صفر لأن المسافة صفر. وعزم كذا قوة بالنسبة لنفس النقطة هو المجموع الجبري لعزومهم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A force of 20 newtons acts at a point 3 metres from the origin with its line of action making a right angle with the line joining it to the origin. Find the moment about the origin, then state the moment if the force line is turned to pass through the origin.",
+          "ar": "قوة مقدارها 20 نيوتن تؤثر عند نقطة تبعد 3 أمتار عن الأصل وخط عملها عمودي على الخط الواصل إليها. أوجد العزم حول الأصل، ثم بيّن العزم إذا أُدير خط القوة ليمر بالأصل.",
+          "arz": "قوة 20 نيوتن بتأثر عند نقطة بتبعد 3 متر عن الأصل وخط عملها عمودي على الخط الواصل ليها. لاقي العزم حول الأصل، وبعدين بيّن العزم لو خط القوة اتلف ليمر بالأصل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Moment is force times perpendicular distance, which vanishes at zero distance.",
+          "ar": "العزم قوة في مسافة عمودية، وتنعدم عند انعدام المسافة.",
+          "arz": "العزم قوة في مسافة عمودية، وبيبقى صفر لما المسافة صفر."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u2.l1",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Resultant of coplanar parallel forces",
+      "ar": "محصلة القوى المتوازية المستوية",
+      "arz": "محصلة القوى المتوازية المستوية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Locate the resultant of parallel forces."
+      ],
+      "ar": [
+        "يحدد موضع محصلة قوى متوازية."
+      ],
+      "arz": [
+        "بيحدد موضع محصلة قوى متوازية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Parallel forces have a resultant whose magnitude is the algebraic sum of the forces and whose line of action is found by taking moments: the moment of the resultant about any point equals the sum of the moments of the forces about that point. For two like parallel forces the resultant lies between them and closer to the larger, while two unlike forces give a resultant outside them on the side of the larger.",
+          "ar": "للقوى المتوازية محصلة مقدارها المجموع الجبري للقوى ويوجد خط عملها بأخذ العزوم: فعزم المحصلة حول أي نقطة يساوي مجموع عزوم القوى حولها. ولمتوازيتين في الاتجاه نفسه تقع المحصلة بينهما وأقرب إلى الأكبر، ومتوازيتان متضادتان تعطيان محصلة خارجهما من ناحية الأكبر.",
+          "arz": "للقوى المتوازية محصلة مقدارها المجموع الجبري للقوى وخط عملها بيتوجد بأخذ العزوم: عزم المحصلة حول أي نقطة = مجموع عزوم القوى حولها. ولو متوازيتين في نفس الاتجاه المحصلة بتقع بينهم وأقرب للأكبر، ولو متضادتين المحصلة بتقع برّه منهم من ناحية الأكبر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two like parallel forces of 6 and 10 newtons act at points 4 metres apart. Find the magnitude of the resultant and the distance of its line from the smaller force.",
+          "ar": "قوتان متوازيتان في الاتجاه نفسه مقدارهما 6 و10 نيوتن تؤثران عند نقطتين المسافة بينهما 4 أمتار. أوجد مقدار المحصلة وبعد خط عملها عن القوة الأصغر.",
+          "arz": "قوتين متوازيتين في نفس الاتجاه 6 و10 نيوتن عند نقطتين المسافة بينهم 4 متر. لاقي مقدار المحصلة وبعد خط عملها عن القوة الأصغر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Unlike forces combine to a resultant outside them near the larger force.",
+          "ar": "القوتان المتضادتان تعطيان محصلة خارجهما قرب القوة الأكبر.",
+          "arz": "القوتين المتضادتين بيدّوا محصلة برّهم قريبة من الأكبر."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u2.l2",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Equilibrium of a system of coplanar forces",
+      "ar": "اتزان مجموعة من القوى المستوية",
+      "arz": "اتزان مجموعة من القوى المستوية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply the two equilibrium conditions."
+      ],
+      "ar": [
+        "يطبق شرطي الاتزان."
+      ],
+      "arz": [
+        "بيطبّق شرطي الاتزان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A body under coplanar forces is in equilibrium when the algebraic sum of the components in each of two perpendicular directions is zero and the algebraic sum of the moments about any point is zero. These two conditions are enough for a rigid body in a plane, and using them gives the unknown reactions at supports, such as the two reactions under a beam carrying loads at different points.",
+          "ar": "يكون الجسم تحت تأثير قوى مستوية في حالة اتزان عندما يكون المجموع الجبري للمركبات في اتجاهين متعامدين صفرًا والمجموع الجبري للعزوم حول أي نقطة صفرًا. ويكفي هذان الشرطان لجسم صلب في مستوى، ويُستخدمان لإيجاد ردود الأفعال المجهولة عند المساند، كردَّي فعل مسندَي كمرة تحمل أحمالًا عند نقاط مختلفة.",
+          "arz": "الجسم اللي عليه قوى مستوية بيبقى في اتزان لما المجموع الجبري للمركبات في اتجاهين متعامدين = صفر والمجموع الجبري للعزوم حول أي نقطة = صفر. والشرطين دول كفاية لجسم صلب في مستوى، وبيستخدموا لإيجاد ردود الأفعال المجهولة عند المساند، زي ردَّي فعل مسندين كمرة شايلة أحمال في نقاط مختلفة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A uniform beam 6 metres long rests on two supports at its ends and carries a load of 40 newtons at 2 metres from one end. Explain which conditions you use and what each reaction depends on.",
+          "ar": "كمرة منتظمة طولها 6 أمتار ترتكز على مسندين عند طرفيها وتحمل حملًا 40 نيوتن على بعد مترين من أحد الطرفين. بيّن الشرطين المستخدمين وما يتوقف عليه كل رد فعل.",
+          "arz": "كمرة منتظمة طولها 6 متر مرتكزة على مسندين عند طرفيها وشايلة حمل 40 نيوتن على بعد 2 متر من طرف. بيّن الشرطين اللي تستخدمهم وإيه اللي بيتوقف عليه كل رد فعل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Both force and moment conditions are needed for a rigid body.",
+          "ar": "شرطا القوى والعزوم لازمان معًا للجسم الصلب.",
+          "arz": "شرطي القوى والعزوم لازمين مع بعض للجسم الصلب."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u3.l1",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Couples",
+      "ar": "الازدواجات",
+      "arz": "الازدواجات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognise a couple and compute its moment."
+      ],
+      "ar": [
+        "يتعرف الازدواج ويحسب عزمه."
+      ],
+      "arz": [
+        "بيتعرف الازدواج ويحسب عزمه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A couple is a pair of equal, opposite and parallel forces whose lines of action are not the same, so it produces rotation without translation. Its moment equals the magnitude of one force multiplied by the perpendicular distance between the two lines of action, and this moment is the same about every point, which is what makes a couple a pure turning effect.",
+          "ar": "الازدواج قوتان متساويتان متضادتان ومتوازيتان وخطّا عملهما مختلفان، فيحدث دورانًا دون انتقال. وعزمه يساوي مقدار إحدى القوتين مضروبًا في المسافة العمودية بين خطي العمل، وهذا العزم واحد حول كل نقطة، وهو ما يجعل الازدواج أثرًا دورانيًا خالصًا.",
+          "arz": "الازدواج قوتين متساويتين متضادتين ومتوازيتين وخطوط عملهم مختلفة، فبيعملوا دوران من غير انتقال. وعزمه = مقدار واحدة من القوتين × المسافة العمودية بين خطي العمل، والعزم ده واحد حول كل نقطة، وده اللي بيخلّي الازدواج أثر دوراني خالص."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A couple is formed by two forces of 15 newtons whose lines of action are 0.4 metres apart. Find its moment, then explain why the same value is obtained about any point.",
+          "ar": "ازدواج مكوَّن من قوتين 15 نيوتن والمسافة بين خطي عملهما 0.4 متر. أوجد عزمه، ثم بيّن لماذا نحصل على القيمة نفسها حول أي نقطة.",
+          "arz": "ازدواج مكوّن من قوتين 15 نيوتن والمسافة بين خطي عملهم 0.4 متر. لاقي عزمه، وبعدين بيّن ليه بنلاقي نفس القيمة حول أي نقطة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Equal opposite forces cancel in translation but leave a net moment.",
+          "ar": "القوتان المتساويتان المتضادتان تتلاشيان في الانتقال وتبقى عزمًا صافيًا.",
+          "arz": "القوتين المتساويتين المتضادتين بيتلغوا في الانتقال ويفضل عزم صافي."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u3.l2",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Resultant couple",
+      "ar": "الازدواج المحصل",
+      "arz": "الازدواج المحصل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Replace several couples by one."
+      ],
+      "ar": [
+        "يستبدل عدة ازدواجات بواحد."
+      ],
+      "arz": [
+        "بيستبدل كذا ازدواج بواحد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Several couples acting on the same body are equivalent to a single resultant couple whose moment is the algebraic sum of their moments, with counterclockwise taken positive. Because a couple has no resultant force, couples can be combined regardless of where they act on the body, and a body under couples alone is in equilibrium only when that sum is zero.",
+          "ar": "عدة ازدواجات تؤثر في الجسم نفسه تكافئ ازدواجًا محصلًا واحدًا عزمه المجموع الجبري لعزومها، مع اعتبار عكس عقارب الساعة موجبًا. ولأن الازدواج لا محصلة له يمكن جمع الازدواجات بصرف النظر عن مواضع تأثيرها، ولا يكون الجسم الواقع تحت ازدواجات فقط في اتزان إلا إذا كان هذا المجموع صفرًا.",
+          "arz": "كذا ازدواج بيأثروا في نفس الجسم بيكافئوا ازدواج محصل واحد عزمه المجموع الجبري لعزومهم، وعكس عقارب الساعة موجب. ولأن الازدواج مالهوش محصلة، الازدواجات بتتجمع بصرف النظر عن مواضع تأثيرها، والجسم اللي عليه ازدواجات بس مايبقاش في اتزان إلا لو المجموع ده صفر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Three couples act on a plate with moments 12, minus 5 and minus 9 newton metres. Find the resultant couple and say whether the plate is in equilibrium.",
+          "ar": "ثلاثة ازدواجات تؤثر في لوح عزومها 12 وسالب 5 وسالب 9 نيوتن متر. أوجد الازدواج المحصل وبيّن هل اللوح في اتزان.",
+          "arz": "تلات ازدواجات على لوح عزومهم 12 وسالب 5 وسالب 9 نيوتن متر. لاقي الازدواج المحصل وبيّن هل اللوح في اتزان."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Couples add as signed moments because they have no resultant force.",
+          "ar": "الازدواجات تجمع كعزوم بإشارات لأنها بلا محصلة قوة.",
+          "arz": "الازدواجات بتتجمع كعزوم بإشارات لأن مالهاش محصلة قوة."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u4.l1",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Differentiation of vector functions",
+      "ar": "تفاضل الدوال المتجهة",
+      "arz": "تفاضل الدوال المتجهة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Differentiate a position vector."
+      ],
+      "ar": [
+        "يفاضل متجه الموضع."
+      ],
+      "arz": [
+        "بيفاضل متجه الموضع."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A position vector written in terms of the unit vectors along two axes describes where a moving point is at each instant. Differentiating it with respect to time gives the velocity vector, and differentiating again gives the acceleration, with each component differentiated separately. For motion in a straight line the vectors reduce to one component, so the sign of the derivative gives the direction of motion along the line.",
+          "ar": "متجه الموضع المكتوب بدلالة متجهَي الوحدة على محورين يصف موضع نقطة متحركة في كل لحظة. وتفاضله بالنسبة للزمن يعطي متجه السرعة، وتفاضله مرة أخرى يعطي العجلة، مع تفاضل كل مركبة على حدة. وفي الحركة في خط مستقيم تختصر المتجهات إلى مركبة واحدة، فتعطي إشارة المشتقة اتجاه الحركة على الخط.",
+          "arz": "متجه الموضع المكتوب بمتجهات الوحدة على محورين بيوصف موضع نقطة متحركة في كل لحظة. وتفاضله بالنسبة للزمن بيدّي متجه السرعة، وتفاضله تاني بيدّي العجلة، وكل مركبة بتتفاضل لوحدها. وفي الحركة في خط مستقيم المتجهات بتختصر لمركبة واحدة، فإشارة المشتقة بتدّي اتجاه الحركة على الخط."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A point moves so that its position after t seconds is 3t squared along one axis and 2t along the other. Find the velocity components and explain what the changing direction of the velocity vector means.",
+          "ar": "نقطة تتحرك بحيث موضعها بعد t ثانية هو 3t تربيع على محور و2t على المحور الآخر. أوجد مركبتي السرعة وبيّن ماذا يعني تغير اتجاه متجه السرعة.",
+          "arz": "نقطة بتتحرك بحيث موضعها بعد t ثانية 3t تربيع على محور و2t على المحور التاني. لاقي مركبتي السرعة وبيّن يعني إيه تغير اتجاه متجه السرعة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The first derivative of position is velocity, the second is acceleration.",
+          "ar": "المشتقة الأولى للموضع سرعة والثانية عجلة.",
+          "arz": "المشتقة الأولى للموضع سرعة والتانية عجلة."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u4.l2",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Integration of vector functions",
+      "ar": "تكامل الدوال المتجهة",
+      "arz": "تكامل الدوال المتجهة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recover displacement from velocity."
+      ],
+      "ar": [
+        "يستعيد الإزاحة من السرعة."
+      ],
+      "arz": [
+        "بيستعيد الإزاحة من السرعة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Integrating the velocity vector with respect to time gives the displacement, and integrating the acceleration gives the velocity, with a constant of integration in each case that is fixed by the initial conditions. When the acceleration varies with time, the velocity at a later instant is the initial velocity plus the integral of the acceleration over that interval, and the displacement follows from a second integration.",
+          "ar": "تكامل متجه السرعة بالنسبة للزمن يعطي الإزاحة، وتكامل العجلة يعطي السرعة، مع ثابت تكامل في كل حالة يحدده الشرط الابتدائي. وعندما تتغير العجلة مع الزمن تكون السرعة عند لحظة لاحقة هي السرعة الابتدائية زائد تكامل العجلة على هذه الفترة، وتتبع الإزاحة من تكامل ثانٍ.",
+          "arz": "تكامل متجه السرعة بالنسبة للزمن بيدّي الإزاحة، وتكامل العجلة بيدّي السرعة، ومع كل واحد ثابت تكامل بيحدده الشرط الابتدائي. ولما العجلة بتتغير مع الزمن، السرعة عند لحظة بعدين = السرعة الابتدائية + تكامل العجلة على الفترة دي، والإزاحة بتتطلع من تكامل تاني."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A particle starts from rest with acceleration 6t along a line. Find the velocity and the displacement after 2 seconds, and explain the role of the initial conditions.",
+          "ar": "جسيم يبدأ من السكون بعجلة 6t على خط. أوجد السرعة والإزاحة بعد ثانيتين، وبيّن دور الشروط الابتدائية.",
+          "arz": "جسيم بيبدأ من السكون بعجلة 6t على خط. لاقي السرعة والإزاحة بعد ثانيتين، وبيّن دور الشروط الابتدائية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Integration adds a constant that the initial state determines.",
+          "ar": "التكامل يضيف ثابتًا يحدده الحالة الابتدائية.",
+          "arz": "التكامل بيضيف ثابت بيحدده الحالة الابتدائية."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u5.l1",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "Motion with variable mass or acceleration",
+      "ar": "حركة الأجسام متغيرة الكتلة أو العجلة",
+      "arz": "حركة الأجسام متغيرة الكتلة أو العجلة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply Newton second law when mass changes."
+      ],
+      "ar": [
+        "يطبق قانون نيوتن الثاني عند تغير الكتلة."
+      ],
+      "arz": [
+        "بيطبّق قانون نيوتن التاني لما الكتلة تتغير."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Newton second law in its general form states that the resultant force equals the rate of change of momentum, which covers both a changing velocity and a changing mass. When mass changes, as for a rocket burning fuel, the force equals the mass times the acceleration plus the velocity times the rate of change of mass, so the thrust depends on how fast mass leaves and on its speed.",
+          "ar": "قانون نيوتن الثاني في صورته العامة ينص على أن القوة المحصلة تساوي معدل تغير كمية الحركة، وهذا يشمل تغير السرعة وتغير الكتلة معًا. وعندما تتغير الكتلة كما في صاروخ يحرق وقوده، تساوي القوة الكتلة في العجلة زائد السرعة في معدل تغير الكتلة، فتعتمد الدفع على سرعة خروج الكتلة ومقدارها.",
+          "arz": "قانون نيوتن التاني في صورته العامة بيقول إن القوة المحصلة = معدل تغير كمية الحركة، وده بيشمل تغير السرعة والكتلة مع بعض. ولما الكتلة تتغير زي صاروخ بيحرق وقوده، القوة = الكتلة × العجلة + السرعة × معدل تغير الكتلة، فقوة الدفع بتعتمد على سرعة خروج الكتلة ومقدارها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Explain why a rocket can accelerate in empty space where no external force pushes it, using the idea of changing mass.",
+          "ar": "بيّن لماذا يستطيع صاروخ أن يتسارع في فضاء خالٍ لا تدفعه فيه قوة خارجية، باستخدام فكرة تغير الكتلة.",
+          "arz": "بيّن ليه صاروخ يقدر يتسارع في فضاء فاضي مفيش فيه قوة خارجية بتدفعه، باستخدام فكرة تغير الكتلة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Force equals the rate of change of momentum, covering changing mass.",
+          "ar": "القوة تساوي معدل تغير كمية الحركة، ويشمل تغير الكتلة.",
+          "arz": "القوة = معدل تغير كمية الحركة، وبيشمل تغير الكتلة."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u5.l2",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "Motion of connected bodies",
+      "ar": "حركة الأجسام المتصلة",
+      "arz": "حركة الأجسام المتصلة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Solve a system joined by a string."
+      ],
+      "ar": [
+        "يحل نظامًا موصولًا بخيط."
+      ],
+      "arz": [
+        "بيحل نظام موصول بخيط."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "When two bodies are joined by a light inextensible string over a smooth pulley they have the same magnitude of acceleration, and the tension is the same throughout the string. Each body is treated separately with its own forces, and the two equations are solved together, which gives the common acceleration and the tension. If one body hangs and the other lies on a smooth table, the hanging weight drives both masses.",
+          "ar": "عندما يوصل جسمان بخيط خفيف غير قابل للتمدد على بكرة ملساء يكون لهما مقدار العجلة نفسه ويكون الشد واحدًا في الخيط كله. ويُعامل كل جسم على حدة بقواه، ويُحل المعادلتان معًا لنحصل على العجلة المشتركة والشد. وإذا كان أحد الجسمين معلقًا والآخر على منضدة ملساء فإن وزن المعلق يحرك الكتلتين معًا.",
+          "arz": "لما جسمين بيتوصلوا بخيط خفيف مش بيتمدد على بكرة ملساء بيكون ليهم نفس مقدار العجلة والشد واحد في الخيط كله. وكل جسم بيتعامل لوحده بقواه، والمعادلتين بيتحلوا مع بعض عشان نطلع العجلة المشتركة والشد. ولو واحد معلق والتاني على ترابيزة ملساء، وزن المعلق بيحرك الكتلتين مع بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two masses of 3 and 5 kilograms are joined by a string over a smooth pulley, with one hanging and the other on a smooth table. Explain why both have the same acceleration and how the tension compares with the hanging weight.",
+          "ar": "كتلتان 3 و5 كيلوجرام موصولتان بخيط على بكرة ملساء، إحداهما معلقة والأخرى على منضدة ملساء. بيّن لماذا لهما العجلة نفسها وكيف يقارن الشد بوزن المعلق.",
+          "arz": "كتلتين 3 و5 كيلو موصولين بخيط على بكرة ملساء، واحدة معلقة والتانية على ترابيزة ملساء. بيّن ليه ليهم نفس العجلة وإزاي الشد بيتقارن بوزن المعلق."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A fixed string length forces equal displacements and so equal accelerations.",
+          "ar": "طول الخيط الثابت يفرض إزاحات متساوية وبالتالي عجلات متساوية.",
+          "arz": "طول الخيط الثابت بيفرض إزاحات متساوية وبالتالي عجلات متساوية."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u5.l3",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u5",
+    "sortOrder": 3,
+    "title": {
+      "en": "Impulse and momentum",
+      "ar": "الدفع وكمية الحركة",
+      "arz": "الدفع وكمية الحركة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Relate impulse to change of momentum."
+      ],
+      "ar": [
+        "يربط الدفع بتغير كمية الحركة."
+      ],
+      "arz": [
+        "بيربط الدفع بتغير كمية الحركة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Momentum is the product of mass and velocity, and impulse is the product of a force and the time it acts. The impulse equals the change of momentum, so a given change can be produced by a large force for a short time or a small force for a long time. This is why bending the knees on landing or a safety belt reduces the force by extending the time over which the momentum change happens.",
+          "ar": "كمية الحركة هي حاصل ضرب الكتلة في السرعة، والدفع هو حاصل ضرب القوة في زمن تأثيرها. والدفع يساوي التغير في كمية الحركة، فيمكن إحداث التغير نفسه بقوة كبيرة لزمن قصير أو قوة صغيرة لزمن طويل. ولهذا تقلل ثني الركبتين عند الهبوط أو حزام الأمان القوة بتمديد الزمن الذي يحدث فيه تغير كمية الحركة.",
+          "arz": "كمية الحركة = الكتلة × السرعة، والدفع = القوة × زمن تأثيرها. والدفع = التغير في كمية الحركة، فينفع نعمل نفس التغير بقوة كبيرة لزمن قصير أو قوة صغيرة لزمن طويل. وعشان كده ثني الركب عند الهبوط أو حزام الأمان بيقللوا القوة بتمديد الزمن اللي بيحصل فيه تغير كمية الحركة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A ball of mass 0.2 kilograms hits a wall at 10 metres per second and rebounds at 6 metres per second. Explain how the contact time affects the average force.",
+          "ar": "كرة كتلتها 0.2 كيلوجرام تصطدم بحائط بسرعة 10 أمتار في الثانية وترتد بسرعة 6. أوجد أثر زمن التلامس على القوة المتوسطة.",
+          "arz": "كرة كتلتها 0.2 كيلو بتخبط في حيطة بسرعة 10 متر في الثانية وترتد بسرعة 6. بيّن أثر زمن التلامس على القوة المتوسطة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The same impulse spread over a longer time gives a smaller force.",
+          "ar": "الدفع نفسه موزعًا على زمن أطول يعطي قوة أصغر.",
+          "arz": "الدفع نفسه موزع على زمن أطول بيدّي قوة أصغر."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u5.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u6.l1",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "Work",
+      "ar": "الشغل",
+      "arz": "الشغل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compute work done by a force."
+      ],
+      "ar": [
+        "يحسب الشغل المبذول بقوة."
+      ],
+      "arz": [
+        "بيحسب الشغل اللي بتعمله قوة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Work is done when a force moves its point of application, and it equals the product of the force component along the displacement and the displacement itself. Work is positive when the component is along the motion, negative when it opposes it, and zero when the force is perpendicular to the displacement. The work done by the resultant force equals the change in kinetic energy.",
+          "ar": "يُبذل الشغل عندما تحرك قوة نقطة تأثيرها، ويساوي حاصل ضرب مركبة القوة في اتجاه الإزاحة في الإزاحة نفسها. والشغل موجب عندما تكون المركبة في اتجاه الحركة وسالب عندما تعاكسه وصفر عندما تكون القوة عمودية على الإزاحة. والشغل المبذول بالقوة المحصلة يساوي التغير في طاقة الحركة.",
+          "arz": "الشغل بيحصل لما قوة تحرك نقطة تأثيرها، وبيساوي مركبة القوة في اتجاه الإزاحة × الإزاحة. والشغل موجب لما المركبة في اتجاه الحركة وسالب لما تعاكسه وصفر لما القوة عمودية على الإزاحة. والشغل اللي بتعمله القوة المحصلة = التغير في طاقة الحركة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A box is pulled 5 metres by a force of 40 newtons acting at 60 degrees to the horizontal. Explain how to find the work done and when that work would be zero.",
+          "ar": "صندوق يُسحب 5 أمتار بقوة 40 نيوتن تصنع 60 درجة مع الأفقي. بيّن كيف يوجد الشغل ومتى يكون صفرًا.",
+          "arz": "صندوق بيتسحب 5 متر بقوة 40 نيوتن بتعمل 60 درجة مع الأفقي. بيّن إزاي نلاقي الشغل وإمتى يبقى صفر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Only the component along the displacement does work.",
+          "ar": "المركبة في اتجاه الإزاحة وحدها تبذل شغلًا.",
+          "arz": "المركبة في اتجاه الإزاحة بس هي اللي بتعمل شغل."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u6.l2",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u6",
+    "sortOrder": 2,
+    "title": {
+      "en": "Energy",
+      "ar": "الطاقة",
+      "arz": "الطاقة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use conservation of energy."
+      ],
+      "ar": [
+        "يستخدم حفظ الطاقة."
+      ],
+      "arz": [
+        "بيستخدم حفظ الطاقة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Kinetic energy is half the mass times the square of the speed, and gravitational potential energy near the ground is the weight times the height. When only gravity does work the sum of the two stays constant, so a body falling from rest converts potential into kinetic energy, and on a smooth curve the speed at any height follows from that sum. Friction removes mechanical energy and turns it into heat.",
+          "ar": "طاقة الحركة نصف الكتلة في مربع السرعة، وطاقة الوضع الجذبية قرب الأرض الوزن في الارتفاع. وعندما تعمل الجاذبية وحدها يبقى مجموعهما ثابتًا، فيحول جسم يسقط من السكون طاقة الوضع إلى طاقة حركة، وعلى مسار منحنٍ أملس تُستنتج السرعة عند أي ارتفاع من هذا المجموع. والاحتكاك يزيل الطاقة الميكانيكية ويحولها إلى حرارة.",
+          "arz": "طاقة الحركة = نص الكتلة × مربع السرعة، وطاقة الوضع الجذبية قريب من الأرض = الوزن × الارتفاع. ولما الجاذبية بس هي اللي بتعمل، مجموعهم بيفضل ثابت، فالجسم اللي بيقع من السكون بيحول طاقة الوضع لطاقة حركة، وعلى مسار منحني أملس السرعة عند أي ارتفاع بتتطلع من المجموع ده. والاحتكاك بيشيل الطاقة الميكانيكية ويحولها لحرارة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A ball is released from rest at a height of 5 metres and rolls down a smooth track. Find its speed at the bottom, then say what changes if the track is rough.",
+          "ar": "كرة تُترك من السكون على ارتفاع 5 أمتار وتتدحرج على مسار أملس. أوجد سرعتها عند القاع، ثم بيّن ما يتغير إذا كان المسار خشنًا.",
+          "arz": "كرة بتتساب من السكون على ارتفاع 5 متر وبتتدحرج على مسار أملس. لاقي سرعتها عند القاع، وبعدين بيّن إيه اللي يتغير لو المسار خشن."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Friction dissipates mechanical energy as heat.",
+          "ar": "الاحتكاك يبدد الطاقة الميكانيكية حرارة.",
+          "arz": "الاحتكاك بيبدد الطاقة الميكانيكية حرارة."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u6.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "applied_mathematics.prep3.u6.l3",
+    "subjectId": "applied_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "applied_mathematics.prep3.u6",
+    "sortOrder": 3,
+    "title": {
+      "en": "Power",
+      "ar": "القدرة",
+      "arz": "القدرة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Relate power to force and speed."
+      ],
+      "ar": [
+        "يربط القدرة بالقوة والسرعة."
+      ],
+      "arz": [
+        "بيربط القدرة بالقوة والسرعة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Power is the rate of doing work, so it equals the work divided by the time taken, and for a body moving with constant velocity it equals the driving force multiplied by the speed. A machine that lifts a load at a steady speed uses power equal to the weight times the speed, and the efficiency of a machine is the useful power out divided by the power in, which is always less than one because of friction.",
+          "ar": "القدرة هي معدل بذل الشغل، فتساوي الشغل مقسومًا على الزمن، ولجسم يتحرك بسرعة ثابتة تساوي قوة الدفع مضروبة في السرعة. والآلة التي ترفع حملًا بسرعة منتظمة تستخدم قدرة تساوي الوزن في السرعة، وكفاءة الآلة هي القدرة النافعة الخارجة مقسومة على القدرة الداخلة، وهي دائمًا أقل من الواحد بسبب الاحتكاك.",
+          "arz": "القدرة هي معدل بذل الشغل، فبتساوي الشغل ÷ الزمن، ولجسم بيتحرك بسرعة ثابتة بتساوي قوة الدفع × السرعة. والآلة اللي بترفع حمل بسرعة منتظمة بتستخدم قدرة = الوزن × السرعة، وكفاءة الآلة = القدرة النافعة الخارجة ÷ القدرة الداخلة، ودايمًا أقل من واحد بسبب الاحتكاك."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A motor lifts a load of weight 600 newtons at a steady speed of 0.5 metres per second. Find the useful power, then explain why the motor draws more power than that.",
+          "ar": "محرك يرفع حملًا وزنه 600 نيوتن بسرعة منتظمة 0.5 متر في الثانية. أوجد القدرة النافعة، ثم بيّن لماذا يسحب المحرك قدرة أكبر من ذلك.",
+          "arz": "محرك بيرفع حمل وزنه 600 نيوتن بسرعة منتظمة 0.5 متر في الثانية. لاقي القدرة النافعة، وبعدين بيّن ليه المحرك بيسحب قدرة أكبر من كده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Work per unit time becomes force times speed at constant velocity.",
+          "ar": "الشغل لكل وحدة زمن يصير قوة في سرعة عند السرعة الثابتة.",
+          "arz": "الشغل لكل وحدة زمن بيبقى قوة × سرعة عند السرعة الثابتة."
+        }
+      }
+    ],
+    "quizIds": [
+      "applied_mathematics.prep3.u6.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
