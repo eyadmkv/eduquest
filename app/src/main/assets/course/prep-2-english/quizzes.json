@@ -1,0 +1,758 @@
+[
+  {
+    "id": "english.prep2.u1.l1.quiz",
+    "lessonId": "english.prep2.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which heading covers both details?",
+          "ar": "أي عنوان يجمع التفصيلين؟",
+          "arz": "أنهي عنوان بيجمع التفصيلتين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Balancing study and family time",
+              "ar": "الموازنة بين الدراسة ووقت الأسرة",
+              "arz": "نوازن بين المذاكرة ووقت العيلة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Where one tablet was left",
+              "ar": "موضع ترك جهاز لوحي واحد",
+              "arz": "الجهاز اللوحي اتساب فين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Words for different meals",
+              "ar": "مفردات الوجبات المختلفة",
+              "arz": "أسامي الوجبات المختلفة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The first heading links both actions to their shared purpose.",
+          "ar": "يربط العنوان الأول الفعلين بغرضهما المشترك.",
+          "arz": "العنوان الأول بيربط التصرّفين بنفس الهدف."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u1.l2.quiz",
+    "lessonId": "english.prep2.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence describes a planned arrangement?",
+          "ar": "أي جملة تصف ترتيبًا مستقبليًّا؟",
+          "arz": "أنهي جملة بتوصف ترتيب لوقت جاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I am reading now.",
+              "ar": "أقرأ الآن.",
+              "arz": "أنا بقرا دلوقتي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "I met Salma yesterday.",
+              "ar": "التقيت سلمى أمس.",
+              "arz": "أنا قابلت سلمى امبارح."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "I am meeting Salma tomorrow.",
+              "ar": "سألتقي سلمى غدًا بحسب ترتيب مسبق.",
+              "arz": "أنا هقابل سلمى بكرة، متفقين من دلوقتي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The future time makes the continuous form describe an arrangement.",
+          "ar": "يجعل ظرف المستقبل الصيغة دالة على ترتيبٍ قادم.",
+          "arz": "كلمة بكرة بتخلّي صيغة الاستمرار هنا معناها ترتيب لقدّام."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u2.l1.quiz",
+    "lessonId": "english.prep2.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the example suggest leaving out?",
+          "ar": "ما التفصيل الذي يقترح المثال حذفه؟",
+          "arz": "المثال بيقول نشيل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The meeting time",
+              "ar": "موعد اللقاء",
+              "arz": "ميعاد الاجتماع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A member’s home address",
+              "ar": "عنوان منزل أحد الأعضاء",
+              "arz": "عنوان بيت حد من الأعضاء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The club’s name",
+              "ar": "اسم النادي",
+              "arz": "النادي اسمه إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The home address does not help the reader find out when the meeting takes place.",
+          "ar": "لا يساعد عنوان المنزل القارئ على معرفة موعد اللقاء.",
+          "arz": "عنوان البيت مش بيساعد القارئ يعرف الاجتماع إمتى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u2.l2.quiz",
+    "lessonId": "english.prep2.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which English sentence keeps the advice in passive form?",
+          "ar": "أي جملة إنجليزية تحتفظ بالنصيحة في المبني للمجهول؟",
+          "arz": "أنهي جملة إنجليزي محتفظة بالنصيحة ومبنية للمجهول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The file should be checked.",
+              "ar": "ينبغي فحص الملف؛ الصيغة الإنجليزية مكتملة.",
+              "arz": "المفروض الملف يتراجع؛ صيغة الإنجليزي هنا كاملة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The file should checked.",
+              "ar": "محاولة بلا الفعل المساعد اللازم.",
+              "arz": "محاولة ناقصها الفعل المساعد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The file should be check.",
+              "ar": "محاولة بلا التصريف الثالث المطلوب.",
+              "arz": "محاولة ناقصها تصريف الفعل التالت."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Use should, then be, then checked.",
+          "ar": "يلزم الفعل الناقص ثم الفعل المساعد ثم التصريف الثالث.",
+          "arz": "بعد فعل النصيحة نستخدم الفعل المساعد وبعده التصريف التالت."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u3.l1.quiz",
+    "lessonId": "english.prep2.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence shows a short past event during an ongoing action?",
+          "ar": "أي جملة تبيّن حدثًا ماضيًا قصيرًا خلال فعل جارٍ؟",
+          "arz": "أنهي جملة فيها حدث ماضي قصير وسط حاجة كانت بتحصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "We practise when the bell rings.",
+              "ar": "نتدرب حين يرن الجرس عادةً.",
+              "arz": "بنتدرّب لما الجرس بيرن عادةً."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "We will practise after the bell rings.",
+              "ar": "سنتدرب بعد أن يرن الجرس.",
+              "arz": "هنتمرن بعد ما الجرس يرن."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "We were practising when the bell rang.",
+              "ar": "كنا نتدرب حين رن الجرس.",
+              "arz": "كنا بنتمرّن لما الجرس رنّ."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The continuous form sets the past scene; the simple form marks the event.",
+          "ar": "تصف صيغة الاستمرار مشهد الماضي وتحدد الصيغة البسيطة الحدث.",
+          "arz": "صيغة الاستمرار بترسم المشهد اللي كان شغّال، والبسيطة بتحدد اللي حصل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u3.l2.quiz",
+    "lessonId": "english.prep2.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which line describes an action to address Mina’s problem?",
+          "ar": "أي جملة تصف محاولة لمعالجة مشكلة مينا؟",
+          "arz": "أنهي جملة فيها محاولة تحل مشكلة مينا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The room opened last year.",
+              "ar": "افتُتحت القاعة في العام الماضي.",
+              "arz": "القاعة اتفتحت السنة اللي فاتت."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "He asked each team to speak in turn.",
+              "ar": "طلب من كل فريق التحدث بدوره.",
+              "arz": "طلب من كل فريق يتكلم بالدور."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The door was green.",
+              "ar": "كان الباب أخضر.",
+              "arz": "الباب كان أخضر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Taking turns addresses the problem of hearing several teams at once.",
+          "ar": "يعالج التناوب مشكلة سماع فرق متعددة في وقت واحد.",
+          "arz": "الكلام بالدور بيحل مشكلة إن الفرق كلها بتتكلم في نفس الوقت."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u4.l1.quiz",
+    "lessonId": "english.prep2.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which line reports a finished event yesterday?",
+          "ar": "أي جملة تخبر عن حدث مكتمل أمس؟",
+          "arz": "أنهي جملة بتحكي عن حاجة خلصت امبارح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "We revised the poster yesterday.",
+              "ar": "راجعنا الملصق أمس.",
+              "arz": "راجعنا الملصق امبارح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "We are revising the poster now.",
+              "ar": "نراجع الملصق الآن.",
+              "arz": "إحنا بنراجع الملصق دلوقتي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The poster should be checked.",
+              "ar": "ينبغي فحص الملصق.",
+              "arz": "المفروض الملصق يتراجع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The past verb and yesterday identify a finished past event.",
+          "ar": "يدل الفعل الماضي وظرف أمس على حدث مكتمل.",
+          "arz": "الفعل الماضي وكلمة امبارح بيحددوا الحدث اللي خلص."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u5.l1.quiz",
+    "lessonId": "english.prep2.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which connector introduces the effect in “The sculpture was heavy, ___ we moved it together”?",
+          "ar": "أي رابط يقدم النتيجة في جملة عن تمثال ثقيل نقله الفريق معًا؟",
+          "arz": "أنهي رابط بيقدّم النتيجة في جملة عن تمثال تقيل الفريق نقله سوا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "because",
+              "ar": "أداة لإيراد السبب",
+              "arz": "الرابط اللي معناه عشان السبب ده"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "but",
+              "ar": "أداة للمقابلة",
+              "arz": "الرابط اللي معناه لكن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "so",
+              "ar": "أداة لبيان النتيجة",
+              "arz": "الرابط اللي معناه عشان كده"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Moving it together was the result of its being heavy.",
+          "ar": "كان نقله معًا نتيجة ثقله.",
+          "arz": "التمثال كان تقيل، وعشان كده نقلوه مع بعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u5.l2.quiz",
+    "lessonId": "english.prep2.u5.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which line gives a supported opinion?",
+          "ar": "أي جملة تقدّم رأيًا مدعومًا بسبب؟",
+          "arz": "أنهي جملة فيها رأي ومعاه السبب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The bird has two wings.",
+              "ar": "للطائر جناحان.",
+              "arz": "الطير له جناحين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "I like the bird because the textured wings make it look lively.",
+              "ar": "أعجبني الطائر لأن ملمس جناحيه يوحي بالحركة.",
+              "arz": "عجبني الطير عشان ملمس الجناحين مخلّيه باين كأنه بيتحرّك."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The sculpture is on the shelf.",
+              "ar": "المنحوتة على الرف.",
+              "arz": "التمثال على الرف."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The speaker gives a personal reaction and ties it to a specific detail.",
+          "ar": "يذكر المتحدث رأيه الشخصي ويربطه بتفصيل معين.",
+          "arz": "الكاتب قال رأيه وربطه بتفصيلة محددة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u6.l1.quiz",
+    "lessonId": "english.prep2.u6.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which line uses a superlative and identifies the group?",
+          "ar": "أي جملة تستعمل صيغة التفضيل وتحدد المجموعة؟",
+          "arz": "أنهي جملة فيها صيغة تفضيل وبتقول وسط أنهي مجموعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The eight-kilometre trail is the longest of the three.",
+              "ar": "مسار الثمانية كيلومترات أطول المسارات الثلاثة.",
+              "arz": "الطريق اللي طوله ٨ كيلو أطول واحد في التلاتة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The five-kilometre trail is longer than the short one.",
+              "ar": "مسار الخمسة كيلومترات أطول من القصير.",
+              "arz": "الطريق اللي ٥ كيلو أطول من القصير."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The trails have distance signs.",
+              "ar": "للمسارات لافتات للمسافة.",
+              "arz": "الطرق عليها يافطات للمسافة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The longest identifies a maximum and of the three limits the comparison.",
+          "ar": "تفيد الصيغة أعلى قيمة وتحدد العبارة المجموعة المقصودة.",
+          "arz": "الصيغة بتختار الأطول، والجملة بتقول إن المقارنة بين التلاتة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u6.l2.quiz",
+    "lessonId": "english.prep2.u6.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What could be confirmed from an accurate floor plan?",
+          "ar": "ما الذي يمكن تأكيده بخريطة دقيقة للطوابق؟",
+          "arz": "إيه اللي نقدر نراجعه من خريطة متحف دقيقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Which room everyone will like most",
+              "ar": "الغرفة التي ستعجب الجميع أكثر",
+              "arz": "أنهي قاعة كل الناس هتحبها أكتر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Whether the trip felt unforgettable",
+              "ar": "هل بدت الرحلة تجربة لا تنسى",
+              "arz": "الرحلة كان إحساسها مايتنسيش ولا لأ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The number of rooms marked open to visitors",
+              "ar": "عدد الغرف المبيّن أنها مفتوحة للزوار",
+              "arz": "كام قاعة مبيّن إنها مفتوحة للزوار"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A map can record room access; enjoyment depends on the person.",
+          "ar": "تسجل الخريطة إتاحة الغرف، بينما المتعة ترجع إلى الشخص.",
+          "arz": "الخريطة ممكن تبيّن القاعات المفتوحة، إنما الاستمتاع بيختلف من شخص للتاني."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u7.l1.quiz",
+    "lessonId": "english.prep2.u7.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence describes an imagined situation?",
+          "ar": "أي جملة تصف حالة متخيّلة؟",
+          "arz": "أنهي جملة بتوصف موقف خيالي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "We tested a model this morning.",
+              "ar": "اختبرنا نموذجًا هذا الصباح.",
+              "arz": "إحنا جرّبنا نموذج النهارده الصبح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "If we had more space, we would make two models.",
+              "ar": "لو كان لدينا مكان أوسع، لصنعنا نموذجين.",
+              "arz": "لو كان عندنا مساحة أكبر، كنا عملنا نموذجين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "If we finish early, we will test the model.",
+              "ar": "إذا انتهينا مبكرًا، فسنختبر النموذج.",
+              "arz": "لو خلصنا بدري، هنجرب النموذج."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The past form after if and would in the result mark the imagined situation here.",
+          "ar": "تدل صيغة الماضي في الشرط وصيغة النتيجة المفترضة على التخيل هنا.",
+          "arz": "صيغة الماضي بعد الشرط وصيغة النتيجة الافتراضية هنا معناهم إننا بنتخيّل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u7.l2.quiz",
+    "lessonId": "english.prep2.u7.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What detail shows revision after testing?",
+          "ar": "أي تفصيل يبيّن المراجعة بعد الاختبار؟",
+          "arz": "أنهي تفصيلة بتبين إنها عدّلت بعد التجربة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She widened the opening after feedback.",
+              "ar": "وسّعت الفتحة بعد تلقي الملاحظات.",
+              "arz": "كبّرت الفتحة بعد ما سمعت الملاحظات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She first noticed that readers lost their place.",
+              "ar": "لاحظت أولًا أن القراء يضلون موضعهم.",
+              "arz": "الأول لاحظت إن القرا بيضيع منهم مكان السطر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She made a first card.",
+              "ar": "صنعت بطاقة أولى.",
+              "arz": "عملت أول بطاقة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The wider opening is a change prompted by feedback on the prototype.",
+          "ar": "كانت توسعة الفتحة تعديلًا سبّبته ملاحظات عن النموذج الأولي.",
+          "arz": "الفتحة اتوسّعت عشان الملاحظات اللي اتقالت على النموذج الأول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep2.u8.l1.quiz",
+    "lessonId": "english.prep2.u8.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which line uses a connector to introduce a result?",
+          "ar": "أي جملة تستعمل رابطًا لبيان النتيجة؟",
+          "arz": "أنهي جملة فيها رابط بيقول النتيجة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "This model is taller than that one.",
+              "ar": "هذا النموذج أطول من ذاك.",
+              "arz": "النموذج ده أطول من التاني."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "If we had a bigger room, we would display more work.",
+              "ar": "لو كانت لدينا قاعة أوسع لعرضنا أعمالًا أكثر.",
+              "arz": "لو عندنا قاعة أكبر، كنا عرضنا شغل أكتر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The poster was hard to read, so we made the letters bigger.",
+              "ar": "صَعُبت قراءة الملصق، فكبّرنا الحروف.",
+              "arz": "الملصق كان صعب يتقري، فعشان كده كبّرنا الحروف."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The larger letters are a result of the difficulty with reading.",
+          "ar": "كبر الحروف نتيجة لصعوبة القراءة.",
+          "arz": "كبّرنا الحروف نتيجة إن القراية كانت صعبة."
+        }
+      }
+    ]
+  }
+]
