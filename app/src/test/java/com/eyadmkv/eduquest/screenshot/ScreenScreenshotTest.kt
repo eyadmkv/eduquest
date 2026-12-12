@@ -518,12 +518,17 @@ class ScreenScreenshotTest {
         // Start the push from the Learn list: it shows every subject in the year in both
         // languages, so the same test drives English and Arabic without guessing a label.
         openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
-        val locale = com.eyadmkv.eduquest.core.localization.AppLanguage.current().contentLocale
-        val subject = runBlocking { container.contentRepository.subjectsOnce("prep-1").first() }
-        waitForText(subject.title.resolve(locale))
+        // The row carries a test tag, so this can never drift from the label the list renders,
+        // in English or in Arabic.
+        composeRule.waitUntil(15_000) {
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))
+                .fetchSemanticsNodes().isNotEmpty()
+        }
         composeRule.mainClock.autoAdvance = false
-        composeRule.onAllNodesWithText(subject.title.resolve(locale))[0].performClick()
-        // Half of the 300 ms shared-axis push: both screens must be on the move here.
+        composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))[0].performClick()
+        // Half of the 300 ms shared-axis push. The clock is pumped frame by frame: a single jump
+        // can land after the navigation has settled and show the destination at rest.
+        repeat(4) { composeRule.mainClock.advanceTimeByFrame() }
         composeRule.mainClock.advanceTimeBy(150)
         composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
         composeRule.mainClock.autoAdvance = true
@@ -535,6 +540,7 @@ class ScreenScreenshotTest {
         composeRule.mainClock.autoAdvance = false
         composeRule.onNodeWithText(app.getString(com.eyadmkv.eduquest.R.string.nav_learn)).performClick()
         // Fade-through: at 150 ms the outgoing tab is gone and the incoming one is arriving.
+        repeat(4) { composeRule.mainClock.advanceTimeByFrame() }
         composeRule.mainClock.advanceTimeBy(150)
         composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
         composeRule.mainClock.autoAdvance = true
@@ -553,6 +559,32 @@ class ScreenScreenshotTest {
     @Test
     @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
     fun navTabMidTransitionArabic() = captureTabMid("41-nav-tab-mid-ar")
+
+    /** The pop: the destination leaves towards the end edge and the list returns from the start. */
+    private fun capturePopMid(name: String) {
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
+        openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
+        composeRule.waitUntil(15_000) {
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))
+                .fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))[0].performClick()
+        composeRule.waitForIdle()
+        composeRule.mainClock.autoAdvance = false
+        composeRule.onAllNodesWithContentDescription(app.getString(com.eyadmkv.eduquest.R.string.cd_back))[0].performClick()
+        repeat(4) { composeRule.mainClock.advanceTimeByFrame() }
+        composeRule.mainClock.advanceTimeBy(150)
+        composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
+        composeRule.mainClock.autoAdvance = true
+    }
+
+    @Test
+    fun navPopMidTransition() = capturePopMid("42-nav-pop-mid")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun navPopMidTransitionArabic() = capturePopMid("43-nav-pop-mid-ar")
 
     @Test
     fun result() {

@@ -31,12 +31,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
 import com.eyadmkv.eduquest.core.designsystem.component.EduPrimaryButton
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
+import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
 import com.eyadmkv.eduquest.core.designsystem.component.ProgressRail
@@ -62,7 +64,15 @@ fun LearnScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
 
     if (state.isLoading) {
-        LoadingState(Modifier.padding(contentPadding))
+        // Shape first: the page keeps the outline of the list it is about to show, so a tab
+        // switch hands over to a page rather than to a spinner on an empty surface.
+        ListSkeleton(
+            rows = 3,
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(contentPadding)
+                .padding(top = Space.lg),
+        )
         return
     }
 
@@ -107,7 +117,11 @@ fun LearnScreen(
 @Composable
 private fun SubjectCard(item: LearnSubject, contentLocale: String, onClick: () -> Unit) {
     val tint = SubjectTints.forSubject(item.subject.id)
-    EduCard(onClick = onClick, accent = tint.accent) {
+    EduCard(
+        onClick = onClick,
+        accent = tint.accent,
+        modifier = Modifier.testTag("subject-row"),
+    ) {
         // One row rhythm for the whole list. A subject whose name runs long gets two lines and
         // every row reserves that space, so no single row is taller than its neighbours.
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.heightIn(min = 96.dp)) {

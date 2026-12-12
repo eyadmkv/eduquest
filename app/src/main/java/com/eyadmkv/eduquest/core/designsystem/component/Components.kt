@@ -648,3 +648,34 @@ fun DecorativeBox(content: @Composable () -> Unit) {
 fun semanticsValue(value: String, content: @Composable () -> Unit) {
     Box(Modifier.semantics { contentDescription = value }) { content() }
 }
+
+/**
+ * A page that has not finished loading yet, shaped like the page it will become.
+ *
+ * A tab switch that lands on a spinner makes the app look like it lost its place: the outgoing
+ * screen leaves, the incoming one has nothing to show, and for a frame or two the surface is
+ * empty. Three placeholder rows keep the destination's shape on screen while its data resolves,
+ * so the motion always hands over to a page rather than to a hole.
+ */
+@Composable
+fun ListSkeleton(
+    rows: Int = 3,
+    modifier: Modifier = Modifier,
+) {
+    Column(
+        modifier
+            .fillMaxWidth()
+            .padding(horizontal = Space.screenInset),
+        verticalArrangement = Arrangement.spacedBy(Space.md),
+    ) {
+        repeat(rows) {
+            Box(
+                Modifier
+                    .fillMaxWidth()
+                    .height(96.dp)
+                    .clip(RoundedCornerShape(Radius.card))
+                    .background(MaterialTheme.colorScheme.surfaceContainerLow),
+            )
+        }
+    }
+}
