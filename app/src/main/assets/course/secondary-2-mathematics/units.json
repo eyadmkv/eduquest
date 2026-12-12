@@ -33,10 +33,21 @@
     }
   },
   {
-    "id": "math.sec2.u4",
+    "id": "math.sec2.ch4",
     "subjectId": "math",
     "gradeId": "secondary-2",
     "sortOrder": 40,
+    "title": {
+      "en": "Geometry and equations",
+      "ar": "الهندسة والمعادلات",
+      "arz": "الهندسة والمعادلات"
+    }
+  },
+  {
+    "id": "math.sec2.u4",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "sortOrder": 50,
     "title": {
       "en": "Trigonometric functions",
       "ar": "الدوال المثلثية",
@@ -47,7 +58,7 @@
     "id": "math.sec2.u5",
     "subjectId": "math",
     "gradeId": "secondary-2",
-    "sortOrder": 50,
+    "sortOrder": 60,
     "title": {
       "en": "Exponents and logarithms",
       "ar": "الأسس واللوغاريتمات",

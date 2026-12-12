@@ -472,6 +472,142 @@
     }
   },
   {
+    "id": "math.sec2.ch4.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.ch4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Coordinate geometry: distance, midpoint and slope",
+      "ar": "أساسيات الهندسة الإحداثية: المسافة والمنتصف والميل",
+      "arz": "أساسيات الهندسة الإحداثية: المسافة والمنتصف والميل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the distance and midpoint formulas between two points.",
+        "Find a point that divides a segment in a given ratio.",
+        "Read slope as a rate of change and connect it to the graph."
+      ],
+      "ar": [
+        "استخدام قانوني المسافة والمنتصف بين نقطتين.",
+        "إيجاد نقطة تقسم قطعة مستقيمة بنسبة معطاة.",
+        "قراءة الميل كمعدل تغيّر وربطه بالرسم."
+      ],
+      "arz": [
+        "تستخدم قانوني المسافة والمنتصف بين نقطتين.",
+        "تطلع نقطة بتقسم قطعة مستقيمة بنسبة معطاة.",
+        "تقرا الميل كمعدل تغيير وتربطه بالرسم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Coordinate geometry turns a picture into arithmetic. The distance between two points comes from the Pythagorean theorem applied to the horizontal and vertical gaps: the square root of the sum of the squares of the differences in x and y. The midpoint is simply the average of the coordinates, because the middle of a segment is halfway in each direction separately. Neither formula needs to be memorised as a shape if you can see the right triangle under it.",
+          "ar": "تحوّل الهندسة الإحداثية الصورة إلى حساب. فالمسافة بين نقطتين تأتي من نظرية فيثاغورس مطبقة على الفرقين الأفقي والرأسي: جذر مجموع مربعي الفرقين في x وy. والمنتصف هو متوسط الإحداثيين ببساطة، لأن منتصف القطعة يقع في المنتصف في كل اتجاه على حدة. ولا يحتاج أي من القانونين إلى حفظ شكله إن كنت ترى المثلث القائم تحته.",
+          "arz": "الهندسة الإحداثية بتحوّل الرسمة لحساب. المسافة بين نقطتين بتيجي من نظرية فيثاغورس على الفرقين الأفقي والرأسي: جذر مجموع مربعي الفرقين في x و y. والمنتصف هو متوسط الإحداثيين ببساطة، لأن نص القطعة في النص في كل اتجاه لوحده. ومفيش قانون منهم محتاج تحفظ شكله لو شايف المثلث القايم تحته."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A point dividing a segment in the ratio m to n sits closer to the second endpoint when m is smaller, and its coordinates are the weighted averages with the weights swapped against the distances. Slope is the vertical change over the horizontal change, and it is the same number whether you measure it left to right or right to left, which is why it identifies a direction. Two facts do most of the work in this chapter: parallel lines have equal slopes, and perpendicular lines have slopes whose product is -1.",
+          "ar": "النقطة التي تقسم قطعة بنسبة m إلى n تقع أقرب إلى الطرف الثاني حين تكون m أصغر، وإحداثياها متوسطان مرجحان بميزانين معكوسين مقابل المسافتين. والميل هو التغيّر الرأسي على التغيّر الأفقي، وهو الرقم نفسه سواء قسته من اليسار إلى اليمين أو العكس، ولهذا يعرّف اتجاهًا. وحقيقتان تؤديان معظم العمل في هذا الفصل: المستقيمان المتوازيان ميلاهما متساويان، والمتعامدان ميلاهما حاصل ضربهما -1.",
+          "arz": "النقطة اللي بتقسم قطعة بنسبة m لـ n بتقع أقرب للطرف التاني لما m تبقى أصغر، وإحداثياها متوسطين مرجحين بميزانين معكوسين قصاد المسافتين. والميل هو التغيّر الرأسي على الأفقي، وهو نفس الرقم سواء قسته من الشمال لليمين ولا العكس، وعشان كده بيعرّف اتجاه. وحقيقتين بيأدوا معظم الشغل في الفصل ده: المستقيمين المتوازيين ميلهم متساوي، والمتعامدين حاصل ضرب ميلهم -1."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Check the sign of a slope against the picture before you write anything else. A line falling to the right has a negative slope, a vertical line has no finite slope, and a horizontal line has zero. Most lost marks in coordinate geometry are not algebraic, they are a sign or a vertical line treated as if it had a slope.",
+          "ar": "افحص إشارة الميل مقابل الرسم قبل أن تكتب أي شيء. فالمستقيم الهابط إلى اليمين ميله سالب، والرأسي لا ميل منتهٍ له، والأفقي ميله صفر. ومعظم الدرجات المفقودة في الهندسة الإحداثية ليست جبرية، بل إشارة أو مستقيم رأسي عُومل كأن له ميلًا.",
+          "arz": "افحص إشارة الميل قصاد الرسم قبل ما تكتب أي حاجة. المستقيم الهابط لليمين ميله سالب، والرأسي ملهوش ميل منتهي، والأفقي ميله صفر. وأغلب الدرجات اللي بتضيع في الهندسة الإحداثية مش جبرية، دي إشارة أو مستقيم رأسي اتعامل كأن ليه ميل."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.ch4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.ch4.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.ch4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Lines, triangles and circles in the plane",
+      "ar": "المستقيمات والمثلثات والدوائر في المستوى",
+      "arz": "المستقيمات والمثلثات والدوائر في المستوى"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write the equation of a line from a point and a slope, or from two points.",
+        "Find the centre and radius of a circle from its equation.",
+        "Use coordinates to prove a property of a triangle."
+      ],
+      "ar": [
+        "كتابة معادلة مستقيم من نقطة وميل أو من نقطتين.",
+        "إيجاد مركز الدائرة ونصف قطرها من معادلتها.",
+        "استخدام الإحداثيات لإثبات خاصية في مثلث."
+      ],
+      "arz": [
+        "تكتب معادلة مستقيم من نقطة وميل أو من نقطتين.",
+        "تطلع مركز الدايرة ونصف قطرها من معادلتها.",
+        "تستخدم الإحداثيات تثبت خاصية في مثلث."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A line is fixed by a point and a direction, so its equation is built from those two: y minus y1 equals the slope times (x minus x1). From two points you first compute the slope, then use either point. A circle is fixed by a centre and a radius, and its standard equation is (x minus a) squared plus (y minus b) squared equals r squared, where (a, b) is the centre. Reading that equation backwards is a standard question: the numbers subtracted from x and y give the centre with opposite signs, and the constant on the right is the square of the radius, not the radius.",
+          "ar": "يُحدَّد المستقيم بنقطة واتجاه، فتُبنى معادلته منهما: y ناقص y1 يساوي الميل في (x ناقص x1). ومن نقطتين تحسب الميل أولًا ثم تستخدم أيًّا منهما. وتُحدَّد الدائرة بمركز ونصف قطر، ومعادلتها القياسية (x ناقص a)² + (y ناقص b)² = r²، حيث (a، b) المركز. وقراءة تلك المعادلة بالعكس سؤال معتاد: الرقمان المطروحان من x وy يعطيان المركز بإشارتين معاكستين، والثابت على اليمين مربع نصف القطر لا نصف القطر.",
+          "arz": "المستقيم بيتحدد بنقطة واتجاه، فمعادلته بتتبني منهم: y ناقص y1 يساوي الميل في (x ناقص x1). ومن نقطتين بتحسب الميل الأول وبعدين تستخدم أي واحدة منهم. والدايرة بتتحدد بمركز ونصف قطر، ومعادلتها القياسية (x ناقص a)² + (y ناقص b)² = r²، حيث (a، b) المركز. وقراية المعادلة بالعكس سؤال معتاد: الرقمين المطروحين من x و y بيدوا المركز بإشارتين معاكستين، والثابت على اليمين مربع نصف القطر مش نصف القطر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Coordinates let you prove geometry without drawing it, and that is the point of the chapter. To show a triangle is right-angled, compute the three slopes and find a pair whose product is -1, or use the distance formula and the converse of Pythagoras. To show it is isosceles, show two side lengths are equal. To find where two lines meet, solve their equations together. Each of those is a two-line answer once the definition is chosen, and the marks are for choosing the definition.",
+          "ar": "تتيح الإحداثيات إثبات الهندسة دون رسمها، وهذا مقصود الفصل. فلتُبيّن أن مثلثًا قائم الزاوية احسب الميول الثلاثة وابحث عن زوج حاصل ضربه -1، أو استخدم قانون المسافة وعكس فيثاغورس. ولتبيّن أنه متساوي الساقين بيّن تساوي طولين. ولإيجاد نقطة تقاطع مستقيمين حل معادلتيهما معًا. وكل منها إجابة من سطرين بعد اختيار التعريف، والدرجات على اختيار التعريف.",
+          "arz": "الإحداثيات بتخليك تثبت الهندسة من غير ما ترسمها، وده مقصود الفصل. عشان تبيّن إن مثلث قايم الزاوية احسب الميول التلاتة ودوّر على زوج حاصل ضربه -1، أو استخدم قانون المسافة وعكس فيثاغورس. وعشان تبيّن إنه متساوي الساقين بيّن تساوي طولين. وعشان تلاقي نقطة تقاطع مستقيمين حل معادلتين مع بعض. وكل واحدة فيهم إجابة من سطرين بعد اختيار التعريف، والدرجات على اختيار التعريف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Write the circle equation in standard form before answering anything about it, and complete the square if the equation arrives expanded. A circle given as x squared plus y squared plus 6x minus 4y equals 3 has centre (-3, 2) and radius 4, and getting that wrong makes every later part wrong too.",
+          "ar": "اكتب معادلة الدائرة في صورتها القياسية قبل الإجابة عن أي شيء يخصها، وأكمل المربع إن وصلت المعادلة منشورة. فدائرة معادلتها x² + y² + 6x - 4y = 3 مركزها (-3، 2) ونصف قطرها 4، والخطأ فيها يجعل كل جزء تالٍ خاطئًا.",
+          "arz": "اكتب معادلة الدايرة في صورتها القياسية قبل ما تجاوب على أي حاجة عنها، وكمّل المربع لو المعادلة جات منشورة. دايرة معادلتها x² + y² + 6x - 4y = 3 مركزها (-3، 2) ونصف قطرها 4، والغلط فيها بيخلّي كل جزء بعدها غلط."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.ch4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
     "id": "math.sec2.u4.l1",
     "subjectId": "math",
     "gradeId": "secondary-2",
