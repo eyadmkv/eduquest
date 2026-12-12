@@ -1,0 +1,870 @@
+[
+  {
+    "id": "geography.prep3.u1.l1",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "An introduction to political geography",
+      "ar": "مدخل لدراسة الجغرافيا السياسية",
+      "arz": "مدخل لدراسة الجغرافيا السياسية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Say what political geography studies and how it differs from political science."
+      ],
+      "ar": [
+        "يذكر ما تدرسه الجغرافيا السياسية وكيف تختلف عن العلوم السياسية."
+      ],
+      "arz": [
+        "بيقول الجغرافيا السياسية بتدرس إيه وإزاي بتختلف عن العلوم السياسية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Political geography studies the state as a piece of the earth: where it lies, what its land gives it, how its people are spread and how its borders run. Political science studies power and government in themselves. The two meet at the state, and the geographer asks where and how much while the political scientist asks who rules and how.",
+          "ar": "تدرس الجغرافيا السياسية الدولة باعتبارها قطعة من الأرض: أين تقع، وماذا تعطيها أرضها، وكيف يتوزع سكانها، وكيف تجري حدودها. أما العلوم السياسية فتدرس السلطة والحكم في ذاتهما. ويلتقي العلمان عند الدولة، فيسأل الجغرافي أين وبكم، ويسأل السياسي من يحكم وكيف.",
+          "arz": "الجغرافيا السياسية بتدرس الدولة كقطعة من الأرض: فين بتقع، وأرضها بتديها إيه، وسكانها متوزعين إزاي، وحدودها بتمشي إزاي. أما العلوم السياسية فبتدرس السلطة والحكم في نفسهم. والعلمين بيتلاقوا عند الدولة، فالجغرافي بيسأل فين وبكام، والسياسي بيسأل مين بيحكم وإزاي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A researcher maps the coastline of a state and counts its neighbours. Which field is this and why?",
+          "ar": "باحث يرسم ساحل دولة ويحصي جيرانها. أي مجال هذا ولماذا؟",
+          "arz": "باحث بيرسم ساحل دولة وبيحصي جيرانها. ده مجال إيه وليه؟"
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The subject joins the state with the land it occupies.",
+          "ar": "العلم يربط الدولة بالأرض التي تشغلها.",
+          "arz": "العلم بيربط الدولة بالأرض اللي بتشغلها."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u2.l1",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "The state, its definition and its kinds",
+      "ar": "الدولة: تعريفها وأنواعها",
+      "arz": "الدولة: تعريفها وأنواعها"
+    },
+    "learningObjectives": {
+      "en": [
+        "List the elements of a state and compare its forms."
+      ],
+      "ar": [
+        "يعدد مقومات الدولة ويقارن بين صورها."
+      ],
+      "arz": [
+        "بيعد مقومات الدولة وبيقارن بين صورها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A state has four elements: a people, a territory, a government and sovereignty, and the loss of any one of them ends the state. Sovereignty means that no outside power rules inside its borders. A state may be simple, with one centre of authority, or federal, with a union of parts each holding some powers of its own, and the difference appears in where the constitution places the power to legislate.",
+          "ar": "للدولة أربعة مقومات: شعب وإقليم وحكومة وسيادة، وفقد أي منها ينهي الدولة. والسيادة تعني ألا يحكم داخل حدودها سلطان خارجي. وقد تكون الدولة بسيطة لها مركز سلطة واحد، أو اتحادية تجمع أجزاءً لكل منها بعض سلطاته، ويظهر الفرق في موضع السلطة التشريعية في الدستور.",
+          "arz": "للدولة أربع مقومات: شعب وإقليم وحكومة وسيادة، وفقد أي واحد منهم بينهي الدولة. والسيادة معناها إن مافيش سلطة برة بتحكم جوه حدودها. والدولة ممكن تكون بسيطة ليها مركز سلطة واحد، ولا اتحادية بتجمع أجزاء كل واحد ليه بعض سلطاته، والفرق بيبان في موضع السلطة التشريعية في الدستور."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two states have the same population and area, but one is simple and one is federal. Explain what the difference means in practice.",
+          "ar": "دولتان لهما السكان والمساحة نفسيهما لكن إحداهما بسيطة والأخرى اتحادية. فسر معنى الفرق عمليًا.",
+          "arz": "دولتين سكانهم ومساحتهم زي بعض بس واحدة بسيطة والتانية اتحادية. فسّر معنى الفرق عمليًا."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The four elements are people, territory, government and sovereignty.",
+          "ar": "المقومات الأربعة هي الشعب والإقليم والحكومة والسيادة.",
+          "arz": "المقومات الأربعة هي الشعب والإقليم والحكومة والسيادة."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u2.l2",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "The natural bases of state power",
+      "ar": "المقومات الطبيعية لقوة الدولة",
+      "arz": "المقومات الطبيعية لقوة الدولة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Judge how land, position and resources build power."
+      ],
+      "ar": [
+        "يحكم كيف تبني الأرض والموقع والموارد قوة الدولة."
+      ],
+      "arz": [
+        "بيحكم إزاي الأرض والموقع والموارد بتبني قوة الدولة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The natural bases of power are position, size, shape, climate, landforms, water and mineral wealth. Position decides the state share of trade routes and its distance from danger, size gives room and depth, shape decides how easy the parts are to govern and defend, and resources decide what the state can do without buying it abroad. A large area with a hostile climate can be weaker than a small one with a good position.",
+          "ar": "المقومات الطبيعية للقوة هي الموقع والمساحة والشكل والمناخ وأشكال السطح والمياه والثروة المعدنية. فالموقع يحدد نصيب الدولة من طرق التجارة وبعدها عن الخطر، والمساحة تعطي متسعًا وعمقًا، والشكل يحدد سهولة حكم الأجزاء والدفاع عنها، والموارد تحدد ما تستطيع الدولة فعله دون شرائه من الخارج. وقد تكون مساحة كبيرة بمناخ قاس أضعف من مساحة صغيرة بموقع جيد.",
+          "arz": "المقومات الطبيعية للقوة هي الموقع والمساحة والشكل والمناخ وأشكال السطح والماية والثروة المعدنية. فالموقع بيحدد نصيب الدولة من طرق التجارة وبعدها عن الخطر، والمساحة بتدي متسع وعمق، والشكل بيحدد سهولة حكم الأجزاء والدفاع عنها، والموارد بتحدد الدولة تقدر تعمل إيه من غير ما تشتريه من برة. وممكن مساحة كبيرة بمناخ قاسي تبقى أضعف من مساحة صغيرة بموقع كويس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two states have equal area. One lies on a strait and one lies landlocked behind mountains. Compare their power from position alone.",
+          "ar": "دولتان متساويتان في المساحة: إحداهما على مضيق والأخرى داخلية خلف جبال. قارن قوتهما من الموقع وحده.",
+          "arz": "دولتين مساحتهم متساوية: واحدة على مضيق والتانية داخلية ورا جبال. قارن قوتهم من الموقع بس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Position and resources are given by the land itself.",
+          "ar": "الموقع والموارد تمنحهما الأرض نفسها.",
+          "arz": "الموقع والموارد الأرض نفسها بتديهم."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u2.l3",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "The human bases of state power",
+      "ar": "المقومات البشرية لقوة الدولة",
+      "arz": "المقومات البشرية لقوة الدولة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how people and work build power."
+      ],
+      "ar": [
+        "يفسر كيف يبني السكان والعمل القوة."
+      ],
+      "arz": [
+        "بيفسر إزاي السكان والشغل بيبنوا القوة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The human bases are the number of people, their quality in education and skill, the strength of the economy and its industry, the level of science and technology, and the unity of the people behind the state. Numbers without training add little, and trained people without work leave. A state that makes its own tools and trains its own engineers depends less on others than one that buys both.",
+          "ar": "المقومات البشرية هي عدد السكان، وجودتهم في التعليم والمهارة، وقوة الاقتصاد وصناعته، ومستوى العلم والتقنية، ووحدة الناس خلف الدولة. فالأعداد بلا تدريب قليلة الأثر، والمدربون بلا عمل يرحلون. والدولة التي تصنع أدواتها وتدرب مهندسيها أقل اعتمادًا على غيرها ممن يشتري الاثنين.",
+          "arz": "المقومات البشرية هي عدد السكان، وجودتهم في التعليم والمهارة، وقوة الاقتصاد وصناعته، ومستوى العلم والتقنية، ووحدة الناس ورا الدولة. فالأعداد من غير تدريب أثرها قليل، والمدربين من غير شغل بيسافروا. والدولة اللي بتصنع أدواتها وبتدرّب مهندسيها أقل اعتماد على غيرها من اللي بتشتري الاتنين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A state has a large young population and high unemployment. Explain why this is not yet a base of power.",
+          "ar": "لدولة سكان شباب كثيرون وبطالة عالية. فسر لماذا لا يعد هذا بعد مقوم قوة.",
+          "arz": "دولة سكانها شباب كتير والبطالة عالية. فسّر ليه ده لسه مش مقوم قوة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Skill belongs to people, not to the land.",
+          "ar": "المهارة صفة الناس لا الأرض.",
+          "arz": "المهارة صفة الناس مش الأرض."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u2.l4",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "The political and electoral system of the state",
+      "ar": "النظام السياسي والانتخابي بالدولة",
+      "arz": "النظام السياسي والانتخابي بالدولة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare systems of government and ways of voting."
+      ],
+      "ar": [
+        "يقارن نظم الحكم وطرق الانتخاب."
+      ],
+      "arz": [
+        "بيقارن نظم الحكم وطرق الانتخاب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A presidential system puts a president at the head of both state and government and separates that office from the legislature, while a parliamentary system makes the government answer to the parliament and rise or fall with its confidence. Electoral systems decide how votes become seats: a list system gives seats in proportion to votes, and a single member system gives each district one seat to whoever leads there.",
+          "ar": "النظام الرئاسي يجعل رئيسًا على رأس الدولة والحكومة ويفصل منصبه عن السلطة التشريعية، أما النظام البرلماني فيجعل الحكومة مسؤولة أمام البرلمان تقوم وتسقط بثقته. والنظم الانتخابية تحدد كيف تتحول الأصوات إلى مقاعد: فالقائمة تعطي مقاعد بنسبة الأصوات، والنظام الفردي يعطي كل دائرة مقعدًا واحدًا لمن يتقدم فيها.",
+          "arz": "النظام الرئاسي بيحط رئيس على رأس الدولة والحكومة وبيعزل منصبه عن السلطة التشريعية، أما البرلماني فبيخلي الحكومة مسؤولة قدام البرلمان بتقوم وبتقع بثقته. والنظم الانتخابية بتحدد الأصوات بتبقى مقاعد إزاي: القائمة بتدي مقاعد بنسبة الأصوات، والفردي بيدي كل دايرة مقعد واحد للي بيتقدم فيها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A party wins a third of the votes. Explain why it may take about a third of the seats in one system and far fewer in another.",
+          "ar": "حزب يفوز بثلث الأصوات. فسر لماذا قد يأخذ نحو ثلث المقاعد في نظام وأقل بكثير في نظام آخر.",
+          "arz": "حزب بيكسب تلث الأصوات. فسّر ليه ممكن ياخد حوالي تلث المقاعد في نظام وأقل بكتير في نظام تاني."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The government stands or falls with parliamentary confidence.",
+          "ar": "الحكومة تقوم وتسقط بثقة البرلمان.",
+          "arz": "الحكومة بتقوم وبتقع بثقة البرلمان."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u3.l1",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Political boundaries, their meaning and functions",
+      "ar": "الحدود السياسية: مفهومها وأهميتها ووظائفها",
+      "arz": "الحدود السياسية: مفهومها وأهميتها ووظائفها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what a boundary does for a state."
+      ],
+      "ar": [
+        "يفسر ما تفعله الحدود للدولة."
+      ],
+      "arz": [
+        "بيفسر الحدود بتعمل إيه للدولة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A political boundary is the line that separates the authority of one state from another, and behind it lies the border zone where the two meet. It marks where one law stops and another begins, it controls the movement of people and goods, it protects the state from attack, and it gives the state a clear space to tax and to plan. A boundary drawn without regard to the people who live across it becomes a source of conflict.",
+          "ar": "الحد السياسي هو الخط الذي يفصل سلطة دولة عن أخرى، وخلفه منطقة حدودية يلتقي فيها الاثنان. وهو يبين أين تتوقف قاعدة قانونية وتبدأ أخرى، ويضبط حركة الناس والبضائع، ويحمي الدولة من الهجوم، ويمنحها مجالًا واضحًا للضرائب والتخطيط. والحد الذي يُرسم دون نظر إلى من يعيشون عبره يصير مصدر نزاع.",
+          "arz": "الحد السياسي هو الخط اللي بيفصل سلطة دولة عن تانية، وراه منطقة حدودية بيتلاقوا فيها الاتنين. وهو بيبين فين قاعدة قانون بتوقف وتبدأ تانية، وبيضبط حركة الناس والبضايع، وبيحمي الدولة من الهجوم، وبيديها مجال واضح للضرايب والتخطيط. والحد اللي بيترسم من غير نظر للناس اللي عايشين عبره بيبقى مصدر نزاع."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A boundary cuts a village in two. Explain what problems this creates for the boundary functions you have learned.",
+          "ar": "حد يقسم قرية نصفين. فسر المشكلات التي يخلقها ذلك لوظائف الحدود التي درستها.",
+          "arz": "حد بيقسم قرية نصين. فسّر المشاكل اللي بيعملها ده لوظايف الحدود اللي درستها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "It separates authorities, and with them laws and administration.",
+          "ar": "يفصل السلطات ومن ثم القوانين والإدارة.",
+          "arz": "بيفصل السلطات ومن ثم القوانين والإدارة."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u3.l2",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Kinds of political boundaries",
+      "ar": "أنواع الحدود السياسية",
+      "arz": "أنواع الحدود السياسية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify a boundary by what it follows."
+      ],
+      "ar": [
+        "يصنف الحد بحسب ما يتبعه."
+      ],
+      "arz": [
+        "بيصنّف الحد حسب اللي بيتبعه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Boundaries are natural when they follow a feature of the land or sea such as a mountain crest, a river or a coast, and artificial when people draw them without such a feature. Among the artificial, the geometric follows a line of latitude or longitude and the ethnographic follows the edge of a people or a language. Each kind brings its own problems: a river shifts its bed, a mountain crest leaves valleys on one side, and a geometric line may cut a community in two.",
+          "ar": "الحدود طبيعية إذا اتبعت ظاهرة في البر أو البحر كخط قمة جبل أو نهر أو ساحل، ووضعية إذا رسمها الناس دون ظاهرة كهذه. ومن الوضعية الهندسية ما يتبع خط عرض أو طول، والاثنية ما يتبع حد شعب أو لغة. ولكل نوع مشكلاته: فالنهر يغير مجراه، وقمة الجبل تترك وديانًا في جانب، والخط الهندسي قد يقطع جماعة نصفين.",
+          "arz": "الحدود طبيعية لو اتبعت ظاهرة في البر ولا البحر زي خط قمة جبل ولا نهر ولا ساحل، ووضعية لو الناس رسمتها من غير ظاهرة زي دي. ومن الوضعية الهندسية اللي بتتبع خط عرض ولا طول، والاثنية اللي بتتبع حد شعب ولا لغة. ولكل نوع مشاكله: النهر بيغير مجراه، وقمة الجبل بتسيب وديان في جانب، والخط الهندسي ممكن يقطع جماعة نصين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A boundary runs along a river that changes its course. Explain why the boundary becomes a dispute and which kind it is.",
+          "ar": "حد يجري مع نهر يغير مجراه. فسر لماذا يصير الحد نزاعًا وما نوعه.",
+          "arz": "حد ماشي مع نهر بيغير مجراه. فسّر ليه الحد بيبقى نزاع ونوعه إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A latitude line is drawn by people, not by the land.",
+          "ar": "خط العرض يرسمه الناس لا الأرض.",
+          "arz": "خط العرض الناس بترسمه مش الأرض."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u3.l3",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "The changing political map and its problems",
+      "ar": "تطور خريطة العالم السياسية والمشكلات المرتبطة بها",
+      "arz": "تطور خريطة العالم السياسية والمشكلات المرتبطة بها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how the map of states changed and what it left behind."
+      ],
+      "ar": [
+        "يفسر كيف تغيرت خريطة الدول وما خلفته."
+      ],
+      "arz": [
+        "بيفسر إزاي خريطة الدول اتغيرت وسابت إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The political map is not fixed. Empires broke into many states after the two world wars, the end of colonial rule added dozens of new states in Africa and Asia, the breakup of the Soviet Union and of Yugoslavia multiplied the number again, and two German states joined into one. Each change drew new boundaries, moved minorities inside new borders, left disputes over land and water, and created states without the institutions they needed.",
+          "ar": "الخريطة السياسية ليست ثابتة. تفككت الإمبراطوريات إلى دول كثيرة بعد الحربين العالميتين، وأضاف انتهاء الحكم الاستعماري عشرات الدول في أفريقيا وآسيا، وضاعف تفكك الاتحاد السوفيتي ويوغوسلافيا العدد مرة أخرى، وانضم دولان ألمانيان في واحد. وكل تغير رسم حدودًا جديدة، ونقل أقليات داخل حدود جديدة، وترك نزاعات على الأرض والمياه، وأنشأ دولًا بلا مؤسساتها اللازمة.",
+          "arz": "الخريطة السياسية مش ثابتة. الإمبراطوريات اتفككت لدول كتير بعد الحربين العالميتين، وانتهاء الحكم الاستعماري ضاف عشرات دول في أفريقيا وآسيا، وتفكك الاتحاد السوفيتي ويوغوسلافيا ضاعف العدد مرة تانية، ودولتين ألمانية اتضموا في واحدة. وكل تغير رسم حدود جديدة، ونقل أقليات جوه حدود جديدة، وساب نزاعات على الأرض والماية، وعمل دول من غير مؤسساتها اللازمة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two states appear on the map in 1990 that were not there in 1980, and one that was there has gone. Explain how such changes happen.",
+          "ar": "تظهر على الخريطة عام 1990 دولتان لم تكونا عام 1980، وتختفي دولة كانت موجودة. فسر كيف تحدث هذه التغيرات.",
+          "arz": "بتظهر على الخريطة سنة 1990 دولتين ما كانوش سنة 1980، ودولة كانت موجودة بتختفي. فسّر التغيرات دي بتحصل إزاي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Independence movements created the new states.",
+          "ar": "حركات الاستقلال أنشأت الدول الجديدة.",
+          "arz": "حركات الاستقلال عملت الدول الجديدة."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u3.l4",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u3",
+    "sortOrder": 4,
+    "title": {
+      "en": "Economic problems with a political dimension",
+      "ar": "مشكلات اقتصادية ذات بعد سياسي",
+      "arz": "مشكلات اقتصادية ذات بعد سياسي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Read an economic problem as a political one."
+      ],
+      "ar": [
+        "يقرأ المشكلة الاقتصادية باعتبارها سياسية."
+      ],
+      "arz": [
+        "بيقرا المشكلة الاقتصادية على إنها سياسية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Some economic problems are political because a state decision can start or settle them. A dispute over oil or water is political because it concerns sovereignty over the resource, a heavy foreign debt limits what a government may decide at home, an unequal exchange of raw materials for manufactures keeps a state dependent, and a blockade or a sanction is economics used as a weapon. The remedy is rarely economic alone.",
+          "ar": "بعض المشكلات الاقتصادية سياسية لأن قرار دولة قد يبدأها أو يحلها. فالنزاع على النفط أو المياه سياسي لأنه يتعلق بالسيادة على المورد، والدين الخارجي الثقيل يحد مما تستطيع الحكومة قراره في الداخل، وتبادل المواد الخام بالمصنوعات تبادلًا غير متكافئ يبقي الدولة تابعة، والحصار أو العقوبات اقتصاد يُستخدم سلاحًا. والعلاج قلما يكون اقتصاديًا وحده.",
+          "arz": "بعض المشاكل الاقتصادية سياسية لأن قرار دولة ممكن يبدأها ولا يحلها. فالنزاع على البترول ولا الماية سياسي لأنه بيتعلق بالسيادة على المورد، والدين الخارجي التقيل بيحدد الحكومة تقرر إيه في الداخل، وتبادل المواد الخام بالمصنوعات بشكل غير متكافئ بيخلي الدولة تابعة، والحصار ولا العقوبات اقتصاد بيتستخدم سلاح. والعلاج قليل ما يكون اقتصادي لوحده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A state is told by lenders how to set its budget. Explain why this is a political problem and not only an economic one.",
+          "ar": "تُبلغ دولة من المقرضين كيف تضع ميزانيتها. فسر لماذا هذه مشكلة سياسية لا اقتصادية فقط.",
+          "arz": "دولة المقرضين بيقولوا لها تحط ميزانيتها إزاي. فسّر ليه دي مشكلة سياسية مش اقتصادية بس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Control of the resource is an issue between states.",
+          "ar": "السيطرة على المورد مسألة بين الدول.",
+          "arz": "السيطرة على المورد مسألة بين الدول."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u3.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u3.l5",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u3",
+    "sortOrder": 5,
+    "title": {
+      "en": "Social problems with a political dimension",
+      "ar": "مشكلات اجتماعية ذات بعد سياسي",
+      "arz": "مشكلات اجتماعية ذات بعد سياسي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Link a social problem to a political cause."
+      ],
+      "ar": [
+        "يربط المشكلة الاجتماعية بسبب سياسي."
+      ],
+      "arz": [
+        "بيربط المشكلة الاجتماعية بسبب سياسي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A social problem becomes political when a state decision creates it or when it threatens the state itself. A minority that is denied its language or its share of power turns a social difference into a political demand, migration and refugees follow war and boundary change, and a fast growing population outruns the schools and jobs the state can supply. Each case ends at the door of the state, which is why the remedy is a policy and not a charity.",
+          "ar": "تصير المشكلة الاجتماعية سياسية حين ينشئها قرار دولة أو حين تهدد الدولة نفسها. فالأقلية التي تُمنع لغتها أو نصيبها من السلطة تحول الفرق الاجتماعي إلى مطلب سياسي، والهجرة واللاجئون يتبعان الحرب وتغير الحدود، والنمو السكاني السريع يسبق المدارس والوظائف التي تستطيع الدولة توفيرها. وكل حالة تنتهي عند باب الدولة، ولهذا كان علاجها سياسة لا صدقة.",
+          "arz": "المشكلة الاجتماعية بتبقى سياسية لما قرار دولة يعملها ولا لما تهدد الدولة نفسها. فالأقلية اللي لغتها ولا نصيبها من السلطة بيتمنع بتحول الفرق الاجتماعي لمطلب سياسي، والهجرة واللاجئين بيتبعوا الحرب وتغير الحدود، والنمو السكاني السريع بيسبق المدارس والوظايف اللي الدولة تقدر توفرها. وكل حالة بتخلص عند باب الدولة، وعلشان كده علاجها سياسة مش صدقة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A minority in one province speaks a language other than the capital and the state closes its schools.",
+          "ar": "أقلية في إقليم تتحدث لغة تخالف لغة العاصمة فتغلق الدولة مدارسها.",
+          "arz": "أقلية في إقليم بتتكلم لغة مختلفة عن العاصمة فالدولة بتقفل مدارسها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The test is whether the state is the cause or the target.",
+          "ar": "المعيار هو هل الدولة سبب أو هدف.",
+          "arz": "المعيار هو هل الدولة سبب ولا هدف."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u3.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u4.l1",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Economic blocs",
+      "ar": "التكتلات الاقتصادية",
+      "arz": "التكتلات الاقتصادية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why states group economically and what they gain."
+      ],
+      "ar": [
+        "يفسر لماذا تتجمع الدول اقتصاديًا وماذا تكسب."
+      ],
+      "arz": [
+        "بيفسر ليه الدول بتتجمع اقتصادي وبتكسب إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An economic bloc is a group of states that lowers the barriers between them to widen the market, and the degrees run from a free trade area through a customs union to a common market and a single currency. The gain is a larger market for each producer, a stronger voice in world trade and a share of costs, and the cost is that each member gives up some freedom in setting its own tariffs. The European Union, the Gulf Cooperation Council and the Arab and African groupings are examples.",
+          "ar": "التكتل الاقتصادي جماعة من الدول تخفض الحواجز بينها لتوسيع السوق، ودرجاته تبدأ من منطقة التجارة الحرة إلى الاتحاد الجمركي إلى السوق المشتركة إلى العملة الواحدة. والمكسب سوق أكبر لكل منتج وصوت أقوى في التجارة العالمية وتقاسم للتكاليف، والتكلفة أن كل عضو يتنازل عن بعض حريته في رسم تعرفته. والاتحاد الأوروبي ومجلس التعاون الخليجي والتجمعات العربية والأفريقية أمثلة.",
+          "arz": "التكتل الاقتصادي جماعة دول بتقلل الحواجز بينها عشان توسّع السوق، ودرجاته بتبدأ من منطقة التجارة الحرة للاتحاد الجمركي للسوق المشتركة للعملة الواحدة. والمكسب سوق أكبر لكل منتج وصوت أقوى في التجارة العالمية وتقاسم للتكاليف، والتكلفة إن كل عضو بيتنازل عن شوية من حريته في تعرفته. والاتحاد الأوروبي ومجلس التعاون الخليجي والتجمعات العربية والأفريقية أمثلة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A small state joins a customs union and gives up its own tariff. Explain what it gains and what it gives up.",
+          "ar": "دولة صغيرة تنضم لاتحاد جمركي وتتخلى عن تعرفتها. فسر ما تكسبه وما تتنازل عنه.",
+          "arz": "دولة صغيرة بتنضم لاتحاد جمركي وبتتخلى عن تعرفتها. فسّر بتكسب إيه وبتتنازل عن إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Integration begins by lowering barriers among members.",
+          "ar": "يبدأ التكامل بتخفيض الحواجز بين الأعضاء.",
+          "arz": "التكامل بيبدأ بتقليل الحواجز بين الأعضاء."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u4.l2",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Military alliances",
+      "ar": "الأحلاف العسكرية",
+      "arz": "الأحلاف العسكرية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what an alliance promises and what it costs."
+      ],
+      "ar": [
+        "يفسر ما يعد به الحلف وما يكلفه."
+      ],
+      "arz": [
+        "بيفسر الحلف بيوعد بإيه وبيكلف إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A military alliance is a treaty in which states promise to stand together against a threat, and the promise may range from consultation to joint command and to armed support. The gain is deterrence, shared bases and shared cost; the cost is that a member may be drawn into a war it did not choose and must open its land to others. The North Atlantic alliance of 1949 and the Warsaw pact of 1955 were the two blocs of the cold war, and each answered the other.",
+          "ar": "الحلف العسكري معاهدة تتعهد فيها الدول بالوقوف معًا أمام خطر، وقد يمتد التعهد من التشاور إلى القيادة المشتركة إلى الدعم المسلح. والمكسب ردع وقواعد مشتركة وتقاسم تكاليف، والتكلفة أن العضو قد يُجر إلى حرب لم يخترها وعليه أن يفتح أرضه لغيره. وحلف شمال الأطلسي 1949 وحلف وارسو 1955 كانا كتلتي الحرب الباردة، وكل منهما رد على الآخر.",
+          "arz": "الحلف العسكري معاهدة الدول بتتعهد فيها بالوقوف مع بعض قدام خطر، والتعهد ممكن يمتد من التشاور للقيادة المشتركة للدعم المسلح. والمكسب ردع وقواعد مشتركة وتقاسم تكاليف، والتكلفة إن العضو ممكن يتجر لحرب ما اختارهاش وعليه يفتح أرضه لغيره. وحلف شمال الأطلسي 1949 وحلف وارسو 1955 كانوا كتلتي الحرب الباردة، وكل واحد رد على التاني."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A state joins an alliance and later a member is attacked. Explain what the treaty may require and what the risk is.",
+          "ar": "دولة تنضم لحلف ثم يُهاجم عضو. فسر ما قد تطلبه المعاهدة وما الخطر.",
+          "arz": "دولة بتنضم لحلف وبعدها عضو بيت attacked. فسّر المعاهدة ممكن تطلب إيه والخطر إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An alliance is a promise of mutual support.",
+          "ar": "الحلف وعد بالدعم المتبادل.",
+          "arz": "الحلف وعد بالدعم المتبادل."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u5.l1",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "The nature of international relations",
+      "ar": "ماهية العلاقات الدولية",
+      "arz": "ماهية العلاقات الدولية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Name the tools states use with one another."
+      ],
+      "ar": [
+        "يسمي الأدوات التي تستخدمها الدول بعضها مع بعض."
+      ],
+      "arz": [
+        "بيسمي الأدوات اللي الدول بتستخدمها مع بعض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "International relations are the ties between states, and they rest on sovereignty: no state accepts an authority above it unless it has agreed to it. The tools are diplomacy through ambassadors and negotiations, treaties that bind those who sign them, international law and its courts, trade and aid, and at the last the balance of power, in which states hold one another in check. International organisations give the relations a permanent meeting place.",
+          "ar": "العلاقات الدولية هي الصلات بين الدول، وتقوم على السيادة: فلا تقبل دولة سلطة أعلى منها إلا إذا وافقت عليها. والأدوات هي الدبلوماسية بالسفراء والمفاوضات، والمعاهدات التي تلزم من يوقعها، والقانون الدولي ومحاكمه، والتجارة والمعونة، وأخيرًا توازن القوى الذي تمسك فيه الدول بعضها ببعض. والمنظمات الدولية تعطي العلاقات مكانًا دائمًا للاجتماع.",
+          "arz": "العلاقات الدولية هي الصلات بين الدول، وبتقوم على السيادة: فالدولة مابتقبلش سلطة أعلى منها إلا لو وافقت عليها. والأدوات هي الدبلوماسية بالسفراء والمفاوضات، والمعاهدات اللي بتلزم اللي بيوقعها، والقانون الدولي ومحاكمه، والتجارة والمعونة، وأخيرًا توازن القوى اللي الدول بتمسك فيه بعضها ببعض. والمنظمات الدولية بتدي العلاقات مكان دايم للاجتماع."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two states sign a treaty and one later refuses to apply it, so the other takes the case to an international court.",
+          "ar": "دولتان توقعان معاهدة ثم ترفض إحداهما تطبيقها فترفع الأخرى الأمر إلى محكمة دولية.",
+          "arz": "دولتين بيوقعوا معاهدة وبعدها واحدة بترفض تطبيقها فالتانية بترفع الأمر لمحكمة دولية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "There is no authority above the state unless it consents.",
+          "ar": "لا سلطة فوق الدولة إلا برضاها.",
+          "arz": "مافيش سلطة فوق الدولة إلا برضاها."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "geography.prep3.u5.l2",
+    "subjectId": "geography",
+    "gradeId": "secondary-3",
+    "unitId": "geography.prep3.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "The new world order",
+      "ar": "النظام العالمي الجديد",
+      "arz": "النظام العالمي الجديد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the order after the cold war and its pressures."
+      ],
+      "ar": [
+        "يصف النظام بعد الحرب الباردة وضغوطه."
+      ],
+      "arz": [
+        "بيوصف النظام بعد الحرب الباردة وضغوطه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "After the cold war one power stood at the top of the system, and the order that followed is called new because its rules were rewritten: markets opened, information crossed borders faster, and blocs and organisations took on new work. The pressures are inequality between states, the cost of open markets for weaker economies, and the argument over who has the right to intervene.",
+          "ar": "بعد الحرب الباردة تصدرت قوة واحدة النظام، ويسمى النظام الذي تلاها جديدًا لأن قواعده أعيدت كتابتها: انفتحت الأسواق، وعبرت المعلومات الحدود أسرع، وأخذت التكتلات والمنظمات أعمالًا جديدة. والضغوط هي التفاوت بين الدول، وتكلفة الأسواق المفتوحة على الاقتصادات الأضعف، والخلاف على من يملك حق التدخل.",
+          "arz": "بعد الحرب الباردة قوة واحدة تصدرت النظام، والنظام اللي بعدها بيتسمى جديد لأن قواعده اتكتبت من أول وجديد: الأسواق اتفتحت، والمعلومات عدّت الحدود أسرع، والتكتلات والمنظمات خدت أعمال جديدة. والضغوط هي التفاوت بين الدول، وتكلفة الأسواق المفتوحة على الاقتصادات الأضعف، والخلاف على مين ليه حق التدخل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A map of the world in 1990 shows one military power with bases on several continents.",
+          "ar": "خريطة للعالم عام 1990 تظهر قوة عسكرية واحدة لها قواعد في عدة قارات.",
+          "arz": "خريطة للعالم سنة 1990 بتبين قوة عسكرية واحدة ليها قواعد في كذا قارة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A single centre of power defines the order.",
+          "ar": "مركز قوة واحد يحدد النظام.",
+          "arz": "مركز قوة واحد بيحدد النظام."
+        }
+      }
+    ],
+    "quizIds": [
+      "geography.prep3.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

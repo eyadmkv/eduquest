@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "geography.prep3.u1.l1.quiz",
+    "lessonId": "geography.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does political geography study?",
+          "ar": "ماذا تدرس الجغرافيا السياسية؟",
+          "arz": "الجغرافيا السياسية بتدرس إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The state as a piece of the earth, its land, people and borders",
+              "ar": "الدولة باعتبارها قطعة من الأرض وأرضها وسكانها وحدودها",
+              "arz": "الدولة كقطعة من الأرض وأرضها وسكانها وحدودها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The history of political parties",
+              "ar": "تاريخ الأحزاب السياسية",
+              "arz": "تاريخ الأحزاب السياسية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The laws of elections only",
+              "ar": "قوانين الانتخابات وحدها",
+              "arz": "قوانين الانتخابات بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The subject joins the state with the land it occupies.",
+          "ar": "العلم يربط الدولة بالأرض التي تشغلها.",
+          "arz": "العلم بيربط الدولة بالأرض اللي بتشغلها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which question belongs to the political scientist rather than the geographer?",
+          "ar": "أي سؤال ينتمي إلى عالم السياسة لا إلى الجغرافي؟",
+          "arz": "أنهي سؤال بتاع عالم السياسة مش الجغرافي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "How long is the border",
+              "ar": "كم يبلغ طول الحدود",
+              "arz": "طول الحدود كام"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Where do the people cluster",
+              "ar": "أين يتجمع السكان",
+              "arz": "السكان بيتجمعوا فين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Who holds power and how is it used",
+              "ar": "من يملك السلطة وكيف تُستخدم",
+              "arz": "مين عنده السلطة وإزاي بتتستخدم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Power is the subject of political science, position of geography.",
+          "ar": "السلطة موضوع العلوم السياسية، والموقع موضوع الجغرافيا.",
+          "arz": "السلطة موضوع العلوم السياسية، والموقع موضوع الجغرافيا."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does the state sit at the meeting point of the two fields?",
+          "ar": "لماذا تقع الدولة عند نقطة التقاء العلمين؟",
+          "arz": "ليه الدولة بتقع عند نقطة التقاء العلمين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it keeps written records",
+              "ar": "لأنها تحفظ سجلات مكتوبة",
+              "arz": "لأنها بتحفظ سجلات مكتوبة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it is both a territory and an authority",
+              "ar": "لأنها أرض وسلطة معًا",
+              "arz": "لأنها أرض وسلطة مع بعض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it has a large population",
+              "ar": "لأن سكانها كثيرون",
+              "arz": "لأن سكانها كتير"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The state joins land to authority, so both fields study it.",
+          "ar": "الدولة تضم الأرض إلى السلطة فيدرسها العلمان.",
+          "arz": "الدولة بتضم الأرض للسلطة فالعلمين بيدرسوها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u2.l1.quiz",
+    "lessonId": "geography.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is not one of the four elements of a state?",
+          "ar": "أي مما يأتي ليس من مقومات الدولة الأربعة؟",
+          "arz": "أنهي واحد من دول مش من مقومات الدولة الأربعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A defined territory",
+              "ar": "إقليم محدد",
+              "arz": "إقليم محدد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Sovereignty",
+              "ar": "سيادة",
+              "arz": "سيادة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A common religion",
+              "ar": "دين واحد مشترك",
+              "arz": "دين واحد مشترك"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The four elements are people, territory, government and sovereignty.",
+          "ar": "المقومات الأربعة هي الشعب والإقليم والحكومة والسيادة.",
+          "arz": "المقومات الأربعة هي الشعب والإقليم والحكومة والسيادة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does sovereignty mean for a state?",
+          "ar": "ماذا تعني السيادة للدولة؟",
+          "arz": "السيادة معناها إيه للدولة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That its population keeps growing",
+              "ar": "أن يستمر سكانها في النمو",
+              "arz": "إن سكانها بيفضلوا يزيدوا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That no outside power rules inside its borders",
+              "ar": "ألا يحكم داخل حدودها سلطان خارجي",
+              "arz": "إن مافيش سلطة برة بتحكم جوه حدودها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That it has the largest army in its region",
+              "ar": "أن يكون لها أكبر جيش في إقليمها",
+              "arz": "إن عندها أكبر جيش في إقليمها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Sovereignty is authority that admits no superior inside the territory.",
+          "ar": "السيادة سلطة لا تعترف بسلطان أعلى داخل الإقليم.",
+          "arz": "السيادة سلطة مابتعرتفش بسلطة أعلى جوه الإقليم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where does a federal state differ from a simple one?",
+          "ar": "أين تختلف الدولة الاتحادية عن البسيطة؟",
+          "arz": "الدولة الاتحادية بتختلف عن البسيطة في إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The parts hold some legislative powers of their own",
+              "ar": "تملك الأجزاء بعض سلطات التشريع",
+              "arz": "الأجزاء بتملك بعض سلطات التشريع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It has no constitution at all",
+              "ar": "ليس لها دستور أصلًا",
+              "arz": "مالهاش دستور خالص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its people are not counted",
+              "ar": "لا يُحصى سكانها",
+              "arz": "سكانها مابيتحسبوش"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Federalism distributes legislative power between the union and the parts.",
+          "ar": "الفدرالية توزع سلطة التشريع بين الاتحاد والأجزاء.",
+          "arz": "الفدرالية بتوزع سلطة التشريع بين الاتحاد والأجزاء."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u2.l2.quiz",
+    "lessonId": "geography.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is a natural base of state power?",
+          "ar": "أي مما يأتي من المقومات الطبيعية لقوة الدولة؟",
+          "arz": "أنهي واحد من دول من المقومات الطبيعية لقوة الدولة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The type of government",
+              "ar": "نوع الحكومة",
+              "arz": "نوع الحكومة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Position on trade routes",
+              "ar": "الموقع على طرق التجارة",
+              "arz": "الموقع على طرق التجارة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The level of education",
+              "ar": "مستوى التعليم",
+              "arz": "مستوى التعليم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Position and resources are given by the land itself.",
+          "ar": "الموقع والموارد تمنحهما الأرض نفسها.",
+          "arz": "الموقع والموارد الأرض نفسها بتديهم."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A state has a very long narrow shape. What problem does this create?",
+          "ar": "لدولة شكل طويل ضيق جدًا. ما المشكلة التي يخلقها ذلك؟",
+          "arz": "دولة شكلها طويل ضيق جدًا. ده بيعمل مشكلة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its parts are hard to govern and defend together",
+              "ar": "يصعب حكم أجزائها والدفاع عنها معًا",
+              "arz": "صعب حكم أجزاها والدفاع عنها مع بعض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It cannot have a capital city",
+              "ar": "لا يمكن أن يكون لها عاصمة",
+              "arz": "ماينفعش يبقى ليها عاصمة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It must be landlocked",
+              "ar": "يجب أن تكون داخلية",
+              "arz": "لازم تكون داخلية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Distance along a narrow shape strains transport and defence.",
+          "ar": "الامتداد في شكل ضيق يرهق النقل والدفاع.",
+          "arz": "الامتداد في شكل ضيق بيتعب النقل والدفاع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can a smaller state be stronger than a larger one?",
+          "ar": "لماذا قد تكون دولة أصغر أقوى من دولة أكبر؟",
+          "arz": "ليه دولة أصغر ممكن تبقى أقوى من دولة أكبر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because area alone decides power",
+              "ar": "لأن المساحة وحدها تحدد القوة",
+              "arz": "لأن المساحة بس بتحدد القوة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because small states have no borders",
+              "ar": "لأن الدول الصغيرة بلا حدود",
+              "arz": "لأن الدول الصغيرة مالهاش حدود"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because position, climate and resources may favour it",
+              "ar": "لأن الموقع والمناخ والموارد قد تكون في صالحها",
+              "arz": "لأن الموقع والمناخ والموارد ممكن يكونوا في صالحها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Area is one base among several, not the measure of power.",
+          "ar": "المساحة مقوم واحد بين عدة، وليست مقياس القوة.",
+          "arz": "المساحة مقوم واحد بين كذا واحد، ومش مقياس القوة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u2.l3.quiz",
+    "lessonId": "geography.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a human base of state power?",
+          "ar": "أي مما يأتي مقوم بشري لقوة الدولة؟",
+          "arz": "أنهي واحد من دول مقوم بشري لقوة الدولة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The skill of the workforce",
+              "ar": "مهارة القوى العاملة",
+              "arz": "مهارة القوى العاملة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The length of the coast",
+              "ar": "طول الساحل",
+              "arz": "طول الساحل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The height of the mountains",
+              "ar": "ارتفاع الجبال",
+              "arz": "ارتفاع الجبال"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Skill belongs to people, not to the land.",
+          "ar": "المهارة صفة الناس لا الأرض.",
+          "arz": "المهارة صفة الناس مش الأرض."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a large population without training add to power?",
+          "ar": "ماذا يضيف العدد الكبير بلا تدريب إلى القوة؟",
+          "arz": "العدد الكبير من غير تدريب بيضيف إيه للقوة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A great deal, because numbers alone decide",
+              "ar": "كثيرًا، لأن العدد وحده يحكم",
+              "arz": "كتير، لأن العدد بس بيحكم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Nothing at all, because population is ignored",
+              "ar": "لا شيء، لأن السكان لا يُحسبون",
+              "arz": "ولا حاجة، لأن السكان مابيتحسبوش"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Little, because numbers without skill produce little",
+              "ar": "قليلًا، لأن الأعداد بلا مهارة تنتج قليلًا",
+              "arz": "قليل، لأن الأعداد من غير مهارة بتنتج قليل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Numbers become power through work and skill.",
+          "ar": "الأعداد تصير قوة بالعمل والمهارة.",
+          "arz": "الأعداد بتبقى قوة بالشغل والمهارة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does making its own technology matter to a state?",
+          "ar": "لماذا يهم الدولة أن تصنع تقنيتها بنفسها؟",
+          "arz": "ليه يهم الدولة إنها تصنع تقنيتها بنفسها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It ends the need for education",
+              "ar": "ينهي الحاجة إلى التعليم",
+              "arz": "بينهي الحاجة للتعليم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It reduces dependence on others",
+              "ar": "يقلل اعتمادها على غيرها",
+              "arz": "بيقلل اعتمادها على غيرها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It removes the need for trade",
+              "ar": "يلغي الحاجة إلى التجارة",
+              "arz": "بيلغي الحاجة للتجارة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Producing tools and skills at home lowers reliance abroad.",
+          "ar": "إنتاج الأدوات والمهارات محليًا يقلل الاعتماد الخارجي.",
+          "arz": "إنتاج الأدوات والمهارات محليًا بيقلل الاعتماد الخارجي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u2.l4.quiz",
+    "lessonId": "geography.prep3.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In a parliamentary system, to whom does the government answer?",
+          "ar": "في النظام البرلماني، أمام من تكون الحكومة مسؤولة؟",
+          "arz": "في النظام البرلماني، الحكومة مسؤولة قدام مين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The army",
+              "ar": "الجيش",
+              "arz": "الجيش"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The courts alone",
+              "ar": "المحاكم وحدها",
+              "arz": "المحاكم بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The parliament",
+              "ar": "البرلمان",
+              "arz": "البرلمان"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The government stands or falls with parliamentary confidence.",
+          "ar": "الحكومة تقوم وتسقط بثقة البرلمان.",
+          "arz": "الحكومة بتقوم وبتقع بثقة البرلمان."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a list electoral system give?",
+          "ar": "ماذا يعطي نظام القوائم الانتخابي؟",
+          "arz": "نظام القوائم بيدي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Seats by the age of the candidate",
+              "ar": "مقاعد بحسب سن المرشح",
+              "arz": "مقاعد حسب سن المرشح"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Seats in proportion to votes",
+              "ar": "مقاعد بنسبة الأصوات",
+              "arz": "مقاعد بنسبة الأصوات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One seat to the leading district only",
+              "ar": "مقعدًا واحدًا للدائرة المتقدمة فقط",
+              "arz": "مقعد واحد للدايرة المتقدمة بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Proportional systems translate vote share into seat share.",
+          "ar": "النظم النسبية تحول نسبة الأصوات إلى نسبة المقاعد.",
+          "arz": "النظم النسبية بتحول نسبة الأصوات لنسبة المقاعد."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What separates a presidential from a parliamentary system?",
+          "ar": "ما الذي يفصل النظام الرئاسي عن البرلماني؟",
+          "arz": "إيه اللي بيفصل الرئاسي عن البرلماني؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Whether the head of government is separate from the legislature",
+              "ar": "هل رئيس الحكومة منفصل عن السلطة التشريعية",
+              "arz": "هل رئيس الحكومة منفصل عن السلطة التشريعية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The size of the country",
+              "ar": "حجم الدولة",
+              "arz": "حجم الدولة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The number of parties allowed",
+              "ar": "عدد الأحزاب المسموح بها",
+              "arz": "عدد الأحزاب المسموح بيها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The relation between the executive and the legislature is the test.",
+          "ar": "العلاقة بين السلطة التنفيذية والتشريعية هي المعيار.",
+          "arz": "العلاقة بين التنفيذية والتشريعية هي المعيار."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u3.l1.quiz",
+    "lessonId": "geography.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a political boundary?",
+          "ar": "ما الحد السياسي؟",
+          "arz": "الحد السياسي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The middle of a river only",
+              "ar": "وسط النهر فقط",
+              "arz": "وسط النهر بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The line separating the authority of one state from another",
+              "ar": "الخط الفاصل بين سلطة دولة وسلطة أخرى",
+              "arz": "الخط الفاصل بين سلطة دولة وسلطة تانية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A line drawn inside a city",
+              "ar": "خط يُرسم داخل مدينة",
+              "arz": "خط بيترسم جوه مدينة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It separates authorities, and with them laws and administration.",
+          "ar": "يفصل السلطات ومن ثم القوانين والإدارة.",
+          "arz": "بيفصل السلطات ومن ثم القوانين والإدارة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a function of a political boundary?",
+          "ar": "أي مما يأتي من وظائف الحد السياسي؟",
+          "arz": "أنهي واحد من دول من وظايف الحد السياسي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Controlling the movement of people and goods",
+              "ar": "ضبط حركة الناس والبضائع",
+              "arz": "ضبط حركة الناس والبضايع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Setting the price of land",
+              "ar": "تحديد سعر الأرض",
+              "arz": "تحديد سعر الأرض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Choosing the language of the state",
+              "ar": "اختيار لغة الدولة",
+              "arz": "اختيار لغة الدولة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Boundaries are gates as well as lines.",
+          "ar": "الحدود بوابات وليست خطوطًا فقط.",
+          "arz": "الحدود بوابات ومش خطوط بس."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a boundary that ignores the people across it cause conflict?",
+          "ar": "لماذا يسبب الحد الذي يتجاهل من يعيشون عبره نزاعًا؟",
+          "arz": "ليه الحد اللي بيتجاهل الناس اللي عايشين عبره بيعمل نزاع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it is too short",
+              "ar": "لأنه قصير جدًا",
+              "arz": "لأنه قصير جدًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it is not marked on maps",
+              "ar": "لأنه غير مرسوم على الخرائط",
+              "arz": "لأنه مش مرسوم على الخرايط"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It divides one community between two authorities",
+              "ar": "لأنه يقسم جماعة واحدة بين سلطتين",
+              "arz": "لأنه بيقسم جماعة واحدة بين سلطتين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A line through a living community splits its ties and its work.",
+          "ar": "الخط عبر جماعة حية يمزق صلاتها وعملها.",
+          "arz": "الخط عبر جماعة حية بيمزق صلاتها وشغلها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u3.l2.quiz",
+    "lessonId": "geography.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A boundary drawn along a line of latitude is what kind?",
+          "ar": "حد مرسوم على خط عرض. ما نوعه؟",
+          "arz": "حد مرسوم على خط عرض. نوعه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Artificial and geometric",
+              "ar": "وضعي هندسي",
+              "arz": "وضعي هندسي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Natural",
+              "ar": "طبيعي",
+              "arz": "طبيعي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ethnographic",
+              "ar": "اثني",
+              "arz": "اثني"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A latitude line is drawn by people, not by the land.",
+          "ar": "خط العرض يرسمه الناس لا الأرض.",
+          "arz": "خط العرض الناس بترسمه مش الأرض."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a river boundary cause trouble over time?",
+          "ar": "لماذا يسبب الحد النهري مشكلة بمرور الوقت؟",
+          "arz": "ليه الحد النهري بيعمل مشكلة مع الوقت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The river always dries up",
+              "ar": "النهر يجف دائمًا",
+              "arz": "النهر بيجف دايمًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The river has no banks",
+              "ar": "النهر بلا ضفاف",
+              "arz": "النهر مالهوش ضفاف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The river changes its course",
+              "ar": "النهر يغير مجراه",
+              "arz": "النهر بيغير مجراه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A moving feature makes a fixed line unstable.",
+          "ar": "الظاهرة المتحركة تجعل الخط الثابت غير مستقر.",
+          "arz": "الظاهرة المتحركة بتخلي الخط الثابت مش مستقر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does an ethnographic boundary follow?",
+          "ar": "ماذا يتبع الحد الاثني؟",
+          "arz": "الحد الاثني بيتبع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The crest of a mountain",
+              "ar": "قمة جبل",
+              "arz": "قمة جبل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The edge of a people or a language",
+              "ar": "حد شعب أو لغة",
+              "arz": "حد شعب ولا لغة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A line of longitude",
+              "ar": "خط طول",
+              "arz": "خط طول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It follows people rather than the land.",
+          "ar": "يتبع الناس لا الأرض.",
+          "arz": "بيتبع الناس مش الأرض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u3.l3.quiz",
+    "lessonId": "geography.prep3.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What added dozens of states to the map in Africa and Asia?",
+          "ar": "ما الذي أضاف عشرات الدول إلى الخريطة في أفريقيا وآسيا؟",
+          "arz": "إيه اللي ضاف عشرات الدول للخريطة في أفريقيا وآسيا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The founding of the United Nations",
+              "ar": "تأسيس الأمم المتحدة",
+              "arz": "تأسيس الأمم المتحدة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The building of the Suez Canal",
+              "ar": "حفر قناة السويس",
+              "arz": "حفر قناة السويس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The end of colonial rule",
+              "ar": "انتهاء الحكم الاستعماري",
+              "arz": "انتهاء الحكم الاستعماري"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Independence movements created the new states.",
+          "ar": "حركات الاستقلال أنشأت الدول الجديدة.",
+          "arz": "حركات الاستقلال عملت الدول الجديدة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which change reduced the number of states on the map?",
+          "ar": "أي تغير قلل عدد الدول على الخريطة؟",
+          "arz": "أنهي تغير قلل عدد الدول على الخريطة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The breakup of the Soviet Union",
+              "ar": "تفكك الاتحاد السوفيتي",
+              "arz": "تفكك الاتحاد السوفيتي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The union of the two German states",
+              "ar": "اتحاد الدولتين الألمانيتين",
+              "arz": "اتحاد الدولتين الألمانيتين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The breakup of Yugoslavia",
+              "ar": "تفكك يوغوسلافيا",
+              "arz": "تفكك يوغوسلافيا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Union merges, breakup multiplies.",
+          "ar": "الاتحاد يدمج والتفكك يضاعف.",
+          "arz": "الاتحاد بيدمج والتفكك بيضاعف."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a new boundary usually leave behind?",
+          "ar": "ماذا يترك الحد الجديد عادة؟",
+          "arz": "الحد الجديد بيسيب عادة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Minorities inside new borders and disputes over land",
+              "ar": "أقليات داخل حدود جديدة ونزاعات على الأرض",
+              "arz": "أقليات جوه حدود جديدة ونزاعات على الأرض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The end of all disputes",
+              "ar": "نهاية كل النزاعات",
+              "arz": "نهاية كل النزاعات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A single language for the region",
+              "ar": "لغة واحدة للإقليم",
+              "arz": "لغة واحدة للإقليم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "New boundaries separate communities that were joined.",
+          "ar": "الحدود الجديدة تفصل جماعات كانت متصلة.",
+          "arz": "الحدود الجديدة بتفصل جماعات كانت متصلة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u3.l4.quiz",
+    "lessonId": "geography.prep3.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is a dispute over a shared river political?",
+          "ar": "لماذا يكون النزاع على نهر مشترك سياسيًا؟",
+          "arz": "ليه النزاع على نهر مشترك سياسي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because rivers cross no borders",
+              "ar": "لأن الأنهار لا تعبر حدودًا",
+              "arz": "لأن الأنهار مابتعبرش حدود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it concerns sovereignty over a resource",
+              "ar": "لأنه يتعلق بالسيادة على مورد",
+              "arz": "لأنه بيتعلق بالسيادة على مورد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because water has no price",
+              "ar": "لأن الماء بلا ثمن",
+              "arz": "لأن الماية مالهاش تمن"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Control of the resource is an issue between states.",
+          "ar": "السيطرة على المورد مسألة بين الدول.",
+          "arz": "السيطرة على المورد مسألة بين الدول."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What keeps a state dependent when it sells raw materials and buys manufactures?",
+          "ar": "ما الذي يبقي الدولة تابعة حين تبيع المواد الخام وتشتري المصنوعات؟",
+          "arz": "إيه اللي بيخلي الدولة تابعة لما تبيع مواد خام وتشتري مصنوعات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An unequal exchange that favours the buyer of the raw material",
+              "ar": "تبادل غير متكافئ في صالح مشتري المادة الخام",
+              "arz": "تبادل غير متكافئ في صالح مشتري المادة الخام"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The small size of its population",
+              "ar": "صغر عدد سكانها",
+              "arz": "صغر عدد سكانها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The length of its coastline",
+              "ar": "طول سواحلها",
+              "arz": "طول سواحلها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The terms of trade keep the producer at the weaker end.",
+          "ar": "شروط التبادل تبقي المنتج في الطرف الأضعف.",
+          "arz": "شروط التبادل بتبقي المنتج في الطرف الأضعف."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a sanction?",
+          "ar": "ما هي العقوبات الاقتصادية؟",
+          "arz": "العقوبات الاقتصادية إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A tax inside one state",
+              "ar": "ضريبة داخل دولة واحدة",
+              "arz": "ضريبة جوه دولة واحدة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A kind of foreign loan",
+              "ar": "نوع من القروض الخارجية",
+              "arz": "نوع من القروض الخارجية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Economics used as a political weapon",
+              "ar": "اقتصاد يُستخدم سلاحًا سياسيًا",
+              "arz": "اقتصاد بيتستخدم سلاح سياسي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Sanctions are meant to change a political decision.",
+          "ar": "العقوبات تهدف إلى تغيير قرار سياسي.",
+          "arz": "العقوبات بتهدف لتغيير قرار سياسي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u3.l5.quiz",
+    "lessonId": "geography.prep3.u3.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When does a social problem become political?",
+          "ar": "متى تصير المشكلة الاجتماعية سياسية؟",
+          "arz": "إمتى المشكلة الاجتماعية بتبقى سياسية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When a state decision creates it or it threatens the state",
+              "ar": "حين ينشئها قرار دولة أو تهدد الدولة",
+              "arz": "لما قرار دولة يعملها ولا تهدد الدولة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When it concerns only one family",
+              "ar": "حين تتعلق بأسرة واحدة",
+              "arz": "لما تتعلق بأسرة واحدة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When it appears in newspapers",
+              "ar": "حين تظهر في الصحف",
+              "arz": "لما تظهر في الجرايد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The test is whether the state is the cause or the target.",
+          "ar": "المعيار هو هل الدولة سبب أو هدف.",
+          "arz": "المعيار هو هل الدولة سبب ولا هدف."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What usually drives large movements of refugees?",
+          "ar": "ما الذي يدفع عادة حركات اللاجئين الكبيرة؟",
+          "arz": "إيه اللي بيحرك عادة حركات اللاجئين الكبيرة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The price of houses",
+              "ar": "سعر المنازل",
+              "arz": "سعر البيوت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "School holidays",
+              "ar": "العطلات المدرسية",
+              "arz": "الأجازات المدرسية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "War and changes of boundaries",
+              "ar": "الحرب وتغير الحدود",
+              "arz": "الحرب وتغير الحدود"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Refugees move when safety inside the border fails.",
+          "ar": "يرحل اللاجئون حين تنهار السلامة داخل الحدود.",
+          "arz": "اللاجئين بيرحلوا لما السلامة جوه الحدود بتقع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is a fast growing population a political matter?",
+          "ar": "لماذا يعد النمو السكاني السريع مسألة سياسية؟",
+          "arz": "ليه النمو السكاني السريع مسألة سياسية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it ends trade",
+              "ar": "لأنه ينهي التجارة",
+              "arz": "لأنه بينهي التجارة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the state must supply the schools and jobs it needs",
+              "ar": "لأن الدولة عليها توفير المدارس والوظائف اللازمة",
+              "arz": "لأن الدولة عليها توفر المدارس والوظايف اللازمة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it changes the weather",
+              "ar": "لأنه يغير الطقس",
+              "arz": "لأنه بيغير الطقس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Growth becomes a problem when services fall behind it.",
+          "ar": "يصير النمو مشكلة حين تتخلف عنه الخدمات.",
+          "arz": "النمو بيبقى مشكلة لما الخدمات تتأخر عنه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u4.l1.quiz",
+    "lessonId": "geography.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the first step in economic integration?",
+          "ar": "ما الخطوة الأولى في التكامل الاقتصادي؟",
+          "arz": "الخطوة الأولى في التكامل الاقتصادي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A single currency for members",
+              "ar": "عملة واحدة للأعضاء",
+              "arz": "عملة واحدة للأعضاء"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One parliament for members",
+              "ar": "برلمان واحد للأعضاء",
+              "arz": "برلمان واحد للأعضاء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A free trade area between members",
+              "ar": "منطقة تجارة حرة بين الأعضاء",
+              "arz": "منطقة تجارة حرة بين الأعضاء"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Integration begins by lowering barriers among members.",
+          "ar": "يبدأ التكامل بتخفيض الحواجز بين الأعضاء.",
+          "arz": "التكامل بيبدأ بتقليل الحواجز بين الأعضاء."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a member of a customs union give up?",
+          "ar": "ماذا يتنازل عنه عضو الاتحاد الجمركي؟",
+          "arz": "عضو الاتحاد الجمركي بيتنازل عن إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The right to trade at all",
+              "ar": "حق التجارة أصلًا",
+              "arz": "حق التجارة خالص"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Some freedom in setting its own tariffs",
+              "ar": "بعض الحرية في رسم تعرفته",
+              "arz": "شوية حرية في رسم تعرفته"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its own population",
+              "ar": "سكانه",
+              "arz": "سكانه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A common tariff means one policy for all members.",
+          "ar": "التعرفة المشتركة تعني سياسة واحدة لكل الأعضاء.",
+          "arz": "التعرفة المشتركة معناها سياسة واحدة لكل الأعضاء."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a bloc give its members a stronger voice?",
+          "ar": "لماذا يمنح التكتل أعضاءه صوتًا أقوى؟",
+          "arz": "ليه التكتل بيدي أعضاه صوت أقوى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They negotiate in world trade as one large market",
+              "ar": "يتفاوضون في التجارة العالمية كسوق كبيرة واحدة",
+              "arz": "بيتفاوضوا في التجارة العالمية كسوق كبيرة واحدة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They share one army",
+              "ar": "يتشاركون جيشًا واحدًا",
+              "arz": "بيتشاركوا جيش واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They abandon their own languages",
+              "ar": "يتخلون عن لغاتهم",
+              "arz": "بيتخلوا عن لغاتهم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A large market carries more weight in a negotiation.",
+          "ar": "السوق الكبيرة تزن أكثر في التفاوض.",
+          "arz": "السوق الكبيرة بتوزن أكتر في التفاوض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u4.l2.quiz",
+    "lessonId": "geography.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a military alliance?",
+          "ar": "ما الحلف العسكري؟",
+          "arz": "الحلف العسكري إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A court for war crimes",
+              "ar": "محكمة لجرائم الحرب",
+              "arz": "محكمة لجرائم الحرب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A treaty of states promising to stand together against a threat",
+              "ar": "معاهدة دول تتعهد بالوقوف معًا أمام خطر",
+              "arz": "معاهدة دول بتتعهد بالوقوف مع بعض قدام خطر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A company that sells weapons",
+              "ar": "شركة تبيع أسلحة",
+              "arz": "شركة بتبيع أسلحة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "An alliance is a promise of mutual support.",
+          "ar": "الحلف وعد بالدعم المتبادل.",
+          "arz": "الحلف وعد بالدعم المتبادل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which two blocs faced each other in the cold war?",
+          "ar": "أي كتلتين تواجهتا في الحرب الباردة؟",
+          "arz": "أنهي كتلتين اتواجهوا في الحرب الباردة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The North Atlantic alliance and the Warsaw pact",
+              "ar": "حلف شمال الأطلسي وحلف وارسو",
+              "arz": "حلف شمال الأطلسي وحلف وارسو"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The European Union and the Gulf Council",
+              "ar": "الاتحاد الأوروبي ومجلس الخليج",
+              "arz": "الاتحاد الأوروبي ومجلس الخليج"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Arab League and the United Nations",
+              "ar": "جامعة الدول العربية والأمم المتحدة",
+              "arz": "جامعة الدول العربية والأمم المتحدة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Each of the two cold war alliances answered the other.",
+          "ar": "كل حلف من حلفي الحرب الباردة رد على الآخر.",
+          "arz": "كل حلف من حلفي الحرب الباردة رد على التاني."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the main cost of joining an alliance?",
+          "ar": "ما التكلفة الرئيسية للانضمام إلى حلف؟",
+          "arz": "التكلفة الرئيسية للانضمام لحلف إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The loss of its own capital city",
+              "ar": "فقدان عاصمته",
+              "arz": "فقدان عاصمته"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The end of its trade",
+              "ar": "نهاية تجارته",
+              "arz": "نهاية تجارته"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A member may be drawn into a war it did not choose",
+              "ar": "قد يُجر العضو إلى حرب لم يخترها",
+              "arz": "ممكن العضو يتجر لحرب ما اختارهاش"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The promise binds the member to others decisions.",
+          "ar": "التعهد يربط العضو بقرارات غيره.",
+          "arz": "التعهد بيربط العضو بقرارات غيره."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u5.l1.quiz",
+    "lessonId": "geography.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does international law depend on to work?",
+          "ar": "على أي شيء يعتمد القانون الدولي ليعمل؟",
+          "arz": "القانون الدولي بيعتمد على إيه عشان يشتغل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The agreement of the states that accept it",
+              "ar": "موافقة الدول التي تقبله",
+              "arz": "موافقة الدول اللي بتقبله"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A world police force",
+              "ar": "قوة شرطة عالمية",
+              "arz": "قوة شرطة عالمية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The largest army alone",
+              "ar": "أكبر جيش وحده",
+              "arz": "أكبر جيش بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "There is no authority above the state unless it consents.",
+          "ar": "لا سلطة فوق الدولة إلا برضاها.",
+          "arz": "مافيش سلطة فوق الدولة إلا برضاها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the work of diplomacy?",
+          "ar": "ما عمل الدبلوماسية؟",
+          "arz": "شغل الدبلوماسية إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Collecting taxes abroad",
+              "ar": "جمع الضرائب في الخارج",
+              "arz": "جمع الضرايب في الخارج"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Setting the budget of other states",
+              "ar": "وضع ميزانية الدول الأخرى",
+              "arz": "وضع ميزانية الدول التانية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Managing relations through ambassadors and negotiation",
+              "ar": "إدارة العلاقات بالسفراء والتفاوض",
+              "arz": "إدارة العلاقات بالسفراء والتفاوض"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Diplomacy is the everyday channel between states.",
+          "ar": "الدبلوماسية القناة اليومية بين الدول.",
+          "arz": "الدبلوماسية القناة اليومية بين الدول."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the balance of power mean?",
+          "ar": "ماذا يعني توازن القوى؟",
+          "arz": "توازن القوى معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Power is divided inside one state",
+              "ar": "السلطة موزعة داخل دولة",
+              "arz": "السلطة موزعة جوه دولة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "States hold one another in check",
+              "ar": "تمسك الدول بعضها ببعض",
+              "arz": "الدول بتمسك بعضها ببعض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One state rules all the others",
+              "ar": "دولة تحكم كل غيرها",
+              "arz": "دولة بتحكم كل غيرها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The balance keeps any one state from dominating.",
+          "ar": "التوازن يمنع دولة من التسلط.",
+          "arz": "التوازن بيمنع دولة من التسلط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geography.prep3.u5.l2.quiz",
+    "lessonId": "geography.prep3.u5.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is meant by a unipolar world?",
+          "ar": "ما المقصود بعالم أحادي القطب؟",
+          "arz": "عالم أحادي القطب معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two equal blocs face each other",
+              "ar": "كتلتان متساويتان تتواجهان",
+              "arz": "كتلتين متساويتين بيتواجهوا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "No state has any power",
+              "ar": "لا قوة لأي دولة",
+              "arz": "مافيش قوة لأي دولة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One power stands at the top of the system",
+              "ar": "قوة واحدة تتصدر النظام",
+              "arz": "قوة واحدة بتتصدر النظام"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A single centre of power defines the order.",
+          "ar": "مركز قوة واحد يحدد النظام.",
+          "arz": "مركز قوة واحد بيحدد النظام."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is globalisation in this context?",
+          "ar": "ما العولمة في هذا السياق؟",
+          "arz": "العولمة في السياق ده إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The end of international trade",
+              "ar": "نهاية التجارة الدولية",
+              "arz": "نهاية التجارة الدولية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The widening flow of trade, money and information across borders",
+              "ar": "اتساع تدفق التجارة والمال والمعلومات عبر الحدود",
+              "arz": "اتساع تدفق التجارة والفلوس والمعلومات عبر الحدود"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The closing of every border",
+              "ar": "إغلاق كل الحدود",
+              "arz": "قفل كل الحدود"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Globalisation is the growth of cross border flows.",
+          "ar": "العولمة نمو التدفقات عبر الحدود.",
+          "arz": "العولمة نمو التدفقات عبر الحدود."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the main role of the United Nations in the new order?",
+          "ar": "ما الدور الرئيسي للأمم المتحدة في النظام الجديد؟",
+          "arz": "الدور الرئيسي للأمم المتحدة في النظام الجديد إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A forum for states and a keeper of peace operations",
+              "ar": "منبر للدول وحافظ لعمليات السلام",
+              "arz": "منبر للدول وحافظ لعمليات السلام"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The government of the world",
+              "ar": "حكومة العالم",
+              "arz": "حكومة العالم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A military alliance only",
+              "ar": "حلف عسكري فقط",
+              "arz": "حلف عسكري بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The organisation meets states and runs peace work.",
+          "ar": "المنظمة تجمع الدول وتدير أعمال السلام.",
+          "arz": "المنظمة بتجمع الدول وبتدير أعمال السلام."
+        }
+      }
+    ]
+  }
+]
