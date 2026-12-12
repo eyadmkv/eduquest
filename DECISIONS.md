@@ -122,6 +122,21 @@ rather than in a string review.
   gets one motion model, not two.
 - **Owner / approver:** Product owner (visual direction); implementation by the build agent.
 
+### D-016 — Accessibility is checked by the test suite, not by review
+- **Status:** Accepted
+- **Date:** 2026-12-12
+- **Context:** There is no device or emulator in the build environment, so a manual TalkBack pass
+  cannot happen here. Accessibility work that is only read through by a person rots on the next
+  change.
+- **Options considered:** Wait for a device pass; add assertions to the existing screenshot suite;
+  both.
+- **Decision:** Both. Every capture now fails when a clickable node has no text, content
+  description or state description, and answer rows, progress rails, feedback and switches expose
+  their state through semantics. The spoken pass stays on the release checklist.
+- **Consequences:** Unlabelled controls break the build instead of shipping. What this cannot prove
+  is the experience of hearing the app, so TESTPLAN still requires a device pass before release.
+- **Owner / approver:** Implementation by the build agent; device pass owed by the product owner.
+
 ## Decision record template
 
 ### D-XXX — Short decision title

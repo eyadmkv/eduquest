@@ -22,7 +22,7 @@ Exit: clean API 30+ debug build and CI baseline; product/content scope documente
 - [x] Persist onboarding state locally.
 - [x] Add editable learner preferences.
 - [~] Add English, Arabic, and Egyptian Arabic resources. (drafted, unreviewed: TRANSLATIONS.md)
-- [~] Test RTL, locale switching, process recreation, and large text. (RTL rendered; process recreation and large text not yet)
+- [~] Test RTL, locale switching, process recreation, and large text. (RTL and large text rendered at 1.5 and 2.0 with the breaks fixed; process recreation not yet)
 Acceptance: onboarding persists across restart; locale changes all UI strings; Arabic layout has no clipping/overlap.
 
 ## Phase 2 — Content model and offline storage
@@ -58,7 +58,7 @@ Acceptance: displayed totals reconcile with stored events; review suggestions ex
 - [ ] Refine expressive Material 3 system.
 - [~] Add loading/empty/error/success states. (loading, empty and error done; success states partly)
 - [ ] Add purposeful motion and reduced-motion consideration.
-- [ ] Complete TalkBack, keyboard, and switch-access review.
+- [~] Complete TalkBack, keyboard, and switch-access review. (semantics done: every action labelled, answer states and progress values exposed, feedback announced; a spoken device pass is still required)
 - [ ] Test compact and expanded layouts.
 - [ ] Test API 30 and current Android devices.
 - [ ] Profile startup, scrolling, and database operations.
