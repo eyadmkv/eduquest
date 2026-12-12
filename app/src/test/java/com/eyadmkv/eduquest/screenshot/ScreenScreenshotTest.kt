@@ -249,7 +249,7 @@ class ScreenScreenshotTest {
 
     @Test
     fun home() {
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText("Your subjects")
         capture("03-home")
     }
@@ -258,7 +258,7 @@ class ScreenScreenshotTest {
     fun learn() {
         val vm = LearnViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 LearnScreen(viewModel = vm, contentPadding = PaddingValues(0.dp), onOpenSubject = {}, onOpenSettings = {})
             }
         }
@@ -268,7 +268,7 @@ class ScreenScreenshotTest {
 
     @Test
     fun progress() {
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         composeRule.waitForIdle()
         openTab("Progress")
         waitForText("questions answered")
@@ -279,7 +279,7 @@ class ScreenScreenshotTest {
     fun quests() {
         val vm = QuestsViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 QuestsScreen(viewModel = vm, contentPadding = PaddingValues(0.dp))
             }
         }
@@ -291,7 +291,7 @@ class ScreenScreenshotTest {
     fun subjectDetail() {
         val vm = SubjectDetailViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 SubjectDetailScreen(
                     subjectId = subjectEndingWith(":math"),
                     viewModel = vm,
@@ -309,7 +309,7 @@ class ScreenScreenshotTest {
     fun lesson() {
         val vm = LessonViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 LessonScreen(lessonId = mathLesson, viewModel = vm, onBack = {}, onStartPractice = {})
             }
         }
@@ -321,7 +321,7 @@ class ScreenScreenshotTest {
     fun practiceQuestion() {
         val vm = QuizViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 QuizScreen(lessonId = mathLesson, viewModel = vm, onBack = {}, onFinished = {})
             }
         }
@@ -333,7 +333,7 @@ class ScreenScreenshotTest {
     fun practiceFeedback() {
         val vm = QuizViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 QuizScreen(lessonId = mathLesson, viewModel = vm, onBack = {}, onFinished = {})
             }
         }
@@ -351,7 +351,7 @@ class ScreenScreenshotTest {
     private fun captureAnsweredPractice(name: String) {
         val vm = QuizViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 QuizScreen(lessonId = mathLesson, viewModel = vm, onBack = {}, onFinished = {})
             }
         }
@@ -386,7 +386,7 @@ class ScreenScreenshotTest {
     private fun onboardingStep(step: Int, name: String, marker: String) {
         val vm = com.eyadmkv.eduquest.feature.onboarding.OnboardingViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 com.eyadmkv.eduquest.feature.onboarding.OnboardingFlow(viewModel = vm, onFinished = {})
             }
         }
@@ -398,7 +398,7 @@ class ScreenScreenshotTest {
 
     @Test
     fun splash() {
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { com.eyadmkv.eduquest.ui.component.SplashMock() } }
+        composeRule.setContent { TestTheme { com.eyadmkv.eduquest.ui.component.SplashMock() } }
         composeRule.waitForIdle()
         composeRule.onRoot().captureRoboImage("build/screenshots/25-splash.png")
     }
@@ -437,7 +437,7 @@ class ScreenScreenshotTest {
      */
     @Test
     fun settingsFromTheBottomBar() {
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText("Your subjects")
         openTab("Settings")
         // The first section is the language list; the reset row is further down the lazy list and
@@ -471,7 +471,7 @@ class ScreenScreenshotTest {
         )
         val vm = LearnViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 LearnScreen(viewModel = vm, contentPadding = PaddingValues(0.dp), onOpenSubject = {}, onOpenSettings = {})
             }
         }
@@ -515,7 +515,7 @@ class ScreenScreenshotTest {
     // ---- navigation motion: the frame in the middle of the transition ----
 
     private fun capturePushMid(name: String) {
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
         // Start the push from the Learn list: it shows every subject in the year in both
         // languages, so the same test drives English and Arabic without guessing a label.
@@ -537,7 +537,7 @@ class ScreenScreenshotTest {
     }
 
     private fun captureTabMid(name: String, tabRes: Int = com.eyadmkv.eduquest.R.string.nav_learn) {
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
         composeRule.mainClock.autoAdvance = false
         composeRule.onNodeWithText(app.getString(tabRes)).performClick()
@@ -585,7 +585,7 @@ class ScreenScreenshotTest {
 
     /** Home as a switch target: from Learn back to the start tab, caught mid fade-through. */
     private fun captureHomeSwitch(name: String) {
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
         openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
         composeRule.waitUntil(15_000) {
@@ -610,7 +610,7 @@ class ScreenScreenshotTest {
     /** First frames of the subject screen after tapping a row: shows its loading shape. */
     @Test
     fun subjectFirstFrames() {
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
         openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
         composeRule.waitUntil(15_000) {
@@ -628,7 +628,7 @@ class ScreenScreenshotTest {
     @Test
     fun readingSkeletons() {
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 androidx.compose.foundation.layout.Row(
                     androidx.compose.ui.Modifier.fillMaxSize(),
                     horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(4.dp),
@@ -652,7 +652,7 @@ class ScreenScreenshotTest {
     /** Cold start: Home's own first load is held open, so the real loading branch is framed. */
     private fun captureHomeColdStart(name: String) {
         com.eyadmkv.eduquest.core.DebugHooks.loadDelayMs = 60_000
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         // Wait until the start destination has resolved and Home is showing its own loading shape.
         composeRule.waitUntil(15_000) {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("skeleton"))
@@ -671,7 +671,7 @@ class ScreenScreenshotTest {
     /** A failed load on the real screen, then a Retry that recovers once the fault is gone. */
     private fun captureHomeError(name: String) {
         com.eyadmkv.eduquest.core.DebugHooks.failLoads = true
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.error_load_title))
         assertEveryActionIsLabelled()
         assertEveryActionIsReachable()
@@ -691,7 +691,7 @@ class ScreenScreenshotTest {
 
     /** A failed load on a tab: the tab's own view model is created after the fault is set. */
     private fun captureTabError(name: String, tabRes: Int) {
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
         com.eyadmkv.eduquest.core.DebugHooks.failLoads = true
         openTab(app.getString(tabRes))
@@ -718,7 +718,7 @@ class ScreenScreenshotTest {
     /** Failed loads on the three screens a learner reads and answers on, composed directly. */
     private fun captureDetailError(name: String, content: @androidx.compose.runtime.Composable () -> Unit) {
         com.eyadmkv.eduquest.core.DebugHooks.failLoads = true
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { content() } }
+        composeRule.setContent { TestTheme { content() } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.error_load_title))
         assertEveryActionIsLabelled()
         assertEveryActionIsReachable()
@@ -744,7 +744,7 @@ class ScreenScreenshotTest {
 
     /** The pop: the destination leaves towards the end edge and the list returns from the start. */
     private fun capturePopMid(name: String) {
-        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
         openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
         composeRule.waitUntil(15_000) {
@@ -788,7 +788,7 @@ class ScreenScreenshotTest {
             session.id
         }
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 ResultScreen(sessionId = sessionId, viewModel = vm, onRetry = {}, onBackToSubject = {})
             }
         }
@@ -804,7 +804,7 @@ class ScreenScreenshotTest {
     fun packRemovalAsksFirst() {
         val vm = ContentPacksViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 com.eyadmkv.eduquest.feature.settings.ContentPacksScreen(viewModel = vm, onBack = {})
             }
         }
@@ -824,7 +824,7 @@ class ScreenScreenshotTest {
     fun settings() {
         val vm = SettingsViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 SettingsScreen(viewModel = vm, onBack = {}, onOpenPacks = {}, onOpenAbout = {}, onPreferencesChanged = {})
             }
         }
@@ -836,7 +836,7 @@ class ScreenScreenshotTest {
     fun contentPacks() {
         val vm = ContentPacksViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 ContentPacksScreen(viewModel = vm, onBack = {})
             }
         }
@@ -852,7 +852,7 @@ class ScreenScreenshotTest {
         }
         val vm = LearnViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 LearnScreen(viewModel = vm, contentPadding = PaddingValues(0.dp), onOpenSubject = {}, onOpenSettings = {})
             }
         }
@@ -882,7 +882,7 @@ class ScreenScreenshotTest {
     private fun captureLargeText(scale: Float) {
         org.robolectric.RuntimeEnvironment.setFontScale(scale)
         try {
-            composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+            composeRule.setContent { TestTheme { EduQuestApp(container) } }
             waitForText("Your subjects")
             capture("15-home-large-text-$scale")
             openTab("Progress")
@@ -896,7 +896,7 @@ class ScreenScreenshotTest {
     @Test
     fun about() {
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 com.eyadmkv.eduquest.feature.about.AboutScreen(onBack = {})
             }
         }
@@ -908,7 +908,7 @@ class ScreenScreenshotTest {
     @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
     fun aboutArabicRtl() {
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 com.eyadmkv.eduquest.feature.about.AboutScreen(onBack = {})
             }
         }
@@ -943,7 +943,7 @@ class ScreenScreenshotTest {
         org.junit.Assert.assertEquals("subjects=" + subjects.map { it.id }, 10, subjects.size)
         val vm = LearnViewModel(container)
         composeRule.setContent {
-            EduQuestTheme(dynamicColor = false) {
+            TestTheme {
                 LearnScreen(viewModel = vm, contentPadding = PaddingValues(0.dp), onOpenSubject = {}, onOpenSettings = {})
             }
         }
@@ -951,4 +951,14 @@ class ScreenScreenshotTest {
         capture("19-learn-secondary-2-all-packs")
     }
 
+
+/** The same theme-and-Surface stack MainActivity installs, so a capture paints the device background. */
+@androidx.compose.runtime.Composable
+private fun TestTheme(content: @androidx.compose.runtime.Composable () -> Unit) {
+    EduQuestTheme(dynamicColor = false) {
+        androidx.compose.material3.Surface(modifier = androidx.compose.ui.Modifier.fillMaxSize(), color = androidx.compose.material3.MaterialTheme.colorScheme.background) {
+            content()
+        }
+    }
+}
 }

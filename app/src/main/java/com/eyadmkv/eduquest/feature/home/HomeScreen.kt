@@ -165,7 +165,10 @@ fun HomeScreen(
 
             state.reviewSuggestion?.let { suggestion ->
                 item {
-                    EduCard(accent = MaterialTheme.colorScheme.secondary) {
+                    EduCard(
+                        accent = MaterialTheme.colorScheme.secondary,
+                        onClick = { onOpenSubject(suggestion.subjectId) },
+                    ) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Icon(
                                 AppIcons.Refresh,

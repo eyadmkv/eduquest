@@ -118,6 +118,7 @@ fun ProgressScreen(
     viewModel: ProgressViewModel,
     contentPadding: PaddingValues,
     onPractise: (String) -> Unit,
+    onOpenSubject: (String) -> Unit = {},
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val summary = state.summary
@@ -223,7 +224,10 @@ fun ProgressScreen(
         if (summary.reviewSuggestions.isNotEmpty()) {
             item { SectionHeader(stringResource(R.string.progress_review_title)) }
             items(summary.reviewSuggestions, key = { it.unitId }) { suggestion ->
-                EduCard(accent = MaterialTheme.colorScheme.secondary) {
+                EduCard(
+                    accent = MaterialTheme.colorScheme.secondary,
+                    onClick = { onOpenSubject(suggestion.subjectId) },
+                ) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Icon(
                             AppIcons.Refresh,

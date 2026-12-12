@@ -176,6 +176,7 @@ fun EduQuestApp(container: AppContainer) {
                         viewModel = vm,
                         contentPadding = padding,
                         onPractise = { lessonId -> navController.navigate(Routes.quiz(lessonId)) },
+                        onOpenSubject = { subjectId -> navController.navigate(Routes.subject(subjectId)) },
                     )
                 }
             }

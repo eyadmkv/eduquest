@@ -59,7 +59,12 @@ class MainActivity : AppCompatActivity() {
 
         setContent {
             EduQuestTheme {
-                Surface(modifier = Modifier.fillMaxSize()) {
+                // The page background, not the card surface: the subject, lesson and quiz routes sit
+                // outside MainShell's Scaffold, so without this they would show the card colour.
+                Surface(
+                    modifier = Modifier.fillMaxSize(),
+                    color = androidx.compose.material3.MaterialTheme.colorScheme.background,
+                ) {
                     EduQuestApp(container)
                 }
             }
