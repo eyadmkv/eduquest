@@ -489,7 +489,12 @@ class ScreenScreenshotTest {
         val locale = vm.state.value.contentLocale
         val question = vm.state.value.currentQuestion!!
         val wrong = question.options.first { it.id !in question.correctOptionIds }
-        composeRule.onNodeWithText(wrong.text.resolve(locale), useUnmergedTree = true).performClick()
+        // The rendered option carries bidi isolates around any fraction (BidiText.isolateFractions),
+        // so it is matched by its text rather than by an exact string equality.
+        composeRule.onNode(
+            androidx.compose.ui.test.hasText(wrong.text.resolve(locale), substring = true),
+            useUnmergedTree = true,
+        ).performClick()
         composeRule.onNodeWithText(app.getString(com.eyadmkv.eduquest.R.string.quiz_submit), useUnmergedTree = true).performClick()
         waitForResourceText(com.eyadmkv.eduquest.R.string.quiz_incorrect)
         composeRule.waitForIdle()
