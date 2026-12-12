@@ -1,5 +1,8 @@
 # EDUQUEST
 
+[![Android](https://github.com/eyadmkv/eduquest/actions/workflows/android.yml/badge.svg)](https://github.com/eyadmkv/eduquest/actions/workflows/android.yml)
+[![Release](https://github.com/eyadmkv/eduquest/actions/workflows/release.yml/badge.svg)](https://github.com/eyadmkv/eduquest/actions/workflows/release.yml)
+
 Native Android learning app for school students across primary, preparatory, and secondary stages. EDUQUEST combines structured learning and practice with motivating game mechanics.
 
 **Status:** application implemented through the learning flow. Content is demonstration content
@@ -19,6 +22,16 @@ and Room migration tests, none of which can run without a device or emulator.
 ```
 
 Screenshots are written to `app/build/screenshots/` by the test run.
+
+## Automation
+
+- `Android` runs on every push to main and every pull request: debug build, unit tests with the
+  render captures, lint, and the R8 release build. The captures are uploaded as artifacts, so the
+  screens can be looked at from a run without building anything.
+- `Release` runs when the version in `app/build.gradle.kts` changes and publishes an installable
+  APK as a GitHub release asset.
+- Release APKs are signed with the Android debug key: they install on a phone and they are not a
+  Play upload. RELEASE.md has the keystore step for when that changes.
 
 ## Stack
 - Kotlin, Jetpack Compose, Material 3 / Material You expressive

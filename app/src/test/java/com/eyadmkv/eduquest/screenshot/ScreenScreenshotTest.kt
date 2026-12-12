@@ -385,4 +385,17 @@ class ScreenScreenshotTest {
         capture("17-about")
     }
 
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun aboutArabicRtl() {
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                com.eyadmkv.eduquest.feature.about.AboutScreen(onBack = {})
+            }
+        }
+        composeRule.waitForIdle()
+        assertEveryActionIsLabelled()
+        composeRule.onRoot().captureRoboImage("build/screenshots/18-about-ar.png")
+    }
+
 }
