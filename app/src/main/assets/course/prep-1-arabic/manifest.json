@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.prep1.arabic.2026",
+  "packVersion": "1.0.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.preparatory-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "preparatory",
+  "gradeIds": [
+    "prep-1"
+  ],
+  "subjectIds": [
+    "arabic"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Arabic - Prep 1, Term 1",
+    "ar": "اللغة العربية - الصف الأول الإعدادي، الفصل الأول",
+    "arz": "اللغة العربية - أولى إعدادي، الترم الأول"
+  },
+  "notes": "Draft, original supplementary practice for Term 1 only. Source: Arabic_Prep1_T1.pdf in the Ministry library 2026/2027 Term 1 collection. Checked PDF contents pp. 5–6 and all 12 main lesson openings across units 1–3. The embedded grammar, spelling and writing strands have selected original exercises; listening lessons use read-aloud stand-ins rather than official audio. Does not include full literary passages, projects or the textbook review pages. Not an official textbook or Ministry-approved material. Term 2, book text, illustrations and exercises are not reproduced."
+}

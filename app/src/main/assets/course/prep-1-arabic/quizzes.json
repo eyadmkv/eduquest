@@ -1,0 +1,650 @@
+[
+  {
+    "id": "arabic.prep1.u1.l1.quiz",
+    "lessonId": "arabic.prep1.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which detail best supports a claim about inquiry?",
+          "ar": "أي تفصيل يسند فكرة الاستقصاء؟",
+          "arz": "أنهي تفصيلة تسند إن الطالب بحث في السؤال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Measuring and comparing results",
+              "ar": "قياس النتائج ومقارنتها",
+              "arz": "قاس النتايج وقارنها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The length of the student’s name",
+              "ar": "طول اسم الطالب",
+              "arz": "اسم الطالب طويل قد إيه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Reading as quickly as possible",
+              "ar": "القراءة بأقصى سرعة",
+              "arz": "يقرا بأسرع ما يقدر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Observation and comparison give a reason for the claim.",
+          "ar": "تسند الملاحظة والمقارنة الادعاء بدليل.",
+          "arz": "الملاحظة والمقارنة بيخلّوا للفكرة دليل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u1.l2.quiz",
+    "lessonId": "arabic.prep1.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which word is the direct object of «سأل المتطوّعُ جارَهُ»?",
+          "ar": "ما المفعول به في «سأل المتطوّعُ جارَهُ»؟",
+          "arz": "المفعول به في «سأل المتطوّعُ جارَهُ» إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "المتطوّعُ",
+              "ar": "المتطوّعُ",
+              "arz": "المتطوّعُ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "سألَ",
+              "ar": "سألَ",
+              "arz": "سألَ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "جارَهُ",
+              "ar": "جارَهُ",
+              "arz": "جارَهُ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The neighbor receives the action of asking.",
+          "ar": "الجار هو الذي وقع عليه السؤال.",
+          "arz": "الجار هو اللي المتطوّع سأله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u1.l3.quiz",
+    "lessonId": "arabic.prep1.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an augmented form of خ ر ج?",
+          "ar": "أي فعل مزيد من الجذر خ ر ج؟",
+          "arz": "أنهي واحد من خ ر ج وعليه حروف زيادة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "خَرَجَ",
+              "ar": "خَرَجَ",
+              "arz": "خَرَجَ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "استخرج",
+              "ar": "استخرج",
+              "arz": "استخرج"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "خرج",
+              "ar": "خرج",
+              "arz": "خرج"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The letters ا س ت are added to the root letters خ ر ج.",
+          "ar": "تزيد ا س ت على الحروف الأصلية خ ر ج.",
+          "arz": "ا س ت اتحطّوا زيادة على خ ر ج."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u1.l4.quiz",
+    "lessonId": "arabic.prep1.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What makes the image of the window relevant to belonging?",
+          "ar": "ما صلة صورة الشباك بالانتماء؟",
+          "arz": "صورة الشباك لها علاقة بالانتماء ليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It connects a place with a memory.",
+              "ar": "تصل المكان بذكرى.",
+              "arz": "بتربط المكان بذكرى."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It lists the street’s width.",
+              "ar": "تسجل عرض الشارع.",
+              "arz": "بتقول الشارع عرضه كام."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It names every person nearby.",
+              "ar": "تسمّي كل من حوله.",
+              "arz": "بتقول أسامي كل اللي حواليه."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The memory connects affection to a familiar place.",
+          "ar": "تربط الذكرى الشعور بمكان مألوف.",
+          "arz": "الذكرى بتوصل الإحساس بمكان الشخص عارفه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u2.l1.quiz",
+    "lessonId": "arabic.prep1.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which detail is an interpretation, not just object identification?",
+          "ar": "أي تفصيل تفسير وليس مجرد تعريف بالقطعة؟",
+          "arz": "أنهي تفصيلة بتفسّر حاجة، مش بس بتعرّف القطعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It was found at a marked place.",
+              "ar": "عُثر عليه في مكان محدد.",
+              "arz": "اتلاقى في مكان معروف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is made of clay.",
+              "ar": "صُنع من طين.",
+              "arz": "معمول من طين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It can help explain storage habits.",
+              "ar": "يساعد على فهم عادة التخزين.",
+              "arz": "بيفهمنا الناس كانوا بيخزنوا إزاي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "It links the object to an aspect of people’s lives.",
+          "ar": "يصل القطعة بجانب من حياة الناس.",
+          "arz": "بيقول القطعة تساعد تفهم إيه في حياة الناس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u2.l2.quiz",
+    "lessonId": "arabic.prep1.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which example is a doubled sound verb?",
+          "ar": "أي مثال فعل صحيح مضعف؟",
+          "arz": "أنهي فعل صحيح مضعّف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "رسم",
+              "ar": "رسم",
+              "arz": "رسم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "مدّ",
+              "ar": "مدّ",
+              "arz": "مدّ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "أخذ",
+              "ar": "أخذ",
+              "arz": "أخذ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The final two root radicals in مدد are the same.",
+          "ar": "الحرفان الأخيران من جذر مدد متماثلان.",
+          "arz": "الحرفين اللي في الآخر من مدد زي بعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u2.l3.quiz",
+    "lessonId": "arabic.prep1.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which verb is weak in the middle of its root?",
+          "ar": "أي الأفعال معتل الوسط؟",
+          "arz": "أنهي فعل حرف العلة في نص جذره؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "قال",
+              "ar": "قال",
+              "arz": "قال"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "وعد",
+              "ar": "وعد",
+              "arz": "وعد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "دعا",
+              "ar": "دعا",
+              "arz": "دعا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Its root is ق و ل, so the weak radical is medial.",
+          "ar": "جذر قال ق و ل، وحرف العلة في الوسط.",
+          "arz": "جذر «قال» ق و ل، فالواو في النص."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u2.l4.quiz",
+    "lessonId": "arabic.prep1.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the pair “plant” and “harvest” suggest?",
+          "ar": "بم يوحي اقتران الغرس والحصاد؟",
+          "arz": "الغرس والحصاد مع بعض بيوحوا بإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Every question needs a farm.",
+              "ar": "يحتاج كل سؤال إلى مزرعة.",
+              "arz": "كل سؤال محتاج مزرعة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Results always arrive immediately.",
+              "ar": "تظهر النتائج دائمًا على الفور.",
+              "arz": "النتيجة دايمًا بتظهر في ساعتها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Effort now can pay off later.",
+              "ar": "قد يثمر جهد الحاضر في المستقبل.",
+              "arz": "اللي بتتعب فيه دلوقتي ممكن يجيب نتيجة بعدين."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The image uses the wait between planting and harvest to show delayed results.",
+          "ar": "تستعين الصورة بالفترة بين الغرس والحصاد لتوضيح تأخر النتيجة.",
+          "arz": "الصورة استخدمت الوقت بين الزرع والحصاد عشان تبيّن إن النتيجة مش فورية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u3.l1.quiz",
+    "lessonId": "arabic.prep1.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which conclusion is best supported by the example?",
+          "ar": "أي خلاصة يؤيدها المثال أكثر؟",
+          "arz": "إيه أقرب درس للموقف ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ignore the issue when someone is struggling.",
+              "ar": "تجاهل المسألة عند تعثّر أحد.",
+              "arz": "لو حد بيواجه صعوبة سيب الموضوع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ask what happened before judging someone.",
+              "ar": "اسأل عما حدث قبل الحكم على الشخص.",
+              "arz": "اسأل إيه اللي حصل قبل ما تحكم على حد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Everyone should sit in the same place.",
+              "ar": "ليجلس الجميع في المكان نفسه.",
+              "arz": "كل الناس تقعد في نفس المكان."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Asking showed a reason that Nour’s first assumption missed.",
+          "ar": "كشف السؤال سببًا غاب عن ظن نور أول الأمر.",
+          "arz": "لما سألت عرفت سبب ماكانتش واخدة بالها منه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u3.l2.quiz",
+    "lessonId": "arabic.prep1.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the second object in «ظننتُ البحثَ مفيدًا»?",
+          "ar": "ما المفعول الثاني في «ظننتُ البحثَ مفيدًا»؟",
+          "arz": "المفعول التاني في «ظننتُ البحثَ مفيدًا» إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "مفيدًا",
+              "ar": "مفيدًا",
+              "arz": "مفيدًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "البحثَ",
+              "ar": "البحثَ",
+              "arz": "البحثَ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "ظننتُ",
+              "ar": "ظننتُ",
+              "arz": "ظننتُ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "مفيدًا completes the judgment about البحثَ.",
+          "ar": "تكمل «مفيدًا» الحكم على «البحثَ».",
+          "arz": "«مفيدًا» بتكمّل اللي ظنّه عن «البحثَ»."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u3.l3.quiz",
+    "lessonId": "arabic.prep1.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which correctly spells the passive verb meaning “was asked”?",
+          "ar": "أي صيغة صحيحة للمبني للمجهول من سأل؟",
+          "arz": "أنهي كتابة صحيحة للمبني للمجهول من سأل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "سُؤِلَ",
+              "ar": "سُؤِلَ",
+              "arz": "سُؤِلَ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "سُأِلَ",
+              "ar": "سُأِلَ",
+              "arz": "سُأِلَ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "سُئِلَ",
+              "ar": "سُئِلَ",
+              "arz": "سُئِلَ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Its medial kasrah takes priority over the preceding ḍammah.",
+          "ar": "كسرة الهمزة أقوى من ضمة ما قبلها.",
+          "arz": "الكسرة على الهمزة أقوى من الضمة اللي قبلها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep1.u3.l4.quiz",
+    "lessonId": "arabic.prep1.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What quality is the speaker asking for?",
+          "ar": "أي صفة تطلبها المتحدثة؟",
+          "arz": "هي بتطلب صفة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Fame",
+              "ar": "الشهرة",
+              "arz": "إننا نبقى مشهورين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Patience",
+              "ar": "الصبر",
+              "arz": "إننا نصبر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Silence",
+              "ar": "الصمت",
+              "arz": "إننا نسكت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The noun «صبرًا» names the quality asked for.",
+          "ar": "تسمّي كلمة «صبرًا» الصفة المطلوبة.",
+          "arz": "كلمة «صبرًا» هي اللي بتقول الصفة المطلوبة."
+        }
+      }
+    ]
+  }
+]

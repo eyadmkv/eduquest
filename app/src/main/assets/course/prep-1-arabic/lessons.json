@@ -1,0 +1,746 @@
+[
+  {
+    "id": "arabic.prep1.u1.l1",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Egypt, cradle of learning",
+      "ar": "مصر مهد العلم",
+      "arz": "مصر مهد للعلم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Listen for a claim and a supporting example."
+      ],
+      "ar": [
+        "استمع للادعاء والمثال المؤيد له."
+      ],
+      "arz": [
+        "اسمع عشان تطلّع الفكرة والمثال اللي بيسندها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In listening work, catch the central claim on the first pass. On a second pass, record one concrete detail that supports it. A famous person’s name is not, by itself, an explanation of their contribution.",
+          "ar": "التقط الفكرة المحورية في الاستماع الأول. وفي الثاني دوّن تفصيلًا محددًا يؤيدها. ولا يفسر الاسم المشهور وحده أثر صاحبه.",
+          "arz": "في أول مرة اسمع الفكرة الكبيرة. في التانية اكتب تفصيلة تسندها. اسم شخص مشهور لوحده مش شرح لإسهامه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Read aloud this original example: a student takes a vague question about water use, measures the amount collected from two taps and explains the result to their class. Which action makes the account about inquiry rather than fame?",
+          "ar": "اقرأ هذا المثال المؤلف بصوت عالٍ: حوّل طالب سؤالًا عامًا عن استخدام المياه إلى قياس للماء الخارج من صنبورين وشرح النتيجة لفصله. أي تصرف يجعل المثال عن الاستقصاء لا الشهرة؟",
+          "arz": "اقرا المثال بصوت: طالب عنده سؤال عام عن استخدام الماية، فقاس اللي نزل من حنفيتين وشرح النتيجة للفصل. أنهي حركة بتبيّن إن ده بحث مش شهرة؟"
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Observation and comparison give a reason for the claim.",
+          "ar": "تسند الملاحظة والمقارنة الادعاء بدليل.",
+          "arz": "الملاحظة والمقارنة بيخلّوا للفكرة دليل."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u1.l2",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "An Egyptian legend: Ahmed Mansi",
+      "ar": "أسطورة مصرية (البطل أحمد منسي)",
+      "arz": "أسطورة مصرية عن أحمد منسي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish transitive and intransitive verbs and apply one medial hamza rule."
+      ],
+      "ar": [
+        "ميّز اللازم من المتعدي وطبّق قاعدة للهمزة المتوسطة."
+      ],
+      "arz": [
+        "فرّق اللازم والمتعدي وجرّب قاعدة للهمزة في نص الكلمة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "When reading a profile, separate an action from a judgment about it. In grammar, an intransitive verb is complete with its subject, while a transitive one can take a direct object. In common cases, a medial hamza is written on alif when fatḥah is the stronger of its vowel and the preceding vowel.",
+          "ar": "في قراءة السيرة، افصل الفعل عن الحكم عليه. يكتفي الفعل اللازم بفاعله، والمتعدي ينصب مفعولًا به. وفي الحالات الشائعة تُكتب الهمزة المتوسطة على الألف إذا كانت الفتحة أقوى الحركتين، حركتها وحركة ما قبلها.",
+          "arz": "وإنت بتقرا عن شخص، فرّق بين تصرّفه ووصفنا له. اللازم يكفيه الفاعل، والمتعدي ياخد مفعول. وللهمزة في النص، في الحالات المعتادة بنحطّها على ألف لو الفتحة أقوى حركتين: بتاعتها واللي قبلها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In «جلسَ المتطوّعُ» the verb does not need an object. In «سألَ المتطوّعُ جارَهُ» the neighbor is the object and the medial hamza of سأل is on alif. In a practice CV, list roles and actions instead of praise words alone.",
+          "ar": "في «جلسَ المتطوّعُ» لا مفعول به. وفي «سألَ المتطوّعُ جارَهُ» الجار مفعول به وهمزة سأل المتوسطة على الألف. وفي سيرة ذاتية تدريبية اذكر أدوارًا وأفعالًا بدل صفات المدح وحدها.",
+          "arz": "في «جلسَ المتطوّعُ» مفيش مفعول. في «سألَ المتطوّعُ جارَهُ» الجار مفعول، وهمزة سأل على ألف. لو بتعمل سيرة ذاتية تدريب، اكتب عملت إيه بدل مدح وخلاص."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The neighbor receives the action of asking.",
+          "ar": "الجار هو الذي وقع عليه السؤال.",
+          "arz": "الجار هو اللي المتطوّع سأله."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u1.l3",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "A letter to the Egyptian woman",
+      "ar": "رسالة إلى المرأة المصرية",
+      "arz": "رسالة للست المصرية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish root letters from added letters and identify the letter’s audience."
+      ],
+      "ar": [
+        "ميّز الحروف الأصلية من الزائدة وحدّد المخاطَب في الرسالة."
+      ],
+      "arz": [
+        "فرّق أصل الفعل من الحروف الزيادة وقل الرسالة لمين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An address tells you who the writer wants to reach. A base verb has only its root letters; an augmented form adds letters to the root. Do not treat every repeated or unfamiliar letter as part of the root.",
+          "ar": "يبين الخطاب من يقصده الكاتب. ويتكوّن المجرد من حروفه الأصلية، ويزيد المزيد عليها حرفًا أو أكثر. ولا تعد كل حرف غير مألوف جزءًا من الجذر.",
+          "arz": "طريقة الخطاب بتقول الكاتب بيكلم مين. الفعل المجرد حروفه الأصلية بس، والمزيد فيه حرف أو أكتر زيادة. مش أي حرف جديد تشوفه يبقى من الجذر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare «خرج» and «استخرج»: both involve the root خ ر ج, but the latter adds ا س ت. In a practice letter to a grown-up who helped a group learn, name the action and how it mattered instead of using praise alone.",
+          "ar": "قارن «خرج» و«استخرج»: الجذر خ ر ج في كليهما، ويزيد الثاني ا س ت. وفي رسالة تدريبية إلى من أعان فريقًا على التعلّم، اذكر الفعل وأثره بدل المدح المجرّد.",
+          "arz": "بص على «خرج» و«استخرج». أصل الاتنين خ ر ج، والتاني زاد ا س ت. في رسالة لحد ساعد مجموعة تتعلم، قول عمل إيه وفرّق في إيه بدل المدح بس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The letters ا س ت are added to the root letters خ ر ج.",
+          "ar": "تزيد ا س ت على الحروف الأصلية خ ر ج.",
+          "arz": "ا س ت اتحطّوا زيادة على خ ر ج."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u1.l4",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "The face of the homeland",
+      "ar": "وجه الوطن",
+      "arz": "وجه البلد في الشعر"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what a concrete image adds to a poem about belonging."
+      ],
+      "ar": [
+        "فسّر أثر صورة محسوسة في شعر الانتماء."
+      ],
+      "arz": [
+        "قول صورة بتتشاف بتزود إيه على كلام الشاعر عن بلده."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A poet can express belonging through an object or place a reader can picture. An image invites an inference about feeling, but you still need wording or context to support the inference.",
+          "ar": "يستطيع الشاعر التعبير عن الانتماء بشيء أو مكان يمكن تخيله. وتفتح الصورة باب استنتاج الشعور، لكن الاستنتاج يحتاج لفظًا أو سياقًا يؤيده.",
+          "arz": "الشاعر ممكن يورّيك الانتماء بحاجة أو مكان تقدر تتخيله. الصورة تساعد تفهم الشعور، بس لازم تسنده بكلمة أو سياق."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In an invented line, «للحيّ شباكٌ يردّني إلى طفولتي», the window carries a memory. It gives a specific reason for affection that “I love my neighborhood” does not show.",
+          "ar": "في سطر مؤلّف «للحيّ شباكٌ يردّني إلى طفولتي» يحمل الشباك ذكرى. ويبين سببًا محددًا للمحبة لا تبينه عبارة «أحب حيّي».",
+          "arz": "في سطر من عندنا «للحيّ شباكٌ يردّني إلى طفولتي»، الشباك رجّع ذكرى. المثال بيورّيك سبب محدد للحب، مش بس «أحب حيّي»."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The memory connects affection to a familiar place.",
+          "ar": "تربط الذكرى الشعور بمكان مألوف.",
+          "arz": "الذكرى بتوصل الإحساس بمكان الشخص عارفه."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u2.l1",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Our history is the foundation of our future: the Grand Egyptian Museum",
+      "ar": "تاريخنا... أساس لمستقبلنا (المتحف المصري الكبير)",
+      "arz": "تاريخنا أساس بكرة: المتحف المصري الكبير"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify the main idea and supporting details in a spoken explanation."
+      ],
+      "ar": [
+        "استخرج الفكرة الرئيسة وتفاصيلها من شرح مسموع."
+      ],
+      "arz": [
+        "طلّع الفكرة الأساسية والتفاصيل من شرح مسموع."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A listening passage about a museum may combine facts about objects with an argument about why preserving them matters. Separate the kinds of statement: a label tells you what an object is, and an interpretation tells you what it helps explain.",
+          "ar": "قد يجمع حديث عن المتحف بين حقائق القطع وحجة في أهمية حفظها. ميّز نوع القول: التعريف يخبرك بماهية القطعة، والتفسير يوضح ما تساعد على فهمه.",
+          "arz": "الكلام عن متحف ممكن يخلط معلومات عن القطع مع سبب إننا نحافظ عليها. فرّق: التعريف يقول القطعة إيه، والتفسير يقول بتفهمنا إيه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Read this original practice aloud: a clay pot holds little water because it has cracked. A label identifies where it was found. A guide uses the pot to discuss how ordinary people stored supplies.",
+          "ar": "اقرأ تدريبًا مؤلفًا: لا يحتفظ إناء فخاري إلا بقليل من الماء لتصدعه. تحدد البطاقة موقع العثور عليه. ويستعين به مرشد لشرح تخزين الناس لمؤنهم.",
+          "arz": "اقرا التدريب ده: إناء فخار فيه شرخ فمابيشيلش غير ماية قليلة. البطاقة بتقول اتلاقى فين، والمرشد بيستخدمه عشان يشرح الناس كانوا بيخزنوا حاجتهم إزاي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "It links the object to an aspect of people’s lives.",
+          "ar": "يصل القطعة بجانب من حياة الناس.",
+          "arz": "بيقول القطعة تساعد تفهم إيه في حياة الناس."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u2.l2",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Things that made me a writer",
+      "ar": "أشياء صنعت مني كاتبًا",
+      "arz": "حاجات خلتني كاتب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognize sound verb types and distinguish autobiography from biography."
+      ],
+      "ar": [
+        "ميّز أنواع الفعل الصحيح والسيرة الذاتية من الغيرية."
+      ],
+      "arz": [
+        "فرّق أنواع الفعل الصحيح وهل السيرة عن نفسك ولا عن غيرك."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An autobiography uses the author’s perspective on their own life. A biography tells another person’s life. A sound verb has no weak radical; common classes are unmarked سالم, hamzated مهموز and doubled مضعّف. Medial hamza often sits on waw when ḍammah is the strongest relevant vowel and no special spelling rule intervenes.",
+          "ar": "تعرض السيرة الذاتية حياة الكاتب من منظوره، وتروي الغيرية حياة شخص آخر. والفعل الصحيح خالٍ من حروف العلة الأصلية، ومن أنواعه السالم والمهموز والمضعف. وترسم الهمزة المتوسطة على الواو غالبًا إذا كانت الضمة أقوى الحركات ذات الصلة ولم يطرأ حكم خاص.",
+          "arz": "السيرة الذاتية أنت بتحكي عن نفسك، والغيرية بتكتب عن حد تاني. الفعل الصحيح مافيهوش حرف علة أصلي، ومن أنواعه سالم ومهموز ومضعّف. الهمزة في نص الكلمة غالبًا على واو لو الضمة هي الأقوى ومفيش حالة استثنائية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare رسم (sound, with no hamza or doubling), أخذ (hamzated) and مدّ (doubled). In the noun «مُؤَجَّل», the vowel before the medial hamza is ḍammah. For a biography, rewrite a first-person sentence from an outside narrator’s perspective.",
+          "ar": "قارن رسم السالم وأخذ المهموز ومدّ المضعّف. في «مُؤَجَّل» حركة ما قبل الهمزة ضمة. وللسيرة الغيرية أعد صياغة جملة أنا بلسان راوٍ من خارجها.",
+          "arz": "قارن رسم سالم، أخذ مهموز، ومدّ مضعّف. في «مُؤَجَّل» اللي قبل الهمزة مضموم. ولو هتكتب عن حد تاني حوّل جملة بتبدأ بـ«أنا» لصوت راوي بيحكي عنه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The final two root radicals in مدد are the same.",
+          "ar": "الحرفان الأخيران من جذر مدد متماثلان.",
+          "arz": "الحرفين اللي في الآخر من مدد زي بعض."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u2.l3",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Egyptian sporting achievements",
+      "ar": "بطولات مصرية (محمد صلاح، علي فرج، أحمد الجندي)",
+      "arz": "بطولات مصرية في الرياضة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognize weak verb types and select biographical evidence."
+      ],
+      "ar": [
+        "تعرّف أنواع الفعل المعتل واختر دليلًا للسيرة."
+      ],
+      "arz": [
+        "اتعرّف على أنواع المعتل واختار دليل لسيرة لاعب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A weak verb contains a weak radical. In a simple classification, an initial weak radical makes a verb مثال, a medial one makes it أجوف, and a final one makes it ناقص. In a sports profile, separate verifiable achievements from praise.",
+          "ar": "يحتوي المعتل على حرف علة أصلي. ففي تصنيف بسيط يسمى معتل الأول مثالًا، ومعتل الوسط أجوف، ومعتل الآخر ناقصًا. وفي سيرة الرياضي ميّز الإنجاز القابل للتحقق من الثناء.",
+          "arz": "المعتل فيه حرف علة أصلي. أول الجذر لو فيه حرف العلة اسمه مثال، في النص أجوف، في الآخر ناقص في التصنيف البسيط. في سيرة لاعب فرّق بين إنجازه اللي ممكن تتحقق منه وكلام المدح."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "«وعد» starts with و, «قال» has و in the middle of its root and «دعا» has final و, visible in يدعو. If you profile a sporting role model, start from a verified event rather than assuming that applause proves a result.",
+          "ar": "يبدأ «وعد» بواو، وتتوسط الواو جذر «قال»، والوَاو أصل آخر «دعا» كما يظهر في يدعو. وفي عرض قدوة رياضية ابدأ بحدث موثّق بدل الاستدلال بالتصفيق على النتيجة.",
+          "arz": "«وعد» أوله واو، و«قال» وسط جذرها واو، وآخر جذر «دعا» واو بتبان في «يدعو». لو بتكتب عن قدوة رياضية ابدأ من حدث متأكد منه، التصفيق مش دليل على النتيجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Its root is ق و ل, so the weak radical is medial.",
+          "ar": "جذر قال ق و ل، وحرف العلة في الوسط.",
+          "arz": "جذر «قال» ق و ل، فالواو في النص."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u2.l4",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "Young people today, builders of tomorrow",
+      "ar": "شباب اليوم.. صنّاع الغد",
+      "arz": "شباب النهارده بيبنوا بكرة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how present and future are linked in a short poetic image."
+      ],
+      "ar": [
+        "فسّر العلاقة بين الحاضر والمستقبل في صورة شعرية قصيرة."
+      ],
+      "arz": [
+        "فسّر إزاي صورة شعرية بتربط النهارده ببكرة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A contrast between “today” and “tomorrow” can set up a link between present effort and future outcomes. Repetition or related images can hold that message together.",
+          "ar": "قد تربط المقابلة بين اليوم والغد جهد الحاضر بنتيجة المستقبل. وقد يوحّد التكرار أو ترابط الصور تلك الفكرة.",
+          "arz": "صور النهارده وبكرة ممكن تربط اللي بتعمله دلوقتي بنتيجته بعدين. التكرار أو الصور اللي متصلة ببعض بتلمّ الفكرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In the practice line «نغرس اليوم سؤالًا لنحصد غدًا معرفةً», planting and harvesting form a pair. The actions suggest a result that takes time, not a literal crop.",
+          "ar": "في سطر التدريب «نغرس اليوم سؤالًا لنحصد غدًا معرفةً» يتقابل الغرس والحصاد. ويوحيان بنتيجة تحتاج زمنًا لا بمحصول حقيقي.",
+          "arz": "في سطر من عندنا «نغرس اليوم سؤالًا لنحصد غدًا معرفةً»، الغرس والحصاد مرتبطين. المعنى نتيجة بتيجي بعد وقت، مش زرع حقيقي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The image uses the wait between planting and harvest to show delayed results.",
+          "ar": "تستعين الصورة بالفترة بين الغرس والحصاد لتوضيح تأخر النتيجة.",
+          "arz": "الصورة استخدمت الوقت بين الزرع والحصاد عشان تبيّن إن النتيجة مش فورية."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u3.l1",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Lessons from life",
+      "ar": "دروس من الحياة",
+      "arz": "حاجات بتعلّمها لنا الحياة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Infer a lesson from a heard sequence of choices and results."
+      ],
+      "ar": [
+        "استنتج درسًا من قرارات ونتائج وردت في نص مسموع."
+      ],
+      "arz": [
+        "اسمع الاختيارات ونتايجها واطلع منها بحاجة تتعلمها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "First identify a choice, then identify its consequence. A useful lesson follows from both. Pick the conclusion the example supports, not a slogan loosely related to the topic.",
+          "ar": "حدّد قرارًا أولًا ثم نتيجته. والدرس المبني على الموقف مستمدّ منهما. واختر خلاصة يسندها المثال لا شعارًا بعيد الصلة.",
+          "arz": "حدّد الأول القرار وبعدين اللي حصل بسببه. الدرس بيطلع من الاتنين. اختار نتيجة المثال يسنّدها بدل كلام حلو عن الموضوع وخلاص."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In an original listening prompt, Nour thinks a younger student ignored an instruction. She asks the student to explain and learns they could not see the board. They move seats and the student follows along.",
+          "ar": "في نص مسموع مؤلّف، ظنت نور أن تلميذًا أصغر تجاهل تعليمات. سألته فعلمت أنه لم ير اللوحة. غيّرا مكانه فتمكن من المتابعة.",
+          "arz": "في تدريب للسماع، نور افتكرت إن طالب أصغر تجاهل التعليمات. سألته وعرفت إنه ماكانش شايف السبورة. لما غيّر مكانه قدر يتابع."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Asking showed a reason that Nour’s first assumption missed.",
+          "ar": "كشف السؤال سببًا غاب عن ظن نور أول الأمر.",
+          "arz": "لما سألت عرفت سبب ماكانتش واخدة بالها منه."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u3.l2",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Compassion that heals, learning that guides: Ibn al-Nafis",
+      "ar": "رحمة تداوي وعلم يضيء (ابن النفيس)",
+      "arz": "رحمة بتداوي وعلم بينوّر: ابن النفيس"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify the two objects of ظن and select details for a biography."
+      ],
+      "ar": [
+        "حدّد مفعولي ظن واختر تفاصيل مناسبة للسيرة الغيرية."
+      ],
+      "arz": [
+        "طلّع مفعولين ظن واختار تفاصيل تنفع لسيرة حد تاني."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In the pattern taught here, ظن and verbs like it can take two direct objects. Before the verb enters, the two words can make a nominal sentence. A biographical claim should be supported by specific, checkable work rather than an honorific alone.",
+          "ar": "في النمط المدروس تنصب ظن وأخواتها مفعولين، أصلهما المبتدأ والخبر. ويُسند الحكم في السيرة بعمل محدد يمكن التحقق منه لا بلقب تشريفي وحده.",
+          "arz": "في النمط ده ظن وأخواتها بتنصب مفعولين. قبل دخولها الاتنين يقدروا يبقوا مبتدأ وخبر. في سيرة حد، ادعم كلامك بشغل واضح ممكن يتراجع، مش لقب مدح بس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Start with «البحثُ مفيدٌ»، then compare «ظننتُ البحثَ مفيدًا». Note the accusative marking of both nouns. In an original profile exercise, use an observed action to support a claim about caring for others.",
+          "ar": "ابدأ بـ«البحثُ مفيدٌ» ثم قارن «ظننتُ البحثَ مفيدًا». لاحظ نصب الجزأين. وفي تدريب للسيرة، اسند قولك عن رعاية الناس بفعل مشهود.",
+          "arz": "ابدأ بـ«البحثُ مفيدٌ»، وبص بعدها على «ظننتُ البحثَ مفيدًا». شوف النصب في الاتنين. لما تكتب سيرة تدريب، هات تصرف يثبت الاهتمام بالناس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "مفيدًا completes the judgment about البحثَ.",
+          "ar": "تكمل «مفيدًا» الحكم على «البحثَ».",
+          "arz": "«مفيدًا» بتكمّل اللي ظنّه عن «البحثَ»."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u3.l3",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "A person in the age of technology",
+      "ar": "إنسان في عصر التكنولوجيا",
+      "arz": "الإنسان في زمن التكنولوجيا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Analyze a claim about technology and practice medial hamza on a ya-shaped seat."
+      ],
+      "ar": [
+        "حلّل ادعاءً عن التقنية وتدرّب على الهمزة المتوسطة على نبرة."
+      ],
+      "arz": [
+        "حلّل كلام عن التكنولوجيا وجرّب الهمزة في النص على نبرة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Do not confuse a useful tool with a guaranteed result. Ask who uses it, how and with what effect. In common cases, when kasrah is the strongest vowel affecting a medial hamza, the hamza is written on a ya-shaped seat.",
+          "ar": "لا تخلط بين أداة نافعة ونتيجة مضمونة. اسأل من يستخدمها وكيف وما أثرها. وفي الحالات الشائعة، إذا كانت الكسرة أقوى الحركات المؤثرة في الهمزة المتوسطة كُتبت الهمزة على نبرة.",
+          "arz": "ما تخلطش بين أداة مفيدة ونتيجة مضمونة. اسأل مين بيستخدمها وإزاي والنتيجة إيه. غالبًا همزة النص بتتكتب على نبرة لما الكسرة تكون أقوى الحركات المؤثرة فيها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In «سُئِلَ الطالبُ عن المصدر», the medial hamza has kasrah. For a writing exercise, describe a time a tool helped someone check information, then decide whether your paragraph is in your own voice or tells someone else’s experience.",
+          "ar": "في «سُئِلَ الطالبُ عن المصدر» الهمزة المتوسطة مكسورة. وفي تدريب كتابي صف موقفًا ساعدت فيه أداة على فحص معلومة، ثم بيّن أمن وجهة نظرك كتبت أم عن تجربة غيرك.",
+          "arz": "في «سُئِلَ الطالبُ عن المصدر» همزة النص مكسورة. جرّب تكتب عن أداة ساعدت في التحقق من خبر، وقل بتحكي عن نفسك ولا تجربة حد تاني."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Its medial kasrah takes priority over the preceding ḍammah.",
+          "ar": "كسرة الهمزة أقوى من ضمة ما قبلها.",
+          "arz": "الكسرة على الهمزة أقوى من الضمة اللي قبلها."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep1.u3.l4",
+    "subjectId": "arabic",
+    "gradeId": "prep-1",
+    "unitId": "arabic.prep1.u3",
+    "sortOrder": 4,
+    "title": {
+      "en": "A poet’s prayer",
+      "ar": "دعاء شاعرة",
+      "arz": "دعاء شاعرة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use language clues to identify a wish and its tone."
+      ],
+      "ar": [
+        "استدل بالألفاظ على الرجاء ونبرته."
+      ],
+      "arz": [
+        "من الكلمات اعرف الشاعرة بتتمنى إيه وبتقوله بإحساس إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In a prayer poem, distinguish the form of address from what the speaker asks for. Specific words can suggest urgency, gratitude, fear or hope, but name the evidence before assigning a tone.",
+          "ar": "فرّق في شعر الدعاء بين النداء وما تطلبه المتحدثة. وقد توحي الألفاظ بإلحاح أو شكر أو خوف أو أمل، فاذكر دليلك قبل وصف النبرة.",
+          "arz": "في شعر الدعاء فرّق بين مين الشاعرة بتناديه وإيه اللي بتطلبه. الكلمات ممكن توحي بأمل أو خوف أو شكر أو إلحاح، بس هات دليل قبل ما توصف الإحساس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In the invented line «يا ربّ، ازرع في قلوبنا صبرًا», the opening is a direct address and the rest asks for patience. The seed image suggests something that can grow.",
+          "ar": "في السطر المؤلّف «يا ربّ، ازرع في قلوبنا صبرًا» تستهل المتحدثة بالنداء ثم تطلب الصبر. وتوحي صورة الغرس بشيء قابل للنمو.",
+          "arz": "في سطر من عندنا «يا ربّ، ازرع في قلوبنا صبرًا»، البداية نداء وبعدها طلب الصبر. صورة الزرع بتوحي بحاجة ممكن تكبر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The noun «صبرًا» names the quality asked for.",
+          "ar": "تسمّي كلمة «صبرًا» الصفة المطلوبة.",
+          "arz": "كلمة «صبرًا» هي اللي بتقول الصفة المطلوبة."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep1.u3.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
