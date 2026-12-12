@@ -212,7 +212,7 @@
     <string name="packs_warnings_title">ملاحظات التحقق</string>
     <string name="packs_install">ثبّت حزمة محتوى</string>
     <string name="packs_install_hint">اللي متثبت على الجهاز ده. المحتوى بييجي جوه التطبيق، وكل حزمة بتتراجع قبل ما يتخزن منها أي حاجة.</string>
-    <string name="packs_install_success">الحزمة اتثبتت: %1$s</string>
+    <string name="packs_install_success">الحزمة اتثبتت</string>
     <string name="packs_install_failed">الحزمة اترفضت، ومفيش حاجة اتثبتت.</string>
     <string name="packs_install_errors">المشاكل اللي اتلقت</string>
     <string name="packs_install_warnings">تحذيرات</string>
@@ -368,4 +368,7 @@
     <string name="packs_pack_id">معرّف الحزمة: %1$s</string>
     <string name="packs_country_eg">مصر</string>
     <string name="packs_untitled">حزمة محتوى</string>
+    <string name="packs_all_drafts">كل الحزم لسه مسودات، ومحدش راجعها.</string>
+    <string name="packs_install_unreadable">المجلد ده مش حزمة محتوى: %1$s</string>
+    <string name="packs_install_hint2">اللي متثبت على الجهاز. الحزمة مجلد فيه البيان والدروس، وبيتفحص كله قبل ما يتخزن أي حاجة منه.</string>
 </resources>

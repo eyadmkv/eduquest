@@ -211,7 +211,7 @@
     <string name="packs_warnings_title">ملاحظات التحقق</string>
     <string name="packs_install">تثبيت حزمة محتوى</string>
     <string name="packs_install_hint">ما هو مثبّت على هذا الجهاز. يأتي المحتوى داخل التطبيق، ويُتحقق من كل حزمة قبل حفظ أي شيء منها.</string>
-    <string name="packs_install_success">تم تثبيت الحزمة: %1$s</string>
+    <string name="packs_install_success">تم تثبيت الحزمة</string>
     <string name="packs_install_failed">رُفضت الحزمة، ولم يُثبَّت شيء.</string>
     <string name="packs_install_errors">المشكلات المكتشفة</string>
     <string name="packs_install_warnings">تحذيرات</string>
@@ -367,4 +367,7 @@
     <string name="packs_pack_id">معرّف الحزمة: %1$s</string>
     <string name="packs_country_eg">مصر</string>
     <string name="packs_untitled">حزمة محتوى</string>
+    <string name="packs_all_drafts">كل الحزم مسوّدات، ولم تتم مراجعة أي منها بعد.</string>
+    <string name="packs_install_unreadable">هذا المجلد ليس حزمة محتوى: %1$s</string>
+    <string name="packs_install_hint2">ما هو مثبّت على هذا الجهاز. الحزمة مجلد يحتوي بيانها ودروسها، ويتم فحصها بالكامل قبل حفظ أي شيء منها.</string>
 </resources>

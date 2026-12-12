@@ -52,6 +52,8 @@ class PackInstaller(
     private val contentDao: ContentDao,
     private val validator: ContentPackValidator,
     private val clock: AppClock,
+    /** Where an imported pack's images are kept. Null in tests that install no images. */
+    private val filesDir: java.io.File? = null,
 ) {
 
     /**
@@ -82,6 +84,29 @@ class PackInstaller(
         val manifest = parsed.manifest
         val contentVersion = "${manifest.packId}@${manifest.packVersion}"
         val now = clock.nowMillis()
+
+        // Images are written before the database transaction, so a pack whose files cannot be
+        // written is rejected instead of installing with broken illustrations. If the transaction
+        // then fails, the files are removed again below.
+        var writtenAssets = 0
+        if (filesDir != null && source.binaries.isNotEmpty()) {
+            writtenAssets = runCatching {
+                com.eyadmkv.eduquest.data.content.PackAssets.writeAll(filesDir, manifest.packId, source.binaries)
+            }.getOrElse { error ->
+                return@withContext InstallResult.Rejected(
+                    ValidationReport(
+                        errors = listOf(
+                            ValidationIssue(
+                                code = "assets.unwritable",
+                                entityId = manifest.packId,
+                                field = "assets",
+                                message = "could not save the pack's images: ${error.message}",
+                            ),
+                        ),
+                    ),
+                )
+            }
+        }
 
         val packRow = ContentPackEntity(
             packId = manifest.packId,

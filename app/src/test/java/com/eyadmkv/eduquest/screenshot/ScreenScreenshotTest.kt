@@ -11,6 +11,10 @@ import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.onAllNodesWithContentDescription
+import androidx.compose.ui.test.assertCountEquals
+import androidx.compose.ui.test.hasScrollAction
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
@@ -919,6 +923,95 @@ class ScreenScreenshotTest {
         composeRule.onAllNodesWithText("Details")[0].performClick()
         waitForText("Hide details")
         capture("13c-pack-details")
+    }
+
+    /**
+     * A pack that arrives from outside the app: the folder is read, validated, written, and its
+     * images land in the app's own storage. The image is renamed so only the imported file can
+     * render it; a bundled drawable of the same picture would hide a broken import.
+     */
+    private fun stageDemoPackFolder(): java.io.File {
+        val dir = java.io.File.createTempFile("pack-import", "").apply { delete(); mkdirs() }
+        val assets = androidx.test.core.app.ApplicationProvider
+            .getApplicationContext<android.content.Context>().assets
+        for (name in listOf("manifest.json", "subjects.json", "units.json", "lessons.json", "quizzes.json")) {
+            java.io.File(dir, name).writeText(assets.open("sample-pack/$name").bufferedReader().use { it.readText() })
+        }
+        val images = java.io.File(dir, "assets").apply { mkdirs() }
+        java.io.File(images, "imported-fraction.png").writeBytes(
+            assets.open("sample-pack/assets/math-fraction-quarter.png").use { it.readBytes() },
+        )
+        val lessons = java.io.File(dir, "lessons.json")
+        lessons.writeText(
+            lessons.readText().replace("assets/math-fraction-quarter.png", "assets/imported-fraction.png"),
+        )
+        val manifest = java.io.File(dir, "manifest.json")
+        manifest.writeText(manifest.readText().replace("eduquest.sample.prep1.core", "eduquest.import.demo"))
+        return dir
+    }
+
+    @Test
+    fun importsAPackFromAFolder() {
+        val dir = stageDemoPackFolder()
+        // The same two calls the picker makes: read the chosen folder, then install what it read.
+        val read = com.eyadmkv.eduquest.data.content.FilePackFolderReader(dir).read()
+        org.junit.Assert.assertNull("the folder should read as a pack: ${read.problem}", read.problem)
+        val result = runBlocking { container.contentRepository.install(read.source!!) }
+        org.junit.Assert.assertTrue(
+            "the pack should install: $result",
+            result is com.eyadmkv.eduquest.data.repository.InstallResult.Installed,
+        )
+        val stored = java.io.File(container.filesDir, "packs/eduquest.import.demo/assets/imported-fraction.png")
+        org.junit.Assert.assertTrue("the imported image should be stored", stored.isFile)
+
+        val vm = ContentPacksViewModel(container)
+        composeRule.setContent {
+            TestTheme {
+                ContentPacksScreen(viewModel = vm, onBack = {})
+            }
+        }
+        composeRule.waitForIdle()
+        // Scrolled to the imported pack, because the point of the capture is that a pack which
+        // came from outside the app is in the installed list.
+        val imported = runBlocking { vm.state.first { it.packs.any { p -> p.packId == "eduquest.import.demo" } } }
+        org.junit.Assert.assertTrue(
+            "the imported pack should be in the installed list",
+            imported.packs.any { it.packId == "eduquest.import.demo" },
+        )
+        composeRule.onNode(hasScrollAction()).performScrollToNode(hasText("Prep 1 · Egypt"))
+        composeRule.waitForIdle()
+        capture("13d-pack-imported")
+    }
+
+    @Test
+    fun importedPackImageRenders() {
+        val dir = stageDemoPackFolder()
+        val read = com.eyadmkv.eduquest.data.content.FilePackFolderReader(dir).read()
+        runBlocking { container.contentRepository.install(read.source!!) }
+        // The lesson that actually carries the image, found by its block rather than by order.
+        val lessonId = runBlocking {
+            container.database.openHelper.readableDatabase.query(
+                "SELECT lessonId FROM lesson_block WHERE assetPath LIKE '%imported-fraction%' LIMIT 1",
+            ).use { cursor -> cursor.moveToFirst(); cursor.getString(0) }
+        }
+        composeRule.setContent {
+            TestTheme {
+                LessonScreen(lessonId = lessonId, viewModel = LessonViewModel(container), onBack = {}, onStartPractice = {})
+            }
+        }
+        // The reader is fed by a database flow, so the screen has to say it is ready before its
+        // blocks exist to scroll to. This is the same wait the plain lesson capture uses.
+        waitForText("What you will learn")
+        // The image block is described by its alt text, so scrolling to that description puts the
+        // picture itself in the frame: if the file had failed, this node would not exist.
+        composeRule.onNode(hasScrollAction()).performScrollToNode(
+            androidx.compose.ui.test.hasContentDescription(
+                "Diagram of a circle divided into four equal quarters with one quarter shaded in indigo.",
+                substring = true,
+            ),
+        )
+        composeRule.waitForIdle()
+        capture("13e-imported-image")
     }
 
     @Test

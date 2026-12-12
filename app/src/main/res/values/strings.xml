@@ -222,7 +222,7 @@
     <string name="packs_warnings_title">Validation notes</string>
     <string name="packs_install">Install a content pack</string>
     <string name="packs_install_hint">What is installed on this device. Content ships inside the app, and every pack is validated before anything from it is saved.</string>
-    <string name="packs_install_success">Pack installed: %1$s</string>
+    <string name="packs_install_success">Pack installed</string>
     <string name="packs_install_failed">Pack rejected. Nothing was installed.</string>
     <string name="packs_install_errors">Problems found</string>
     <string name="packs_install_warnings">Warnings</string>
@@ -333,4 +333,7 @@
     <string name="packs_pack_id">Pack id: %1$s</string>
     <string name="packs_country_eg">Egypt</string>
     <string name="packs_untitled">Content pack</string>
+    <string name="packs_all_drafts">These packs are drafts. None has been reviewed yet.</string>
+    <string name="packs_install_unreadable">That folder is not a content pack: %1$s</string>
+    <string name="packs_install_hint2">What is installed on this device. A pack is a folder holding its manifest and its lessons; it is checked in full before anything from it is saved.</string>
 </resources>

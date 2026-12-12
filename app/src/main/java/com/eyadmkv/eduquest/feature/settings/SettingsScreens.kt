@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -22,6 +23,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.IconButton
@@ -448,6 +450,15 @@ fun ContentPacksScreen(
     // live beside the list, not inside it: a dialog composed as a lazy item would only exist
     // once that item had been scrolled into view.
     var pendingRemoval by remember { mutableStateOf<String?>(null) }
+    // The picker is the only way a pack arrives from outside the app, so it opens a folder rather
+    // than a file: a pack is five JSON files and an assets folder, and asking for one of them
+    // would make the learner guess which.
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val picker = androidx.activity.compose.rememberLauncherForActivityResult(
+        contract = androidx.activity.result.contract.ActivityResultContracts.OpenDocumentTree(),
+    ) { uri ->
+        if (uri != null) viewModel.importPack(uri, context.contentResolver)
+    }
 
     Box(Modifier.fillMaxSize()) {
         LazyColumn(
@@ -468,8 +479,22 @@ fun ContentPacksScreen(
                 }
                 ScreenHeader(
                     title = stringResource(R.string.packs_title),
-                    subtitle = stringResource(R.string.packs_install_hint),
+                    subtitle = stringResource(R.string.packs_install_hint2),
                 )
+            }
+
+            item {
+                Button(
+                    onClick = { picker.launch(null) },
+                    enabled = !state.busy,
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Text(
+                        stringResource(
+                            if (state.busy) R.string.packs_install_reading else R.string.packs_install,
+                        ),
+                    )
+                }
             }
 
             if (state.isLoading) {
@@ -483,10 +508,24 @@ fun ContentPacksScreen(
                     )
                 }
             } else {
+                // A badge on every card says nothing. When every pack is a draft, the fact belongs
+                // in one line above the list, and the badge is kept for a pack that stands out.
+                val reviewStates = state.packs.map { it.reviewStatus }.distinct()
+                val allDrafts = reviewStates.size == 1 && reviewStates.first() != ReviewStatus.APPROVED
+                if (allDrafts) {
+                    item {
+                        Text(
+                            stringResource(R.string.packs_all_drafts),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                }
                 items(state.packs, key = { it.packId }) { pack ->
                     PackCard(
                         pack = pack,
                         subjects = state.subjectsByPack[pack.packId].orEmpty(),
+                        showReviewBadge = !allDrafts,
                         onRemove = { pendingRemoval = pack.packId },
                     )
                 }
@@ -496,10 +535,12 @@ fun ContentPacksScreen(
                 item {
                     EduCard {
                         Text(
-                            if (result.startsWith("installed:")) {
-                                stringResource(R.string.packs_install_success, result.removePrefix("installed:"))
-                            } else {
-                                stringResource(R.string.packs_install_failed)
+                            when {
+                                result.startsWith("installed:") ->
+                                    stringResource(R.string.packs_install_success)
+                                result.startsWith("problem:") ->
+                                    stringResource(R.string.packs_install_unreadable, result.removePrefix("problem:"))
+                                else -> stringResource(R.string.packs_install_failed)
                             },
                             style = MaterialTheme.typography.bodyMedium,
                             color = MaterialTheme.colorScheme.onSurface,
@@ -541,7 +582,12 @@ fun ContentPacksScreen(
 }
 
 @Composable
-private fun PackCard(pack: ContentPack, subjects: List<String>, onRemove: () -> Unit) {
+private fun PackCard(
+    pack: ContentPack,
+    subjects: List<String>,
+    showReviewBadge: Boolean,
+    onRemove: () -> Unit,
+) {
     val heading = remember(pack.packId, pack.curriculumId, pack.region, pack.academicYear) {
         PackHeadings.of(pack)
     }
@@ -557,16 +603,32 @@ private fun PackCard(pack: ContentPack, subjects: List<String>, onRemove: () -> 
                 color = MaterialTheme.colorScheme.onSurface,
                 modifier = Modifier.weight(1f),
             )
-            if (needsReimport) {
+            // A chain of else-if ended in an unconditional else, so a pack with no badge to show
+            // fell through to the approved badge and every draft pack claimed to be reviewed.
+            // Now each state says its own thing and "nothing to say" says nothing.
+            when {
                 // Honest, not silent: these rows were written by an older content layout and only
                 // the original pack file can produce correct ones.
-                Badge(stringResource(R.string.packs_reimport_badge), MaterialTheme.colorScheme.errorContainer, MaterialTheme.colorScheme.onErrorContainer)
-            } else if (pack.isSample) {
-                Badge(stringResource(R.string.packs_sample_badge), MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.colorScheme.onSecondaryContainer)
-            } else if (pack.reviewStatus != ReviewStatus.APPROVED) {
-                Badge(stringResource(R.string.packs_draft_badge), MaterialTheme.colorScheme.surfaceContainerHigh, MaterialTheme.colorScheme.onSurfaceVariant)
-            } else {
-                Badge(stringResource(R.string.packs_approved_badge), EduQuestTheme.colors.successContainer, EduQuestTheme.colors.onSuccessContainer)
+                needsReimport -> Badge(
+                    stringResource(R.string.packs_reimport_badge),
+                    MaterialTheme.colorScheme.errorContainer,
+                    MaterialTheme.colorScheme.onErrorContainer,
+                )
+                pack.isSample -> Badge(
+                    stringResource(R.string.packs_sample_badge),
+                    MaterialTheme.colorScheme.secondaryContainer,
+                    MaterialTheme.colorScheme.onSecondaryContainer,
+                )
+                showReviewBadge && pack.reviewStatus == ReviewStatus.APPROVED -> Badge(
+                    stringResource(R.string.packs_approved_badge),
+                    EduQuestTheme.colors.successContainer,
+                    EduQuestTheme.colors.onSuccessContainer,
+                )
+                showReviewBadge -> Badge(
+                    stringResource(R.string.packs_draft_badge),
+                    MaterialTheme.colorScheme.surfaceContainerHigh,
+                    MaterialTheme.colorScheme.onSurfaceVariant,
+                )
             }
         }
         if (needsReimport) {
@@ -581,13 +643,13 @@ private fun PackCard(pack: ContentPack, subjects: List<String>, onRemove: () -> 
             Spacer(Modifier.height(2.dp))
             MetaLabel(context)
         }
-        Spacer(Modifier.height(Space.sm))
-        MetaLabel(pluralStringResource(R.plurals.noun_pack_items, pack.itemCount, pack.itemCount))
-        Spacer(Modifier.height(Space.md))
         Row(verticalAlignment = Alignment.CenterVertically) {
+            MetaLabel(pluralStringResource(R.plurals.noun_pack_items, pack.itemCount, pack.itemCount))
+            Spacer(Modifier.weight(1f))
             TextButton(
                 onClick = { detailsShown = !detailsShown },
                 contentPadding = PaddingValues(horizontal = Space.sm, vertical = Space.xs),
+                modifier = Modifier.heightIn(min = 40.dp),
             ) {
                 Text(
                     stringResource(if (detailsShown) R.string.packs_details_hide else R.string.packs_details_show),
@@ -595,7 +657,6 @@ private fun PackCard(pack: ContentPack, subjects: List<String>, onRemove: () -> 
                     color = MaterialTheme.colorScheme.primary,
                 )
             }
-            Spacer(Modifier.weight(1f))
             TextButton(onClick = onRemove) {
                 Text(stringResource(R.string.packs_remove), color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.labelMedium)
             }
@@ -614,7 +675,12 @@ private fun PackCard(pack: ContentPack, subjects: List<String>, onRemove: () -> 
             DetailLine(
                 stringResource(
                     R.string.packs_rights,
-                    pack.license.ifBlank { stringResource(R.string.packs_unconfirmed) },
+                    // Stored values are machine words. "UNCONFIRMED" is a status, not a licence.
+                    if (pack.license.isBlank() || pack.license.equals("UNCONFIRMED", ignoreCase = true)) {
+                        stringResource(R.string.packs_unconfirmed)
+                    } else {
+                        pack.license
+                    },
                 ),
             )
             DetailLine(stringResource(R.string.packs_locales, pack.locales.joinToString(", ").ifBlank { stringResource(R.string.packs_unconfirmed) }))

@@ -5,6 +5,10 @@ import androidx.lifecycle.viewModelScope
 import com.eyadmkv.eduquest.AppContainer
 import com.eyadmkv.eduquest.core.localization.AppLanguage
 import com.eyadmkv.eduquest.core.localization.LocaleController
+import com.eyadmkv.eduquest.data.content.DocumentPackFolderReader
+import com.eyadmkv.eduquest.data.content.PackAssets
+import com.eyadmkv.eduquest.data.content.PackFolderReader
+import com.eyadmkv.eduquest.data.repository.InstallResult
 import com.eyadmkv.eduquest.domain.model.ContentPack
 import com.eyadmkv.eduquest.domain.model.Grade
 import com.eyadmkv.eduquest.domain.model.GradeCatalogue
@@ -16,7 +20,9 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 data class SettingsState(
     val isLoading: Boolean = true,
@@ -153,13 +159,44 @@ class ContentPacksViewModel(private val container: AppContainer) : ViewModel() {
     }
 
     /**
-     * Installs a pack read from a user-chosen directory. The whole pack is validated first; a
+     * Installs a pack read from a folder the learner picked. The whole pack is validated first; a
      * rejected pack writes nothing and reports every problem it found.
      */
+    fun importPack(reader: PackFolderReader) {
+        if (_state.value.busy) return
+        viewModelScope.launch {
+            _state.update { it.copy(busy = true, lastResult = null) }
+            val read = withContext(Dispatchers.IO) { reader.read() }
+            val source = read.source
+            if (source == null) {
+                _state.update {
+                    it.copy(busy = false, lastResult = "problem:" + (read.problem ?: "unreadable"))
+                }
+                return@launch
+            }
+            when (val result = container.contentRepository.install(source)) {
+                is InstallResult.Installed -> _state.update {
+                    it.copy(busy = false, lastResult = "installed:" + result.packId)
+                }
+                is InstallResult.Rejected -> _state.update {
+                    it.copy(
+                        busy = false,
+                        lastResult = "rejected:" + result.report.errors.joinToString("\n") { issue -> issue.message },
+                    )
+                }
+            }
+        }
+    }
+
+    /** Imports from a folder chosen through the system picker. */
+    fun importPack(treeUri: android.net.Uri, resolver: android.content.ContentResolver) =
+        importPack(DocumentPackFolderReader(resolver, treeUri))
 
     fun removePack(packId: String) {
         viewModelScope.launch {
             container.database.contentDao().deletePack(packId)
+            // The images go with the pack; leaving them behind would grow without bound.
+            runCatching { PackAssets.remove(container.filesDir, packId) }
         }
     }
 }

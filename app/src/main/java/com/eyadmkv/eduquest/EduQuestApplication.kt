@@ -31,9 +31,12 @@ class AppContainer(
 ) {
     val database: EduQuestDatabase by lazy { EduQuestDatabase.create(application) }
 
+    /** App-private storage, where imported packs keep their images. */
+    val filesDir: java.io.File get() = application.filesDir
+
     val validator = ContentPackValidator()
 
-    val installer by lazy { PackInstaller(database.contentDao(), validator, clock) }
+    val installer by lazy { PackInstaller(database.contentDao(), validator, clock, filesDir) }
 
     val contentRepository by lazy { ContentRepository(database.contentDao(), installer, clock) }
 

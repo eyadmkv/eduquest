@@ -127,6 +127,8 @@ data class PackSource(
     val files: Map<String, String>,
     val assetPaths: Set<String> = emptySet(),
     val totalBytes: Long = 0L,
+    /** Image bytes by path ("assets/foo.png"). Empty for packs read from the app's own assets. */
+    val binaries: Map<String, ByteArray> = emptyMap(),
 ) {
     companion object {
         const val MANIFEST = "manifest.json"

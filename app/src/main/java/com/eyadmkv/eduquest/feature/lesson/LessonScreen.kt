@@ -1,6 +1,7 @@
 package com.eyadmkv.eduquest.feature.lesson
 
 import androidx.compose.foundation.Image
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -177,7 +178,7 @@ fun LessonScreen(
                 }
 
                 itemsIndexed(lesson.blocks) { _, block ->
-                    LessonBlockView(block, state.contentLocale)
+                    LessonBlockView(block, state.contentLocale, state.lesson?.id?.substringBefore(':').orEmpty())
                     Spacer(Modifier.height(Space.lg))
                 }
 
@@ -213,7 +214,7 @@ fun LessonScreen(
 }
 
 @Composable
-private fun LessonBlockView(block: LessonBlock, contentLocale: String) {
+private fun LessonBlockView(block: LessonBlock, contentLocale: String, packId: String) {
     when (block.type) {
         BlockType.TEXT -> Text(
             block.body.resolve(contentLocale),
@@ -257,6 +258,17 @@ private fun LessonBlockView(block: LessonBlock, contentLocale: String) {
                 }.getOrNull()
             }
             val alt = block.alt?.resolve(contentLocale).orEmpty()
+            // An imported pack has no drawables: its images were written under the app's files
+            // directory at install time, so they are read from there. A bundled pack's images are
+            // still drawables, and the file check simply finds nothing for them.
+            val context = androidx.compose.ui.platform.LocalContext.current
+            val assetFile = block.assetPath?.let { path ->
+                runCatching { com.eyadmkv.eduquest.data.content.PackAssets.file(context.filesDir, packId, path) }
+                    .getOrNull()
+            }
+            val imported = assetFile?.takeIf { it.isFile }?.let { file ->
+                android.graphics.BitmapFactory.decodeFile(file.path)?.asImageBitmap()
+            }
             Column {
                 Box(
                     Modifier
@@ -265,7 +277,16 @@ private fun LessonBlockView(block: LessonBlock, contentLocale: String) {
                         .background(MaterialTheme.colorScheme.surfaceContainerLow)
                         .padding(Space.md),
                 ) {
-                    if (resId != null) {
+                    if (imported != null) {
+                        Image(
+                            bitmap = imported,
+                            contentDescription = alt,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(200.dp),
+                        )
+                    } else if (resId != null) {
                         Image(
                             painter = painterResource(resId),
                             contentDescription = alt,
