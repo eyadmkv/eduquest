@@ -23,14 +23,24 @@ android {
         vectorDrawables { useSupportLibrary = true }
     }
 
-    // The release key is EduQuest's own copy of the Tessera key, kept outside the repository.
+    // The release key is EduQuest's own key: alias eduquest, CN=Eyad Mohammed, generated for this
+    // app and never committed. It is kept outside the repository and supplied by the environment.
     // The build reads it from the environment so the file and its passwords never sit in the tree;
     // with no variables set the release falls back to the debug key, which is what CI does.
     val releaseStorePath = System.getenv("EDUQUEST_KEYSTORE")
     val releaseStorePassword = System.getenv("EDUQUEST_KEYSTORE_PASSWORD")
-    val releaseKeyAlias = System.getenv("EDUQUEST_KEY_ALIAS") ?: "tessera"
+    // No default alias on purpose: a fallback would quietly pick whichever key happened to match
+    // inside a keystore, and signing with the wrong key cannot be undone for anyone who installed.
+    val releaseKeyAlias = System.getenv("EDUQUEST_KEY_ALIAS")
     val releaseKeyPassword = System.getenv("EDUQUEST_KEY_PASSWORD") ?: releaseStorePassword
-    val hasReleaseKey = releaseStorePath != null && releaseStorePassword != null
+    val hasReleaseKey = releaseStorePath != null && releaseStorePassword != null && releaseKeyAlias != null
+
+    if (releaseStorePath != null && releaseKeyAlias == null) {
+        throw GradleException(
+            "EDUQUEST_KEYSTORE is set but EDUQUEST_KEY_ALIAS is not. Name the alias explicitly: " +
+                "guessing one can sign with the wrong key, which nobody who installed can undo.",
+        )
+    }
 
     signingConfigs {
         if (hasReleaseKey) {

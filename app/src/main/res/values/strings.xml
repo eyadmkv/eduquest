@@ -71,9 +71,7 @@
     <string name="home_empty_action">Open settings</string>
     <string name="home_loading">Loading your subjects…</string>
     <string name="home_activity_title">Your activity</string>
-    <string name="home_activity_answers">%1$s answers</string>
     <string name="home_activity_accuracy">%1$s%% correct</string>
-    <string name="home_activity_days">%1$s active days</string>
 
     <!-- Subjects -->
     <string name="subjects_title">Learn</string>
@@ -148,8 +146,6 @@
     <string name="progress_sessions">Practice sessions</string>
     <string name="progress_active_days">Active days</string>
     <string name="progress_topics">Topics</string>
-    <string name="progress_topic_detail">%1$s answers · %2$s%% correct</string>
-    <string name="progress_topic_practised">%1$s of %2$s questions practised</string>
     <string name="progress_history">Last 14 days</string>
     <string name="progress_empty_title">Nothing recorded yet</string>
     <string name="progress_empty_body">Answer a few questions and this page fills in with your own results.</string>
@@ -390,4 +386,20 @@
     <string name="stat_lessons_completed">lessons completed</string>
     <string name="stat_questions_answered">questions answered</string>
     <string name="stat_days_active">days active</string>
+    <plurals name="progress_topic_detail">
+        <item quantity="one">%1$s answer · %2$s%% correct</item>
+        <item quantity="other">%1$s answers · %2$s%% correct</item>
+    </plurals>
+    <plurals name="progress_topic_practised">
+        <item quantity="one">%1$s of %2$s question practised</item>
+        <item quantity="other">%1$s of %2$s questions practised</item>
+    </plurals>
+    <string name="progress_topic_detail_arz_one">%1$s answer · %2$s%% correct</string>
+    <string name="progress_topic_detail_arz_two">%1$s answers · %2$s%% correct</string>
+    <string name="progress_topic_detail_arz_few">%1$s answers · %2$s%% correct</string>
+    <string name="progress_topic_detail_arz_other">%1$s answers · %2$s%% correct</string>
+    <string name="progress_topic_practised_arz_one">%1$s of %2$s question practised</string>
+    <string name="progress_topic_practised_arz_two">%1$s of %2$s questions practised</string>
+    <string name="progress_topic_practised_arz_few">%1$s of %2$s questions practised</string>
+    <string name="progress_topic_practised_arz_other">%1$s of %2$s questions practised</string>
 </resources>

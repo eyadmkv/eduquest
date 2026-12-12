@@ -17,6 +17,7 @@ import com.eyadmkv.eduquest.domain.rules.ThresholdLevelCurve
 import com.eyadmkv.eduquest.domain.rules.XpAwarder
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -101,25 +102,30 @@ class LevelCurveTest {
 }
 
 /**
- * The shipped rule set must award nothing. This is the test that stops an invented reward from
- * being shipped by accident.
+ * The shipped rule set is the owner-approved one. This test used to assert the opposite, that the
+ * shipped rules were unapproved and awarded nothing, which was true before the values were agreed
+ * and wrong the moment they were: it is the test that stopped an invented reward from shipping,
+ * and it now stops an unapproved one from shipping instead.
  */
 class ProgressionGateTest {
 
     @Test
-    fun shippedRulesAreUnapprovedAndAwardNothing() {
-        assertFalse(ProgressionRules.xpRules.isApproved)
+    fun shippedRulesAreTheApprovedOnes() {
+        assertTrue(ProgressionRules.xpRules.isApproved)
         val awarder = XpAwarder(ProgressionRules.xpRules)
-        assertNull(awarder.forCorrectAnswer("q1", "l1", "z1", isFirstAttemptForQuestion = true, attemptIndex = 1))
-        assertNull(awarder.forLessonCompletion("l1"))
-        assertFalse(ProgressionRules.levelCurve.isApproved)
-        assertNull(ProgressionRules.levelCurve.levelFor(1000))
-        assertFalse(ProgressionRules.badgeCatalogue.isApproved)
-        assertTrue(ProgressionRules.badgeCatalogue.badges.isEmpty())
-        assertTrue(BadgeEvaluator(ProgressionRules.badgeCatalogue).evaluate(
-            com.eyadmkv.eduquest.domain.rules.BadgeEvidence(999, 999, 999, 999, 999),
-        ).isEmpty())
-        assertNull(ProgressionRules.streakPolicy.currentRun(listOf(LocalDate.now()), LocalDate.now()))
+        val answer = awarder.forCorrectAnswer(
+            "q1", "l1", "z1", isFirstAttemptForQuestion = true, attemptIndex = 1,
+        )
+        assertNotNull("an approved rule set must award for a first correct answer", answer)
+        assertNotNull("an approved rule set must award for a completed lesson", awarder.forLessonCompletion("l1"))
+        assertTrue(ProgressionRules.levelCurve.isApproved)
+        assertNotNull(ProgressionRules.levelCurve.levelFor(1000))
+        assertTrue(ProgressionRules.badgeCatalogue.isApproved)
+        assertTrue(
+            "the approved catalogue defines badges",
+            ProgressionRules.badgeCatalogue.badges.isNotEmpty(),
+        )
+        assertNotNull(ProgressionRules.streakPolicy.currentRun(listOf(LocalDate.now()), LocalDate.now()))
     }
 
     @Test

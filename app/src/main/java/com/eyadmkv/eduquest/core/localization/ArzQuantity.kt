@@ -78,6 +78,18 @@ object ArzQuantity {
             ArzQuantity.Category.FEW -> resources.getString(com.eyadmkv.eduquest.R.string.plurals_sessions_arz_few)
             ArzQuantity.Category.OTHER -> resources.getString(com.eyadmkv.eduquest.R.string.plurals_sessions_arz_other)
         }
+        com.eyadmkv.eduquest.R.plurals.progress_topic_detail -> when (category) {
+            ArzQuantity.Category.ONE -> resources.getString(com.eyadmkv.eduquest.R.string.progress_topic_detail_arz_one)
+            ArzQuantity.Category.TWO -> resources.getString(com.eyadmkv.eduquest.R.string.progress_topic_detail_arz_two)
+            ArzQuantity.Category.FEW -> resources.getString(com.eyadmkv.eduquest.R.string.progress_topic_detail_arz_few)
+            ArzQuantity.Category.OTHER -> resources.getString(com.eyadmkv.eduquest.R.string.progress_topic_detail_arz_other)
+        }
+        com.eyadmkv.eduquest.R.plurals.progress_topic_practised -> when (category) {
+            ArzQuantity.Category.ONE -> resources.getString(com.eyadmkv.eduquest.R.string.progress_topic_practised_arz_one)
+            ArzQuantity.Category.TWO -> resources.getString(com.eyadmkv.eduquest.R.string.progress_topic_practised_arz_two)
+            ArzQuantity.Category.FEW -> resources.getString(com.eyadmkv.eduquest.R.string.progress_topic_practised_arz_few)
+            ArzQuantity.Category.OTHER -> resources.getString(com.eyadmkv.eduquest.R.string.progress_topic_practised_arz_other)
+        }
             else -> resources.getQuantityString(pluralRes, count)
         }
     }

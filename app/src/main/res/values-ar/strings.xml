@@ -68,9 +68,7 @@
     <string name="home_empty_action">افتح الإعدادات</string>
     <string name="home_loading">جارٍ تحميل موادك…</string>
     <string name="home_activity_title">نشاطك</string>
-    <string name="home_activity_answers">%1$s إجابة</string>
     <string name="home_activity_accuracy">%1$s%% صحيحة</string>
-    <string name="home_activity_days">%1$s يوم نشاط</string>
 
     <string name="subjects_title">تعلّم</string>
     <string name="subjects_empty_title">لا شيء مثبّت لهذا الصف</string>
@@ -140,8 +138,6 @@
     <string name="progress_sessions">جلسات تدريب</string>
     <string name="progress_active_days">أيام نشاط</string>
     <string name="progress_topics">الموضوعات</string>
-    <string name="progress_topic_detail">%1$s إجابة · %2$s%% صحيحة</string>
-    <string name="progress_topic_practised">%1$s من %2$s سؤالًا تم التدرب عليه</string>
     <string name="progress_history">آخر ١٤ يومًا</string>
     <string name="progress_empty_title">لا شيء مسجّل بعد</string>
     <string name="progress_empty_body">أجب عن بعض الأسئلة وستمتلئ هذه الصفحة بنتائجك.</string>
@@ -153,7 +149,7 @@
     <string name="progress_legend_correct">صحيحة</string>
     <string name="progress_no_data_for_day">لا تدريب</string>
     <string name="progress_chart_low_title">لا توجد بيانات كافية للرسم بعد</string>
-    <string name="progress_chart_low_body">%1$s إجابة في %2$s حتى الآن. يظهر شريط الأربعة عشر يومًا بعد التدريب في ثلاثة أيام.</string>
+    <string name="progress_chart_low_body">%1$s إجابة في %2$s حتى الآن. يظهر شريط الأربعة عشر يومًا بعد ثلاثة أيام من التدريب.</string>
     <string name="progress_sessions_meta">جلسات تدريب مسجّلة: %1$s</string>
 
     <string name="quests_title">المهام</string>
@@ -426,4 +422,28 @@
     <string name="stat_lessons_completed">دروس مكتملة</string>
     <string name="stat_questions_answered">أسئلة تمت الإجابة عنها</string>
     <string name="stat_days_active">أيام نشاط</string>
+    <plurals name="progress_topic_detail">
+        <item quantity="zero">%1$s إجابة · %2$s%% صحيحة</item>
+        <item quantity="one">%1$s إجابة · %2$s%% صحيحة</item>
+        <item quantity="two">%1$s إجابتان · %2$s%% صحيحة</item>
+        <item quantity="few">%1$s إجابات · %2$s%% صحيحة</item>
+        <item quantity="many">%1$s إجابة · %2$s%% صحيحة</item>
+        <item quantity="other">%1$s إجابة · %2$s%% صحيحة</item>
+    </plurals>
+    <plurals name="progress_topic_practised">
+        <item quantity="zero">%1$s من %2$s سؤال تم التدرب عليه</item>
+        <item quantity="one">%1$s من %2$s سؤال تم التدرب عليه</item>
+        <item quantity="two">%1$s من %2$s سؤالين تم التدرب عليهما</item>
+        <item quantity="few">%1$s من %2$s أسئلة تم التدرب عليها</item>
+        <item quantity="many">%1$s من %2$s سؤالًا تم التدرب عليه</item>
+        <item quantity="other">%1$s من %2$s سؤال تم التدرب عليه</item>
+    </plurals>
+    <string name="progress_topic_detail_arz_one">%1$s إجابة · %2$s%% صحيحة</string>
+    <string name="progress_topic_detail_arz_two">%1$s إجابتان · %2$s%% صحيحة</string>
+    <string name="progress_topic_detail_arz_few">%1$s إجابات · %2$s%% صحيحة</string>
+    <string name="progress_topic_detail_arz_other">%1$s إجابة · %2$s%% صحيحة</string>
+    <string name="progress_topic_practised_arz_one">%1$s من %2$s سؤال تم التدرب عليه</string>
+    <string name="progress_topic_practised_arz_two">%1$s من %2$s سؤالين تم التدرب عليهما</string>
+    <string name="progress_topic_practised_arz_few">%1$s من %2$s أسئلة تم التدرب عليها</string>
+    <string name="progress_topic_practised_arz_other">%1$s من %2$s سؤال تم التدرب عليه</string>
 </resources>

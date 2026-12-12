@@ -317,7 +317,12 @@ private fun TopicRow(topic: TopicProgress, contentLocale: String) {
                 )
                 Spacer(Modifier.height(2.dp))
                 Text(
-                    stringResource(R.string.progress_topic_detail, topic.questionsAnswered, topic.accuracyPercent),
+                    quantityText(
+                        R.plurals.progress_topic_detail,
+                        topic.questionsAnswered,
+                        EduQuestTheme.number(topic.questionsAnswered),
+                        EduQuestTheme.number(topic.accuracyPercent),
+                    ),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -325,10 +330,11 @@ private fun TopicRow(topic: TopicProgress, contentLocale: String) {
                 ProgressRail(fraction = topic.accuracyPercent / 100f, height = 6.dp)
                 Spacer(Modifier.height(4.dp))
                 Text(
-                    stringResource(
-                        R.string.progress_topic_practised,
-                        topic.distinctQuestionsPractised,
+                    quantityText(
+                        R.plurals.progress_topic_practised,
                         topic.questionsAvailable,
+                        EduQuestTheme.number(topic.distinctQuestionsPractised),
+                        EduQuestTheme.number(topic.questionsAvailable),
                     ),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,

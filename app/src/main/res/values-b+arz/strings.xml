@@ -69,9 +69,7 @@
     <string name="home_empty_action">افتح الإعدادات</string>
     <string name="home_loading">بيحمّل موادك…</string>
     <string name="home_activity_title">نشاطك</string>
-    <string name="home_activity_answers">%1$s إجابة</string>
     <string name="home_activity_accuracy">%1$s%% صح</string>
-    <string name="home_activity_days">%1$s يوم نشاط</string>
 
     <string name="subjects_title">اتعلم</string>
     <string name="subjects_empty_title">مفيش حاجة متثبتة للصف ده</string>
@@ -141,8 +139,6 @@
     <string name="progress_sessions">جلسات تدريب</string>
     <string name="progress_active_days">أيام نشاط</string>
     <string name="progress_topics">الموضوعات</string>
-    <string name="progress_topic_detail">%1$s إجابة · %2$s%% صح</string>
-    <string name="progress_topic_practised">%1$s من %2$s سؤال اتدرّبت عليه</string>
     <string name="progress_history">آخر ١٤ يوم</string>
     <string name="progress_empty_title">لسه مفيش حاجة متسجلة</string>
     <string name="progress_empty_body">جاوب على كام سؤال والصفحة دي هتمتلي بنتايجك إنت.</string>
@@ -429,4 +425,28 @@
     <string name="stat_lessons_completed">دروس خلصت</string>
     <string name="stat_questions_answered">أسئلة اتجاوبت</string>
     <string name="stat_days_active">أيام نشاط</string>
+    <plurals name="progress_topic_detail">
+        <item quantity="zero">%1$s إجابة · %2$s%% صح</item>
+        <item quantity="one">%1$s إجابة · %2$s%% صح</item>
+        <item quantity="two">%1$s إجابتين · %2$s%% صح</item>
+        <item quantity="few">%1$s إجابات · %2$s%% صح</item>
+        <item quantity="many">%1$s إجابة · %2$s%% صح</item>
+        <item quantity="other">%1$s إجابة · %2$s%% صح</item>
+    </plurals>
+    <plurals name="progress_topic_practised">
+        <item quantity="zero">%1$s من %2$s سؤال اتدربت عليه</item>
+        <item quantity="one">%1$s من %2$s سؤال اتدربت عليه</item>
+        <item quantity="two">%1$s من %2$s سؤالين اتدربت عليهم</item>
+        <item quantity="few">%1$s من %2$s أسئلة اتدربت عليها</item>
+        <item quantity="many">%1$s من %2$s سؤال اتدربت عليه</item>
+        <item quantity="other">%1$s من %2$s سؤال اتدربت عليه</item>
+    </plurals>
+    <string name="progress_topic_detail_arz_one">%1$s إجابة · %2$s%% صح</string>
+    <string name="progress_topic_detail_arz_two">%1$s إجابتين · %2$s%% صح</string>
+    <string name="progress_topic_detail_arz_few">%1$s إجابات · %2$s%% صح</string>
+    <string name="progress_topic_detail_arz_other">%1$s إجابة · %2$s%% صح</string>
+    <string name="progress_topic_practised_arz_one">%1$s من %2$s سؤال اتدربت عليه</string>
+    <string name="progress_topic_practised_arz_two">%1$s من %2$s سؤالين اتدربت عليهم</string>
+    <string name="progress_topic_practised_arz_few">%1$s من %2$s أسئلة اتدربت عليها</string>
+    <string name="progress_topic_practised_arz_other">%1$s من %2$s سؤال اتدربت عليه</string>
 </resources>
