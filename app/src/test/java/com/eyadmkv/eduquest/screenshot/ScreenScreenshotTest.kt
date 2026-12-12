@@ -283,7 +283,7 @@ class ScreenScreenshotTest {
                 QuestsScreen(viewModel = vm, contentPadding = PaddingValues(0.dp))
             }
         }
-        waitForText("waiting for approval")
+        waitForText("Badges")
         capture("06-quests")
     }
 

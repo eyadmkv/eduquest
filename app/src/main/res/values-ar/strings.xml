@@ -172,6 +172,7 @@
     <string name="quests_fair_note">بلا لوحات صدارة، وبلا مقارنة مع طلاب آخرين، وبلا مؤقتات تعاقبك.</string>
     <string name="quests_recorded_points">نقاط مسجّلة</string>
     <string name="quests_points_unavailable">لم تُسجّل أي نقاط.</string>
+    <string name="quests_points_recorded">%1$d نقطة مسجّلة على هذا الجهاز.</string>
 
     <string name="settings_title">الإعدادات</string>
     <string name="settings_language">اللغة</string>
@@ -357,4 +358,6 @@
     <string name="error_load_body">حدث خطأ أثناء التحميل.</string>
     <string name="packs_reimport_badge">يحتاج إعادة استيراد</string>
     <string name="packs_reimport_body">استُوردت هذه الحزمة بنسخة أقدم من التطبيق، وأسئلتها محفوظة بشكل لا تستطيع هذه النسخة استخدامه. احذفها واستوردها مرة أخرى لإصلاحها. لم يُحذف أي شيء أجبت عنه.</string>
+    <string name="quests_streak_days">%1$d أيام متتابعة</string>
+    <string name="quests_badges_title">الشارات</string>
 </resources>

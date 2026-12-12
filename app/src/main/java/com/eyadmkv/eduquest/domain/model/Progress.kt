@@ -17,6 +17,10 @@ data class ProgressSummary(
     val practiceDays: List<PracticeDay>,
     val topics: List<TopicProgress>,
     val reviewSuggestions: List<ReviewSuggestion>,
+    /** Practices finished with every question right. Drives the perfect-quiz badge. */
+    val perfectQuizzes: Int = 0,
+    /** Consecutive days ending today on which a lesson was finished. Drives the streak badge. */
+    val currentStreak: Int = 0,
 ) {
     val accuracyPercent: Int = if (questionsAnswered == 0) 0 else Math.round(correctAnswers * 100f / questionsAnswered)
 

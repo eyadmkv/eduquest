@@ -116,6 +116,8 @@ data class BadgeEvidence(
     val correctAnswers: Int,
     val distinctQuestionsPractised: Int,
     val activeDays: Int,
+    val perfectQuizzes: Int = 0,
+    val currentStreak: Int = 0,
 )
 
 sealed interface BadgeCriteria {
@@ -125,6 +127,12 @@ sealed interface BadgeCriteria {
 
     /** Accuracy badges require a minimum number of answers so a single lucky answer never qualifies. */
     data class Accuracy(val atLeastPercent: Int, val minimumAnswers: Int) : BadgeCriteria
+
+    /** Practices finished with every question right. */
+    data class PerfectQuizzes(val atLeast: Int) : BadgeCriteria
+
+    /** Consecutive days ending today on which a lesson was finished. */
+    data class StreakDays(val atLeast: Int) : BadgeCriteria
 }
 
 data class BadgeDefinition(
@@ -162,6 +170,8 @@ class BadgeEvaluator(private val catalogue: BadgeCatalogue = ProgressionRules.ba
         is BadgeCriteria.LessonsCompleted -> evidence.lessonsCompleted >= atLeast
         is BadgeCriteria.DistinctQuestionsPractised -> evidence.distinctQuestionsPractised >= atLeast
         is BadgeCriteria.ActiveDays -> evidence.activeDays >= atLeast
+        is BadgeCriteria.PerfectQuizzes -> evidence.perfectQuizzes >= atLeast
+        is BadgeCriteria.StreakDays -> evidence.currentStreak >= atLeast
         is BadgeCriteria.Accuracy ->
             evidence.questionsAnswered >= minimumAnswers &&
                 (if (evidence.questionsAnswered == 0) 0 else evidence.correctAnswers * 100 / evidence.questionsAnswered) >= atLeastPercent
@@ -229,7 +239,7 @@ class CalendarStreakPolicy(
 object ProgressionRules {
     val xpRules: XpRuleSet = ApprovedXpRules
     val levelCurve: LevelCurve = FlatLevelCurve()
-    val badgeCatalogue: BadgeCatalogue = UnapprovedBadgeCatalogue
+    val badgeCatalogue: BadgeCatalogue = ApprovedBadgeCatalogue
     val streakPolicy: StreakPolicy = ApprovedStreakPolicy
 
     val anyRuleUnapproved: Boolean
@@ -296,4 +306,60 @@ object ApprovedStreakPolicy : StreakPolicy {
     override fun currentRun(qualifyingDays: List<LocalDate>, today: LocalDate): Int =
         CalendarStreakPolicy(graceDays = 0, version = version, isApproved = true)
             .currentRun(qualifyingDays, today)
+}
+
+/**
+ * The four badges the owner named on 2026-12-12: the first lesson, ten lessons, a perfect quiz,
+ * and a seven-day streak. Every badge states its own criterion in the UI, so a learner can always
+ * see why one is locked.
+ */
+object ApprovedBadgeCatalogue : BadgeCatalogue {
+    override val version: String = "v1-owner-2026-12-12"
+    override val isApproved: Boolean = true
+
+    val firstLesson = BadgeDefinition(
+        id = "badge.first-lesson",
+        title = LocalizedText("First lesson", "أول درس", "أول درس"),
+        description = LocalizedText(
+            "Finish your first lesson.",
+            "أكمل درسك الأول.",
+            "خلّص أول درس ليك.",
+        ),
+        criteria = BadgeCriteria.LessonsCompleted(atLeast = 1),
+    )
+
+    val tenLessons = BadgeDefinition(
+        id = "badge.ten-lessons",
+        title = LocalizedText("Ten lessons", "عشرة دروس", "عشر دروس"),
+        description = LocalizedText(
+            "Finish ten lessons.",
+            "أكمل عشرة دروس.",
+            "خلّص عشر دروس.",
+        ),
+        criteria = BadgeCriteria.LessonsCompleted(atLeast = 10),
+    )
+
+    val perfectQuiz = BadgeDefinition(
+        id = "badge.perfect-quiz",
+        title = LocalizedText("Perfect practice", "تدريب كامل", "تدريب كامل"),
+        description = LocalizedText(
+            "Answer every question in one practice correctly.",
+            "أجب عن كل أسئلة تدريب واحد إجابة صحيحة.",
+            "جاوب على كل أسئلة تدريب واحد صح.",
+        ),
+        criteria = BadgeCriteria.PerfectQuizzes(atLeast = 1),
+    )
+
+    val sevenDayStreak = BadgeDefinition(
+        id = "badge.seven-day-streak",
+        title = LocalizedText("Seven-day streak", "سبعة أيام متتابعة", "سبع أيام ورا بعض"),
+        description = LocalizedText(
+            "Finish a lesson on seven days in a row.",
+            "أكمل درسًا في سبعة أيام متتالية.",
+            "خلّص درس في سبع أيام ورا بعض.",
+        ),
+        criteria = BadgeCriteria.StreakDays(atLeast = 7),
+    )
+
+    override val badges: List<BadgeDefinition> = listOf(firstLesson, tenLessons, perfectQuiz, sevenDayStreak)
 }

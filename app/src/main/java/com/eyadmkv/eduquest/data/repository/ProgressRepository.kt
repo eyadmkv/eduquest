@@ -257,9 +257,21 @@ class ProgressRepository(
             progressDao.totalCorrect(),
             progressDao.activeDayCount(),
             progressDao.completedSessionCount(),
-            progressDao.completions(),
-        ) { attempts, correct, activeDays, sessions, completions ->
-            SummaryCounts(attempts, correct, activeDays, sessions, completions.size)
+            // combine takes five flows, so the completion facts travel as one pair.
+            combine(progressDao.completions(), progressDao.perfectSessionCount()) { completions, perfect ->
+                completions to perfect
+            },
+        ) { attempts, correct, activeDays, sessions, completionFacts ->
+            val (completions, perfectSessions) = completionFacts
+            SummaryCounts(
+                attempts = attempts,
+                correct = correct,
+                activeDays = activeDays,
+                sessions = sessions,
+                lessonsCompleted = completions.size,
+                perfectQuizzes = perfectSessions,
+                completionDays = completions.map { clock.localDateOf(it.firstCompletedAt) },
+            )
         }
 
         val topicsFlow = combine(
@@ -281,6 +293,8 @@ class ProgressRepository(
         val activeDays: Int,
         val sessions: Int,
         val lessonsCompleted: Int,
+        val perfectQuizzes: Int = 0,
+        val completionDays: List<java.time.LocalDate> = emptyList(),
     )
 
     private data class SummaryTopics(
@@ -321,6 +335,9 @@ class ProgressRepository(
             practiceDays = topics.daily.map { PracticeDay(it.localDate, it.attempts, it.correct) },
             topics = topicProgress,
             reviewSuggestions = ReviewSuggestionRules.suggestions(topicProgress),
+            perfectQuizzes = counts.perfectQuizzes,
+            currentStreak = ProgressionRules.streakPolicy
+                .currentRun(counts.completionDays, clock.localDateOf(clock.nowMillis())) ?: 0,
         )
     }
 

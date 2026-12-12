@@ -270,6 +270,12 @@ interface ProgressDao {
     @Query("SELECT * FROM practice_session WHERE status = 'IN_PROGRESS' ORDER BY startedAt DESC LIMIT 1")
     suspend fun latestUnfinishedSession(): PracticeSessionEntity?
 
+    @Query(
+        "SELECT COUNT(*) FROM practice_session WHERE status = 'COMPLETED' " +
+            "AND questionCount > 0 AND correctCount = questionCount",
+    )
+    fun perfectSessionCount(): Flow<Int>
+
     @Query("SELECT COUNT(*) FROM practice_session WHERE status = 'COMPLETED'")
     fun completedSessionCount(): Flow<Int>
 

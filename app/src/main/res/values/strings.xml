@@ -181,6 +181,7 @@
     <string name="quests_fair_note">No leaderboards, no comparisons with other students, no timers that punish you.</string>
     <string name="quests_recorded_points">Recorded points</string>
     <string name="quests_points_unavailable">No points have been recorded.</string>
+    <string name="quests_points_recorded">%1$d points recorded on this device.</string>
 
     <!-- Settings -->
     <string name="settings_title">Settings</string>
@@ -323,4 +324,6 @@
     <string name="error_load_body">Something went wrong while loading.</string>
     <string name="packs_reimport_badge">Needs re-import</string>
     <string name="packs_reimport_body">This pack was installed by an older version of the app and its questions are stored in a shape this version cannot use. Remove it and import it again to fix it. Nothing you answered has been deleted.</string>
+    <string name="quests_streak_days">%1$d-day streak</string>
+    <string name="quests_badges_title">Badges</string>
 </resources>

@@ -6,6 +6,8 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -13,6 +15,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.Icon
+import androidx.compose.material3.LinearProgressIndicator
 import com.eyadmkv.eduquest.ui.component.AppIcons
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -20,6 +23,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -29,6 +33,7 @@ import androidx.lifecycle.viewModelScope
 import com.eyadmkv.eduquest.AppContainer
 import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
+import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
 import com.eyadmkv.eduquest.core.designsystem.component.Hairline
 import com.eyadmkv.eduquest.core.designsystem.component.ErrorState
 import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
@@ -56,6 +61,14 @@ data class QuestsState(
     val rewardsApproved: Boolean = false,
     val xpRulesVersion: String = ProgressionRules.xpRules.version,
     val hasError: Boolean = false,
+    val level: Int? = null,
+    val xpIntoLevel: Int = 0,
+    val xpForNextLevel: Int? = null,
+    /** Every badge the owner defined, earned or not, so a locked one stays visible. */
+    val badges: List<com.eyadmkv.eduquest.domain.rules.BadgeDefinition> = emptyList(),
+    val earnedBadgeIds: Set<String> = emptySet(),
+    val currentStreak: Int = 0,
+    val contentLocale: String = "en",
 )
 
 /**
@@ -96,11 +109,28 @@ class QuestsViewModel(private val container: AppContainer) : ViewModel() {
                             container.progressRepository.summary(gradeId),
                             container.progressRepository.totalXp(),
                         ) { summary, xp ->
+                            val evidence = com.eyadmkv.eduquest.domain.rules.BadgeEvidence(
+                                lessonsCompleted = summary.lessonsCompleted,
+                                questionsAnswered = summary.questionsAnswered,
+                                correctAnswers = summary.correctAnswers,
+                                distinctQuestionsPractised = summary.topics.sumOf { it.distinctQuestionsPractised },
+                                activeDays = summary.activeDays,
+                                perfectQuizzes = summary.perfectQuizzes,
+                                currentStreak = summary.currentStreak,
+                            )
+                            val earned = com.eyadmkv.eduquest.domain.rules.BadgeEvaluator().evaluate(evidence)
                             QuestsState(
                                 isLoading = false,
                                 summary = summary,
                                 recordedPoints = xp,
                                 rewardsApproved = ProgressionRules.xpRules.isApproved,
+                                level = ProgressionRules.levelCurve.levelFor(xp),
+                                xpIntoLevel = ProgressionRules.levelCurve.xpIntoLevel(xp) ?: 0,
+                                xpForNextLevel = ProgressionRules.levelCurve.xpForNextLevel(xp),
+                                badges = ProgressionRules.badgeCatalogue.badges,
+                                earnedBadgeIds = earned.map { it.id }.toSet(),
+                                contentLocale = com.eyadmkv.eduquest.core.localization.AppLanguage.current().contentLocale,
+                                currentStreak = summary.currentStreak,
                             )
                         }
                     }
@@ -166,50 +196,102 @@ fun QuestsScreen(
         item {
             EduCard(accent = MaterialTheme.colorScheme.secondary) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(
-                        AppIcons.Lock,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.secondary,
-                        modifier = Modifier.size(18.dp),
-                    )
-                    Spacer(Modifier.width(Space.sm))
                     Text(
-                        stringResource(R.string.quests_pending_title),
+                        stringResource(R.string.result_level, state.level ?: 1),
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.onSurface,
                     )
+                    Spacer(Modifier.weight(1f))
+                    MetaLabel(stringResource(R.string.result_xp_total, state.recordedPoints))
                 }
                 Spacer(Modifier.height(Space.sm))
-                Text(
-                    stringResource(R.string.quests_pending_body),
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                val progress by androidx.compose.animation.core.animateFloatAsState(
+                    targetValue = (state.xpIntoLevel / 100f).coerceIn(0f, 1f),
+                    label = "quests-xp",
                 )
+                LinearProgressIndicator(
+                    progress = { progress },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(8.dp)
+                        .clip(RoundedCornerShape(4.dp)),
+                    color = MaterialTheme.colorScheme.primary,
+                    trackColor = MaterialTheme.colorScheme.surfaceContainerHighest,
+                    drawStopIndicator = {},
+                    gapSize = 0.dp,
+                )
+                state.xpForNextLevel?.let { remaining ->
+                    Spacer(Modifier.height(Space.xs))
+                    Text(
+                        stringResource(R.string.result_xp_to_next_level, remaining),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
                 Spacer(Modifier.height(Space.md))
-                listOf(
-                    R.string.quests_pending_item_xp,
-                    R.string.quests_pending_item_levels,
-                    R.string.quests_pending_item_badges,
-                    R.string.quests_pending_item_streak,
-                ).forEach { key ->
-                    Row(Modifier.padding(bottom = 6.dp)) {
-                        Text("·", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                        Spacer(Modifier.width(Space.sm))
-                        Text(
-                            stringResource(key),
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurface,
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        AppIcons.Insights,
+                        contentDescription = null,
+                        tint = MaterialTheme.colorScheme.secondary,
+                        modifier = Modifier.size(16.dp),
+                    )
+                    Spacer(Modifier.width(Space.sm))
+                    Text(
+                        stringResource(R.string.quests_streak_days, state.currentStreak),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                }
+            }
+        }
+
+        item {
+            Text(
+                stringResource(R.string.quests_badges_title),
+                style = MaterialTheme.typography.titleMedium,
+                color = MaterialTheme.colorScheme.onSurface,
+            )
+        }
+
+        item {
+            EduCard {
+                // Every badge is visible, earned or not: one nobody can see before earning it
+                // motivates nothing. A locked badge is dimmed and states its own criterion.
+                state.badges.forEachIndexed { index, badge ->
+                    if (index > 0) {
+                        Spacer(Modifier.height(Space.md))
+                        Hairline()
+                        Spacer(Modifier.height(Space.md))
+                    }
+                    val earned = badge.id in state.earnedBadgeIds
+                    Row(verticalAlignment = Alignment.Top) {
+                        Icon(
+                            if (earned) AppIcons.CheckCircle else AppIcons.Lock,
+                            contentDescription = null,
+                            tint = if (earned) EduQuestTheme.colors.success else MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.size(18.dp),
                         )
+                        Spacer(Modifier.width(Space.sm))
+                        Column {
+                            Text(
+                                badge.title.resolve(state.contentLocale),
+                                style = MaterialTheme.typography.titleSmall,
+                                color = if (earned) {
+                                    MaterialTheme.colorScheme.onSurface
+                                } else {
+                                    MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f)
+                                },
+                            )
+                            Spacer(Modifier.height(2.dp))
+                            Text(
+                                badge.description.resolve(state.contentLocale),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = if (earned) 1f else 0.7f),
+                            )
+                        }
                     }
                 }
-                Spacer(Modifier.height(Space.sm))
-                Hairline()
-                Spacer(Modifier.height(Space.sm))
-                Text(
-                    stringResource(R.string.quests_pending_footer),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
             }
         }
 
@@ -248,7 +330,9 @@ fun QuestsScreen(
                     )
                     Spacer(Modifier.width(Space.sm))
                     Text(
-                        stringResource(R.string.quests_points_unavailable),
+                        // Points are live now, so this line states where they live rather than
+                        // claiming none exist.
+                        stringResource(R.string.quests_points_recorded, state.recordedPoints),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )

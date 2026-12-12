@@ -75,5 +75,34 @@ class ProgressionTest {
         assertEquals(0, policy.currentRun(emptyList(), today))
     }
 
+
+    @Test
+    fun theFourBadgesAreTheOnesHeNamed() {
+        val catalogue = ProgressionRules.badgeCatalogue
+        assertTrue(catalogue.isApproved)
+        assertEquals(4, catalogue.badges.size)
+        assertEquals(
+            listOf("badge.first-lesson", "badge.ten-lessons", "badge.perfect-quiz", "badge.seven-day-streak"),
+            catalogue.badges.map { it.id },
+        )
+    }
+
+    @Test
+    fun aBadgeUnlocksOnItsOwnCriterionAndNotBefore() {
+        val evaluator = com.eyadmkv.eduquest.domain.rules.BadgeEvaluator()
+        fun earned(evidence: com.eyadmkv.eduquest.domain.rules.BadgeEvidence) =
+            evaluator.evaluate(evidence).map { it.id }.toSet()
+        val nothing = com.eyadmkv.eduquest.domain.rules.BadgeEvidence(0, 0, 0, 0, 0)
+        assertTrue("no activity earns nothing", earned(nothing).isEmpty())
+        assertEquals(setOf("badge.first-lesson"), earned(nothing.copy(lessonsCompleted = 1)))
+        assertEquals(
+            setOf("badge.first-lesson", "badge.ten-lessons"),
+            earned(nothing.copy(lessonsCompleted = 10)),
+        )
+        assertEquals(setOf("badge.perfect-quiz"), earned(nothing.copy(perfectQuizzes = 1)))
+        assertEquals(setOf("badge.seven-day-streak"), earned(nothing.copy(currentStreak = 7)))
+        assertTrue("six days is not seven", earned(nothing.copy(currentStreak = 6)).isEmpty())
+    }
+
     private fun context() = XpContext(questionId = "q1", lessonId = "lesson-1", quizId = "quiz-1")
 }
