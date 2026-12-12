@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "status": "proposed_subject_mascot_catalog",
+  "note": "These are the ten approved mascot concepts from the EDUQUEST mascot family. Subject availability must still be filtered by the learner's selected curriculum and grade.",
+  "mascots": [
+    {
+      "subjectId": "math",
+      "name": "Mathematics",
+      "mascot": "Nerdy student with glasses and a calculator",
+      "asset": "math.webp"
+    },
+    {
+      "subjectId": "english",
+      "name": "English",
+      "mascot": "Shakespeare-inspired writer with a quill and book",
+      "asset": "english.webp"
+    },
+    {
+      "subjectId": "programming",
+      "name": "Programming",
+      "mascot": "Friendly robot with a laptop",
+      "asset": "programming.webp"
+    },
+    {
+      "subjectId": "science",
+      "name": "Science",
+      "mascot": "Student scientist with goggles and a flask",
+      "asset": "science.webp"
+    },
+    {
+      "subjectId": "history",
+      "name": "History",
+      "mascot": "Classical-era historian with a scroll",
+      "asset": "history.webp"
+    },
+    {
+      "subjectId": "arabic",
+      "name": "Arabic",
+      "mascot": "Student wearing a hijab and holding a book",
+      "asset": "arabic.webp"
+    },
+    {
+      "subjectId": "geography",
+      "name": "Geography",
+      "mascot": "Explorer holding a globe",
+      "asset": "geography.webp"
+    },
+    {
+      "subjectId": "art",
+      "name": "Art",
+      "mascot": "Painter with a palette and brush",
+      "asset": "art.webp"
+    },
+    {
+      "subjectId": "music",
+      "name": "Music",
+      "mascot": "Music student wearing headphones",
+      "asset": "music.webp"
+    },
+    {
+      "subjectId": "physical-education",
+      "name": "Physical Education",
+      "mascot": "Sporty student holding a football",
+      "asset": "physical-education.webp"
+    }
+  ]
+}
