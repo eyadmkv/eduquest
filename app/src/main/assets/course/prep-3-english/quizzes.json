@@ -1,0 +1,650 @@
+[
+  {
+    "id": "english.prep3.u1.l1.quiz",
+    "lessonId": "english.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is correct?",
+          "ar": "أي جملة صحيحة؟",
+          "arz": "أنهي جملة صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I have known her for three years.",
+              "ar": "أعرفها منذ ثلاث سنوات باستخدام for.",
+              "arz": "أنا عارفها من تلات سنين بـ for."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "I know her since three years.",
+              "ar": "أعرفها منذ using since مع مدة.",
+              "arz": "أنا عارفها من since مع مدة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "I have known her since three years.",
+              "ar": "أعرفها منذ using since مع المدة.",
+              "arz": "أنا عارفها من since مع المدة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A length of time such as three years takes for, while since takes a starting point such as 2021.",
+          "ar": "المدة مثل ثلاث سنوات تأخذ for، أما since فتأخذ نقطة بداية مثل 2021.",
+          "arz": "المدة زي تلات سنين بتاخد for، أما since فبتاخد نقطة بداية زي 2021."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u1.l2.quiz",
+    "lessonId": "english.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the passive form of the school values honesty?",
+          "ar": "ما صيغة المبني للمجهول للجملة: المدرسة تقدّر الصدق؟",
+          "arz": "صيغة المجهول لجملة: المدرسة بتقدّر الصدق؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Honesty values the school.",
+              "ar": "الصدق يقدّر المدرسة.",
+              "arz": "الصدق بيقدّر المدرسة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The school is valued honesty.",
+              "ar": "المدرسة تُقدَّر صدقًا.",
+              "arz": "المدرسة بتتقدّر صدق."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Honesty is valued by the school.",
+              "ar": "الصدق يُقدَّر من المدرسة.",
+              "arz": "الصدق بيتقدّر من المدرسة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The object honesty moves to the subject position and the verb becomes is valued.",
+          "ar": "ينتقل المفعول honesty إلى موضع المبتدأ ويصبح الفعل is valued.",
+          "arz": "المفعول honesty بيروح مكان المبتدأ والفعل يبقى is valued."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u2.l1.quiz",
+    "lessonId": "english.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is a third conditional?",
+          "ar": "أي جملة بالشرط الثالث؟",
+          "arz": "أنهي جملة بالشرط التالت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "If she explained, he would understand now.",
+              "ar": "لو شرحت لفهم الآن.",
+              "arz": "لو شرحت كان فهم دلوقتي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "If she had explained, he would have understood.",
+              "ar": "لو كانت شرحت لفهم في الماضي.",
+              "arz": "لو كانت شرحت كان فهم في الماضي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "If she explains, he will understand.",
+              "ar": "لو تشرح سيفهم في المستقبل.",
+              "arz": "لو تشرح هيفهم في المستقبل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Had explained with would have understood marks an imagined change to the past.",
+          "ar": "استخدام had explained مع would have understood يدل على تغيير متخيل في الماضي.",
+          "arz": "استخدام had explained مع would have understood بيدل على تغيير متخيل في الماضي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u2.l2.quiz",
+    "lessonId": "english.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which reply is most likely to repair a misunderstanding?",
+          "ar": "أي رد أقرب إلى إصلاح سوء الفهم؟",
+          "arz": "أنهي رد أقرب إنه يصلّح سوء الفهم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I may have read your message wrongly. Can we check what you meant?",
+              "ar": "ربما أسأت قراءة رسالتك. هل نتحقق مما قصدته؟",
+              "arz": "يمكن أنا قريت رسالتك غلط. نتأكد قصدك إيه؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "You always do this to me.",
+              "ar": "أنت تفعل هذا بي دائمًا.",
+              "arz": "إنت دايمًا بتعمل كده معايا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Everyone agrees you were wrong.",
+              "ar": "الجميع متفقون على أنك أخطأت.",
+              "arz": "كل الناس متفقين إنك غلطت."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A check question lowers tension and gathers facts instead of assigning blame.",
+          "ar": "سؤال التحقق يخفف التوتر ويجمع الحقائق بدل توزيع اللوم.",
+          "arz": "سؤال التأكد بيهدّي ويجمع الحقايق بدل ما يوزّع لوم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u3.l1.quiz",
+    "lessonId": "english.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is a prediction rather than a fact?",
+          "ar": "أي جملة تنبؤ لا حقيقة؟",
+          "arz": "أنهي جملة توقع مش حقيقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Machine learning has changed how we revise.",
+              "ar": "غيّر التعلّم الآلي كيف نراجع.",
+              "arz": "التعلم الآلي غيّر طريقة مراجعتنا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Machine learning changed how we revise last year.",
+              "ar": "غيّر التعلّم الآلي كيف راجعنا العام الماضي.",
+              "arz": "التعلم الآلي غيّر طريقة مراجعتنا السنة اللي فاتت."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Machine learning will probably change how we revise.",
+              "ar": "سيتغير التعلّم الآلي على الأرجح كيف نراجع.",
+              "arz": "التعلم الآلي غالبًا هيغيّر طريقة مراجعتنا."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Will with probably signals a forecast about the future, while the others report what already happened.",
+          "ar": "Will مع probably تدل على توقع للمستقبل، أما الأخريان فتقرّران ما حدث فعلًا.",
+          "arz": "Will مع probably بتدل على توقع للمستقبل، أما التانيين فبيقولوا اللي حصل فعلًا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u3.l2.quiz",
+    "lessonId": "english.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence describes a process in the passive?",
+          "ar": "أي جملة تصف عملية بالمبني للمجهول؟",
+          "arz": "أنهي جملة بتوصف عملية بالمجهول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The team checked the data yesterday.",
+              "ar": "فحص الفريق البيانات أمس.",
+              "arz": "الفريق فحص البيانات امبارح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The data is checked before the model is trained.",
+              "ar": "تُفحص البيانات قبل تدريب النموذج.",
+              "arz": "البيانات بتتفحص قبل ما النموذج يتدرّب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The team checks the data before training.",
+              "ar": "يفحص الفريق البيانات قبل التدريب.",
+              "arz": "الفريق بيفحص البيانات قبل التدريب."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The passive is checked and is trained keeps the focus on the steps, not on who performs them.",
+          "ar": "المبني للمجهول is checked و is trained يُبقي التركيز على الخطوات لا على من ينفذها.",
+          "arz": "المجهول is checked و is trained بيخلّي التركيز على الخطوات مش على اللي بينفذها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u4.l1.quiz",
+    "lessonId": "english.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence gives advice rather than a rule?",
+          "ar": "أي جملة نصيحة لا قاعدة؟",
+          "arz": "أنهي جملة نصيحة مش قاعدة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "You should take a short break every hour.",
+              "ar": "من الأفضل أن تأخذ راحة قصيرة كل ساعة.",
+              "arz": "الأفضل تاخد راحة قصيرة كل ساعة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "You must switch off your phone at ten.",
+              "ar": "يجب أن تغلق هاتفك في العاشرة.",
+              "arz": "لازم تقفل موبايلك الساعة عشرة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "You cannot use a phone during the exam.",
+              "ar": "لا يمكنك استخدام الهاتف أثناء الامتحان.",
+              "arz": "ممنوع تستخدم الموبايل في الامتحان."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Should marks advice, while must and cannot state an obligation and a prohibition.",
+          "ar": "Should تدل على النصيحة، أما must و cannot فتدلان على الإلزام والمنع.",
+          "arz": "Should بتدل على النصيحة، أما must و cannot فبيعنوا إلزام ومنع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u4.l2.quiz",
+    "lessonId": "english.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which connector shows contrast?",
+          "ar": "أي أداة ربط تدل على التقابل؟",
+          "arz": "أنهي أداة ربط بتدل على التقابل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because",
+              "ar": "Because",
+              "arz": "Because"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In addition",
+              "ar": "In addition",
+              "arz": "In addition"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "However",
+              "ar": "However",
+              "arz": "However"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "However introduces an idea that opposes the one before, while because gives a cause and in addition adds a point.",
+          "ar": "However تقدم فكرة تعارض ما قبلها، أما because فتعطي سببًا و in addition تضيف نقطة.",
+          "arz": "However بتقدّم فكرة تعارض اللي قبلها، أما because فبتدّي سبب و in addition بتضيف نقطة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u5.l1.quiz",
+    "lessonId": "english.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which stage follows building a prototype?",
+          "ar": "أي مرحلة تأتي بعد بناء النموذج الأولي؟",
+          "arz": "أنهي مرحلة بتيجي بعد بناء النموذج الأولي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Writing the final report",
+              "ar": "كتابة التقرير النهائي",
+              "arz": "كتابة التقرير النهائي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Testing it and collecting feedback",
+              "ar": "اختباره وجمع الملاحظات",
+              "arz": "اختباره وجمع الملاحظات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Defining the problem for the first time",
+              "ar": "تحديد المشكلة لأول مرة",
+              "arz": "تحديد المشكلة لأول مرة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A prototype exists to be tested, and the feedback then feeds the next version.",
+          "ar": "النموذج الأولي موجود ليُختبر، ثم تغذي الملاحظات النسخة التالية.",
+          "arz": "النموذج الأولي موجود عشان يتختبر، وبعدين الملاحظات بتبني النسخة اللي بعده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u5.l2.quiz",
+    "lessonId": "english.prep3.u5.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which feedback is most useful to a designer?",
+          "ar": "أي ملاحظة أنفع للمصمم؟",
+          "arz": "أنهي ملاحظة أنفع للمصمم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two testers could not find the save button and gave up.",
+              "ar": "لم يتمكن مختبِران من إيجاد زر الحفظ فاستسلما.",
+              "arz": "مختبِرين مالاقوش زر الحفظ فسابوا المحاولة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "I did not really like the colours.",
+              "ar": "لم تعجبني الألوان كثيرًا.",
+              "arz": "الألوان ماعجبتنيش قوي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It was fine, I suppose.",
+              "ar": "كان مقبولًا كما أظن.",
+              "arz": "كان مقبول على ما أظن."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "It names an observed action and its effect, which a designer can test again after a change.",
+          "ar": "تسمّي سلوكًا ملاحظًا وأثره، فيستطيع المصمم اختباره بعد التغيير.",
+          "arz": "بتسمّي سلوك اتلاحظ وأثره، فالمصمم يقدر يختبره بعد التغيير."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u6.l1.quiz",
+    "lessonId": "english.prep3.u6.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a first-person narrator limit?",
+          "ar": "ما الذي يحدّه الراوي بضمير المتكلم؟",
+          "arz": "الراوي بضمير المتكلم بيحدّد إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The length of the story",
+              "ar": "طول القصة",
+              "arz": "طول القصة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The order of events",
+              "ar": "ترتيب الأحداث",
+              "arz": "ترتيب الأحداث"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "What the reader can know about other characters",
+              "ar": "ما يمكن للقارئ معرفته عن الشخصيات الأخرى",
+              "arz": "اللي القارئ يقدر يعرفه عن الشخصيات التانية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A first-person narrator reports only what that character sees and thinks.",
+          "ar": "الراوي بضمير المتكلم ينقل فقط ما تراه الشخصية وتفكر فيه.",
+          "arz": "الراوي بضمير المتكلم بينقل بس اللي الشخصية بتشوفه وتفكر فيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep3.u6.l2.quiz",
+    "lessonId": "english.prep3.u6.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is the correct report of I am tired?",
+          "ar": "أي صيغة نقل صحيحة لجملة: أنا متعب؟",
+          "arz": "أنهي نقل صح لجملة: أنا تعبان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "He says he was tired tomorrow.",
+              "ar": "يقول إنه كان متعبًا غدًا.",
+              "arz": "بيقول إنه كان تعبان بكرة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "He said he was tired.",
+              "ar": "قال إنه كان متعبًا.",
+              "arz": "قال إنه كان تعبان."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "He said he is tired yesterday.",
+              "ar": "قال إنه متعب أمس.",
+              "arz": "قال إنه تعبان امبارح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The present am moves back to was, and the pronoun changes to he.",
+          "ar": "المضارع am يتحول إلى was، ويتغير الضمير إلى he.",
+          "arz": "المضارع am بيتحول لـ was، والضمير بيتغير لـ he."
+        }
+      }
+    ]
+  }
+]
