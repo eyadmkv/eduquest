@@ -1,0 +1,87 @@
+# EDUQUEST — Test Plan
+
+## Objectives
+Verify educational correctness, offline reliability, accessibility, localization, Android compatibility, and privacy/security.
+
+## Test levels
+- Unit: scoring, XP, levels, streaks, recommendation rules, validation.
+- Data integration: Room DAOs, repositories, transactions, content imports, migrations.
+- UI: Compose onboarding, navigation, lessons, quizzes, results, progress, settings.
+- Device: API 30 baseline, current Android, process recreation, RTL, accessibility.
+- Content QA: correctness, explanation quality, source rights, grade mapping, translation review.
+- Exploratory: airplane mode, low storage, rapid taps, interrupted flows, large font.
+
+## Environments
+Maintain a matrix covering Android 11/API 30, a current Android version, a compact/low-memory profile, English, Arabic RTL, Egyptian Arabic when translations are ready, and small/large font scales. Record device, OS, build, locale, and date.
+
+## Test cases
+
+### Onboarding
+- ONB-001: Fresh install launches onboarding.
+- ONB-002: Each supported language can be selected.
+- ONB-003: Back navigation preserves valid choices.
+- ONB-004: Stage/grade choices are valid and configurable.
+- ONB-005: Completion persists after process death and restart.
+- ONB-006: Preferences can be edited later.
+- ONB-007: Arabic onboarding is RTL without clipped controls.
+
+### Content and offline
+- CNT-001: Sample content appears under correct grade/subject.
+- CNT-002: Unknown IDs, invalid references, and unsupported schema versions are rejected.
+- CNT-003: Missing content has a helpful empty state.
+- CNT-004: Core browsing works in airplane mode.
+- CNT-005: Attribution and review metadata are retained.
+- CNT-006: Unreviewed sample content is not labelled official curriculum content.
+
+### Learning
+- LRN-001: Learner completes lesson-to-activity flow.
+- LRN-002: Correct/incorrect answers show accurate feedback.
+- LRN-003: Explanation is shown only when supplied.
+- LRN-004: Rapid taps cannot submit twice.
+- LRN-005: Result score matches answers.
+- LRN-006: Attempt persists after restart.
+- LRN-007: Timed activity handles background/lifecycle interruptions by documented rules.
+
+### Progress and gamification
+- PRG-001: XP awarded exactly once per eligible event.
+- PRG-002: Level boundaries are correct.
+- PRG-003: Replay follows documented XP policy.
+- PRG-004: Streak handles midnight and timezone changes.
+- PRG-005: Missed days do not remove XP or shame the learner.
+- PRG-006: Suggestions explain their basis and require sufficient history.
+- PRG-007: Progress totals reconcile with persisted attempts/events.
+
+### Localization and accessibility
+- LOC-001: Every shipped UI string has required translation status.
+- LOC-002: MSA and Egyptian Arabic variants are distinct where needed.
+- LOC-003: RTL alignment and directional icons are correct.
+- LOC-004: Mixed Arabic/Latin text, punctuation, and numerals render correctly.
+- ACC-001: TalkBack announces controls and answer states meaningfully.
+- ACC-002: Focus order follows task order.
+- ACC-003: Large text does not hide essential content/actions.
+- ACC-004: Colour is not the only status indicator.
+- ACC-005: Motion is not essential to understanding.
+
+### Reliability and security
+- REL-001: Core flows work without network.
+- REL-002: Database upgrades preserve learner progress.
+- REL-003: Low-storage/write failures show recoverable errors.
+- SEC-001: No secrets or learner data in source control/logs.
+- SEC-002: No unnecessary Android permissions.
+- SEC-003: Imported content is validated.
+- SEC-004: Release build excludes debug-only behaviour.
+
+## Merge gates
+Relevant unit/data/UI tests, lint/static checks, API 30 build, English and Arabic RTL checks, and documentation updates must pass.
+
+## Release gates
+Full suite, migration coverage, offline journey on API 30, accessibility/content QA, no unresolved critical/high security findings, and verified release installation.
+
+## Severity
+Blocker: data loss, privacy/security exposure, launch failure, or core journey unusable.
+Critical: incorrect scoring/progress, broken onboarding, or severe accessibility/localization failure.
+Major: important feature unusable with workaround.
+Minor: cosmetic or low-impact usability issue.
+
+## Reporting
+Record commit/build, environment, steps, expected and actual results, evidence, severity, and reproducibility. Never report unrun tests as passing.
