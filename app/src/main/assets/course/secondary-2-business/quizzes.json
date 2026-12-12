@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "business.sec2.u1.l1.quiz",
+    "lessonId": "business.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a need rather than a want?",
+          "ar": "أي مما يأتي حاجة لا رغبة؟",
+          "arz": "أنهي واحد من دول حاجة مش رغبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A second phone case.",
+              "ar": "جراب هاتف ثانٍ.",
+              "arz": "جراب موبايل تاني."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Medicine for a chronic illness.",
+              "ar": "دواء لمرض مزمن.",
+              "arz": "دوا لمرض مزمن."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A newer phone model.",
+              "ar": "طراز أحدث من الهاتف.",
+              "arz": "موديل موبايل أحدث."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A decorative lamp.",
+              "ar": "مصباح للزينة.",
+              "arz": "لمبة للزينة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Health needs survive a fall in income; the others are wants that a customer can postpone.",
+          "ar": "حاجات الصحة تصمد عند انخفاض الدخل، أما غيرها فرغبات يستطيع العميل تأجيلها.",
+          "arz": "احتياجات الصحة بتصمد لما الدخل يقل، أما غيرها فرغبات العميل يقدر يأجلها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which characteristic belongs to a service, not a good?",
+          "ar": "أي سمة تخص الخدمة لا السلعة؟",
+          "arz": "أنهي سمة بتخص الخدمة مش السلعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It can be stored in a warehouse.",
+              "ar": "يمكن تخزينها في مخزن.",
+              "arz": "ممكن تتخزن في مخزن."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is produced and consumed at the same time.",
+              "ar": "تُنتج وتُستهلك في الوقت نفسه.",
+              "arz": "بتتعمل وبتتستهلك في نفس الوقت."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has a physical weight.",
+              "ar": "لها وزن مادي.",
+              "arz": "ليها وزن مادي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It can be resold unchanged.",
+              "ar": "يمكن إعادة بيعها دون تغيير.",
+              "arz": "ممكن تتباع تاني زي ما هي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A haircut or a lesson cannot be stored for tomorrow, which is why capacity and timing are the core service problems.",
+          "ar": "قصة الشعر أو الدرس لا يمكن تخزينهما للغد، ولهذا الطاقة والتوقيت هما مشكلتا الخدمة الأساسيتان.",
+          "arz": "قصة الشعر أو الدرس مش ممكن يتخزنوا لبكرة، وعشان كده الطاقة والتوقيت هما مشكلتين الخدمة الأساسيتين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A shop sells the same product as three competitors at the same price. Where can it create value?",
+          "ar": "متجر يبيع المنتج نفسه كثلاثة منافسين بالسعر نفسه. أين يمكن أن يخلق قيمة؟",
+          "arz": "محل بيبيع نفس المنتج زي تلات منافسين بنفس السعر. فين يقدر يخلق قيمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By adding service the others do not offer.",
+              "ar": "بإضافة خدمة لا يقدمها الآخرون.",
+              "arz": "بإضافة خدمة التانيين مابيقدمهاش."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "By copying the competitors exactly.",
+              "ar": "بتقليد المنافسين تمامًا.",
+              "arz": "بتقليد المنافسين بالظبط."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By raising the price with no change.",
+              "ar": "برفع السعر دون تغيير.",
+              "arz": "برفع السعر من غير تغيير."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "By reducing quality silently.",
+              "ar": "بخفض الجودة بصمت.",
+              "arz": "بتقليل الجودة من غير ما حد يحس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Value comes from a difference the customer can feel. Without one, the only lever left is price.",
+          "ar": "تأتي القيمة من فرق يحسه العميل. وبدونه لا تبقى إلا رافعة السعر.",
+          "arz": "القيمة بتيجي من فرق العميل بيحسه. ومن غيره مفيش غير رافعة السعر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "business.sec2.u1.l2.quiz",
+    "lessonId": "business.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an economic function of a business?",
+          "ar": "أي مما يأتي وظيفة اقتصادية للمنشأة؟",
+          "arz": "أنهي واحد وظيفة اقتصادية للمنشأة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Combining resources into something of greater value.",
+              "ar": "دمج الموارد في شيء أعلى قيمة.",
+              "arz": "دمج الموارد في حاجة أعلى قيمة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Writing the annual report.",
+              "ar": "كتابة التقرير السنوي.",
+              "arz": "كتابة التقرير السنوي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Holding meetings.",
+              "ar": "عقد الاجتماعات.",
+              "arz": "عمل اجتماعات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Choosing a logo.",
+              "ar": "اختيار شعار.",
+              "arz": "اختيار لوجو."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Combining labour, capital and materials into a product is the core economic function; the others are internal activities.",
+          "ar": "دمج العمل ورأس المال والمواد في منتج هو الوظيفة الاقتصادية الأساسية، أما غيرها فأنشطة داخلية.",
+          "arz": "دمج الشغل ورأس المال والمواد في منتج هو الوظيفة الاقتصادية الأساسية، أما غيرها فأنشطة داخلية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A profitable shop cannot pay its supplier this week. What is the most likely cause?",
+          "ar": "متجر رابح لا يستطيع سداد مورده هذا الأسبوع. ما السبب الأرجح؟",
+          "arz": "محل رابح مش قادر يدفع للمورد الأسبوع ده. إيه السبب الأرجح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It has no profit.",
+              "ar": "لا يوجد ربح.",
+              "arz": "مفيش ربح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its money is tied up in customer debts while payments fall due now.",
+              "ar": "أمواله محتجزة في ديون العملاء بينما تستحق المدفوعات الآن.",
+              "arz": "فلوسه محتجزة في ديون العملاء والمدفوعات مستحقة دلوقتي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its products are free.",
+              "ar": "منتجاتها مجانية.",
+              "arz": "منتجاتها ببلاش."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It has too many employees.",
+              "ar": "لديها موظفون أكثر من اللازم.",
+              "arz": "عندها موظفين أكتر من اللازم."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Profit is recorded when the sale happens, cash arrives later. Timing, not profitability, is what stops the payment.",
+          "ar": "يُسجل الربح عند البيع، أما النقد فيصل لاحقًا. فالتوقيت لا الربحية هو ما يوقف الدفع.",
+          "arz": "الربح بيتسجل وقت البيع، والكاش بيوصل بعدين. فالتوقيت مش الربحية هو اللي بيوقف الدفع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a social function of a business?",
+          "ar": "أي مما يأتي وظيفة اجتماعية للمنشأة؟",
+          "arz": "أنهي واحد وظيفة اجتماعية للمنشأة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Paying taxes that fund public services.",
+              "ar": "دفع ضرائب تمول الخدمات العامة.",
+              "arz": "دفع ضرايب بتموّل الخدمات العامة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Choosing a distribution channel.",
+              "ar": "اختيار قناة توزيع.",
+              "arz": "اختيار قناة توزيع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Setting a price.",
+              "ar": "تحديد السعر.",
+              "arz": "تحديد السعر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Designing a logo.",
+              "ar": "تصميم شعار.",
+              "arz": "تصميم لوجو."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Taxes and employment are effects on the wider community, which is what makes them social rather than commercial functions.",
+          "ar": "الضرائب والتوظيف آثار على المجتمع الأوسع، وهذا ما يجعلها وظائف اجتماعية لا تجارية.",
+          "arz": "الضرايب والتوظيف آثار على المجتمع الأوسع، وده اللي بيخلّيها وظايف اجتماعية مش تجارية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "business.sec2.u2.l1.quiz",
+    "lessonId": "business.sec2.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does limited liability protect?",
+          "ar": "مما تحمي المسؤولية المحدودة؟",
+          "arz": "المسؤولية المحدودة بتحمي من إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The customer from bad quality.",
+              "ar": "العميل من الجودة الرديئة.",
+              "arz": "العميل من الجودة الوحشة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The owner's personal property from the firm's debts.",
+              "ar": "ممتلكات المالك الشخصية من ديون المنشأة.",
+              "arz": "ممتلكات المالك الشخصية من ديون المنشأة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The firm from paying taxes.",
+              "ar": "المنشأة من دفع الضرائب.",
+              "arz": "المنشأة من دفع الضرايب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The partner from decisions.",
+              "ar": "الشريك من القرارات.",
+              "arz": "الشريك من القرارات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Limited liability separates the business person from the business debts, which is why a company must publish accounts.",
+          "ar": "المسؤولية المحدودة تفصل الشخص عن ديون المنشأة، ولهذا يجب على الشركة نشر حساباتها.",
+          "arz": "المسؤولية المحدودة بتفصل الشخص عن ديون المنشأة، وعشان كده الشركة لازم تنشر حساباتها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A sole trader's shop fails with large debts. What can happen?",
+          "ar": "يفشل متجر تاجر فردي بديون كبيرة. ما الذي قد يحدث؟",
+          "arz": "متجر تاجر فردي فشل بديون كبيرة. ممكن يحصل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nothing beyond the shop's assets is at risk.",
+              "ar": "لا شيء يتعرض للخطر خارج أصول المتجر.",
+              "arz": "مفيش حاجة غير أصول المحل معرضة للخطر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Personal property may be used to pay the debts.",
+              "ar": "قد تُستخدم الممتلكات الشخصية لسداد الديون.",
+              "arz": "ممكن الممتلكات الشخصية تتستخدم لسداد الديون."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The debts are cancelled automatically.",
+              "ar": "تُلغى الديون تلقائيًّا.",
+              "arz": "الديون بتتلغي تلقائيًا."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The state pays the debts.",
+              "ar": "تدفع الدولة الديون.",
+              "arz": "الدولة بتدفع الديون."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A sole proprietorship has unlimited liability, so personal assets back the business debts.",
+          "ar": "المشروع الفردي ذو مسؤولية غير محدودة، فتضمن الأصول الشخصية ديون المنشأة.",
+          "arz": "المشروع الفردي مسؤوليته غير محدودة، فالأصول الشخصية بتضمن ديون المنشأة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two engineers want to build a factory needing large capital and protection from personal loss. Which form fits?",
+          "ar": "مهندسان يريدان بناء مصنع يحتاج رأس مال كبيرًا وحماية من الخسارة الشخصية. أي صورة تناسب؟",
+          "arz": "مهندسين عايزين يبنوا مصنع محتاج رأس مال كبير وحماية من الخسارة الشخصية. أنهي صورة تناسب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A sole proprietorship.",
+              "ar": "مشروع فردي.",
+              "arz": "مشروع فردي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A company with limited liability.",
+              "ar": "شركة ذات مسؤولية محدودة.",
+              "arz": "شركة بمسؤولية محدودة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An informal partnership with no registration.",
+              "ar": "شراكة غير رسمية دون تسجيل.",
+              "arz": "شراكة غير رسمية من غير تسجيل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A government department.",
+              "ar": "إدارة حكومية.",
+              "arz": "إدارة حكومية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Large capital and protection from personal loss are the two conditions a company answers, and its reporting costs are small beside a factory's capital.",
+          "ar": "رأس المال الكبير والحماية من الخسارة الشخصية هما الشرطان اللذان تجيبهما الشركة، وتكاليف تقاريرها صغيرة أمام رأس مال مصنع.",
+          "arz": "رأس المال الكبير والحماية من الخسارة الشخصية هما الشرطين اللي الشركة بتجيبهم، وتكاليف تقاريرها صغيرة قصاد رأس مال مصنع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "business.sec2.u2.l2.quiz",
+    "lessonId": "business.sec2.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What distinguishes a non-profit from a business?",
+          "ar": "ما الذي يميز المنظمة غير الهادفة للربح عن المنشأة؟",
+          "arz": "إيه اللي بيميّز المنظمة غير الهادفة للربح عن المنشأة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It needs no money.",
+              "ar": "لا تحتاج مالًا.",
+              "arz": "مابتحتاجش فلوس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its surplus goes back to the mission, not to owners.",
+              "ar": "فائضها يعود إلى الرسالة لا إلى مالكين.",
+              "arz": "فايضها بيرجع للرسالة مش لمالكين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has no employees.",
+              "ar": "ليس لديها موظفون.",
+              "arz": "مفيش عندها موظفين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It pays no taxes.",
+              "ar": "لا تدفع ضرائب.",
+              "arz": "مابتدفعش ضرايب."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The destination of the surplus is the difference; budgeting, salaries and audits still apply.",
+          "ar": "مصير الفائض هو الفرق؛ أما الميزانية والرواتب والتدقيق فتبقى.",
+          "arz": "مصير الفايض هو الفرق؛ أما الميزانية والرواتب والتدقيق فبيفضلوا."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Who owns a cooperative and how are votes counted?",
+          "ar": "من يملك التعاونية وكيف تُحسب الأصوات؟",
+          "arz": "مين بيملك التعاونية والأصوات بتتحسب إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Shareholders, one vote per share.",
+              "ar": "المساهمون، صوت لكل سهم.",
+              "arz": "المساهمين، صوت لكل سهم."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its members, one vote per member.",
+              "ar": "أعضاؤها، صوت لكل عضو.",
+              "arz": "أعضاؤها، صوت لكل عضو."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The government, by appointment.",
+              "ar": "الحكومة، بالتعيين.",
+              "arz": "الحكومة، بالتعيين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A single owner.",
+              "ar": "مالك واحد.",
+              "arz": "مالك واحد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One member one vote is what makes a cooperative different from a company, whatever the size of each member's contribution.",
+          "ar": "صوت واحد لكل عضو هو ما يجعل التعاونية مختلفة عن الشركة، أيًّا كان حجم مساهمة كل عضو.",
+          "arz": "صوت واحد لكل عضو هو اللي بيخلّي التعاونية مختلفة عن الشركة، أي كان حجم مساهمة كل عضو."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why may a state run a rural bus service at a loss?",
+          "ar": "لماذا قد تدير الدولة خدمة نقل ريفية بخسارة؟",
+          "arz": "ليه الدولة ممكن تدير نقل ريفي بخسارة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it cannot calculate costs.",
+              "ar": "لأنها لا تستطيع حساب التكاليف.",
+              "arz": "لأنها مش قادرة تحسب التكاليف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the service is a public good whose social gain exceeds the commercial loss.",
+              "ar": "لأن الخدمة منفعة عامة مكسبها الاجتماعي يتجاوز الخسارة التجارية.",
+              "arz": "لأن الخدمة منفعة عامة مكسبها الاجتماعي أكتر من الخسارة التجارية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because losses are always acceptable.",
+              "ar": "لأن الخسائر مقبولة دائمًا.",
+              "arz": "لأن الخساير مقبولة دايمًا."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because tickets are free by law.",
+              "ar": "لأن التذاكر مجانية بالقانون.",
+              "arz": "لأن التذاكر ببلاش بالقانون."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The commercial loss is justified only by a social gain someone is willing to fund, which is why the answer must also say who pays.",
+          "ar": "الخسارة التجارية تُبرَّر فقط بمكسب اجتماعي يقبل أحد تمويله، ولهذا يجب أن تذكر الإجابة من يدفع أيضًا.",
+          "arz": "الخسارة التجارية بتتبرر بس بمكسب اجتماعي فيه حد مستعد يموّله، وعشان كده الإجابة لازم تقول مين بيدفع كمان."
+        }
+      }
+    ]
+  },
+  {
+    "id": "business.sec2.u3.l1.quiz",
+    "lessonId": "business.sec2.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A business accepts a loss this year to avoid closing. Which objective is it serving?",
+          "ar": "تقبل منشأة خسارة هذا العام لتجنب الإغلاق. أي هدف تخدم؟",
+          "arz": "منشأة قبلت خسارة السنة دي عشان ماتقفلش. بتخدم أنهي هدف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Growth",
+              "ar": "النمو",
+              "arz": "النمو"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Survival",
+              "ar": "الاستمرار",
+              "arz": "الاستمرار"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Market share",
+              "ar": "الحصة السوقية",
+              "arz": "الحصة السوقية"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Reputation",
+              "ar": "السمعة",
+              "arz": "السمعة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Survival is the first rung: staying open takes priority over earning in that period.",
+          "ar": "الاستمرار هو الدرجة الأولى: البقاء يتقدم على الكسب في تلك الفترة.",
+          "arz": "الاستمرار هو الدرجة الأولى: البقاء بيسبق الكسب في الفترة دي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a usable objective?",
+          "ar": "أي مما يأتي هدف صالح للاستخدام؟",
+          "arz": "أنهي واحد هدف صالح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Improve service.",
+              "ar": "تحسين الخدمة.",
+              "arz": "تحسين الخدمة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Answer every complaint within 24 hours by March.",
+              "ar": "الرد على كل شكوى خلال 24 ساعة بحلول مارس.",
+              "arz": "الرد على كل شكوى في خلال 24 ساعة بحلول مارس."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Be the best in the market.",
+              "ar": "أن نكون الأفضل في السوق.",
+              "arz": "نبقى الأحسن في السوق."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Work harder.",
+              "ar": "العمل بجهد أكبر.",
+              "arz": "نشتغل أكتر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It names a measure, a target and a date, so it can be finished and checked.",
+          "ar": "إنه يسمّي مقياسًا ومستهدفًا وتاريخًا، فيمكن إنهاؤه وفحصه.",
+          "arz": "هو بيسمّي مقياس ومستهدف وتاريخ، فيقدر يتنهي ويتفحص."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A shop sells a lot on credit. What is true?",
+          "ar": "متجر يبيع كثيرًا بالأجل. ما الصحيح؟",
+          "arz": "محل بيبيع كتير بالأجل. إيه الصح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Turnover and cash rise together.",
+              "ar": "يرتفع حجم الأعمال والنقد معًا.",
+              "arz": "حجم الأعمال والكاش بيعلى الاتنين مع بعض."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Turnover can be high while cash is short.",
+              "ar": "قد يكون حجم الأعمال مرتفعًا والنقد شحيحًا.",
+              "arz": "حجم الأعمال ممكن يبقى عالي والكاش قليل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Profit must be negative.",
+              "ar": "لا بد أن يكون الربح سالبًا.",
+              "arz": "الربح لازم يبقى سالب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Cash is unaffected by sales.",
+              "ar": "النقد لا يتأثر بالمبيعات.",
+              "arz": "الكاش مابيتأثرش بالمبيعات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A credit sale counts in turnover and profit when it happens, but the cash arrives later, so the two can move apart.",
+          "ar": "البيع بالأجل يُحسب في حجم الأعمال والربح عند حدوثه، لكن النقد يصل لاحقًا، فيفترق الرقمان.",
+          "arz": "البيع بالأجل بيتحسب في حجم الأعمال والربح وقت حدوثه، بس الكاش بيوصل بعدين، فالرقمين بيفترقوا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "business.sec2.u3.l2.quiz",
+    "lessonId": "business.sec2.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which group wants on-time payment from the business?",
+          "ar": "أي جماعة تريد السداد في موعده من المنشأة؟",
+          "arz": "أنهي جماعة عايزة السداد في وقته من المنشأة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Suppliers",
+              "ar": "الموردون",
+              "arz": "الموردين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Customers",
+              "ar": "العملاء",
+              "arz": "العملاء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The government",
+              "ar": "الحكومة",
+              "arz": "الحكومة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Competitors",
+              "ar": "المنافسون",
+              "arz": "المنافسين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Suppliers provide goods or services on credit and depend on being paid when agreed.",
+          "ar": "الموردون يقدمون سلعًا أو خدمات بالأجل ويعتمدون على السداد في الموعد المتفق عليه.",
+          "arz": "الموردين بيقدّموا سلع أو خدمات بالأجل وبعتمدوا على السداد في الموعد المتفق عليه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A price cut pleases customers and reduces the owners' margin. What is the correct reading?",
+          "ar": "خفض السعر يرضي العملاء ويقلل هامش المالكين. ما القراءة الصحيحة؟",
+          "arz": "تخفيض السعر بيرضي العملاء وبيقلل هامش المالكين. إيه القراءة الصح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One side must be wrong.",
+              "ar": "لا بد أن أحد الطرفين مخطئ.",
+              "arz": "لازم واحد منهم يبقى غلط."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Both interests are legitimate and conflict, so the decision needs a stated criterion.",
+              "ar": "المصلحتان مشروعتان ومتعارضتان، فالقرار يحتاج معيارًا معلنًا.",
+              "arz": "المصلحتين مشروعتين ومتعارضتين، فالقرار محتاج معيار معلن."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Customers matter more always.",
+              "ar": "العملاء أهم دائمًا.",
+              "arz": "العملاء أهم دايمًا."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Owners matter more always.",
+              "ar": "المالكون أهم دائمًا.",
+              "arz": "المالكين أهم دايمًا."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Naming the conflict and the criterion is what turns an opinion into an analysis.",
+          "ar": "تسمية التعارض والمعيار هي ما يحول الرأي إلى تحليل.",
+          "arz": "تسمية التعارض والمعيار هي اللي بتحوّل الرأي لتحليل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why rank stakeholders by power as well as by impact?",
+          "ar": "لماذا يُرتَّب أصحاب المصلحة بالقوة إضافة إلى التأثر؟",
+          "arz": "ليه بنرتب أصحاب المصلحة بالقوة كمان مش بالتأثر بس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because power always decides what is right.",
+              "ar": "لأن القوة تحدد الصواب دائمًا.",
+              "arz": "لأن القوة بتحدد الصح دايمًا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because a decision that hits a low-power group hard carries reputational and legal risk.",
+              "ar": "لأن القرار الذي يصيب بشدة جماعة قليلة القوة يحمل مخاطر سمعة وقانون.",
+              "arz": "لأن القرار اللي بيضرب بشدة جماعة قليلة القوة فيه مخاطر سمعة وقانون."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because weak groups are unimportant.",
+              "ar": "لأن الجماعات الضعيفة غير مهمة.",
+              "arz": "لأن الجماعات الضعيفة مش مهمة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because impact cannot be measured.",
+              "ar": "لأن التأثر لا يمكن قياسه.",
+              "arz": "لأن التأثر مش ممكن يتقاس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Impact without power is where avoidable harm happens, and it is what turns an internal choice into a public problem.",
+          "ar": "التأثر بلا قوة هو حيث يقع الضرر الذي كان يمكن تجنبه، وهو ما يحوّل خيارًا داخليًّا إلى مشكلة عامة.",
+          "arz": "التأثر من غير قوة هو اللي بيحصل فيه الضرر اللي كان ممكن نتجنبه، وهو اللي بيحوّل خيار داخلي لمشكلة عامة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "business.sec2.u4.l1.quiz",
+    "lessonId": "business.sec2.u4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an intangible resource?",
+          "ar": "أي مما يأتي مورد غير ملموس؟",
+          "arz": "أنهي واحد مورد غير ملموس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A delivery van.",
+              "ar": "شاحنة توصيل.",
+              "arz": "عربية توصيل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A registered brand name.",
+              "ar": "اسم تجاري مسجل.",
+              "arz": "اسم تجاري مسجل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A warehouse.",
+              "ar": "مخزن.",
+              "arz": "مخزن."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Cash in the bank.",
+              "ar": "نقد في البنك.",
+              "arz": "كاش في البنك."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A brand is valuable, cannot be touched, and is hard for a competitor to copy, which is the test for an intangible resource.",
+          "ar": "العلامة قيّمة ولا تُلمس ويصعب على المنافس تقليدها، وهذا هو اختبار المورد غير الملموس.",
+          "arz": "العلامة قيّمة ومش بتتلمس وصعب على المنافس يقلّدها، وده اختبار المورد غير الملموس."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two bakeries own identical ovens. One produces consistent bread. What explains the difference?",
+          "ar": "مخبزان يملكان أفرانًا متطابقة، وأحدهما ينتج خبزًا ثابت الجودة. ما تفسير الفرق؟",
+          "arz": "مخبزين عندهم نفس الأفران، وواحد بيطلّع عيش ثابت. إيه تفسير الفرق؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The oven is better.",
+              "ar": "الفرن أفضل.",
+              "arz": "الفرن أحسن."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A capability: organized routines and people, not the asset.",
+              "ar": "قدرة: روتين وأشخاص منظمون لا الأصل.",
+              "arz": "قدرة: روتين وناس منظمين مش الأصل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The flour is different.",
+              "ar": "الدقيق مختلف.",
+              "arz": "الدقيق مختلف."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Luck.",
+              "ar": "الحظ.",
+              "arz": "الحظ."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Identical resources produce different results when the routines differ. Capability is what converts a resource into a result.",
+          "ar": "الموارد المتطابقة تنتج نتائج مختلفة حين تختلف الروتين. والقدرة هي ما يحول المورد إلى نتيجة.",
+          "arz": "الموارد المتطابقة بتطلّع نتايج مختلفة لما الروتين يختلف. والقدرة هي اللي بتحوّل المورد لنتيجة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Employees hide mistakes after one is punished publicly. What does this show about culture?",
+          "ar": "يخفي الموظفون الأخطاء بعد معاقبة أحدهم علنًا. ماذا يظهر ذلك عن الثقافة؟",
+          "arz": "الموظفين بيخفوا الغلطات بعد ما واحد اتعاقب علنًا. ده بيوضّح إيه عن الثقافة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That mistakes have stopped.",
+              "ar": "أن الأخطاء توقفت.",
+              "arz": "إن الغلطات وقفت."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That the reward and punishment pattern teaches concealment, so the business learns late.",
+              "ar": "أن نمط الثواب والعقاب يعلّم التكتم، فتتعلم المنشأة متأخرة.",
+              "arz": "إن نمط الثواب والعقاب بيعلّم التكتم، فالمنشأة بتتعلم متأخر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That employees are dishonest by nature.",
+              "ar": "أن الموظفين غير أمناء بطبعهم.",
+              "arz": "إن الموظفين مش أمناء بطبعهم."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "That culture has no effect.",
+              "ar": "أن الثقافة بلا أثر.",
+              "arz": "إن الثقافة مالهاش أثر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "People respond to what is actually rewarded. Public punishment of a report buys silence, and silence is expensive.",
+          "ar": "الناس تستجيب لما يُكافأ فعلًا. والعقاب العلني على الإبلاغ يشتري الصمت، والصمت مكلف.",
+          "arz": "الناس بتستجيب لللي بيتكافأ فعلًا. والعقاب العلني على التبليغ بيشتري السكوت، والسكوت غالي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "business.sec2.u4.l2.quiz",
+    "lessonId": "business.sec2.u4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which force is a substitute rather than a competitor?",
+          "ar": "أي قوة تمثل بديلًا لا منافسًا؟",
+          "arz": "أنهي قوة بتمثل بديل مش منافس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A second shop selling the same product.",
+              "ar": "متجر ثانٍ يبيع المنتج نفسه.",
+              "arz": "محل تاني بيبيع نفس المنتج."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A different way of meeting the same need.",
+              "ar": "طريقة مختلفة لتلبية الحاجة نفسها.",
+              "arz": "طريقة تانية لتلبية نفس الحاجة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A new entrant with lower prices.",
+              "ar": "داخل جديد بأسعار أقل.",
+              "arz": "داخل جديد بأسعار أقل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A supplier raising prices.",
+              "ar": "مورد يرفع أسعاره.",
+              "arz": "مورد بيرفع أسعاره."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A substitute meets the need differently: a call instead of a journey. A competitor offers the same product in the same way.",
+          "ar": "البديل يلبي الحاجة بطريقة مختلفة: مكالمة بدل رحلة. أما المنافس فيقدم المنتج نفسه بالطريقة نفسها.",
+          "arz": "البديل بيلبي الحاجة بطريقة مختلفة: مكالمة بدل رحلة. أما المنافس فبيقدّم نفس المنتج بنفس الطريقة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Fuel prices rise. Which is the best analysis for a delivery business?",
+          "ar": "ترتفع أسعار الوقود. أي تحليل أفضل لمنشأة توصيل؟",
+          "arz": "أسعار البنزين بتعلى. أنهي تحليل أحسن لمنشأة توصيل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is an external change with no effect.",
+              "ar": "تغيّر خارجي بلا أثر.",
+              "arz": "تغيير خارجي من غير أثر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It raises cost per delivery, forcing either a price rise or a lower margin, and the choice depends on how price-sensitive customers are.",
+              "ar": "يرفع كلفة التوصيل، فيفرض رفع السعر أو خفض الهامش، والاختيار يعتمد على حساسية العملاء للسعر.",
+              "arz": "بيرفع تكلفة التوصيل، فبيفرض رفع السعر أو تقليل الهامش، والاختيار بيعتمد على حساسية العملاء للسعر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It only affects competitors.",
+              "ar": "يؤثر في المنافسين فقط.",
+              "arz": "بيأثر في المنافسين بس."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It increases profit.",
+              "ar": "يزيد الربح.",
+              "arz": "بيزوّد الربح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The answer traces change to cost to decision. That chain is what separates analysis from a list of headings.",
+          "ar": "الإجابة تتتبع التغيّر إلى الكلفة إلى القرار. وهذه السلسلة هي ما يفصل التحليل عن قائمة محاور.",
+          "arz": "الإجابة بتتابع التغيير للتكلفة للقرار. والسلسلة دي هي اللي بتفصل التحليل عن قايمة محاور."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does high supplier power reduce a business's profit?",
+          "ar": "لماذا تقلل قوة المورد العالية من ربح المنشأة؟",
+          "arz": "ليه قوة المورد العالية بتقلل ربح المنشأة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because suppliers pay no taxes.",
+              "ar": "لأن الموردين لا يدفعون ضرائب.",
+              "arz": "لأن الموردين مابيدفعوش ضرايب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the supplier can raise prices or set terms, and the business cannot easily switch.",
+              "ar": "لأن المورد يستطيع رفع الأسعار أو فرض الشروط، ولا تستطيع المنشأة التحول بسهولة.",
+              "arz": "لأن المورد يقدر يرفع الأسعار أو يفرض الشروط، والمنشأة مش قادرة تتحول بسهولة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because suppliers are customers.",
+              "ar": "لأن الموردين عملاء.",
+              "arz": "لأن الموردين عملاء."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because competition is illegal.",
+              "ar": "لأن المنافسة غير قانونية.",
+              "arz": "لأن المنافسة غير قانونية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Supplier power is the ability to take value from the chain. Few substitutes for what the supplier provides is what creates it.",
+          "ar": "قوة المورد هي القدرة على أخذ قيمة من السلسلة، وتنشأ من قلة بدائل ما يقدمه.",
+          "arz": "قوة المورد هي القدرة على أخذ قيمة من السلسلة، وبتنشأ من قلة بدايل اللي المورد بيقدمه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "business.sec2.u5.l1.quiz",
+    "lessonId": "business.sec2.u5.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Deciding who does which task with which resources is which function?",
+          "ar": "تحديد من يؤدي أي مهمة وبأي موارد هو أي وظيفة؟",
+          "arz": "تحديد مين بيعمل أنهي مهمة وبأنهي موارد دي أنهي وظيفة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Planning",
+              "ar": "التخطيط",
+              "arz": "التخطيط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Organizing",
+              "ar": "التنظيم",
+              "arz": "التنظيم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Leading",
+              "ar": "القيادة",
+              "arz": "القيادة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Controlling",
+              "ar": "الرقابة",
+              "arz": "الرقابة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Organizing arranges tasks, people and resources. Planning sets the target, leading mobilizes people, controlling measures.",
+          "ar": "التنظيم يرتب المهام والأشخاص والموارد. والتخطيط يضع المستهدف، والقيادة تحرك الناس، والرقابة تقيس.",
+          "arz": "التنظيم بيرتب المهام والناس والموارد. والتخطيط بيحط المستهدف، والقيادة بتحرك الناس، والرقابة بتقيس."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The same mistake has recurred for months with no change. Which function is weakest?",
+          "ar": "الخطأ نفسه يتكرر شهورًا دون تغيير. أي وظيفة أضعف؟",
+          "arz": "نفس الغلطة بتتكرر شهور من غير تغيير. أنهي وظيفة أضعف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Planning",
+              "ar": "التخطيط",
+              "arz": "التخطيط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Organizing",
+              "ar": "التنظيم",
+              "arz": "التنظيم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Controlling",
+              "ar": "الرقابة",
+              "arz": "الرقابة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "None; mistakes are normal.",
+              "ar": "لا شيء؛ الأخطاء طبيعية.",
+              "arz": "مفيش؛ الغلطات طبيعية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A repeating error means results are not being compared with the standard, so no correction reaches the next cycle.",
+          "ar": "الخطأ المتكرر يعني أن النتائج لا تُقارن بالمعيار، فلا يصل تصحيح إلى الدورة التالية.",
+          "arz": "الغلطة المتكررة معناها النتايج مابتتقارنش بالمعيار، فمفيش تصحيح بيوصل للدورة اللي بعدها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is measuring performance not a sign of mistrust?",
+          "ar": "لماذا لا يعد قياس الأداء دليلًا على عدم الثقة؟",
+          "arz": "ليه قياس الأداء مش دليل على عدم الثقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because managers must suspect everyone.",
+              "ar": "لأن المديرين يجب أن يشكوا في الجميع.",
+              "arz": "لأن المديرين لازم يشكوا في الكل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because without measurement nobody knows whether the target was met until it is too late.",
+              "ar": "لأنه بلا قياس لا يعرف أحد هل تحقق المستهدف إلا متأخرًا.",
+              "arz": "لأنه من غير قياس محدش يعرف المستهدف اتحقق ولا لأ غير متأخر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it replaces planning.",
+              "ar": "لأنه يحل محل التخطيط.",
+              "arz": "لأنه بيحل محل التخطيط."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because employees like reports.",
+              "ar": "لأن الموظفين يحبون التقارير.",
+              "arz": "لأن الموظفين بيحبوا التقارير."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Measurement is information. Its absence produces surprise, and surprise in management is a failure, not a virtue.",
+          "ar": "القياس معلومة، وغيابه ينتج مفاجأة، والمفاجأة في الإدارة فشل لا فضيلة.",
+          "arz": "القياس معلومة، وغيابه بيعمل مفاجأة، والمفاجأة في الإدارة فشل مش فضيلة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "business.sec2.u5.l2.quiz",
+    "lessonId": "business.sec2.u5.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A pipe bursts and the team must act now. Which style fits?",
+          "ar": "ينفجر أنبوب ويجب أن يتصرف الفريق الآن. أي نمط يناسب؟",
+          "arz": "ماسورة بتنفجر والفريق لازم يتصرف دلوقتي. أنهي نمط يناسب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Delegating",
+              "ar": "المفوّض",
+              "arz": "المفوّض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Democratic",
+              "ar": "الديمقراطي",
+              "arz": "الديمقراطي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Autocratic",
+              "ar": "التسلطي",
+              "arz": "التسلطي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "No style",
+              "ar": "لا نمط",
+              "arz": "مفيش نمط"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "An emergency needs a fast decision with no debate. The cost of wasting team knowledge is worth paying for ten minutes.",
+          "ar": "الطارئ يحتاج قرارًا سريعًا بلا جدال. وتكلفة إهدار معرفة الفريق مقبولة مقابل عشر دقائق.",
+          "arz": "الطارئ محتاج قرار سريع من غير جدال. وتكلفة تضييع معرفة الفريق مقبولة قصاد عشر دقايق."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which situation suits a delegating style?",
+          "ar": "أي موقف يناسبه النمط المفوّض؟",
+          "arz": "أنهي موقف يناسبه النمط المفوّض؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A new intern on their first task.",
+              "ar": "متدرب جديد في أول مهمة له.",
+              "arz": "متدرب جديد في أول مهمة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "An experienced team given a clear outcome.",
+              "ar": "فريق خبير أُعطي نتيجة واضحة.",
+              "arz": "فريق خبير اتأدّى نتيجة واضحة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A safety emergency.",
+              "ar": "طارئ سلامة.",
+              "arz": "طارئ سلامة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A team that never met.",
+              "ar": "فريق لم يلتقِ من قبل.",
+              "arz": "فريق عمره ماتقابل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Delegation needs competence and motivation. A new intern or a brand-new team needs direction first.",
+          "ar": "التفويض يحتاج كفاءة وحماسًا. والمتدرب الجديد أو الفريق الجديد يحتاج توجيهًا أولًا.",
+          "arz": "التفويض محتاج كفاءة وحماس. والمتدرب الجديد أو الفريق الجديد محتاج توجيه الأول."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A task is assigned to 'the team' with no owner. What usually happens?",
+          "ar": "تُسند مهمة إلى «الفريق» دون مسؤول. ماذا يحدث عادةً؟",
+          "arz": "مهمة بتتسند لـ«الفريق» من غير مسؤول. بيحصل إيه عادةً؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is done faster.",
+              "ar": "تُنجز أسرع.",
+              "arz": "بتخلص أسرع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Each person assumes another is doing it, so it is not done.",
+              "ar": "يفترض كل شخص أن غيره يفعلها، فلا تُنجز.",
+              "arz": "كل واحد بيفترض إن غيره بيعملها، فمابتتعملش."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is done twice.",
+              "ar": "تُنجز مرتين.",
+              "arz": "بتتعمل مرتين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It is done better.",
+              "ar": "تُنجز أفضل.",
+              "arz": "بتتعمل أحسن."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Diffused accountability is no accountability. A named owner is the cheapest control a team can have.",
+          "ar": "المسؤولية الموزعة لا مسؤولية. والمسؤول المسمّى أرخص ضابط يمكن أن يملكه الفريق.",
+          "arz": "المسؤولية الموزعة مفيش مسؤولية. والمسؤول المسمّى أرخص ضابط الفريق يقدر يملكه."
+        }
+      }
+    ]
+  }
+]

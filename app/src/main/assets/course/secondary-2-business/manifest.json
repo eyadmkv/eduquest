@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary2.business.2026",
+  "packVersion": "1.0.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.baccalaureate-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "secondary",
+  "gradeIds": [
+    "secondary-2"
+  ],
+  "subjectIds": [
+    "business"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Business administration - Grade 11",
+    "ar": "إدارة الأعمال - الصف الثاني الثانوي",
+    "arz": "إدارة الأعمال - تانية ثانوي"
+  },
+  "notes": "Original teaching written for EDUQUEST. The five units follow the contents page of the Ministry of Education's 2026/2027 Business Administration textbook for Grade 11, Part 1, read directly from the official PDF. The book's contents page lists unit titles only, so the two lessons inside each unit are EDUQUEST's own subdivision of that unit. Not approved by the Ministry of Education, not aligned with any curriculum authority, and not yet reviewed by a teacher. Rights not confirmed."
+}
