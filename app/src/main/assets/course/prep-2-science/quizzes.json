@@ -1,0 +1,596 @@
+[
+  {
+    "id": "science.prep2.u1.l1.quiz",
+    "lessonId": "science.prep2.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can a gas fill its container?",
+          "ar": "لماذا يستطيع الغاز ملء وعائه؟",
+          "arz": "إزاي الغاز يملا الوعاء كله؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its particles spread through the available space.",
+              "ar": "تنتشر جسيماته في الحيز المتاح.",
+              "arz": "جسيماته بتنتشر في المكان المتاح كله."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its particles stick to fixed spots.",
+              "ar": "تظل جسيماته في مواضع ثابتة.",
+              "arz": "جسيماته بتفضل لازقة في أماكن ثابتة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has no particles.",
+              "ar": "لا يتألف من جسيمات.",
+              "arz": "مافيهوش جسيمات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The gas spreads because its particles move and are relatively far apart.",
+          "ar": "ينتشر الغاز لحركة جسيماته ولتباعدها النسبي.",
+          "arz": "الغاز بينتشر عشان جسيماته بتتحرك والمسافات بينها كبيرة نسبيًا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep2.u1.l2.quiz",
+    "lessonId": "science.prep2.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which change forms the outside drops?",
+          "ar": "أي تحول يكوّن القطرات الخارجية؟",
+          "arz": "أنهي تغيّر بيكوّن النقط برّه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Liquid water freezes to ice.",
+              "ar": "يتجمد الماء إلى جليد.",
+              "arz": "الميّه السايلة بتتجمّد وتبقى تلج."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ice melts inside the bottle wall.",
+              "ar": "ينصهر الجليد داخل جدار الزجاجة.",
+              "arz": "التلج بيسيح جوّه جدار الإزازة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Water vapour condenses to liquid.",
+              "ar": "يتكاثف بخار الماء إلى سائل.",
+              "arz": "بخار الميّه بيتكثف ويبقى سائل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Vapour in air can cool and condense on a cold surface.",
+          "ar": "قد يبرد بخار الماء في الهواء ويتكاثف على سطح بارد.",
+          "arz": "بخار الميّه في الهوا ممكن يبرد ويتكثّف على سطح ساقع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep2.u1.l3.quiz",
+    "lessonId": "science.prep2.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is equal in the two cups in this example?",
+          "ar": "أي مقدار يتساوى بين الكوبين في المثال؟",
+          "arz": "إيه اللي متساوي في الكوبايتين في المثال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The number of water molecules",
+              "ar": "عدد جزيئات الماء",
+              "arz": "كام جزيء ميّه موجود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The temperature",
+              "ar": "درجة الحرارة",
+              "arz": "درجة حرارة الميّه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The mass of the water",
+              "ar": "كتلة الماء",
+              "arz": "كتلة الميّه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The samples have the same temperature but different amounts of water.",
+          "ar": "للعينتين درجة الحرارة نفسها، لكن كمية الماء مختلفة.",
+          "arz": "درجة الحرارة واحدة، بس كمية الميّه مختلفة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep2.u1.l4.quiz",
+    "lessonId": "science.prep2.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which mechanism carries energy from the Sun across space to Earth?",
+          "ar": "أي وسيلة تحمل الطاقة من الشمس إلى الأرض عبر الفضاء؟",
+          "arz": "إيه اللي بينقل الطاقة من الشمس للأرض عبر الفضا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Radiation",
+              "ar": "الإشعاع",
+              "arz": "انتقالها بالإشعاع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Convection through air currents in empty space",
+              "ar": "الحمل بتيارات الهواء في الفراغ",
+              "arz": "الحمل بهوا بيتحرك في الفضا الفاضي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Conduction through direct contact",
+              "ar": "التوصيل بالتلامس المباشر",
+              "arz": "التوصيل عشان الشمس ملامسة الأرض"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Radiation can cross the near-vacuum between the Sun and Earth.",
+          "ar": "يستطيع الإشعاع عبور الفراغ شبه التام بين الشمس والأرض.",
+          "arz": "الإشعاع يقدر يعدّي في الفراغ شبه التام بين الشمس والأرض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep2.u2.l1.quiz",
+    "lessonId": "science.prep2.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which observation describes a chemical change?",
+          "ar": "أي ملاحظة تصف تغيرًا كيميائيًّا؟",
+          "arz": "أنهي ملاحظة بتوصف تغيّر كيميائي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Water freezing into ice",
+              "ar": "تجمد الماء إلى جليد",
+              "arz": "الميّه بتتجمّد وبتبقى تلج"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A piece of chalk breaking into two",
+              "ar": "انقسام قطعة طباشير إلى جزأين",
+              "arz": "حتة طباشير اتكسرت نصين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Rust forming on iron",
+              "ar": "تكوّن الصدأ على الحديد",
+              "arz": "الحديد بيكوّن صدأ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Rust is a new material; freezing and breaking do not make a new material in these examples.",
+          "ar": "الصدأ مادة جديدة، والتجمد والكسر لا ينتجان مادة جديدة في هذين المثالين.",
+          "arz": "الصدأ مادة جديدة، إنما التجمّد والكسر في المثالين دول مش بيكوّنوا مادة جديدة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep2.u2.l2.quiz",
+    "lessonId": "science.prep2.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How many oxygen atoms are represented by 2 CO₂?",
+          "ar": "كم ذرة أكسجين يمثّلها التعبير 2 CO₂؟",
+          "arz": "في 2 CO₂ فيه كام ذرة أكسجين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Six",
+              "ar": "ست ذرات",
+              "arz": "ستة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Four",
+              "ar": "أربع ذرات",
+              "arz": "أربعة، اتنين في كل جزيء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Two",
+              "ar": "ذرتان",
+              "arz": "اتنين بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The coefficient counts two units, each with two oxygen atoms.",
+          "ar": "يمثّل المعامل وحدتين بكل منهما ذرتا أكسجين.",
+          "arz": "المعامل معناه وحدتين، في كل واحدة ذرتين أكسجين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep2.u2.l3.quiz",
+    "lessonId": "science.prep2.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which nutrient has the greatest mass in the example portion?",
+          "ar": "أي المغذيات أكبر كتلة في الحصة الافتراضية؟",
+          "arz": "أنهي نوع كتلته أكبر في الحصة اللي في المثال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Carbohydrates",
+              "ar": "الكربوهيدرات",
+              "arz": "الكربوهيدرات بـ١٢ جرام"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Fats",
+              "ar": "الدهون",
+              "arz": "الدهون بـ٥ جرام"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Proteins",
+              "ar": "البروتينات",
+              "arz": "البروتينات بـ٦ جرام"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Twelve grams is greater than both six and five grams.",
+          "ar": "اثنا عشر غرامًا أكثر من ستة غرامات وخمسة غرامات.",
+          "arz": "اتناشر جرام أكتر من ستة ومن خمسة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep2.u3.l1.quiz",
+    "lessonId": "science.prep2.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What supplies the carbon atoms used to make sugar in this model?",
+          "ar": "ما مصدر ذرات الكربون لتكوين السكر في هذا النموذج؟",
+          "arz": "السكر في النموذج ده بياخد ذرات الكربون منين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Sunlight",
+              "ar": "ضوء الشمس",
+              "arz": "الضوء اللي جاي من الشمس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Oxygen released by the plant",
+              "ar": "الأكسجين المنطلق من النبات",
+              "arz": "الأكسجين اللي النبات بيطلّعه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Carbon dioxide",
+              "ar": "ثاني أكسيد الكربون",
+              "arz": "غاز تاني أكسيد الكربون"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Carbon dioxide contains the carbon atoms; light provides the energy.",
+          "ar": "يوفر ثاني أكسيد الكربون ذرات الكربون ويزوّد الضوء العملية بالطاقة.",
+          "arz": "تاني أكسيد الكربون فيه ذرات الكربون، إنما الضوء بيدي الطاقة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep2.u3.l2.quiz",
+    "lessonId": "science.prep2.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pair are both inputs for aerobic cellular respiration?",
+          "ar": "أي زوج يعدّ مدخلًا للتنفس الخلوي الهوائي؟",
+          "arz": "أنهي حاجتين الاتنين بيدخلوا في التنفس الخلوي الهوائي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Light and carbon dioxide",
+              "ar": "الضوء وثاني أكسيد الكربون",
+              "arz": "الضوء وغاز تاني أكسيد الكربون"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Glucose and oxygen",
+              "ar": "الجلوكوز والأكسجين",
+              "arz": "سكر الجلوكوز وغاز الأكسجين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Carbon dioxide and water",
+              "ar": "ثاني أكسيد الكربون والماء",
+              "arz": "تاني أكسيد الكربون والميّه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Carbon dioxide and water are products in this model, while glucose and oxygen are inputs.",
+          "ar": "ثاني أكسيد الكربون والماء من النواتج في النموذج، والجلوكوز والأكسجين من المدخلات.",
+          "arz": "تاني أكسيد الكربون والميّه نواتج في النموذج، والجلوكوز والأكسجين هم اللي بيدخلوا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep2.u4.l1.quiz",
+    "lessonId": "science.prep2.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens where the stream leaves its sand behind?",
+          "ar": "ما العملية التي تحدث حين يترك المجرى رماله؟",
+          "arz": "لما المجرى يسيب الرمل في مكان تاني العملية اسمها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Deposition",
+              "ar": "الترسيب",
+              "arz": "دي عملية الترسيب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Weathering only",
+              "ar": "التجوية وحدها",
+              "arz": "التجوية بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Evaporation of the sand",
+              "ar": "تبخر الرمل",
+              "arz": "إن الرمل يتبخّر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The sand settles at a new location rather than being carried farther.",
+          "ar": "يستقر الرمل في موقع جديد بدل استمرار نقله.",
+          "arz": "الرمل بيترسّب في مكان جديد بدل ما يكمل انتقاله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep2.u4.l2.quiz",
+    "lessonId": "science.prep2.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a likely part of soil formed next to fallen leaves?",
+          "ar": "ما المكوّن المحتمل لتربة تكوّنت قرب أوراق متساقطة؟",
+          "arz": "إيه اللي ممكن تلاقيه في تربة اتكوّنت جنب ورق شجر واقع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Only one pure mineral crystal",
+              "ar": "بلورة نقية لمعدن واحد فقط",
+              "arz": "بلورة واحدة نقية وبس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "No solids at all",
+              "ar": "لا مواد صلبة إطلاقًا",
+              "arz": "مافيش فيها مواد صلبة خالص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Rock particles mixed with organic material",
+              "ar": "حبيبات صخر مختلطة بمواد عضوية",
+              "arz": "حبيبات صخر معاها مواد عضوية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Soil can contain both weathered rock particles and material from formerly living things.",
+          "ar": "قد تضم التربة فتات الصخر الناتج من التجوية ومواد من كائنات كانت حية.",
+          "arz": "التربة ممكن تضم فتافيت صخر اتفتّت ومواد من كائنات كانت عايشة."
+        }
+      }
+    ]
+  }
+]

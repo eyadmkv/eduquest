@@ -1,0 +1,684 @@
+[
+  {
+    "id": "science.prep2.u1.l1",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "States of matter",
+      "ar": "حالات المادة",
+      "arz": "المادة بتبقى صلبة أو سائلة أو غازية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use a particle model to explain differences in shape and volume."
+      ],
+      "ar": [
+        "استعمل نموذج الجسيمات لتفسير اختلاف الشكل والحجم."
+      ],
+      "arz": [
+        "استخدم نموذج الجسيمات عشان تفسّر اختلاف الشكل والحجم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In a solid, particles vibrate around relatively fixed positions. In a liquid, nearby particles can move past each other. In a gas, particles are much farther apart on average and spread to fill the space available.",
+          "ar": "تهتز جسيمات الصلب حول مواضع شبه ثابتة. وتنزلق جسيمات السائل المتقاربة بعضها بجوار بعض. وفي الغاز تتباعد الجسيمات في المتوسط وتنتشر لتشغل الحيز المتاح.",
+          "arz": "في الصلب الجسيمات بتهتز حوالي أماكن شبه ثابتة. في السائل بتبقى قريبة وبتعدّي جنب بعض. في الغاز بعيدة عن بعض في المتوسط وبتنتشر في كل المكان المتاح."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Draw three identical boxes with an equal number of dots in each. Concentrate the liquid dots near the bottom and spread the gas dots throughout. Explain why the number of dots need not change.",
+          "ar": "ارسم ثلاثة صناديق متماثلة فيها عدد متساو من النقاط. اجمع نقاط السائل قرب القاع ووزّع نقاط الغاز في الصندوق كله. فسّر لماذا لا يلزم أن يتغير عدد النقاط.",
+          "arz": "ارسم تلات صناديق زي بعض وحط نفس عدد النقط في كل واحد. قرّب نقط السائل من القاع ووزّع نقط الغاز في الصندوق كله. قول ليه العدد مش لازم يتغيّر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The gas spreads because its particles move and are relatively far apart.",
+          "ar": "ينتشر الغاز لحركة جسيماته ولتباعدها النسبي.",
+          "arz": "الغاز بينتشر عشان جسيماته بتتحرك والمسافات بينها كبيرة نسبيًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep2.u1.l2",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Changes of state",
+      "ar": "تغير حالات المادة",
+      "arz": "المادة بتتنقل من حالة للتانية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish melting, evaporation and condensation without changing substance identity."
+      ],
+      "ar": [
+        "ميّز الانصهار والتبخر والتكاثف مع بقاء نوع المادة."
+      ],
+      "arz": [
+        "فرّق بين الانصهار والتبخر والتكاثف من غير ما نوع المادة يتغيّر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A change of state changes how particles move and are arranged. Ice melting and water condensing are physical changes: the molecules are still water. Evaporation can occur at a liquid surface without boiling.",
+          "ar": "يغيّر التحول طريقة حركة الجسيمات وترتيبها. فانصهار الجليد وتكاثف بخار الماء تغيران فيزيائيان؛ تظل الجزيئات جزيئات ماء. وقد يتبخر السائل من سطحه دون غليان.",
+          "arz": "لما الحالة تتغير، حركة الجسيمات وترتيبها بيتغيروا. التلج لما يسيح وبخار الميّه لما يتكثف، الجزيئات لسه ميّه. السائل ممكن يتبخر من سطحه حتى من غير غليان."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Imagine a dry, sealed bottle of cold water placed on a table. Sketch where drops can appear outside and use air and cooling to explain them without saying water leaked through the bottle.",
+          "ar": "تخيّل زجاجة جافة محكمة الغلق فيها ماء بارد على منضدة. ارسم موضع قطرات قد تظهر خارجها وفسّرها بتبريد الهواء الملامس، لا بتسرّب الماء عبر الزجاجة.",
+          "arz": "تخيّل إزازة ناشفة مقفولة فيها ميّه ساقعة على الترابيزة. ارسم نقط الميّه ممكن تظهر فين برّه وفسّرها بتبريد الهوا اللي لامس الإزازة، مش بتسريب منها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Vapour in air can cool and condense on a cold surface.",
+          "ar": "قد يبرد بخار الماء في الهواء ويتكاثف على سطح بارد.",
+          "arz": "بخار الميّه في الهوا ممكن يبرد ويتكثّف على سطح ساقع."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep2.u1.l3",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Internal energy and temperature",
+      "ar": "الطاقة الداخلية ودرجة الحرارة",
+      "arz": "الطاقة جوّه المادة ودرجة حرارتها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish temperature from the internal energy of an entire sample."
+      ],
+      "ar": [
+        "فرّق بين درجة الحرارة والطاقة الداخلية للعينة كلها."
+      ],
+      "arz": [
+        "فرّق بين درجة الحرارة والطاقة الداخلية للمادة كلها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In the simple particle model, temperature tracks average kinetic energy. Internal energy includes the kinetic energy of the particles and energy associated with their interactions. Two samples at the same temperature can have different total internal energy.",
+          "ar": "في نموذج الجسيمات المبسط ترتبط درجة الحرارة بمتوسط طاقة الحركة. وتشمل الطاقة الداخلية طاقة حركة الجسيمات وطاقة ترتبط بتآثرها. وقد تختلف الطاقة الداخلية لعينتين لهما درجة الحرارة نفسها.",
+          "arz": "في النموذج البسيط، درجة الحرارة مرتبطة بمتوسط طاقة حركة الجسيمات. الطاقة الداخلية فيها طاقة الحركة وطاقة مرتبطة بتأثير الجسيمات على بعض. عينتين بنفس الدرجة ممكن طاقتهم الداخلية الكلية تختلف."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare water in two cups at 30 °C, one with twice as much water as the other. Identify the quantity you know is equal, then explain why equal temperature does not mean equal total internal energy.",
+          "ar": "قارن ماءً في كوبين عند ٣٠ درجة مئوية، يحوي أحدهما ضعف كتلة الماء في الآخر. حدّد الكمية المتساوية وفسّر لماذا لا تتساوى الطاقة الداخلية الكلية بالضرورة.",
+          "arz": "قارن كوبين ميّه عند ٣٠ درجة مئوية، واحد فيه ضعف كتلة الميّه في التاني. قول إيه اللي متساوي وليه ده مش معناه إن الطاقة الداخلية الكلية واحدة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The samples have the same temperature but different amounts of water.",
+          "ar": "للعينتين درجة الحرارة نفسها، لكن كمية الماء مختلفة.",
+          "arz": "درجة الحرارة واحدة، بس كمية الميّه مختلفة."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep2.u1.l4",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "How heat is transferred",
+      "ar": "طرق انتقال الحرارة",
+      "arz": "الحرارة بتتنقل إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify conduction, convection and radiation in ordinary examples."
+      ],
+      "ar": [
+        "حدّد التوصيل والحمل والإشعاع في أمثلة يومية."
+      ],
+      "arz": [
+        "اتعرّف على التوصيل والحمل والإشعاع في مواقف عادية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Conduction transfers thermal energy through contact without bulk movement of material. Convection carries thermal energy as a liquid or gas flows. Radiation can transfer energy where there is no matter to carry it.",
+          "ar": "ينقل التوصيل الطاقة الحرارية بالتلامس دون حركة كتلية للمادة. وينقل الحمل الطاقة بحركة سائل أو غاز. ويمكن للإشعاع نقل الطاقة دون وسط مادي.",
+          "arz": "التوصيل بينقل الطاقة الحرارية بالتلامس من غير ما المادة كلها تتحرك. الحمل بينقلها بحركة السائل أو الغاز. الإشعاع يقدر ينقلها حتى لو مافيش مادة في النص."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Sort three situations: a metal spoon warming where it rests in soup, warm air rising above a radiator, and sunlight warming a wall. Give the main transfer mechanism for each.",
+          "ar": "صنّف سخونة ملعقة معدنية في الحساء، وصعود هواء دافئ فوق مدفأة، وتسخين ضوء الشمس لجدار. اذكر آلية الانتقال الغالبة في كل حالة.",
+          "arz": "صنّف سخونة معلقة معدن في الشوربة، وهوا دافي بيطلع فوق الدفاية، والشمس بتدفّي الحيطة. قول الطريقة الرئيسية في كل مثال."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Radiation can cross the near-vacuum between the Sun and Earth.",
+          "ar": "يستطيع الإشعاع عبور الفراغ شبه التام بين الشمس والأرض.",
+          "arz": "الإشعاع يقدر يعدّي في الفراغ شبه التام بين الشمس والأرض."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep2.u2.l1",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Evidence of chemical reactions",
+      "ar": "دلائل التفاعلات الكيميائية",
+      "arz": "إيه اللي يخلّينا نفكّر إن حصل تفاعل؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use a comparison to distinguish signs from proof of a new substance."
+      ],
+      "ar": [
+        "استخدم المقارنة لتمييز القرائن من إثبات تكوّن مادة جديدة."
+      ],
+      "arz": [
+        "قارن بين الأمثلة عشان تفرّق بين علامة ودليل إن مادة جديدة اتكوّنت."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A chemical reaction rearranges atoms into new substances. A colour change or bubbles can be clues, but bubbles from boiling water are water vapour, not by themselves evidence of a new substance.",
+          "ar": "يعيد التفاعل ترتيب الذرات في مواد جديدة. وقد يكون تغير اللون أو ظهور الفقاعات قرينة، لكن فقاعات غليان الماء بخار ماء وليست وحدها دليلًا على مادة جديدة.",
+          "arz": "في التفاعل الكيميائي الذرات بتترتّب من جديد في مواد جديدة. تغيّر اللون أو الفقاقيع ممكن يكون علامة، بس فقاقيع الميّه وهي بتغلي بخار ميّه ومش دليل لوحدها على مادة جديدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "On paper, compare ice melting with an iron surface forming rust in damp air. For each, decide whether the original substance only changes state or a different substance forms.",
+          "ar": "قارن على الورق انصهار الجليد بتكوّن الصدأ على الحديد في هواء رطب. حدد في كل حالة هل تتبدل الحالة فقط أم تتكوّن مادة مختلفة.",
+          "arz": "قارن على الورق بين التلج لما يسيح والحديد لما يصدّي في هوا رطب. قول في كل موقف الحالة بس اتغيّرت ولا مادة تانية اتكوّنت."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Rust is a new material; freezing and breaking do not make a new material in these examples.",
+          "ar": "الصدأ مادة جديدة، والتجمد والكسر لا ينتجان مادة جديدة في هذين المثالين.",
+          "arz": "الصدأ مادة جديدة، إنما التجمّد والكسر في المثالين دول مش بيكوّنوا مادة جديدة."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep2.u2.l2",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Balancing chemical equations",
+      "ar": "وزن المعادلة الكيميائية",
+      "arz": "نوزن المعادلة الكيميائية إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Count atoms on both sides and adjust coefficients, not subscripts."
+      ],
+      "ar": [
+        "احسب الذرات في الطرفين وغيّر المعاملات لا الأرقام السفلية."
+      ],
+      "arz": [
+        "عدّ الذرات في الناحيتين وغيّر المعاملات مش الأرقام الصغيرة تحت الرموز."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A coefficient counts whole molecules or formula units. A subscript is part of the formula for a substance. To balance an equation, change coefficients until each element has the same atom count on both sides, without changing which substances appear.",
+          "ar": "يعدّ المعامل الجزيئات أو وحدات الصيغة كاملةً، أما الرقم السفلي فجزء من صيغة المادة. زن المعادلة بتعديل المعاملات حتى تتساوى ذرات كل عنصر في الطرفين دون تبديل المواد.",
+          "arz": "المعامل بيعدّ الجزيئات أو وحدات الصيغة كاملة. الرقم الصغير تحت الرمز جزء من صيغة المادة. عشان توزن، غيّر المعاملات لحد ما عدد ذرات كل عنصر يبقى زي بعض في الناحيتين من غير ما تبدّل المواد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Check 2 CO + O₂ → 2 CO₂. Count carbon and oxygen separately: the left has 2 carbon and 4 oxygen atoms, and the right has the same counts. This is a written model, not an experiment.",
+          "ar": "تحقّق من 2 CO + O₂ → 2 CO₂. عدّ الكربون والأكسجين كلًّا على حدة: في اليسار ذرتا كربون وأربع ذرات أكسجين وفي اليمين العدد نفسه. هذا نموذج مكتوب لا تجربة.",
+          "arz": "راجع 2 CO + O₂ → 2 CO₂. عدّ الكربون لوحده والأكسجين لوحده: على الشمال ذرتين كربون وأربع ذرات أكسجين، وعلى اليمين نفس الأعداد. ده نموذج على الورق، مش تجربة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The coefficient counts two units, each with two oxygen atoms.",
+          "ar": "يمثّل المعامل وحدتين بكل منهما ذرتا أكسجين.",
+          "arz": "المعامل معناه وحدتين، في كل واحدة ذرتين أكسجين."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep2.u2.l3",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Chemistry of nutrition",
+      "ar": "كيمياء التغذية",
+      "arz": "إيه كيمياء الأكل؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare basic roles of carbohydrates, fats and proteins."
+      ],
+      "ar": [
+        "قارن الأدوار الأساسية للكربوهيدرات والدهون والبروتينات."
+      ],
+      "arz": [
+        "قارن الكربوهيدرات والدهون والبروتينات بتفيد الجسم في إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Carbohydrates and fats can both supply energy. Fats also help build cell membranes, and proteins supply materials the body uses for growth and repair. One food can contain several kinds of nutrient.",
+          "ar": "تمدّ الكربوهيدرات والدهون الجسم بالطاقة. وتدخل الدهون أيضًا في بناء أغشية الخلايا، وتوفّر البروتينات مواد يستخدمها الجسم في النمو والإصلاح. وقد يحتوي الغذاء الواحد على أنواع متعددة من المغذيات.",
+          "arz": "الكربوهيدرات والدهون الاتنين ممكن يدّوا الجسم طاقة. والدهون بتدخل كمان في بناء أغشية الخلايا، والبروتينات بتوفّر مواد للنمو وإصلاح الأنسجة. الأكل الواحد ممكن فيه أكتر من نوع مغذيات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A made-up label shows 12 g carbohydrate, 5 g fat and 6 g protein per portion. List the nutrients in descending order by mass. Explain why that order does not by itself tell you which nutrient supplies most energy.",
+          "ar": "تبيّن بطاقة افتراضية ١٢ غرامًا من الكربوهيدرات و٥ من الدهون و٦ من البروتين لكل حصة. رتّبها تنازليًّا بحسب الكتلة، وعلّل لماذا لا يكفي هذا الترتيب لمعرفة أكبر إسهام في الطاقة.",
+          "arz": "بطاقة من خيالنا بتقول الحصة فيها ١٢ جرام كربوهيدرات و٥ دهون و٦ بروتين. رتّبهم من الأكبر للأصغر في الكتلة، وقول ليه الترتيب ده لوحده مش بيقول مين بيدي أكبر طاقة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Twelve grams is greater than both six and five grams.",
+          "ar": "اثنا عشر غرامًا أكثر من ستة غرامات وخمسة غرامات.",
+          "arz": "اتناشر جرام أكتر من ستة ومن خمسة."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep2.u3.l1",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Photosynthesis",
+      "ar": "عملية البناء الضوئي",
+      "arz": "النبات بيعمل السكر بالضوء إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify matter inputs and outputs separately from the energy source."
+      ],
+      "ar": [
+        "حدّد مدخلات المادة ونواتجها بعيدًا عن مصدر الطاقة."
+      ],
+      "arz": [
+        "فرّق بين المواد اللي بتدخل وتطلع ومصدر الطاقة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In photosynthesis, plants use light energy to make sugars from carbon dioxide and water, releasing oxygen. Chlorophyll absorbs light. The light supplies energy, not the carbon atoms that become part of sugar.",
+          "ar": "في البناء الضوئي تستعمل النباتات طاقة الضوء لصنع السكريات من ثاني أكسيد الكربون والماء وتطلق الأكسجين. ويمتص الكلوروفيل الضوء؛ فالضوء يمد العملية بالطاقة لا بذرات الكربون الداخلة في السكر.",
+          "arz": "في البناء الضوئي، النبات بيستخدم طاقة الضوء ويعمل سكر من تاني أكسيد الكربون والميّه، وبيطلّع أكسجين. الكلوروفيل بيمتص الضوء. الضوء بيدي طاقة، مش ذرات الكربون اللي بتدخل في السكر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Draw a leaf box with arrows for water and carbon dioxide entering and oxygen leaving. Use a different style of arrow for light so it is not mistaken for a matter input.",
+          "ar": "ارسم صندوقًا يمثل ورقة نبات مع أسهم لدخول الماء وثاني أكسيد الكربون وخروج الأكسجين. ارسم سهم الضوء بشكل آخر حتى لا يلتبس بمدخلات المادة.",
+          "arz": "ارسم مربع عامل زي ورقة نبات وحط أسهم لدخول الميّه وتاني أكسيد الكربون وخروج الأكسجين. اعمل للضوء سهم شكله مختلف عشان ما تخلطوش بالمواد الداخلة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Carbon dioxide contains the carbon atoms; light provides the energy.",
+          "ar": "يوفر ثاني أكسيد الكربون ذرات الكربون ويزوّد الضوء العملية بالطاقة.",
+          "arz": "تاني أكسيد الكربون فيه ذرات الكربون، إنما الضوء بيدي الطاقة."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep2.u3.l2",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Cellular respiration",
+      "ar": "عملية التنفس الخلوي",
+      "arz": "الخلايا بتستخدم طاقة الغذاء إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect oxygen and glucose use to energy transfer in cells."
+      ],
+      "ar": [
+        "اربط استخدام الأكسجين والجلوكوز بانتقال الطاقة داخل الخلايا."
+      ],
+      "arz": [
+        "اربط استخدام الأكسجين والجلوكوز بنقل الطاقة جوّه الخلايا."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In aerobic cellular respiration, cells use glucose and oxygen and produce carbon dioxide and water. Part of the energy transferred from glucose becomes available in forms the cell can use. Plants carry out cellular respiration as well as photosynthesis.",
+          "ar": "في التنفس الخلوي الهوائي تستخدم الخلايا الجلوكوز والأكسجين وتنتج ثاني أكسيد الكربون والماء. وينتقل جزء من طاقة الجلوكوز إلى صور تستفيد منها الخلية. وتتنفس خلايا النبات كما يقوم النبات بالبناء الضوئي.",
+          "arz": "في التنفس الخلوي الهوائي، الخلايا بتستخدم الجلوكوز والأكسجين وبتطلّع تاني أكسيد الكربون وميّه. جزء من طاقة الجلوكوز بيتنقل لصورة الخلية تقدر تستفيد بيها. خلايا النبات بتتنفس كمان، مش بناء ضوئي بس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Make columns for inputs and outputs. Compare with your photosynthesis notes and use a third line for what happens to energy, rather than writing energy as if it were a substance.",
+          "ar": "أنشئ عمودين للمدخلات والنواتج وقارن بملاحظات البناء الضوئي. أضف سطرًا لتحول الطاقة بدل كتابتها كما لو كانت مادة.",
+          "arz": "اعمل عمود للداخل وعمود للناتج وقارن بملاحظات البناء الضوئي. زوّد سطر للي بيحصل للطاقة بدل ما تكتبها كأنها مادة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Carbon dioxide and water are products in this model, while glucose and oxygen are inputs.",
+          "ar": "ثاني أكسيد الكربون والماء من النواتج في النموذج، والجلوكوز والأكسجين من المدخلات.",
+          "arz": "تاني أكسيد الكربون والميّه نواتج في النموذج، والجلوكوز والأكسجين هم اللي بيدخلوا."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep2.u4.l1",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "How Earth’s surface changes",
+      "ar": "تغير سطح الأرض",
+      "arz": "سطح الأرض بيتغيّر إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Separate weathering, transport and deposition in a landscape example."
+      ],
+      "ar": [
+        "ميّز التجوية والنقل والترسيب في مثال من سطح الأرض."
+      ],
+      "arz": [
+        "فرّق بين التجوية والنقل والترسيب في مثال من سطح الأرض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Weathering breaks down or alters rock where it lies. Erosion can remove and transport loosened material. When water, wind or ice leaves the material somewhere else, deposition has occurred. Some surface changes are gradual, while others can happen quickly.",
+          "ar": "تُفتّت التجوية الصخر أو تغيّره في موضعه. وقد تزيل التعرية نواتج التجوية وتنقلها. ويحدث الترسيب عندما تترك المياه أو الرياح أو الجليد المادة في موضع آخر. وتختلف سرعة تغيرات السطح.",
+          "arz": "التجوية بتفتّت الصخر أو بتغيّره في مكانه. التعرية ممكن تشيل الفتات وتنقله. لما الميّه أو الرياح أو الجليد تسيب المادة في مكان تاني ده ترسيب. تغيّر السطح ممكن يبقى تدريجي أو يحصل بسرعة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Sketch a hillside with rock breaking in place, a stream carrying grains and a pile of sediment where the stream slows. Label the process at each spot.",
+          "ar": "ارسم منحدرًا يتفتت صخره في مكانه ومجرًى يحمل الحبيبات وتراكمًا للرواسب حيث يبطؤ التيار. سمِّ العملية عند كل موضع.",
+          "arz": "ارسم منحدر فيه صخر بيتفتّت في مكانه، ومجرى بيشيل الحبيبات، وكومة رواسب عند حتة التيار بيبطّأ فيها. اكتب اسم العملية في كل مكان."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The sand settles at a new location rather than being carried farther.",
+          "ar": "يستقر الرمل في موقع جديد بدل استمرار نقله.",
+          "arz": "الرمل بيترسّب في مكان جديد بدل ما يكمل انتقاله."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep2.u4.l2",
+    "subjectId": "science",
+    "gradeId": "prep-2",
+    "unitId": "science.prep2.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "How minerals and soil form",
+      "ar": "تكوين المعادن والتربة",
+      "arz": "المعادن والتربة بيتكوّنوا إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a mineral formation process from soil formation."
+      ],
+      "ar": [
+        "فرّق بين إحدى طرق تكوّن المعادن وتكوّن التربة."
+      ],
+      "arz": [
+        "فرّق بين طريقة لتكوّن معدن وطريقة تكوّن التربة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Some minerals crystallize as molten material cools; others crystallize from solutions. Soil can form as rock breaks down and mixes with material from living things. Soil can also contain air and water, so it is not one mineral.",
+          "ar": "تتبلور بعض المعادن بتبريد المواد المنصهرة، ويتبلور بعضها من المحاليل. وقد تتكوّن التربة من تفكك الصخر واختلاطه بمواد من كائنات حية، وقد تضم الهواء والماء أيضًا؛ فهي ليست معدنًا واحدًا.",
+          "arz": "بعض المعادن بتتبلور لما مادة منصهرة تبرد، وبعضها بيتبلور من المحاليل. التربة ممكن تتكوّن لما الصخر يتفتت ويختلط بمواد من كائنات حية، وممكن يكون فيها هوا وميّه كمان، فمش معدن واحد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "One sketch shows crystals growing as a melt cools; another shows broken rock mixed with decaying leaves. Label both and say which shows a mixture rather than one crystal.",
+          "ar": "يمثّل رسم بلورات تنمو أثناء برودة مادة منصهرة، ويمثل الآخر فتات صخر مع أوراق متحللة. ضع عنوانًا لكل رسم وحدّد أيهما يبيّن مخلوطًا لا بلورة واحدة.",
+          "arz": "رسم فيه بلورات بتكبر والمادة المنصهرة بتبرد، والتاني فيه فتافيت صخر مع ورق شجر بيتحلل. سمّي الاتنين وقول أنهي رسم فيه خليط مش بلورة واحدة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Soil can contain both weathered rock particles and material from formerly living things.",
+          "ar": "قد تضم التربة فتات الصخر الناتج من التجوية ومواد من كائنات كانت حية.",
+          "arz": "التربة ممكن تضم فتافيت صخر اتفتّت ومواد من كائنات كانت عايشة."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep2.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
