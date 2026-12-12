@@ -1,0 +1,233 @@
+[
+  {
+    "id": "chemistry.sec2.u1.l1",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Pressure units and the gas laws",
+      "ar": "وحدات الضغط وقوانين الغازات",
+      "arz": "وحدات الضغط وقوانين الغازات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert between the common pressure units.",
+        "Apply Boyle's law and Charles's law to a fixed amount of gas.",
+        "Use the ideal gas equation with consistent units."
+      ],
+      "ar": [
+        "التحويل بين وحدات الضغط الشائعة.",
+        "تطبيق قانون بويل وقانون شارل على كمية ثابتة من الغاز.",
+        "استخدام معادلة الغاز المثالي بوحدات متسقة."
+      ],
+      "arz": [
+        "تحوّل بين وحدات الضغط الشائعة.",
+        "تطبّق قانون بويل وقانون شارل على كمية ثابتة من غاز.",
+        "تستخدم معادلة الغاز المثالي بوحدات متسقة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Gas pressure is force per unit area, and the units you meet are the atmosphere, the millimetre of mercury and the pascal. One atmosphere is 760 mmHg, which is about 101.3 kPa, and 1 kPa is 1000 Pa. Every gas calculation begins with one habit: write the pressure in one unit and the volume in one unit before you touch a formula, because the commonest error in this chapter is mixing atm with mmHg.",
+          "ar": "ضغط الغاز هو القوة على وحدة المساحة، والوحدات التي تقابلها هي الضغط الجوي ومليمتر الزئبق والباسكال. والضغط الجوي الواحد 760 mmHg أي نحو 101.3 kPa، والكيلوباسكال 1000 باسكال. وكل حساب في الغازات يبدأ بعادة واحدة: اكتب الضغط بوحدة واحدة والحجم بوحدة واحدة قبل أن تمس أي قانون، لأن أشهر خطأ في هذا الفصل خلط الضغط الجوي بمليمتر الزئبق.",
+          "arz": "ضغط الغاز هو القوة على وحدة المساحة، والوحدات اللي هتقابلها هي الضغط الجوي ومليمتر الزئبق والباسكال. الضغط الجوي الواحد 760 mmHg يعني حوالي 101.3 kPa، والكيلوباسكال 1000 باسكال. وكل حساب في الغازات بيبدأ بعادة واحدة: اكتب الضغط بوحدة واحدة والحجم بوحدة واحدة قبل ما تلمس أي قانون، لأن أشهر غلطة في الفصل ده خلط الضغط الجوي بمليمتر الزئبق."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "At constant temperature, pressure and volume are inversely proportional: P1V1 = P2V2, which is Boyle's law. So 2 litres at 1 atm compressed to 4 atm occupy 0.5 litres. At constant pressure, volume is proportional to absolute temperature: V1/T1 = V2/T2, which is Charles's law, and the temperature must be in kelvin, where T = t + 273.",
+          "ar": "عند ثبات درجة الحرارة يتناسب الضغط والحجم تناسبًا عكسيًّا: P1V1 = P2V2، وهو قانون بويل. فحجم 2 لتر عند ضغط جوي واحد يُضغط إلى 4 ضغوط جوية فيصبح 0.5 لتر. وعند ثبات الضغط يتناسب الحجم طرديًّا مع درجة الحرارة المطلقة: V1/T1 = V2/T2، وهو قانون شارل، ويجب أن تكون الحرارة بالكلفن حيث T = t + 273.",
+          "arz": "عند ثبات درجة الحرارة الضغط والحجم بيتناسبوا عكسي: P1V1 = P2V2، وده قانون بويل. فحجم 2 لتر عند ضغط جوي واحد لو اتنضغط لـ 4 ضغوط جوية بيبقى 0.5 لتر. وعند ثبات الضغط الحجم بيتناسب طردي مع درجة الحرارة المطلقة: V1/T1 = V2/T2، وده قانون شارل، ولازم الحرارة تكون بالكلفن حيث T = t + 273."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The three laws are one law in disguise. P1V1/T1 = P2V2/T2 holds for a fixed amount of gas, and setting one quantity constant gives Boyle, Charles or Gay-Lussac's law. Learn the combined form and you cannot pick the wrong law under pressure.",
+          "ar": "القوانين الثلاثة قانون واحد في صورة أخرى. فـP1V1/T1 = P2V2/T2 يصلح لكمية ثابتة من الغاز، وتثبيت أحد المقادير يعطي قانون بويل أو شارل أو جاي لوساك. تعلّم الصورة المجمعة فلا تختار القانون الخطأ تحت ضغط الامتحان.",
+          "arz": "القوانين التلاتة قانون واحد في صورة تانية. P1V1/T1 = P2V2/T2 بيصلح لكمية ثابتة من غاز، وتثبيت أي مقدار بيدي قانون بويل أو شارل أو جاي لوساك. اتعلم الصورة المجمعة فما تختارش القانون الغلط في الامتحان."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "For an ideal gas, PV = nRT with R = 8.314 J/(mol·K) when the pressure is in pascals and the volume in cubic metres. Real gases approach this behaviour at low pressure and high temperature, and deviate near condensation. A question that gives you mass instead of moles is asking you to divide by the molar mass first; that single step is where most marks are lost.",
+          "ar": "للغاز المثالي PV = nRT حيث R = 8.314 J/(mol·K) عندما يكون الضغط بالباسكال والحجم بالمتر المكعب. وتقترب الغازات الحقيقية من هذا السلوك عند الضغط المنخفض والحرارة المرتفعة، وتنحرف قرب التكاثف. والسؤال الذي يعطيك كتلة بدل المولات يطلب منك القسمة على الكتلة المولية أولًا؛ وهذه الخطوة الواحدة هي حيث تُفقد معظم الدرجات.",
+          "arz": "للغاز المثالي PV = nRT حيث R = 8.314 J/(mol·K) لما الضغط بالباسكال والحجم بالمتر المكعب. والغازات الحقيقية بتقرب من السلوك ده عند الضغط الواطي والحرارة العالية، وبتنحرف قرب التكاثف. والسؤال اللي بيديك كتلة بدل مولات بيطلب منك تقسم على الكتلة المولية الأول؛ والخطوة الواحدة دي هي اللي فيها بتضيع معظم الدرجات."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.u1.l2",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Vapour pressure and boiling",
+      "ar": "ضغط البخار والغليان",
+      "arz": "ضغط البخار والغليان"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain vapour pressure as a dynamic equilibrium between liquid and vapour.",
+        "Describe how vapour pressure changes with temperature.",
+        "State the condition for boiling and predict how external pressure shifts the boiling point."
+      ],
+      "ar": [
+        "تفسير ضغط البخار كاتزان ديناميكي بين السائل والبخار.",
+        "وصف تغيّر ضغط البخار بتغيّر درجة الحرارة.",
+        "ذكر شرط الغليان والتنبؤ بأثر الضغط الخارجي على درجة الغليان."
+      ],
+      "arz": [
+        "تفسّر ضغط البخار كاتزان ديناميكي بين السائل والبخار.",
+        "توصف تغيّر ضغط البخار مع درجة الحرارة.",
+        "تقول شرط الغليان وتتوقع أثر الضغط الخارجي على درجة الغليان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In a closed container some molecules leave the liquid surface and some return. When the two rates become equal the pressure of the vapour above the liquid stops changing, and that steady value is the vapour pressure at that temperature. It is a dynamic equilibrium, not a stopping of motion: molecules keep crossing the surface in both directions at the same rate.",
+          "ar": "في وعاء مغلق تغادر بعض الجزيئات سطح السائل وبعضها يعود إليه. وعندما يتساوى المعدلان يتوقف ضغط البخار فوق السائل عن التغيّر، وتلك القيمة الثابتة هي ضغط البخار عند تلك الدرجة. وهو اتزان ديناميكي لا توقف للحركة: فالجزيئات تستمر في عبور السطح في الاتجاهين بالمعدل نفسه.",
+          "arz": "في وعاء مقفول بعض الجزيئات بتسيب سطح السائل وبعضها بيرجع. ولما المعدلين يتساووا ضغط البخار فوق السائل بيبطّل يتغيّر، والقيمة الثابتة دي هي ضغط البخار عند الدرجة دي. وهو اتزان ديناميكي مش توقف للحركة: الجزيئات بتفضل تعدّي السطح في الاتجاهين بنفس المعدل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Vapour pressure rises with temperature, because more molecules have enough energy to escape. A liquid boils when its vapour pressure equals the external pressure on its surface. At sea level that happens for water at 100 degrees Celsius, but on a mountain where the air pressure is lower the same water boils at a lower temperature, and in a pressure cooker the raised pressure pushes the boiling point up and cooks food faster.",
+          "ar": "يرتفع ضغط البخار بارتفاع درجة الحرارة، لأن عددًا أكبر من الجزيئات يملك طاقة كافية للتحرر. ويغلي السائل عندما يتساوى ضغط بخاره مع الضغط الخارجي على سطحه. فعند سطح البحر يحدث ذلك للماء عند 100 درجة مئوية، أما على جبل حيث ضغط الهواء أقل فيغلي الماء نفسه عند درجة أدنى، وفي حلة الضغط يرفع الضغطُ المتزايد درجةَ الغليان فينضج الطعام أسرع.",
+          "arz": "ضغط البخار بيرتفع مع ارتفاع الحرارة، لأن جزيئات أكتر بيبقى عندها طاقة تكفي تهرب. والسائل بيغلي لما ضغط بخاره يتساوى مع الضغط الخارجي على سطحه. عند سطح البحر ده بيحصل للمية عند 100 درجة، أما على جبل الضغط أقل فالمية نفسها بتغلي عند درجة أقل، وفي حلة الضغط الضغط الزيادة بيرفع درجة الغليان فالطبخ بيبقى أسرع."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two liquids in the same conditions: the one with the weaker intermolecular forces has the higher vapour pressure and the lower boiling point. That single sentence answers most comparison questions about ethanol, water and ether, and it is worth memorising as a rule rather than as three facts.",
+          "ar": "سائلان في الظروف نفسها: الذي قوى التجاذب بين جزيئاته أضعف له ضغط بخار أعلى ودرجة غليان أدنى. وهذه الجملة الواحدة تجيب عن معظم أسئلة المقارنة بين الإيثانول والماء والإيثر، وتستحق الحفظ قاعدةً لا ثلاث معلومات.",
+          "arz": "سائلين في نفس الظروف: اللي قوى التجاذب بين جزيئاته أضعف عنده ضغط بخار أعلى ودرجة غليان أقل. والجملة الواحدة دي بتجاوب على أغلب أسئلة المقارنة بين الإيثانول والمية والإيثر، وتستاهل تتحفظ قاعدة مش تلات معلومات."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Do not confuse vapour pressure with the total pressure inside the container. If a container holds air and vapour together, the total pressure is the sum of the two partial pressures. A question that says 'the pressure in the vessel is 900 mmHg' and asks for the vapour pressure is asking you to subtract the air, and that subtraction is the point of the question.",
+          "ar": "لا تخلط ضغط البخار بالضغط الكلي داخل الوعاء. فإذا احتوى الوعاء هواءً وبخارًا معًا كان الضغط الكلي مجموع الضغطين الجزئيين. والسؤال الذي يقول «الضغط في الوعاء 900 mmHg» ويطلب ضغط البخار يطلب منك طرح ضغط الهواء، وهذا الطرح هو مقصود السؤال.",
+          "arz": "ماتخلطش ضغط البخار بالضغط الكلي جوه الوعاء. لو الوعاء فيه هوا وبخار مع بعض، الضغط الكلي مجموع الضغطين الجزئيين. والسؤال اللي بيقول «الضغط في الوعاء 900 mmHg» وبيطلب ضغط البخار، بيطلب منك تطرح ضغط الهوا، والطرح ده هو مقصود السؤال."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "chemistry.sec2.u1.l3",
+    "subjectId": "chemistry",
+    "gradeId": "secondary-2",
+    "unitId": "chemistry.sec2.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Phase diagrams and liquid-vapour equilibrium",
+      "ar": "منحنيات الحالة والاتزان بين السائل والبخار",
+      "arz": "منحنيات الحالة والاتزان بين السائل والبخار"
+    },
+    "learningObjectives": {
+      "en": [
+        "Read a phase diagram: axes, regions, curves and the triple point.",
+        "Predict the state of a substance from a point on the diagram.",
+        "Explain what the vapour pressure curve and the boiling point mean on the same diagram."
+      ],
+      "ar": [
+        "قراءة منحنى الحالة: المحوران والمناطق والمنحنيات والنقطة الثلاثية.",
+        "التنبؤ بحالة المادة من نقطة على المنحنى.",
+        "تفسير معنى منحنى ضغط البخار ودرجة الغليان على المنحنى نفسه."
+      ],
+      "arz": [
+        "تقرا منحنى الحالة: المحورين والمناطق والمنحنيات والنقطة الثلاثية.",
+        "تتوقع حالة المادة من نقطة على المنحنى.",
+        "تفسّر معنى منحنى ضغط البخار ودرجة الغليان على نفس المنحنى."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A phase diagram plots pressure against temperature for one pure substance. The plane is divided into three regions, solid, liquid and gas, and the boundaries tell you where two phases coexist. The curve between liquid and gas is the vapour pressure curve, so the whole of the previous lesson is one line on this diagram.",
+          "ar": "يرسم منحنى الحالة الضغط مقابل درجة الحرارة لمادة نقية واحدة. وينقسم المستوى إلى ثلاث مناطق: صلبة وسائلة وغازية، وتخبرك الحدود بأين تتعايش طوران. والمنحنى بين السائل والغاز هو منحنى ضغط البخار، فدرس المرحلة السابقة كله خط واحد على هذا المنحنى.",
+          "arz": "منحنى الحالة بيرسم الضغط مقابل درجة الحرارة لمادة نقية واحدة. والمستوى بينقسم لتلات مناطق: صلبة وسائلة وغازية، والحدود بتقولك فين طورين بيتعايشوا. والمنحنى اللي بين السائل والغاز هو منحنى ضغط البخار، فدرس المرحلة اللي فاتت كله خط واحد على المنحنى ده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The three curves meet at the triple point, the only pressure and temperature at which all three phases coexist. The liquid-gas curve ends at the critical point, beyond which the liquid and gas are no longer distinguishable. Reading a diagram is a matter of locating a point: above the liquid-gas curve at a given temperature the substance is liquid, below it, it is gas.",
+          "ar": "تلتقي المنحنيات الثلاثة عند النقطة الثلاثية، وهي الضغط والحرارة الوحيدان اللذان تتعايش عندهما الأطوار الثلاثة. وينتهي منحنى السائل والغاز عند النقطة الحرجة التي لا يمكن بعدها التمييز بين السائل والغاز. وقراءة المنحنى مسألة تحديد موضع نقطة: فوق منحنى السائل والغاز عند درجة معينة تكون المادة سائلة، وتحته تكون غازًا.",
+          "arz": "المنحنيات التلاتة بتتقابل عند النقطة الثلاثية، وهي الضغط والحرارة الوحيدين اللي الأطوار التلاتة بتتعايش عندهم. ومنحنى السائل والغاز بينتهي عند النقطة الحرجة اللي بعدها مفيش تمييز بين السائل والغاز. وقراءة المنحنى مسألة تحدد موضع نقطة: فوق منحنى السائل والغاز عند درجة معينة المادة سائلة، وتحته غاز."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an exam, answer diagram questions in three moves: name the region the point falls in, name the curve nearest to it, and then say what the position on that curve means physically. 'It is in the liquid region, below the critical point, so it can be boiled by lowering the pressure' is a complete answer; 'it is liquid' is half of one.",
+          "ar": "في الامتحان أجب عن أسئلة المنحنى بثلاث حركات: سمِّ المنطقة التي تقع فيها النقطة، ثم سمِّ أقرب منحنى إليها، ثم قل ما يعنيه الموضع على ذلك المنحنى فيزيائيًّا. فقول «النقطة في منطقة السائل تحت النقطة الحرجة، فيمكن غليها بخفض الضغط» إجابة كاملة، وقول «إنها سائلة» نصف إجابة.",
+          "arz": "في الامتحان جاوب على أسئلة المنحنى بتلات حركات: سمّي المنطقة اللي النقطة فيها، وبعدين سمّي أقرب منحنى ليها، وبعدين قول الموضع على المنحنى معناه إيه فيزيائيًا. «النقطة في منطقة السائل تحت النقطة الحرجة، فممكن تغليها بخفض الضغط» إجابة كاملة، و«هي سائلة» نص إجابة."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Equilibrium between liquid and vapour is not the same as the two phases being mixed. At equilibrium the rates of evaporation and condensation are equal and the amounts stop changing, but both processes continue. That is why a sealed bottle of a volatile liquid does not keep losing volume: it reaches its vapour pressure and stays there, as long as the temperature does not change.",
+          "ar": "الاتزان بين السائل والبخار ليس اختلاط الطورين. فعند الاتزان يتساوى معدلا التبخر والتكاثف وتتوقف الكميات عن التغيّر، لكن العمليتين تستمران. ولهذا لا تفقد زجاجة مغلقة من سائل متطاير حجمها باستمرار: فهي تبلغ ضغط بخارها وتبقى عليه ما لم تتغيّر درجة الحرارة.",
+          "arz": "الاتزان بين السائل والبخار مش اختلاط الطورين. عند الاتزان معدل التبخر ومعدل التكاثف بيتساووا والكميات بتبطّل تتغيّر، بس العمليتين بيكملوا. وعشان كده زجاجة مقفولة فيها سائل متطاير مابتقلّش حجمها باستمرار: بتوصل لضغط بخارها وبتفضل عليه إلا لو الحرارة اتغيّرت."
+        }
+      }
+    ],
+    "quizIds": [
+      "chemistry.sec2.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

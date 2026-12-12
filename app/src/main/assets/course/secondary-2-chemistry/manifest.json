@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary2.chemistry.2026",
+  "packVersion": "1.0.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.baccalaureate-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "secondary",
+  "gradeIds": [
+    "secondary-2"
+  ],
+  "subjectIds": [
+    "chemistry"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Chemistry - Grade 11",
+    "ar": "الكيمياء - الصف الثاني الثانوي",
+    "arz": "الكيمياء - تانية ثانوي"
+  },
+  "notes": "Original teaching written for EDUQUEST. The unit follows Chapter 1 of the Ministry of Education's 2026/2027 Chemistry textbook for Grade 11, Part 1, whose contents page lists pressure units, vapour pressure and boiling, phase diagrams, liquid-vapour equilibrium and the gas laws. Chapter 2 of the book could not be read, so it is not covered here. Not approved by the Ministry of Education, not aligned with any curriculum authority, and not yet reviewed by a teacher. Rights not confirmed."
+}

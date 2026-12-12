@@ -1,0 +1,310 @@
+[
+  {
+    "id": "physics.sec2.u1.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Force and motion: Newton's three laws",
+      "ar": "القوة والحركة: قوانين نيوتن الثلاثة",
+      "arz": "القوة والحركة: قوانين نيوتن التلاتة"
+    },
+    "learningObjectives": {
+      "en": [
+        "State each of Newton's three laws and give a physical situation for each.",
+        "Draw a free-body diagram and apply F = ma along one axis.",
+        "Distinguish mass from weight and identify the reaction pair to a given force."
+      ],
+      "ar": [
+        "نص كل قانون من قوانين نيوتن وإعطاء موقف فيزيائي لكل منها.",
+        "رسم مخطط القوى المؤثرة وتطبيق F = ma على محور واحد.",
+        "التمييز بين الكتلة والوزن وتحديد زوج رد الفعل لقوة معطاة."
+      ],
+      "arz": [
+        "تقول كل قانون من قوانين نيوتن وتدي موقف فيزيائي لكل واحد.",
+        "ترسم مخطط القوى وتطبّق F = ma على محور واحد.",
+        "تفرّق بين الكتلة والوزن وتحدد زوج رد الفعل لأي قوة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Newton's first law says a body keeps its velocity unless a net force acts on it. Standing still and moving at constant velocity are the same state physically, and both need zero net force. That is why a passenger continues forward when a bus brakes: no forward force acted on the passenger, so the passenger kept the motion they had.",
+          "ar": "ينص قانون نيوتن الأول على أن الجسم يحتفظ بسرعته ما لم تؤثر عليه قوة محصلة. فالسكون والحركة بسرعة ثابتة حالتان متماثلتان فيزيائيًّا، وكلتاهما تحتاج قوة محصلة صفرًا. ولهذا يستمر الراكب إلى الأمام عند فرملة الحافلة: لم تؤثر عليه قوة إلى الأمام، فاحتفظ بالحركة التي كانت له.",
+          "arz": "قانون نيوتن الأول بيقول إن الجسم بيحافظ على سرعته إلا لو أثّرت عليه قوة محصلة. فالوقوف والحركة بسرعة ثابتة حالتين زي بعض فيزيائيًا، والاتنين محتاجين قوة محصلة صفر. وعشان كده الراكب بيكمل لقدام لما الأتوبيس يفرمل: مفيش قوة أثّرت عليه لقدام، فحافظ على الحركة اللي كانت معاه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The second law is the working equation: the net force equals mass times acceleration, F = ma, measured along one chosen direction. A 4 kg body under a net 20 N accelerates at 5 m/s². The third law says forces come in pairs acting on two different bodies: if the earth pulls a book down, the book pulls the earth up with the same magnitude. The pair never cancels, because the two forces are on different objects.",
+          "ar": "القانون الثاني هو معادلة العمل: القوة المحصلة تساوي الكتلة في العجلة، F = ma، مقيسة في اتجاه واحد مختار. فجسم كتلته 4 kg تحت قوة محصلة 20 N يتعجل 5 m/s². والقانون الثالث يقول إن القوى تأتي أزواجًا تؤثر على جسمين مختلفين: فإذا جذبت الأرض كتابًا لأسفل جذب الكتاب الأرض لأعلى بالقدر نفسه. والزوج لا يتلاشى أبدًا، لأن القوتين على جسمين مختلفين.",
+          "arz": "القانون التاني هو معادلة الشغل: القوة المحصلة بتساوي الكتلة في العجلة، F = ma، ومقيسة في اتجاه واحد مختار. جسم كتلته 4 kg تحت قوة محصلة 20 N بيتعجل 5 m/s². والقانون التالت بيقول إن القوى بتيجي أزواج بتأثر على جسمين مختلفين: لو الأرض جذبت كتاب لتحت، الكتاب بيجذب الأرض لفوق بنفس المقدار. والزوج عمره ما يلغي نفسه، لأن القوتين على جسمين مختلفين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Draw the free-body diagram before you write any equation, and mark the direction you will call positive. Every force that appears in the diagram belongs in the sum; every force that does not appear does not. Most lost marks in mechanics come from a missing weight or a normal force drawn in the wrong place.",
+          "ar": "ارسم مخطط القوى قبل أن تكتب أي معادلة، وحدد الاتجاه الذي ستعتبره موجبًا. فكل قوة تظهر في المخطط تدخل في المجموع، وكل قوة لا تظهر لا تدخل. ومعظم الدرجات المفقودة في الميكانيكا تأتي من وزن ناقص أو قوة عمودية في موضع خطأ.",
+          "arz": "ارسم مخطط القوى قبل ما تكتب أي معادلة، وحدد الاتجاه اللي هتعتبره موجب. كل قوة في المخطط بتدخل في المجموع، وكل قوة مش موجودة مابتخلش. وأغلب الدرجات اللي بتضيع في الميكانيكا بتيجي من وزن ناقص أو قوة عمودية في مكان غلط."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Mass is the quantity of matter and does not change with place; weight is the gravitational force on that mass and does change, W = mg. On the earth g is about 9.8 m/s², so a 60 kg student weighs about 588 N. In an elevator accelerating upward, the normal force on the student is larger than the weight, because the net upward force must be positive; that is the reading a scale would show.",
+          "ar": "الكتلة مقدار المادة ولا تتغيّر بتغيّر المكان؛ أما الوزن فهو قوة الجذب المؤثرة في تلك الكتلة ويتغيّر، W = mg. وعلى الأرض تساوي g نحو 9.8 m/s²، فيكون وزن طالب كتلته 60 kg نحو 588 N. وفي مصعد يتعجل لأعلى تكون القوة العمودية على الطالب أكبر من وزنه، لأن القوة المحصلة لأعلى يجب أن تكون موجبة؛ وهذا ما يقرؤه الميزان.",
+          "arz": "الكتلة مقدار المادة ومابتتغيّرش بتغيّر المكان؛ أما الوزن فهو قوة الجذب على الكتلة دي وبيتغيّر، W = mg. على الأرض g حوالي 9.8 m/s²، فطالب كتلته 60 kg وزنه حوالي 588 N. وفي أسانسير بيتعجل لفوق القوة العمودية على الطالب أكبر من وزنه، لأن القوة المحصلة لفوق لازم تكون موجبة؛ وده اللي الميزان بيقراه."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.u1.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Work, energy and momentum",
+      "ar": "الشغل والطاقة وكمية الحركة",
+      "arz": "الشغل والطاقة وكمية الحركة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Calculate work and kinetic energy and relate them by the work-energy idea.",
+        "Apply conservation of mechanical energy to a falling or sliding body.",
+        "Use impulse and momentum to explain a collision or a cushioning effect."
+      ],
+      "ar": [
+        "حساب الشغل وطاقة الحركة والربط بينهما بفكرة الشغل والطاقة.",
+        "تطبيق حفظ الطاقة الميكانيكية على جسم يسقط أو ينزلق.",
+        "استخدام الدفع وكمية الحركة لتفسير تصادم أو أثر التوسيد."
+      ],
+      "arz": [
+        "تحسب الشغل وطاقة الحركة وتربطهم بفكرة الشغل والطاقة.",
+        "تطبّق حفظ الطاقة الميكانيكية على جسم بيقع أو بيتزحلق.",
+        "تستخدم الدفع وكمية الحركة تفسّر تصادم أو أثر التوسيد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Work is force times the displacement in the direction of the force, W = F·d·cos(angle). A force perpendicular to the motion does no work, which is why carrying a bag horizontally does no work against gravity however tiring it feels. Energy is the capacity to do work, and kinetic energy is half the mass times the square of the speed.",
+          "ar": "الشغل هو القوة في الإزاحة في اتجاه القوة، W = F·d·cos(الزاوية). فالقوة العمودية على الحركة لا تبذل شغلًا، ولهذا لا يبذل حمل الحقيبة أفقيًّا شغلًا ضد الجاذبية مهما كان متعبًا. والطاقة هي القدرة على بذل الشغل، وطاقة الحركة هي نصف الكتلة في مربع السرعة.",
+          "arz": "الشغل هو القوة في الإزاحة في اتجاه القوة، W = F·d·cos(الزاوية). القوة العمودية على الحركة مابتبذلش شغل، وعشان كده شيل شنطة أفقي مابيبذلش شغل ضد الجاذبية مهما كان متعب. والطاقة هي القدرة على بذل الشغل، وطاقة الحركة هي نص الكتلة في مربع السرعة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The work-energy idea says the net work done on a body equals its change in kinetic energy. A 2 kg body moving at 3 m/s has 9 J of kinetic energy, and stopping it takes 9 J of work. When only gravity acts, mechanical energy is conserved: a body dropped from a height h reaches the ground with speed equal to the square root of 2gh, whatever its mass.",
+          "ar": "تقول فكرة الشغل والطاقة إن الشغل المحصل على جسم يساوي تغيّر طاقة حركته. فجسم كتلته 2 kg يتحرك بسرعة 3 m/s له طاقة حركة 9 J، وإيقافه يحتاج شغلًا مقداره 9 J. وعندما تؤثر الجاذبية وحدها تُحفظ الطاقة الميكانيكية: فالجسم الساقط من ارتفاع h يصل الأرض بسرعة تساوي جذر 2gh أيًّا كانت كتلته.",
+          "arz": "فكرة الشغل والطاقة بتقول إن الشغل المحصل على جسم بيساوي تغيّر طاقة حركته. جسم كتلته 2 kg بيتحرك بسرعة 3 m/s عنده طاقة حركة 9 J، وإيقافه محتاج شغل 9 J. ولما الجاذبية لوحدها بتأثر الطاقة الميكانيكية بتتحفظ: الجسم اللي بيقع من ارتفاع h بيوصل الأرض بسرعة جذر 2gh مهما كانت كتلته."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Momentum is mass times velocity, and impulse is force times the time it acts: impulse equals the change in momentum. The same change of momentum spread over a longer time needs a smaller force, which is the whole physics of airbags, helmets and bending your knees when you land.",
+          "ar": "كمية الحركة هي الكتلة في السرعة، والدفع هو القوة في زمن تأثيرها: والدفع يساوي تغيّر كمية الحركة. وتغيّر كمية الحركة نفسه موزعًا على زمن أطول يحتاج قوة أصغر، وهذه هي فيزياء الوسائد الهوائية والخوذ وثني الركبتين عند الهبوط.",
+          "arz": "كمية الحركة هي الكتلة في السرعة، والدفع هو القوة في زمن تأثيرها: والدفع بيساوي تغيّر كمية الحركة. ونفس التغيّر موزّع على وقت أطول محتاج قوة أصغر، ودي فيزياء الوسادة الهوائية والخوذة وثني الرُكب لما تنزل."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "In an exam, choose the tool before you calculate. If the question gives forces and distances, use work and energy. If it gives times and asks about the force during a collision, use impulse and momentum. If it gives only speeds and heights and no time, energy conservation is almost always the shortest route, because it skips the intermediate motion entirely.",
+          "ar": "في الامتحان اختر الأداة قبل أن تحسب. فإن أعطتك المسألة قوى ومسافات فاستخدم الشغل والطاقة. وإن أعطتك أزمنة وسألت عن القوة أثناء تصادم فاستخدم الدفع وكمية الحركة. وإن أعطتك سرعات وارتفاعات فقط دون زمن فحفظ الطاقة هو الطريق الأقصر في معظم الحالات، لأنه يتجاوز الحركة الوسيطة كلها.",
+          "arz": "في الامتحان اختار الأداة قبل ما تحسب. لو المسألة أدّتك قوى ومسافات استخدم الشغل والطاقة. ولو أدّتك أزمنة وسألت عن القوة في تصادم استخدم الدفع وكمية الحركة. ولو أدّتك سرعات وارتفاعات بس من غير زمن فحفظ الطاقة هو أقصر طريق في معظم الحالات، لأنه بيتخطى الحركة الوسيطة كلها."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.u2.l1",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Simple harmonic motion",
+      "ar": "الحركة التوافقية البسيطة",
+      "arz": "الحركة التوافقية البسيطة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the conditions for simple harmonic motion.",
+        "Relate period to mass and to the spring constant.",
+        "Read amplitude, period and frequency from a displacement-time graph."
+      ],
+      "ar": [
+        "وصف شروط الحركة التوافقية البسيطة.",
+        "ربط الزمن الدوري بالكتلة وبثابت النابض.",
+        "قراءة السعة والزمن الدوري والتردد من منحنى الإزاحة والزمن."
+      ],
+      "arz": [
+        "توصف شروط الحركة التوافقية البسيطة.",
+        "تربط الزمن الدوري بالكتلة وبثابت النابض.",
+        "تقرا السعة والزمن الدوري والتردد من منحنى الإزاحة والزمن."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Simple harmonic motion happens when the restoring force is proportional to the displacement and directed back towards the equilibrium position: F = -kx. The minus sign is the whole idea. A mass on a spring and a pendulum at small angles both satisfy it, and both produce the same shape of motion: displacement, velocity and acceleration all vary sinusoidally, with acceleration greatest at the ends and zero at the middle.",
+          "ar": "تحدث الحركة التوافقية البسيطة عندما تكون قوة الإرجاع متناسبة مع الإزاحة وموجهة نحو موضع الاتزان: F = -kx. والإشارة السالبة هي الفكرة كلها. فكتلة على نابض وبندول بزوايا صغيرة يحققان ذلك، وينتجان الشكل نفسه من الحركة: الإزاحة والسرعة والعجلة تتغيّر جيبيًّا، والعجلة أكبر عند الطرفين وصفر في الوسط.",
+          "arz": "الحركة التوافقية البسيطة بتحصل لما قوة الإرجاع تبقى متناسبة مع الإزاحة ومتجهة ناحية موضع الاتزان: F = -kx. والإشارة السالبة هي الفكرة كلها. كتلة على نابض وبندول بزوايا صغيرة بيحققوا ده، وبيطلعوا نفس شكل الحركة: الإزاحة والسرعة والعجلة بتتغيّر جيبيًا، والعجلة أكبر عند الطرفين وصفر في النص."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The period of a mass on a spring is T = 2π times the square root of (m/k), so it grows with mass and shrinks with a stiffer spring, and it does not depend on the amplitude. The period of a pendulum is T = 2π times the square root of (L/g), so it depends on length and on g and not on the mass of the bob. Both results are what make clocks possible.",
+          "ar": "الزمن الدوري لكتلة على نابض T = 2π في جذر (m/k)، فهو يزيد بزيادة الكتلة ويقل بنابض أصلب، ولا يعتمد على السعة. والزمن الدوري للبندول T = 2π في جذر (L/g)، فهو يعتمد على الطول وعلى g ولا يعتمد على كتلة الثقل. وهاتان النتيجتان هما ما يجعل الساعات ممكنة.",
+          "arz": "الزمن الدوري لكتلة على نابض T = 2π في جذر (m/k)، فهو بيزيد بزيادة الكتلة وبيقل بنابض أصلب، ومابيعتمدش على السعة. والزمن الدوري للبندول T = 2π في جذر (L/g)، فهو بيعتمد على الطول وعلى g ومابيعتمدش على كتلة الثقل. والنتيجتين دول هما اللي بيخلّوا الساعات ممكنة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Read graphs before formulas. One full cycle on a displacement-time graph is one period, the height from the middle to a peak is the amplitude, and frequency is one divided by the period. A graph question is usually testing whether you can identify those three, not whether you can substitute numbers.",
+          "ar": "اقرأ المنحنيات قبل القوانين. فالدورة الكاملة على منحنى الإزاحة والزمن هي الزمن الدوري، والارتفاع من الوسط إلى القمة هو السعة، والتردد هو مقلوب الزمن الدوري. وسؤال المنحنى عادةً يختبر قدرتك على تحديد الثلاثة لا على التعويض العددي.",
+          "arz": "اقرا المنحنيات قبل القوانين. الدورة الكاملة على منحنى الإزاحة والزمن هي الزمن الدوري، والارتفاع من النص للقمة هو السعة، والتردد مقلوب الزمن الدوري. وسؤال المنحنى عادةً بيختبر إنك تحدد التلاتة مش إنك تعوّض أرقام."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "The commonest error is thinking that a larger amplitude means a longer period. It does not: pulling a spring further makes the motion bigger and faster at the same time, so the cycle takes the same time. The second error is forgetting that the acceleration is maximum where the velocity is zero, which is the opposite of uniform circular motion intuition.",
+          "ar": "أشهر خطأ أن تعتقد أن سعة أكبر تعني زمنًا دوريًّا أطول. وهذا غير صحيح: فشد النابض أكثر يجعل الحركة أكبر وأسرع في الوقت نفسه، فتستغرق الدورة الزمن نفسه. والخطأ الثاني نسيان أن العجلة أقصى ما تكون حيث تكون السرعة صفرًا، وهو عكس الحدس المستمد من الحركة الدائرية المنتظمة.",
+          "arz": "أشهر غلطة إنك تفتكر إن سعة أكبر معناها زمن دوري أطول. وده غلط: شد النابض أكتر بيخلّي الحركة أكبر وأسرع في نفس الوقت، فالدورة بتاخد نفس الوقت. والغلطة التانية نسيان إن العجلة أقصى حاجة عندها لما السرعة تبقى صفر، وده عكس الحدس اللي جاي من الحركة الدائرية المنتظمة."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "physics.sec2.u2.l2",
+    "subjectId": "physics",
+    "gradeId": "secondary-2",
+    "unitId": "physics.sec2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Waves: speed, frequency and superposition",
+      "ar": "الموجات: السرعة والتردد والتراكب",
+      "arz": "الموجات: السرعة والتردد والتراكب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the wave equation to link speed, frequency and wavelength.",
+        "Distinguish transverse from longitudinal waves with an example of each.",
+        "Explain what happens when two waves meet, and what changes a wave's speed."
+      ],
+      "ar": [
+        "استخدام معادلة الموجة للربط بين السرعة والتردد والطول الموجي.",
+        "التمييز بين الموجة المستعرضة والطولية بمثال لكل منهما.",
+        "تفسير ما يحدث عند التقاء موجتين وما يغيّر سرعة الموجة."
+      ],
+      "arz": [
+        "تستخدم معادلة الموجة تربط السرعة والتردد والطول الموجي.",
+        "تفرّق بين الموجة المستعرضة والطولية بمثال لكل واحدة.",
+        "تفسّر بيحصل إيه لما موجتين يتقابلوا وإيه اللي بيغيّر سرعة الموجة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A wave carries energy without carrying matter. One full oscillation per second is a frequency of 1 Hz, the distance between two successive crests is the wavelength, and the three are tied by v = f times lambda. A sound wave of 50 Hz with a wavelength of 2 m therefore travels at 100 m/s, and if the frequency doubles in the same medium the wavelength halves, because the speed is set by the medium.",
+          "ar": "تحمل الموجة الطاقة ولا تحمل المادة. والذبذبة الكاملة في الثانية ترددها 1 Hz، والمسافة بين قمتين متتاليتين هي الطول الموجي، والثلاثة مرتبطة بـ v = f × λ. فموجة صوتية ترددها 50 Hz وطولها الموجي 2 m تسير بسرعة 100 m/s، وإذا تضاعف التردد في الوسط نفسه انخفض الطول الموجي إلى النصف، لأن السرعة يحددها الوسط.",
+          "arz": "الموجة بتحمل الطاقة ومابتحملش المادة. الذبذبة الكاملة في الثانية ترددها 1 Hz، والمسافة بين قمتين ورا بعض هي الطول الموجي، والتلاتة مرتبطين بـ v = f × λ. موجة صوت ترددها 50 Hz وطولها الموجي 2 m بتمشي بسرعة 100 m/s، ولو التردد اتضاعف في نفس الوسط الطول الموجي بيبقى النص، لأن السرعة الوسط هو اللي بيحددها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In a transverse wave the oscillation is perpendicular to the direction of travel, as on a rope or in light. In a longitudinal wave it is along the direction of travel, as in sound, where the air alternates between compressions and rarefactions. When two waves meet, their displacements add: two crests make a bigger crest, a crest and a trough cancel. That is superposition, and it is why noise-cancelling headphones can work at all.",
+          "ar": "في الموجة المستعرضة يكون الاهتزاز عموديًّا على اتجاه الانتشار، كما في الحبل أو الضوء. وفي الموجة الطولية يكون في اتجاه الانتشار نفسه، كما في الصوت حيث يتناوب الهواء بين تضاغطات وتخلخلات. وعند التقاء موجتين تُجمع إزاحتهما: فقمتان تصنعان قمة أكبر، وقمة وقاع تتلاشيان. وهذا هو التراكب، وهو سبب إمكان عمل سماعات إلغاء الضوضاء.",
+          "arz": "في الموجة المستعرضة الاهتزاز عمودي على اتجاه الانتشار، زي الحبل أو الضوء. وفي الموجة الطولية الاهتزاز في نفس اتجاه الانتشار، زي الصوت اللي الهوا فيه بيتناوب بين تضاغطات وتخلخلات. ولما موجتين يتقابلوا إزاحتهم بتتجمع: قمتين بيعملوا قمة أكبر، وقمة وقاع بيلغوا بعض. وده التراكب، وهو سبب إن سماعات إلغاء الضوضاء ممكن تشتغل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Speed belongs to the medium, frequency belongs to the source. Moving from air to water, sound keeps its frequency and changes both speed and wavelength. Almost every wave question that looks confusing becomes simple once you decide which quantity is fixed by the source.",
+          "ar": "السرعة ملك الوسط، والتردد ملك المصدر. فبالانتقال من الهواء إلى الماء يحتفظ الصوت بتردده ويتغيّر كلٌّ من سرعته وطوله الموجي. ومعظم أسئلة الموجات التي تبدو مربكة تصبح بسيطة حين تحدد أي مقدار يثبته المصدر.",
+          "arz": "السرعة ملك الوسط، والتردد ملك المصدر. لما الصوت ينتقل من هوا لمية بيحافظ على تردده وبيتغيّر الاتنين: السرعة والطول الموجي. وأغلب أسئلة الموجات اللي بتبان ملخبطة بتبقى بسيطة لما تحدد أنهي مقدار المصدر مثبته."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Reflection keeps the speed and reverses the direction; refraction at a boundary changes the speed and bends the wave. In an exam, write the direction of the displacement for a named particle on a transverse wave, and the direction of the compression for a longitudinal one. Naming the oscillation direction is the fastest way to answer the classification questions correctly.",
+          "ar": "الانعكاس يحفظ السرعة ويعكس الاتجاه؛ والانكسار عند حد فاصل يغيّر السرعة ويحرف الموجة. وفي الامتحان اكتب اتجاه الإزاحة لجسيم معيّن على موجة مستعرضة، واتجاه التضاغط في موجة طولية. وتسمية اتجاه الاهتزاز أسرع طريق للإجابة الصحيحة عن أسئلة التصنيف.",
+          "arz": "الانعكاس بيحافظ على السرعة وبيعكس الاتجاه؛ والانكسار عند حد فاصل بيغيّر السرعة ويحرف الموجة. وفي الامتحان اكتب اتجاه الإزاحة لجسيم معين على موجة مستعرضة، واتجاه التضاغط في موجة طولية. وتسمية اتجاه الاهتزاز أسرع طريق للإجابة الصح في أسئلة التصنيف."
+        }
+      }
+    ],
+    "quizIds": [
+      "physics.sec2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

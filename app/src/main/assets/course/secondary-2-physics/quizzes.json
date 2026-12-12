@@ -1,0 +1,658 @@
+[
+  {
+    "id": "physics.sec2.u1.l1.quiz",
+    "lessonId": "physics.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A net force of 20 N acts on a 4 kg body. What is its acceleration?",
+          "ar": "تؤثر قوة محصلة 20 N على جسم كتلته 4 kg. ما عجلته؟",
+          "arz": "قوة محصلة 20 N بتأثر على جسم كتلته 4 kg. إيه عجلته؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.2 m/s²",
+              "ar": "0.2 m/s²",
+              "arz": "0.2 m/s²"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5 m/s²",
+              "ar": "5 m/s²",
+              "arz": "5 m/s²"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "24 m/s²",
+              "ar": "24 m/s²",
+              "arz": "24 m/s²"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "80 m/s²",
+              "ar": "80 m/s²",
+              "arz": "80 m/s²"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "a = F/m = 20/4 = 5 m/s². Dividing the other way round gives 0.2, and adding gives 24.",
+          "ar": "a = F/m = 20/4 = 5 m/s². والقسمة بالعكس تعطي 0.2، والجمع يعطي 24.",
+          "arz": "a = F/m = 20/4 = 5 m/s². والقسمة بالعكس بتدي 0.2، والجمع بيدي 24."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A book rests on a table. What is the reaction pair to the earth's pull on the book?",
+          "ar": "كتاب ساكن على منضدة. ما زوج رد الفعل لقوة جذب الأرض للكتاب؟",
+          "arz": "كتاب على طرابيزة. إيه زوج رد الفعل لقوة جذب الأرض للكتاب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The normal force of the table on the book.",
+              "ar": "القوة العمودية للمنضدة على الكتاب.",
+              "arz": "القوة العمودية للطرابيزة على الكتاب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The book's pull upward on the earth.",
+              "ar": "جذب الكتاب للأرض لأعلى.",
+              "arz": "جذب الكتاب للأرض لفوق."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The weight of the table.",
+              "ar": "وزن المنضدة.",
+              "arz": "وزن الطرابيزة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Friction between the book and the table.",
+              "ar": "الاحتكاك بين الكتاب والمنضدة.",
+              "arz": "الاحتكاك بين الكتاب والطرابيزة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Third-law pairs act on two different bodies and are of the same type. The earth pulls the book down; the book pulls the earth up. The normal force is a separate force on the same body.",
+          "ar": "أزواج القانون الثالث تؤثر على جسمين مختلفين وتكون من النوع نفسه. فالأرض تجذب الكتاب لأسفل، والكتاب يجذب الأرض لأعلى. أما القوة العمودية فقوة أخرى على الجسم نفسه.",
+          "arz": "أزواج القانون التالت بتأثر على جسمين مختلفين وبتكون من نفس النوع. الأرض بتجذب الكتاب لتحت، والكتاب بيجذب الأرض لفوق. أما القوة العمودية فقوة تانية على نفس الجسم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement about mass and weight is correct?",
+          "ar": "أي العبارات الآتية عن الكتلة والوزن صحيحة؟",
+          "arz": "أنهي عبارة عن الكتلة والوزن صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Both are unchanged on the moon.",
+              "ar": "كلتاهما لا تتغيّر على القمر.",
+              "arz": "الاتنين مابيتغيّروش على القمر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mass is unchanged on the moon; weight is smaller because g is smaller.",
+              "ar": "الكتلة لا تتغيّر على القمر، والوزن أصغر لأن g أصغر.",
+              "arz": "الكتلة مابتتغيّرش على القمر، والوزن أصغر لأن g أصغر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Weight is unchanged; mass is smaller.",
+              "ar": "الوزن لا يتغيّر، والكتلة أصغر.",
+              "arz": "الوزن مابيتغيّرش، والكتلة أصغر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Neither has a value on the moon.",
+              "ar": "لا قيمة لواحد منهما على القمر.",
+              "arz": "مفيش قيمة لواحد منهم على القمر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Mass counts matter, weight is the gravitational force W = mg. With smaller g the same mass weighs less.",
+          "ar": "الكتلة تحسب المادة، والوزن قوة الجذب W = mg. وبصغر g يقل وزن الكتلة نفسها.",
+          "arz": "الكتلة بتحسب المادة، والوزن قوة الجذب W = mg. وبصغر g وزن نفس الكتلة بيقل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.u1.l2.quiz",
+    "lessonId": "physics.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the kinetic energy of a 2 kg body moving at 3 m/s?",
+          "ar": "ما طاقة حركة جسم كتلته 2 kg يتحرك بسرعة 3 m/s؟",
+          "arz": "إيه طاقة حركة جسم كتلته 2 kg بيتحرك بسرعة 3 m/s؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 J",
+              "ar": "3 J",
+              "arz": "3 J"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6 J",
+              "ar": "6 J",
+              "arz": "6 J"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "9 J",
+              "ar": "9 J",
+              "arz": "9 J"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "18 J",
+              "ar": "18 J",
+              "arz": "18 J"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Kinetic energy is half m v squared = 0.5 × 2 × 9 = 9 J. The value 18 forgets the half, and 6 forgets the square.",
+          "ar": "طاقة الحركة = نصف × 2 × 9 = 9 J. والقيمة 18 تنسى النصف، و6 تنسى التربيع.",
+          "arz": "طاقة الحركة = نص × 2 × 9 = 9 J. والقيمة 18 بتنسى النص، و 6 بتنسى التربيع."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does an airbag reduce injury in a collision?",
+          "ar": "لماذا تقلل الوسادة الهوائية الإصابة في التصادم؟",
+          "arz": "ليه الوسادة الهوائية بتقلل الإصابة في التصادم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It reduces the change in momentum.",
+              "ar": "إنها تقلل تغيّر كمية الحركة.",
+              "arz": "هي بتقلل تغيّر كمية الحركة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It spreads the same change of momentum over a longer time, so the force is smaller.",
+              "ar": "إنها توزّع تغيّر كمية الحركة نفسه على زمن أطول، فتكون القوة أصغر.",
+              "arz": "هي بتوزّع نفس تغيّر كمية الحركة على وقت أطول، فالقوة تبقى أصغر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It adds energy to the passenger.",
+              "ar": "إنها تضيف طاقة للراكب.",
+              "arz": "هي بتضيف طاقة للراكب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It cancels gravity.",
+              "ar": "إنها تلغي الجاذبية.",
+              "arz": "هي بتلغي الجاذبية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The change in momentum is fixed by the crash, but impulse is force times time. A longer time means a smaller force on the body.",
+          "ar": "تغيّر كمية الحركة يحدده التصادم، لكن الدفع هو القوة في الزمن. فالزمن الأطول يعني قوة أصغر على الجسم.",
+          "arz": "تغيّر كمية الحركة بيحدده التصادم، بس الدفع هو القوة في الوقت. فوقت أطول معناه قوة أصغر على الجسم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two bodies of different mass fall from the same height with no air resistance. What reaches the ground faster?",
+          "ar": "يسقط جسمان مختلفا الكتلة من الارتفاع نفسه دون مقاومة هواء. أيهما يصل أسرع؟",
+          "arz": "جسمين كتلهم مختلفة بيقعوا من نفس الارتفاع من غير مقاومة هوا. مين بيوصل أسرع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The heavier one.",
+              "ar": "الأثقل.",
+              "arz": "الأتقل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The lighter one.",
+              "ar": "الأخف.",
+              "arz": "الأخف."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They arrive with the same speed.",
+              "ar": "يصلان بالسرعة نفسها.",
+              "arz": "بيوصلوا بنفس السرعة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It cannot be decided without the shape.",
+              "ar": "لا يمكن الحكم دون معرفة الشكل.",
+              "arz": "مش ممكن نحكم من غير الشكل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "With gravity alone, the speed at the ground is the square root of 2gh, which has no mass in it. Mass cancels out of the energy equation.",
+          "ar": "بالجاذبية وحدها تكون السرعة عند الأرض جذر 2gh، ولا كتلة فيها. فالكتلة تُختصر من معادلة الطاقة.",
+          "arz": "بالجاذبية لوحدها السرعة عند الأرض جذر 2gh، ومفيش كتلة فيها. فالكتلة بتختصر من معادلة الطاقة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.u2.l1.quiz",
+    "lessonId": "physics.sec2.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If the mass on a spring is made four times larger, what happens to the period?",
+          "ar": "إذا زادت الكتلة على نابض إلى أربعة أمثالها، فماذا يحدث للزمن الدوري؟",
+          "arz": "لو الكتلة على نابض بقت أربع أمثالها، الزمن الدوري بيحصل فيه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It doubles.",
+              "ar": "يتضاعف.",
+              "arz": "بيتضاعف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It becomes four times larger.",
+              "ar": "يصبح أربعة أمثالها.",
+              "arz": "بيبقى أربع أمثالها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is unchanged.",
+              "ar": "يبقى كما هو.",
+              "arz": "بيفضل زي ما هو."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It halves.",
+              "ar": "ينخفض إلى النصف.",
+              "arz": "بيبقى النص."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "T is proportional to the square root of m, so multiplying m by 4 multiplies T by 2.",
+          "ar": "T يتناسب مع جذر m، فضرب m في 4 يضرب T في 2.",
+          "arz": "T بيتناسب مع جذر m، فضرب m في 4 بيضرب T في 2."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where is the acceleration greatest in simple harmonic motion?",
+          "ar": "أين تكون العجلة أكبر ما يمكن في الحركة التوافقية البسيطة؟",
+          "arz": "فين العجلة أكبر حاجة في الحركة التوافقية البسيطة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "At the equilibrium position.",
+              "ar": "عند موضع الاتزان.",
+              "arz": "عند موضع الاتزان."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "At the maximum displacement.",
+              "ar": "عند أقصى إزاحة.",
+              "arz": "عند أقصى إزاحة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Halfway between the two.",
+              "ar": "في منتصف المسافة بينهما.",
+              "arz": "في نص المسافة بينهم."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It is the same everywhere.",
+              "ar": "هي نفسها في كل موضع.",
+              "arz": "هي نفسها في كل مكان."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Acceleration is proportional to displacement, and the displacement is largest at the ends. At the middle the restoring force is zero, so acceleration is zero and speed is maximum.",
+          "ar": "العجلة تتناسب مع الإزاحة، والإزاحة أكبر ما تكون عند الطرفين. وفي الوسط تكون قوة الإرجاع صفرًا، فالعجلة صفر والسرعة أقصى.",
+          "arz": "العجلة بتتناسب مع الإزاحة، والإزاحة أكبر حاجة عند الطرفين. وفي النص قوة الإرجاع صفر، فالعجلة صفر والسرعة أقصى."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A pendulum's period depends on which quantities?",
+          "ar": "على أي مقدارين يعتمد الزمن الدوري للبندول؟",
+          "arz": "الزمن الدوري للبندول بيعتمد على أنهي مقدارين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Length and g",
+              "ar": "الطول و g",
+              "arz": "الطول و g"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mass and length",
+              "ar": "الكتلة والطول",
+              "arz": "الكتلة والطول"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Amplitude and mass",
+              "ar": "السعة والكتلة",
+              "arz": "السعة والكتلة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Mass and g",
+              "ar": "الكتلة و g",
+              "arz": "الكتلة و g"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "T = 2π times the square root of (L/g). The mass of the bob does not appear, which is why a heavy and a light bob keep the same time.",
+          "ar": "T = 2π في جذر (L/g). وكتلة الثقل لا تظهر في القانون، ولهذا يحفظ الثقل الثقيل والخفيف الوقت نفسه.",
+          "arz": "T = 2π في جذر (L/g). وكتلة الثقل مش ظاهرة في القانون، وعشان كده الثقل التقيل والخفيف بيحفظوا نفس الوقت."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.u2.l2.quiz",
+    "lessonId": "physics.sec2.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A wave has frequency 50 Hz and wavelength 2 m. What is its speed?",
+          "ar": "موجة ترددها 50 Hz وطولها الموجي 2 m. ما سرعتها؟",
+          "arz": "موجة ترددها 50 Hz وطولها الموجي 2 m. إيه سرعتها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "25 m/s",
+              "ar": "25 m/s",
+              "arz": "25 m/s"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "52 m/s",
+              "ar": "52 m/s",
+              "arz": "52 m/s"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "100 m/s",
+              "ar": "100 m/s",
+              "arz": "100 m/s"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "0.04 m/s",
+              "ar": "0.04 m/s",
+              "arz": "0.04 m/s"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "v = f × lambda = 50 × 2 = 100 m/s. Dividing instead of multiplying gives 25.",
+          "ar": "v = f × λ = 50 × 2 = 100 m/s. والقسمة بدل الضرب تعطي 25.",
+          "arz": "v = f × λ = 50 × 2 = 100 m/s. والقسمة بدل الضرب بتدي 25."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a longitudinal wave?",
+          "ar": "أي الموجات الآتية طولية؟",
+          "arz": "أنهي موجة من دول طولية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Light",
+              "ar": "الضوء",
+              "arz": "الضوء"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A wave on a rope",
+              "ar": "موجة على حبل",
+              "arz": "موجة على حبل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Sound in air",
+              "ar": "الصوت في الهواء",
+              "arz": "الصوت في الهوا"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A wave on water surface",
+              "ar": "موجة على سطح الماء",
+              "arz": "موجة على سطح المية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "In sound the air oscillates along the direction the wave travels. Light and rope waves oscillate perpendicular to travel, and a surface water wave is a combination.",
+          "ar": "في الصوت يهتز الهواء في اتجاه انتشار الموجة. أما الضوء وموجة الحبل فيهتزان عموديًّا على الانتشار، وموجة سطح الماء تركيب من الاثنين.",
+          "arz": "في الصوت الهوا بيهتز في اتجاه انتشار الموجة. أما الضوء وموجة الحبل فبيهتزوا عمودي على الانتشار، وموجة سطح المية خليط من الاتنين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two identical waves meet crest to trough. What is the result at that point?",
+          "ar": "تلتقي موجتان متماثلتان قمة مقابل قاع. ما الناتج عند تلك النقطة؟",
+          "arz": "موجتين متماثلتين بيتقابلوا قمة قصاد قاع. إيه الناتج عند النقطة دي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A crest of double height.",
+              "ar": "قمة بارتفاع مضاعف.",
+              "arz": "قمة بارتفاع مضاعف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Zero displacement.",
+              "ar": "إزاحة صفرية.",
+              "arz": "إزاحة صفر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A change of frequency.",
+              "ar": "تغيّر في التردد.",
+              "arz": "تغيّر في التردد."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A change of speed.",
+              "ar": "تغيّر في السرعة.",
+              "arz": "تغيّر في السرعة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Superposition adds displacements. Equal and opposite displacements add to zero at that instant, which is the principle behind noise cancellation.",
+          "ar": "التراكب يجمع الإزاحات. والإزاحتان المتساويتان المتعاكستان تجمعان إلى صفر في تلك اللحظة، وهو مبدأ إلغاء الضوضاء.",
+          "arz": "التراكب بيجمع الإزاحات. والإزاحتين المتساويتين المتعاكستين بيتجمعوا لصفر في اللحظة دي، وهو مبدأ إلغاء الضوضاء."
+        }
+      }
+    ]
+  }
+]

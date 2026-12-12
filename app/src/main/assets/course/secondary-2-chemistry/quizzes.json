@@ -1,0 +1,494 @@
+[
+  {
+    "id": "chemistry.sec2.u1.l1.quiz",
+    "lessonId": "chemistry.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "One atmosphere is closest to which pressure?",
+          "ar": "الضغط الجوي الواحد أقرب إلى أي ضغط؟",
+          "arz": "الضغط الجوي الواحد أقرب لأنهي ضغط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "101.3 kPa",
+              "ar": "101.3 kPa",
+              "arz": "101.3 kPa"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "760 kPa",
+              "ar": "760 kPa",
+              "arz": "760 kPa"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1 kPa",
+              "ar": "1 kPa",
+              "arz": "1 kPa"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "101.3 Pa",
+              "ar": "101.3 Pa",
+              "arz": "101.3 Pa"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "1 atm = 760 mmHg = 101.3 kPa = 101325 Pa. The other options confuse the numerical value with the unit.",
+          "ar": "1 atm = 760 mmHg = 101.3 kPa = 101325 Pa. والاختيارات الأخرى تخلط القيمة العددية بالوحدة.",
+          "arz": "1 atm = 760 mmHg = 101.3 kPa = 101325 Pa. والاختيارات التانية بتخلط القيمة العددية بالوحدة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A gas occupies 2 L at 1 atm. At constant temperature, what volume does it occupy at 4 atm?",
+          "ar": "يشغل غاز 2 لتر عند ضغط جوي واحد. ما حجمه عند 4 ضغوط جوية بثبات الحرارة؟",
+          "arz": "غاز بيشغل 2 لتر عند ضغط جوي واحد. إيه حجمه عند 4 ضغوط جوية بثبات الحرارة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "8 L",
+              "ar": "8 L",
+              "arz": "8 L"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2 L",
+              "ar": "2 L",
+              "arz": "2 L"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.5 L",
+              "ar": "0.5 L",
+              "arz": "0.5 L"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "4 L",
+              "ar": "4 L",
+              "arz": "4 L"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "P1V1 = P2V2 gives 1 × 2 = 4 × V2, so V2 = 0.5 L. Pressure up means volume down, so 8 L is the wrong direction.",
+          "ar": "P1V1 = P2V2 يعطي 1 × 2 = 4 × V2، إذن V2 = 0.5 لتر. وارتفاع الضغط يعني انخفاض الحجم، فـ8 لتر اتجاه خاطئ.",
+          "arz": "P1V1 = P2V2 بيدي 1 × 2 = 4 × V2، يبقى V2 = 0.5 لتر. وارتفاع الضغط معناه انخفاض الحجم، فـ 8 لتر اتجاه غلط."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In Charles's law, the temperature must be measured in which unit?",
+          "ar": "في قانون شارل يجب قياس درجة الحرارة بأي وحدة؟",
+          "arz": "في قانون شارل الحرارة لازم تتقاس بأنهي وحدة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Celsius",
+              "ar": "المئوية",
+              "arz": "المئوية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Kelvin",
+              "ar": "الكلفن",
+              "arz": "الكلفن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Fahrenheit",
+              "ar": "الفهرنهايت",
+              "arz": "الفهرنهايت"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Any unit",
+              "ar": "أي وحدة",
+              "arz": "أي وحدة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The law is a proportion, so the scale must start at absolute zero. Using Celsius makes the ratio meaningless and gives a wrong volume.",
+          "ar": "القانون تناسب، فيجب أن يبدأ المقياس من الصفر المطلق. واستخدام المئوية يجعل النسبة بلا معنى ويعطي حجمًا خاطئًا.",
+          "arz": "القانون تناسب، فلازم المقياس يبدأ من الصفر المطلق. واستخدام المئوية بيخلّي النسبة بلا معنى وبيدي حجم غلط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.u1.l2.quiz",
+    "lessonId": "chemistry.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When does a liquid boil?",
+          "ar": "متى يغلي السائل؟",
+          "arz": "إمتى السائل بيغلي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When its vapour pressure equals the external pressure.",
+              "ar": "عندما يتساوى ضغط بخاره مع الضغط الخارجي.",
+              "arz": "لما ضغط بخاره يتساوى مع الضغط الخارجي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When its temperature reaches 100 degrees.",
+              "ar": "عندما تبلغ حرارته 100 درجة.",
+              "arz": "لما حرارته توصل 100 درجة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When all its molecules evaporate at once.",
+              "ar": "عندما تتبخر كل جزيئاته دفعة واحدة.",
+              "arz": "لما كل جزيئاته تتبخر مرة واحدة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "When the container is open.",
+              "ar": "عندما يكون الوعاء مفتوحًا.",
+              "arz": "لما الوعاء يبقى مفتوح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Boiling is the condition where vapour pressure equals external pressure. 100 degrees is only the value at standard pressure, not the definition.",
+          "ar": "الغليان هو الحالة التي يتساوى فيها ضغط البخار مع الضغط الخارجي. أما 100 درجة فهي القيمة عند الضغط القياسي لا التعريف.",
+          "arz": "الغليان هو الحالة اللي ضغط البخار فيها بيساوي الضغط الخارجي. أما 100 درجة فدي القيمة عند الضغط القياسي مش التعريف."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens to the boiling point of water at high altitude?",
+          "ar": "ماذا يحدث لدرجة غليان الماء على ارتفاع عالٍ؟",
+          "arz": "بيحصل إيه لدرجة غليان المية على ارتفاع عالي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It rises.",
+              "ar": "ترتفع.",
+              "arz": "بتعلى."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It falls.",
+              "ar": "تنخفض.",
+              "arz": "بتنزل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays 100 degrees.",
+              "ar": "تبقى 100 درجة.",
+              "arz": "بتفضل 100 درجة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It cannot be measured.",
+              "ar": "لا يمكن قياسها.",
+              "arz": "مش ممكن تتقاس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Lower air pressure means the vapour pressure reaches the external pressure at a lower temperature, so water boils below 100 degrees.",
+          "ar": "انخفاض ضغط الهواء يعني أن ضغط البخار يبلغ الضغط الخارجي عند درجة أقل، فيغلي الماء دون 100 درجة.",
+          "arz": "انخفاض ضغط الهوا معناه إن ضغط البخار بيوصل للضغط الخارجي عند درجة أقل، فالمية بتغلي تحت 100 درجة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two liquids at the same temperature, one with stronger intermolecular forces. Which has the lower vapour pressure?",
+          "ar": "سائلان عند درجة الحرارة نفسها، أحدهما قوى التجاذب بين جزيئاته أقوى. أيهما ضغط بخاره أقل؟",
+          "arz": "سائلين عند نفس درجة الحرارة، واحد قوى التجاذب بين جزيئاته أقوى. مين ضغط بخاره أقل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The one with stronger forces.",
+              "ar": "الذي قواه أقوى.",
+              "arz": "اللي قواه أقوى."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The one with weaker forces.",
+              "ar": "الذي قواه أضعف.",
+              "arz": "اللي قواه أضعف."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They are equal.",
+              "ar": "متساويان.",
+              "arz": "متساويين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It depends on the volume only.",
+              "ar": "يعتمد على الحجم فقط.",
+              "arz": "بيعتمد على الحجم بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Stronger forces hold molecules in the liquid, so fewer escape and the vapour pressure is lower, which also means a higher boiling point.",
+          "ar": "القوى الأقوى تحبس الجزيئات في السائل، فيتحرر عدد أقل ويقل ضغط البخار، وهو ما يعني أيضًا درجة غليان أعلى.",
+          "arz": "القوى الأقوى بتحبس الجزيئات في السائل، فبيتحرر عدد أقل وضغط البخار بيقل، وده كمان معناه درجة غليان أعلى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chemistry.sec2.u1.l3.quiz",
+    "lessonId": "chemistry.sec2.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the triple point show?",
+          "ar": "ماذا توضح النقطة الثلاثية؟",
+          "arz": "النقطة الثلاثية بتوضّح إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Where the solid melts.",
+              "ar": "حيث ينصهر الصلب.",
+              "arz": "فين الصلب بيسيح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The only pressure and temperature where all three phases coexist.",
+              "ar": "الضغط والحرارة الوحيدان اللذان تتعايش عندهما الأطوار الثلاثة.",
+              "arz": "الضغط والحرارة الوحيدين اللي التلات أطوار بتتعايش عندهم."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The highest temperature a liquid can reach.",
+              "ar": "أعلى درجة حرارة يمكن أن يبلغها السائل.",
+              "arz": "أعلى درجة حرارة السائل يقدر يوصلها."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The point where gas becomes solid only.",
+              "ar": "النقطة التي يتحول فيها الغاز إلى صلب فقط.",
+              "arz": "النقطة اللي الغاز بيتحول فيها لصلب بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It is the meeting point of the three curves, and it is unique for each substance.",
+          "ar": "إنها نقطة التقاء المنحنيات الثلاثة، وهي وحيدة لكل مادة.",
+          "arz": "هي نقطة التقاء المنحنيات التلاتة، وهي وحيدة لكل مادة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "On a phase diagram, the curve between liquid and gas represents what?",
+          "ar": "على منحنى الحالة، ماذا يمثل المنحنى بين السائل والغاز؟",
+          "arz": "على منحنى الحالة، المنحنى اللي بين السائل والغاز بيمثل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The vapour pressure curve.",
+              "ar": "منحنى ضغط البخار.",
+              "arz": "منحنى ضغط البخار."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The melting curve.",
+              "ar": "منحنى الانصهار.",
+              "arz": "منحنى الانصهار."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The critical point.",
+              "ar": "النقطة الحرجة.",
+              "arz": "النقطة الحرجة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The triple point.",
+              "ar": "النقطة الثلاثية.",
+              "arz": "النقطة الثلاثية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Every point on that curve is a boiling point at the corresponding pressure, so the curve is the vapour pressure curve read the other way round.",
+          "ar": "كل نقطة على ذلك المنحنى درجة غليان عند الضغط المقابل، فالمنحنى هو منحنى ضغط البخار مقروءًا في الاتجاه الآخر.",
+          "arz": "كل نقطة على المنحنى ده درجة غليان عند الضغط المقابل، فالمنحنى هو منحنى ضغط البخار مقروء في الاتجاه التاني."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A sample sits at a temperature above its boiling point for the applied pressure. What is its state?",
+          "ar": "عينة عند درجة حرارة أعلى من درجة غليانها للضغط المؤثر. ما حالتها؟",
+          "arz": "عينة عند درجة أعلى من درجة غليانها للضغط المؤثر. حالتها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Solid",
+              "ar": "صلبة",
+              "arz": "صلبة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Liquid",
+              "ar": "سائلة",
+              "arz": "سائلة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Gas",
+              "ar": "غازية",
+              "arz": "غازية"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A mixture of solid and liquid",
+              "ar": "خليط من صلب وسائل",
+              "arz": "خليط من صلب وسائل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Above the boiling temperature the vapour pressure exceeds the applied pressure, so the stable phase is gas.",
+          "ar": "فوق درجة الغليان يتجاوز ضغط البخار الضغط المؤثر، فالطور المستقر غازي.",
+          "arz": "فوق درجة الغليان ضغط البخار بيزيد على الضغط المؤثر، فالطور المستقر غازي."
+        }
+      }
+    ]
+  }
+]
