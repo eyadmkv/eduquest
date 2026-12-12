@@ -1,0 +1,812 @@
+[
+  {
+    "id": "islamic-education.prep2.u1.l1.quiz",
+    "lessonId": "islamic-education.prep2.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the distinction being taught?",
+          "ar": "ما الفرق المقصود؟",
+          "arz": "إيه الفرق اللي الدرس بيبيّنه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "God’s lack of need is unlike anyone’s possession of wealth.",
+              "ar": "غنى الله عن الحاجة ليس كامتلاك الإنسان للمال.",
+              "arz": "إن ربنا مش محتاج لحد غير إن شخص يبقى معاه فلوس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The name means that wealth is the same as virtue.",
+              "ar": "يعني الاسم أن المال والفضيلة شيء واحد.",
+              "arz": "الاسم معناه إن الفلوس زي الأخلاق."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The name means that people need nothing from anyone.",
+              "ar": "يعني الاسم أن الناس لا يحتاجون إلى أحد.",
+              "arz": "الاسم معناه إن الناس مش محتاجين لبعض."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The lesson is about divine self-sufficiency, not a comparison of bank balances.",
+          "ar": "المعنى هو انتفاء الحاجة عن الله، لا المقارنة بين مقادير الأموال.",
+          "arz": "الدرس عن إن ربنا غني عن الحاجة، مش مقارنة مين عنده فلوس أكتر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u1.l2.quiz",
+    "lessonId": "islamic-education.prep2.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which response reflects sincere conduct?",
+          "ar": "أي تصرف يدل على صدق التعامل؟",
+          "arz": "أنهي تصرّف بيبان فيه الصدق؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Claim that you finished work you did not do.",
+              "ar": "ادّع إنجاز ما لم تنجزه.",
+              "arz": "قول خلصت شغل وإنت ماعملتوش."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Guess the motives of someone who missed a deadline.",
+              "ar": "خمّن نية من تأخر عن الموعد.",
+              "arz": "خمّن نوايا حد اتأخر عن ميعاده."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Explain the delay and say what you can actually deliver.",
+              "ar": "اشرح سبب التأخير واذكر ما تستطيع إنجازه فعلًا.",
+              "arz": "قول اتأخرت ليه وإيه اللي تقدر تعمله فعلًا."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Honest words and a realistic commitment make the speaker accountable for their own conduct.",
+          "ar": "الكلام الصادق والوعد الممكن يجعلان المتحدث مسؤولًا عن تصرفه.",
+          "arz": "الكلام الصادق والوعد اللي تقدر تنفّذه بيخلّوك مسؤول عن تصرّفك."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u1.l3.quiz",
+    "lessonId": "islamic-education.prep2.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which letter is normally heavy in this pair?",
+          "ar": "أي الحرفين مفخّم في المثال؟",
+          "arz": "أنهي حرف من الاتنين مفخّم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Neither, because the volume is the same.",
+              "ar": "لا واحد منهما، لأن علو الصوت متساوٍ.",
+              "arz": "ولا واحد عشان الصوت بنفس العلوّ."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "ص (sad)",
+              "ar": "حرف الصاد",
+              "arz": "الصاد بتتفخّم."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "س (sin)",
+              "ar": "حرف السين",
+              "arz": "السين هنا صوتها رقيق."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "ص has a heavy quality; equal volume does not make it light.",
+          "ar": "الصاد مفخّمة، ولا يغيّر تساوي علو الصوت هذه الصفة.",
+          "arz": "الصاد مفخمة حتى لو السين والصاد صوتهم بنفس العلوّ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u1.l4.quiz",
+    "lessonId": "islamic-education.prep2.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a good next step when the circumstances are unclear?",
+          "ar": "ما الخطوة المناسبة إذا لم تتضح الظروف؟",
+          "arz": "تعمل إيه لو تفاصيل الحالة مش واضحة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Clarify the circumstances before asking about the rule.",
+              "ar": "وضّح الحال أولًا، ثم اسأل عن الحكم.",
+              "arz": "وضّح تفاصيل الحالة الأول واسأل عن الحكم بعد كده."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Apply the same decision in all cases.",
+              "ar": "طبّق قرارًا واحدًا في كل الحالات.",
+              "arz": "خد نفس القرار في كل الحالات."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Treat a classroom example as a personal ruling.",
+              "ar": "اعتبر المثال المدرسي حكمًا فرديًّا.",
+              "arz": "اعتبر مثال الحصة حكم على حالتك."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Details can affect which accommodation is relevant; the app does not issue personal rulings.",
+          "ar": "قد تؤثر التفاصيل في الرخصة المناسبة، والتطبيق لا يفتي في الحالات الفردية.",
+          "arz": "التفاصيل ممكن تغيّر الرخصة المناسبة، والتطبيق مش بيُفتي في أحوال الأشخاص."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u1.l5.quiz",
+    "lessonId": "islamic-education.prep2.u1.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action demonstrates dependable cooperation?",
+          "ar": "أي تصرّف يدل على تعاون يُعتمد عليه؟",
+          "arz": "أنهي تصرّف يبيّن إن الفريق يقدر يعتمد عليك؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Take credit for a task another group completed.",
+              "ar": "انسب لنفسك مهمة أنجزتها مجموعة أخرى.",
+              "arz": "قول إنك عملت مهمة مجموعة تانية عملتها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Promise vaguely to help some day.",
+              "ar": "اعِد بالمساعدة يومًا ما دون تحديد.",
+              "arz": "قول هتساعد في يوم من الأيام من غير ما تحدّد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Organise the shared materials as agreed and tell the next group where they are.",
+              "ar": "رتّب الأدوات المشتركة كما اتُّفق وأخبر المجموعة التالية بمكانها.",
+              "arz": "رتّب الأدوات المشتركة زي ما اتفقتوا وقول للمجموعة اللي بعدكم مكانها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Doing the agreed task and passing on useful information supports the whole group.",
+          "ar": "إنجاز العمل المتفق عليه ونقل المعلومة يدعمان المجموعة كلها.",
+          "arz": "لما تعمل اللي اتفقتوا عليه وتقول المعلومة للي بعدك، إنت بتساعد المجموعة كلها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u2.l1.quiz",
+    "lessonId": "islamic-education.prep2.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action combines acceptance with effort?",
+          "ar": "أي تصرّف يجمع تقبّل الحال وبذل الجهد؟",
+          "arz": "أنهي تصرّف فيه تقبّل للظرف ومجهود؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Pretend the event was never cancelled.",
+              "ar": "تظاهر بأن التدريب لم يُلغَ.",
+              "arz": "اتصرّف كإن التدريب ماتلغاش."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Accept the cancellation and arrange a feasible review.",
+              "ar": "تقبّل الإلغاء ورتّب مراجعة ممكنة.",
+              "arz": "اتقبّل إن التدريب اتلغى ورتّب مراجعة تنفع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Stop making plans altogether.",
+              "ar": "كفّ تمامًا عن التخطيط.",
+              "arz": "بطّل تخطّط خالص."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A feasible next step uses what remains under the team’s control.",
+          "ar": "الخطوة الممكنة تستثمر ما بقي في قدرة الفريق.",
+          "arz": "الخطوة اللي تنفع بتستخدم اللي لسه الفريق يقدر يتحكّم فيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u2.l2.quiz",
+    "lessonId": "islamic-education.prep2.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action shows that a learner applied the lending rule?",
+          "ar": "أي فعل يبيّن أن المتعلم طبّق قاعدة الإعارة؟",
+          "arz": "أنهي تصرف بيبيّن إن الطالب طبّق قاعدة الاستعارة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Record the borrowed item and return it on time.",
+              "ar": "سجّل الأداة المستعارة وأعدها في موعدها.",
+              "arz": "سجّل الحاجة اللي استعرتها ورجّعها في معادها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Repeat the rule but keep the item indefinitely.",
+              "ar": "ردّد القاعدة واحتفظ بالأداة دون أجل.",
+              "arz": "كرّر القاعدة بس خلّي الحاجة معاك على طول."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Count the words in the rule.",
+              "ar": "احسب عدد كلمات القاعدة.",
+              "arz": "عُدّ كلمات القاعدة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Actions that match the rule provide evidence of using what was learnt.",
+          "ar": "الفعل الموافق للقاعدة يقدّم دليلًا على تطبيق ما تعلّمه الطالب.",
+          "arz": "لما التصرّف يطابق القاعدة، ده دليل إن الطالب طبّق اللي اتعلّمه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u2.l3.quiz",
+    "lessonId": "islamic-education.prep2.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pair here takes izhar?",
+          "ar": "أي الزوجين من أمثلة الإظهار؟",
+          "arz": "أنهي زوج هنا من أمثلة الإظهار؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A silent nun followed by م across words",
+              "ar": "نون ساكنة تليها ميم عبر كلمتين",
+              "arz": "نون ساكنة وبعدها ميم في أول الكلمة التانية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Both pairs always take izhar.",
+              "ar": "الزوجان كلاهما من الإظهار دائمًا.",
+              "arz": "الاتنين دايمًا إظهار."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A silent nun followed by ح",
+              "ar": "نون ساكنة تليها حاء",
+              "arz": "نون ساكنة وبعدها حرف الحاء"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "ح is a throat letter used for izhar; م across words is a different case.",
+          "ar": "الحاء من حروف الحلق الداخلة في الإظهار، والميم عبر كلمتين لها حكم مختلف.",
+          "arz": "الحاء من حروف الحلق اللي فيها إظهار، والميم في أول الكلمة التانية حكمها مختلف."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u2.l4.quiz",
+    "lessonId": "islamic-education.prep2.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an occasion rather than a fixed daily prayer time?",
+          "ar": "أي مثال مناسبة عارضة لا وقت صلاة يوميًّا؟",
+          "arz": "أنهي مثال مناسبة بتحصل مش ميعاد صلاة يومي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The sunset prayer time",
+              "ar": "وقت صلاة المغرب",
+              "arz": "ميعاد صلاة المغرب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A solar eclipse",
+              "ar": "كسوف الشمس",
+              "arz": "لما يحصل كسوف للشمس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The dawn prayer time",
+              "ar": "وقت صلاة الفجر",
+              "arz": "ميعاد صلاة الفجر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "An eclipse occurs on particular dates; the other examples are daily times.",
+          "ar": "يحدث الكسوف في تواريخ معينة، بخلاف وقتي الصلاة اليوميين في المثالين الآخرين.",
+          "arz": "الكسوف بيحصل في أيام معيّنة، إنما الميعادين التانيين للصلاة كل يوم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u2.l5.quiz",
+    "lessonId": "islamic-education.prep2.u2.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the fairest response to an unverified claim about the group schedule?",
+          "ar": "ما التصرف الأعدل عند سماع قول غير مؤكد عن موعد المجموعة؟",
+          "arz": "تعمل إيه لو سمعت كلام مش متأكد منه عن ميعاد المجموعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ask for the confirmed schedule without blaming anyone.",
+              "ar": "اطلب الموعد المؤكد دون لوم أحد.",
+              "arz": "اسأل عن الميعاد المؤكد من غير ما تلوم حد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Forward the claim as fact.",
+              "ar": "أرسل القول على أنه حقيقة.",
+              "arz": "ابعت الكلام على إنه أكيد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Add a guess about someone’s intentions.",
+              "ar": "أضف تخمينًا عن نية أحدهم.",
+              "arz": "زوّد تخمين من عندك عن نية حد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Checking the shared fact avoids harm and keeps the discussion useful.",
+          "ar": "التحقق من المعلومة المشتركة يتجنب الضرر ويجعل النقاش مفيدًا.",
+          "arz": "لما تتأكد من المعلومة المشتركة، بتحمي الناس من الضرر وبتخلي الكلام مفيد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u3.l1.quiz",
+    "lessonId": "islamic-education.prep2.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which answer resists pressure without insulting the friend?",
+          "ar": "أي إجابة تقاوم الضغط دون إهانة الصديق؟",
+          "arz": "أنهي رد يقاوم الضغط من غير إهانة للصاحب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I will agree so everyone likes me.",
+              "ar": "سأوافق حتى يحبني الجميع.",
+              "arz": "هوافق عشان كل الناس تحبني."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "I must embarrass my friend in public.",
+              "ar": "عليّ إحراج صديقي أمام الناس.",
+              "arz": "لازم أحرج صاحبي قدّام الناس."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "I won’t share answers to copy, but we can work through a new example together.",
+              "ar": "لن أعطيك إجابات لتنسخها، لكن يمكننا حل مثال جديد معًا.",
+              "arz": "مش هديك الإجابات تنقلها، بس ممكن نحل مثال تاني سوا."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The refusal protects honesty and the offer preserves kindness.",
+          "ar": "يحفظ الرفض الأمانة ويُبقي عرض المساعدة على حسن المعاملة.",
+          "arz": "الرفض محافظ على الأمانة، وعرض المساعدة فيه معاملة كويسة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u3.l2.quiz",
+    "lessonId": "islamic-education.prep2.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which plan fits the ordering studied in class?",
+          "ar": "أي ترتيب يلائم ما دُرس في الصف؟",
+          "arz": "أنهي ترتيب ماشي مع اللي اتدرس في الحصة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The two activities must always happen at once.",
+              "ar": "لا بد أن يقع النشاطان معًا دائمًا.",
+              "arz": "الاتنين لازم يحصلوا في نفس اللحظة كل مرة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pause trade for Friday prayer and resume work afterwards.",
+              "ar": "التوقف عن البيع للصلاة ثم استئناف العمل بعدها.",
+              "arz": "وقّف البيع لصلاة الجمعة وكمّل شغلك بعدها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Give trade priority at the time of prayer.",
+              "ar": "أولوية البيع وقت الصلاة.",
+              "arz": "خلّي البيع أهم في وقت الصلاة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The classroom reference gives prayer its time and permits returning to worldly work afterwards.",
+          "ar": "يخصّص المرجع للصلاة وقتها ثم يتيح العودة إلى أعمال المعاش.",
+          "arz": "الجزء المقرر بيدي الصلاة وقتها، وبعدها ينفع الناس ترجع لشغلها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u3.l3.quiz",
+    "lessonId": "islamic-education.prep2.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which next letter gives iqlab here?",
+          "ar": "أي حرف تالٍ يوجب الإقلاب هنا؟",
+          "arz": "أنهي حرف لو جه بعد النون يبقى إقلاب هنا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "ب (ba)",
+              "ar": "حرف الباء",
+              "arz": "الباء هنا حرف الإقلاب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "ت (ta)",
+              "ar": "حرف التاء",
+              "arz": "التاء في مثال الإخفاء."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "ح (ha)",
+              "ar": "حرف الحاء",
+              "arz": "الحاء في مثال الإظهار."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "ب triggers iqlab; ت and ح illustrate other rules.",
+          "ar": "الباء حرف الإقلاب، والتاء والحاء لحكمين مختلفين.",
+          "arz": "مع الباء إقلاب؛ التاء والحاء ليهم حكمين تانيين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u3.l4.quiz",
+    "lessonId": "islamic-education.prep2.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement gives the basic time span, rather than a personal ruling?",
+          "ar": "أي عبارة تذكر الزمن العام لا حكمًا فرديًّا؟",
+          "arz": "أنهي جملة بتقول الوقت العام مش حكم على شخص؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Every person in every condition must act identically.",
+              "ar": "على كل شخص في كل حال أن يفعل الشيء نفسه.",
+              "arz": "كل شخص في أي ظرف لازم يعمل نفس الحاجة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A quiz can decide whether a pupil is medically fit to fast.",
+              "ar": "يبت اختبار تدريبي في قدرة طالب صحيًّا على الصيام.",
+              "arz": "تدريب يقرر لو الطالب يقدر يصوم صحيًّا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "From dawn to sunset",
+              "ar": "من الفجر إلى غروب الشمس",
+              "arz": "من الفجر لحدّ غروب الشمس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The time span describes the practice in general; it does not settle individual cases.",
+          "ar": "تصف المدة العبادة بوجه عام ولا تفصل في الحالات الفردية.",
+          "arz": "الوقت ده وصف عام للصيام، مش بيحسم حالة شخص معيّن."
+        }
+      }
+    ]
+  },
+  {
+    "id": "islamic-education.prep2.u3.l5.quiz",
+    "lessonId": "islamic-education.prep2.u3.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which action best illustrates tolerance in an ordinary disagreement?",
+          "ar": "أي تصرف أوضح في إظهار التسامح عند اختلاف عادي؟",
+          "arz": "أنهي تصرّف بيوضّح التسامح في خلاف عادي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Assume agreement is the only way to show respect.",
+              "ar": "افترض أن الاتفاق السبيل الوحيد لإظهار الاحترام.",
+              "arz": "افترض إن الاحترام ماينفعش غير لو وافقت."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Listen, state your disagreement calmly and keep the discussion about the issue.",
+              "ar": "استمع، ثم اذكر خلافك بهدوء، واجعل النقاش في الموضوع.",
+              "arz": "اسمع، وقول إنت مختلف في إيه بهدوء، وخلّي النقاش في الموضوع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Mock the person instead of answering the idea.",
+              "ar": "اسخر من الشخص بدل الرد على الفكرة.",
+              "arz": "اتريق على الشخص بدل ما ترد على الفكرة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Listening and calm disagreement preserve dignity without pretending to agree.",
+          "ar": "يحفظ الإصغاء والاختلاف الهادئ الكرامة دون تظاهر بالاتفاق.",
+          "arz": "إنك تسمع وتختلف بهدوء بيحفظ كرامة اللي قدامك من غير ما تمثّل إنك موافق."
+        }
+      }
+    ]
+  }
+]
