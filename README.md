@@ -5,6 +5,11 @@ Native Android learning app for school students across primary, preparatory, and
 **Status:** application implemented through the learning flow. Content is demonstration content
 only; the curriculum, reward rules and brand decisions are still open (see DECISIONS.md).
 
+Verified on this machine: debug and release builds succeed, 34 unit and screenshot tests pass,
+lint reports 0 errors. The release APK built with R8 in full mode and resource shrinking is
+4.3 MB (4,460,810 bytes), down from 62.5 MB debug. Still open: TalkBack and large-text passes
+and Room migration tests, none of which can run without a device or emulator.
+
 ## Build and verify
 
 ```

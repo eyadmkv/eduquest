@@ -206,7 +206,6 @@
     <string name="packs_empty_title">No content installed</string>
     <string name="packs_empty_body">Install a content pack to add lessons and practice.</string>
     <string name="packs_version">Version %1$s</string>
-    <string name="packs_items">%1$d items</string>
     <string name="packs_region">Region %1$s</string>
     <string name="packs_curriculum">Curriculum: %1$s</string>
     <string name="packs_rights">Rights: %1$s</string>
@@ -246,7 +245,6 @@
     <string name="cd_answer_correct">Correct answer</string>
     <string name="cd_answer_incorrect">Incorrect answer</string>
     <string name="cd_decorative">Decorative image</string>
-    <string name="cd_activity_bar">%1$d answers on %2$s</string>
 
     <!-- Plurals -->
     <plurals name="plurals_lessons">
@@ -260,6 +258,10 @@
     <plurals name="plurals_questions">
         <item quantity="one">%1$d question</item>
         <item quantity="other">%1$d questions</item>
+    </plurals>
+    <plurals name="noun_pack_items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
     </plurals>
     <plurals name="noun_lessons_completed">
         <item quantity="one">lesson completed</item>

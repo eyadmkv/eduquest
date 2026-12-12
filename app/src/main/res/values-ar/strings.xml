@@ -195,7 +195,6 @@
     <string name="packs_empty_title">لا يوجد محتوى مثبّت</string>
     <string name="packs_empty_body">ثبّت حزمة محتوى لإضافة دروس وتدريبات.</string>
     <string name="packs_version">الإصدار %1$s</string>
-    <string name="packs_items">%1$d عنصرًا</string>
     <string name="packs_region">المنطقة %1$s</string>
     <string name="packs_curriculum">المنهج: %1$s</string>
     <string name="packs_rights">الحقوق: %1$s</string>
@@ -233,7 +232,6 @@
     <string name="cd_answer_correct">الإجابة الصحيحة</string>
     <string name="cd_answer_incorrect">إجابة غير صحيحة</string>
     <string name="cd_decorative">صورة للزينة</string>
-    <string name="cd_activity_bar">%1$d إجابة في %2$s</string>
 
     <plurals name="plurals_lessons">
         <item quantity="zero">لا دروس</item>
@@ -258,6 +256,14 @@
         <item quantity="few">%1$d أسئلة</item>
         <item quantity="many">%1$d سؤالًا</item>
         <item quantity="other">%1$d سؤال</item>
+    </plurals>
+    <plurals name="noun_pack_items">
+        <item quantity="zero">%1$d عنصر</item>
+        <item quantity="one">%1$d عنصر واحد</item>
+        <item quantity="two">%1$d عنصران</item>
+        <item quantity="few">%1$d عناصر</item>
+        <item quantity="many">%1$d عنصرًا</item>
+        <item quantity="other">%1$d عنصر</item>
     </plurals>
     <plurals name="noun_lessons_completed">
         <item quantity="zero">درس مكتمل</item>

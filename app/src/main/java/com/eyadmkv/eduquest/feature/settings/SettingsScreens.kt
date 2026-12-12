@@ -33,6 +33,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -482,7 +483,7 @@ private fun PackCard(pack: ContentPack, onRemove: () -> Unit) {
         MetaLabel(stringResource(R.string.packs_locales, pack.locales.joinToString(", ")))
         Spacer(Modifier.height(Space.md))
         Row(verticalAlignment = Alignment.CenterVertically) {
-            MetaLabel(stringResource(R.string.packs_items, pack.itemCount))
+            MetaLabel(pluralStringResource(R.plurals.noun_pack_items, pack.itemCount, pack.itemCount))
             Spacer(Modifier.width(Space.md))
             TextButton(onClick = onRemove) {
                 Text(stringResource(R.string.packs_remove), color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.labelMedium)
