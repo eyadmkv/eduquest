@@ -25,6 +25,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -165,7 +166,19 @@ fun QuizScreen(
                             color = MaterialTheme.colorScheme.onSurface,
                         )
                         Spacer(Modifier.height(Space.xl))
-                        current.options.forEach { option ->
+                        // The packs put the correct option second 65% of the time, so a learner
+                        // who always taps the second row would score two thirds without reading.
+                        // The order is seeded per session and per question: stable while the
+                        // learner reads, different every session. Taps still map by option id,
+                        // so the recorded answer is unchanged.
+                        val orderedOptions = remember(current.id, state.sessionId) {
+                            com.eyadmkv.eduquest.domain.rules.OptionOrder.apply(
+                                sessionId = state.sessionId,
+                                questionId = current.id,
+                                options = current.options,
+                            )
+                        }
+                        orderedOptions.forEach { option ->
                             val visual = when {
                                 state.feedback == null -> AnswerVisualState.Idle
                                 option.id in current.correctOptionIds -> AnswerVisualState.Correct
