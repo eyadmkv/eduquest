@@ -12,6 +12,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
@@ -282,9 +283,21 @@ private fun MainShell(
     val backStackEntry by navController.currentBackStackEntryAsState()
     Scaffold(
         bottomBar = {
+            // The bar takes its own height at the default scale and grows for the wrapped labels
+            // at large text, so nothing is clipped and nothing disappears.
+            val navDensity = androidx.compose.ui.platform.LocalDensity.current
+            val fontScale = navDensity.fontScale
+            val largeTextNav = fontScale >= 1.5f
+            val navLabels = destinations.map { stringResource(it.labelRes) }
+            val navLabelStyle = if (!largeTextNav) {
+                androidx.compose.material3.MaterialTheme.typography.labelMedium
+            } else {
+                navLabelStyleFor(navLabels, fontScale, navDensity)
+            }
             NavigationBar(
                 containerColor = androidx.compose.material3.MaterialTheme.colorScheme.surface,
                 tonalElevation = 0.dp,
+                modifier = Modifier.heightIn(min = 80.dp),
             ) {
                 destinations.forEach { destination ->
                     val selected = backStackEntry?.destination?.hierarchy?.any { it.route == destination.route } == true ||
@@ -301,13 +314,20 @@ private fun MainShell(
                             }
                         },
                         icon = { Icon(destination.icon, contentDescription = null) },
-                        // One line, shortened if it must be: a navigation label that wraps to a
-                        // second line at large text reads as a layout bug.
+                        // The label is kept at every font scale: the person who turned the text up
+                        // is the one who most needs to read which tab is which. Above 1.5x the five
+                        // labels cannot fit on one line, so they wrap to two and the bar grows to
+                        // hold them rather than truncating them.
                         label = {
                             Text(
                                 stringResource(destination.labelRes),
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
+                                style = navLabelStyle,
+                                maxLines = if (largeTextNav) 2 else 1,
+                                // Every tab reserves the second line at large text, so the icons and
+                                // labels of all five line up instead of stepping down the bar.
+                                minLines = if (largeTextNav) 2 else 1,
+                                overflow = if (largeTextNav) TextOverflow.Visible else TextOverflow.Ellipsis,
+                                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
                             )
                         },
                         colors = NavigationBarItemDefaults.colors(
@@ -322,6 +342,42 @@ private fun MainShell(
     ) { padding ->
         Box(Modifier.fillMaxSize()) { content(padding) }
     }
+}
+
+/**
+ * The label size for the navigation bar at a large font scale.
+ *
+ * Five tabs on a phone leave about 82dp each. At a full 2x the label text is 24sp, so even the
+ * word "Home" is wider than its slot and Compose breaks it mid-word ("Hom/e"), which is not a
+ * label any more. The label still grows with the system setting, but only as far as the longest
+ * word in the current language can go while staying whole, so nothing truncates and nothing is
+ * broken across lines. Measured per language, because the Arabic labels are different lengths.
+ */
+@androidx.compose.runtime.Composable
+private fun navLabelStyleFor(
+    labels: List<String>,
+    fontScale: Float,
+    density: androidx.compose.ui.unit.Density,
+): androidx.compose.ui.text.TextStyle {
+    val base = androidx.compose.material3.MaterialTheme.typography.labelMedium
+    val measurer = androidx.compose.ui.text.rememberTextMeasurer()
+    val slot = with(density) { (411.dp / labels.size).toPx() } - with(density) { 18.dp.toPx() }
+    var chosen = 1f
+    var scale = fontScale
+    while (scale >= 1f) {
+        val style = base.copy(fontSize = base.fontSize * (scale / fontScale))
+        val fits = labels.all { label ->
+            label.split(' ').all { word ->
+                measurer.measure(word, style = style, maxLines = 1).size.width <= slot
+            }
+        }
+        if (fits) {
+            chosen = scale
+            break
+        }
+        scale -= 0.05f
+    }
+    return base.copy(fontSize = base.fontSize * (chosen / fontScale))
 }
 
 /** Navigating between the four main destinations resets to the graph root rather than stacking. */

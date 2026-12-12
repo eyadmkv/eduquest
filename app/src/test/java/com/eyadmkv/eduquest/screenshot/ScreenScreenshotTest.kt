@@ -1295,4 +1295,97 @@ private fun TestTheme(content: @androidx.compose.runtime.Composable () -> Unit) 
         }
     }
 }
+    /** TEMP: the nav bar at 2x in English, to check wrapped labels and the grown bar. */
+    @Test
+    fun debugNavWrap2x() {
+        org.robolectric.RuntimeEnvironment.setFontScale(2f)
+        try {
+            composeRule.setContent { TestTheme { EduQuestApp(container) } }
+            composeRule.waitUntil(20_000) {
+                composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
+            }
+            composeRule.waitForIdle()
+            capture("dbg-nav-en-2x")
+        } finally {
+            org.robolectric.RuntimeEnvironment.setFontScale(1f)
+        }
+    }
+
+    /** TEMP: the nav bar at the default scale, to prove the cap changed nothing there. */
+    @Test
+    fun debugNavWrap1x() {
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
+        composeRule.waitUntil(20_000) {
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.waitForIdle()
+        capture("dbg-nav-en-1x")
+    }
+
+    /** TEMP: the nav bar at 1.5x in English. */
+    @Test
+    fun debugNavWrap15x() {
+        org.robolectric.RuntimeEnvironment.setFontScale(1.5f)
+        try {
+            composeRule.setContent { TestTheme { EduQuestApp(container) } }
+            composeRule.waitUntil(20_000) {
+                composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
+            }
+            composeRule.waitForIdle()
+            capture("dbg-nav-en-15x")
+        } finally {
+            org.robolectric.RuntimeEnvironment.setFontScale(1f)
+        }
+    }
+
+    /** TEMP: the nav bar at the largest scale the system offers, English. */
+    @Test
+    fun debugNavWrapMax() {
+        org.robolectric.RuntimeEnvironment.setFontScale(2f)
+        try {
+            composeRule.setContent { TestTheme { EduQuestApp(container) } }
+            composeRule.waitUntil(20_000) {
+                composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
+            }
+            composeRule.waitForIdle()
+            capture("dbg-nav-en-max")
+        } finally {
+            org.robolectric.RuntimeEnvironment.setFontScale(1f)
+        }
+    }
+
+    /** TEMP: the nav bar at the largest scale the system offers, Arabic. */
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun debugNavWrapMaxArabic() {
+        org.robolectric.RuntimeEnvironment.setFontScale(2f)
+        try {
+            composeRule.setContent { TestTheme { EduQuestApp(container) } }
+            composeRule.waitUntil(20_000) {
+                composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
+            }
+            composeRule.waitForIdle()
+            capture("dbg-nav-ar-max")
+        } finally {
+            org.robolectric.RuntimeEnvironment.setFontScale(1f)
+        }
+    }
+
+    /** TEMP: the nav bar at 2x in Arabic, where the labels have different lengths. */
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun debugNavWrap2xArabic() {
+        org.robolectric.RuntimeEnvironment.setFontScale(2f)
+        try {
+            composeRule.setContent { TestTheme { EduQuestApp(container) } }
+            composeRule.waitUntil(20_000) {
+                composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
+            }
+            composeRule.waitForIdle()
+            capture("dbg-nav-ar-2x")
+        } finally {
+            org.robolectric.RuntimeEnvironment.setFontScale(1f)
+        }
+    }
+
 }
