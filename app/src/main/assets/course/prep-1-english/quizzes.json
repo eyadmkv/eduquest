@@ -1,0 +1,758 @@
+[
+  {
+    "id": "english.prep1.u1.l1.quiz",
+    "lessonId": "english.prep1.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence correctly describes a habit?",
+          "ar": "أي جملة إنجليزية تصف عادة بصورة صحيحة؟",
+          "arz": "أنهي جملة بالإنجليزي بتوصف عادة صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She usually checks her email.",
+              "ar": "She usually checks her email.",
+              "arz": "She usually checks her email."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She usually check her email.",
+              "ar": "She usually check her email.",
+              "arz": "She usually check her email."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She checks usually her email.",
+              "ar": "She checks usually her email.",
+              "arz": "She checks usually her email."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Usually goes before checks, and checks agrees with she.",
+          "ar": "يأتي ظرف التكرار قبل الفعل، ويطابق الفعل الفاعل المفرد الغائب.",
+          "arz": "كلمة التكرار قبل الفعل، والفعل نهايته مناسبة مع «هي»."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u1.l2.quiz",
+    "lessonId": "english.prep1.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What subject line fits both details?",
+          "ar": "أي عنوان إنجليزي يشمل التفصيلين؟",
+          "arz": "أنهي عنوان بالإنجليزي ينفع للتفصيلتين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A new computer game",
+              "ar": "A new computer game",
+              "arz": "A new computer game"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "My morning bus ride",
+              "ar": "My morning bus ride",
+              "arz": "My morning bus ride"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "How I plan my schoolwork",
+              "ar": "How I plan my schoolwork",
+              "arz": "How I plan my schoolwork"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The calendar and task list both help plan schoolwork.",
+          "ar": "يساعد كل من التقويم وقائمة المهام على تنظيم الدراسة.",
+          "arz": "التقويم والمهام الاتنين بيساعدوا في ترتيب المذاكرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u2.l1.quiz",
+    "lessonId": "english.prep1.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence describes an action in progress?",
+          "ar": "أي جملة تصف نشاطًا جاريًا؟",
+          "arz": "أنهي جملة بتقول نشاط حاصل دلوقتي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She makes a diagram every week.",
+              "ar": "She makes a diagram every week.",
+              "arz": "She makes a diagram every week."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She is making a diagram now.",
+              "ar": "She is making a diagram now.",
+              "arz": "She is making a diagram now."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She can make a diagram.",
+              "ar": "She can make a diagram.",
+              "arz": "She can make a diagram."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Is making describes an action happening now; can describes ability.",
+          "ar": "تدل صيغة الاستمرار على ما يحدث الآن، وصيغة القدرة على المهارة.",
+          "arz": "المستمر بيقول هي بتعمل إيه حالًا، والقدرة بتقول هي تعرف تعمل إيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u2.l2.quiz",
+    "lessonId": "english.prep1.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which detail checks progress?",
+          "ar": "أي تفصيل يقيس التقدم؟",
+          "arz": "أنهي تفصيلة تعرفك لو فيه تقدم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Count the pairs used correctly after two days.",
+              "ar": "Count the pairs used correctly after two days.",
+              "arz": "Count the pairs used correctly after two days."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Choose a colour for the cards.",
+              "ar": "Choose a colour for the cards.",
+              "arz": "Choose a colour for the cards."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Buy a bigger notebook.",
+              "ar": "Buy a bigger notebook.",
+              "arz": "Buy a bigger notebook."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The count checks whether the learner can use the words correctly.",
+          "ar": "يبيّن العد مدى الاستخدام الصحيح للكلمات.",
+          "arz": "العدد هيبيّن الطالب قدر يستخدم كام كلمة صح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u3.l1.quiz",
+    "lessonId": "english.prep1.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which past question is correct?",
+          "ar": "أي سؤال في الماضي مكتوب بصورة صحيحة؟",
+          "arz": "أنهي سؤال في الماضي مكتوب صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Did she taught new members?",
+              "ar": "Did she taught new members?",
+              "arz": "Did she taught new members?"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Does she taught new members?",
+              "ar": "Does she taught new members?",
+              "arz": "Does she taught new members?"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Did she teach new members?",
+              "ar": "Did she teach new members?",
+              "arz": "Did she teach new members?"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Did already marks the past, so the next verb is teach.",
+          "ar": "تدل الأداة على الماضي، فيبقى الفعل التالي في صورته الأصلية.",
+          "arz": "الأداة قالت إننا في الماضي، فالفعل بعدها ييجي في أصله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u3.l2.quiz",
+    "lessonId": "english.prep1.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which quality is supported by Hana’s action?",
+          "ar": "أي صفة يدعمها تصرف هنا؟",
+          "arz": "أنهي صفة واضحة من تصرّف هنا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Impatient",
+              "ar": "قليلة الصبر",
+              "arz": "مالهاش صبر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Considerate",
+              "ar": "مراعية للآخرين",
+              "arz": "بتراعي غيرها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Careless",
+              "ar": "مهملة",
+              "arz": "مهملة في شغلها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "She changed the schedule so more people could take part.",
+          "ar": "عدّلت الموعد حتى يتمكن مزيد من التلاميذ من المشاركة.",
+          "arz": "غيّرت المعاد عشان ناس أكتر تقدر تشارك."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u4.l1.quiz",
+    "lessonId": "english.prep1.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which fits a completed visit last Thursday?",
+          "ar": "أي جملة تناسب زيارة اكتملت الخميس الماضي؟",
+          "arz": "أنهي جملة تنفع لزيارة حصلت الخميس اللي فات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "We visited the library last Thursday.",
+              "ar": "We visited the library last Thursday.",
+              "arz": "We visited the library last Thursday."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "We are visiting the library last Thursday.",
+              "ar": "We are visiting the library last Thursday.",
+              "arz": "We are visiting the library last Thursday."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "We visit the library last Thursday.",
+              "ar": "We visit the library last Thursday.",
+              "arz": "We visit the library last Thursday."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Last Thursday is a finished time and visited is the correct past form.",
+          "ar": "الخميس الماضي وقت منتهٍ، وتناسبه صيغة الماضي.",
+          "arz": "الخميس اللي فات خلص، فنستخدم صيغة الماضي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u5.l1.quiz",
+    "lessonId": "english.prep1.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Choose the most natural first conditional.",
+          "ar": "اختر الصيغة الأنسب للشرط الأول.",
+          "arz": "اختار أنسب جملة للشرط الأول."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "If Dina will ask, we explain it.",
+              "ar": "If Dina will ask, we explain it.",
+              "arz": "If Dina will ask, we explain it."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "If Dina asked, we will explained it.",
+              "ar": "If Dina asked, we will explained it.",
+              "arz": "If Dina asked, we will explained it."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "If Dina asks, we will explain it.",
+              "ar": "If Dina asks, we will explain it.",
+              "arz": "If Dina asks, we will explain it."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Asks goes in the condition and will explain goes in the result.",
+          "ar": "يأتي المضارع البسيط في الشرط وتأتي صيغة المستقبل في الجواب.",
+          "arz": "بعد الشرط مضارع بسيط، وفي النتيجة مستقبل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u5.l2.quiz",
+    "lessonId": "english.prep1.u5.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which gives advice using the correct form?",
+          "ar": "أي جملة تقدم نصيحة بصيغة صحيحة؟",
+          "arz": "أنهي جملة بتنصح بصيغة سليمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "You should writing the decisions down.",
+              "ar": "You should writing the decisions down.",
+              "arz": "You should writing the decisions down."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "You should write the decisions down.",
+              "ar": "You should write the decisions down.",
+              "arz": "You should write the decisions down."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "You should to write the decisions down.",
+              "ar": "You should to write the decisions down.",
+              "arz": "You should to write the decisions down."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Should is followed directly by the base verb write.",
+          "ar": "تتبع أداة النصح صيغة الفعل الأصلية مباشرةً.",
+          "arz": "بنحط أصل الفعل بعد أداة النصيحة على طول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u6.l1.quiz",
+    "lessonId": "english.prep1.u6.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence has the right form for a plan?",
+          "ar": "أي جملة تعبّر عن خطة بصيغة سليمة؟",
+          "arz": "أنهي جملة بتقول خطة بشكل صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They are going to practise on Saturday.",
+              "ar": "They are going to practise on Saturday.",
+              "arz": "They are going to practise on Saturday."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They is going to practise on Saturday.",
+              "ar": "They is going to practise on Saturday.",
+              "arz": "They is going to practise on Saturday."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They are going to practises on Saturday.",
+              "ar": "They are going to practises on Saturday.",
+              "arz": "They are going to practises on Saturday."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "They takes are and the form after going to is practise.",
+          "ar": "تأخذ صيغة الجمع فعل الكينونة المناسب، ويأتي الفعل التالي في أصله.",
+          "arz": "مع الجمع نختار فعل الكينونة المناسب، وبعد تركيب الخطة بنستخدم أصل الفعل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u6.l2.quiz",
+    "lessonId": "english.prep1.u6.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a duty in this role?",
+          "ar": "أي خيار يمثّل واجبًا في المهنة؟",
+          "arz": "أنهي واحدة من مهام الشغلانة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Speak clearly.",
+              "ar": "Speak clearly.",
+              "arz": "Speak clearly."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Listen carefully.",
+              "ar": "Listen carefully.",
+              "arz": "Listen carefully."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Lead tours.",
+              "ar": "Lead tours.",
+              "arz": "Lead tours."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Leading tours is work the guide does; the other answers are abilities used to do the work.",
+          "ar": "قيادة الجولات عمل يؤديه المرشد، والخياران الآخران قدرات تساعده على أدائه.",
+          "arz": "الجولة مهمة بيعملها المرشد. الكلام الواضح والسماع مهارات بتساعده يعمل شغله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u7.l1.quiz",
+    "lessonId": "english.prep1.u7.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence means parking there is forbidden?",
+          "ar": "أي جملة تعني أن الوقوف هناك محظور؟",
+          "arz": "أنهي جملة معناها الركن هناك ممنوع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "You must park here.",
+              "ar": "You must park here.",
+              "arz": "You must park here."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "You mustn’t park here.",
+              "ar": "You mustn’t park here.",
+              "arz": "You mustn’t park here."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "You don’t have to park here.",
+              "ar": "You don’t have to park here.",
+              "arz": "You don’t have to park here."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Mustn’t means the action is not allowed, while don’t have to makes it optional.",
+          "ar": "تفيد صيغة المنع عدم السماح، أما عدم الوجوب فيجعل الفعل اختياريًا.",
+          "arz": "الأولى بتقول مينفعش تعمل الحاجة، والتانية بتقول مش لازم تعملها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u7.l2.quiz",
+    "lessonId": "english.prep1.u7.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is the specific call to action?",
+          "ar": "ما الدعوة المحددة إلى الفعل؟",
+          "arz": "الكاتب طالب منهم يعملوا إيه بالتحديد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Use the marked paper box.",
+              "ar": "Use the marked paper box.",
+              "arz": "Use the marked paper box."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Waste is a problem everywhere.",
+              "ar": "Waste is a problem everywhere.",
+              "arz": "Waste is a problem everywhere."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Our classroom has windows.",
+              "ar": "Our classroom has windows.",
+              "arz": "Our classroom has windows."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Using the box is a concrete step readers can take.",
+          "ar": "استخدام الصندوق خطوة محددة يستطيع القارئ تنفيذها.",
+          "arz": "استخدام الصندوق خطوة واضحة أي حد من القرّاء يقدر يعملها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "english.prep1.u8.l1.quiz",
+    "lessonId": "english.prep1.u8.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is advice rather than a rule or a plan?",
+          "ar": "أي جملة نصيحة لا قاعدة ولا خطة؟",
+          "arz": "أنهي جملة نصيحة، مش قاعدة أو خطة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "You must use the main entrance.",
+              "ar": "You must use the main entrance.",
+              "arz": "You must use the main entrance."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "We are going to meet on Wednesday.",
+              "ar": "We are going to meet on Wednesday.",
+              "arz": "We are going to meet on Wednesday."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "You should check the time before you leave.",
+              "ar": "You should check the time before you leave.",
+              "arz": "You should check the time before you leave."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Should offers advice; must imposes a rule, and going to states a plan.",
+          "ar": "تعرض صيغة النصح توصية، والإلزام قاعدة، وصيغة التخطيط نية.",
+          "arz": "الأولى اقتراح، والتانية قاعدة، والتالتة بتقول خطة."
+        }
+      }
+    ]
+  }
+]
