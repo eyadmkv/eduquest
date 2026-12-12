@@ -1,0 +1,746 @@
+[
+  {
+    "id": "science.prep1.u1.l1",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Structure of the atom",
+      "ar": "تركيب الذرة",
+      "arz": "الذرة مكوّنة من إيه؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find proton, neutron and electron counts for a neutral atom."
+      ],
+      "ar": [
+        "استخرج أعداد البروتونات والنيوترونات والإلكترونات في ذرة متعادلة."
+      ],
+      "arz": [
+        "طلّع عدد البروتونات والنيوترونات والإلكترونات في ذرة متعادلة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Protons and neutrons are in the nucleus. Electrons occupy energy levels around it. Atomic number counts protons; mass number counts protons plus neutrons. A neutral atom has equally many protons and electrons.",
+          "ar": "توجد البروتونات والنيوترونات في النواة، وتشغل الإلكترونات مستويات طاقة حولها. العدد الذري هو عدد البروتونات، والكتلي مجموع البروتونات والنيوترونات. وفي الذرة المتعادلة يتساوى عدد البروتونات والإلكترونات.",
+          "arz": "البروتونات والنيوترونات في النواة والإلكترونات في مستويات طاقة حواليها. العدد الذري بيعدّ البروتونات والكتلي بيجمع البروتونات والنيوترونات. لو الذرة متعادلة فالإلكترونات قدّ البروتونات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For a neutral atom with atomic number 9 and mass number 19, there are 9 protons, 9 electrons and 10 neutrons. In the simple shell model, the electrons are arranged 2 then 7.",
+          "ar": "لذرة متعادلة عددها الذري ٩ والكتلي ١٩: ٩ بروتونات و٩ إلكترونات و١٠ نيوترونات. ووفق النموذج المبسّط يتوزع الإلكترونان الأولان في المستوى الأول والسبعة الباقية في الثاني.",
+          "arz": "لو ذرة متعادلة عددها الذري ٩ والكتلي ١٩ يبقى فيها ٩ بروتونات و٩ إلكترونات و١٠ نيوترونات. في النموذج البسيط: اتنين إلكترون في المستوى الأول وسبعة في التاني."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Do not include electrons when computing mass number.",
+          "ar": "لا تحسب الإلكترونات ضمن العدد الكتلي.",
+          "arz": "ماتعدّش الإلكترونات وإنت بتحسب العدد الكتلي."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u1.l2",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Periodic table for classifying elements",
+      "ar": "الجدول الدوري لتصنيف العناصر",
+      "arz": "الجدول الدوري وتصنيف العناصر"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a period, group and atomic number."
+      ],
+      "ar": [
+        "ميّز الدورة والمجموعة والعدد الذري."
+      ],
+      "arz": [
+        "فرّق بين الدورة والمجموعة والعدد الذري."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The modern periodic table orders elements by atomic number. Horizontal rows are periods; vertical columns are groups. Many elements in the same group have similar chemical behavior because their outer-electron patterns are related.",
+          "ar": "يرتب الجدول الحديث العناصر بحسب العدد الذري. صفوفه الأفقية دورات وأعمدته الرأسية مجموعات. تتشابه كيميائيًّا عناصر كثيرة في المجموعة الواحدة لارتباط أنماط إلكتروناتها الخارجية.",
+          "arz": "الجدول الحديث بيرتّب العناصر حسب العدد الذري. الصفوف دورات، والأعمدة مجموعات. عناصر كتير في نفس المجموعة ليها سلوك كيميائي شبه بعض عشان إلكتروناتها الخارجية ليها نمط متشابه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Sodium and potassium belong to the same group but different periods. That tells you more about similar reactions than it does about equal atomic mass.",
+          "ar": "الصوديوم والبوتاسيوم في المجموعة نفسها ودورتين مختلفتين. يدل ذلك على تشابه في السلوك لا على تساوي الكتلة الذرية.",
+          "arz": "الصوديوم والبوتاسيوم في نفس العمود بس صفّين مختلفين. ده يديك فكرة عن تشابه سلوكهم، مش إن كتلتهم واحدة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Use the row to locate the period and the column to locate the group.",
+          "ar": "استعن بالصف لمعرفة الدورة وبالعمود لمعرفة المجموعة.",
+          "arz": "بصّ على الصف للدورة وعلى العمود للمجموعة."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u1.l3",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Matter and its properties",
+      "ar": "المادة وخصائصها",
+      "arz": "المادة والصفات اللي تميّزها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify physical and chemical properties and compare densities."
+      ],
+      "ar": [
+        "صنّف الخواص الفيزيائية والكيميائية وقارن الكثافات."
+      ],
+      "arz": [
+        "فرّق الخواص الفيزيائية من الكيميائية وقارن الكثافة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Physical properties such as density or melting point can be measured without changing a substance into another one. A chemical property describes how it can change into other substances, for example by reacting with oxygen.",
+          "ar": "تُقاس خواص فيزيائية مثل الكثافة أو درجة الانصهار دون تحويل المادة إلى مادة أخرى. وتصف الخاصية الكيميائية إمكان تغيّرها إلى مواد أخرى، كما في التفاعل مع الأكسجين.",
+          "arz": "الصفة الفيزيائية زي الكثافة أو درجة الانصهار نقدر نقيسها من غير ما المادة تبقى مادة تانية. الكيميائية بتوصف قدرتها تتغير لمواد تانية، زي لما تتفاعل مع الأكسجين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "One block has mass 18 g and volume 6 cm³, giving 3 g/cm³. Another has 20 g and 10 cm³, giving 2 g/cm³. The first is denser even though it has less mass.",
+          "ar": "كتلة قالب أول ١٨ جرامًا وحجمه ٦ سم³ فكثافته ٣ جرامات لكل سم³. وللثاني ٢٠ جرامًا و١٠ سم³، فكثافته ٢. الأول أعلى كثافة رغم كتلته الأصغر.",
+          "arz": "قالب ١٨ جرام وحجمه ٦ سم³ كثافته ٣ جرام لكل سم³. واحد تاني ٢٠ جرام على ١٠ سم³ كثافته ٢. الأول أكتر كثافة رغم إنه أخف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Compare mass per unit volume, not mass alone.",
+          "ar": "قارن الكتلة لكل وحدة حجم، لا الكتلة وحدها.",
+          "arz": "قارن كل وحدة حجم فيها كام جرام، مش الكتلة لوحدها."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u1.l4",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Chemical bonds",
+      "ar": "الروابط الكيميائية",
+      "arz": "الروابط بين الذرات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish electron transfer from sharing."
+      ],
+      "ar": [
+        "ميّز انتقال الإلكترونات من مشاركتها."
+      ],
+      "arz": [
+        "فرّق بين نقل الإلكترون ومشاركته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An ionic bond is attraction between oppositely charged ions, often formed after electron transfer. A covalent bond involves atoms sharing a pair of electrons. Both involve the outer electrons.",
+          "ar": "الرابطة الأيونية تجاذب بين أيونات متضادة الشحنة تتكوّن كثيرًا بعد انتقال إلكترون. وفي التساهمية تتشارك الذرات زوجًا من الإلكترونات. وترتبط العمليتان بالإلكترونات الخارجية.",
+          "arz": "الأيونية تجاذب بين أيونات شحنتها عكس بعض، وغالبًا ده بعد انتقال إلكترون. التساهمية لما الذرات تتشارك زوج إلكترونات. الاتنين ليهم علاقة بالإلكترونات الخارجية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In a simple model for magnesium chloride, magnesium loses two electrons and two chlorine atoms gain one each. In a chlorine molecule, the two chlorine atoms share a pair instead.",
+          "ar": "في نموذج مبسّط لكلوريد المغنيسيوم يفقد المغنيسيوم إلكترونين وتكتسب كل من ذرتي الكلور إلكترونًا. وفي جزيء الكلور تشترك ذرتاه في زوج بدل الانتقال.",
+          "arz": "في نموذج كلوريد الماغنسيوم، الماغنسيوم يسيب إلكترونين وكل ذرة من اتنين كلور تاخد واحد. في جزيء الكلور نفسه الذرتين بيشاركوا زوج بدل ما ينقلوه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Identify whether the model makes ions or shows a shared pair.",
+          "ar": "حدّد هل يُكوّن النموذج أيونات أو يُظهر زوجًا مشتركًا.",
+          "arz": "بصّ النموذج فيه أيونات ولا زوج متشارك."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u2.l1",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Electric forces",
+      "ar": "القوى الكهربية",
+      "arz": "قوة التجاذب والتنافر الكهربي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Predict attraction or repulsion between two charges."
+      ],
+      "ar": [
+        "توقّع التجاذب أو التنافر بين شحنتين."
+      ],
+      "arz": [
+        "توقّع شحنتين هيجذبوا ولا يبعدوا بعض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Like charges repel and opposite charges attract. An electric field can exert a force without contact. An electrically neutral object can still be attracted if its charge distribution shifts.",
+          "ar": "تتنافر الشحنات المتماثلة وتتجاذب المختلفة. ويمكن للمجال الكهربي التأثير من غير تلامس. وقد ينجذب جسم متعادل إذا أعيد توزيع شحناته.",
+          "arz": "الشحنات اللي زي بعض بتتنافر، والعكس بتتجاذب. المجال الكهربي ممكن يأثر من غير لمس. وحتى جسم متعادل ممكن يتشدّ لو توزيع الشحنات جواه اتغيّر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A charged plastic strip near a tiny neutral paper piece can attract it when charges rearrange slightly in the paper. The paper need not have an overall charge.",
+          "ar": "قد يجذب شريط بلاستيكي مشحون قطعة ورق متعادلة إذا أعيد توزيع الشحنات قليلًا فيها. ولا يلزم أن تكتسب الورقة شحنة كلية.",
+          "arz": "شريط بلاستيك مشحون ممكن يشدّ ورقة صغيرة متعادلة لو الشحنات فيها اتوزعت بشكل مختلف شوية. مش لازم الورقة تبقى مشحونة في المجمل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Attraction alone does not prove that both objects carry net charges.",
+          "ar": "لا يكفي التجاذب لإثبات أن كلا الجسمين يحمل شحنة كلية.",
+          "arz": "التجاذب لوحده مايقولكش إن الجسمين كل واحد فيهم مشحون."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u2.l2",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Magnetic forces",
+      "ar": "القوى المغناطيسية",
+      "arz": "قوة المغناطيس"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use pole labels and a compass to reason about a magnetic field."
+      ],
+      "ar": [
+        "استدل على المجال المغناطيسي بالأقطاب والبوصلة."
+      ],
+      "arz": [
+        "استعمل الأقطاب والبوصلة عشان تعرف اتجاه المجال."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Unlike magnetic poles attract; like poles repel. A compass needle turns to align with the local magnetic field. Not all metals are strongly attracted to a magnet; iron and some iron alloys are familiar examples that are.",
+          "ar": "تتجاذب الأقطاب المغناطيسية المختلفة وتتنافر المتماثلة. وتتجه إبرة البوصلة مع المجال المغناطيسي المحلي. وليست جميع الفلزات قوية الانجذاب؛ ومن الأمثلة المعروفة الحديد وبعض سبائكه.",
+          "arz": "الأقطاب العكس بتتجاذب واللي زي بعض بتتنافر. إبرة البوصلة بتلفّ مع اتجاه المجال في مكانها. مش كل المعادن بتتشدّ بقوة للمغناطيس؛ الحديد وبعض سبايكه أمثلة بتتشد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A compass near a bar magnet can point away from its ordinary direction because the magnet changes the local field. Move the compass farther away to reduce the magnet’s effect.",
+          "ar": "قد تنحرف البوصلة قرب مغناطيس قضيب عن اتجاهها المعتاد لتغيّر المجال المحلي. ويضعف تأثير المغناطيس بإبعاد البوصلة.",
+          "arz": "بوصلة جنب مغناطيس ممكن تسيب اتجاهها المعتاد لأن المجال عندها اتغيّر. لو بعدت البوصلة، تأثير المغناطيس يقل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Compare compass direction at several positions without moving the magnet.",
+          "ar": "قارن اتجاه البوصلة في مواضع مختلفة دون تحريك المغناطيس.",
+          "arz": "جرّب البوصلة في أكتر من مكان والمغناطيس ثابت."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u2.l3",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Gravitational forces",
+      "ar": "قوى الجاذبية",
+      "arz": "الجاذبية والوزن"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish mass from weight and identify gravity as a field force."
+      ],
+      "ar": [
+        "ميّز الكتلة من الوزن وحدد الجاذبية قوة مجال."
+      ],
+      "arz": [
+        "فرّق بين الكتلة والوزن واعرف إن الجاذبية بتأثر من غير لمس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Gravity is an attractive interaction between masses. Mass is measured in kilograms, while weight is a gravitational force measured in newtons. A change in local gravity changes weight without changing mass.",
+          "ar": "الجاذبية تجاذب بين الكتل. تقاس الكتلة بالكيلوجرام ويقاس الوزن، وهو قوة الجاذبية على الجسم، بالنيوتن. ويغيّر اختلاف الجاذبية الوزن دون الكتلة.",
+          "arz": "الجاذبية بتشدّ الأجسام اللي ليها كتلة. الكتلة بالكيلو، والوزن قوة الجاذبية على الجسم وبتتقاس بالنيوتن. لو الجاذبية اختلفت الوزن يتغير إنما الكتلة تفضل زي ما هي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A 3 kg container weighs about 30 N where gravity is about 10 N/kg. At a site with a weaker gravitational field, it is still 3 kg but weighs less.",
+          "ar": "وزن وعاء كتلته ٣ كيلوجرامات نحو ٣٠ نيوتن حيث تساوي شدة الجاذبية ١٠ نيوتن لكل كيلوجرام تقريبًا. وفي مجال أضعف تبقى كتلته ٣ ويقل وزنه.",
+          "arz": "علبة كتلتها ٣ كيلو وزنها حوالي ٣٠ نيوتن لو الجاذبية حوالي ١٠ نيوتن لكل كيلو. في مكان الجاذبية أضعف العلبة لسه ٣ كيلو بس وزنها أقل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Do not swap kilograms and newtons in an answer.",
+          "ar": "لا تستبدل النيوتن بالكيلوجرام في الإجابة.",
+          "arz": "ماتكتبش كيلو بدل نيوتن ولا العكس."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u3.l1",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Cells and life",
+      "ar": "الخلايا والحياة",
+      "arz": "الخلايا أساس الكائن الحي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify structures that plant and animal cells share and distinguish a typical leaf cell."
+      ],
+      "ar": [
+        "حدّد تراكيب مشتركة بين الخلايا النباتية والحيوانية وميّز خلية ورقية نموذجية."
+      ],
+      "arz": [
+        "اعرف إيه المشترك بين خلية النبات والحيوان وإيه اللي يميّز خلية الورقة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Cells are basic units of living systems. Typical animal and plant cells have a membrane, cytoplasm and nucleus. A typical green leaf cell also has a cell wall and chloroplasts; the latter help use light to make sugars.",
+          "ar": "الخلايا وحدات أساسية في النظم الحية. وتشترك الخلايا الحيوانية والنباتية النموذجية في الغشاء والسيتوبلازم والنواة. ولخلية الورقة الخضراء عادة جدار وبلاستيدات خضراء تساعد في استخدام الضوء لصنع السكريات.",
+          "arz": "الخلية وحدة أساسية للكائن الحي. خلية الحيوان والنبات في المثال المعتاد عندهم غشاء وسيتوبلازم ونواة. خلية الورقة الخضرا كمان فيها جدار وبلاستيدات تساعدها تستخدم النور عشان تصنع سكر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A simple drawing of a leaf cell labels a boundary outside the membrane and several green structures. The outer label points to the wall; the green structures are chloroplasts.",
+          "ar": "يُظهر رسم لخلية ورقية حدًّا خارج الغشاء وعدة تراكيب خضراء. يشير الحد الخارجي إلى الجدار، والتراكيب الخضراء إلى البلاستيدات الخضراء.",
+          "arz": "لو رسم خلية ورقة فيه حد برّه الغشاء وحاجات خضرا جواها، الحد البرّاني هو الجدار والحاجات الخضرا بلاستيدات."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Not every plant cell has chloroplasts; think about the cell’s role and location.",
+          "ar": "ليست البلاستيدات الخضراء موجودة في كل خلية نباتية؛ راعِ موقع الخلية ووظيفتها.",
+          "arz": "مش كل خلية نباتية فيها بلاستيدات خضرا. بص الخلية فين وشغلها إيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u3.l2",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "General characteristics of living things",
+      "ar": "الصفات العامة للكائنات الحية",
+      "arz": "صفات مشتركة بين الكائنات الحية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why one observation is not enough to classify something as living."
+      ],
+      "ar": [
+        "فسّر لماذا لا تكفي ملاحظة واحدة للحكم على الحياة."
+      ],
+      "arz": [
+        "افهم ليه ملاحظة واحدة مش كفاية تقول على حاجة إنها حية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Living things have cellular organization and carry out processes such as using energy, growing and responding to their surroundings. Classification compares groups by shared characteristics, not one superficial resemblance.",
+          "ar": "للكائنات الحية تنظيم خلوي وتؤدي عمليات مثل استخدام الطاقة والنمو والاستجابة للمحيط. ويقارن التصنيف بين المجموعات بناءً على صفات مشتركة لا تشابه ظاهري واحد.",
+          "arz": "الكائنات الحية مكوّنة من خلايا وبتعمل حاجات زي استخدام الطاقة والنمو والاستجابة للي حواليها. التصنيف بيبص لمجموعة صفات مشتركة، مش مجرد شكل شبه بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A bean seed that has not sprouted may show little movement. Under suitable conditions it can grow; movement alone would wrongly classify it as nonliving.",
+          "ar": "قد لا تظهر حركة تُذكر على بذرة لم تنبت. لكنها تستطيع النمو في ظروف مناسبة، فيخطئ الحكم عليها إذا اعتمد على الحركة وحدها.",
+          "arz": "بذرة الفول اللي لسه مانبتتش مش هتشوفها بتتحرك. بس لو الظروف مناسبة تنمو. الحركة لوحدها كانت هتخليك تحكم غلط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Use more than one trait and ask whether an observation depends on conditions.",
+          "ar": "استعن بأكثر من صفة وافحص اعتماد الملاحظة على الظروف.",
+          "arz": "استعمل أكتر من صفة واسأل لو اللي شايفه يعتمد على الظروف."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u3.l3",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Microbes",
+      "ar": "الميكروبات",
+      "arz": "الميكروبات في حياتنا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish useful microbes from those that may cause illness."
+      ],
+      "ar": [
+        "ميّز بين ميكروبات نافعة وأخرى قد تسبب المرض."
+      ],
+      "arz": [
+        "فرّق بين ميكروبات مفيدة وميكروبات ممكن تمرّضنا."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Microbes are too small to see individually without suitable magnification. They are varied. Some help break down material or are used in foods; others can cause illness. Whether a microbe is helpful depends on the type and context.",
+          "ar": "الميكروبات دقيقة لا تُرى أفرادها دون تكبير ملائم. وهي متنوعة؛ يساعد بعضها في تحلل المواد أو يُستخدم في الغذاء، وقد يسبّب بعضها الآخر المرض. ويتوقف نفعها على النوع والسياق.",
+          "arz": "الميكروبات صغيرة جدًا، ماتشوفش الواحدة منها من غير تكبير مناسب. وفيه أنواع مختلفة: منها اللي يساعد يحلل مواد أو بنستخدمه في الأكل، ومنها اللي ممكن يمرضنا. الفايدة حسب النوع والمكان."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Yeast used by bakers is a microscopic fungus. That example does not mean every microbe is a fungus or that all microbes belong in food.",
+          "ar": "خميرة الخبز فطر مجهري. ولا يعني المثال أن كل ميكروب فطر أو أن جميع الميكروبات مناسبة للغذاء.",
+          "arz": "خميرة العيش فطر صغير جدًا. ده مش معناه إن أي ميكروب فطر أو إن كل الميكروبات تنفع في الأكل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Use named examples to support claims rather than saying all microbes are harmful.",
+          "ar": "ادعم الحكم بأمثلة محددة بدل تعميم الضرر على جميع الميكروبات.",
+          "arz": "ادّي أمثلة معينة بدل ما تقول كل الميكروبات مؤذية."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u4.l1",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Earth and the solar system",
+      "ar": "الأرض والنظام الشمسي",
+      "arz": "الأرض مكانها فين في النظام الشمسي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish rotation from revolution."
+      ],
+      "ar": [
+        "ميّز دوران الأرض حول محورها من دورانها حول الشمس."
+      ],
+      "arz": [
+        "فرّق بين لفّة الأرض حوالين نفسها ولفّتها حوالين الشمس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The Sun is a star; Earth is a planet that orbits it. Earth also spins on its axis. That spin makes different places face toward or away from the Sun, giving the daily pattern of light and darkness.",
+          "ar": "الشمس نجم، والأرض كوكب يدور حولها. وتدور الأرض أيضًا حول محورها، فيتغيّر اتجاه الأماكن بالنسبة إلى الشمس ويتعاقب الضوء والظلام يوميًّا.",
+          "arz": "الشمس نجم والأرض كوكب بيلف حواليه. الأرض كمان بتلف حوالين محورها. اللفة دي بتخلّي أماكن تقابل الشمس وبعدها تبعد عنها، فييجي النهار والليل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Shine a lamp at a globe and rotate the globe without moving its centre. A mark on its surface moves into and out of the lit side. Moving the whole globe around the lamp instead represents an orbit.",
+          "ar": "سلّط مصباحًا على كرة أرضية ودوّرها دون تحريك مركزها. ينتقل موضع على سطحها إلى الجانب المضاء ثم يخرج منه. أما تحريك الكرة كلها حول المصباح فيمثّل المدار.",
+          "arz": "خلّي لمبة تنوّر مجسّم الأرض ولفّه حوالين نفسه من غير ما تغيّر مكانه. علامة عليه هتدخل الجزء المنوّر وتخرج منه. لو حرّكت المجسّم كله حوالين اللمبة، ده نموذج للمدار."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Ask whether you are tracking the axis or the centre of the planet.",
+          "ar": "اسأل هل تتبع المحور أم مركز الكوكب.",
+          "arz": "اسأل بتتابع المحور ولا مكان مركز الكوكب."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep1.u4.l2",
+    "subjectId": "science",
+    "gradeId": "prep-1",
+    "unitId": "science.prep1.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Lunar eclipse",
+      "ar": "خسوف القمر",
+      "arz": "القمر بيخسف إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Model the alignment during a lunar eclipse and distinguish it from Moon phases."
+      ],
+      "ar": [
+        "مثّل الاصطفاف أثناء الخسوف وميّزه من أطوار القمر."
+      ],
+      "arz": [
+        "اعمل نموذج لترتيب الأجرام وقت الخسوف وفرّقه من أطوار القمر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A lunar eclipse happens when the Moon enters Earth’s shadow. During the event Earth lies between the Sun and Moon. Ordinary phases come from seeing different amounts of the Moon’s illuminated side, not from Earth’s shadow.",
+          "ar": "يقع خسوف القمر عندما يدخل القمر في ظل الأرض، وتكون الأرض بين الشمس والقمر. أما الأطوار العادية فتنشأ من رؤية مقادير مختلفة من الجانب المضاء، لا من ظل الأرض.",
+          "arz": "خسوف القمر بيحصل لما القمر يدخل ظل الأرض. الأرض بتبقى بين الشمس والقمر. أطوار القمر العادية بتتغيّر عشان بنشوف جزء مختلف من الناحية المنوّرة، مش بسبب ظل الأرض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Use a lamp, a large ball for Earth and a small ball for the Moon. Place the small ball in the large ball’s shadow. Moving the small ball above the shadow shows why not every full Moon is eclipsed.",
+          "ar": "استخدم مصباحًا وكرة كبيرة للأرض وأخرى صغيرة للقمر. ضع الصغيرة في ظل الكبيرة. ورفعها فوق الظل يوضّح كيف يمر البدر أحيانًا دون خسوف.",
+          "arz": "جيب لمبة وكورة كبيرة للأرض وصغيرة للقمر. حط الصغيرة في ظل الكبيرة. لو رفعتها فوق الظل، هتفهم ليه مش كل قمر بدر بيخسف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Keep the Sun, Earth and Moon in that order for a lunar eclipse.",
+          "ar": "حافظ على ترتيب الشمس ثم الأرض ثم القمر عند تمثيل الخسوف.",
+          "arz": "في الخسوف خلّي الترتيب: الشمس وبعدين الأرض وبعدين القمر."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep1.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

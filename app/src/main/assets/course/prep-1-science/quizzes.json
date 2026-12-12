@@ -1,0 +1,650 @@
+[
+  {
+    "id": "science.prep1.u1.l1.quiz",
+    "lessonId": "science.prep1.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Atomic number 7 and mass number 15 give how many neutrons?",
+          "ar": "كم نيوترونًا لعدد ذري ٧ وعدد كتلي ١٥؟",
+          "arz": "العدد الذري ٧ والكتلي ١٥: فيها كام نيوترون؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "8",
+              "ar": "8",
+              "arz": "8"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "7",
+              "ar": "7",
+              "arz": "7"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "15",
+              "ar": "15",
+              "arz": "15"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Subtract protons from the mass number: 15 − 7 = 8.",
+          "ar": "اطرح البروتونات من العدد الكتلي: ١٥ − ٧ = ٨.",
+          "arz": "اطرح ٧ بروتونات من ١٥ يفضل ٨."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u1.l2.quiz",
+    "lessonId": "science.prep1.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If two elements are in the same horizontal row, what do they share?",
+          "ar": "ماذا يشترك فيه عنصران في الصف الأفقي نفسه؟",
+          "arz": "لو عنصرين في نفس الصف الأفقي، يشتركوا في إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Group",
+              "ar": "المجموعة",
+              "arz": "العمود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Atomic number",
+              "ar": "العدد الذري",
+              "arz": "عدد البروتونات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Period",
+              "ar": "الدورة",
+              "arz": "رقم الدورة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A horizontal row forms one period.",
+          "ar": "يشكّل الصف الأفقي دورة واحدة.",
+          "arz": "كل صف أفقي دورة واحدة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u1.l3.quiz",
+    "lessonId": "science.prep1.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which property describes a chemical change?",
+          "ar": "أي خاصية تصف تغيرًا كيميائيًّا؟",
+          "arz": "أنهي صفة بتوصف تغيّر كيميائي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Copper has a measurable density.",
+              "ar": "للنحاس كثافة قابلة للقياس.",
+              "arz": "نقدر نقيس كثافة النحاس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Iron can rust.",
+              "ar": "يمكن أن يصدأ الحديد.",
+              "arz": "الحديد ممكن يصدّي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Wax can melt.",
+              "ar": "يمكن أن ينصهر الشمع.",
+              "arz": "الشمع ممكن يسيح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Rusting forms new substances; melting and measuring density do not.",
+          "ar": "ينتج الصدأ مواد جديدة بخلاف الانصهار وقياس الكثافة.",
+          "arz": "الصدأ بيكوّن مواد تانية، لكن السيحان وقياس الكثافة لأ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u1.l4.quiz",
+    "lessonId": "science.prep1.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which description fits a covalent bond?",
+          "ar": "أي وصف يلائم رابطة تساهمية؟",
+          "arz": "أنهي وصف ينفع لرابطة تساهمية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Atoms share an electron pair.",
+              "ar": "تتشارك الذرات زوجًا من الإلكترونات.",
+              "arz": "الذرات بتشارك زوج إلكترونات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Positive and negative ions attract.",
+              "ar": "تتجاذب الأيونات الموجبة والسالبة.",
+              "arz": "الأيون الموجب والسالب بيجذبوا بعض."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Neutrons pass from one nucleus to another.",
+              "ar": "تنتقل النيوترونات بين النوى.",
+              "arz": "النيوترونات بتنقل من نواة لنواة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Electron sharing characterizes a covalent bond.",
+          "ar": "تتميّز الرابطة التساهمية بتشارك الإلكترونات.",
+          "arz": "التساهمية معناها مشاركة الإلكترونات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u2.l1.quiz",
+    "lessonId": "science.prep1.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens between two negative test charges?",
+          "ar": "ماذا يحدث بين شحنتين سالبتين؟",
+          "arz": "شحنتين سالبين يعملوا إيه مع بعض؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They attract.",
+              "ar": "تتجاذبان.",
+              "arz": "يشدّوا بعض."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They have no interaction.",
+              "ar": "لا تتفاعلان.",
+              "arz": "مافيش تأثير."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They repel.",
+              "ar": "تتنافران.",
+              "arz": "يبعدوا عن بعض."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Both charges have the same sign, so they repel.",
+          "ar": "للشحنتين الإشارة نفسها، فتتنافران.",
+          "arz": "الاتنين نفس العلامة، فبيتنافروا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u2.l2.quiz",
+    "lessonId": "science.prep1.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pole pair repels?",
+          "ar": "أي زوج أقطاب يتنافر؟",
+          "arz": "أنهي زوج أقطاب يتنافر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Either pair always attracts",
+              "ar": "كل زوج يتجاذب دائمًا",
+              "arz": "أي زوج بيشدّ بعض دايمًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "North and north",
+              "ar": "شمالي وشمالي",
+              "arz": "شمال مع شمال"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "North and south",
+              "ar": "شمالي وجنوبي",
+              "arz": "شمال مع جنوب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Equal poles repel each other.",
+          "ar": "يتنافر القطبان المتماثلان.",
+          "arz": "الاتنين نفس القطب، فبيبعدوا عن بعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u2.l3.quiz",
+    "lessonId": "science.prep1.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which stays the same when a sealed box is moved to the Moon?",
+          "ar": "ما الذي يبقى ثابتًا عند نقل صندوق مغلق إلى القمر؟",
+          "arz": "إيه اللي يفضل زي ما هو لو صندوق مقفول راح القمر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its mass",
+              "ar": "كتلته",
+              "arz": "الكتلة بتاعته"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its weight",
+              "ar": "وزنه",
+              "arz": "الوزن بتاعه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The local gravity",
+              "ar": "الجاذبية المحلية",
+              "arz": "الجاذبية في المكان"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The amount of matter has not changed, even though local gravity has.",
+          "ar": "لم يتغيّر مقدار المادة رغم تغيّر الجاذبية المحلية.",
+          "arz": "كمية المادة فضلت زي ما هي بس الجاذبية في المكان اتغيّرت."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u3.l1.quiz",
+    "lessonId": "science.prep1.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which structure helps a green leaf cell use light?",
+          "ar": "أي تركيب يساعد خلية الورقة على استخدام الضوء؟",
+          "arz": "إيه اللي بيساعد الخلية في الورقة الخضرا تستخدم النور؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cell wall",
+              "ar": "الجدار الخلوي",
+              "arz": "جدار الخلية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Nucleus",
+              "ar": "النواة",
+              "arz": "نواة الخلية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Chloroplast",
+              "ar": "البلاستيدة الخضراء",
+              "arz": "البلاستيدة اللي لونها أخضر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Chloroplasts are the sites of photosynthesis in these cells.",
+          "ar": "تحدث عملية البناء الضوئي في بلاستيدات هذه الخلايا.",
+          "arz": "البناء الضوئي بيحصل في البلاستيدات دي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u3.l2.quiz",
+    "lessonId": "science.prep1.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is movement alone weak evidence that an object is alive?",
+          "ar": "لماذا تُعد الحركة وحدها دليلًا ضعيفًا على الحياة؟",
+          "arz": "ليه الحركة لوحدها مش دليل قوي إن الحاجة حية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Cell structure is never relevant.",
+              "ar": "التركيب الخلوي عديم الصلة دائمًا.",
+              "arz": "الخلايا مالهاش علاقة خالص."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Nonliving objects can move too.",
+              "ar": "تتحرك أجسام غير حية أيضًا.",
+              "arz": "حاجات مش حية بتتحرك برضه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "All living things move visibly every second.",
+              "ar": "كل كائن حي يتحرك بوضوح كل ثانية.",
+              "arz": "أي حاجة حية لازم تتحرك قدّامك كل ثانية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "For example, wind can move a paper scrap without making it alive.",
+          "ar": "قد تحرّك الرياح ورقة دون أن تجعلها حيّة.",
+          "arz": "الهوا ممكن يطير ورقة من غير ما يخليها كائن حي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u3.l3.quiz",
+    "lessonId": "science.prep1.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement is accurate?",
+          "ar": "أي عبارة دقيقة؟",
+          "arz": "أنهي جملة صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Some microbes are useful in food production.",
+              "ar": "تدخل بعض الميكروبات في إنتاج الغذاء.",
+              "arz": "في ميكروبات مفيدة في صناعة أكل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "All microbes cause disease.",
+              "ar": "تسبب كل الميكروبات المرض.",
+              "arz": "أي ميكروب بيمرّض."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "All microbes are large enough to see unaided.",
+              "ar": "تُرى جميع الميكروبات بالعين المجردة.",
+              "arz": "بنقدر نشوف كل الميكروبات بعيننا."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Food production provides examples of helpful microbes, but other microbes can be harmful.",
+          "ar": "يقدم إنتاج الغذاء أمثلة للميكروبات النافعة، مع وجود أخرى ضارة.",
+          "arz": "في صناعة الأكل أمثلة نافعة، وفيه أنواع تانية ممكن تضر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u4.l1.quiz",
+    "lessonId": "science.prep1.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which motion explains the daily cycle of light and dark?",
+          "ar": "أي حركة تفسر دورة الضوء والظلام اليومية؟",
+          "arz": "أنهي حركة بتفسّر النهار والليل كل يوم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Earth completing an orbit of the Sun",
+              "ar": "إكمال الأرض مدارًا حول الشمس",
+              "arz": "الأرض بتخلص لفة حوالين الشمس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The Moon spinning on its axis",
+              "ar": "دوران القمر حول محوره",
+              "arz": "القمر بيلف حوالين نفسه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Earth spinning on its own axis",
+              "ar": "دوران الأرض حول محورها",
+              "arz": "الأرض بتلف حوالين نفسها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Rotation changes which side of Earth faces the Sun during a day.",
+          "ar": "يغيّر الدوران المحوري الجانب المواجه للشمس خلال اليوم.",
+          "arz": "اللفة حوالين نفسها بتغيّر أنهي ناحية من الأرض قدّام الشمس خلال اليوم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep1.u4.l2.quiz",
+    "lessonId": "science.prep1.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Whose shadow falls on the Moon during a lunar eclipse?",
+          "ar": "ظل أي جسم يقع على القمر أثناء خسوفه؟",
+          "arz": "ظل أنهي جسم بييجي على القمر وقت الخسوف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A cloud’s",
+              "ar": "ظل سحابة",
+              "arz": "الظل بتاع سحابة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Earth’s",
+              "ar": "ظل الأرض",
+              "arz": "الظل بتاع الأرض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Sun’s",
+              "ar": "ظل الشمس",
+              "arz": "الظل بتاع الشمس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Earth blocks some or all direct sunlight reaching the Moon.",
+          "ar": "تحجب الأرض بعض ضوء الشمس المباشر عن القمر أو كله.",
+          "arz": "الأرض بتحجب جزء من نور الشمس المباشر عن القمر أو النور المباشر كله."
+        }
+      }
+    ]
+  }
+]
