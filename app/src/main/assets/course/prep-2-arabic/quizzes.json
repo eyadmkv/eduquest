@@ -1,0 +1,650 @@
+[
+  {
+    "id": "arabic.prep2.u1.l1.quiz",
+    "lessonId": "arabic.prep2.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which value is best supported by the pupil’s action?",
+          "ar": "ما القيمة الأوضح في تصرّف التلميذة؟",
+          "arz": "أنهي قيمة باينة أكتر من تصرّف التلميذة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Taking responsibility",
+              "ar": "تحمّل المسؤولية",
+              "arz": "إنها شالت مسؤوليتها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Winning a race",
+              "ar": "الفوز بسباق",
+              "arz": "إنها كسبت سباق"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Preferring quiet",
+              "ar": "تفضيل الهدوء",
+              "arz": "إنها بتحب الهدوء"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Returning shared property supplies evidence of responsibility.",
+          "ar": "ردّ ما استُعير للفعالية دليل على تحمّل المسؤولية.",
+          "arz": "لما ساعدت ترجّع الحاجة المستعارة، بيّن ده إنها بتتحمّل المسؤولية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u1.l2.quiz",
+    "lessonId": "arabic.prep2.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What can a dated photograph of the opening help verify?",
+          "ar": "ما الذي تساعد صورة مؤرخة للافتتاح على التحقق منه؟",
+          "arz": "صورة للافتتاح مكتوب عليها التاريخ ممكن تساعدنا نتأكد من إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Whether it was the best exhibit",
+              "ar": "هل كان أفضل معرض",
+              "arz": "إذا كان أحسن معرض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Whether every visitor liked it",
+              "ar": "هل أعجب كل زائر",
+              "arz": "إذا كان كل زائر حبّه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The date of the opening",
+              "ar": "تاريخ الافتتاح",
+              "arz": "يوم ما المعرض اتفتح"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The date is a checkable detail; enjoyment and rank need different kinds of evidence.",
+          "ar": "التاريخ معلومة يمكن التحقق منها، بخلاف الحكم على المتعة أو الأفضلية.",
+          "arz": "التاريخ معلومة تتراجع؛ الإعجاب وإنه الأحسن أحكام مش الصورة اللي تثبتها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u1.l3.quiz",
+    "lessonId": "arabic.prep2.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In which sentence is خالد the object?",
+          "ar": "في أي جملة وقع الاسم «خالد» مفعولًا به؟",
+          "arz": "أنهي جملة فيها «خالد» مفعول به؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "سلّمتُ على خالدٍ. (I greeted Khalid.)",
+              "ar": "سلّمتُ على خالدٍ.",
+              "arz": "مثال السلام: «سلّمتُ على خالدٍ»."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "قابلتُ خالدًا. (I met Khalid.)",
+              "ar": "قابلتُ خالدًا.",
+              "arz": "مثال المقابلة: «قابلتُ خالدًا»."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "حضرَ خالدٌ. (Khalid arrived.)",
+              "ar": "حضرَ خالدٌ.",
+              "arz": "مثال الحضور: «حضرَ خالدٌ»."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The speaker does the meeting; Khalid is the person met.",
+          "ar": "تاء الفاعل تدل على المتكلم الذي قابل خالدًا، وخالد وقع عليه الفعل.",
+          "arz": "المتكلم هو اللي قابل، وخالد هو الشخص اللي المتكلم قابله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u1.l4.quiz",
+    "lessonId": "arabic.prep2.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which detail in the original line appeals directly to hearing?",
+          "ar": "أي تفصيل في المثال يخاطب السمع مباشرة؟",
+          "arz": "أنهي تفصيلة في المثال بنسمعها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The sound of the door",
+              "ar": "صوت باب الدار",
+              "arz": "صوت باب البيت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The word “return”",
+              "ar": "لفظ العودة",
+              "arz": "كلمة الرجوع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The idea of familiarity",
+              "ar": "معنى الألفة",
+              "arz": "إحساس إن المكان مألوف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The sound is heard; familiarity is the feeling it may suggest.",
+          "ar": "الصوت مسموع، والألفة شعور قد يوحي به الصوت.",
+          "arz": "الصوت بنسمعه؛ أُلفة البيت هي الإحساس اللي الصوت ممكن يوصّله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u2.l1.quiz",
+    "lessonId": "arabic.prep2.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did the garden group use to cover the soil?",
+          "ar": "بم غطّى فريق الحديقة التربة؟",
+          "arz": "فريق الجنينة غطّى التراب بإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Fine sand",
+              "ar": "رمل ناعم",
+              "arz": "رمل ناعم الحبيبات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pieces of glass",
+              "ar": "قطع زجاج",
+              "arz": "حتت إزاز"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Dry leaves",
+              "ar": "أوراق جافة",
+              "arz": "ورق شجر ناشف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The material named in the account is dry leaves, not the moisture they help preserve.",
+          "ar": "المادة المذكورة هي الأوراق الجافة، أما الرطوبة فهي ما تساعد على الاحتفاظ به.",
+          "arz": "المادة اللي استخدموها ورق شجر ناشف؛ الرطوبة هي اللي كانوا عايزين يحافظوا عليها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u2.l2.quiz",
+    "lessonId": "arabic.prep2.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence gives a specific action and reason?",
+          "ar": "أي جملة تجمع بين فعل محدد وسبب؟",
+          "arz": "أنهي جملة بتقول نعمل إيه بالظبط وليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Paper is common in school.",
+              "ar": "الورق شائع في المدرسة.",
+              "arz": "الورق موجود كتير في المدرسة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Use the blank back of a sheet for drafts so we need fewer new sheets.",
+              "ar": "استعملوا الوجه الفارغ للمسودات حتى يقل استهلاك الورق الجديد.",
+              "arz": "استخدموا ضهر الورقة الفاضي للمسودات عشان نحتاج ورق جديد أقل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Everyone should do something.",
+              "ar": "ينبغي أن يفعل الجميع شيئًا.",
+              "arz": "كل واحد لازم يعمل أي حاجة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Using the blank side is a clear action; needing fewer new sheets is its stated benefit.",
+          "ar": "استعمال الوجه الفارغ إجراء واضح، وتقليل الحاجة إلى ورق جديد فائدته المذكورة.",
+          "arz": "الكتابة على الضهر خطوة واضحة، وفايدتها إننا نحتاج ورق جديد أقل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u2.l3.quiz",
+    "lessonId": "arabic.prep2.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which detail clearly places something relative to the entrance?",
+          "ar": "أي تفصيل يحدّد موقع شيء بوضوح بالنسبة إلى المدخل؟",
+          "arz": "أنهي تفصيلة بتقول مكان حاجة بالنسبة للمدخل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A bench stands just inside the gate.",
+              "ar": "يقع مقعد بعد البوابة مباشرةً.",
+              "arz": "أول ما تعدّي البوابة هتلاقي دكّة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The oasis is pleasant.",
+              "ar": "الواحة لطيفة.",
+              "arz": "الواحة جميلة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Someone visits often.",
+              "ar": "يزورها شخص كثيرًا.",
+              "arz": "فيه حد بيروح لها كتير."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Just inside the gate gives the reader a reference point.",
+          "ar": "تجعل عبارة بعد البوابة مباشرةً المدخل نقطة مرجعية.",
+          "arz": "جملة أول ما تعدّي البوابة بتخلّيك عارف تبدأ منين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u2.l4.quiz",
+    "lessonId": "arabic.prep2.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which word ends in tied taa?",
+          "ar": "أي كلمة تنتهي بتاء مربوطة؟",
+          "arz": "أنهي كلمة آخرها تاء مربوطة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "نباتات (plants)",
+              "ar": "نباتات",
+              "arz": "كلمة «نباتات»"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "قلمُه (his pen)",
+              "ar": "قلمُه",
+              "arz": "كلمة «قلمُه»"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "مزرعة (farm)",
+              "ar": "مزرعة",
+              "arz": "كلمة «مزرعة»"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The final letter of مزرعة is ة, unlike the open taa or the possessive haa in the other words.",
+          "ar": "تنتهي «مزرعة» بالحرف ة، بخلاف التاء المفتوحة وهاء الضمير في الكلمتين الأخريين.",
+          "arz": "آخر «مزرعة» ة، غير التاء المفتوحة وهاء الضمير في الكلمتين التانيين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u3.l1.quiz",
+    "lessonId": "arabic.prep2.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does Sami support trying first?",
+          "ar": "لماذا يؤيد سامي المحاولة أولًا؟",
+          "arz": "سامي موافق نجرب الأول ليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It makes the lesson shorter.",
+              "ar": "تجعل الحصة أقصر.",
+              "arz": "عشان الحصة تخلص أسرع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It shows where pupils get stuck.",
+              "ar": "تكشف المحاولة موضع التعثر.",
+              "arz": "عشان الطلبة يعرفوا وقفوا فين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stops pupils from asking questions.",
+              "ar": "تمنع الطلاب من طرح الأسئلة.",
+              "arz": "عشان الطلبة مايسألوش."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The reason is being able to identify the difficulty.",
+          "ar": "السبب هو القدرة على تحديد موضع الصعوبة.",
+          "arz": "السبب إن المحاولة بتخلّيهم يعرفوا المشكلة فين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u3.l2.quiz",
+    "lessonId": "arabic.prep2.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which part gives the result in the example?",
+          "ar": "أي جزء يقدّم جواب الشرط في المثال؟",
+          "arz": "أنهي جزء فيه نتيجة الشرط في المثال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "أمكنَهُ مراجعتُها (he could review them)",
+              "ar": "أمكنَهُ مراجعتُها",
+              "arz": "النتيجة: «أمكنَهُ مراجعتُها»."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "سجّلَ الباحثُ ملاحظاتِه (the researcher recorded his notes)",
+              "ar": "سجّلَ الباحثُ ملاحظاتِه",
+              "arz": "جزء تسجيل الملاحظات: «سجّلَ الباحثُ ملاحظاتِه»."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "إذا on its own",
+              "ar": "إذا وحدها",
+              "arz": "كلمة «إذا» لوحدها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The ability to review follows from recording the notes.",
+          "ar": "إمكان المراجعة نتيجة لتسجيل الملاحظات.",
+          "arz": "قدر يرجع للملاحظات عشان سجّلها الأول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u3.l3.quiz",
+    "lessonId": "arabic.prep2.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which inference best fits the evidence?",
+          "ar": "أي استنتاج يدعمه المثال؟",
+          "arz": "أنهي استنتاج الدليل ده بيدعمه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mariam never reads stories.",
+              "ar": "لا تقرأ مريم القصص قط.",
+              "arz": "مريم عمرها ما بتقرا قصص."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mariam always gets the best marks.",
+              "ar": "تحصل مريم دائمًا على أعلى الدرجات.",
+              "arz": "مريم دايمًا بتجيب أعلى درجات."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The column encouraged Mariam to explore new words.",
+              "ar": "شجّع العمود مريم على اكتشاف معاني كلمات جديدة.",
+              "arz": "العمود شجّع مريم تدور على معاني كلمات جديدة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Record-keeping and looking up words support the narrow inference; the other claims have no stated evidence.",
+          "ar": "التدوين والبحث يدعمان الاستنتاج المحدد، ولا دليل مذكور للقولين الآخرين.",
+          "arz": "كتابة الكلمات والبحث عنها بيدعموا الاستنتاج المحدد، لكن مافيش حاجة بتثبت الكلام التاني."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep2.u3.l4.quiz",
+    "lessonId": "arabic.prep2.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which expression uses a jussive conditional particle?",
+          "ar": "أي تعبير يستعمل أداة شرط جازمة؟",
+          "arz": "أنهي تعبير فيه أداة شرط بتجزم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "المراجعة تقوّي الفهم. (Revision strengthens understanding.)",
+              "ar": "المراجعة تقوّي الفهم.",
+              "arz": "جملة عن المراجعة: «المراجعة تقوّي الفهم»."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "إنْ تُراجِعْ تَنتَبِهْ. (If you revise, you notice.)",
+              "ar": "إنْ تُراجِعْ تَنتَبِهْ.",
+              "arz": "مثال «إنْ»: «إنْ تُراجِعْ تَنتَبِهْ»."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "إذا راجعتَ انتبهتَ. (When you revised, you noticed.)",
+              "ar": "إذا راجعتَ انتبهتَ.",
+              "arz": "مثال «إذا»: «إذا راجعتَ انتبهتَ»."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "إنْ is jussive; إذا is non-jussive and the last option has no conditional particle.",
+          "ar": "«إنْ» تجزم، و«إذا» غير جازمة، ولا أداة شرط في التعبير الأخير.",
+          "arz": "«إنْ» بتجزم، و«إذا» مش بتجزم، وآخر مثال مافيهوش أداة شرط."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,746 @@
+[
+  {
+    "id": "arabic.prep2.u1.l1",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Listening: infer a civic value",
+      "ar": "استماع: استنتج قيمة من فعل",
+      "arz": "اسمع واعرف التصرّف بيدلّ على إيه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Support an inference with an action from a short account."
+      ],
+      "ar": [
+        "ادعم استنتاجك بفعل ورد في الحكاية."
+      ],
+      "arz": [
+        "هات من الحكاية تصرّف يثبت اللي استنتجته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Listen to a new fictional account: a pupil stayed after an event to help return borrowed chairs. A value is inferred from what the person does, rather than from a label such as “good.”",
+          "ar": "استمع إلى موقف من الخيال: بقيت تلميذة بعد الحفل لتردّ مع زملائها الكراسي المستعارة. نستدلّ على القيمة من الفعل، لا من وصف عام مثل «طيبة».",
+          "arz": "اسمع موقف من خيالنا: تلميذة فضلت بعد الحفلة تساعد زمايلها يرجّعوا الكراسي اللي استعاروها. بنعرف القيمة من التصرّف، مش من وصف عام زي «كويسة»."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Have someone read the fictional account once. Write the action you remember and a value it supports. Listen again to check that you did not add a detail.",
+          "ar": "اطلب من شخص قراءة الموقف مرة. دوّن الفعل الذي تذكرته والقيمة التي يدل عليها. أصغِ مرة أخرى لتتأكد أنك لم تضف تفصيلًا.",
+          "arz": "خلّي حد يقرأ الموقف مرة. اكتب التصرّف اللي افتكرته والقيمة اللي بيدل عليها. اسمع تاني عشان تتأكد إنك مازوّدتش تفصيلة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Returning shared property supplies evidence of responsibility.",
+          "ar": "ردّ ما استُعير للفعالية دليل على تحمّل المسؤولية.",
+          "arz": "لما ساعدت ترجّع الحاجة المستعارة، بيّن ده إنها بتتحمّل المسؤولية."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u1.l2",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "History reading: distinguish event from viewpoint",
+      "ar": "قراءة تاريخية: فرّق بين الحدث ووجهة النظر",
+      "arz": "في القراءة التاريخية فرّق بين الواقعة والرأي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find a statement a document could verify."
+      ],
+      "ar": [
+        "حدّد قولًا يمكن لوثيقة أن تثبته."
+      ],
+      "arz": [
+        "اختار جملة وثيقة تقدر تثبتها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Historical reading includes what happened and how someone evaluates it. A dated record can support a claim about the date, while a phrase like “the most inspiring” gives a judgment.",
+          "ar": "في القراءة التاريخية نفرّق بين ما وقع وكيف قيّمه شخص. وقد يسند سجل مؤرّخ قولًا عن الموعد، أما عبارة مثل «الأكثر إلهامًا» فتعبّر عن حكم.",
+          "arz": "في القراية التاريخية فيه اللي حصل، وفيه رأي الناس فيه. سجل عليه تاريخ ممكن يثبت الموعد، لكن تعبير زي «أكتر حاجة ملهمة» بيقول رأي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Imagine a school exhibition whose notice gives a date; a visitor says it was the best exhibit of the year. Write what a second source could check and what remains a personal judgment.",
+          "ar": "تخيّل معرضًا مدرسيًّا يذكر إعلانه تاريخ الافتتاح، ويصفه زائر بأنه أفضل معرض في السنة. حدّد ما يستطيع مصدر ثان التحقق منه وما يبقى حكمًا شخصيًّا.",
+          "arz": "تخيّل معرض مدرسة والإعلان كاتب يوم افتتاحه وزائر قال إنه أحسن معرض السنة. قول إيه اللي مصدر تاني يقدر يراجعه وإيه اللي يفضل رأي شخصي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The date is a checkable detail; enjoyment and rank need different kinds of evidence.",
+          "ar": "التاريخ معلومة يمكن التحقق منها، بخلاف الحكم على المتعة أو الأفضلية.",
+          "arz": "التاريخ معلومة تتراجع؛ الإعجاب وإنه الأحسن أحكام مش الصورة اللي تثبتها."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u1.l3",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Biography and inflected nouns",
+      "ar": "السيرة والاسم المعرب",
+      "arz": "السيرة والاسم اللي آخره بيتغيّر حسب موقعه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Track a recurring name as its Arabic sentence role changes."
+      ],
+      "ar": [
+        "تتبّع تغير آخر اسم معرب عند تغير موقعه."
+      ],
+      "arz": [
+        "شوف آخر الاسم المعرب بيتغيّر إزاي لما دوره في الجملة يتغيّر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A biography makes it clear who acted. In «حضرَ خالدٌ» and «قابلتُ خالدًا», the name refers to one person. Its ending changes because Khalid is the subject of the first verb and the object of the second.",
+          "ar": "توضح السيرة مَن قام بالفعل. في «حضرَ خالدٌ» و«قابلتُ خالدًا» يشير الاسم إلى الشخص نفسه، لكن آخره يتغير لأنه فاعل في الأولى ومفعول به في الثانية.",
+          "arz": "السيرة بتوضح مين عمل الفعل. «حضرَ خالدٌ» و«قابلتُ خالدًا» عن نفس الشخص، بس آخر الاسم اتغيّر عشان خالد فاعل في الأولى ومفعول به في التانية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write a fictional profile with «زيارة» as the topic. Use the same person’s name once as subject and once as object, and mark both endings.",
+          "ar": "اكتب نبذة خيالية عن زيارة، واستعمل اسم الشخص نفسه فاعلًا مرة ومفعولًا به مرة، واضبط آخره في الموضعين.",
+          "arz": "اكتب نبذة من خيالك عن زيارة وخلي اسم نفس الشخص فاعل مرة ومفعول به مرة. حط حركة الآخر في المثالين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The speaker does the meeting; Khalid is the person met.",
+          "ar": "تاء الفاعل تدل على المتكلم الذي قابل خالدًا، وخالد وقع عليه الفعل.",
+          "arz": "المتكلم هو اللي قابل، وخالد هو الشخص اللي المتكلم قابله."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u1.l4",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Poetry: a concrete image for belonging",
+      "ar": "الشعر: صورة حسية تعبّر عن الانتماء",
+      "arz": "في الشعر: عبّر عن الانتماء بصورة تتحسّ"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect a sensory detail to an emotion."
+      ],
+      "ar": [
+        "اربط تفصيلًا حسيًّا بشعور."
+      ],
+      "arz": [
+        "اربط حاجة تتحسّ بإحساس معيّن."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An image can make a feeling specific. In the original line «أعودُ فيملأُ قلبي دفئًا صوتُ بابِ الدارِ», a sound brings the speaker’s sense of home to life.",
+          "ar": "تجعل الصورة الشعور أكثر تحديدًا. في مثال من تأليفنا «أعودُ فيملأُ قلبي دفئًا صوتُ بابِ الدارِ» يستحضر الصوت الألفة بالبيت.",
+          "arz": "الصورة ممكن تخلي الإحساس أوضح. في مثال من عندنا «أعودُ فيملأُ قلبي دفئًا صوتُ بابِ الدارِ»، صوت الباب بيفكّر المتكلم بإحساس البيت."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write a short original line about belonging without using the word «الانتماء». Choose a smell, taste, or sound and explain what it suggests.",
+          "ar": "اكتب سطرًا أصيلًا عن الانتماء دون ذكر لفظ «الانتماء». اختر رائحة أو طعمًا أو صوتًا، وبيّن ما يوحي به.",
+          "arz": "اكتب سطر من عندك عن الانتماء من غير ما تقول كلمة «الانتماء». اختار ريحة أو طعم أو صوت واشرح بيوحي بإيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The sound is heard; familiarity is the feeling it may suggest.",
+          "ar": "الصوت مسموع، والألفة شعور قد يوحي به الصوت.",
+          "arz": "الصوت بنسمعه؛ أُلفة البيت هي الإحساس اللي الصوت ممكن يوصّله."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u2.l1",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Listening: record a conservation detail",
+      "ar": "استماع: سجّل تفصيلًا عن رعاية البيئة",
+      "arz": "اسمع وسجّل تفصيلة عن حماية البيئة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Capture one accurate detail from a short spoken account."
+      ],
+      "ar": [
+        "التقط تفصيلًا دقيقًا من خبر مسموع قصير."
+      ],
+      "arz": [
+        "افتكر تفصيلة صحيحة من خبر سمعته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Original read-aloud: the garden group covered the soil beside the seedlings with dry leaves to help the soil retain moisture. Separate the action from its purpose.",
+          "ar": "مثال للقراءة المسموعة: غطّى فريق الحديقة التربة بجوار الشتلات بأوراق جافة لتحتفظ التربة بالرطوبة. فرّق بين الفعل والغرض منه.",
+          "arz": "نص صغير للقراءة بصوت: فريق الجنينة غطّى التراب جنب الشتلات بورق شجر ناشف عشان التربة تفضل رطبة. فرّق بين اللي عملوه والسبب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Ask someone to read the example without showing it. Note the material and its purpose; check both by listening a second time.",
+          "ar": "اطلب من شخص قراءة المثال دون عرضه عليك. اكتب المادة المستخدمة وغرضها، ثم تحقق منهما عند الاستماع ثانية.",
+          "arz": "خلّي حد يقرا المثال من غير ما يورّيهولك. اكتب استخدموا إيه وليه، وبعدها اسمع تاني وراجع الاتنين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The material named in the account is dry leaves, not the moisture they help preserve.",
+          "ar": "المادة المذكورة هي الأوراق الجافة، أما الرطوبة فهي ما تساعد على الاحتفاظ به.",
+          "arz": "المادة اللي استخدموها ورق شجر ناشف؛ الرطوبة هي اللي كانوا عايزين يحافظوا عليها."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u2.l2",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Persuade with a feasible request",
+      "ar": "أقنع بطلب قابل للتنفيذ",
+      "arz": "اقنع اللي قدامك بطلب ينفع يتعمل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Support a concrete environmental request with a reason."
+      ],
+      "ar": [
+        "اسند طلبًا بيئيًّا محددًا بسبب."
+      ],
+      "arz": [
+        "ادعم طلب واضح عشان البيئة بسبب مقنع."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A persuasive speech tells listeners what they can do and gives a reason. A concrete request is easier to act on than a vague call for change.",
+          "ar": "تبيّن الكلمة الإقناعية للسامعين ما يستطيعون فعله وتقدّم سببًا. ويسهل تنفيذ اقتراح محدد أكثر من الاستجابة لدعوة مبهمة.",
+          "arz": "الكلمة المقنعة بتقول للناس يعملوا إيه وليه. ولما الطلب يبقى محدد، تنفيذه أسهل من كلام عام عن التغيير."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write a two-sentence speech to your class about reducing discarded paper. Suggest an action they can take before recycling and explain its benefit.",
+          "ar": "اكتب خطابًا من جملتين لصفّك عن تقليل الورق الملقى. اقترح فعلًا قبل التدوير واذكر فائدته.",
+          "arz": "اكتب كلمة من جملتين للفصل عن تقليل الورق اللي بنرميه. اقترح حاجة تتعمل قبل التدوير وقول فايدتها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Using the blank side is a clear action; needing fewer new sheets is its stated benefit.",
+          "ar": "استعمال الوجه الفارغ إجراء واضح، وتقليل الحاجة إلى ورق جديد فائدته المذكورة.",
+          "arz": "الكتابة على الضهر خطوة واضحة، وفايدتها إننا نحتاج ورق جديد أقل."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u2.l3",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Describe a place with a clear viewpoint",
+      "ar": "صف مكانًا من موضع واضح",
+      "arz": "اوصف المكان وخلّي القارئ عارف إنت واقف فين"
+    },
+    "learningObjectives": {
+      "en": [
+        "Guide a reader through a scene using spatial order."
+      ],
+      "ar": [
+        "أرشد القارئ في المشهد بترتيب مكاني."
+      ],
+      "arz": [
+        "خلّي اللي بيقرا يمشي بعينه في المكان بترتيب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Start from a named spot and move from near to far or from one side to the other. The order helps a reader build a mental map.",
+          "ar": "ابدأ من موضع مسمّى وتحرك من القريب إلى البعيد أو من جانب إلى آخر. يساعد الترتيب القارئ على تخيّل المشهد.",
+          "arz": "ابدأ من نقطة معروفة وامشي من القريب للبعيد أو من ناحية للتانية. الترتيب بيساعد اللي بيقرا يتخيل شكل المكان."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Describe an imaginary oasis from its entrance. Place a bench nearby and palms farther away without making factual claims about a real town.",
+          "ar": "صف واحة خيالية من مدخلها. ضع مقعدًا قريبًا ونخيلًا في البعيد، دون ادعاء معلومات عن مدينة حقيقية.",
+          "arz": "اوصف واحة خيالية من عند المدخل. خلّي كرسي قريب ونخل أبعد من غير ما تقول معلومات عن مدينة حقيقية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Just inside the gate gives the reader a reference point.",
+          "ar": "تجعل عبارة بعد البوابة مباشرةً المدخل نقطة مرجعية.",
+          "arz": "جملة أول ما تعدّي البوابة بتخلّيك عارف تبدأ منين."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u2.l4",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "Rural scene and tied taa",
+      "ar": "مشهد ريفي والتاء المربوطة",
+      "arz": "وصف الريف والتاء المربوطة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish final ة, ت and ه using connected speech and meaning."
+      ],
+      "ar": [
+        "ميّز بين ة وت وهاء الآخر بالنطق في الوصل والمعنى."
+      ],
+      "arz": [
+        "فرّق بين ة وت وه في آخر الكلمة بالنطق وهي متوصلة باللي بعدها وبالمعنى."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In «حديقةُ القرية» the end of «حديقة» is pronounced as a taa in connected formal speech. The open taa in «نباتات» stays a taa; «ـه» in «كتابُهُ» is a pronoun, not taa.",
+          "ar": "في «حديقةُ القرية» تنطق تاء «حديقة» تاءً عند الوصل. وتبقى تاء «نباتات» تاءً، أما هاء «كتابُهُ» فضمير وليست تاءً.",
+          "arz": "في «حديقةُ القرية» وإنت بتقرا بالفصحى على الوصل آخر «حديقة» بيتنطق تاء. وفي «نباتات» التاء مفتوحة، إنما آخر «كتابُهُ» هاء ضمير."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write a line describing a field and include one noun ending in ة and one ending in ت. Read both in connected speech.",
+          "ar": "اكتب سطرًا يصف حقلًا، وضمّنه اسمًا آخره ة وآخر ينتهي بتاء مفتوحة. اقرأهما في الوصل.",
+          "arz": "اكتب سطر عن حقل وحط اسم آخره ة واسم آخره ت مفتوحة. اقرا الكلمتين وهم متوصلين بالكلام."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The final letter of مزرعة is ة, unlike the open taa or the possessive haa in the other words.",
+          "ar": "تنتهي «مزرعة» بالحرف ة، بخلاف التاء المفتوحة وهاء الضمير في الكلمتين الأخريين.",
+          "arz": "آخر «مزرعة» ة، غير التاء المفتوحة وهاء الضمير في الكلمتين التانيين."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u3.l1",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Listening: separate agreement and reasons",
+      "ar": "استماع: ميّز الموافقة من أسبابها",
+      "arz": "اسمع الرأي وافصل بين الموافقة والسبب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify a reason a speaker actually gives."
+      ],
+      "ar": [
+        "حدّد السبب الذي ذكره المتحدث فعلًا."
+      ],
+      "arz": [
+        "طلّع السبب اللي المتكلم قاله فعلًا."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Original read-aloud: Sami agrees that pupils should try a problem before hearing the solution, because trying first helps them tell where they are stuck. Agreement is his position; finding the sticking point is the reason.",
+          "ar": "مثال مسموع أصيل: يوافق سامي على محاولة الطلاب حلّ المسألة قبل سماع الحل، لأن المحاولة تكشف موضع التعثر. الموافقة موقفه، وكشف موضع التعثر سببه.",
+          "arz": "مثال من عندنا يتقري بصوت: سامي موافق إن الطلبة يجرّبوا المسألة قبل ما يسمعوا الحل، عشان المحاولة بتبيّن لهم هم وقفوا فين. دي موافقته وده السبب اللي قاله."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Listen and write the position in one line and its reason in a second line, without supplying a reason of your own.",
+          "ar": "استمع واكتب الموقف في سطر وسببه في سطر آخر دون إضافة سبب من عندك.",
+          "arz": "اسمع واكتب الرأي في سطر والسبب في سطر تاني، من غير ما تزود سبب من عندك."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The reason is being able to identify the difficulty.",
+          "ar": "السبب هو القدرة على تحديد موضع الصعوبة.",
+          "arz": "السبب إن المحاولة بتخلّيهم يعرفوا المشكلة فين."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u3.l2",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Scientific profile and a non-jussive conditional",
+      "ar": "نبذة علمية وشرط غير جازم",
+      "arz": "نبذة علمية وشرط أداته مش بتجزم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use إذا to link a condition with its result in formal Arabic."
+      ],
+      "ar": [
+        "استعمل «إذا» لربط شرط بجوابه."
+      ],
+      "arz": [
+        "استخدم «إذا» عشان توصل الشرط بنتيجته بالفصحى."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In «إذا سجّلَ الباحثُ ملاحظاتِه، أمكنَهُ مراجعتُها» the first part names the condition and the second gives the outcome. إذا does not make the verbs jussive.",
+          "ar": "في «إذا سجّلَ الباحثُ ملاحظاتِه، أمكنَهُ مراجعتُها» يبيّن الجزء الأول الشرط ويذكر الثاني جوابه. «إذا» أداة شرط غير جازمة.",
+          "arz": "في «إذا سجّلَ الباحثُ ملاحظاتِه، أمكنَهُ مراجعتُها» أول جزء بيقول الشرط وبعده النتيجة. «إذا» أداة شرط مش بتجزم الفعلين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In an imaginary researcher profile, write a sentence with إذا about labelling notes and finding them later. Mark the result.",
+          "ar": "اكتب في نبذة عن باحثة خيالية جملة تبدأ بـ«إذا» عن عنونة الملاحظات والعثور عليها لاحقًا. حدّد جواب الشرط.",
+          "arz": "اكتب في نبذة عن باحثة من خيالك جملة بـ«إذا» عن تسمية الملاحظات عشان تلاقيها بعدين. علّم على النتيجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The ability to review follows from recording the notes.",
+          "ar": "إمكان المراجعة نتيجة لتسجيل الملاحظات.",
+          "arz": "قدر يرجع للملاحظات عشان سجّلها الأول."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u3.l3",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Reading: infer what a habit changes",
+      "ar": "قراءة: استنتج أثر عادة",
+      "arz": "من القراية اعرف العادة فرّقت في إيه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use a change in behaviour as evidence for an inference."
+      ],
+      "ar": [
+        "استدل بتغير السلوك على أثر العادة."
+      ],
+      "arz": [
+        "هات التغيّر اللي حصل في السلوك كدليل على أثر العادة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Original vignette: after reading a weekly magazine column, Mariam began noting unfamiliar words and looking them up. This supports a narrow inference about her interest in vocabulary, not a claim about all of her study habits.",
+          "ar": "موقف من تأليفنا: بعد متابعة عمود أسبوعي بدأت مريم تدوّن الكلمات الغريبة وتبحث عن معانيها. يدعم ذلك استنتاجًا محدودًا عن اهتمامها بالمفردات، لا حكمًا على كل عادات الدراسة لديها.",
+          "arz": "موقف من عندنا: بعد ما مريم بقت تقرا عمود أسبوعي بدأت تكتب الكلمات الغريبة وتدوّر على معناها. ده دليل على اهتمامها بالكلمات، لكن مش دليل على كل عادات مذاكرتها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write one sentence that starts with «يُرجّح أن» and cite the detail that supports it. Avoid claiming that you know how Mariam performs in every subject.",
+          "ar": "اكتب جملة تبدأ بـ«يُرجّح أن» واذكر التفصيل الداعم. لا تدّع معرفة أداء مريم في كل المواد.",
+          "arz": "اكتب جملة تبدأ بـ«يُرجّح أن» وقول إيه اللي سندها. ما تحكمش على مستوى مريم في كل المواد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Record-keeping and looking up words support the narrow inference; the other claims have no stated evidence.",
+          "ar": "التدوين والبحث يدعمان الاستنتاج المحدد، ولا دليل مذكور للقولين الآخرين.",
+          "arz": "كتابة الكلمات والبحث عنها بيدعموا الاستنتاج المحدد، لكن مافيش حاجة بتثبت الكلام التاني."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.prep2.u3.l4",
+    "subjectId": "arabic",
+    "gradeId": "prep-2",
+    "unitId": "arabic.prep2.u3",
+    "sortOrder": 4,
+    "title": {
+      "en": "Effort and a jussive conditional",
+      "ar": "الاجتهاد والشرط الجازم",
+      "arz": "الاجتهاد وأداة الشرط اللي بتجزم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify a jussive conditional and explain how the two parts fit."
+      ],
+      "ar": [
+        "تعرّف الشرط الجازم وبيّن صلة جزأيه."
+      ],
+      "arz": [
+        "حدّد الشرط الجازم واشرح الجزأين مرتبطين إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In «إنْ تُرتّبْ أفكارَكَ تُحسِنْ عرضَها»، إنْ makes both regular present-tense verbs jussive. The first verb gives the condition and the second gives its result.",
+          "ar": "في «إنْ تُرتّبْ أفكارَكَ تُحسِنْ عرضَها»، تجزم «إنْ» الفعلين المضارعين. الأول فعل الشرط والثاني جوابه.",
+          "arz": "في «إنْ تُرتّبْ أفكارَكَ تُحسِنْ عرضَها»، «إنْ» بتجزم الفعلين المضارعين. أول واحد هو الشرط والتاني نتيجته."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Write an original piece of advice with إنْ about practising a skill. For regular singular present-tense verbs, mark the final sukun on both verbs when appropriate.",
+          "ar": "اكتب نصيحة من تأليفك بـ«إنْ» عن ممارسة مهارة، واضبط آخر المضارعين الصحيحين بالسكون حيث يلزم.",
+          "arz": "اكتب نصيحة من عندك بـ«إنْ» عن التمرّن على مهارة. لو الفعلين مضارعين وآخرهم صحيح، حط السكون في مكانه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "إنْ is jussive; إذا is non-jussive and the last option has no conditional particle.",
+          "ar": "«إنْ» تجزم، و«إذا» غير جازمة، ولا أداة شرط في التعبير الأخير.",
+          "arz": "«إنْ» بتجزم، و«إذا» مش بتجزم، وآخر مثال مافيهوش أداة شرط."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.prep2.u3.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
