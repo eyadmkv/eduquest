@@ -31,6 +31,7 @@ import androidx.room.migration.Migration
         ProgressEventEntity::class,
         BadgeAwardEntity::class,
         AppSettingEntity::class,
+        ChallengeAttemptEntity::class,
     ],
     version = EduQuestDatabase.VERSION,
     exportSchema = true,
@@ -44,7 +45,7 @@ abstract class EduQuestDatabase : RoomDatabase() {
     abstract fun progressDao(): ProgressDao
 
     companion object {
-        const val VERSION = 2
+        const val VERSION = 3
         const val NAME = "eduquest.db"
 
         fun create(context: Context, name: String = NAME): EduQuestDatabase =
@@ -87,5 +88,25 @@ object EduQuestMigrations {
         }
     }
 
-    val ALL: Array<Migration> = arrayOf(MIGRATION_1_2)
+    /**
+     * Version 3 adds `challenge_attempt`, which records finished timed challenges and mastery
+     * checks. It is a new table and nothing existing is rewritten, so no learner row moves. An
+     * attempt is written only when it finishes, because an interrupted attempt is discarded
+     * rather than resumed (D-023), which is why there is no status column to leave mid-run.
+     */
+    val MIGRATION_2_3: Migration = object : Migration(2, 3) {
+        override fun migrate(db: androidx.sqlite.db.SupportSQLiteDatabase) {
+            db.execSQL(
+                "CREATE TABLE IF NOT EXISTS `challenge_attempt` (" +
+                    "`id` TEXT NOT NULL, `unitId` TEXT NOT NULL, `subjectId` TEXT NOT NULL, " +
+                    "`kind` TEXT NOT NULL, `startedAt` INTEGER NOT NULL, `finishedAt` INTEGER NOT NULL, " +
+                    "`limitSeconds` INTEGER NOT NULL, `elapsedSeconds` INTEGER NOT NULL, " +
+                    "`questionCount` INTEGER NOT NULL, `correctCount` INTEGER NOT NULL, " +
+                    "`wrongCount` INTEGER NOT NULL, `skippedCount` INTEGER NOT NULL, " +
+                    "`masteryMet` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+            )
+        }
+    }
+
+    val ALL: Array<Migration> = arrayOf(MIGRATION_1_2, MIGRATION_2_3)
 }

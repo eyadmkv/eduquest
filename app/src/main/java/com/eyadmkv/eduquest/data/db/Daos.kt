@@ -262,6 +262,19 @@ interface ProgressDao {
     @Query("SELECT * FROM attempt ORDER BY answeredAt DESC LIMIT :limit")
     fun recentAttempts(limit: Int): Flow<List<AttemptEntity>>
 
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insertChallengeAttempt(attempt: ChallengeAttemptEntity): Long
+
+    @Query("SELECT * FROM challenge_attempt WHERE unitId = :unitId ORDER BY finishedAt DESC")
+    fun challengeAttemptsForTopic(unitId: String): Flow<List<ChallengeAttemptEntity>>
+
+    /** True once the topic has ever been mastered; mastery is kept even if a later run is worse. */
+    @Query("SELECT COUNT(*) FROM challenge_attempt WHERE unitId = :unitId AND kind = 'MASTERY' AND masteryMet = 1")
+    fun masteryCountForTopic(unitId: String): Flow<Int>
+
+    @Query("SELECT COUNT(*) FROM challenge_attempt WHERE unitId = :unitId AND kind = 'TIMED'")
+    fun timedAttemptCountForTopic(unitId: String): Flow<Int>
+
     @Upsert
     suspend fun upsertSession(session: PracticeSessionEntity)
 

@@ -291,6 +291,35 @@ data class AttemptEntity(
     val attemptIndex: Int,
 )
 
+/**
+ * A finished challenge attempt.
+ *
+ * Only finished attempts are written (D-023): an attempt whose process died is discarded rather
+ * than resumed, so there is deliberately no "in progress" row to find and pick up. What is stored
+ * is the result, because mastery and progress have to survive the app being closed.
+ *
+ * The counts are stored rather than derived from the questions, so a later content update that
+ * changes a question cannot rewrite what the learner already scored.
+ */
+@Entity(tableName = "challenge_attempt")
+data class ChallengeAttemptEntity(
+    @PrimaryKey val id: String,
+    val unitId: String,
+    val subjectId: String,
+    /** [ChallengeKind] name: TIMED or MASTERY. */
+    val kind: String,
+    val startedAt: Long,
+    val finishedAt: Long,
+    val limitSeconds: Int,
+    val elapsedSeconds: Int,
+    val questionCount: Int,
+    val correctCount: Int,
+    val wrongCount: Int,
+    val skippedCount: Int,
+    /** Whether this attempt met the mastery threshold, false for timed challenges. */
+    val masteryMet: Boolean,
+)
+
 @Entity(tableName = "lesson_completion")
 data class LessonCompletionEntity(
     @PrimaryKey val lessonId: String,

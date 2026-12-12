@@ -95,6 +95,51 @@ class MigrationTest {
         }
     }
 
+    /**
+     * Version 3 adds the challenge attempt table. A database written by version 2 has no such
+     * table, and the upgrade has to leave the learner's existing rows alone while making the new
+     * table usable in the same pass.
+     */
+    @Test
+    fun versionTwoRowsSurviveTheUpgradeToVersionThreeAndChallengesCanBeRecorded() {
+        helper.createDatabase(TEST_DB, 2).use { v2 ->
+            v2.execSQL(
+                """
+                INSERT INTO lesson_completion (lessonId, firstCompletedAt, lastCompletedAt, completionCount)
+                VALUES ('eduquest.sample.prep1.core:math.prep1.fractions.lesson-01', 1700000000000, 1700000000000, 2)
+                """.trimIndent(),
+            )
+        }
+
+        val v3 = helper.runMigrationsAndValidate(TEST_DB, 3, true, *EduQuestMigrations.ALL)
+
+        v3.query("SELECT lessonId, completionCount FROM lesson_completion").use { cursor ->
+            assertTrue("the completed lesson should survive the upgrade", cursor.moveToFirst())
+            assertEquals(2, cursor.getInt(1))
+        }
+
+        // The new table is there and takes a finished attempt: this is the write the challenge
+        // result performs, and it has to work on an upgraded database and not only on a fresh one.
+        v3.execSQL(
+            """
+            INSERT INTO challenge_attempt (
+                id, unitId, subjectId, kind, startedAt, finishedAt, limitSeconds, elapsedSeconds,
+                questionCount, correctCount, wrongCount, skippedCount, masteryMet
+            ) VALUES (
+                'attempt-1', 'unit:fractions', 'subject:math', 'MASTERY', 1700000000000, 1700000300000,
+                450, 300, 10, 8, 1, 1, 1
+            )
+            """.trimIndent(),
+        )
+        v3.query("SELECT kind, correctCount, masteryMet FROM challenge_attempt").use { cursor ->
+            assertTrue("the attempt should be readable after the upgrade", cursor.moveToFirst())
+            assertEquals("MASTERY", cursor.getString(0))
+            assertEquals(8, cursor.getInt(1))
+            assertEquals(1, cursor.getInt(2))
+            assertEquals("one attempt", 1, cursor.count)
+        }
+    }
+
     private companion object {
         const val TEST_DB = "migration-test.db"
     }
