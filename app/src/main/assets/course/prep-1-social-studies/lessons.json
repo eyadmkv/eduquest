@@ -1,0 +1,684 @@
+[
+  {
+    "id": "history.prep1.u1.l1",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Africa: location and geographical exploration",
+      "ar": "قارة إفريقيا (الموقع والكشوف الجغرافية)",
+      "arz": "موقع إفريقيا ورحلات استكشافها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use a map to compare absolute and relative location."
+      ],
+      "ar": [
+        "استخدم الخريطة لمقارنة الموقع الفلكي والجغرافي."
+      ],
+      "arz": [
+        "استعمل الخريطة عشان تفرّق مكان القارة بالإحداثيات وعن اللي جنبها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Absolute location uses latitude and longitude. Relative location describes a place in relation to nearby features. Africa straddles the equator and has the Atlantic Ocean to its west, the Indian Ocean to its southeast and the Mediterranean Sea to its north.",
+          "ar": "يستخدم الموقع الفلكي دوائر العرض وخطوط الطول. ويصف الموقع النسبي المكان بالنسبة إلى ما يجاوره. تمتد إفريقيا شمال خط الاستواء وجنوبه، ويحدها الأطلسي غربًا والهندي جنوب شرقها والمتوسط شمالًا.",
+          "arz": "الموقع الفلكي بدوائر العرض وخطوط الطول. والنسبي بنوصف المكان بالنسبة للي حواليه. إفريقيا على الناحيتين من خط الاستواء؛ الأطلسي غربها، والهندي ناحية الجنوب الشرقي، والمتوسط شمالها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A route drawn around Africa tells you where someone traveled. It does not establish that no people knew that coast already. Read which traveler, date and evidence the map represents.",
+          "ar": "يوضح مسار مرسوم حول إفريقيا طريق رحلة، لكنه لا يثبت أن الساحل كان مجهولًا لسكانه. حدّد صاحب الرحلة وتاريخها ودليلها في الخريطة.",
+          "arz": "خط رحلة حوالين إفريقيا يورّيك الرحالة مشي منين، مش معناه إن الساحل ماكانش معروف للي عايشين فيه. شوف الخريطة لمين وإمتى وإيه دليلها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The sea is located using a nearby continent, not an angular coordinate.",
+          "ar": "نُسب موضع البحر إلى قارة مجاورة لا إلى إحداثي زاوي.",
+          "arz": "الجملة حدّدت البحر من مكانه جنب القارة، مش بدرجات على الخريطة."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "history.prep1.u1.l2",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Landforms of Africa",
+      "ar": "مظاهر سطح قارة إفريقيا",
+      "arz": "شكل سطح إفريقيا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify uplands, plains and valleys from terrain clues."
+      ],
+      "ar": [
+        "ميّز المرتفعات والسهول والأودية من قرائن السطح."
+      ],
+      "arz": [
+        "فرّق بين المرتفعات والسهول والوديان من شكل الأرض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A mountain rises steeply, a plateau is relatively level at an elevation, and a plain has relatively little relief. River valleys often create lower corridors between higher land. These features can affect travel, settlement and water use.",
+          "ar": "يرتفع الجبل بانحدار واضح، والهضبة سطح مرتفع مستوٍ نسبيًّا، والسهل قليل التضرس نسبيًّا. وقد تكوّن الأودية النهرية ممرات منخفضة بين المرتفعات. وتؤثر هذه المظاهر في النقل والاستقرار واستخدام المياه.",
+          "arz": "الجبل عالي وميوله شديدة، والهضبة مرتفعة وسطحها مستوي نسبيًّا، والسهل تضاريسه قليلة. وادي النهر ممكن يبقى ممر أوطى بين أرض عالية. شكل الأرض يفرق في السفر والسكن واستخدام الماية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "On a map of eastern Africa, higher land can lie close to a long valley. Compare elevation symbols before judging how hard it is to cross. A straight line is not automatically the easiest path.",
+          "ar": "في خريطة شرق إفريقيا قد تجاور المرتفعات واديًا طويلًا. قارن رموز الارتفاع قبل تقدير صعوبة العبور. فالخط المستقيم ليس بالضرورة أيسر طريق.",
+          "arz": "على خريطة شرق إفريقيا ممكن تلاقي مرتفعات جنب وادي طويل. قارن علامات الارتفاع قبل ما تقول الطريق سهل. الخط المستقيم مش لازم يبقى أسهل سكة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A plateau combines elevation with a comparatively level surface.",
+          "ar": "تجمع الهضبة بين الارتفاع والاستواء النسبي.",
+          "arz": "الهضبة عالية وفي نفس الوقت سطحها مستوي نسبيًّا."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "history.prep1.u1.l3",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "The Nile and ancient African civilizations",
+      "ar": "نهر النيل والحضارات القديمة في إفريقيا",
+      "arz": "النيل والحضارات القديمة في إفريقيا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a river supported settlement and linked communities."
+      ],
+      "ar": [
+        "فسّر أثر النهر في الاستقرار وربط الجماعات."
+      ],
+      "arz": [
+        "اشرح النهر ساعد الناس تستقر وتتواصل إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The Nile basin links several regions. A river can supply water, create fertile land in some places and serve as a travel corridor. Ancient communities along it developed their own institutions and also exchanged goods and ideas.",
+          "ar": "يربط حوض النيل أقاليم عدة. يمد النهر بالماء وقد يكوّن أرضًا خصبة ويتيح طريقًا للانتقال. وقد طوّرت جماعاته القديمة نظمها وتبادلت السلع والأفكار.",
+          "arz": "حوض النيل رابط مناطق كتير. النهر بيوفر ماية وممكن يعمل أرض خصبة ويبقى طريق للمواصلات. المجتمعات القديمة على طوله كان لها نظمها وبتتبادل سلع وأفكار."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare a settlement by a channel and another far from reliable water. The channel can help explain farming or travel, but use artifacts or records to support a claim of trade between them.",
+          "ar": "قارن مستوطنة قرب مجرى وأخرى بعيدة عن ماء منتظم. قد يساعد المجرى في تفسير الزراعة والسفر، لكن إثبات التبادل يحتاج آثارًا أو سجلات.",
+          "arz": "قارن مكان ناس عايشة جنب مجرى ومكان تاني بعيد عن ماية منتظمة. المجرى يساعدك تفسر الزراعة أو السفر، بس التجارة بينهم محتاجة آثار أو سجلات."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A dated find can link the sites in a way a color or a name cannot.",
+          "ar": "يربط اللقى المؤرَّخ الموقعين على نحو لا يثبته لون أو اسم.",
+          "arz": "القطعة اللي تاريخها معروف ممكن تربط المكانين، مش اللون ولا الاسم."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "history.prep1.u2.l1",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Old Kingdom: the pyramid builders",
+      "ar": "عصر الدولة القديمة (عصر بناة الأهرام)",
+      "arz": "الدولة القديمة وأيام بناء الأهرام"
+    },
+    "learningObjectives": {
+      "en": [
+        "Infer what a large building project required without overreading it."
+      ],
+      "ar": [
+        "استدل على متطلبات البناء الكبير دون تحميل الدليل أكثر مما يحتمل."
+      ],
+      "arz": [
+        "استنتج المشروع الكبير كان محتاج إيه من غير مبالغة في الدليل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The Old Kingdom is closely associated with major pyramid building. Monuments can show planning, supply and skilled work, but reading the monument alone cannot tell you every worker’s life story. Evidence from dwellings and tools answers different questions.",
+          "ar": "ترتبط الدولة القديمة ببناء أهرام كبيرة. تكشف الآثار عن التخطيط والإمداد والعمل المتخصص، لكن المبنى وحده لا يروي حياة كل عامل. وتجيب المساكن والأدوات عن أسئلة أخرى.",
+          "arz": "الدولة القديمة مرتبطة ببناء أهرامات كبيرة. الأثر يورّي إن فيه تخطيط وإمداد ومهارة، بس المبنى لوحده مش حكاية حياة كل عامل. بيوت العمال وأدواتهم ممكن تجاوب أسئلة تانية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If a building uses many stone blocks, ask where the stone came from and how workers were supplied. Tool marks provide clues about work; they do not name individual workers.",
+          "ar": "إذا كثر الحجر في البناء فاسأل عن مصدره وكيف أُمِّن الإمداد للعاملين. وتكشف علامات الأدوات عن العمل دون أن تسمي من قام به.",
+          "arz": "لو المبنى مبني بحجارة كتير، اسأل جات منين والعمال كانوا بيتزوّدوا بإيه. علامات الأدوات تقول حاجة عن طريقة الشغل، مش أسامي اللي اشتغلوا."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Scale supports a claim of coordination, not specific claims with no evidence.",
+          "ar": "يدعم الحجم استنتاج التنسيق، لا ادعاءات مفصلة بلا دليل.",
+          "arz": "المشروع الكبير دليل على التنظيم، مش على تفاصيل مافيش دليل عليها."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "history.prep1.u2.l2",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Middle Kingdom: economic prosperity",
+      "ar": "عصر الدولة الوسطى (عصر الرخاء الاقتصادي)",
+      "arz": "الدولة الوسطى والرخاء الاقتصادي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect water management, production and trade."
+      ],
+      "ar": [
+        "صِل بين إدارة المياه والإنتاج والتجارة."
+      ],
+      "arz": [
+        "اربط تنظيم الماية بالإنتاج والتجارة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A stable administration can organize projects such as water management and help goods move. The Middle Kingdom is often studied through reunification, farming and trade as well as changes in political power.",
+          "ar": "قد تنظّم الإدارة المستقرة مشروعات الماء وتسهّل انتقال السلع. ويُدرس عصر الدولة الوسطى من خلال إعادة الوحدة والزراعة والتجارة، إلى جانب تغيّر السلطة.",
+          "arz": "الإدارة المستقرة تقدر تنظّم شغل الماية وتسهّل نقل السلع. والدولة الوسطى بندرس فيها رجوع الوحدة والزراعة والتجارة، مع اللي اتغيّر في الحكم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A canal that carries water to more land could support more farming. To show an actual increase in production, look for additional evidence such as records of crops or storage.",
+          "ar": "قد تساعد قناة توصل الماء إلى أراضٍ إضافية على زيادة الزراعة. ولإثبات ارتفاع الإنتاج بالفعل، ابحث عن سجل للمحاصيل أو قرينة من التخزين.",
+          "arz": "قناة توصل الماية لأرض زيادة ممكن تساعد الزراعة. لو هتقول الإنتاج زاد فعلًا، هات كمان سجل للمحصول أو دليل من أماكن التخزين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Comparable records show an actual change rather than a possible one.",
+          "ar": "تظهر السجلات القابلة للمقارنة تغيرًا وقع بالفعل لا تغيرًا محتملًا.",
+          "arz": "الأرقام اللي تتقارن بتبيّن التغيير حصل فعلًا ولا كان مجرد احتمال."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "history.prep1.u2.l3",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "New Kingdom: military prominence",
+      "ar": "عصر الدولة الحديثة (عصر المجد الحربي)",
+      "arz": "الدولة الحديثة وقوتها العسكرية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare military expansion with trade and diplomacy as forms of contact."
+      ],
+      "ar": [
+        "قارن التوسع العسكري بالتجارة والدبلوماسية بوصفها صورًا للاتصال."
+      ],
+      "arz": [
+        "فرّق بين التوسع بالحرب والاتصال بالتجارة أو الاتفاقات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In the New Kingdom, military power shaped Egypt’s relations beyond its borders. Trade, diplomacy and travel were other kinds of contact. A trade record and a military monument document different activities, even when they mention the same region.",
+          "ar": "في الدولة الحديثة أثّرت القوة العسكرية في علاقات مصر خارج حدودها. وكانت التجارة والدبلوماسية والسفر صورًا أخرى للاتصال. يوثّق سجل التبادل والأثر العسكري نشاطين مختلفين ولو ذكرا الإقليم نفسه.",
+          "arz": "في الدولة الحديثة كان للقوة العسكرية تأثير على علاقة مصر باللي برّه حدودها. وكان فيه اتصال بالتجارة والاتفاقات والسفر. سجل السلع والأثر العسكري بيحكوا عن نشاطين مختلفين حتى لو نفس المنطقة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare a list of goods brought from a journey with a monument celebrating a battle. The first helps study exchange; the second needs attention to who commissioned the account and why.",
+          "ar": "قارن قائمة سلع جُلبت في رحلة بأثر يحتفي بمعركة. تساعد الأولى في دراسة التبادل، وفي الثاني اسأل من أمر بتسجيله ولماذا.",
+          "arz": "قارن ليستة سلع جت من رحلة بأثر بيحتفل بمعركة. الليستة تساعدك تفهم التبادل. الأثر اسأل مين طلب كتابته وكان عايزه ليه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A recorded inventory directly names goods connected to the journey.",
+          "ar": "يسمّي الجرد الموثق السلع المرتبطة بالرحلة مباشرة.",
+          "arz": "سجل الجرد بيقول السلع إيه وكانت مرتبطة برحلة أنهي."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "history.prep1.u3.l1",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "African forest systems: tropical rainforests and Mediterranean forests",
+      "ar": "نظم الغابات في إفريقيا (الغابات المدارية المطيرة وغابات البحر المتوسط)",
+      "arz": "غابات إفريقيا المطيرة وغابات البحر المتوسط"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare forests by climate and vegetation."
+      ],
+      "ar": [
+        "قارن الغابات بحسب المناخ والنبات."
+      ],
+      "arz": [
+        "قارن الغابات من الجو والنباتات اللي فيها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Tropical rainforests in places such as the Congo Basin stay warm and receive abundant rainfall. Mediterranean forest and shrub areas experience a dry summer and wetter cool season. Plants in each reflect the conditions they face.",
+          "ar": "تظل الغابات المدارية المطيرة في أماكن مثل حوض الكونغو دافئة وتتلقى مطرًا غزيرًا. وفي نظم غابات وشجيرات المتوسط يشتد الجفاف صيفًا ويزيد المطر في الموسم الأبرد. وتلائم النباتات الظروف المحيطة بها.",
+          "arz": "الغابات المطيرة زي اللي في حوض الكونغو دافية ومطرها كتير. وفي غابات وشجيرات المتوسط الصيف أنشف والفصل الأبرد أمطر. نبات كل بيئة مناسب للظروف اللي فيها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A plant in a summer-dry area may have tough leaves that limit water loss. A dense rainforest canopy, on the other hand, creates shade near the ground.",
+          "ar": "قد يكون لنبات في بيئة جافة صيفًا أوراق متينة تحد من فقد الماء. أما الغطاء الكثيف في الغابة المطيرة فيكوّن ظلًّا قرب الأرض.",
+          "arz": "نبات في مكان ناشف في الصيف ممكن يبقى له ورق جامد يساعده مايفقدش ماية كتير. إنما سقف الغابة المطيرة الكثيف يعمل ضل قريب من الأرض."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Mediterranean climate typically has a dry summer and receives more rain in the cooler season.",
+          "ar": "يمتاز مناخ المتوسط عادة بجفاف الصيف وزيادة المطر في الموسم الأبرد.",
+          "arz": "في مناخ المتوسط، الصيف غالبًا ناشف والمطر أكتر في الوقت الأبرد."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "history.prep1.u3.l2",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "African grasslands and hot deserts",
+      "ar": "نظم الحشائش (الحارة والمعتدلة) والصحاري الحارة في إفريقيا",
+      "arz": "الحشائش في المناطق الحارة والمعتدلة والصحاري الحارة في إفريقيا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use rainfall and temperature patterns to distinguish grasslands and deserts."
+      ],
+      "ar": [
+        "استدل بالمطر والحرارة على الفرق بين الحشائش والصحاري."
+      ],
+      "arz": [
+        "فرّق الحشائش من الصحرا من المطر والحرارة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Tropical grasslands can have a wet season and a dry season, with grasses and scattered trees. Temperate grasslands experience cooler seasons; hot deserts receive little rain. These conditions influence vegetation and grazing.",
+          "ar": "قد يكون للحشائش الحارة موسم مطير وآخر جاف، وتنمو بها أعشاب وأشجار متناثرة. وتشهد الحشائش المعتدلة فصولًا أبرد، فيما تقل أمطار الصحاري الحارة. وتؤثر الظروف في الغطاء النباتي والرعي.",
+          "arz": "الحشائش الحارة ممكن يبقى فيها موسم مطر وموسم جفاف، وأعشاب وشجر متفرق. الحشائش المعتدلة فيها فصول أبرد. الصحرا الحارة مطرها قليل. الظروف دي بتأثر في النبات والرعي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two sites are hot, but one gets seasonal rains and supports tall grasses while the other has sparse plants most of the year. Heat alone does not distinguish them.",
+          "ar": "موقعان حاران، إلا أن أحدهما يتلقى أمطارًا موسمية تدعم أعشابًا طويلة، والآخر قليل النبات معظم العام. لا تميّز الحرارة وحدها بينهما.",
+          "arz": "مكانين حر، بس واحد المطر بينزل عليه في موسم فيطلع أعشاب طويلة، والتاني نباته قليل أغلب السنة. الحر لوحده مايفرّقش بينهم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Water availability and its timing help explain where grasses can grow.",
+          "ar": "يساعد توفر الماء وتوقيته على تفسير مواضع نمو الحشائش.",
+          "arz": "كمية الماية ووقتها يفسروا الحشائش تقدر تنمو فين."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "history.prep1.u3.l3",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Aquatic ecosystems in Africa",
+      "ar": "النظم البيئية المائية في إفريقيا",
+      "arz": "البيئات المائية في إفريقيا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare freshwater and marine habitats and their pressures."
+      ],
+      "ar": [
+        "قارن بيئات الماء العذب والبحر وما يضغط عليها."
+      ],
+      "arz": [
+        "فرّق بين بيئات الماية العذبة والبحر وإيه اللي بيهددهم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Lakes and rivers can support freshwater ecosystems, while reefs and other coastal systems often depend on saltwater conditions. Some habitats mix fresh and salty water. Pollution or changes to water flow can disturb the organisms that rely on a site.",
+          "ar": "تدعم البحيرات والأنهار نظمًا عذبة، وتعتمد الشعاب وغيرها من البيئات الساحلية على ظروف الماء المالح. وتختلط المياه في بعض البيئات. وقد يضر التلوث أو تغيّر الجريان بالكائنات المعتمدة على الموقع.",
+          "arz": "البحيرات والأنهار ممكن تبقى بيئات ماية عذبة، والشعاب وبيئات ساحلية كتير محتاجة ماية مالحة. فيه أماكن المايتين بيختلطوا. التلوث أو تغيّر حركة الماية ممكن يضر الكائنات اللي معتمدة على المكان."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A lake shoreline and a Red Sea reef differ in salinity and water conditions. Collect comparable observations before assuming that protecting one requires the same actions as protecting the other.",
+          "ar": "يختلف شاطئ بحيرة عن شعاب البحر الأحمر في الملوحة وظروف الماء. اجمع مشاهدات قابلة للمقارنة قبل افتراض تماثل وسائل الحماية.",
+          "arz": "شاطئ بحيرة غير شعاب البحر الأحمر في ملوحة وظروف الماية. اجمع ملاحظات ينفع تقارنها قبل ما تفترض إن نفس الحماية تنفع للاتنين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Salinity measures dissolved salts and typically differs sharply between these habitats.",
+          "ar": "تقيس الملوحة الأملاح الذائبة، وغالبًا تختلف بوضوح بين البيئتين.",
+          "arz": "الملوحة بتقيس الأملاح الدايبة، وغالبًا فرقها واضح بين البيئتين."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "history.prep1.u4.l1",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "The spread of Islam in Africa",
+      "ar": "انتشار الإسلام في إفريقيا",
+      "arz": "إزاي انتشر الإسلام في مناطق من إفريقيا؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare different routes and contexts of religious spread."
+      ],
+      "ar": [
+        "قارن مسارات وسياقات مختلفة للانتشار الديني."
+      ],
+      "arz": [
+        "فرّق بين طرق انتشار الدين وظروفها من مكان للتاني."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Islam spread in African regions over many centuries. Routes, traders, scholars and rulers had roles that varied by place and period. A route map helps trace contact but does not show when every community accepted a religion.",
+          "ar": "انتشر الإسلام في أقاليم إفريقية عبر قرون عدة. وتفاوتت أدوار الطرق والتجار والعلماء والحكام باختلاف المكان والزمان. تبيّن خريطة المسار إمكان الاتصال، لا توقيت قبول كل جماعة للدين.",
+          "arz": "الإسلام انتشر في مناطق من إفريقيا على مدار قرون. دور طرق السفر والتجار والعلماء والحكّام اختلف من مكان ووقت للتاني. الخريطة تورّيك الاتصال، مش كل جماعة اعتنقت الدين إمتى."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare a coastal trade town and an inland market town. Even when both connect to long-distance routes, use dated local records to see how the contacts differed.",
+          "ar": "قارن مدينة تجارة ساحلية وسوقًا في الداخل. حتى إذا اتصلتا بطرق بعيدة، استخدم سجلات محلية مؤرَّخة لتتبّع اختلاف الاتصال.",
+          "arz": "قارن مدينة تجارة على الساحل بسوق جوّه القارة. حتى لو الاتنين متصلين برحلات بعيدة، دوّر على سجلات تاريخها معروف عشان تفهم الفرق."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A route supports contact; it cannot by itself establish acceptance or dates.",
+          "ar": "الطريق دليل على إمكان الاتصال ولا يثبت وحده القبول أو توقيته.",
+          "arz": "الطريق دليل إن التواصل كان ممكن، مش إن الكل قبل الدين ولا اليوم اللي حصل فيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "history.prep1.u4.l2",
+    "subjectId": "history",
+    "gradeId": "prep-1",
+    "unitId": "history.prep1.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Egypt’s cultural role in Africa",
+      "ar": "دور مصر الحضاري في قارة إفريقيا",
+      "arz": "دور مصر الثقافي في إفريقيا"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify how study, trade and travel can link societies."
+      ],
+      "ar": [
+        "حدّد كيف يربط التعلم والتجارة والسفر بين المجتمعات."
+      ],
+      "arz": [
+        "وضّح إزاي التعليم والتجارة والسفر بيربطوا الناس ببعض."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Medieval links between Egypt and other parts of Africa included commerce, travel and scholarship. Al-Azhar was a centre of learning. Education can connect places when students and teachers carry knowledge in more than one direction.",
+          "ar": "شملت صلات مصر بأقاليم إفريقية في العصور الوسطى التجارة والسفر والدرس. وكان الأزهر مركزًا للعلم. وقد يربط التعليم بين الأماكن حين ينتقل الطلاب والمعلمون بالمعرفة في اتجاهات متعددة.",
+          "arz": "مصر ومناطق تانية في إفريقيا اتربطوا أيام العصور الوسطى بالتجارة والسفر والعلم. الأزهر كان مركز للتعلم. الطلبة والمدرسين ممكن ينقلوا المعرفة في أكتر من اتجاه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "An account of students traveling to Cairo supports a link through education. A description of merchants stopping at a port supports a commercial link. Neither example rules out the other.",
+          "ar": "يدعم خبر قدوم طلاب إلى القاهرة صلة تعليمية، ويثبت وصف إرساء التجار بميناء صلة تجارية. ولا ينفي مثال منهما الآخر.",
+          "arz": "خبر طلبة رايحين القاهرة يبيّن صلة في التعليم. حكاية تجار بيقفوا عند ميناء تبيّن صلة في التجارة. الاتنين ممكن يكونوا موجودين سوا."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The student record connects a place of study to learners from elsewhere.",
+          "ar": "يصل سجل الطلاب موضع الدراسة بمتعلمين من أماكن أخرى.",
+          "arz": "سجل الطلبة بيربط مكان الدراسة بناس جايين من أماكن تانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "history.prep1.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

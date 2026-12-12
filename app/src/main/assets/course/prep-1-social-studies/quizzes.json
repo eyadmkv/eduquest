@@ -1,0 +1,596 @@
+[
+  {
+    "id": "history.prep1.u1.l1.quiz",
+    "lessonId": "history.prep1.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement describes a relative location?",
+          "ar": "أي عبارة تصف الموقع النسبي؟",
+          "arz": "أنهي جملة بتوصف المكان بالنسبة للي جنبه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The Mediterranean is north of Africa.",
+              "ar": "يقع البحر المتوسط شمال إفريقيا.",
+              "arz": "المتوسط ناحية شمال إفريقيا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A point is at 20° N.",
+              "ar": "تقع نقطة عند ٢٠° شمالًا.",
+              "arz": "نقطة عند ٢٠ درجة شمال."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A location is 30° E.",
+              "ar": "يقع مكان عند ٣٠° شرقًا.",
+              "arz": "مكان على ٣٠ درجة شرق."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The sea is located using a nearby continent, not an angular coordinate.",
+          "ar": "نُسب موضع البحر إلى قارة مجاورة لا إلى إحداثي زاوي.",
+          "arz": "الجملة حدّدت البحر من مكانه جنب القارة، مش بدرجات على الخريطة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.prep1.u1.l2.quiz",
+    "lessonId": "history.prep1.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which feature is high with a relatively level surface?",
+          "ar": "أي مظهر مرتفع وله سطح مستوٍ نسبيًّا؟",
+          "arz": "إيه اللي عالي وسطحه مستوي نسبيًّا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Valley",
+              "ar": "الوادي",
+              "arz": "أرض منخفضة زي الوادي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Coastal plain",
+              "ar": "السهل الساحلي",
+              "arz": "سهل جنب البحر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Plateau",
+              "ar": "الهضبة",
+              "arz": "أرض هضبة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A plateau combines elevation with a comparatively level surface.",
+          "ar": "تجمع الهضبة بين الارتفاع والاستواء النسبي.",
+          "arz": "الهضبة عالية وفي نفس الوقت سطحها مستوي نسبيًّا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.prep1.u1.l3.quiz",
+    "lessonId": "history.prep1.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which evidence best supports exchange between two communities?",
+          "ar": "أي دليل أقوى في إثبات التبادل بين جماعتين؟",
+          "arz": "إيه أقوى دليل إن جماعتين كانوا بيتبادلوا حاجات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Both names are short.",
+              "ar": "اسما الموضعين قصيران.",
+              "arz": "اسم المكانين قصير."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A dated object from one place found at the other",
+              "ar": "قطعة مؤرَّخة من موضع وُجدت في الآخر",
+              "arz": "قطعة معروفة تاريخها ومن مكان اتلاقت في المكان التاني"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Both places are shown in blue.",
+              "ar": "كلا المكانين باللون الأزرق.",
+              "arz": "الخريطة لونت المكانين أزرق."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A dated find can link the sites in a way a color or a name cannot.",
+          "ar": "يربط اللقى المؤرَّخ الموقعين على نحو لا يثبته لون أو اسم.",
+          "arz": "القطعة اللي تاريخها معروف ممكن تربط المكانين، مش اللون ولا الاسم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.prep1.u2.l1.quiz",
+    "lessonId": "history.prep1.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a cautious conclusion from a large pyramid alone?",
+          "ar": "ما الاستنتاج الحذر من هرم ضخم وحده؟",
+          "arz": "إيه اللي تستنتجه بحذر من هرم كبير لوحده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Building required coordination.",
+              "ar": "اقتضى البناء تنسيقًا.",
+              "arz": "البنا احتاج تنظيم ناس وشغل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It tells us every worker’s name.",
+              "ar": "يذكر أسماء العمال جميعًا.",
+              "arz": "بيقول اسم كل عامل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It proves nobody traded outside Egypt.",
+              "ar": "يثبت انعدام التجارة خارج مصر.",
+              "arz": "يثبت إن محدش اتاجر برّه مصر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Scale supports a claim of coordination, not specific claims with no evidence.",
+          "ar": "يدعم الحجم استنتاج التنسيق، لا ادعاءات مفصلة بلا دليل.",
+          "arz": "المشروع الكبير دليل على التنظيم، مش على تفاصيل مافيش دليل عليها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.prep1.u2.l2.quiz",
+    "lessonId": "history.prep1.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which evidence would directly help test whether production rose?",
+          "ar": "أي دليل يساعد مباشرة على اختبار زيادة الإنتاج؟",
+          "arz": "أنهي دليل يختبر بشكل مباشر إن الإنتاج زاد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The length of a ruler’s name",
+              "ar": "طول اسم الحاكم",
+              "arz": "اسم الحاكم طويل قد إيه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The color of the next chapter",
+              "ar": "لون الفصل التالي",
+              "arz": "لون الفصل اللي بعده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Crop quantities from before and after the project",
+              "ar": "مقادير المحصول قبل المشروع وبعده",
+              "arz": "أرقام المحصول قبل وبعد المشروع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Comparable records show an actual change rather than a possible one.",
+          "ar": "تظهر السجلات القابلة للمقارنة تغيرًا وقع بالفعل لا تغيرًا محتملًا.",
+          "arz": "الأرقام اللي تتقارن بتبيّن التغيير حصل فعلًا ولا كان مجرد احتمال."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.prep1.u2.l3.quiz",
+    "lessonId": "history.prep1.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which source best addresses goods exchanged?",
+          "ar": "أي مصدر أدل على السلع المتبادلة؟",
+          "arz": "أنهي مصدر أحسن لو بتدور على السلع اللي اتبادلت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A ruler’s portrait without a caption",
+              "ar": "صورة حاكم دون وصف",
+              "arz": "صورة حاكم من غير كلام"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A list of goods from a recorded journey",
+              "ar": "قائمة سلع من رحلة موثقة",
+              "arz": "ليستة سلع من رحلة متسجلة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A modern ticket stub alone",
+              "ar": "قصاصة تذكرة حديثة وحدها",
+              "arz": "تذكرة جديدة لوحدها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A recorded inventory directly names goods connected to the journey.",
+          "ar": "يسمّي الجرد الموثق السلع المرتبطة بالرحلة مباشرة.",
+          "arz": "سجل الجرد بيقول السلع إيه وكانت مرتبطة برحلة أنهي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.prep1.u3.l1.quiz",
+    "lessonId": "history.prep1.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which rainfall pattern fits a Mediterranean ecosystem?",
+          "ar": "أي نمط مطر يلائم نظام البحر المتوسط؟",
+          "arz": "أنهي شكل للمطر يناسب بيئة المتوسط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Drier summers and wetter winters",
+              "ar": "صيف أجف وشتاء أمطر",
+              "arz": "الصيف أنشف والشتا أمطر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Plentiful rain every month as a defining condition",
+              "ar": "غزارة المطر كل شهر شرطًا مميزًا",
+              "arz": "مطر غزير كل شهر بشكل أساسي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Rain only in midsummer",
+              "ar": "مطر في منتصف الصيف فقط",
+              "arz": "المطر في نص الصيف بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Mediterranean climate typically has a dry summer and receives more rain in the cooler season.",
+          "ar": "يمتاز مناخ المتوسط عادة بجفاف الصيف وزيادة المطر في الموسم الأبرد.",
+          "arz": "في مناخ المتوسط، الصيف غالبًا ناشف والمطر أكتر في الوقت الأبرد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.prep1.u3.l2.quiz",
+    "lessonId": "history.prep1.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What measurement helps explain the vegetation difference?",
+          "ar": "أي قياس يساعد على تفسير اختلاف النبات؟",
+          "arz": "أنهي قياس يساعدك تفهم النبات مختلف ليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "How many letters are in the names",
+              "ar": "عدد حروف الأسماء",
+              "arz": "الأسامي فيها كام حرف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The width of a printed photo",
+              "ar": "عرض الصورة المطبوعة",
+              "arz": "عرض الصورة المطبوعة كام"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "How much rain falls and when",
+              "ar": "كمية المطر وموعده",
+              "arz": "المطر بينزل قد إيه وإمتى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Water availability and its timing help explain where grasses can grow.",
+          "ar": "يساعد توفر الماء وتوقيته على تفسير مواضع نمو الحشائش.",
+          "arz": "كمية الماية ووقتها يفسروا الحشائش تقدر تنمو فين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.prep1.u3.l3.quiz",
+    "lessonId": "history.prep1.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which measurement directly distinguishes fresh water from sea water?",
+          "ar": "أي قياس يميّز الماء العذب من ماء البحر مباشرة؟",
+          "arz": "أنهي قياس يفرّق بين الماية العذبة وماية البحر مباشرة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Distance to a school",
+              "ar": "المسافة إلى المدرسة",
+              "arz": "المسافة لحد المدرسة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Salinity",
+              "ar": "الملوحة",
+              "arz": "نسبة الأملاح"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Shade alone",
+              "ar": "الظل وحده",
+              "arz": "الضِل بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Salinity measures dissolved salts and typically differs sharply between these habitats.",
+          "ar": "تقيس الملوحة الأملاح الذائبة، وغالبًا تختلف بوضوح بين البيئتين.",
+          "arz": "الملوحة بتقيس الأملاح الدايبة، وغالبًا فرقها واضح بين البيئتين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.prep1.u4.l1.quiz",
+    "lessonId": "history.prep1.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a safe conclusion from a trade route linking two towns?",
+          "ar": "ما الاستنتاج المتحفظ من طريق تجاري يربط مدينتين؟",
+          "arz": "إيه الاستنتاج الحذر من طريق تجارة رابط مدينتين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The towns had a way for people and ideas to travel.",
+              "ar": "أتيح بين المدينتين طريق لانتقال الناس والأفكار.",
+              "arz": "كان فيه طريق الناس والأفكار ممكن تعدّي منه."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Both converted on the same date.",
+              "ar": "اعتنقتا الدين في التاريخ نفسه.",
+              "arz": "الاتنين غيّروا دينهم في نفس اليوم."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Every resident travelled.",
+              "ar": "سافر كل السكان.",
+              "arz": "كل الناس سافروا."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A route supports contact; it cannot by itself establish acceptance or dates.",
+          "ar": "الطريق دليل على إمكان الاتصال ولا يثبت وحده القبول أو توقيته.",
+          "arz": "الطريق دليل إن التواصل كان ممكن، مش إن الكل قبل الدين ولا اليوم اللي حصل فيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.prep1.u4.l2.quiz",
+    "lessonId": "history.prep1.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which evidence most directly illustrates an education link?",
+          "ar": "أي دليل يوضح الصلة التعليمية مباشرة؟",
+          "arz": "أنهي دليل يورّي الصلة في التعليم بشكل مباشر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A map color alone",
+              "ar": "لون على الخريطة وحده",
+              "arz": "لون بس على الخريطة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The height of a wall",
+              "ar": "ارتفاع سور",
+              "arz": "السور ارتفاعه كام"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A record naming students from another region",
+              "ar": "سجل يذكر طلابًا من إقليم آخر",
+              "arz": "سجل فيه طلبة جايين من منطقة تانية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The student record connects a place of study to learners from elsewhere.",
+          "ar": "يصل سجل الطلاب موضع الدراسة بمتعلمين من أماكن أخرى.",
+          "arz": "سجل الطلبة بيربط مكان الدراسة بناس جايين من أماكن تانية."
+        }
+      }
+    ]
+  }
+]
