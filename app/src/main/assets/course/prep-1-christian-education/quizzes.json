@@ -1,0 +1,974 @@
+[
+  {
+    "id": "christian-education.prep1.u1.l1.quiz",
+    "lessonId": "christian-education.prep1.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should you look up first in a Bible reference?",
+          "ar": "ما أول ما تبحث عنه في مرجع من الكتاب المقدس؟",
+          "arz": "تدوّر على إيه الأول في مرجع من الكتاب المقدس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The book’s name",
+              "ar": "اسم السفر",
+              "arz": "السفر اسمه إيه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The verse number on its own",
+              "ar": "رقم العدد وحده",
+              "arz": "رقم العدد لوحده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The length of the chapter",
+              "ar": "طول الإصحاح",
+              "arz": "الإصحاح طوله قد إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The book’s name identifies the right part of the collection.",
+          "ar": "يعيّن اسم السفر الموضع الصحيح داخل المجموعة.",
+          "arz": "اسم السفر بيوصّلك للجزء الصح من الكتاب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u1.l2.quiz",
+    "lessonId": "christian-education.prep1.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which example best fits the lesson on fasting?",
+          "ar": "أي مثال أنسب لدرس الصوم؟",
+          "arz": "أنهي مثال أقرب لفكرة الدرس عن الصوم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Try to get classmates to admire your fast.",
+              "ar": "اسع إلى إعجاب زملائك بصومك.",
+              "arz": "حاول تخلي زملاءك ينبهروا بصومك."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Compare who looks more tired.",
+              "ar": "قارن بين الناس بحسب ما يظهر عليهم من تعب.",
+              "arz": "قارن مين شكله تعبان أكتر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Keep the focus on devotion instead of attracting praise.",
+              "ar": "اجعل المقصد التعبد لا استجلاب المديح.",
+              "arz": "خلّي القصد العبادة بدل ما تستنى مديح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The passage directs attention to the motive, not the impression made on others.",
+          "ar": "يوجّه المقطع النظر إلى الدافع لا الانطباع عند الآخرين.",
+          "arz": "الجزء بيركّز على القصد مش الصورة اللي الناس بتاخدها عنك."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u1.l3.quiz",
+    "lessonId": "christian-education.prep1.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which note helps compare two accounts meaningfully?",
+          "ar": "أي ملاحظة تفيد في مقارنة الروايتين من حيث المعنى؟",
+          "arz": "أنهي ملاحظة تساعدك تقارن القصتين من ناحية المعنى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Which illustration you prefer",
+              "ar": "أي رسم تفضّل",
+              "arz": "أنهي رسمة عجبتك أكتر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Why each person fasts in the account",
+              "ar": "لماذا يصوم كل شخص في الرواية",
+              "arz": "كل واحد بيصوم ليه في القصة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Which chapter looks longer on the page",
+              "ar": "أي إصحاح يبدو أطول في الصفحة",
+              "arz": "أنهي إصحاح شكله أطول في الورق"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The purpose places each fast in its story context.",
+          "ar": "يكشف الغرض عن صلة الصوم بسياق الرواية.",
+          "arz": "السبب بيوضّح الصوم مرتبط بالموقف إزاي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u1.l4.quiz",
+    "lessonId": "christian-education.prep1.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which comes first in the account studied here?",
+          "ar": "أي الأحداث أسبق في الرواية المدروسة؟",
+          "arz": "إيه اللي جه الأول في القصة اللي في الدرس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Creation",
+              "ar": "الخليقة",
+              "arz": "بداية الخليقة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The events involving Adam’s children",
+              "ar": "أحداث أبناء آدم",
+              "arz": "الحاجات اللي حصلت لأولاد آدم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Fall",
+              "ar": "السقوط",
+              "arz": "حدث السقوط"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Creation precedes both the Fall and the later family events.",
+          "ar": "تسبق الخليقة السقوط وأحداث الأسرة اللاحقة.",
+          "arz": "الخليقة قبل السقوط وقبل الأحداث اللي حصلت في الأسرة بعد كده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u1.l5.quiz",
+    "lessonId": "christian-education.prep1.u1.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which activity helps explain the growth of the early church in this lesson?",
+          "ar": "أي نشاط يعين على فهم نمو الكنيسة الأولى في الدرس؟",
+          "arz": "إيه اللي يساعد نفهم الكنيسة الأولى نمت إزاي في الدرس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The disciples only collect dates.",
+              "ar": "يكتفي التلاميذ بجمع التواريخ.",
+              "arz": "التلاميذ بيجمعوا تواريخ وبس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The disciples stop meeting or teaching.",
+              "ar": "يتوقف التلاميذ عن الاجتماع والتعليم.",
+              "arz": "التلاميذ بيبطّلوا يتقابلوا ويعلّموا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The disciples share what they learned.",
+              "ar": "ينقل التلاميذ ما تعلّموه.",
+              "arz": "التلاميذ بيشاركوا اللي اتعلموه."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Sharing and teaching are part of the account of the early church.",
+          "ar": "المشاركة والتعليم جزء من خبر الكنيسة الأولى.",
+          "arz": "المشاركة والتعليم جزء من قصة الكنيسة الأولى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u1.l6.quiz",
+    "lessonId": "christian-education.prep1.u1.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which offer shows mercy without drawing attention to you?",
+          "ar": "أي عرض يعبّر عن الرحمة دون لفت الأنظار إليك؟",
+          "arz": "أنهي طريقة فيها رحمة من غير ما تلفت النظر لنفسك؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Demand the whole story first.",
+              "ar": "اشترط سماع القصة كاملة أولًا.",
+              "arz": "اشترط يحكي كل حاجة الأول."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ask quietly what would help.",
+              "ar": "اسأل بهدوء عما قد يساعد.",
+              "arz": "اسأله بينك وبينه إيه اللي ممكن يساعده."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Announce that you are rescuing someone.",
+              "ar": "أعلن للجميع أنك تنقذ شخصًا.",
+              "arz": "قول للكل إنك بتنقذ حد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A quiet question makes room for the person to say what they need.",
+          "ar": "يتيح السؤال الهادئ للشخص أن يعبّر عن حاجته.",
+          "arz": "السؤال بهدوء بيدي الشخص فرصة يقول محتاج إيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u2.l1.quiz",
+    "lessonId": "christian-education.prep1.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement matches the lesson?",
+          "ar": "أي عبارة توافق الدرس؟",
+          "arz": "أنهي جملة ماشية مع الدرس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One God, Father, Son and Holy Spirit",
+              "ar": "إله واحد: الآب والابن والروح القدس",
+              "arz": "إله واحد في تلات أقانيم: الآب والابن والروح القدس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Three separate gods",
+              "ar": "ثلاثة آلهة منفصلون",
+              "arz": "تلات آلهة منفصلين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Three physical parts of God",
+              "ar": "ثلاثة أجزاء مادية من الله",
+              "arz": "تلات أجزاء مادية من ربنا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The lesson affirms one God and names the three persons.",
+          "ar": "يثبت الدرس الإيمان بإله واحد ويسمي الأقانيم الثلاثة.",
+          "arz": "الدرس بيقول إله واحد وبيسمّي التلات أقانيم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u2.l2.quiz",
+    "lessonId": "christian-education.prep1.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What gives useful evidence of someone’s priorities?",
+          "ar": "ما الذي يقدّم دليلًا على أولويات شخص؟",
+          "arz": "إيه اللي بيدل فعلًا على أولويات حد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "What colour shoes they wore once",
+              "ar": "لون الحذاء الذي ارتداه ذات مرة",
+              "arz": "لون الجزمة اللي لبسها مرة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The number of pages in their notebook",
+              "ar": "عدد صفحات دفتره",
+              "arz": "الكراسة فيها كام صفحة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "How the person regularly spends their time",
+              "ar": "كيف يختار الشخص قضاء وقته عادة",
+              "arz": "الشخص متعوّد يقضي وقته في إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Repeated decisions can tell us what a person gives time and effort to.",
+          "ar": "تكشف القرارات المتكررة عما يخصص له الشخص وقته وجهده.",
+          "arz": "الاختيارات المتكررة بتبيّن الشخص بيحط وقته ومجهوده في إيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u2.l3.quiz",
+    "lessonId": "christian-education.prep1.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which response best shows a sustained change?",
+          "ar": "أي استجابة تدل على تغيير مستمر؟",
+          "arz": "أنهي رد يبين إن التغيير مستمر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Avoid the group but deny the problem.",
+              "ar": "ابتعد عن المجموعة وأنكر المشكلة.",
+              "arz": "ابعد عن المجموعة وقول إن مافيش مشكلة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Correct the credit and keep naming contributors accurately.",
+              "ar": "صحّح نسبة العمل وواظب على ذكر من أسهموا فيه بدقة.",
+              "arz": "انسب الشغل لأصحابه وكمّل تقول مين شارك فيه صح."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Say sorry once and keep claiming the credit.",
+              "ar": "اعتذر مرة واستمر في نسبة الفضل لنفسك.",
+              "arz": "اعتذر مرة وكمّل تنسب الشغل لنفسك."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Repair and consistent action provide evidence of a change in direction.",
+          "ar": "يدل الإصلاح والسلوك المتسق على تغير المسار.",
+          "arz": "الإصلاح وتكرار التصرّف الصح دليل إن الطريق اتغيّر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u2.l4.quiz",
+    "lessonId": "christian-education.prep1.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which object belongs to Noah’s Flood account?",
+          "ar": "أي شيء ينتمي إلى خبر طوفان نوح؟",
+          "arz": "إيه مرتبط بقصة طوفان نوح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The ark",
+              "ar": "الفلك",
+              "arz": "فلك نوح"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The Tower of Babel",
+              "ar": "برج بابل",
+              "arz": "البرج في بابل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Temple at its dedication",
+              "ar": "الهيكل يوم تدشينه",
+              "arz": "الهيكل يوم التدشين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The ark belongs to the Flood narrative, and the tower appears in a later account.",
+          "ar": "يرد الفلك في رواية الطوفان، ويظهر البرج في خبر لاحق.",
+          "arz": "الفلك في حكاية الطوفان، والبرج في حكاية بعدها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u2.l5.quiz",
+    "lessonId": "christian-education.prep1.u2.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which person belongs to the lesson on service and witness in the apostolic age?",
+          "ar": "من الشخصية التي يتناولها درس الخدمة والشهادة في عصر الرسل؟",
+          "arz": "مين الشخصية اللي في درس الخدمة والشهادة في زمن الرسل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Noah",
+              "ar": "نوح",
+              "arz": "أبونا نوح"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Job",
+              "ar": "أيوب",
+              "arz": "أبونا أيوب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Stephen",
+              "ar": "استفانوس",
+              "arz": "القديس استفانوس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The lesson follows Stephen as a figure of the early church.",
+          "ar": "يتناول الدرس استفانوس بوصفه من شخصيات الكنيسة الأولى.",
+          "arz": "الدرس بيتابع استفانوس كشخصية من الكنيسة الأولى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u2.l6.quiz",
+    "lessonId": "christian-education.prep1.u2.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which act shows selflessness without pressure?",
+          "ar": "أي تصرف يعبّر عن الإيثار بلا ضغط؟",
+          "arz": "أنهي تصرّف فيه إيثار من غير ضغط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Insist on taking over after they decline.",
+              "ar": "أصر على تولي الأمر بعدما يرفض.",
+              "arz": "أصر تعمل كل حاجة بعد ما قال لأ."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Offer a few minutes of help and accept their answer.",
+              "ar": "اعرض دقائق من المساعدة وتقبّل جواب الزميل.",
+              "arz": "اعرض تساعده كام دقيقة وتقبّل رده."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Help only if they praise you.",
+              "ar": "لا تساعد إلا إذا مدحوك.",
+              "arz": "ساعد بس لو هيمدحوك."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It offers something useful and leaves the choice with the other person.",
+          "ar": "يقدّم الاقتراح عونًا نافعًا ويترك الاختيار لصاحبه.",
+          "arz": "بتعرض مساعدة مفيدة وبتسيب له الاختيار."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u3.l1.quiz",
+    "lessonId": "christian-education.prep1.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does salvation concern in the lesson?",
+          "ar": "بم يتصل الخلاص في الدرس؟",
+          "arz": "الخلاص في الدرس مرتبط بإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Deliverance from sin and restored relationship with God",
+              "ar": "التحرر من الخطية واستعادة العلاقة بالله",
+              "arz": "التحرر من الخطية وإصلاح العلاقة بربنا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Winning a classroom award",
+              "ar": "الفوز بمكافأة في الفصل",
+              "arz": "إنك تكسب جايزة في الفصل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Learning the name of a building",
+              "ar": "معرفة اسم مبنى",
+              "arz": "إنك تعرف اسم مبنى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The lesson uses salvation in a Christian theological sense, not for ordinary school success.",
+          "ar": "يستعمل الدرس الخلاص بمعنى ديني مسيحي لا بمعنى النجاح المدرسي.",
+          "arz": "الدرس بيستخدم كلمة الخلاص بمعنى ديني مسيحي، مش عشان نجاح في المدرسة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u3.l2.quiz",
+    "lessonId": "christian-education.prep1.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What shows the pull of conflicting priorities in the example?",
+          "ar": "ما الذي يكشف تعارض الأولويات في المثال؟",
+          "arz": "فين الأولويات بتشدّ الشخصية في اتجاهين في المثال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Writing the date on a notebook",
+              "ar": "كتابة التاريخ على الدفتر",
+              "arz": "كتابة تاريخ النهارده على الكراسة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Choosing between two equal pens",
+              "ar": "المفاضلة بين قلمين متكافئين",
+              "arz": "الاختيار بين قلمين زي بعض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Wanting to keep the money while knowing a promise was made",
+              "ar": "الرغبة في إبقاء المال مع العلم بوجود وعد بردّه",
+              "arz": "إنها عايزة تاخد الفلوس وهي عارفة إنها وعدت ترجعها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Keeping the money would contradict the promise; both aims cannot be met in this example.",
+          "ar": "الاحتفاظ بالمال يخالف الوعد، فلا يتحقق الهدفان معًا في المثال.",
+          "arz": "لو خلت الفلوس معاها هتكسر الوعد، فمش ممكن تحقق الاتنين في المثال ده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u3.l3.quiz",
+    "lessonId": "christian-education.prep1.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What idea connects the two settings in the lesson?",
+          "ar": "ما الفكرة التي تصل بين المكانين في الدرس؟",
+          "arz": "إيه الفكرة اللي بتربط المكانين في الدرس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They were built on the same day",
+              "ar": "أنهما بُنيا في اليوم نفسه",
+              "arz": "الاتنين اتبنوا في نفس اليوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Worship",
+              "ar": "العبادة",
+              "arz": "فكرة العبادة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The buildings are literally identical",
+              "ar": "أن المبنيين متماثلان تمامًا",
+              "arz": "إن المبنيين نسخة من بعض"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The lesson relates two different settings through the theme of worship.",
+          "ar": "يصل الدرس بين مكانين مختلفين من خلال موضوع العبادة.",
+          "arz": "الدرس بيربط مكانين مختلفين بفكرة العبادة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u3.l4.quiz",
+    "lessonId": "christian-education.prep1.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement fits the lesson’s discussion of perseverance?",
+          "ar": "أي عبارة تناسب مناقشة المثابرة في الدرس؟",
+          "arz": "أنهي جملة مناسبة للكلام عن المثابرة في الدرس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Someone can name a difficulty and still persevere.",
+              "ar": "قد يصرّح المرء بصعوبة ويواصل المثابرة.",
+              "arz": "ينفع الواحد يقول إن الموضوع صعب ويكمّل برضه."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A person only perseveres if they never speak about pain.",
+              "ar": "لا يثابر المرء إلا إن صمت تمامًا عن ألمه.",
+              "arz": "الواحد ما يعتبرش صابر لو اتكلم عن وجعه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A friend should decide what someone else feels.",
+              "ar": "على الصديق أن يقرر ما يشعر به غيره.",
+              "arz": "الصاحب لازم يقرّر التاني حاسس بإيه."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Acknowledging hardship does not cancel perseverance.",
+          "ar": "الاعتراف بالشدة لا ينفي المثابرة.",
+          "arz": "إنك تقول الصعوبة موجودة مش معناه إنك ما بتكمّلش."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u3.l5.quiz",
+    "lessonId": "christian-education.prep1.u3.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What belongs in the question box?",
+          "ar": "ما الذي يوضع في خانة السؤال؟",
+          "arz": "نحط إيه في خانة السؤال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Only the final decision",
+              "ar": "القرار النهائي وحده",
+              "arz": "آخر قرار وبس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The title of another Bible book",
+              "ar": "عنوان سفر كتابي آخر",
+              "arz": "اسم سفر تاني من الكتاب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The disagreement that prompted the meeting",
+              "ar": "الخلاف الذي دعا إلى الاجتماع",
+              "arz": "الخلاف اللي خلّاهم يجتمعوا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The question identifies the issue the council met to discuss.",
+          "ar": "يبين السؤال المسألة التي اجتمع المجمع لمناقشتها.",
+          "arz": "السؤال بيقول الموضوع اللي المجمع اجتمع عشان يناقشه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep1.u3.l6.quiz",
+    "lessonId": "christian-education.prep1.u3.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which choice shows humility in the example?",
+          "ar": "أي اختيار يدل على التواضع في المثال؟",
+          "arz": "أنهي اختيار فيه تواضع في المثال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Take over and insist on receiving all the credit.",
+              "ar": "تولَّ كل العمل وأصر على نيل التقدير منفردًا.",
+              "arz": "اعمل الشغل كله وصمّم إن الفضل ليك وحدك."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Teach one step and give your classmate room to try.",
+              "ar": "علّم خطوة وأتح لزميلك أن يجرّب.",
+              "arz": "ورّيه خطوة وسيب له فرصة يجرّب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Hide your ability and refuse all help.",
+              "ar": "أخف قدرتك وارفض كل مساعدة.",
+              "arz": "خبّي إنك بتعرف ترسم وارفض تساعد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "You can use a skill to serve without making the work all about you.",
+          "ar": "يمكن استعمال المهارة في الخدمة دون جعل العمل يدور حولك.",
+          "arz": "ممكن تساعد بمهارتك من غير ما تحوّل الشغل كله للكلام عن نفسك."
+        }
+      }
+    ]
+  }
+]
