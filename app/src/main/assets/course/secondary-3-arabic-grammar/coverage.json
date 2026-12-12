@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.arabic-grammar.2026",
+  "packVersion": "1.1.0",
+  "subject": "arabic_grammar",
+  "gradeId": "secondary-3",
+  "academicYear": "2026/2027",
+  "packTitle": {
+    "en": "Arabic grammar - Secondary 3",
+    "ar": "النحو والصرف - الصف الثالث الثانوي",
+    "arz": "النحو والصرف - تالتة ثانوي"
+  },
+  "scopeSummary": "Arabic grammar for Secondary 3, covering the whole volume: fifty nine lessons in twelve units, each one a printed section of the book in printed order (four, four, six, seven, seven, nine, two, four, seven, two, five and two lessons per unit). The lesson list is the book own contents list; the body pages have not been opened, so the wording of the rules is standard grammar written by us and still needs a page check.",
+  "coverageLevel": "the printed sections under the twelve units, fifty nine in all",
+  "sourceBook": {
+    "file": "Arabic_language_NAHO_Sec3.pdf",
+    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+    "textLayer": "none (scanned images)",
+    "pagesRead": "the contents pages (PDF 181, 182, 183 and 184) as images",
+    "pagesNotRead": "the body pages beyond the contents",
+    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
+  },
+  "covered": {
+    "units": 12,
+    "lessons": 59,
+    "questions": 177,
+    "questionDepth": "three questions per lesson, one of them applied",
+    "unitList": [
+      {
+        "id": "arabic_grammar.prep3.u1",
+        "title": {
+          "en": "The word and its parts",
+          "ar": "الكلمة وأقسامها",
+          "arz": "الكلمة وأقسامها"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u1.l1",
+            "title": {
+              "en": "Useful speech, its parts and the divisions of the word",
+              "ar": "الكلام المفيد وأجزاؤه وأقسام الكلمة",
+              "arz": "الكلام المفيد وأجزاؤه وأقسام الكلمة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u1.l2",
+            "title": {
+              "en": "The signs of the noun",
+              "ar": "علامات الاسم",
+              "arz": "علامات الاسم"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u1.l3",
+            "title": {
+              "en": "The signs of the verb",
+              "ar": "علامات الفعل",
+              "arz": "علامات الفعل"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u1.l4",
+            "title": {
+              "en": "The signs of the particle",
+              "ar": "علامات الحرف",
+              "arz": "علامات الحرف"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u2",
+        "title": {
+          "en": "The noun and its divisions",
+          "ar": "الاسم وأقسامه",
+          "arz": "الاسم وأقسامه"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u2.l1",
+            "title": {
+              "en": "The noun: masculine or feminine",
+              "ar": "الاسم مذكر أو مؤنث",
+              "arz": "الاسم مذكر أو مؤنث"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u2.l2",
+            "title": {
+              "en": "The noun: singular, dual and plural",
+              "ar": "الاسم: مفرد ومثنى وجمع",
+              "arz": "الاسم: مفرد ومثنى وجمع"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u2.l3",
+            "title": {
+              "en": "The noun: indefinite and definite",
+              "ar": "الاسم: نكرة ومعرفة",
+              "arz": "الاسم: نكرة ومعرفة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u2.l4",
+            "title": {
+              "en": "The noun: shortened, deficient and extended",
+              "ar": "الاسم: مقصور ومنقوص وممدود",
+              "arz": "الاسم: مقصور ومنقوص وممدود"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u3",
+        "title": {
+          "en": "The verb and its divisions",
+          "ar": "الفعل وأقسامه",
+          "arz": "الفعل وأقسامه"
+        },
+        "lessonCount": 6,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u3.l1",
+            "title": {
+              "en": "The verb: its divisions by time",
+              "ar": "أقسام الفعل من حيث الزمن",
+              "arz": "أقسام الفعل من حيث الزمن"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u3.l2",
+            "title": {
+              "en": "The verb: sound and weak by its structure",
+              "ar": "أقسام الفعل من حيث بنيته",
+              "arz": "أقسام الفعل من حيث بنيته"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u3.l3",
+            "title": {
+              "en": "The verb: rigid and inflected",
+              "ar": "أقسام الفعل من حيث التصرف",
+              "arz": "أقسام الفعل من حيث التصرف"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u3.l4",
+            "title": {
+              "en": "The verb: transitive and intransitive",
+              "ar": "أقسام الفعل من حيث معموله",
+              "arz": "أقسام الفعل من حيث معموله"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u3.l5",
+            "title": {
+              "en": "The verb: active and passive",
+              "ar": "أقسام الفعل من حيث تركيبه",
+              "arz": "أقسام الفعل من حيث تركيبه"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u3.l6",
+            "title": {
+              "en": "The verbal noun",
+              "ar": "اسم الفعل",
+              "arz": "اسم الفعل"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u4",
+        "title": {
+          "en": "Inflected and indeclinable",
+          "ar": "المعرب والمبني من الأسماء والأفعال",
+          "arz": "المعرب والمبني من الأسماء والأفعال"
+        },
+        "lessonCount": 7,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u4.l1",
+            "title": {
+              "en": "Inflected and indeclinable nouns",
+              "ar": "المعرب والمبني من الأسماء",
+              "arz": "المعرب والمبني من الأسماء"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u4.l2",
+            "title": {
+              "en": "The five nouns and their parsing",
+              "ar": "الأسماء الخمسة وإعرابها",
+              "arz": "الأسماء الخمسة وإعرابها"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u4.l3",
+            "title": {
+              "en": "The diptote noun",
+              "ar": "الممنوع من الصرف",
+              "arz": "الممنوع من الصرف"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u4.l4",
+            "title": {
+              "en": "Inflected and indeclinable verbs",
+              "ar": "المعرب والمبني من الأفعال",
+              "arz": "المعرب والمبني من الأفعال"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u4.l5",
+            "title": {
+              "en": "The jussive in the answer to a command",
+              "ar": "جزم المضارع في جواب الطلب",
+              "arz": "جزم المضارع في جواب الطلب"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u4.l6",
+            "title": {
+              "en": "The fixed verb and the states of its fixedness",
+              "ar": "المبني من الأفعال وأحوال بنائها",
+              "arz": "المبني من الأفعال وأحوال بنائها"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u4.l7",
+            "title": {
+              "en": "The five verbs and their parsing",
+              "ar": "الأفعال الخمسة وإعرابها",
+              "arz": "الأفعال الخمسة وإعرابها"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u5",
+        "title": {
+          "en": "Nominatives",
+          "ar": "مرفوعات الأسماء",
+          "arz": "مرفوعات الأسماء"
+        },
+        "lessonCount": 7,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u5.l1",
+            "title": {
+              "en": "The subject and the predicate",
+              "ar": "المبتدأ والخبر",
+              "arz": "المبتدأ والخبر"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u5.l2",
+            "title": {
+              "en": "Be and its sisters",
+              "ar": "كان وأخواتها",
+              "arz": "كان وأخواتها"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u5.l3",
+            "title": {
+              "en": "The verbs of nearness, hope and beginning",
+              "ar": "أفعال المقاربة والرجاء والشروع",
+              "arz": "أفعال المقاربة والرجاء والشروع"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u5.l4",
+            "title": {
+              "en": "Indeed and its sisters",
+              "ar": "إنّ وأخواتها",
+              "arz": "إنّ وأخواتها"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u5.l5",
+            "title": {
+              "en": "The la of genus negation",
+              "ar": "لا النافية للجنس",
+              "arz": "لا النافية للجنس"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u5.l6",
+            "title": {
+              "en": "The doer",
+              "ar": "الفاعل",
+              "arz": "الفاعل"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u5.l7",
+            "title": {
+              "en": "The deputy doer",
+              "ar": "نائب الفاعل",
+              "arz": "نائب الفاعل"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u6",
+        "title": {
+          "en": "Accusatives",
+          "ar": "منصوبات الأسماء",
+          "arz": "منصوبات الأسماء"
+        },
+        "lessonCount": 9,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u6.l1",
+            "title": {
+              "en": "The direct object",
+              "ar": "المفعول به",
+              "arz": "المفعول به"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u6.l2",
+            "title": {
+              "en": "The absolute object",
+              "ar": "المفعول المطلق",
+              "arz": "المفعول المطلق"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u6.l3",
+            "title": {
+              "en": "The object of reason",
+              "ar": "المفعول لأجله",
+              "arz": "المفعول لأجله"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u6.l4",
+            "title": {
+              "en": "The object of accompaniment",
+              "ar": "المفعول معه",
+              "arz": "المفعول معه"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u6.l5",
+            "title": {
+              "en": "The adverbs of time and place",
+              "ar": "ظرفا الزمان والمكان",
+              "arz": "ظرفا الزمان والمكان"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u6.l6",
+            "title": {
+              "en": "The circumstantial state",
+              "ar": "الحال وأنواعها",
+              "arz": "الحال وأنواعها"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u6.l7",
+            "title": {
+              "en": "Exception and its kinds",
+              "ar": "الاستثناء وأنواعه",
+              "arz": "الاستثناء وأنواعه"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u6.l8",
+            "title": {
+              "en": "The vocative",
+              "ar": "المنادى",
+              "arz": "المنادى"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u6.l9",
+            "title": {
+              "en": "The specification",
+              "ar": "التمييز",
+              "arz": "التمييز"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u7",
+        "title": {
+          "en": "Genitives",
+          "ar": "مجرورات الأسماء",
+          "arz": "مجرورات الأسماء"
+        },
+        "lessonCount": 2,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u7.l1",
+            "title": {
+              "en": "The noun made genitive by a particle",
+              "ar": "المجرور بحرف الجر",
+              "arz": "المجرور بحرف الجر"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u7.l2",
+            "title": {
+              "en": "The noun made genitive by annexation",
+              "ar": "المجرور بالإضافة",
+              "arz": "المجرور بالإضافة"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u8",
+        "title": {
+          "en": "Followers",
+          "ar": "التوابع",
+          "arz": "التوابع"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u8.l1",
+            "title": {
+              "en": "The adjective",
+              "ar": "النعت",
+              "arz": "النعت"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u8.l2",
+            "title": {
+              "en": "Co-ordination",
+              "ar": "العطف",
+              "arz": "العطف"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u8.l3",
+            "title": {
+              "en": "Emphasis",
+              "ar": "التوكيد",
+              "arz": "التوكيد"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u8.l4",
+            "title": {
+              "en": "The substitute",
+              "ar": "البدل",
+              "arz": "البدل"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u9",
+        "title": {
+          "en": "Sentence patterns",
+          "ar": "الأساليب",
+          "arz": "الأساليب"
+        },
+        "lessonCount": 7,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u9.l1",
+            "title": {
+              "en": "The conditional construction",
+              "ar": "أسلوب الشرط",
+              "arz": "أسلوب الشرط"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u9.l2",
+            "title": {
+              "en": "The oath",
+              "ar": "أسلوب القسم",
+              "arz": "أسلوب القسم"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u9.l3",
+            "title": {
+              "en": "Praise and blame",
+              "ar": "أسلوب المدح والذم",
+              "arz": "أسلوب المدح والذم"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u9.l4",
+            "title": {
+              "en": "Exclamation",
+              "ar": "أسلوب التعجب",
+              "arz": "أسلوب التعجب"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u9.l5",
+            "title": {
+              "en": "Urging and warning",
+              "ar": "أسلوب الإغراء والتحذير",
+              "arz": "أسلوب الإغراء والتحذير"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u9.l6",
+            "title": {
+              "en": "Specification by apposition",
+              "ar": "أسلوب الاختصاص",
+              "arz": "أسلوب الاختصاص"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u9.l7",
+            "title": {
+              "en": "Questioning",
+              "ar": "أسلوب الاستفهام",
+              "arz": "أسلوب الاستفهام"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u10",
+        "title": {
+          "en": "Clauses with and without a place",
+          "ar": "الجمل التي لها محل من الإعراب والتي ليس لها",
+          "arz": "الجمل التي لها محل من الإعراب والتي ليس لها"
+        },
+        "lessonCount": 2,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u10.l1",
+            "title": {
+              "en": "Clauses that have a place in parsing",
+              "ar": "الجمل التي لها محل من الإعراب",
+              "arz": "الجمل التي لها محل من الإعراب"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u10.l2",
+            "title": {
+              "en": "Clauses that have no place in parsing",
+              "ar": "الجمل التي ليس لها محل من الإعراب",
+              "arz": "الجمل التي ليس لها محل من الإعراب"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u11",
+        "title": {
+          "en": "Balance, sources and derivatives",
+          "ar": "الميزان الصرفي والمشتقات",
+          "arz": "الميزان الصرفي والمشتقات"
+        },
+        "lessonCount": 5,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u11.l1",
+            "title": {
+              "en": "The morphological balance",
+              "ar": "الميزان الصرفي",
+              "arz": "الميزان الصرفي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u11.l2",
+            "title": {
+              "en": "Looking a word up in a dictionary",
+              "ar": "الكشف في المعاجم",
+              "arz": "الكشف في المعاجم"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u11.l3",
+            "title": {
+              "en": "Attaching verbs to pronouns",
+              "ar": "إسناد الأفعال إلى الضمائر",
+              "arz": "إسناد الأفعال إلى الضمائر"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u11.l4",
+            "title": {
+              "en": "The verbal noun and how it is formed",
+              "ar": "المصدر وصوغه",
+              "arz": "المصدر وصوغه"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u11.l5",
+            "title": {
+              "en": "The derivatives and their work",
+              "ar": "المشتقات وعملها",
+              "arz": "المشتقات وعملها"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "arabic_grammar.prep3.u12",
+        "title": {
+          "en": "Hamzas and punctuation",
+          "ar": "همزتا الوصل والقطع وعلامات الترقيم",
+          "arz": "همزتا الوصل والقطع وعلامات الترقيم"
+        },
+        "lessonCount": 2,
+        "lessons": [
+          {
+            "id": "arabic_grammar.prep3.u12.l1",
+            "title": {
+              "en": "The two hamzas: joining and cutting",
+              "ar": "همزتا الوصل والقطع",
+              "arz": "همزتا الوصل والقطع"
+            },
+            "questions": 3
+          },
+          {
+            "id": "arabic_grammar.prep3.u12.l2",
+            "title": {
+              "en": "Punctuation marks",
+              "ar": "علامات الترقيم",
+              "arz": "علامات الترقيم"
+            },
+            "questions": 3
+          }
+        ]
+      }
+    ]
+  },
+  "missing": [
+    {
+      "item": "the lesson body pages are not read yet",
+      "why": "the pack was built from the contents and heading pages, so the detail is ours",
+      "status": "named gap; the pack stays draft until the pages are read"
+    },
+    {
+      "item": "the printed exercises are not reproduced",
+      "why": "printed matter that is not a lesson list",
+      "status": "read or known and deliberately not reproduced"
+    }
+  ],
+  "sourcesConsulted": [
+    "the book PDF named above, at the pages listed",
+    "the pack own page or heading notes kept while reading"
+  ],
+  "needsVerification": [
+    "figures, dates and values should be checked against the current print run before classroom use",
+    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
+    "the lesson body pages must be read before this pack leaves draft"
+  ],
+  "licence": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "teacherReviewed": false,
+  "teacherReviewNote": "no qualified teacher has reviewed this pack",
+  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry"
+}
