@@ -42,6 +42,7 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
 
     private var session: ChallengeSession? = null
     private var questions: Map<String, Question> = emptyMap()
+    private var languageTag: String = "en"
     private var topicName: String = ""
     private var subjectName: String = ""
     private var ticker: Job? = null
@@ -56,6 +57,7 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
         val key = "$unitId/$kind/$languageTag"
         if (loadedKey == key) return
         loadedKey = key
+        this.languageTag = languageTag
         viewModelScope.launch {
             // The topic and its subject are read here rather than passed in, so the screen cannot
             // hand a challenge a name that belongs to another topic.
@@ -84,7 +86,7 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
                 )
             } else {
                 val gate = container.progressRepository.masteryGate(unitId, totalLessons).first()
-                val lessons = container.progressRepository.lessonsInUnit(unitId).first()
+                val lessons = container.contentRepository.lessonsForUnit(unitId).first()
                 val pool = questionsFor(unitId, null)
                 questions = pool
                 val ready = gate.unlocked && pool.isNotEmpty()
@@ -93,7 +95,7 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
                     ui = base.copy(
                         finishedLessons = gate.finishedLessons,
                         totalLessons = gate.totalLessons,
-                        lessonTitles = lessons.map { it.titleEn },
+                        lessonTitles = lessons.map { it.title.resolve(languageTag) },
                         reviewedQuestions = pool.size,
                         neededQuestions = ChallengeRules.MASTERY_DRAW_SIZE,
                     ),
@@ -144,7 +146,7 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
                 extendedTime = ChallengeRules.isExtendedTime(fontScale),
                 remainingSeconds = limit,
                 questionNumber = 1,
-            ).withQuestion(drawn.first(), questions, 1),
+            ).withQuestion(drawn.first(), questions, 1, languageTag),
         )
         startTicking()
     }
@@ -176,7 +178,7 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
                 ui = _state.value.ui.copy(
                     questionNumber = nextIndex + 1,
                     selectedOptionId = null,
-                ).withQuestion(answered.questionIds[nextIndex], questions, nextIndex + 1),
+                ).withQuestion(answered.questionIds[nextIndex], questions, nextIndex + 1, languageTag),
             )
         }
     }
@@ -260,12 +262,17 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
     }
 }
 
-private fun ChallengeUiState.withQuestion(questionId: String, questions: Map<String, Question>, number: Int): ChallengeUiState {
+private fun ChallengeUiState.withQuestion(
+    questionId: String,
+    questions: Map<String, Question>,
+    number: Int,
+    languageTag: String,
+): ChallengeUiState {
     val question = questions[questionId] ?: return this
     return copy(
         questionNumber = number,
-        prompt = question.prompt.en,
-        options = question.options.map { ChallengeOptionUi(it.id, it.text.en) },
+        prompt = question.prompt.resolve(languageTag),
+        options = question.options.map { ChallengeOptionUi(it.id, it.text.resolve(languageTag)) },
         selectedOptionId = null,
     )
 }

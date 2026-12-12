@@ -205,7 +205,7 @@ fun ProgressScreen(
                 StatRow(
                     items = listOf(
                         StatItem(
-                            value = "${EduQuestTheme.number(summary.accuracyPercent)}%",
+                            value = EduQuestTheme.percent(summary.accuracyPercent),
                             label = stringResource(R.string.progress_accuracy),
                             tint = EduQuestTheme.colors.success,
                         ),

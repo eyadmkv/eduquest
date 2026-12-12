@@ -353,7 +353,7 @@ private fun ActivityStrip(state: HomeState, contentLocale: String) {
                     label = stringResource(R.string.stat_questions_answered),
                 ),
                 StatItem(
-                    value = "${EduQuestTheme.number(summary.accuracyPercent)}%",
+                    value = EduQuestTheme.percent(summary.accuracyPercent),
                     label = stringResource(R.string.progress_accuracy),
                     tint = EduQuestTheme.colors.success,
                 ),

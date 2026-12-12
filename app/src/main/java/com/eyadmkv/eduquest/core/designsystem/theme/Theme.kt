@@ -113,6 +113,19 @@ object EduQuestTheme {
         }
     }
 
+    /**
+     * Formats a percentage so the sign sits after the digits in both directions.
+     *
+     * Arabic-Indic digits are bidi class AN and the percent sign is ET, which does not join them,
+     * so in a right-to-left paragraph the sign is placed to the left of the number and the value
+     * reads as "%62". An LTR isolate around the number keeps the sign where it belongs.
+     */
+    @Composable
+    fun percent(value: Int): String {
+        val digits = number(value)
+        return if (LocalArabicDigits.current) "\u2066$digits%\u2069" else "$digits%"
+    }
+
     /** Formats an integer with the current locale's digits. */
     @Composable
     fun number(value: Int): String {

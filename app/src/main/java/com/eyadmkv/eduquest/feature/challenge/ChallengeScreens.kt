@@ -36,6 +36,7 @@ import com.eyadmkv.eduquest.core.designsystem.component.EduPrimaryButton
 import com.eyadmkv.eduquest.core.designsystem.component.EduSecondaryButton
 import com.eyadmkv.eduquest.core.designsystem.component.EduTextButton
 import com.eyadmkv.eduquest.core.designsystem.component.ProgressRail
+import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
 import com.eyadmkv.eduquest.core.designsystem.theme.Radius
 import com.eyadmkv.eduquest.core.designsystem.theme.Space
 import com.eyadmkv.eduquest.domain.model.ChallengeKind
@@ -136,7 +137,7 @@ fun ChallengeEntryScreen(
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
-                    Text("$percent%", style = MaterialTheme.typography.titleMedium)
+                    Text(EduQuestTheme.percent(percent), style = MaterialTheme.typography.titleMedium)
                 }
                 Spacer(Modifier.height(Space.sm))
                 ProgressRail(fraction = percent / 100f)
@@ -211,14 +212,14 @@ fun ChallengeProgressScreen(
         }
         Spacer(Modifier.height(Space.lg))
         Text(
-            text = state.prompt,
+            text = com.eyadmkv.eduquest.core.localization.BidiText.isolateFractions(state.prompt),
             style = MaterialTheme.typography.headlineSmall,
             color = MaterialTheme.colorScheme.onSurface,
         )
         Spacer(Modifier.height(Space.md))
         state.options.forEach { option ->
             AnswerOption(
-                label = option.label,
+                label = com.eyadmkv.eduquest.core.localization.BidiText.isolateFractions(option.label),
                 selected = option.id == state.selectedOptionId,
                 onClick = { onSelect(option.id) },
                 modifier = Modifier

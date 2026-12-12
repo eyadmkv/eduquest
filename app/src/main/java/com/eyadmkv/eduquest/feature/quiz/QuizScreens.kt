@@ -170,7 +170,7 @@ fun QuizScreen(
                             .padding(horizontal = Space.screenInset),
                     ) {
                         Text(
-                            current.prompt.resolve(state.contentLocale),
+                            com.eyadmkv.eduquest.core.localization.BidiText.isolateFractions(current.prompt.resolve(state.contentLocale)),
                             style = MaterialTheme.typography.titleLarge,
                             color = MaterialTheme.colorScheme.onSurface,
                         )
@@ -195,7 +195,7 @@ fun QuizScreen(
                                 else -> AnswerVisualState.Idle
                             }
                             AnswerOption(
-                                label = option.text.resolve(state.contentLocale),
+                                label = com.eyadmkv.eduquest.core.localization.BidiText.isolateFractions(option.text.resolve(state.contentLocale)),
                                 selected = state.selectedOptionId == option.id,
                                 onClick = { viewModel.select(option.id) },
                                 state = visual,
@@ -360,7 +360,7 @@ private fun ScoreRing(percent: Int) {
             )
         }
         Text(
-            "${sweep.roundToInt()}%",
+            com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.percent(sweep.roundToInt()),
             style = numericStyle(24, EduQuestTheme.isArabic),
             color = MaterialTheme.colorScheme.onSurface,
         )
@@ -506,7 +506,7 @@ fun ResultScreen(
                 item(key = question.id) {
                     EduCard(accent = MaterialTheme.colorScheme.error) {
                         Text(
-                            question.prompt.resolve(state.contentLocale),
+                            com.eyadmkv.eduquest.core.localization.BidiText.isolateFractions(question.prompt.resolve(state.contentLocale)),
                             style = MaterialTheme.typography.titleSmall,
                             color = MaterialTheme.colorScheme.onSurface,
                         )
