@@ -1,0 +1,3846 @@
+[
+  {
+    "id": "ict.sec1.u1.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Information and media",
+      "ar": "المعلومات والوسائط",
+      "arz": "المعلومات والوسايل اللي بتنقلها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Separate data, information and knowledge."
+      ],
+      "ar": [
+        "ميّز البيانات والمعلومات والمعرفة."
+      ],
+      "arz": [
+        "فرّق بين البيانات والمعلومات والمعرفة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Raw measurements are data. Attach a meaning to them to produce information. Apply what you understand to a new problem to use knowledge. A table, image or recording can carry the same underlying information in different ways.",
+          "ar": "القياسات الخام بيانات. وإسناد معنى إليها ينتج معلومات. وتطبيق ما فهمته على مسألة جديدة استخدام للمعرفة. وقد ينقل الجدول أو الصورة أو التسجيل المعلومة ذاتها بطرق مختلفة.",
+          "arz": "القراءات لوحدها بيانات. لما تعرف معناها تبقى معلومات. ولما تستخدم اللي فهمته في موقف جديد تبقى بتستخدم معرفة. جدول أو صورة أو تسجيل ممكن ينقلوا نفس المعلومة بطرق مختلفة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Numbers 18, 21 and 24 alone are data. Label them as temperatures at three times and the rise becomes information; use it to choose when to open a greenhouse vent.",
+          "ar": "الأرقام ١٨ و٢١ و٢٤ منفردة بيانات. بوصفها درجات حرارة في ثلاثة أوقات يتضح ارتفاع الحرارة، ويمكن الاستفادة منه في تحديد موعد تهوية الصوبة.",
+          "arz": "الأرقام ١٨ و٢١ و٢٤ لوحدها بيانات. لو عرفت إنها درجات حرارة في تلات أوقات هتلاحظ الزيادة، وتقدر تستفيد منها عشان تختار إمتى تهوّي الصوبة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The units and times let someone interpret the numbers.",
+          "ar": "تتيح الوحدة والأوقات تفسير الأرقام.",
+          "arz": "الوحدة والمواعيد بتفهمنا الأرقام دي معناها إيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u1.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Information ethics",
+      "ar": "أخلاقيات المعلومات",
+      "arz": "أخلاق التعامل مع المعلومات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Check permission and impact before sharing."
+      ],
+      "ar": [
+        "تحقق من الإذن والأثر قبل النشر."
+      ],
+      "arz": [
+        "اتأكد من الإذن ومن أثر المشاركة قبل ما تنشر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Before forwarding a message, separate what is true, what is private and what could harm someone. Accuracy does not make a private detail yours to publish.",
+          "ar": "قبل إعادة إرسال رسالة ميّز الصحيح والخاص وما قد يضر بالآخرين. لا يمنحك صدق التفصيل الخاص حقّ نشره.",
+          "arz": "قبل ما تبعت رسالة تاني، فرّق بين اللي صح واللي خاص واللي ممكن يضر حد. كون المعلومة حقيقية مايدّيكش الحق تنشرها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A classmate sends a recording for one person to review. Ask before posting it to the whole class; if only a general point is needed, share that without the recording or names.",
+          "ar": "أرسل زميل تسجيلًا لمراجعته على انفراد. استأذنه قبل عرضه على الصف؛ وإن كانت الفكرة العامة تكفي فانقلها بلا تسجيل أو أسماء.",
+          "arz": "زميل بعت تسجيل لحد واحد يراجعه. اسأله قبل ما تحطه للجروب كله؛ لو الفكرة العامة كفاية، قولها من غير التسجيل ولا الأسماء."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A private delivery does not authorize a wider audience.",
+          "ar": "الإرسال الخاص لا يبيح توسيع الجمهور.",
+          "arz": "كونه اتبعت لك مش معناه ينفع تبعته لناس أكتر."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u2.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Personal data",
+      "ar": "البيانات الشخصية",
+      "arz": "بيانات بتخصّ الناس"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognize identifying details and reduce unnecessary collection."
+      ],
+      "ar": [
+        "تعرّف البيانات المعرّفة وقلّل الجمع غير الضروري."
+      ],
+      "arz": [
+        "اعرف إيه اللي ممكن يعرّف شخص وماتجمعش بيانات زيادة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Personal data can identify someone directly or in combination. If a task only needs a headcount, avoid collecting names, home addresses or identity numbers.",
+          "ar": "قد تحدّد البيانات الشخصية الفرد مباشرة أو عند جمعها مع غيرها. وإن كفى إحصاء العدد فلا تجمع الأسماء أو العناوين المنزلية أو أرقام الهوية.",
+          "arz": "البيانات ممكن تعرّفك الشخص لوحدها أو لما تتحط مع غيرها. لو محتاج العدد بس، سيب الأسامي والعناوين وأرقام الهوية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A school display lists names beside photos. Even removing names may leave students recognizable from the photos or from other details.",
+          "ar": "تقرن لوحة مدرسية الأسماء بالصور. وقد يظل الطلاب قابلين للتعرّف من الصور أو القرائن الأخرى بعد حذف الأسماء.",
+          "arz": "لوحة في المدرسة فيها أسماء وصور. حتى لو شلت الأسامي، الصور أو تفاصيل تانية ممكن تعرّف الناس مين الطلبة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A count answers the question without unnecessary identifiers.",
+          "ar": "يجيب العدد عن السؤال دون معرّفات زائدة.",
+          "arz": "العدد يجاوب السؤال من غير تفاصيل تعرّف الناس."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u2.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Intellectual property rights",
+      "ar": "حقوق الملكية الفكرية",
+      "arz": "حقوق الأفكار والأعمال الإبداعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish copyright, patents and marks at a basic level."
+      ],
+      "ar": [
+        "ميّز مبدئيًّا حق المؤلف وبراءات الاختراع والعلامات."
+      ],
+      "arz": [
+        "فرّق بين حقوق المؤلف وبراءة الاختراع والعلامة التجارية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Copyright concerns creative expression such as an illustration; patents concern qualifying inventions; trademarks distinguish the source of goods or services. A product can involve more than one kind of protection.",
+          "ar": "يتصل حق المؤلف بالتعبير الإبداعي مثل الرسم، والبراءة بالاختراع المستوفي للشروط، والعلامة بتمييز مصدر السلع أو الخدمات. وقد يجمع منتج واحد أكثر من نوع من الحماية.",
+          "arz": "حق المؤلف بيخصّ التعبير الإبداعي زي الرسمة، والبراءة للاختراع اللي يستوفي الشروط، والعلامة بتعرّف مين صاحب المنتج أو الخدمة. نفس المنتج ممكن يدخل فيه أكتر من نوع حماية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A new bicycle may carry a brand mark and be sold with a specially illustrated manual. Do not treat the manual and the mark as the same kind of work.",
+          "ar": "قد تحمل دراجة علامة تجارية ويصاحبها دليل مرسوم خصيصًا. لا تعدّ الدليل والعلامة شيئًا واحدًا من حيث نوع الحماية.",
+          "arz": "العجلة ممكن يبقى عليها علامة للماركة ومعاها كتيّب برسومات مخصوصة. الكتيّب والعلامة مش نفس نوع الشغل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A mark identifies the commercial source; it is not the mechanism or the manual.",
+          "ar": "تُعرّف العلامة بالمصدر التجاري، ولا تمثّل الآلية أو الدليل.",
+          "arz": "العلامة بتقول السلعة منين، مش طريقة الفرامل ولا الكتيّب."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u2.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Using and disclosing information",
+      "ar": "استخدام المعلومات والكشف عنها",
+      "arz": "استخدام المعلومات ومشاركتها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Read permission before republishing someone else’s work."
+      ],
+      "ar": [
+        "اقرأ شروط الإذن قبل إعادة نشر عمل الغير."
+      ],
+      "arz": [
+        "بص على الإذن قبل ما تعيد نشر شغل حد تاني."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Being able to see a work is different from being allowed to copy, adapt or redistribute it. A license can allow particular uses and set requirements such as attribution.",
+          "ar": "إمكان الاطلاع على عمل لا يعني الإذن بنسخه أو تعديله أو توزيعه. وقد يجيز الترخيص استعمالات بعينها مع شروط مثل ذكر المصدر.",
+          "arz": "إنك تقدر تشوف حاجة مش معناه ينفع تنسخها أو تعدلها أو تبعتها للناس. الترخيص ممكن يسمح بحاجات معينة ويحط شرط زي ذكر المصدر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A club wants a picture for a flyer. Use an original drawing or find a license that covers printing and sharing the flyer; check the credit requirements before printing.",
+          "ar": "يريد نادٍ صورة لمنشور. استخدم رسمًا أصليًّا أو تحقّق من ترخيص يشمل طبع المنشور وتوزيعه، ثم افحص شروط نسبة العمل قبل الطباعة.",
+          "arz": "نادي محتاج صورة لمنشور. اعمل رسمة من عندك أو اتأكد إن الترخيص يسمح بطبع المنشور وتوزيعه، وشوف هتكتب اسم صاحب الشغل إزاي قبل الطبع."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Permission comes from terms or an applicable rule, not popularity or visibility.",
+          "ar": "مصدر الإذن شروط الترخيص أو قاعدة منطبقة، لا الشهرة أو الظهور.",
+          "arz": "الإذن من الشروط أو قاعدة تنطبق، مش عشان الحاجة منتشرة أو ظاهرة."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u3.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Information security threats and measures [1]",
+      "ar": "تهديدات وإجراءات مواجهة أمن المعلومات (١)",
+      "arz": "مخاطر أمان المعلومات والتعامل معاها (١)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish confidentiality, integrity and availability."
+      ],
+      "ar": [
+        "ميّز السرية والسلامة والإتاحة."
+      ],
+      "arz": [
+        "فرّق بين السرية وسلامة البيانات وإنها تبقى متاحة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Confidentiality limits who can read data; integrity protects it from improper changes; availability keeps it usable when needed. One event can affect several goals.",
+          "ar": "تحد السرية ممن يستطيع القراءة، وتحمي السلامة البيانات من التغيير غير المشروع، وتضمن الإتاحة إمكان استخدامها وقت الحاجة. وقد يُمس أكثر من هدف بحادث واحد.",
+          "arz": "السرية بتحدّد مين يقرأ. السلامة بتحمي من التغيير الغلط. الإتاحة بتخلّيك تقدر تستخدم البيانات وقت ما تحتاجها. حادث واحد ممكن يضر أكتر من حاجة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A shared timetable is readable during a lesson but includes a wrong room after an unapproved edit. The main problem is integrity, not availability.",
+          "ar": "الجدول المشترك متاح وقت الدرس، لكن تعديلًا غير مصرح به غيّر القاعة. المشكلة الأساسية في السلامة لا الإتاحة.",
+          "arz": "الجدول بيتفتح وقت الحصة بس حد غيّر القاعة من غير إذن. المشكلة الأساسية إن البيانات اتغيّرت، مش إن الجدول مابيفتحش."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Unapproved access to the contents is a loss of confidentiality.",
+          "ar": "الاطلاع غير المأذون به إخلال بسرية المحتوى.",
+          "arz": "لما حد مش مسموح له يشوف المحتوى، السرية اتكسرت."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u3.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Information security threats and countermeasures [2]",
+      "ar": "التهديدات والتدابير المضادة في أمن المعلومات (٢)",
+      "arz": "مخاطر أمان المعلومات والحماية منها (٢)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why account security needs distinct checks."
+      ],
+      "ar": [
+        "فسّر الحاجة إلى وسائل تحقق متميزة."
+      ],
+      "arz": [
+        "افهم ليه حماية الحساب محتاجة طرق تحقق مختلفة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Authentication checks identity; authorization limits what that identity may do. A unique password reduces harm from password reuse. An additional factor should rely on a different kind of proof, such as a registered device rather than a second memorized secret.",
+          "ar": "تتحقق المصادقة من الهوية ويحدد التخويل ما يجوز لها فعله. تقلّل كلمة المرور الفريدة ضرر إعادة الاستخدام. ويُستحسن أن يعتمد العامل الإضافي على دليل من نوع مختلف، مثل جهاز مسجّل بدل سر محفوظ آخر.",
+          "arz": "المصادقة بتتأكد إنت مين، والصلاحية بتحدد تقدر تعمل إيه. كلمة سر مختلفة لكل حساب تقلل ضرر التكرار. وعامل التحقق التاني يكون من نوع مختلف، زي جهاز متسجل بدل سر تاني حافظه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A school account accepts sign-in after checking a password and a registered device. A student can then read their own results but cannot edit the gradebook.",
+          "ar": "يتحقق حساب المدرسة من كلمة مرور وجهاز مسجّل قبل الدخول. بعدها يستطيع الطالب قراءة نتيجته دون تعديل سجل الدرجات.",
+          "arz": "حساب المدرسة بيتأكد من كلمة السر وجهاز متسجّل. بعد الدخول الطالب يقدر يشوف نتيجته بس ماينفعش يغيّر سجل الدرجات."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Editing permission is decided separately from sign-in.",
+          "ar": "يُبت في إذن التعديل بمعزل عن التحقق عند الدخول.",
+          "arz": "إذن التعديل قرار تاني غير التحقق وقت الدخول."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u3.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Information security threats and countermeasures [3]",
+      "ar": "التهديدات والتدابير المضادة في أمن المعلومات (٣)",
+      "arz": "مخاطر أمان المعلومات والحماية منها (٣)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Verify requests independently and report suspicious activity."
+      ],
+      "ar": [
+        "تحقق من الطلب استقلالًا وأبلغ عن النشاط المريب."
+      ],
+      "arz": [
+        "اتأكد من الطلب من طريق مستقل وبلّغ عن اللي يريبك."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An unexpected invoice or demand for account information is a reason to pause. Verify through a previously known channel, restrict access to people who need it and follow the school or organization’s reporting policy.",
+          "ar": "تستدعي الفاتورة غير المتوقعة أو المطالبة ببيانات الحساب التوقف. تحقّق عبر قناة معروفة من قبل، واقصر الوصول على من يحتاج إليه واتبع سياسة الإبلاغ المعتمدة.",
+          "arz": "لو جت فاتورة مش متوقعها أو حد طلب بيانات حسابك، قف. اتأكد من وسيلة تعرفها من قبل، وخلي الصلاحية بس للي محتاجها، واتبع طريقة الإبلاغ عند المدرسة أو المؤسسة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A message claims the school supplier changed payment details. Do not rely on the number in that message; ask the relevant staff member to use the supplier’s existing verified contact.",
+          "ar": "تزعم رسالة أن مورّد المدرسة غيّر بيانات الدفع. لا تعتمد على الرقم الوارد فيها؛ اطلب من المسؤول الرجوع إلى وسيلة الاتصال المعتمدة سلفًا.",
+          "arz": "رسالة بتقول إن مورد المدرسة غيّر بيانات الدفع. ماتعتمدش على الرقم اللي فيها؛ خلي المسؤول يستخدم رقم المورد اللي متأكد منه من قبل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Independent verification avoids relying on the source of the suspicious claim.",
+          "ar": "لا يجعل التحقق المستقل مصدر الادعاء نفسه مرجعًا للتصديق.",
+          "arz": "كده مش هتسأل نفس اللي قال الكلام إذا كان كلامه صح."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u3.l4",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u3",
+    "sortOrder": 4,
+    "title": {
+      "en": "Information technology for safety [1]",
+      "ar": "تقنيات المعلومات للسلامة (١)",
+      "arz": "تقنيات لحماية المعلومات (١)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare shared-key and public-key encryption conceptually."
+      ],
+      "ar": [
+        "قارن مبدئيًّا بين تشفير المفتاح المشترك وتشفير المفتاح العام."
+      ],
+      "arz": [
+        "قارن فكرة المفتاح المشترك بفكرة المفتاح العام."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Encryption makes data unreadable without the right means of decryption. Symmetric systems share a secret key. Public-key systems use related public and private keys; what one can do with each key depends on how the system is used.",
+          "ar": "يجعل التشفير قراءة البيانات غير ممكنة بغير وسيلة فك مناسبة. تتشارك الأنظمة المتماثلة مفتاحًا سريًّا، وتستخدم أنظمة المفتاح العام زوجًا عامًّا وخاصًّا مرتبطًا. وتتوقف وظيفة كل مفتاح على الاستخدام.",
+          "arz": "التشفير بيخلي البيانات مش مقروءة من غير طريقة الفك الصح. في التشفير المتماثل الطرفين بيشتركوا في مفتاح سرّي. وفي المفتاح العام فيه مفتاحين مرتبطين، عام وخاص، ووظيفة كل واحد حسب الاستعمال."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If two authorized people both need the same secret to protect a file, keep it separate from the file. Public-key encryption can instead let a sender use the recipient’s verified public key without obtaining the private key.",
+          "ar": "إذا احتاج شخصان مأذون لهما إلى السر نفسه لحماية ملف فليُحفظ بعيدًا عنه. ويمكن لتشفير المفتاح العام تمكين المرسل من استخدام المفتاح العام الموثوق للمستلم دون الخاص.",
+          "arz": "لو شخصين محتاجين نفس السر لحماية ملف، مايتبعتش جمب الملف. وفي تشفير المفتاح العام المرسل يقدر يستخدم المفتاح العام الموثوق للمستلم من غير ما يعرف الخاص."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The public half can be shared; control of the private half must be protected.",
+          "ar": "يمكن مشاركة المفتاح العام، ويجب صون التحكم في الخاص.",
+          "arz": "العام ينفع يتشارك؛ إنما الخاص تحافظ عليه وماحدش غير صاحبه يتحكم فيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u3.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u3.l5",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u3",
+    "sortOrder": 5,
+    "title": {
+      "en": "Information technology for safety [2]",
+      "ar": "تكنولوجيا المعلومات للسلامة (٢)",
+      "arz": "تقنيات لحماية المعلومات (٢)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish digital signatures from protected connections."
+      ],
+      "ar": [
+        "ميّز التوقيع الرقمي من حماية الاتصال."
+      ],
+      "arz": [
+        "فرّق بين التوقيع الرقمي والاتصال المحمي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A digital signature can show that a message has not changed since signing and that the signature matches a trusted verification key. A secure web connection protects the data in transit and helps the browser check the server identity; it does not make every statement on the site true.",
+          "ar": "قد يبيّن التوقيع الرقمي أن الرسالة لم تتغير بعد التوقيع وأن التوقيع يطابق مفتاح تحقق موثوقًا. ويحمي الاتصال الآمن البيانات أثناء نقلها ويساعد المتصفح على فحص هوية الخادم، ولا يثبت صدق كل قول في الموقع.",
+          "arz": "التوقيع الرقمي ممكن يبيّن إن الرسالة ماتغيّرتش بعد التوقيع وإنه مناسب لمفتاح التحقق الموثوق. الاتصال المحمي بيحافظ على البيانات وهي ماشية وبيساعد المتصفح يتأكد من الخادم، بس مش كل كلام على الموقع يبقى صح."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A signed worksheet is downloaded, then modified accidentally. Verification can detect the modification even if the download itself occurred over a secure connection.",
+          "ar": "نُزّلت ورقة عمل موقّعة ثم عُدلت بالخطأ. قد يكشف التحقق هذا التغيير حتى لو كان اتصال التنزيل آمنًا.",
+          "arz": "ورقة متوقّعة اتنزّلت وبعدين اتعدّلت بالغلط. التحقق ممكن يكشف التغيير حتى لو اتصال التنزيل كان محمي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A signature links content to a signing key and can reveal tampering, not verify facts in the text.",
+          "ar": "يربط التوقيع المحتوى بمفتاح التوقيع وقد يكشف العبث، ولا يفحص حقائق النص.",
+          "arz": "التوقيع بيربط المحتوى بمفتاح التوقيع ويكشف لو اتغيّر، مش بيراجع الكلام نفسه لو صح."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u3.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u4.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Development of information technology",
+      "ar": "تطور تكنولوجيا المعلومات",
+      "arz": "تطوّر تكنولوجيا المعلومات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Weigh benefits and costs of a new system."
+      ],
+      "ar": [
+        "وازن بين فوائد النظام الجديد وتكاليفه."
+      ],
+      "arz": [
+        "وازن بين فايدة النظام الجديد وتكلفته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A connected sensor sends observations without a person entering each one. This may save effort, but poor connectivity, maintenance and excess collection can reduce the benefit.",
+          "ar": "يرسل المستشعر المتصل مشاهداته من دون إدخال يدوي لكل قراءة، مما يوفر جهدًا، لكن ضعف الاتصال والصيانة وجمع بيانات زائدة قد تقلل المنفعة.",
+          "arz": "الحساس المتصل بيبعت قراءاته من غير حد يكتب كل واحدة. ممكن يوفّر شغل، بس النت الضعيف والصيانة وجمع بيانات كتير زيادة ممكن يقلّلوا الفايدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A bus display can show the next arrival using vehicle positions. Compare the frequency of useful updates with how long location records are retained.",
+          "ar": "يمكن للوحة موقف عرض موعد الحافلة القادمة اعتمادًا على مواقع المركبات. قارن فائدة التحديثات بمدة احتفاظ النظام بسجل المواقع.",
+          "arz": "شاشة الموقف ممكن تقول الأتوبيس الجاي إمتى من موقعه. قارن فايدة التحديث بالمدة اللي بيحتفظوا فيها بسجل المواقع."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The display needs current estimates, not an indefinite travel history.",
+          "ar": "تحتاج اللوحة إلى تقديرات حالية لا إلى سجل تنقّل دائم.",
+          "arz": "الشاشة محتاجة تقدير دلوقتي، مش تاريخ كل المشاوير للأبد."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u5.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "Development of communication media",
+      "ar": "تطوير وسائل الاتصال",
+      "arz": "تطوّر وسايل التواصل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare channels by reach, speed and detail."
+      ],
+      "ar": [
+        "قارن القنوات في الانتشار والسرعة والتفصيل."
+      ],
+      "arz": [
+        "قارن الوسايل في السرعة والمدى والتفاصيل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Communication technologies trade speed, detail and reach. A visible signal can be fast nearby but carry few distinct messages. A later written message can preserve detail for readers who are not present.",
+          "ar": "تتفاوت الوسائل في السرعة والتفصيل والمدى. فالإشارة المرئية قد تبلغ القريب بسرعة وتنقل رسائل محدودة، وقد يحفظ المكتوب تفاصيل لمن لم يحضر.",
+          "arz": "الوسايل بتختلف في السرعة والتفاصيل والمدى. إشارة بتتشاف ممكن توصل بسرعة للي قريب بس ماتقولش تفاصيل كتير. الرسالة المكتوبة ممكن تحفظ التفاصيل لحد غايب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A bell tells people nearby to leave a room. A written notice tells people in several buildings which routes to take and when.",
+          "ar": "ينبّه الجرس القريبين إلى مغادرة غرفة، بينما قد يبين إشعار مكتوب لأهل مبانٍ عدة الطرق والمواعيد.",
+          "arz": "الجرس ينبّه اللي قريب يطلع من الأوضة. إعلان مكتوب يقدر يوضح لناس في كذا مبنى يمشوا منين وإمتى."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A written notice can encode and preserve multiple details.",
+          "ar": "يستطيع الإشعار المكتوب تدوين تفاصيل متعددة وحفظها.",
+          "arz": "الإعلان المكتوب يشيل كذا تفصيلة والناس ترجع له."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u5.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "Communication and its forms",
+      "ar": "الاتصال وأشكاله",
+      "arz": "أشكال التواصل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify communication by timing and participants."
+      ],
+      "ar": [
+        "صنّف الاتصال بحسب توقيته والمشاركين فيه."
+      ],
+      "arz": [
+        "قسّم طرق التواصل حسب مين بيتكلم وإمتى."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Synchronous communication happens at the same time. Asynchronous communication lets people read or answer later. Either can be one-to-one or involve a group.",
+          "ar": "يجري الاتصال المتزامن في الوقت نفسه، ويتيح غير المتزامن القراءة أو الرد لاحقًا. وقد يقتصر أيهما على طرفين أو يشمل مجموعة.",
+          "arz": "المتزامن الناس فيه موجودة في نفس الوقت. غير المتزامن تقدر تقرا أو ترد بعدين. الاتنين ممكن بين شخصين أو جوّا مجموعة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A live group call is synchronous and many-to-many when everyone can speak. A posted announcement with replies disabled is one-to-many and can be read later.",
+          "ar": "المكالمة الجماعية المباشرة متزامنة ومن عدة أطراف إلى عدة أطراف إن تحدّث الجميع. والإعلان المنشور مع تعطيل الرد من واحد إلى كثيرين ويمكن قراءته لاحقًا.",
+          "arz": "مكالمة الجروب لحظية، ومن ناس لناس لو الكل يقدر يتكلم. الإعلان اللي مافيهوش ردود من واحد لناس كتير وممكن يتقري بعدين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The reader does not need to be present when the announcement is sent.",
+          "ar": "لا يلزم حضور القارئ لحظة نشر الإعلان.",
+          "arz": "اللي بيقرا مش لازم يبقى موجود وقت ما الإعلان ينزل."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u5.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u5",
+    "sortOrder": 3,
+    "title": {
+      "en": "Internet and communication",
+      "ar": "الإنترنت والاتصالات",
+      "arz": "الإنترنت والتواصل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Choose a channel by urgency, audience and record needs."
+      ],
+      "ar": [
+        "اختر القناة بحسب الاستعجال والجمهور والحاجة إلى سجل."
+      ],
+      "arz": [
+        "اختار الوسيلة حسب الاستعجال ومين هيسمع وهل تحتاج سجل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Internet tools include written messages, discussion spaces and calls. Choose for the kind of exchange rather than assuming all channels work the same way.",
+          "ar": "تشمل أدوات الإنترنت الرسائل المكتوبة ومنتديات النقاش والمكالمات. اختر منها وفق نوع التبادل، ولا تفترض تماثل القنوات.",
+          "arz": "على النت فيه رسايل ونقاشات ومكالمات. اختار اللي يناسب الكلام بدل ما تعتبر كل الوسايل زي بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A team reserves a call for a quick discussion, then sends the final plan in writing so an absent teammate can check the agreed version.",
+          "ar": "يخصص فريق مكالمة للنقاش السريع، ثم يرسل الخطة النهائية كتابةً ليطالع الغائب النسخة المتفق عليها.",
+          "arz": "فريق اتكلم في مكالمة عشان يناقش بسرعة، وبعدين بعت الخطة كتابة عشان اللي ماحضرش يعرف اتفقوا على إيه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The teammate can check the written plan later without being on the call.",
+          "ar": "يستطيع الزميل مراجعة الخطة لاحقًا دون حضور المكالمة.",
+          "arz": "الزميل يقدر يراجع الخطة بعدين حتى لو ماكانش في المكالمة."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u5.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u6.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "Analog and digital",
+      "ar": "التناظري والرقمي",
+      "arz": "الإشارة التناظرية والرقمية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish continuous variation from discrete representation."
+      ],
+      "ar": [
+        "ميّز التغير المتصل من التمثيل المتقطع."
+      ],
+      "arz": [
+        "فرّق بين تغيّر مستمر وتمثيل بقيم منفصلة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An analog quantity can vary continuously. A digital reading represents it using separate values. Sampling chooses when to measure; quantization chooses which allowed value to record.",
+          "ar": "يمكن للكمية التناظرية أن تتغير اتصالًا، ويمثلها القياس الرقمي بقيم منفصلة. يحدد أخذ العينات مواعيد القياس، ويعين التكميم القيمة المسموح بتسجيلها.",
+          "arz": "القيمة التناظرية ممكن تتغيّر بشكل مستمر. القراءة الرقمية بتمثلها بدرجات منفصلة. العينة بتحدّد نقيس إمتى، والتكميم بيختار أنهي درجة نسجّلها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A thermometer sensor follows temperature changes while a display rounds each reading to the nearest whole degree. Changes smaller than one degree can leave the displayed value unchanged.",
+          "ar": "يتابع المستشعر تغيّر الحرارة، وتقرّب الشاشة القياس إلى أقرب درجة صحيحة. وقد تتغير الحرارة دون أن تتغير القراءة المعروضة.",
+          "arz": "الحساس بيتابع الحرارة والشاشة بتقرّب لأقرب درجة كاملة. الحرارة ممكن تتحرك شوية والرقم على الشاشة يفضل زي ما هو."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Rounding maps a range of measurements to a single displayed value.",
+          "ar": "يحوّل التقريب مدى من القياسات إلى قيمة معروضة واحدة.",
+          "arz": "التقريب بيخلّي كذا قراءة قريبة تظهر بنفس الرقم."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u6.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u6",
+    "sortOrder": 2,
+    "title": {
+      "en": "Binary and data size",
+      "ar": "النظام الثنائي وكمية البيانات",
+      "arz": "النظام الثنائي وحجم البيانات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert a short binary number and relate bits to bytes."
+      ],
+      "ar": [
+        "حوّل عددًا ثنائيًّا قصيرًا واربط البت بالبايت."
+      ],
+      "arz": [
+        "حوّل عدد ثنائي صغير واعرف العلاقة بين البت والبايت."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Each binary place is twice the place to its right: 1, 2, 4, 8 and so on. A byte is eight bits, not eight possible values.",
+          "ar": "تتضاعف قيمة الخانة الثنائية كلما اتجهنا يسارًا: ١، ٢، ٤، ٨ وهكذا. ويضم البايت ثمانية بتات لا ثماني قيم ممكنة فقط.",
+          "arz": "كل خانة على الشمال تساوي ضعف اللي على يمينها: ١، ٢، ٤، ٨ وهكذا. البايت فيه ٨ بت، مش بس ٨ قيم ممكنة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For 10110, add 16, 4 and 2 to get 22. A string of three bytes uses 24 bits.",
+          "ar": "في العدد 10110 نجمع ١٦ و٤ و٢ فنحصل على ٢٢. وتستخدم ثلاثة بايتات ٢٤ بتًا.",
+          "arz": "العدد 10110 فيه ١٦ و٤ و٢، يبقى ٢٢. وتلات بايتات يعني ٢٤ بت."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The active places are 8, 4 and 1, which sum to 13.",
+          "ar": "الخانات الفعالة ٨ و٤ و١، ومجموعها ١٣.",
+          "arz": "الخانات اللي فيها واحد هي ٨ و٤ و١، يبقى ١٣."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u6.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u6.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u6",
+    "sortOrder": 3,
+    "title": {
+      "en": "Hexadecimal",
+      "ar": "النظام السادس عشر",
+      "arz": "نظام العدّ أساس ١٦"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert between a hexadecimal digit and four bits."
+      ],
+      "ar": [
+        "حوّل بين رقم سداسي عشري وأربع بتات."
+      ],
+      "arz": [
+        "حوّل بين خانة أساس ١٦ وأربع بتات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Hexadecimal uses 16 symbols: 0 through 9 and A through F. Each digit corresponds to a group of four binary bits, because four bits have sixteen patterns.",
+          "ar": "يستخدم النظام ستة عشر رمزًا، من 0 إلى 9 ثم من A إلى F. وتقابل الخانة أربع بتات لأن لهذه البتات ستة عشر ترتيبًا.",
+          "arz": "النظام فيه ١٦ رمز: من 0 لحد 9 وبعدها A لحد F. كل خانة قدّامها ٤ بت، عشان الأربعة يعملوا ١٦ تركيبة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For 0010 1110, read the first group as 2 and the second as E (14), giving 2E. In decimal, that is 2 × 16 + 14 = 46.",
+          "ar": "في 0010 1110 تساوي المجموعة الأولى 2 والثانية E أي ١٤، فالناتج 2E. وفي العشري: ٢ × ١٦ + ١٤ = ٤٦.",
+          "arz": "في 0010 1110 أول مجموعة 2 والتانية E يعني ١٤، يبقى 2E. وبالعشري: ٢ × ١٦ + ١٤ = ٤٦."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "1100 represents 8 + 4 = 12, which is C.",
+          "ar": "يمثّل 1100 القيمة ٨ + ٤ = ١٢ ورمزها C.",
+          "arz": "1100 يعني ٨ + ٤ = ١٢، ورمزها C."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u6.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u6.l4",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u6",
+    "sortOrder": 4,
+    "title": {
+      "en": "Digital representation of characters",
+      "ar": "التمثيل الرقمي للأحرف",
+      "arz": "الحروف بتتخزّن رقمي إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a character from its encoding."
+      ],
+      "ar": [
+        "ميّز الحرف من ترميزه."
+      ],
+      "arz": [
+        "فرّق بين الحرف نفسه وبين طريقة تخزينه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A character standard assigns identifiers to characters. An encoding turns those identifiers into bytes. If the receiving program reads the bytes with the wrong encoding, the displayed text can change.",
+          "ar": "يعيّن معيار المحارف معرفات للأحرف، ويحوّل الترميز تلك المعرفات إلى بايتات. وإذا قرأ البرنامج المستقبِل البايتات بترميز آخر فقد يتغير النص المعروض.",
+          "arz": "معيار الحروف بيدي رمز لكل حرف، والترميز بيحوّل الرموز لبايتات. لو البرنامج قرأها بترميز غلط، الكلام اللي يظهر ممكن يتغيّر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A class shares a file containing Arabic and Latin letters. Save and read it with the same encoding, such as UTF-8, so both systems agree on what the bytes represent.",
+          "ar": "يتبادل طلاب ملفًا يحوي حروفًا عربية ولاتينية. احفظه واقرأه بالترميز نفسه، مثل UTF-8، حتى يتفق النظامان على معنى البايتات.",
+          "arz": "الطلبة بيتبادلوا ملف فيه عربي وحروف لاتينية. احفظه واقراه بنفس الترميز، زي UTF-8، عشان الجهازين يفهموا البايتات بنفس الطريقة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The same byte sequence can be interpreted differently by another encoding.",
+          "ar": "قد يفسّر ترميز مختلف سلسلة البايتات ذاتها بطريقة أخرى.",
+          "arz": "نفس البايتات ممكن تتحوّل لحروف تانية لو برنامج فهمها بترميز غيره."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u6.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u6.l5",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u6",
+    "sortOrder": 5,
+    "title": {
+      "en": "Numeric operations [1]",
+      "ar": "العمليات الحسابية العددية [١]",
+      "arz": "حساب الأعداد الثنائية (١)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use carry and borrowing in binary."
+      ],
+      "ar": [
+        "استخدم الحمل والاستلاف في الثنائي."
+      ],
+      "arz": [
+        "جرّب الحمل والاستلاف في الحساب الثنائي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Binary addition carries when a column totals two or more. Binary subtraction can borrow a unit from the next place to the left, which is worth two units in the current place.",
+          "ar": "يجري الحمل في الجمع الثنائي إذا بلغ مجموع الخانة اثنين فأكثر. وفي الطرح تعادل الوحدة المستلفة من الخانة اليسرى وحدتين في الخانة الحالية.",
+          "arz": "في الجمع الثنائي لو الخانة جابت اتنين أو أكتر بنرحّل. في الطرح لو استلفت واحد من الخانة اللي على الشمال يبقى باتنين في الخانة الحالية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In 101 + 011, the rightmost total is two, so write 0 and carry 1; the next column also carries. The sum is 1000.",
+          "ar": "في 101 + 011 يبلغ مجموع الآحاد اثنين، فنكتب 0 ونحمل 1؛ ثم يحدث حمل في الخانة التالية أيضًا. الناتج 1000.",
+          "arz": "في 101 + 011 أول خانة من اليمين مجموعها اتنين، فنكتب 0 ونرحّل 1. والخانة اللي بعدها فيها حمل برضه. الناتج 1000."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Borrowing across the zero columns leaves the lower three places set; 8 − 1 = 7.",
+          "ar": "يؤدي الاستلاف عبر الأصفار إلى واحد في الخانات الثلاث الدنيا؛ ٨ ناقص ١ يساوي ٧.",
+          "arz": "بعد الاستلاف عبر الأصفار التلات خانات من اليمين تبقى واحد؛ ٨ ناقص ١ يساوي ٧."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u6.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u6.l6",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u6",
+    "sortOrder": 6,
+    "title": {
+      "en": "Numeric operations [2]",
+      "ar": "العمليات الحسابية العددية [٢]",
+      "arz": "حساب الأعداد الثنائية (٢)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find a small negative value using two’s complement."
+      ],
+      "ar": [
+        "مثّل قيمة سالبة صغيرة بالمتمّم الثنائي."
+      ],
+      "arz": [
+        "مثّل رقم سالب صغير بالمتمم الثنائي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Two’s complement represents negative integers at a fixed width. For values that fit, invert the positive pattern’s bits and add one at that width to obtain the negative pattern.",
+          "ar": "يمثل المتمّم الثنائي الأعداد الصحيحة السالبة بعرض ثابت. للقيمة القابلة للتمثيل اقلب بتات العدد الموجب ثم أضف واحدًا ضمن العرض نفسه.",
+          "arz": "المتمّم الثنائي بيكتب السالب بعدد خانات ثابت. لو القيمة تنفع في العرض ده، اقلب البتات بتاعة الموجب وزوّد واحد بنفس عدد الخانات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "At four bits, +3 is 0011. Invert to 1100 and add 1 to get 1101, the pattern for −3. Its sum with 0011 ends in 0000 within four bits.",
+          "ar": "في أربع بتات يكتب +٣ في صورة 0011. بالقلب نحصل على 1100 ثم بإضافة واحد نحصل على 1101 لتمثيل −٣. ينتهي جمعه مع 0011 إلى 0000 ضمن أربع بتات.",
+          "arz": "في ٤ بت، موجب ٣ هو 0011. اقلبه يبقى 1100 وزوّد واحد يبقى 1101، ده سالب ٣. لو جمعته مع 0011 هتلاقي آخر أربع خانات 0000."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Invert 0010 to 1101 and add 1 to make 1110.",
+          "ar": "اقلب 0010 إلى 1101 ثم أضف واحدًا فتحصل على 1110.",
+          "arz": "اقلب 0010 يبقى 1101 وزوّد واحد يطلع 1110."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u6.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u6.l7",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u6",
+    "sortOrder": 7,
+    "title": {
+      "en": "Digitizing sound",
+      "ar": "رقمنة الصوت",
+      "arz": "تحويل الصوت لبيانات رقمية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Relate sample rate, bit depth and raw audio size."
+      ],
+      "ar": [
+        "اربط تردد العينات وعمق البت وحجم الصوت الخام."
+      ],
+      "arz": [
+        "اربط عدد العينات والبتات وحجم ملف الصوت الخام."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A recording samples the waveform and stores each sample with finite precision. For uncompressed audio, multiply duration by samples per second, bits per sample and channel count to estimate bits, ignoring file overhead.",
+          "ar": "يأخذ التسجيل عينات من الموجة ويخزن كل عينة بدقة محدودة. وللصوت غير المضغوط اضرب المدة في العينات في الثانية والبتات لكل عينة وعدد القنوات لتقدير الحجم بالبت دون بنية الملف الإضافية.",
+          "arz": "التسجيل بياخد عينات من موجة الصوت وكل عينة بدقة محددة. لو الصوت مش مضغوط، اضرب الثواني في العينات في الثانية والبتات للعينة وعدد القنوات عشان تحسب الحجم من غير إضافات الملف."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two seconds of mono sound at 8000 samples per second and 8 bits per sample takes 128000 bits of sample data.",
+          "ar": "تحتاج ثانيتان من صوت أحادي، بمعدل ٨٠٠٠ عينة في الثانية و٨ بتات لكل عينة، إلى ١٢٨٠٠٠ بت لبيانات العينات.",
+          "arz": "ثانيتين صوت بقناة واحدة، ٨٠٠٠ عينة في الثانية و٨ بت للعينة، يعملوا ١٢٨٠٠٠ بت بيانات عينات."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The same samples are stored for each channel, so two channels need twice the data of one.",
+          "ar": "تُخزّن عينات لكل قناة، فتتطلب قناتان ضعف بيانات قناة واحدة.",
+          "arz": "كل قناة ليها عينات، فاتنين يحتاجوا ضعف بيانات قناة واحدة."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u6.l7.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u6.l8",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u6",
+    "sortOrder": 8,
+    "title": {
+      "en": "Digitizing images",
+      "ar": "رقمنة الصور",
+      "arz": "تحويل الصور لبيانات رقمية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Estimate pixel count and raw image size."
+      ],
+      "ar": [
+        "قدّر عدد البكسلات وحجم الصورة الخام."
+      ],
+      "arz": [
+        "احسب عدد البكسلات وحجم الصورة قبل الضغط."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A raster image stores a grid of pixels. Pixel dimensions describe the grid; color depth describes the number of bits available per pixel. These measures affect raw storage differently.",
+          "ar": "تخزن الصورة النقطية شبكة بكسلات. وتصف الأبعاد عدد صفوفها وأعمدتها، ويصف عمق اللون عدد البتات لكل بكسل. ويؤثر المقياسان في الحجم الخام بطريقتين مختلفتين.",
+          "arz": "الصورة النقطية شبكة بكسلات. الأبعاد بتقول فيها كام صف وعمود، وعمق اللون بيقول كام بت لكل بكسل. الاتنين بيأثروا في الحجم بس مش بنفس الطريقة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A 40 × 30 image has 1200 pixels. At 24 bits per pixel it requires 28800 bits of pixel data before compression or file overhead.",
+          "ar": "في صورة ٤٠ × ٣٠ عدد البكسلات ١٢٠٠. وعند عمق ٢٤ بتًا تحتاج بياناتها إلى ٢٨٨٠٠ بت قبل الضغط والإضافات الخاصة بالملف.",
+          "arz": "صورة ٤٠ × ٣٠ فيها ١٢٠٠ بكسل. لو كل بكسل ٢٤ بت، يبقى ٢٨٨٠٠ بت قبل الضغط وإضافات الملف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two times as many rows times two times as many columns gives four times as many pixels.",
+          "ar": "ضعف الصفوف في ضعف الأعمدة يساوي أربعة أمثال العدد.",
+          "arz": "ضعف الصفوف في ضعف الأعمدة يخلّي البكسلات أربع أضعاف."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u6.l8.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u6.l9",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u6",
+    "sortOrder": 9,
+    "title": {
+      "en": "Digital video and compression",
+      "ar": "التمثيل الرقمي وضغط الفيديو",
+      "arz": "الفيديو الرقمي وضغطه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish lossless from lossy compression."
+      ],
+      "ar": [
+        "ميّز الضغط دون فقد من الضغط بفقد."
+      ],
+      "arz": [
+        "فرّق بين ضغط بيرجّع الأصل وضغط بيفقد تفاصيل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Digital video depicts motion with successive frames. Compression uses patterns to reduce storage. Lossless compression can recover the original data exactly; lossy compression trades some detail for savings.",
+          "ar": "يُظهر الفيديو الرقمي الحركة بتتابع الإطارات. ويستفيد الضغط من الأنماط لتقليل الحجم. يعيد الضغط دون فقد البيانات كما كانت، أما الضغط بفقد فيضحي ببعض التفاصيل.",
+          "arz": "الفيديو الرقمي بيورّي الحركة بصور ورا بعض. الضغط بيستفيد من التكرار عشان يقلّل الحجم. من غير فقد تقدر ترجع البيانات زي ما كانت؛ ومع الفقد بتتنازل عن شوية تفاصيل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In a fixed camera view, consecutive frames can share much of their content. A compressed copy may look similar while differing from the original at individual pixels.",
+          "ar": "قد تتشارك إطارات متتابعة من كاميرا ثابتة قدرًا كبيرًا من المحتوى. وقد تشبه النسخة المضغوطة الأصل رغم اختلاف بكسلات بعينها.",
+          "arz": "لو الكاميرا ثابتة، الصور اللي ورا بعض ممكن تشترك في تفاصيل كتير. النسخة المضغوطة ممكن تبان زي الأصل بس بكسلات معينة تختلف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Exact recovery is the defining requirement for lossless compression.",
+          "ar": "الاستعادة المطابقة شرط الضغط دون فقد.",
+          "arz": "لو الأصل لازم يرجع بالحرف، يبقى الضغط لازم يكون من غير فقد."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u6.l9.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u6.l10",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u6",
+    "sortOrder": 10,
+    "title": {
+      "en": "Data design",
+      "ar": "تصميم البيانات",
+      "arz": "عرض البيانات بطريقة مفهومة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Choose a display based on the comparison readers need."
+      ],
+      "ar": [
+        "اختر العرض وفق المقارنة المطلوبة من القارئ."
+      ],
+      "arz": [
+        "اختار شكل العرض حسب المقارنة اللي القارئ محتاجها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A table supports lookup of exact values; a bar chart helps compare categories. Labels, units and readable contrasts matter more than decoration.",
+          "ar": "يسهّل الجدول الوصول إلى القيم الدقيقة، وتوضح الأعمدة مقارنة الفئات. والتسميات والوحدات والتباين الواضح أهم من الزينة.",
+          "arz": "الجدول يسهّل تدور على الرقم الدقيق، والرسم بالأعمدة يساعد تقارن الفئات. الكتابة والوحدات والوضوح أهم من الزخرفة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "To compare library loans by category, use one bar per category with a common scale and a unit label. To look up every number by date, provide a table.",
+          "ar": "لمقارنة إعارات المكتبة حسب الفئة استخدم عمودًا لكل فئة ومقياسًا مشتركًا واذكر الوحدة. وللاطلاع على كل قيمة بحسب التاريخ قدّم جدولًا.",
+          "arz": "لو بتقارن استعارات المكتبة حسب النوع، اعمل عمود لكل نوع بنفس المقياس واكتب الوحدة. لو الناس عايزة كل رقم بتاريخ محدد، حط جدول."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A common scale makes equal heights represent equal values.",
+          "ar": "يجعل المقياس المشترك الارتفاعات المتساوية تمثل قيمًا متساوية.",
+          "arz": "لما المقياس واحد، نفس الطول يعني نفس الرقم."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u6.l10.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u7.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u7",
+    "sortOrder": 1,
+    "title": {
+      "en": "Computer structure",
+      "ar": "بنية الكمبيوتر",
+      "arz": "مكوّنات الكمبيوتر"
+    },
+    "learningObjectives": {
+      "en": [
+        "Trace input, processing, memory, storage and output."
+      ],
+      "ar": [
+        "تتبّع الإدخال والمعالجة والذاكرة والتخزين والإخراج."
+      ],
+      "arz": [
+        "تابع البيانات من الدخول للمعالجة والذاكرة والتخزين والخروج."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A processor executes instructions, working memory holds active data and storage retains files after the power is off. Input devices capture data and output devices present results.",
+          "ar": "تنفذ وحدة المعالجة التعليمات وتمسك ذاكرة العمل بالبيانات النشطة ويحفظ التخزين الملفات بعد إطفاء الجهاز. وتلتقط أجهزة الإدخال البيانات وتعرض أجهزة الإخراج النتائج.",
+          "arz": "المعالج بينفذ التعليمات، والذاكرة المؤقتة ماسكة اللي شغال، والتخزين بيحفظ الملفات بعد ما الجهاز يطفي. أجهزة الإدخال بتاخد البيانات والإخراج بيعرض النتيجة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A microphone captures sound; the processor converts it for use and storage keeps the saved recording. The speaker plays the result back.",
+          "ar": "يلتقط الميكروفون الصوت وتعالجه وحدة المعالجة ويحفظ التخزين التسجيل. وتعيد السماعة تشغيل الناتج.",
+          "arz": "الميكروفون يلقط الصوت، والمعالج يجهزه، والتخزين يحفظ التسجيل. والسماعة تشغّل النتيجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Persistent storage keeps the file after shutdown.",
+          "ar": "يحفظ التخزين الدائم الملف بعد الإطفاء.",
+          "arz": "التخزين الدائم بيخلّي الملف موجود بعد ما تطفي الجهاز."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u7.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u7.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u7",
+    "sortOrder": 2,
+    "title": {
+      "en": "Computer programs",
+      "ar": "برامج الكمبيوتر",
+      "arz": "البرامج اللي على الكمبيوتر"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish system software from applications."
+      ],
+      "ar": [
+        "ميّز برامج النظام من التطبيقات."
+      ],
+      "arz": [
+        "فرّق بين برامج النظام والتطبيقات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An operating system manages shared hardware and helps applications access files and devices. Applications carry out user tasks. A device driver helps the operating system communicate with hardware.",
+          "ar": "يدير نظام التشغيل الأجهزة المشتركة ويساعد التطبيقات على الوصول إلى الملفات والأجهزة. وتنفذ التطبيقات مهام المستخدم. ويساعد برنامج التشغيل الخاص بالجهاز النظام على التواصل معه.",
+          "arz": "نظام التشغيل بيدير الأجهزة ويفتح للتطبيقات طريق للملفات والأجهزة. التطبيقات بتعمل مهام المستخدم. وتعريف الجهاز بيساعد نظام التشغيل يكلمه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A drawing application requests a print job. The operating system and driver handle details of sending it to the printer.",
+          "ar": "يطلب تطبيق الرسم الطباعة، ويتولى النظام وتعريف الجهاز تفاصيل الإرسال إلى الطابعة.",
+          "arz": "برنامج الرسم يطلب الطباعة. النظام وتعريف الطابعة بيتصرفوا في وصول الطلب للطابعة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Drawing serves a direct user goal, unlike underlying system coordination.",
+          "ar": "يحقق الرسم غرضًا مباشرًا للمستخدم بخلاف تنسيق عمل النظام.",
+          "arz": "الرسم هو اللي المستخدم عايز يعمله، مش إدارة النظام من تحت."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u7.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u7.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u7",
+    "sortOrder": 3,
+    "title": {
+      "en": "Logic circuits",
+      "ar": "الدوائر المنطقية",
+      "arz": "دوائر المنطق"
+    },
+    "learningObjectives": {
+      "en": [
+        "Predict simple gates and a half adder."
+      ],
+      "ar": [
+        "توقّع مخارج البوابات والجامع النصفي."
+      ],
+      "arz": [
+        "احسب نتيجة البوابات والجامع النصفي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "AND outputs 1 only when both inputs are 1; XOR outputs 1 when the inputs differ. A half adder uses XOR for the sum and AND for the carry. A full adder also accepts a carry input.",
+          "ar": "تخرج بوابة «و» واحدًا إذا كان المدخلان واحدًا، وتخرج «أو الحصرية» واحدًا عند اختلافهما. ويستخدم الجامع النصفي الثانية للمجموع والأولى للحمل، بينما يقبل الكامل حملًا داخلًا أيضًا.",
+          "arz": "بوابة «و» نتيجتها ١ لو المدخلين ١، وبوابة «أو الحصرية» نتيجتها ١ لما المدخلين يختلفوا. الجامع النصفي بياخد المجموع من التانية والحمل من الأولى. الكامل كمان بياخد حمل داخل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For inputs 1 and 1, the half adder gives sum 0 and carry 1, representing binary 10.",
+          "ar": "للمدخلين 1 و1 يعطي الجامع النصفي مجموعًا 0 وحملًا 1، أي 10 في الثنائي.",
+          "arz": "لو المدخلين 1 و1، الجامع النصفي يطلع مجموع 0 وحمل 1، يعني 10 بالثنائي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The inputs differ, so XOR is 1; they are not both 1, so AND is 0.",
+          "ar": "المدخلان مختلفان فتكون «أو الحصرية» ١، وليسا كلاهما واحدًا فتكون «و» صفرًا.",
+          "arz": "المدخلين مختلفين، فـ«أو الحصرية» ١؛ ومش الاتنين ١، فـ«و» صفر."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u7.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u8.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u8",
+    "sortOrder": 1,
+    "title": {
+      "en": "Computer networks",
+      "ar": "شبكات الكمبيوتر",
+      "arz": "شبكات أجهزة الكمبيوتر"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish network scale and service roles."
+      ],
+      "ar": [
+        "ميّز نطاق الشبكة وأدوار الخدمة."
+      ],
+      "arz": [
+        "فرّق بين مدى الشبكة ومين بيقدم الخدمة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A local network connects nearby devices. A wider network can link sites over longer distances. A client asks for a service; a server provides it, whether the connection uses cable or radio.",
+          "ar": "تربط الشبكة المحلية أجهزة متقاربة، ويمكن للشبكة واسعة النطاق ربط مواقع متباعدة. يطلب العميل الخدمة ويقدمها الخادم، سواء كان الاتصال سلكيًّا أو لاسلكيًّا.",
+          "arz": "الشبكة المحلية بتربط أجهزة قريبة، والواسعة تربط أماكن أبعد. العميل يطلب الخدمة والخادم يقدمها، سواء الاتصال بسلك أو من غيره."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A classroom tablet retrieves a worksheet from the school’s shared file server. It is the client in this exchange.",
+          "ar": "يسترجع جهاز لوحي ورقة عمل من خادم الملفات المدرسي، فيؤدي دور العميل في هذا التبادل.",
+          "arz": "تابلت الفصل بيجيب ورقة من خادم ملفات المدرسة. التابلت هنا هو العميل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The provider serves a resource requested by a client.",
+          "ar": "يقدم الخادم موردًا يطلبه العميل.",
+          "arz": "الخادم بيدي العميل الحاجة اللي طلبها."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u8.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u8.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u8",
+    "sortOrder": 2,
+    "title": {
+      "en": "IP addresses and domain names",
+      "ar": "عناوين بروتوكول الإنترنت وأسماء النطاقات",
+      "arz": "عناوين الشبكة وأسامي النطاقات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain the difference between an address and a name."
+      ],
+      "ar": [
+        "فسّر الفرق بين العنوان والاسم."
+      ],
+      "arz": [
+        "اشرح عنوان الشبكة غير اسم الموقع إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An IP address is used by networks to deliver packets to an interface. A domain name is a label the name system can resolve to records, often including addresses. One name can point to more than one address.",
+          "ar": "تستخدم الشبكات عنوان بروتوكول الإنترنت لإيصال الحزم إلى واجهة. واسم النطاق تسمية يربطها نظام الأسماء بسجلات قد تشمل العناوين. وقد يرتبط الاسم بأكثر من عنوان.",
+          "arz": "عنوان الشبكة بيساعد الحزم توصل لواجهة جهاز. اسم النطاق اسم سهل والنظام بيجيب له سجلات ممكن يكون فيها عناوين. الاسم الواحد ممكن يبقى له كذا عنوان."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A site moves to a new server but keeps its familiar name by updating the associated records. Readers can use the same name after the update takes effect.",
+          "ar": "قد ينتقل الموقع إلى خادم جديد ويبقى اسمه مألوفًا إذا حُدِّثت سجلاته. ويستمر القارئ في استعمال الاسم بعد سريان التحديث.",
+          "arz": "موقع راح لخادم جديد وفضل بنفس الاسم لما غيّر السجلات المرتبطة بيه. الناس تقدر تستخدم نفس الاسم بعد التحديث."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The name system publishes records associated with the name.",
+          "ar": "ينشر نظام الأسماء السجلات المرتبطة بالتسمية.",
+          "arz": "نظام الأسامي هو اللي بيربط الاسم بالسجلات."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u8.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u8.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u8",
+    "sortOrder": 3,
+    "title": {
+      "en": "Communication protocol",
+      "ar": "بروتوكول الاتصال",
+      "arz": "قواعد الاتصال بين الأجهزة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why packets and shared rules are useful."
+      ],
+      "ar": [
+        "فسّر فائدة الحزم والقواعد المشتركة."
+      ],
+      "arz": [
+        "اشرح ليه الحزم وقواعد الاتصال المشتركة مهمة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A protocol defines how endpoints format and exchange data. Packets carry pieces of a transfer with control information. The internet protocol handles addressing; a transport protocol such as TCP can deliver a reliable ordered stream.",
+          "ar": "يحدّد البروتوكول شكل البيانات وطريقة تبادلها. وتنقل الحزم أجزاء الإرسال مع معلومات التحكم. يعالج بروتوكول الإنترنت العنونة، ويمكن لبروتوكول نقل مثل TCP إتاحة تدفق مرتب وموثوق.",
+          "arz": "البروتوكول بيظبط شكل البيانات وإزاي تتبعت. الحزمة بتشيل جزء من الإرسال ومعلومات تحكم. بروتوكول الإنترنت بيهتم بالعناوين، وTCP ممكن يوصّل البيانات مرتبة وبشكل موثوق."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Think of a book copied into numbered envelopes. The address helps delivery while numbering helps the receiver put the pages back in order.",
+          "ar": "تخيّل كتابًا موزعًا على أظرف مرقّمة. يساعد العنوان على التسليم، ويعين الترقيم المستلم على إعادة ترتيب الصفحات.",
+          "arz": "تخيّل كتاب متقسّم على مظاريف مرقّمة. العنوان يوصّل الظرف، والترقيم يساعد اللي يستلم يرتب الصفحات."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A protocol defines a shared format and expected behavior.",
+          "ar": "يحدّد البروتوكول الصيغة المشتركة والسلوك المتوقع.",
+          "arz": "البروتوكول بيقول شكل الرسالة وإيه اللي الجهاز يعمله بيها."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u8.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u8.l4",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u8",
+    "sortOrder": 4,
+    "title": {
+      "en": "How web pages and email work",
+      "ar": "آلية عمل صفحات الويب والبريد الإلكتروني",
+      "arz": "الويب والإيميل بيشتغلوا إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish web requests from message delivery."
+      ],
+      "ar": [
+        "ميّز طلب صفحة ويب من تسليم البريد."
+      ],
+      "arz": [
+        "فرّق بين طلب صفحة ووصول رسالة بريد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A browser requests web resources and renders responses. Email systems submit and relay messages to mailboxes that readers can access later. Using webmail places a browser interface on top of mail services.",
+          "ar": "يطلب المتصفح موارد الويب ويعرض الاستجابات. وترسل أنظمة البريد الرسائل إلى صناديق يمكن لأصحابها الاطلاع عليها لاحقًا. ويضيف بريد الويب واجهة المتصفح إلى خدمة البريد.",
+          "arz": "المتصفح يطلب ملفات صفحة ويعرض الرد. ونظام البريد يبعث الرسالة لصندوق يقدر صاحبه يفتحه بعدين. بريد الويب بيخلّيك تستخدم خدمات البريد من المتصفح."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Opening a webmail page and having a new message delivered are separate events. A message may arrive while the recipient’s browser is closed.",
+          "ar": "فتح صفحة بريد الويب وتسليم رسالة جديدة حدثان مستقلان. قد تصل الرسالة فيما متصفح المستلم مغلق.",
+          "arz": "فتح صفحة البريد ووصول رسالة جديدة حاجتين منفصلتين. الرسالة ممكن توصل وصاحبها قافل المتصفح."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A mailbox can hold mail independently of a current browsing session.",
+          "ar": "يحتفظ صندوق البريد بالرسالة مستقلًّا عن جلسة التصفح.",
+          "arz": "الصندوق بيحتفظ بالرسالة حتى لو المتصفح مش مفتوح."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u8.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u8.l5",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u8",
+    "sortOrder": 5,
+    "title": {
+      "en": "Network data transfer speed",
+      "ar": "سرعة نقل البيانات على الشبكات",
+      "arz": "سرعة نقل البيانات على الشبكة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Estimate ideal transfer time from size and rate."
+      ],
+      "ar": [
+        "قدّر الزمن المثالي من الحجم والمعدل."
+      ],
+      "arz": [
+        "احسب زمن النقل المثالي من الحجم والسرعة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Transfer rate measures bits per second. Divide a file’s size in bits by the rate to estimate time. Overhead, congestion and delay can make a real download slower.",
+          "ar": "يقاس معدل النقل بالبت في الثانية. اقسم حجم الملف بالبت على المعدل لتقدير الزمن. وقد يزيد الزمن الحقيقي بسبب البيانات الإضافية والازدحام والتأخر.",
+          "arz": "السرعة بتتقاس بالبت في الثانية. اقسم حجم الملف بالبت على السرعة عشان تقدّر الوقت. النقل الحقيقي ممكن يطول بسبب الزحمة وبيانات إضافية وتأخير."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A 10-megabit file over a steady 2-megabit-per-second link takes at least about five seconds in the simple model.",
+          "ar": "يحتاج ملف حجمه ١٠ ميغابت عبر وصلة ثابتة سرعتها ٢ ميغابت في الثانية إلى نحو خمس ثوانٍ على الأقل في النموذج المبسّط.",
+          "arz": "ملف ١٠ ميجابت على خط سرعته ٢ ميجابت في الثانية ياخد حوالي ٥ ثواني على الأقل في الحساب البسيط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Each byte contains eight bits, so the size must be converted first.",
+          "ar": "يضم البايت ثمانية بتات، فلا بد من تحويل الوحدة أولًا.",
+          "arz": "كل بايت فيه ٨ بت، فلازم تحوّل الوحدة الأول."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u8.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u9.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u9",
+    "sortOrder": 1,
+    "title": {
+      "en": "Databases [1]",
+      "ar": "قواعد البيانات [١]",
+      "arz": "قواعد البيانات (١)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe how a database system manages records."
+      ],
+      "ar": [
+        "صِف إدارة نظام قاعدة البيانات للسجلات."
+      ],
+      "arz": [
+        "اشرح نظام قاعدة البيانات بيدير السجلات إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A database organizes records for use over time. A management system provides ways to add, retrieve, change and protect them. An identifier can distinguish records that share the same name.",
+          "ar": "تنظم قاعدة البيانات السجلات لاستعمالها عبر الزمن. ويتيح نظام إدارتها الإضافة والاسترجاع والتغيير والحماية. وقد يميّز معرّفٌ السجلات ذات الأسماء المتشابهة.",
+          "arz": "قاعدة البيانات بترتب السجلات عشان ترجع لها بعدين. نظام الإدارة يضيف ويجيب ويعدّل ويحمي السجلات. معرّف منفصل يخلّيك تفرّق حتى لو فيه اسمين زي بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A lending desk records a copy ID and its return date. Two copies of the same book have one title but different copy IDs.",
+          "ar": "يسجل مكتب الإعارة معرّف النسخة وتاريخ الإعادة. تحمل النسختان من الكتاب نفسه عنوانًا واحدًا ومعرّفين مختلفين.",
+          "arz": "المكتبة بتسجل رقم النسخة وميعاد رجوعها. نسختين من نفس الكتاب اسمهم واحد بس كل نسخة رقمها مختلف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A copy ID can be unique even when the title and author are shared.",
+          "ar": "قد ينفرد معرّف النسخة مع اشتراك النسخ في العنوان والمؤلف.",
+          "arz": "رقم النسخة ممكن يبقى مختلف حتى لو الاسم والكاتب واحد."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u9.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u9.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u9",
+    "sortOrder": 2,
+    "title": {
+      "en": "Relational databases [2]",
+      "ar": "قواعد بيانات [٢]",
+      "arz": "قواعد البيانات المرتبطة (٢)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect related rows using keys."
+      ],
+      "ar": [
+        "اربط الصفوف المتصلة بالمفاتيح."
+      ],
+      "arz": [
+        "اربط السجلات ببعض باستخدام المفاتيح."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A relational database organizes records into tables of rows and columns. A primary key identifies a row; a foreign key can refer to a row in another table. A query can filter rows and return selected fields.",
+          "ar": "تنظم القاعدة العلائقية السجلات في جداول من صفوف وأعمدة. يميز المفتاح الأساسي صفًّا، وقد يشير مفتاح أجنبي إلى صف في جدول آخر. ويستطيع الاستعلام ترشيح الصفوف وإرجاع حقول مختارة.",
+          "arz": "القاعدة العلائقية بترتب السجلات في جداول صفوف وأعمدة. المفتاح الأساسي يميّز صف، ومفتاح أجنبي ممكن يشاور على صف في جدول تاني. الاستعلام يقدر يفلتر الصفوف ويرجع خانات محددة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A Loans table carries Copy ID to refer to a row in Copies. Keep the book’s details in Copies rather than repeating them on every loan.",
+          "ar": "يحمل جدول الإعارات معرّف النسخة للإشارة إلى صف في جدول النسخ. احفظ تفاصيل الكتاب في النسخ بدل تكرارها في كل إعارة.",
+          "arz": "جدول الإعارات فيه رقم النسخة عشان يشاور على صف في جدول النسخ. خلّي تفاصيل الكتاب في النسخ بدل ما تكتبها مع كل استعارة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The matching identifier refers to the appropriate row in Copies.",
+          "ar": "يشير المعرّف المطابق إلى الصف المناسب في جدول النسخ.",
+          "arz": "نفس رقم النسخة بيشاور على الصف الصح في جدول النسخ."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u9.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u9.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u9",
+    "sortOrder": 3,
+    "title": {
+      "en": "Different information systems",
+      "ar": "نظم المعلومات المختلفة",
+      "arz": "أنواع أنظمة المعلومات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify a system by the work it supports."
+      ],
+      "ar": [
+        "صنّف النظام بحسب العمل الذي يدعمه."
+      ],
+      "arz": [
+        "حدّد نوع النظام من الشغل اللي بيساعد فيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A transaction processing system records individual routine events. A management information system summarizes data for monitoring. A decision-support system can compare alternatives under assumptions.",
+          "ar": "يسجل نظام معالجة المعاملات الأحداث الفردية الروتينية. ويلخّص نظام المعلومات الإدارية البيانات للمتابعة. وقد يقارن نظام دعم القرار البدائل في ظل افتراضات.",
+          "arz": "نظام المعاملات بيسجل العمليات اليومية واحدة واحدة. نظام المعلومات الإدارية بيلخّص الأرقام للمتابعة. ونظام دعم القرار ممكن يقارن اختيارات على أساس افتراضات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A cafeteria records each sale at checkout, reads a weekly sales report and compares plans for a future menu. These illustrate three different functions.",
+          "ar": "يسجل المقصف كل عملية بيع عند الدفع، ويقرأ تقرير المبيعات الأسبوعي، ويقارن خططًا لقائمة مقبلة. تمثل هذه أعمالًا مختلفة.",
+          "arz": "الكانتين بيسجّل كل بيعة، وبيراجع تقرير مبيعات أسبوعي، وبيقارن خطط لقائمة جديدة. دي تلات وظايف مختلفة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An individual sale is a routine operation that the system records.",
+          "ar": "البيع الفردي عملية معتادة يسجلها النظام.",
+          "arz": "البيعة الواحدة عملية يومية النظام بيسجلها."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u9.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u10.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u10",
+    "sortOrder": 1,
+    "title": {
+      "en": "Data types and analysis",
+      "ar": "أنواع البيانات والتحليل",
+      "arz": "أنواع البيانات وطريقة تحليلها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish categories, ranks and quantities."
+      ],
+      "ar": [
+        "ميّز الفئات والرتب والكميات."
+      ],
+      "arz": [
+        "فرّق بين النوع والترتيب والكمية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Nominal categories have no natural order. Ordinal categories do have an order, but differences between ranks need not be equal. Quantities describe counts or measurements.",
+          "ar": "لا ترتيب طبيعيًّا للفئات الاسمية. والفئات الرتبية مرتبة، لكن الفواصل بينها ليست بالضرورة متساوية. وتمثل البيانات الكمية أعدادًا أو قياسات.",
+          "arz": "الأنواع الاسمية مالهاش ترتيب طبيعي. الرتبية ليها ترتيب بس الفرق بين الدرجات مش لازم يبقى واحد. والكميّة أعداد أو قياسات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Bus color is nominal, service ratings such as poor and good are ordinal, and waiting minutes are quantitative.",
+          "ar": "لون الحافلة اسمي، وتقديرات الخدمة مثل ضعيفة وجيدة رتبية، ودقائق الانتظار كمية.",
+          "arz": "لون الأتوبيس نوع اسمي، والتقييم ضعيف أو كويس ترتيب، ودقايق الانتظار كمية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The size labels are ordered without specifying numerical gaps.",
+          "ar": "تترتب تسميات الحجم دون تحديد الفواصل العددية.",
+          "arz": "الأحجام مترتبة من غير ما تقول الفرق بينهم بالأرقام."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u10.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u10.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u10",
+    "sortOrder": 2,
+    "title": {
+      "en": "Data analysis [1]",
+      "ar": "تحليل البيانات [١]",
+      "arz": "تحليل البيانات (١)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Build and read a frequency table."
+      ],
+      "ar": [
+        "أنشئ جدول تكرار واقرأه."
+      ],
+      "arz": [
+        "اعمل جدول تكرارات واعرف تقراه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A frequency is the number of observations in a category or interval. Intervals should not overlap, or an observation could be counted twice.",
+          "ar": "التكرار عدد المشاهدات في فئة أو مدى. ولا ينبغي أن تتداخل المديات حتى لا تُحسب مشاهدة مرتين.",
+          "arz": "التكرار هو عدد القيم اللي دخلت في فئة. حدود الفئات ماتتداخلش عشان القيمة الواحدة ماتتحسبش مرتين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For counts 2, 3, 3, 5 and 5, exact frequencies are 1, 2 and 2. Grouped into 1 through 3 and 4 through 6, they are 3 and 2.",
+          "ar": "للقيم ٢، ٣، ٣، ٥، ٥ تكون التكرارات الفردية ١، ٢، ٢. وفي الفترتين من ١ إلى ٣ ومن ٤ إلى ٦ تصبح ٣ و٢.",
+          "arz": "مع القيم ٢، ٣، ٣، ٥، ٥ تحصل على تكرار ١ و٢ و٢. لو جمعت من ١ لـ٣ ومن ٤ لـ٦ يبقى ٣ و٢."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The first group contains 2 and both occurrences of 3.",
+          "ar": "تضم الفئة الأولى ٢ ومرتي ظهور ٣.",
+          "arz": "أول مجموعة فيها ٢ والـ٣ مرتين."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u10.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u10.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u10",
+    "sortOrder": 3,
+    "title": {
+      "en": "Data analysis [2]",
+      "ar": "تحليل البيانات [٢]",
+      "arz": "تحليل البيانات (٢)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Read a median and explain the interquartile range."
+      ],
+      "ar": [
+        "اقرأ الوسيط وفسّر المدى الربيعي."
+      ],
+      "arz": [
+        "طلّع الوسيط وافهم المدى الربيعي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Quartiles mark positions in sorted data. The median divides the ordered list in half. The distance from the first to the third quartile describes the spread of the middle half; methods for locating quartiles may differ.",
+          "ar": "تحدّد الأرباع مواضع في البيانات المرتبة. ويقسم الوسيط القائمة إلى نصفين. ويصف الفرق بين الربيعين الثالث والأول انتشار النصف الأوسط، وقد تختلف طرق تحديد الربيعات.",
+          "arz": "الربيعات بتقسّم القيم بعد ترتيبها. الوسيط في النص. الفرق بين الربيع التالت والأول يبيّن انتشار النص اللي في الوسط. فيه أكتر من طريقة لحساب الربيعات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In 2, 3, 5, 7 and 14, the median is 5. Replacing 14 with 30 leaves the middle position and value unchanged.",
+          "ar": "وسيط القيم ٢، ٣، ٥، ٧، ١٤ هو ٥. ولا يغير استبدال ١٤ بـ٣٠ موضع الوسط أو قيمته.",
+          "arz": "في القيم ٢، ٣، ٥، ٧، ١٤ الوسيط ٥. لو خليت ١٤ تبقى ٣٠، القيمة اللي في النص لسه ٥."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Subtract the first quartile from the third: 10 − 4 = 6.",
+          "ar": "اطرح الربيع الأول من الثالث: ١٠ − ٤ = ٦.",
+          "arz": "اطرح الربيع الأول من التالت: ١٠ ناقص ٤ يساوي ٦."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u10.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u10.l4",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u10",
+    "sortOrder": 4,
+    "title": {
+      "en": "Data analysis [3]",
+      "ar": "تحليل البيانات [٣]",
+      "arz": "تحليل البيانات (٣)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare data sets by spread around their mean."
+      ],
+      "ar": [
+        "قارن مجموعات البيانات بحسب انتشارها حول المتوسط."
+      ],
+      "arz": [
+        "قارن الأرقام بتبعد قد إيه عن المتوسط."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Population variance is the mean squared distance from the mean. Its square root is the population standard deviation, expressed in the original unit. Greater spread often increases both.",
+          "ar": "تباين المجتمع متوسط مربعات ابتعاد القيم عن المتوسط. وجذره التربيعي هو الانحراف المعياري للمجتمع، بوحدة القياس الأصلية. ويزدادان عادة مع زيادة الانتشار.",
+          "arz": "تباين المجتمع هو متوسط مربعات بُعد القيم عن المتوسط. الجذر التربيعي للتباين هو الانحراف المعياري، بنفس وحدة القياس الأصلية. لما الانتشار يزيد غالبًا الاتنين بيزيدوا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Both 2, 4, 6 and 3, 4, 5 average 4. The first has deviations −2, 0 and 2, so its squared deviations are larger overall.",
+          "ar": "متوسط ٢، ٤، ٦ ومتوسط ٣، ٤، ٥ كلاهما ٤. انحرافات المجموعة الأولى −٢، ٠، ٢؛ لذلك تكون مربعاتها أكبر إجمالًا.",
+          "arz": "الاتنين متوسطهم ٤: ٢، ٤، ٦ و٣، ٤، ٥. فروق الأولى عن ٤ هي سالب ٢ وصفر و٢، فمربعاتها أكبر في الإجمالي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Its outer values lie farther from the common mean.",
+          "ar": "تقع القيم الطرفية على مسافة أكبر من المتوسط المشترك.",
+          "arz": "الأرقام عند الطرفين أبعد عن نفس المتوسط."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u10.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u10.l5",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u10",
+    "sortOrder": 5,
+    "title": {
+      "en": "Data analysis [4]",
+      "ar": "تحليل البيانات [٤]",
+      "arz": "تحليل البيانات (٤)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Choose a scatterplot or cross-tabulation and avoid causal claims from association."
+      ],
+      "ar": [
+        "اختر مخطط تشتّت أو جدولًا تقاطعيًّا ولا تستنتج السببية من الارتباط وحده."
+      ],
+      "arz": [
+        "اختار رسم نقط أو جدول تقاطعي، وماتعتبرش الارتباط دليل سبب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A scatterplot pairs two numerical values per observation. A cross-tabulation counts combinations of two categories. Correlation summarizes association, not proof that one variable causes the other.",
+          "ar": "يضع مخطط التشتت قيمتين عدديتين لكل مشاهدة. ويعدّ الجدول التقاطعي اقترانات فئتين. ويلخص الارتباط العلاقة دون إثبات أن متغيرًا يسبب الآخر.",
+          "arz": "رسم النقط بيحط قيمتين رقميتين لكل مشاهدة. الجدول التقاطعي بيعدّ التركيبات بين فئتين. الارتباط بيوصف العلاقة مش بيثبت إن واحدة سبب التانية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Plot practice minutes against scores to see whether they tend to rise together. To count preferred sports by school year, use a cross-tabulation instead.",
+          "ar": "ارسم دقائق التدريب مقابل النتائج لترى هل ترتفعان معًا في العادة. ولعدّ الرياضات المفضلة بحسب السنة الدراسية استخدم جدولًا تقاطعيًّا.",
+          "arz": "ارسم دقايق التدريب قصاد الدرجات وشوف بيزيدوا مع بعض ولا لأ. لو بتعدّ الرياضات المفضلة حسب السنة، استخدم جدول تقاطعي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Each pair can become one point with two numerical coordinates.",
+          "ar": "يمكن تمثيل كل زوج بنقطة ذات إحداثيين عدديين.",
+          "arz": "كل زوج يبقى نقطة تحدد مكانها برقمين."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u10.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u10.l6",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u10",
+    "sortOrder": 6,
+    "title": {
+      "en": "Data analysis [5]",
+      "ar": "تحليل البيانات [٥]",
+      "arz": "تحليل البيانات (٥)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use a fitted line for a cautious prediction."
+      ],
+      "ar": [
+        "استخدم خطًّا ملائمًا لتنبؤ حذر."
+      ],
+      "arz": [
+        "استعمل خط تقريبي للتوقّع بحذر."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A regression line describes a typical numerical relationship in the observed data. Predictions inside the observed range are generally easier to justify than extrapolations far outside it.",
+          "ar": "يصف خط الانحدار علاقة عددية معتادة في البيانات المرصودة. والتنبؤ داخل نطاق المشاهدات أسهل تبريرًا عادة من الاستقراء بعيدًا عنه.",
+          "arz": "خط الانحدار بيوصف العلاقة التقريبية اللي في الأرقام. توقّع رقم جوّا المدى اللي قسته أسهل تبريره من توقّع بعيد برّه المدى."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A fitted line gives a height increase of 2 centimetres per week in observations from weeks 1 through 5. Predicting week 4 is closer to the observed conditions than projecting to week 40.",
+          "ar": "يقدّر الخط زيادة الطول بسنتيمترين أسبوعيًّا لقياسات من الأسبوع ١ إلى ٥. وتنبؤ الأسبوع ٤ أقرب إلى ظروف القياس من تمديد الخط إلى الأسبوع ٤٠.",
+          "arz": "الخط طلع زيادة ٢ سنتيمتر في الأسبوع من قياسات الأسبوع ١ لحد ٥. توقع الأسبوع ٤ أقرب للبيانات من مدّ الخط لحد الأسبوع ٤٠."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Week 40 is well outside the range used to fit the line.",
+          "ar": "يقع الأسبوع ٤٠ بعيدًا خارج النطاق المستخدم لملاءمة الخط.",
+          "arz": "أسبوع ٤٠ بعيد برّه المدى اللي اتعمل منه الخط."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u10.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u11.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u11",
+    "sortOrder": 1,
+    "title": {
+      "en": "Modeling",
+      "ar": "النمذجة",
+      "arz": "بناء نموذج"
+    },
+    "learningObjectives": {
+      "en": [
+        "Choose which details a model needs for its purpose."
+      ],
+      "ar": [
+        "اختر التفاصيل اللازمة لغرض النموذج."
+      ],
+      "arz": [
+        "اختار التفاصيل اللي النموذج محتاجها عشان يجاوب سؤالك."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A model simplifies a system to answer a defined question. It keeps useful variables and leaves out others. Validate it against observations relevant to the question.",
+          "ar": "يبسّط النموذج نظامًا للإجابة عن سؤال محدد، فيحتفظ بالمتغيرات المفيدة ويترك غيرها. اختبره بمشاهدات وثيقة الصلة بالسؤال.",
+          "arz": "النموذج بيبسّط الحاجة عشان يجاوب سؤال واضح. بيحتفظ بالعوامل المفيدة ويسيب الباقي. جرّبه على ملاحظات تخص السؤال."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A model of water use can track how long taps run and how fast water flows. Faucet color is not needed unless your question relates to it.",
+          "ar": "يمكن لنموذج استهلاك الماء تتبع مدة فتح الصنابير ومعدل تدفقها. ولا حاجة إلى اللون ما لم يتصل بالسؤال.",
+          "arz": "نموذج استهلاك الماية ممكن يحسب الحنفية اتفتحت قد إيه والماية بتطلع بسرعة كام. اللون مالوش لازمة إلا لو سؤالنا عنه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Flow multiplied by time estimates volume.",
+          "ar": "يقدّر حاصل ضرب التدفق في الزمن الحجم.",
+          "arz": "اضرب التدفق في الوقت يطلع لك حجم الماية."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u11.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u11.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u11",
+    "sortOrder": 2,
+    "title": {
+      "en": "Simulation [1]",
+      "ar": "المحاكاة [١]",
+      "arz": "المحاكاة (١)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use spreadsheet references consistently in a model."
+      ],
+      "ar": [
+        "استخدم مراجع الجدول الحسابي باتساق في النموذج."
+      ],
+      "arz": [
+        "استخدم مراجع خلايا الجدول بطريقة ثابتة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A spreadsheet can calculate repeated steps with a copied formula. Relative references move when copied; absolute references stay fixed. Distinguish a changing row value from a constant setting.",
+          "ar": "يكرر جدول البيانات الحساب بصيغة منسوخة. تتحرك المراجع النسبية عند النسخ وتثبت المطلقة. ميّز قيمة الصف المتغيرة من المعامل الثابت.",
+          "arz": "الجدول بيكرر الحساب لما تنسخ الصيغة. المرجع النسبي بيتحرّك مع النسخ والمطلق بيفضل ثابت. فرّق بين قيمة بتتغيّر في كل صف وحاجة ثابتة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For daily rain multiplied by one shared collection area, the rain cell should follow the row but the area cell should remain fixed when the formula is copied.",
+          "ar": "لحساب المطر اليومي مضروبًا في مساحة تجميع مشتركة، يتحرك مرجع المطر مع الصف وتظل خلية المساحة ثابتة عند النسخ.",
+          "arz": "لو كل صف فيه مطر يوم مختلف وبتضرب في نفس مساحة التجميع، مرجع المطر ينزل مع الصف ومساحة التجميع تفضل ثابتة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The same area is used in every row.",
+          "ar": "المساحة ذاتها مستخدمة في كل صف.",
+          "arz": "كل الصفوف بتستخدم نفس المساحة."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u11.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u11.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u11",
+    "sortOrder": 3,
+    "title": {
+      "en": "Simulation [2]",
+      "ar": "المحاكاة [٢]",
+      "arz": "المحاكاة (٢)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use repeated random trials to estimate chances."
+      ],
+      "ar": [
+        "استخدم تجارب عشوائية متكررة لتقدير الاحتمالات."
+      ],
+      "arz": [
+        "كرّر تجارب عشوائية عشان تقدّر الفرص."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A probabilistic simulation samples outcomes according to a model. Relative frequency estimates a probability. More trials generally reduce random fluctuation but do not correct a biased model.",
+          "ar": "تسحب المحاكاة الاحتمالية نتائج وفق نموذج. ويقدّر التكرار النسبي الاحتمال. وتقلل كثرة التجارب عادة التذبذب العشوائي، لكنها لا تصلح انحياز النموذج.",
+          "arz": "المحاكاة الاحتمالية بتجرّب نتايج حسب النموذج. نسبة التكرار بتقدّر الاحتمال. محاولات أكتر غالبًا تقلل التقلب العشوائي، بس مش هتصلّح نموذج منحاز."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A simulation produced 58 successes in 100 trials. Estimate a success chance of 58%, then repeat with a larger sample to see whether the estimate stabilizes.",
+          "ar": "أنتجت المحاكاة ٥٨ نجاحًا من ١٠٠ تجربة. قدّر الاحتمال بـ٥٨٪ وكرر بعينة أكبر لملاحظة استقرار التقدير.",
+          "arz": "المحاكاة نجحت ٥٨ مرة من ١٠٠. قدّر الفرصة بـ٥٨٪ وجرب مرات أكتر وشوف النسبة هتثبت ولا لأ."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Relative frequency is successes divided by trials: 24 ÷ 80 = 0.30.",
+          "ar": "التكرار النسبي عدد النجاحات على المحاولات: ٢٤ ÷ ٨٠ = ٠٫٣٠.",
+          "arz": "قسّم عدد النجاحات على كل المحاولات: ٢٤ على ٨٠ يساوي ٠٫٣٠."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u11.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u11.l4",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u11",
+    "sortOrder": 4,
+    "title": {
+      "en": "Queues",
+      "ar": "قوائم الانتظار",
+      "arz": "الطوابير"
+    },
+    "learningObjectives": {
+      "en": [
+        "Track how arrival and service rates affect waiting."
+      ],
+      "ar": [
+        "تتبّع أثر معدلي الوصول والخدمة في الانتظار."
+      ],
+      "arz": [
+        "تابع سرعة الوصول وسرعة الخدمة بيأثروا إزاي على الانتظار."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A queue grows when arrivals exceed the service completed during a period. Even if average arrivals are manageable, bursts can create waits. First in, first out is a common discipline, not the only one.",
+          "ar": "يطول الطابور إذا تجاوز القادمون من أُنجزت خدمتهم خلال مدة. وقد تسبب دفعات الوصول انتظارًا حتى إن كان المتوسط محتملًا. ومن القواعد الشائعة خدمة من وصل أولًا.",
+          "arz": "الطابور بيطوّل لو جه ناس أكتر من اللي خلصوا. حتى لو المتوسط معقول، لو ناس كتير وصلت مرة واحدة ممكن يستنوا. واللي وصل الأول يتخدم الأول قاعدة منتشرة، مش الوحيدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Three people are waiting, five arrive and two are served in the next minute. Six remain, assuming no one abandons the queue.",
+          "ar": "كان ينتظر ثلاثة، ووصل خمسة وخُدم اثنان خلال الدقيقة التالية. يبقى ستة ما لم يغادر أحد الطابور.",
+          "arz": "كان فيه تلاتة مستنيين. جه خمسة واتخدم اتنين في الدقيقة اللي بعدها. يفضل ستة لو محدش مشي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Add arrivals and subtract completions: 0 + 4 − 1 = 3.",
+          "ar": "أضف القادمين واطرح من تمّت خدمتهم: ٠ + ٤ − ١ = ٣.",
+          "arz": "زوّد اللي وصلوا واطرح اللي خلصوا: صفر زائد ٤ ناقص ١ يساوي ٣."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u11.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u12.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u12",
+    "sortOrder": 1,
+    "title": {
+      "en": "Algorithms",
+      "ar": "الخوارزميات",
+      "arz": "خطوات حل المسألة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Trace a branching algorithm using sample input."
+      ],
+      "ar": [
+        "تتبّع خوارزمية متفرعة بمدخل تجريبي."
+      ],
+      "arz": [
+        "امشِ مع خطوات فيها شرط باستخدام مثال."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An algorithm is a precise plan for an outcome. A flowchart uses arrows to show order and a decision point to show where different inputs lead down different paths.",
+          "ar": "الخوارزمية خطة دقيقة لتحقيق ناتج. تُظهر أسهم المخطط الانسيابي الترتيب، وتبيّن نقطة القرار تفرع المسارات بحسب المدخل.",
+          "arz": "الخوارزمية خطوات محددة عشان توصل لنتيجة. الأسهم في مخطط الانسياب بتورّي الترتيب، وعند الشرط الطريق يختلف حسب المدخل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For a reading challenge, start with pages read. If pages are at least 20, show the daily goal is met; otherwise show how many remain.",
+          "ar": "في تحدي القراءة ابدأ بعدد الصفحات المقروءة. إذا بلغ ٢٠ على الأقل فأظهر تحقق الهدف، وإلا فأظهر العدد المتبقي.",
+          "arz": "في تحدي القراية ابدأ بعدد الصفحات. لو ٢٠ أو أكتر قول الهدف اتحقق، ولو أقل قول فاضل كام."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "At least 20 includes 20 itself; test boundaries as well as typical values.",
+          "ar": "يشمل شرط «٢٠ على الأقل» القيمة ٢٠؛ اختبر الحد والقيم المعتادة.",
+          "arz": "٢٠ على الأقل تشمل ٢٠. جرّب الحد نفسه جنب الأرقام العادية."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u12.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u12.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u12",
+    "sortOrder": 2,
+    "title": {
+      "en": "Programming basics [1]",
+      "ar": "أساسيات البرمجة [١]",
+      "arz": "أساسيات البرمجة (١)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Trace variables, sequence and selection."
+      ],
+      "ar": [
+        "تتبّع المتغيرات والتتابع والاختيار."
+      ],
+      "arz": [
+        "تابع المتغيّر وترتيب الخطوات والشرط."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A variable refers to a value that instructions can update. Sequence determines which update runs first; a condition decides whether to take a branch based on the current value.",
+          "ar": "يشير المتغير إلى قيمة يمكن للتعليمات تحديثها. يحدّد التتابع أي تحديث يجري أولًا، ويقرر الشرط أي مسار يُتخذ وفق القيمة الحالية.",
+          "arz": "المتغيّر بيمسك قيمة ممكن تتغيّر. الترتيب بيقول أنهي خطوة الأول، والشرط بيختار طريق حسب القيمة في اللحظة دي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Start with two points, add three and then check whether the total is five or more. Checking before adding would give a different answer.",
+          "ar": "ابدأ بنقطتين ثم أضف ثلاثًا وافحص هل بلغ المجموع خمسًا على الأقل. الفحص قبل الجمع يعطي إجابة أخرى.",
+          "arz": "ابدأ بنقطتين، زوّد تلاتة، وبعدها اسأل المجموع خمسة أو أكتر؟ لو سألت قبل ما تزود، الجواب هيختلف."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The update happens before the check, so the value at the check is 5.",
+          "ar": "يسبق التحديث الفحص، فتكون القيمة وقت الفحص ٥.",
+          "arz": "الزيادة حصلت قبل الفحص، فالقيمة دلوقتي ٥."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u12.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u12.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u12",
+    "sortOrder": 3,
+    "title": {
+      "en": "Programming basics [2]",
+      "ar": "أساسيات البرمجة [٢]",
+      "arz": "أساسيات البرمجة (٢)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Trace a fixed loop and its accumulator."
+      ],
+      "ar": [
+        "تتبّع حلقة بعدد محدد ومتغيرًا تراكميًّا."
+      ],
+      "arz": [
+        "تابع حلقة بتتكرر عدد معروف ومتغيّر بيجمع النتيجة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A loop repeats instructions. An accumulator keeps a running result across iterations. In Python, range with one argument starts at zero and stops before the argument.",
+          "ar": "تكرر الحلقة تعليمات، ويحفظ المتغير التراكمي نتيجة جارية بين التكرارات. وفي بايثون يبدأ النطاق ذو الوسيط الواحد من الصفر ويتوقف قبل قيمة الوسيط.",
+          "arz": "الحلقة بتكرر الخطوات، والمتغيّر التراكمي يشيل المجموع بين كل لفة والتانية. في بايثون النطاق اللي له رقم واحد يبدأ من صفر ويقف قبل الرقم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Start a total at zero. For the values in range(4), add each to the total: add 0, then 1, then 2 and then 3. The final total is 6.",
+          "ar": "ابدأ بمجموع صفر. أضف قيم النطاق ذي الوسيط ٤: ٠ ثم ١ ثم ٢ ثم ٣. يصبح المجموع ٦.",
+          "arz": "ابدأ المجموع بصفر. مع range(4) زوّد صفر وبعدين ١ و٢ و٣. آخر مجموع ٦."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The stopping value is excluded; four iterations use 0 through 3.",
+          "ar": "تُستثنى قيمة التوقف؛ تستخدم التكرارات الأربعة القيم من ٠ إلى ٣.",
+          "arz": "الرقم اللي بنقف عنده مش بيتحسب. الأربع لفات من صفر لتلاتة."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u12.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u12.l4",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u12",
+    "sortOrder": 4,
+    "title": {
+      "en": "Applied programming [1]",
+      "ar": "البرمجة التطبيقية [١]",
+      "arz": "تطبيقات البرمجة (١)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Locate items in lists and anticipate invalid indexes."
+      ],
+      "ar": [
+        "حدّد عناصر القوائم وتوقّع الفهارس غير الصالحة."
+      ],
+      "arz": [
+        "هات العنصر من القائمة واتوقع إمتى رقم الخانة يبقى غلط."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A list holds an ordered group of values. In Python the first item has index zero. For ordinary nonnegative indexing, the last valid index is one less than the list length.",
+          "ar": "تحمل القائمة مجموعة مرتبة من القيم. وفي بايثون فهرس العنصر الأول صفر، وآخر فهرس غير سالب صالح يقل بواحد عن طول القائمة.",
+          "arz": "القائمة بتشيل عناصر بالترتيب. في بايثون أول عنصر رقمه صفر. وآخر فهرس غير سالب أقل بواحد من طول القائمة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Store north, west and east in that order. Index 1 selects west. If the index comes from a user, check that it fits before trying to read the list.",
+          "ar": "خزّن الشمال والغرب والشرق بهذا الترتيب. يختار الفهرس ١ الغرب. وإذا ورد الفهرس من المستخدم فتحقّق من صلاحيته قبل القراءة.",
+          "arz": "خزّن شمال وغرب وشرق بالترتيب. الفهرس ١ يجيب غرب. لو المستخدم هو اللي كتب الرقم، اتأكد إنه داخل الحدود قبل ما تقرا العنصر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The three indexes are 0, 1 and 2.",
+          "ar": "الفهارس الثلاثة هي ٠ و١ و٢.",
+          "arz": "عندك تلات خانات أرقامها صفر وواحد واتنين."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u12.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u12.l5",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u12",
+    "sortOrder": 5,
+    "title": {
+      "en": "Applied programming [2]",
+      "ar": "البرمجة التطبيقية [٢]",
+      "arz": "تطبيقات البرمجة (٢)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain inputs and outputs of a reusable function."
+      ],
+      "ar": [
+        "فسّر مدخلات الدالة القابلة لإعادة الاستخدام ومخرجاتها."
+      ],
+      "arz": [
+        "اشرح الدالة بتاخد إيه وبترجّع إيه عشان تستخدمها تاني."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A function names a reusable operation. Parameters receive values for each call. Returning a result hands it to the caller for another calculation, unlike simply displaying the value.",
+          "ar": "تسمّي الدالة عملية قابلة لإعادة الاستخدام. تستقبل المعاملات قيم كل استدعاء، وتعيد الدالة الناتج للمستدعي لاستعماله في حساب آخر بدل الاكتفاء بعرضه.",
+          "arz": "الدالة اسم لعملية تقدر تستعملها تاني. المعاملات بتاخد القيم مع كل نداء. ترجيع النتيجة يديها للي نادى الدالة عشان يكمل حساب، مش بس يوريها على الشاشة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A rectangular area function accepts length and width and returns their product. Calling it with 4 and 7 lets another calculation use 28 immediately.",
+          "ar": "تستقبل دالة مساحة مستطيل الطول والعرض وتعيد حاصل ضربهما. واستدعاؤها بـ٤ و٧ يتيح لحساب آخر استخدام ٢٨ مباشرةً.",
+          "arz": "دالة مساحة المستطيل بتاخد الطول والعرض وترجّع ضربهم. لو ناديتها بـ٤ و٧، الحساب اللي بعده يقدر يستعمل ٢٨ على طول."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Returning makes the result available to the caller’s calculation.",
+          "ar": "تتيح الإعادة للحساب المستدعي استعمال القيمة.",
+          "arz": "ترجيع القيمة يخلي اللي نادى الدالة يكمّل بيها الحساب."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u12.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l1",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 1,
+    "title": {
+      "en": "Generative AI",
+      "ar": "الذكاء الاصطناعي التوليدي",
+      "arz": "الذكاء الاصطناعي التوليدي واستخدامه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain generated output and verify one claim independently."
+      ],
+      "ar": [
+        "اشرح الناتج المولَّد وتحقق من ادعاء فيه باستقلال."
+      ],
+      "arz": [
+        "افهم الناتج اللي اتولّد واتأكد من معلومة منه من مصدر مستقل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A generative model can produce text or images by using patterns learned in training. Fluent output is not proof of accuracy. Give it a specific task with clear limits and verify outcomes before relying on them.",
+          "ar": "يستطيع النموذج التوليدي إنتاج نصوص أو صور مستعينًا بأنماط تعلمها أثناء التدريب. والطلاقة لا تثبت الدقة. حدّد المهمة والقيود وتحقق من النتائج قبل الاعتماد عليها.",
+          "arz": "النموذج التوليدي بيعمل نص أو صور بأنماط اتعلّمها في التدريب. الكلام السلس مش دليل إنه صح. اكتب مهمّة وحدود واضحة واتأكد من النتيجة قبل الاعتماد عليها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Ask for a two-sentence explanation of why shadows change and compare it with a textbook or an observation. Do not include classmates’ names or records in the request.",
+          "ar": "اطلب تفسيرًا من جملتين لتغيّر الظلال وقارنه بكتاب أو ملاحظة. لا تضع أسماء الزملاء أو سجلاتهم في الطلب.",
+          "arz": "اطلب جملتين يشرحوا ليه الظل بيتغيّر وقارنهم بالكتاب أو بملاحظة. ماتحطش أسامي زمايلك ولا سجلاتهم في الطلب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Independent evidence matters more than how confidently the model phrases the answer.",
+          "ar": "الدليل المستقل أهم من درجة الثقة في صياغة النموذج.",
+          "arz": "الدليل من برّه أهم من إن كلام النموذج يبان واثق."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l2",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 2,
+    "title": {
+      "en": "HTML, CSS",
+      "ar": "لغة ترميز النص الفائق وأوراق الأنماط المتتالية",
+      "arz": "بنية صفحة الويب وشكلها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Separate structure from presentation."
+      ],
+      "ar": [
+        "ميّز بنية المستند من مظهره."
+      ],
+      "arz": [
+        "فرّق بين تركيب الصفحة وشكلها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "HTML defines the structure and meaning of page elements. CSS controls how they are presented, such as spacing and colors. A heading remains a heading even if its style changes.",
+          "ar": "تحدد لغة ترميز النص الفائق بنية عناصر الصفحة ومعناها. وتحدد أوراق الأنماط كيفية عرضها مثل المسافات والألوان. ويبقى العنوان عنوانًا إذا تغير مظهره.",
+          "arz": "لغة الترميز بتحدد العناصر ومعناها، وقواعد التنسيق بتظبط شكلها زي اللون والمسافات. العنوان يفضل عنوان حتى لو شكله اتغيّر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Mark the title of a club page as a heading, then use a separate style rule to give that heading consistent spacing. Do not turn an ordinary paragraph into a heading merely by enlarging the type.",
+          "ar": "حدّد عنوان صفحة النادي عنصرَ عنوان ثم امنحه مسافات متسقة بقاعدة تنسيق مستقلة. لا تجعل الفقرة العادية عنوانًا بمجرد تكبير الخط.",
+          "arz": "خلّي اسم النادي عنصر عنوان الأول، وبعدها ظبّط المسافات بقاعدة شكل لوحدها. ماتعتبرش الفقرة عنوان لمجرد إنك كبّرت خطها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Spacing changes the presentation without changing document structure or text.",
+          "ar": "تغيّر المسافة المظهر دون المساس بالبنية أو النص.",
+          "arz": "المسافة بتغيّر الشكل من غير ما تمس التركيب ولا الكلام."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l3",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 3,
+    "title": {
+      "en": "HTML, JS",
+      "ar": "ترميز النص الفائق وجافاسكريبت",
+      "arz": "بنية صفحة الويب والتفاعل معاها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Connect a user event to a page update."
+      ],
+      "ar": [
+        "اربط حدث المستخدم بتحديث الصفحة."
+      ],
+      "arz": [
+        "اربط تصرّف المستخدم بتغيير في الصفحة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A page element has structure; JavaScript can respond to an event and change what an element shows. Plan the trigger, the state being changed and the visible result separately.",
+          "ar": "لعنصر الصفحة بنية. ويمكن لجافاسكريبت الاستجابة لحدث وتغيير المعروض في العنصر. خطط للمحفز والحالة المتغيرة والنتيجة المرئية كلًّا على حدة.",
+          "arz": "عنصر الصفحة له شكل في التركيب، وجافاسكريبت بتستجيب لحركة وتغيّر اللي ظاهر فيه. حدّد إيه اللي يبدأ، وإيه اللي هيتغيّر، وإيه اللي المستخدم هيشوفه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A button labeled Show clue updates an empty text region. The press is the event; the appearance of a clue is the result. The clue text can be prepared in advance.",
+          "ar": "يحدّث زر «أظهر التلميح» مساحة نص فارغة. الضغط هو الحدث، وظهور التلميح هو النتيجة. ويمكن إعداد نص التلميح مسبقًا.",
+          "arz": "زر «ورّيني التلميح» يحدّث مكان فاضي للنص. الضغط هو اللي شغّل التغيير، وظهور التلميح هو النتيجة. ممكن تكون مجهّز نص التلميح من قبل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The user’s press triggers the update; the text is what changes afterward.",
+          "ar": "ضغط المستخدم يطلق التحديث، والنص هو ما يتغير بعده.",
+          "arz": "دوسة المستخدم بتشغّل التغيير، والنص بيتغيّر بعدها."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l4",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 4,
+    "title": {
+      "en": "Creating a static web page",
+      "ar": "إنشاء صفحة ويب ثابتة",
+      "arz": "نعمل صفحة ويب ثابتة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Plan a static page with clear sections and check its result."
+      ],
+      "ar": [
+        "خطط لصفحة ثابتة واضحة الأقسام وافحص نتيجتها."
+      ],
+      "arz": [
+        "رتّب صفحة ثابتة لأجزاء واضحة واختبر النتيجة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A static page can present fixed content without scripting. Design headings and links first, set readable styles and review the result at more than one screen width. Verify any code suggestions before using them.",
+          "ar": "تعرض الصفحة الثابتة محتوى محددًا دون حاجة إلى برمجة تفاعلية. صمّم العناوين والروابط أولًا واضبط تنسيقًا مقروءًا وراجع النتيجة على عروض عدة. تحقّق من أي اقتراح برمجي قبل استعماله.",
+          "arz": "الصفحة الثابتة تقدر تعرض كلام ثابت من غير برمجة للتفاعل. رتّب العناوين والروابط الأول وظبّط شكل يتقري، وجرب على أكتر من عرض شاشة. راجع أي كود مقترح قبل ما تستخدمه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A page for an imaginary book swap needs a clear title, short rules and a location description. Test whether a narrow display keeps the text readable without horizontal scrolling.",
+          "ar": "تحتاج صفحة لتبادل كتب افتراضي عنوانًا واضحًا وقواعد موجزة ووصفًا للمكان. اختبر بقاء النص مقروءًا على شاشة ضيقة دون تمرير أفقي.",
+          "arz": "صفحة لمبادلة كتب وهمية محتاجة عنوان واضح وقواعد مختصرة ووصف للمكان. جرّب شاشة ضيّقة وشوف النص بيتقري من غير ما تسحب يمين وشمال."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The display condition must be tested in the rendered page.",
+          "ar": "يجب اختبار حالة العرض في الصفحة كما تظهر للقارئ.",
+          "arz": "لازم تجرب الشاشة الضيّقة على الصفحة وهي ظاهرة فعلًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l5",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 5,
+    "title": {
+      "en": "Creating interactive web pages",
+      "ar": "إنشاء صفحات ويب تفاعلية",
+      "arz": "نعمل صفحات ويب بترد على المستخدم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Design and test two states of an interactive page."
+      ],
+      "ar": [
+        "صمّم حالتين لصفحة تفاعلية واختبرهما."
+      ],
+      "arz": [
+        "اعمِل حالتين للصفحة وجرّب الاتنين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Interactive pages update in response to user input. Describe the starting state, the action and the resulting state. Test the second action too; many failures only appear after the first change.",
+          "ar": "تتحدّث الصفحات التفاعلية استجابة لإدخال المستخدم. صِف حالة البداية والفعل والحالة الناتجة، واختبر الفعل الثاني أيضًا فقد لا تظهر الأخطاء إلا بعد أول تغيير.",
+          "arz": "الصفحة التفاعلية بتتغيّر لما المستخدم يعمل حاجة. قول البداية إيه، والتصرف إيه، والنتيجة إيه. جرّب الفعل تاني كمان عشان في مشاكل مابتطلعش غير بعد أول مرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A button changes a garden guide from short view to detailed view. A second press should return it to short view while leaving the rest of the page alone.",
+          "ar": "يحوّل زر دليل الحديقة من العرض المختصر إلى المفصّل. ينبغي للضغطة الثانية إعادة العرض المختصر دون تغيير باقي الصفحة.",
+          "arz": "زرار يغيّر دليل الجنينة من المختصر للمفصّل. الدوسة التانية ترجع للمختصر وباقي الصفحة يفضل زي ما هو."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two presses test both directions of the toggle.",
+          "ar": "تختبر ضغطتان التبديل في الاتجاهين.",
+          "arz": "دوس مرتين عشان تجرب الذهاب والرجوع."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l6",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 6,
+    "title": {
+      "en": "Presenting a website",
+      "ar": "عرض تقديمي لموقع الويب",
+      "arz": "عرض موقع الويب قدّام الفصل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Demonstrate a site by walking through a user task."
+      ],
+      "ar": [
+        "اعرض الموقع بتتبّع مهمة للمستخدم."
+      ],
+      "arz": [
+        "ورّي الموقع وهو بينفّذ مهمة تهم المستخدم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A short demo communicates purpose, audience and one observable behavior. Use an example the audience can follow, then identify one limitation and how you checked the main behavior.",
+          "ar": "يوضح العرض القصير الهدف والجمهور وسلوكًا يمكن مشاهدته. اختر مثالًا يسهل تتبّعه، ثم اذكر حدًّا من حدود الموقع وطريقة اختبار سلوكه الرئيسي.",
+          "arz": "العرض القصير يقول الهدف ومين هيستخدم الموقع ويورّي تصرّف واحد قدامهم. اختار مثال سهل، وبعدها قل حاجة الموقع لسه مش بيعملها وإزاي جرّبت الجزء الأساسي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Instead of listing all links in a club site, demonstrate a visitor finding the next meeting. Explain what you checked if the visitor opens it on a small screen.",
+          "ar": "بدل سرد جميع الروابط اعرض رحلة زائر يبحث عن موعد الاجتماع القادم. واشرح ما اختبرته إذا فتح الزائر الموقع بشاشة صغيرة.",
+          "arz": "بدل ما تعدّد كل الروابط، خلّيهم يشوفوا زائر بيدور على الاجتماع الجاي. اشرح إيه اللي جرّبته لو فتح من شاشة صغيرة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A completed user task shows why the site exists and whether that behavior works.",
+          "ar": "تبيّن المهمة المكتملة غرض الموقع وهل يعمل السلوك المطلوب.",
+          "arz": "لما المستخدم يخلص المهمة، بتورّي الموقع معمول ليه وبيشتغل ولا لأ."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l7",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 7,
+    "title": {
+      "en": "Developing a quiz app",
+      "ar": "تطوير تطبيق اختبارات",
+      "arz": "نعمل تطبيق أسئلة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Plan question data, scoring and feedback."
+      ],
+      "ar": [
+        "خطط لبيانات السؤال والدرجات والتغذية الراجعة."
+      ],
+      "arz": [
+        "رتّب بيانات السؤال والحساب والرد على الإجابة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Separate question data from rules. A question needs text, options, the correct option and feedback. The app needs a clear moment to accept answers and update the score once per question.",
+          "ar": "افصل بيانات السؤال عن القواعد. يحتاج السؤال إلى نص وخيارات وإجابة صحيحة وتعليق. ويحتاج التطبيق إلى وقت واضح لاعتماد الإجابة وتحديث النتيجة مرة واحدة في كل سؤال.",
+          "arz": "افصل بيانات السؤال عن القواعد. السؤال فيه نص واختيارات وإجابة صح وتعليق. والتطبيق يحدد إمتى يقبل الرد ويحسب النتيجة مرة واحدة لكل سؤال."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For a two-question practice quiz, store each question separately. After an answer is submitted, show the explanation and prevent a second submission from changing the score.",
+          "ar": "في اختبار تدريبي من سؤالين احفظ كل سؤال مستقلًّا. وبعد إرسال الإجابة أظهر التفسير وامنع إرسالها ثانيةً من تغيير النتيجة.",
+          "arz": "في تدريب بسؤالين، خزن كل سؤال لوحده. بعد ما الإجابة تتبعت ورّي السبب وخلي الضغط تاني مايغيّرش النتيجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "One scored submission keeps the score matched to the number of questions answered.",
+          "ar": "إرسال واحد محسوب يبقي النتيجة متسقة مع عدد الأسئلة المجابة.",
+          "arz": "لما تحسب مرة واحدة لكل سؤال، النتيجة تفضل على قد عدد الأسئلة اللي اتجاوبت."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l7.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l8",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 8,
+    "title": {
+      "en": "Reviewing the quiz app",
+      "ar": "مراجعة تطبيق الاختبارات",
+      "arz": "نراجع تطبيق الأسئلة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use contrasting test cases and explain a defect."
+      ],
+      "ar": [
+        "استخدم حالات اختبار متباينة واشرح عطلًا."
+      ],
+      "arz": [
+        "جرّب حالات مختلفة واشرح المشكلة لو ظهرت."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A test case describes its input and what should happen. Test correct, incorrect and missing answers, then compare actual behavior with expected behavior. Reset between cases to isolate the effect of each input.",
+          "ar": "تصف حالة الاختبار مدخلها وما ينبغي حدوثه. اختبر الإجابات الصحيحة والخاطئة والغياب، ثم قارن الفعلي بالمتوقّع. أعد الضبط بين الحالات لعزل أثر كل مدخل.",
+          "arz": "حالة الاختبار تقول هتدخل إيه والمفروض يحصل إيه. جرّب الصح والغلط ومفيش إجابة، وقارن اللي حصل باللي كنت متوقعه. صفّر بين الحالات عشان تختبر أثر كل واحدة لوحدها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If pressing Submit without choosing an answer advances the quiz, compare that result with the stated rule. Record what was pressed and what should have happened instead.",
+          "ar": "إذا دفع زر الإرسال الاختبار إلى الأمام دون اختيار فوازن النتيجة بالقاعدة. سجّل ما ضغطته وما كان ينبغي أن يقع بدلًا منه.",
+          "arz": "لو زر الإرسال نقلك للسؤال اللي بعده من غير اختيار، قارن ده بالقاعدة. اكتب دوست إيه والمفروض كان يحصل إيه بداله."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Submitting nothing reproduces the exact situation the rule should handle.",
+          "ar": "يحاكي الإرسال الخالي الحالة التي يجب أن تعالجها القاعدة.",
+          "arz": "الإرسال من غير اختيار بيجرّب بالضبط الحالة اللي القاعدة المفروض تتعامل معاها."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l8.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l9",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 9,
+    "title": {
+      "en": "Developing a block-breaking game [1]",
+      "ar": "تطوير لعبة تكسير القوالب [١]",
+      "arz": "نعمل لعبة تكسير القوالب (١)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Model a game as state, rules and repeated updates."
+      ],
+      "ar": [
+        "مثّل اللعبة بحالة وقواعد وتحديثات متكررة."
+      ],
+      "arz": [
+        "فكّر في اللعبة كحالة وقواعد بتتحدّث باستمرار."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A simple game stores positions, directions and what remains on screen. Each update moves objects, checks interactions and redraws the result. Write one rule at a time and check it with a predictable scenario.",
+          "ar": "تخزّن اللعبة مواقع واتجاهات وما بقي على الشاشة. ينقل كل تحديث الأجسام ويفحص تفاعلها ثم يعيد رسمها. اكتب قاعدةً في كل مرة واختبرها بموقف متوقع.",
+          "arz": "اللعبة بتشيل أماكن واتجاهات والحاجات اللي لسه على الشاشة. كل تحديث بيحرّك الأجسام ويشوف إيه لمس إيه وبعدين يرسم النتيجة. جرّب قاعدة واحدة كل مرة بموقف متوقع."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Start with a single block and an imagined ball path. If the ball touches that block, change its direction and mark the block removed before drawing the next frame.",
+          "ar": "ابدأ بقالب واحد ومسار متخيّل للكرة. إذا لامسته غيّر اتجاهها وعلّم القالب كمزال قبل رسم الإطار التالي.",
+          "arz": "ابدأ بقالب واحد ومسار معروف للكورة. لو لمسته، غيّر اتجاهها وسجّل إن القالب اتشال قبل ما ترسم الصورة الجديدة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Drawing can skip the block once game state marks it removed.",
+          "ar": "يستطيع العرض تجاهل القالب بعد تسجيل إزالته في حالة اللعب.",
+          "arz": "الرسم يسيب القالب برا أول ما الحالة تقول إنه اتشال."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l9.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l10",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 10,
+    "title": {
+      "en": "Developing a block-breaking game [2]",
+      "ar": "تطوير لعبة تكسير القوالب [٢]",
+      "arz": "نطوّر لعبة تكسير القوالب (٢)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Add a scoring rule without double-counting a hit."
+      ],
+      "ar": [
+        "أضف قاعدة نقاط دون حساب الإصابة مرتين."
+      ],
+      "arz": [
+        "حط قاعدة نقاط من غير ما تحسب الخبطة مرتين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "New features create interactions with existing rules. If a hit increases the score, decide whether to grant points when contact begins, when a block breaks or at another precise transition.",
+          "ar": "قد تتداخل المزايا الجديدة مع القواعد القائمة. فإذا زادت النقاط بإصابة فحدّد هل تضاف عند بدء التلامس أم انكسار القالب أم عند انتقال آخر محدد.",
+          "arz": "الإضافات الجديدة بتأثر على القواعد القديمة. لو الخبطة بتزوّد النقط، حدّد هتزودها أول ما يحصل لمس، ولا لما القالب يتكسر، ولا في لحظة واضحة تانية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A block needs two hits and awards one point only when removed. Test a first hit that leaves it on screen, then a second hit that removes it and awards the point.",
+          "ar": "يحتاج قالب إلى إصابتين ويمنح نقطة عند إزالته فقط. اختبر ضربة أولى يبقى بعدها، ثم ثانية تزيله وتضيف النقطة.",
+          "arz": "قالب محتاج خبطتين، والنقطة لما يتشال بس. جرّب خبطة تخليه لسه موجود، وخبطة تانية تشيله وتزوّد النقطة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The award happens on removal, which has not occurred after the first hit.",
+          "ar": "تُمنح النقطة عند الإزالة، وهي لم تحدث بعد الضربة الأولى.",
+          "arz": "النقطة لما القالب يتشال، ولسه ماتشالش في أول خبطة."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l10.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l11",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 11,
+    "title": {
+      "en": "Block-breaking game summary",
+      "ar": "ملخص لعبة تكسير القوالب",
+      "arz": "ملخّص لعبة تكسير القوالب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Summarize the game rules and one tested change."
+      ],
+      "ar": [
+        "لخّص قواعد اللعبة وتغييرًا خضع للاختبار."
+      ],
+      "arz": [
+        "لخّص اللعبة وقل تغيير جرّبته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A summary should state the goal, controls and win or loss conditions. Include an example of a change and explain what evidence shows it worked rather than listing every detail of development.",
+          "ar": "يوضح الملخص الهدف ووسائل التحكم وشروط الفوز أو الخسارة. اذكر مثالًا لتغيير ودليل نجاحه بدل سرد كل تفاصيل التطوير.",
+          "arz": "الملخّص يقول الهدف والتحكّم وإمتى تكسب أو تخسر. اذكر تعديل ودليل إنه اشتغل بدل ما تحكي كل تفصيلة في الشغل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A useful summary says that a missed ball reduces attempts and that the game ends when attempts reach zero. Show which test confirmed that last condition.",
+          "ar": "يمكن لملخص مفيد أن يبيّن أن سقوط الكرة ينقص المحاولات وأن اللعب ينتهي عند الصفر. حدّد الاختبار الذي أكّد الشرط الأخير.",
+          "arz": "ملخّص مفيد يقول إن الكورة لما تقع المحاولات بتقل، واللعبة بتخلص عند صفر. اذكر أنهي تجربة أكدت آخر شرط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Testing the boundary from one to zero checks the stated end condition.",
+          "ar": "يختبر الانتقال من واحدة إلى صفر شرط النهاية المذكور.",
+          "arz": "التجربة من واحد لصفر بتختبر بالضبط إمتى اللعبة بتخلص."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l11.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "ict.sec1.u13.l12",
+    "subjectId": "programming",
+    "gradeId": "secondary-1",
+    "unitId": "ict.sec1.u13",
+    "sortOrder": 12,
+    "title": {
+      "en": "Presenting the developed block-breaking game",
+      "ar": "عرض تقديمي للعبة تكسير القوالب المطورة",
+      "arz": "نعرض لعبة تكسير القوالب بعد تطويرها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Present one rule, one design decision and evidence from a test."
+      ],
+      "ar": [
+        "اعرض قاعدة وقرار تصميم ودليلًا من اختبار."
+      ],
+      "arz": [
+        "ورّي قاعدة وقرار تصميم ودليل من تجربة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A project presentation makes a design choice understandable. Describe what changed, why it changed and how a test distinguished the expected behavior from the old behavior.",
+          "ar": "يجعل العرض قرار التصميم مفهومًا. اشرح ما تغيّر ولماذا، وكيف ميّز الاختبار بين السلوك المتوقع والسلوك السابق.",
+          "arz": "العرض يخلي الناس تفهم اخترت التصميم ليه. قول إيه اتغيّر وليه، وأنهي تجربة فرّقت بين السلوك القديم والمطلوب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If a project adds a slower introductory stage, demonstrate that stage, explain which problem it addresses and show a check that the later stage keeps its intended speed.",
+          "ar": "إذا أضاف المشروع مرحلة تمهيدية أبطأ فاعرضها وبيّن المشكلة التي تعالجها، وأظهر فحصًا يؤكد بقاء سرعة المرحلة التالية كما أُريد لها.",
+          "arz": "لو ضفت مرحلة أولى أبطأ، ورّيها وقول المشكلة اللي بتحلها، وبعدها ورّي تجربة تثبت إن المرحلة اللي بعدها لسه سرعتها زي المطلوب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The comparison gives the audience an observable basis for the claim.",
+          "ar": "تمنح المقارنة الجمهور أساسًا مشاهدًا للحكم على الادعاء.",
+          "arz": "المقارنة تدي الناس دليل يشوفوه بدل ما يصدّقوا الكلام بس."
+        }
+      }
+    ],
+    "quizIds": [
+      "ict.sec1.u13.l12.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

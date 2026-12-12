@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "hist.sec1.u1.l1.quiz",
+    "lessonId": "hist.sec1.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a historical question?",
+          "ar": "أي مما يأتي سؤال تاريخي؟",
+          "arz": "أنهي واحد من دول سؤال تاريخي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Why did this settlement move?",
+              "ar": "لماذا انتقل هذا التجمع السكاني؟",
+              "arz": "ليه الناس نقلت سكنها من المكان ده؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "What is 8 × 7?",
+              "ar": "ما حاصل 8 × 7؟",
+              "arz": "8 × 7 بكام؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "How many sides does a square have?",
+              "ar": "كم ضلعًا للمربع؟",
+              "arz": "المربع ليه كام ضلع؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "It asks for a cause of change in the past.",
+          "ar": "يسأل عن سبب تغير وقع في الماضي.",
+          "arz": "بيسأل عن سبب حاجة اتغيّرت زمان."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What can two dated layers at a site tell you directly?",
+          "ar": "ماذا يمكن أن تبين طبقتان مؤرختان في موقع أثري مباشرة؟",
+          "arz": "طبقتين معروف تاريخهم في موقع أثري يوضحولك إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The order in which the remains were deposited",
+              "ar": "ترتيب تراكم البقايا",
+              "arz": "البقايا اتراكمت بأنهي ترتيب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The beliefs of all residents",
+              "ar": "معتقدات السكان جميعًا",
+              "arz": "كل السكان كانوا بيؤمنوا بإيه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The names of every worker",
+              "ar": "أسماء العمال جميعًا",
+              "arz": "أسامي كل العمال"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Dates give a sequence without naming everyone involved.",
+          "ar": "يكشف التأريخ التسلسل دون أن يحدد أسماء جميع المشاركين.",
+          "arz": "التاريخ بيورّيك إيه جه قبل إيه، مش أسامي كل اللي شاركوا."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an example of a shared cultural practice?",
+          "ar": "أي مما يأتي مثال لممارسة ثقافية مشتركة؟",
+          "arz": "أنهي مثال لعادة ثقافية بيشارك فيها الناس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A ruler used for measuring",
+              "ar": "مسطرة للقياس",
+              "arz": "مسطرة بنقيس بيها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A seasonal festival",
+              "ar": "احتفال موسمي",
+              "arz": "احتفال الناس بتعمله في موسم معيّن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The depth of the river",
+              "ar": "عمق النهر",
+              "arz": "النهر عمقه قد إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A festival is a custom people can share and pass down.",
+          "ar": "الاحتفال عادة يشترك فيها الناس ويتناقلونها.",
+          "arz": "الاحتفال عادة الناس بتعملها مع بعض وبتنقلها للي بعدهم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u1.l2.quiz",
+    "lessonId": "hist.sec1.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is primary evidence for a ruler’s official title?",
+          "ar": "أي مصدر أولي يصلح لمعرفة لقب حاكم رسمي؟",
+          "arz": "أنهي مصدر أولي يورّيك لقب الحاكم الرسمي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A modern textbook",
+              "ar": "كتاب مدرسي حديث",
+              "arz": "كتاب مدرسة مطبوع دلوقتي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A coin minted during the reign",
+              "ar": "عملة سُكّت في عهده",
+              "arz": "عملة اتعملت أيام حكمه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A recent historical novel",
+              "ar": "رواية تاريخية حديثة",
+              "arz": "رواية عن زمان اتكتبت قريب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Its inscription belongs to the reign under study.",
+          "ar": "ينتمي نقشها إلى عهد الحاكم موضوع الدراسة.",
+          "arz": "النقش المكتوب عليها من نفس أيام حكمه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A monument claims a ruler won every battle. What should you do?",
+          "ar": "ينسب أثر إلى حاكم النصر في كل معركة. كيف تختبر الادعاء؟",
+          "arz": "نقش بيقول إن الحاكم كسب كل المعارك. تتأكد من الكلام إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Compare independent evidence",
+              "ar": "قارن بأدلة مستقلة",
+              "arz": "شوف أدلة تانية مش منقولة من النقش"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Treat it as certain",
+              "ar": "عدّه حقيقة مؤكدة",
+              "arz": "اعتبره أكيد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Discard every inscription",
+              "ar": "ارفض جميع النقوش",
+              "arz": "ارمي كل النقوش"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Independent evidence can test a source with an interest in the claim.",
+          "ar": "تختبر الأدلة المستقلة ادعاء مصدر له مصلحة فيه.",
+          "arz": "الدليل المستقل يساعدك تختبر كلام مصدر عنده مصلحة فيه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a receipt usually prove best?",
+          "ar": "ما الذي يثبته الإيصال على أفضل وجه؟",
+          "arz": "الإيصال في العادة أقوى دليل على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Average wealth over centuries",
+              "ar": "متوسط الثروة عبر قرون",
+              "arz": "متوسط ثروة الناس على مدى قرون"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The seller’s beliefs",
+              "ar": "معتقدات البائع",
+              "arz": "البياع كان بيؤمن بإيه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A particular transaction",
+              "ar": "معاملة بعينها",
+              "arz": "بيعة معيّنة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The receipt documents that specific exchange.",
+          "ar": "يسجّل الإيصال تلك المعاملة المحددة.",
+          "arz": "الإيصال مكتوب عشان يسجّل العملية دي بالذات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u1.l3.quiz",
+    "lessonId": "hist.sec1.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What can a reliable food surplus support?",
+          "ar": "ما الذي يمكن أن يدعمه فائض غذائي مستقر؟",
+          "arz": "لو فيه زيادة أكل باستمرار، ده يساعد على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Growing no crops",
+              "ar": "التوقف عن زراعة المحاصيل",
+              "arz": "إن الناس تبطّل تزرع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Specialized work",
+              "ar": "تخصص بعض السكان في حرف",
+              "arz": "إن ناس تتخصص في حرف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The end of all trade",
+              "ar": "نهاية التجارة كلها",
+              "arz": "إن التجارة تختفي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Surplus can feed people who specialize in work other than farming.",
+          "ar": "يمكن للفائض أن يطعم المتخصصين في أعمال غير الزراعة.",
+          "arz": "الفائض يوفّر أكل لناس شغلها الأساسي حاجة غير الزرع."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which connects a river to social organization through a human action?",
+          "ar": "أي عبارة تربط النهر بالتنظيم الاجتماعي بفعل بشري؟",
+          "arz": "أنهي جملة بتوصل بين النهر وتنظيم الناس عن طريق حاجة عملوها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Water guarantees peace.",
+              "ar": "يضمن الماء السلام.",
+              "arz": "الماية تضمن السلام."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The river is long.",
+              "ar": "النهر طويل.",
+              "arz": "النهر طويل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Villages agree on a schedule for sharing irrigation water.",
+              "ar": "تتفق القرى على مواعيد لتوزيع مياه الري.",
+              "arz": "القرى بتتفق على جدول لتقسيم ماية الري."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The agreement shows how people organize access to a resource.",
+          "ar": "يوضح الاتفاق كيف ينظم الناس الانتفاع بمورد.",
+          "arz": "الاتفاق بيورّيك الناس نظّمت استخدام الماية إزاي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why might settlements trade with one another?",
+          "ar": "لماذا تتاجر التجمعات السكانية فيما بينها؟",
+          "arz": "ليه بلدات مختلفة تتاجر مع بعض؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They have different resources and skills.",
+              "ar": "تختلف مواردها ومهارات سكانها.",
+              "arz": "كل بلدة عندها موارد ومهارات غير التانية."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They all lack every resource.",
+              "ar": "تفتقر جميعها إلى كل الموارد.",
+              "arz": "مفيش في أي واحدة منهم أي مورد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Trade eliminates the need for roads and rivers.",
+              "ar": "تلغي التجارة الحاجة إلى طرق وأنهار.",
+              "arz": "التجارة بتلغي احتياج الناس للطرق والأنهار."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Different resources create reasons to exchange goods.",
+          "ar": "يخلق اختلاف الموارد سببًا لتبادل السلع.",
+          "arz": "لما اللي عندي غير اللي عندك، يبقى فيه سبب نتبادل البضاعة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u2.l1.quiz",
+    "lessonId": "hist.sec1.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which kingdom came after the Middle Kingdom?",
+          "ar": "أي دولة جاءت بعد الدولة الوسطى؟",
+          "arz": "أنهي دولة جت بعد الدولة الوسطى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Old Kingdom",
+              "ar": "الدولة القديمة",
+              "arz": "الدولة القديمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "New Kingdom",
+              "ar": "الدولة الحديثة",
+              "arz": "الدولة الحديثة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Neither",
+              "ar": "لا واحدة منهما",
+              "arz": "ولا واحدة فيهم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The order is Old, Middle, then New, with intervening periods.",
+          "ar": "الترتيب هو القديمة فالوسطى فالحديثة، وبينها فترات انتقال.",
+          "arz": "القديمة الأول، وبعدها الوسطى وبعدين الحديثة، وفيه فترات انتقال بينهم."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which landmark belongs to the Old Kingdom?",
+          "ar": "أي أثر يعود إلى الدولة القديمة؟",
+          "arz": "أنهي أثر يرجع للدولة القديمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Colosseum",
+              "ar": "الكولوسيوم",
+              "arz": "الكولوسيوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Giza pyramids",
+              "ar": "أهرام الجيزة",
+              "arz": "أهرامات الجيزة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Roman theatre",
+              "ar": "المسرح الروماني",
+              "arz": "المسرح الروماني"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The Giza pyramids predate the Greek and Roman periods by millennia.",
+          "ar": "تسبق أهرام الجيزة العصرين اليوناني والروماني بآلاف السنين.",
+          "arz": "أهرامات الجيزة اتبنت قبل العصرين اليوناني والروماني بآلاف السنين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why distinguish an intermediate period from a kingdom?",
+          "ar": "لماذا نميز عصر الانتقال من عصر الدولة؟",
+          "arz": "ليه بنفرّق بين عصر انتقال وعصر دولة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To track shifts in central authority",
+              "ar": "لتتبع تغير قوة الحكم المركزي",
+              "arz": "عشان نتابع قوة الحكم المركزي اتغيّرت إزاي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To skip years without evidence",
+              "ar": "لتجاوز السنوات التي لا أدلة عليها",
+              "arz": "عشان نشطب سنين مفيش عليها دليل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To measure agriculture alone",
+              "ar": "لقياس الزراعة وحدها",
+              "arz": "عشان نقيس الزراعة بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The labels describe changes in political unity, not gaps in time.",
+          "ar": "تصف التسميات تغير الوحدة السياسية، لا فجوات في الزمن.",
+          "arz": "الأسماء بتوصف البلد كانت متوحّدة قد إيه، مش سنين بايظة في الخط الزمني."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u2.l2.quiz",
+    "lessonId": "hist.sec1.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which feature helped move heavy goods between Nile towns?",
+          "ar": "ما الذي سهّل نقل السلع الثقيلة بين بلدات النيل؟",
+          "arz": "إيه اللي سهّل نقل بضاعة تقيلة بين البلدات على النيل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "River transport",
+              "ar": "النقل النهري",
+              "arz": "النقل بالمراكب في النيل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Temple murals",
+              "ar": "رسوم المعابد",
+              "arz": "الرسومات في المعابد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Desert distance",
+              "ar": "المسافة الصحراوية",
+              "arz": "بعد المسافة في الصحرا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Boats could move bulky cargo along the river.",
+          "ar": "أتاحت المراكب نقل حمولات كبيرة عبر النهر.",
+          "arz": "المراكب كانت تشيل حمولة كبيرة وتمشي بيها في النهر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which item shows a craft helping agriculture?",
+          "ar": "أي مثال يوضح حرفة تخدم الزراعة؟",
+          "arz": "أنهي مثال على حرفة بتساعد الزرع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Storage jars for grain",
+              "ar": "جرار لتخزين الحبوب",
+              "arz": "جرار بيتخزّن فيها الغلّة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A list of kings",
+              "ar": "قائمة بالملوك",
+              "arz": "قائمة أسامي الملوك"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A star chart",
+              "ar": "خريطة للنجوم",
+              "arz": "رسمة للنجوم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Potters made containers that helped households and officials store harvests.",
+          "ar": "أنتج الفخّارون أوعية ساعدت الأسر والمسؤولين على تخزين المحاصيل.",
+          "arz": "الفخّارين عملوا أوعية للبيوت والمسؤولين عشان يشيلوا فيها المحصول."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What would most directly help estimate a harvest’s size?",
+          "ar": "ما الدليل الأكثر مباشرة لتقدير حجم محصول؟",
+          "arz": "أنهي دليل يساعدك أكتر حاجة تقدّر حجم المحصول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A picture of a boat",
+              "ar": "صورة مركب",
+              "arz": "رسمة مركب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A hymn",
+              "ar": "ترنيمة",
+              "arz": "أنشودة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A grain delivery record",
+              "ar": "سجل توريد الحبوب",
+              "arz": "سجل بيقول اتسلّم قد إيه غلّة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Recorded quantities are direct evidence of the amount delivered, though they may not capture the full harvest.",
+          "ar": "الكميات المسجلة دليل مباشر على ما سُلّم، لكنها قد لا تشمل المحصول كله.",
+          "arz": "الأرقام بتقول اتسلّم قد إيه، حتى لو مش كل المحصول دخل السجل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u2.l3.quiz",
+    "lessonId": "hist.sec1.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Who would typically write down grain deliveries?",
+          "ar": "من كان يدوّن عادة الكميات المورّدة من الحبوب؟",
+          "arz": "مين غالبًا كان يكتب اتسلّم كام من الغلّة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Scribes",
+              "ar": "الكتبة",
+              "arz": "الكتبة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Potters",
+              "ar": "الخزّافون",
+              "arz": "الفخّارين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Sailmakers",
+              "ar": "صناع الأشرعة",
+              "arz": "اللي بيعملوا الشراع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Writing and keeping records were jobs for scribes.",
+          "ar": "كانت الكتابة وحفظ السجلات من مهام الكتبة.",
+          "arz": "تدوين الكلام وحفظ السجل ده كان شغل الكاتب."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a list of deliveries from several districts indicate?",
+          "ar": "على ماذا يدل سجل بتوريدات من أقاليم عدة؟",
+          "arz": "سجل فيه توريدات من كذا إقليم يبيّن إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "No local administration existed.",
+              "ar": "لم توجد إدارة محلية.",
+              "arz": "ماكانش فيه إدارة في الأقاليم."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Officials coordinated collection across places.",
+              "ar": "نسّق مسؤولون الجمع بين أماكن متعددة.",
+              "arz": "فيه مسؤولين نظّموا التجميع من أماكن مختلفة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Every district grew the same quantity.",
+              "ar": "أنتج كل إقليم الكمية نفسها.",
+              "arz": "كل إقليم طلّع نفس الكمية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The list connects reporting and collection across districts, not equal production.",
+          "ar": "يربط السجل التقارير والجمع بين الأقاليم، ولا يثبت تساوي الإنتاج.",
+          "arz": "السجل بيربط التجميع والتقارير بين الأقاليم، مش دليل إن إنتاجهم زي بعض."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which question is mainly about political authority?",
+          "ar": "أي سؤال يتعلق أساسًا بالسلطة السياسية؟",
+          "arz": "أنهي سؤال عن سلطة الحكم بالأساس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "How was a jar glazed?",
+              "ar": "كيف طُليت الجرة؟",
+              "arz": "الجرّة اتدهنت إزاي؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "What was the height of a wall?",
+              "ar": "كم بلغ ارتفاع الجدار؟",
+              "arz": "الحائط كان ارتفاعه كام؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Who could appoint district officials?",
+              "ar": "من كان يستطيع تعيين مسؤولي الأقاليم؟",
+              "arz": "مين كان في إيده يعيّن مسؤولي الأقاليم؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Appointment power concerns who controls offices.",
+          "ar": "تتعلق سلطة التعيين بمن يملك التحكم في المناصب.",
+          "arz": "اللي يقدر يعيّن هو اللي في إيده سلطة على المناصب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u2.l4.quiz",
+    "lessonId": "hist.sec1.u2.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which evidence is most direct for foods prepared inside a house?",
+          "ar": "أي دليل أكثر مباشرة على أطعمة أُعدت داخل منزل؟",
+          "arz": "أنهي دليل أقرب حاجة للأكل اللي اتعمل في بيت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Burnt seeds in its cooking area",
+              "ar": "بذور متفحمة في موضع الطهي",
+              "arz": "بذور محروقة في مكان الطبخ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A royal list of titles",
+              "ar": "قائمة ألقاب ملكية",
+              "arz": "قائمة بألقاب الملك"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A quarry inscription",
+              "ar": "نقش في محجر",
+              "arz": "كلام منقوش في محجر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The seeds are remains from the domestic cooking context.",
+          "ar": "البذور من بقايا سياق الطهي المنزلي.",
+          "arz": "البذور من المكان اللي الناس في البيت كانت بتطبخ فيه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is one elite tomb insufficient for describing all households?",
+          "ar": "لماذا لا يكفي قبر أحد الأثرياء لوصف جميع الأسر؟",
+          "arz": "ليه مقبرة واحد غني ماتكفيش عشان توصف كل البيوت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "No tomb can preserve evidence.",
+              "ar": "لا تحفظ المقابر أدلةً.",
+              "arz": "المقابر مافيهاش أي أدلة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Wealth and purpose shape what it shows.",
+              "ar": "تؤثر الثروة وغرض المقبرة في محتواها.",
+              "arz": "فلوس صاحبها وسبب بنائها بيأثروا في اللي جوّاها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "All households were identical.",
+              "ar": "كانت جميع الأسر متماثلة.",
+              "arz": "كل البيوت كانت زي بعض."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A rich burial is evidence about a particular social context.",
+          "ar": "الدفن الثري دليل على سياق اجتماعي معين.",
+          "arz": "مقبرة الغني بتحكي عن فئة وظروف معيّنة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which question is about social life?",
+          "ar": "أي سؤال يتعلق بالحياة الاجتماعية؟",
+          "arz": "أنهي سؤال عن الحياة الاجتماعية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "What is the angle of a wall?",
+              "ar": "ما ميل الجدار؟",
+              "arz": "الحائط مايل قد إيه؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "How many litres fit in a jar?",
+              "ar": "كم لترًا تتسع له الجرة؟",
+              "arz": "الجرّة تشيل كام لتر؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "How did work differ among households?",
+              "ar": "كيف اختلفت أعمال الأسر؟",
+              "arz": "شغل الناس كان بيختلف من بيت للتاني إزاي؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "It compares roles among groups in a community.",
+          "ar": "يقارن الأدوار بين فئات المجتمع.",
+          "arz": "بيقارن أدوار مجموعات من نفس المجتمع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u2.l5.quiz",
+    "lessonId": "hist.sec1.u2.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which source directly records offerings in a temple?",
+          "ar": "أي مصدر يسجل قرابين المعبد مباشرة؟",
+          "arz": "أنهي مصدر بيسجّل قرابين المعبد بشكل مباشر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A shipping manifest",
+              "ar": "بيان شحنة",
+              "arz": "كشف حمولة مركب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "An offering list inscribed on its walls",
+              "ar": "قائمة قرابين على جدرانه",
+              "arz": "قائمة بالقرابين منقوشة على حيطانه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A modern tourist map",
+              "ar": "خريطة سياحية حديثة",
+              "arz": "خريطة سياح مطبوعة دلوقتي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Its location and contents relate directly to temple offerings.",
+          "ar": "يرتبط موضعه ومحتواه بقرابين المعبد مباشرة.",
+          "arz": "المكان والكلام اللي عليه مرتبطين بقرابين المعبد نفسه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which question is best investigated with grave goods?",
+          "ar": "أي سؤال تلائم مقتنيات المدافن بحثه؟",
+          "arz": "الحاجات اللي في المدافن تساعدك أكتر في أنهي سؤال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "How was tax collected?",
+              "ar": "كيف جُمعت الضرائب؟",
+              "arz": "كانوا بيجمعوا الضرايب إزاي؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "How long was a road?",
+              "ar": "كم بلغ طول الطريق؟",
+              "arz": "الطريق كان طوله كام؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "What did people put beside the dead?",
+              "ar": "ماذا وضع الناس بجوار الموتى؟",
+              "arz": "الناس كانوا بيحطوا إيه جنب الموتى؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The objects can show practices associated with burial.",
+          "ar": "قد تكشف القطع عن ممارسات مرتبطة بالدفن.",
+          "arz": "الحاجات دي تورّيك عادات كان ليها علاقة بالدفن."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Can one tomb reveal every Egyptian’s private beliefs?",
+          "ar": "هل تكشف مقبرة واحدة معتقدات كل المصريين الخاصة؟",
+          "arz": "مقبرة واحدة تقولك كل المصريين كانوا بيؤمنوا بإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "No; its evidence is limited to a particular context.",
+              "ar": "لا، فدليلها مقصور على سياق معين.",
+              "arz": "لأ، دي بتقول لك عن مكان وظروف معيّنة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Yes; all tombs were identical.",
+              "ar": "نعم، فقد تماثلت كل المقابر.",
+              "arz": "أيوه، المقابر كلها كانت نسخة واحدة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Yes; there was no change over time.",
+              "ar": "نعم، إذ لم تتغير المعتقدات.",
+              "arz": "أيوه، المعتقدات ماتغيّرتش مع الزمن."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Beliefs and practices varied, and archaeological evidence has limits.",
+          "ar": "تفاوتت المعتقدات والممارسات، وللأدلة الأثرية حدود.",
+          "arz": "المعتقدات والعادات اختلفت، والآثار ليها حدود في اللي تقدر تقوله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u2.l6.quiz",
+    "lessonId": "hist.sec1.u2.l6",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which medium best suits a portable written account?",
+          "ar": "ما الوسيط الأنسب لسجل مكتوب قابل للنقل؟",
+          "arz": "أنهي وسيط أسهل لو عايز تنقل سجل مكتوب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Temple wall",
+              "ar": "جدار معبد",
+              "arz": "حيطة معبد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A stone column",
+              "ar": "عمود حجري",
+              "arz": "عمود حجر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Papyrus",
+              "ar": "البردي",
+              "arz": "ورق البردي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Papyrus is easier to carry than a wall or column.",
+          "ar": "البردي أسهل حملًا من الجدار أو العمود.",
+          "arz": "شايل بردية أسهل من إنك تشيل عمود أو حيطة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which source best records exact rations?",
+          "ar": "أي مصدر يسجل مقدار الحصص بدقة؟",
+          "arz": "أنهي مصدر يثبت الحصص كانت قد إيه بالظبط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An account with quantities",
+              "ar": "كشف حساب بالكميات",
+              "arz": "كشف مكتوب فيه الكميات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "An anonymous portrait",
+              "ar": "صورة شخصية مجهولة",
+              "arz": "صورة شخص مانعرفوش"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A mould for pottery",
+              "ar": "قالب للفخار",
+              "arz": "قالب فخار"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "An account can record numerical quantities for comparison.",
+          "ar": "يسجل الكشف كميات رقمية قابلة للمقارنة.",
+          "arz": "كشف الحساب فيه أرقام تقدر تقارنها ببعض."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can stone inscriptions be overrepresented today?",
+          "ar": "لماذا قد تمثل النقوش الحجرية نسبة كبيرة من الأدلة الباقية؟",
+          "arz": "ليه النقوش على الحجر ممكن تبقى أكتر في الآثار اللي وصلت لنا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "People never used other materials.",
+              "ar": "لم يستخدم الناس مادة أخرى.",
+              "arz": "الناس ماكتبتش على حاجة تانية خالص."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Stone can survive conditions that destroy lighter materials.",
+              "ar": "قد يبقى الحجر في ظروف تتلف المواد الأخف.",
+              "arz": "الحجر ممكن يستحمل ظروف تبوّظ مواد أخف."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "All portable records were made yesterday.",
+              "ar": "كل السجلات المحمولة حديثة جدًا.",
+              "arz": "كل السجلات اللي تتشال اتعملت امبارح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Preservation varies by material, which affects the surviving sample.",
+          "ar": "يختلف الحفظ باختلاف المادة، فيؤثر ذلك في عينة الأدلة الباقية.",
+          "arz": "المواد مش كلها بتعيش نفس المدة، فده بيأثر على اللي فضل لنا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u3.l1.quiz",
+    "lessonId": "hist.sec1.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which rivers are associated with Mesopotamia?",
+          "ar": "ما النهران المرتبطان ببلاد الرافدين؟",
+          "arz": "بلاد الرافدين مرتبطة بأنهي نهرين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nile and Jordan",
+              "ar": "النيل والأردن",
+              "arz": "النيل ونهر الأردن"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Tigris and Euphrates",
+              "ar": "دجلة والفرات",
+              "arz": "دجلة والفرات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Indus and Ganges",
+              "ar": "السند والغانج",
+              "arz": "السند والغانج"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Mesopotamia developed around the Tigris and Euphrates river system.",
+          "ar": "نشأت حضارات بلاد الرافدين حول نهري دجلة والفرات.",
+          "arz": "حضارات المنطقة اتطوّرت حوالين دجلة والفرات."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which source gives the clearest evidence of grain accounting?",
+          "ar": "أي مصدر يقدم أوضح دليل على حساب الحبوب؟",
+          "arz": "أنهي دليل يورّيك حسابات الغلّة أوضح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A tablet listing delivery amounts",
+              "ar": "لوح يسجل كميات مورّدة",
+              "arz": "لوح مكتوب عليه اتسلّم كام"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A sculpted lion",
+              "ar": "تمثال أسد",
+              "arz": "أسد منحوت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A wall with no inscription",
+              "ar": "جدار دون نقش",
+              "arz": "حيطة فاضية من الكتابة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The quantities on the tablet directly document accounting.",
+          "ar": "توثق الكميات المكتوبة عمليات الحساب مباشرة.",
+          "arz": "الأرقام على اللوح دليل مباشر إنهم كانوا بيسجّلوا الكميات."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a law collection directly record?",
+          "ar": "ماذا تسجل مجموعة قوانين مباشرة؟",
+          "arz": "مجموعة قوانين مكتوبة بتسجّل إيه مباشرة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Every decision every judge made",
+              "ar": "كل حكم أصدره كل قاضٍ",
+              "arz": "كل حكم كل قاضي قاله"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The total grain harvested",
+              "ar": "إجمالي الحبوب المحصودة",
+              "arz": "إجمالي الغلّة اللي اتلمّت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Stated legal rules",
+              "ar": "الأحكام القانونية المعلنة",
+              "arz": "القواعد القانونية اللي اتكتبت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The collection preserves stated rules rather than a transcript of all court cases.",
+          "ar": "تحفظ المجموعة الأحكام المعلنة، لا محاضر جميع القضايا.",
+          "arz": "هي بتحفظ القواعد المكتوبة، مش كل اللي حصل في المحاكم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u3.l2.quiz",
+    "lessonId": "hist.sec1.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pair names Phoenician coastal cities?",
+          "ar": "أي زوج يضم مدينتين ساحليتين فينيقيتين؟",
+          "arz": "أنهي زوج من مدن فينيقيا اللي عالبحر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Tyre and Sidon",
+              "ar": "صور وصيدا",
+              "arz": "صور وصيدا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ur and Uruk",
+              "ar": "أور وأوروك",
+              "arz": "أور وأوروك"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Athens and Sparta",
+              "ar": "أثينا وإسبرطة",
+              "arz": "أثينا وإسبرطة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Tyre and Sidon were ports on the eastern Mediterranean.",
+          "ar": "كانت صور وصيدا ميناءين في شرق البحر المتوسط.",
+          "arz": "صور وصيدا كانوا مواني على شرق البحر المتوسط."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which network helped spread Phoenician writing?",
+          "ar": "أي شبكة ساعدت على نشر الكتابة الفينيقية؟",
+          "arz": "أنهي شبكة ساعدت الكتابة الفينيقية تنتشر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mountain farms only",
+              "ar": "المزارع الجبلية وحدها",
+              "arz": "المزارع في الجبال بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Mediterranean shipping and trade",
+              "ar": "الملاحة والتجارة في المتوسط",
+              "arz": "المراكب والتجارة في البحر المتوسط"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One palace with no visitors",
+              "ar": "قصر واحد لا زوار له",
+              "arz": "قصر مابيدخلوش زوّار"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Regular contact among ports let people encounter and adapt writing practices.",
+          "ar": "أتاح الاتصال المنتظم بين الموانئ التعرف على طرائق الكتابة وتعديلها.",
+          "arz": "ناس المواني لما اتعاملت مع بعض باستمرار عرفت طرق الكتابة وقدرت تعدّلها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does adaptation of a script show?",
+          "ar": "على ماذا يدل تكييف نظام كتابة؟",
+          "arz": "لما شعب يعدّل نظام كتابة أخده، ده معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Letters never change.",
+              "ar": "لا تتغير الحروف.",
+              "arz": "الحروف عمرها ما تتغيّر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Trade must have stopped.",
+              "ar": "لا بد أن التجارة توقفت.",
+              "arz": "أكيد التجارة وقفت."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Borrowing can involve changes for a new language.",
+              "ar": "قد يتضمن الاقتباس تعديلات تناسب لغة أخرى.",
+              "arz": "الناس ممكن تاخد الطريقة وتعدّلها على مقاس لغتها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Greek adaptations show how a borrowed system can take on new uses.",
+          "ar": "يبين التكييف اليوناني أن النظام المقتبس قد يكتسب استخدامات جديدة.",
+          "arz": "تعديل اليونانيين بيورّيك إن طريقة متاخدة من شعب تاني ممكن تتستخدم بشكل جديد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u4.l1.quiz",
+    "lessonId": "hist.sec1.u4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What was a Greek city-state?",
+          "ar": "ما المقصود بدولة المدينة في اليونان القديمة؟",
+          "arz": "يعني إيه دولة مدينة في اليونان القديمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A city and surrounding territory with its own government",
+              "ar": "مدينة ومحيطها لهما حكومة مستقلة",
+              "arz": "مدينة والأرض اللي حواليها وليهم حكمهم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A single government for every Greek settlement",
+              "ar": "حكومة واحدة لجميع التجمعات اليونانية",
+              "arz": "حكومة واحدة لكل بلاد اليونان"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A trade route with no permanent settlements",
+              "ar": "طريق تجاري بلا تجمعات دائمة",
+              "arz": "طريق تجارة مفيهوش حد عايش"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Athens and Sparta had governing institutions of their own.",
+          "ar": "كانت لأثينا وإسبرطة مؤسساتهما الخاصة.",
+          "arz": "أثينا وإسبرطة كل واحدة كان ليها نظام حكمها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Who took part in the classical Athenian assembly?",
+          "ar": "من شارك في جمعية أثينا الكلاسيكية؟",
+          "arz": "مين كان من حقه يشارك في جمعية أثينا وقتها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "All residents",
+              "ar": "كل السكان",
+              "arz": "كل اللي ساكنين فيها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Eligible male citizens",
+              "ar": "المواطنون الذكور المؤهلون",
+              "arz": "الرجالة اللي ليهم حق المواطنة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Only non-citizen visitors",
+              "ar": "الزائرون من غير المواطنين وحدهم",
+              "arz": "الزوّار اللي مش مواطنين بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The right was restricted even though citizens participated directly.",
+          "ar": "ظل الحق مقيدًا رغم مباشرة المواطنين المشاركة.",
+          "arz": "المواطن كان بيشارك بنفسه، بس الحق ماكانش متاح لكل السكان."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a sound comparison of Athens and Sparta?",
+          "ar": "ما المقارنة السليمة بين أثينا وإسبرطة؟",
+          "arz": "إيه المقارنة المظبوطة بين أثينا وإسبرطة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They were the same city.",
+              "ar": "كانتا مدينة واحدة.",
+              "arz": "الاتنين كانوا نفس المدينة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They used identical institutions.",
+              "ar": "استخدمتا مؤسسات متماثلة.",
+              "arz": "كان عندهم نفس مؤسسات الحكم بالضبط."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Both were Greek city-states, but their institutions differed.",
+              "ar": "كانتا دولتَي مدينة يونانيتين مع اختلاف المؤسسات.",
+              "arz": "الاتنين مدن يونانية مستقلة، بس نظم الحكم كانت مختلفة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A shared Greek setting did not guarantee the same government.",
+          "ar": "لم يؤد السياق اليوناني المشترك إلى حكم متماثل.",
+          "arz": "كونهم يونانيين ماخلّاش حكمهم نسخة من بعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u4.l2.quiz",
+    "lessonId": "hist.sec1.u4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What made Alexandria useful to Ptolemaic rulers?",
+          "ar": "ما الذي جعل الإسكندرية ذات قيمة لحكام البطالمة؟",
+          "arz": "إيه اللي خلّى إسكندرية مفيدة لحكام البطالمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its connection between Egypt and Mediterranean trade",
+              "ar": "صلتها بين مصر وتجارة المتوسط",
+              "arz": "كانت بتوصل مصر بتجارة البحر المتوسط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It was isolated from shipping.",
+              "ar": "كانت معزولة عن الملاحة.",
+              "arz": "كانت بعيدة عن المراكب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It had no harbor.",
+              "ar": "لم يكن لها ميناء.",
+              "arz": "ماكانش عندها مينا."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The city’s port connected inland production and trade by sea.",
+          "ar": "وصل الميناء الإنتاج الداخلي بالتجارة البحرية.",
+          "arz": "المينا وصل البضاعة اللي بتيجي من جوّه البلد بالسفن اللي بتتاجر برّه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which example shows continuity under the Ptolemies?",
+          "ar": "أي مثال يدل على الاستمرار تحت حكم البطالمة؟",
+          "arz": "أنهي مثال بيورّي حاجة كملت في عصر البطالمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Every Egyptian stopped worshipping.",
+              "ar": "انقطع كل المصريين عن العبادة.",
+              "arz": "كل المصريين بطّلوا العبادة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Egyptian temples continued to operate.",
+              "ar": "استمرت المعابد المصرية في العمل.",
+              "arz": "المعابد المصرية فضلت شغّالة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Nile changed its direction permanently.",
+              "ar": "عكس النيل اتجاهه نهائيًّا.",
+              "arz": "النيل قلب اتجاهه للأبد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Local religious institutions persisted under the new dynasty.",
+          "ar": "استمرت مؤسسات دينية محلية في ظل الأسرة الجديدة.",
+          "arz": "المؤسسات الدينية المحلية كملت تحت حكم الأسرة الجديدة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a careful reading of a Greek administrative document from Egypt?",
+          "ar": "ما القراءة الدقيقة لوثيقة إدارية يونانية من مصر؟",
+          "arz": "لو لقيت ورقة إدارة باليوناني في مصر، تستنتج إيه من غير مبالغة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It proves all families spoke only Greek.",
+              "ar": "تثبت أن جميع الأسر تكلمت اليونانية وحدها.",
+              "arz": "تثبت إن كل بيت كان بيتكلم يوناني بس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It proves churches were present.",
+              "ar": "تثبت وجود كنائس.",
+              "arz": "تثبت إن فيه كنايس."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It shows Greek was used in that office or transaction.",
+              "ar": "تدل على استخدام اليونانية في ذلك المكتب أو المعاملة.",
+              "arz": "بتبيّن إن المكتب أو المعاملة دي استخدمت اليوناني."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "One document shows use in its own setting rather than universal use.",
+          "ar": "تثبت وثيقة واحدة الاستعمال في سياقها، لا شيوعه بين الجميع.",
+          "arz": "ورقة واحدة تقول لك اللغة اتستخدمت هنا، مش عند كل الناس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u4.l3.quiz",
+    "lessonId": "hist.sec1.u4.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement distinguishes imperial Rome from the Republic?",
+          "ar": "أي عبارة تميز روما الإمبراطورية من الجمهورية؟",
+          "arz": "أنهي جملة بتفرّق عهد الإمبراطورية عن عهد الجمهورية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An emperor held dominant political power.",
+              "ar": "احتل الإمبراطور مركز السلطة السياسية الغالبة.",
+              "arz": "الإمبراطور بقى صاحب أكبر سلطة سياسية."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Roads were unknown.",
+              "ar": "لم تكن الطرق معروفة.",
+              "arz": "ماكانوش يعرفوا الطرق."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "There was no Mediterranean trade.",
+              "ar": "لم توجد تجارة متوسطية.",
+              "arz": "ماكانش فيه تجارة في المتوسط."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Imperial rule concentrated power in the office of emperor.",
+          "ar": "ركّز الحكم الإمبراطوري السلطة في منصب الإمبراطور.",
+          "arz": "وقت الإمبراطورية السلطة اتركّزت في منصب الإمبراطور."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is an aqueduct designed to convey?",
+          "ar": "ما الذي تنقله القناة المائية؟",
+          "arz": "القناة المائية معمولـة تنقل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Votes",
+              "ar": "الأصوات الانتخابية",
+              "arz": "أصوات الناخبين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Water",
+              "ar": "المياه",
+              "arz": "الماية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Coins only",
+              "ar": "العملات وحدها",
+              "arz": "العملات بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The structure carried water from a source toward a settlement.",
+          "ar": "حملت المنشأة الماء من مصدره إلى تجمع سكاني.",
+          "arz": "المنشأة بتاخد الماية من مصدرها وتوصّلها لمكان الناس عايشة فيه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a supported conclusion about Roman roads?",
+          "ar": "أي استنتاج عن الطرق الرومانية تؤيده وظيفتها؟",
+          "arz": "أنهي استنتاج عن الطرق الرومانية له سند من استخدامها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They made shipbuilding impossible.",
+              "ar": "جعلت صناعة السفن مستحيلة.",
+              "arz": "خلّت صناعة السفن مستحيلة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They ended all distance between cities.",
+              "ar": "أزالت جميع المسافات بين المدن.",
+              "arz": "خلّت مفيش مسافات بين المدن."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They helped officials and goods travel between places.",
+              "ar": "يسّرت انتقال المسؤولين والسلع بين الأماكن.",
+              "arz": "سهّلت على المسؤولين والبضاعة يتحركوا بين الأماكن."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A road network improves transport without eliminating distance.",
+          "ar": "تيسر شبكة الطرق النقل دون أن تلغي المسافة.",
+          "arz": "الطرق بتسهّل النقل، مش بتشيل المسافة من الخريطة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist.sec1.u4.l4.quiz",
+    "lessonId": "hist.sec1.u4.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What form of rule followed the Ptolemies in Egypt?",
+          "ar": "ما صورة الحكم التي خلفت البطالمة في مصر؟",
+          "arz": "بعد البطالمة مصر بقت تحت حكم إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An independent Greek city-state",
+              "ar": "دولة مدينة يونانية مستقلة",
+              "arz": "مدينة يونانية بتحكم نفسها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A Roman province",
+              "ar": "ولاية رومانية",
+              "arz": "ولاية تابعة للرومان"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An Old Kingdom dynasty",
+              "ar": "أسرة من الدولة القديمة",
+              "arz": "أسرة حاكمة من الدولة القديمة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Annexation placed Egypt under Roman imperial administration.",
+          "ar": "وضع الضم مصر تحت الإدارة الإمبراطورية الرومانية.",
+          "arz": "بعد الضم، إدارة مصر بقت تابعة للإمبراطور الروماني."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which Egyptian resource mattered for supplying Rome?",
+          "ar": "أي مورد مصري كان مهمًّا لإمداد روما؟",
+          "arz": "أنهي مورد من مصر كان مهمّ عشان يمدّ روما؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Grain",
+              "ar": "الحبوب",
+              "arz": "الغلّة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Glacier ice",
+              "ar": "جليد الأنهار الجليدية",
+              "arz": "تلج من أنهار متجمّدة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Coal from Roman trains",
+              "ar": "فحم قطارات رومانية",
+              "arz": "فحم قطارات الرومان"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Egypt’s farms produced grain that could be shipped through its ports.",
+          "ar": "أنتجت مزارع مصر حبوبًا أمكن شحنها من موانئها.",
+          "arz": "مزارع مصر كانت بتطلّع غلّة ممكن تتشحن من المواني."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What evidence best tests a claim about the amount of grain shipped?",
+          "ar": "ما الدليل الأنسب لاختبار ادعاء بشأن كمية الحبوب المشحونة؟",
+          "arz": "أنهي دليل يساعد تختبر كلام عن كمية الغلّة اللي اتشحنت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A modern painting",
+              "ar": "لوحة حديثة",
+              "arz": "لوحة مرسومة في الزمن الحديث"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A temple’s height",
+              "ar": "ارتفاع معبد",
+              "arz": "المعبد ارتفاعه كام"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Dated shipping accounts listing quantities",
+              "ar": "حسابات شحن مؤرخة تذكر الكميات",
+              "arz": "كشوف شحن عليها التاريخ والكميات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The quantities in the accounts can be compared with the claim.",
+          "ar": "يمكن مقارنة الكميات المثبتة في الحسابات بالادعاء.",
+          "arz": "تقدر تقارن الأرقام المكتوبة بالكلام اللي عايز تختبره."
+        }
+      }
+    ]
+  }
+]

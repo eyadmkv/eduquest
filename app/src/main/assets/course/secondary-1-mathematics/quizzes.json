@@ -1,0 +1,2526 @@
+[
+  {
+    "id": "math.sec1.u1.l1.quiz",
+    "lessonId": "math.sec1.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the value of i squared?",
+          "ar": "ما قيمة i تربيع؟",
+          "arz": "قيمة i تربيع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "-1",
+              "ar": "-1",
+              "arz": "-1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "i",
+              "ar": "i",
+              "arz": "i"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "0",
+              "ar": "0",
+              "arz": "0"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The imaginary unit is defined by i squared equals minus one, which is what makes the extension possible.",
+          "ar": "تُعرَّف الوحدة التخيلية بأن مربعها سالب واحد، وهذا ما يجعل التوسع ممكنًا.",
+          "arz": "الوحدة التخيلية بتتعرف بإن مربعها سالب واحد، وده اللي بيخلي التوسع ممكن."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Simplify i to the power 19.",
+          "ar": "بسّط i أس 19.",
+          "arz": "بسّط i أس 19."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "-1",
+              "ar": "-1",
+              "arz": "-1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "i",
+              "ar": "i",
+              "arz": "i"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "-i",
+              "ar": "-i",
+              "arz": "-i"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "d"
+        ],
+        "explanation": {
+          "en": "19 divided by 4 leaves 3, and i cubed is minus i.",
+          "ar": "قسمة 19 على 4 تترك 3، وi تكعيب هي سالب i.",
+          "arz": "19 على 4 الباقي 3، و i تكعيب هي سالب i."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the imaginary part of 5 - 7i?",
+          "ar": "ما الجزء التخيلي في 5 - 7i؟",
+          "arz": "الجزء التخيلي في 5 - 7i إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "-7",
+              "ar": "-7",
+              "arz": "-7"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "7",
+              "ar": "7",
+              "arz": "7"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "-5",
+              "ar": "-5",
+              "arz": "-5"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Writing the number as a plus bi gives b equals minus seven, and the sign belongs to the imaginary part.",
+          "ar": "كتابة العدد كـa + bi تعطي b يساوي سالب سبعة، والإشارة من نصيب الجزء التخيلي.",
+          "arz": "كتابة العدد كـ a + bi بتدي b يساوي سالب سبعة، والإشارة من نصيب الجزء التخيلي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u1.l2.quiz",
+    "lessonId": "math.sec1.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the discriminant of x squared minus 4x plus 3 equals zero?",
+          "ar": "ما مميز المعادلة x تربيع ناقص 4x زائد 3 يساوي صفرًا؟",
+          "arz": "مميز المعادلة x تربيع ناقص 4x زائد 3 يساوي صفر إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "16",
+              "ar": "16",
+              "arz": "16"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "-4",
+              "ar": "-4",
+              "arz": "-4"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "28",
+              "ar": "28",
+              "arz": "28"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "b squared minus four a c is 16 minus 12, which is 4, so the roots are real and distinct.",
+          "ar": "b تربيع ناقص أربعة a c يساوي 16 ناقص 12 أي 4، فالجذران حقيقيان مختلفان.",
+          "arz": "b تربيع ناقص أربعة a c بيساوي 16 ناقص 12 يعني 4، فالجذرين حقيقيين مختلفين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A quadratic equation has a negative discriminant. What are its roots?",
+          "ar": "معادلة تربيعية مميزها سالب. ما نوع جذريها؟",
+          "arz": "معادلة تربيعية مميزها سالب. نوع جذريها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two distinct real roots",
+              "ar": "جذران حقيقيان مختلفان",
+              "arz": "جذرين حقيقيين مختلفين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One repeated real root",
+              "ar": "جذر حقيقي مكرر",
+              "arz": "جذر حقيقي مكرر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A pair of complex conjugate roots",
+              "ar": "زوج من الجذرين المركبين المترافقين",
+              "arz": "زوج من الجذرين المركبين المترافقين"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "No roots at all",
+              "ar": "لا جذور إطلاقًا",
+              "arz": "مفيش جذور خالص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A negative discriminant makes the square root imaginary, giving a conjugate pair.",
+          "ar": "المميز السالب يجعل الجذر التربيعي تخيليًّا، فينتج زوج مترافق.",
+          "arz": "المميز السالب بيخلي الجذر التربيعي تخيلي، فبيطلع زوج مترافق."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a zero discriminant tell you?",
+          "ar": "ماذا يخبرك المميز الذي يساوي صفرًا؟",
+          "arz": "المميز اللي بيساوي صفر بيقولك إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The roots are equal and real",
+              "ar": "الجذران متساويان وحقيقيان",
+              "arz": "الجذرين متساويين وحقيقيين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The roots are imaginary",
+              "ar": "الجذران تخيليان",
+              "arz": "الجذرين تخيليين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The equation has no solution",
+              "ar": "المعادلة بلا حل",
+              "arz": "المعادلة من غير حل"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The equation is not quadratic",
+              "ar": "المعادلة ليست تربيعية",
+              "arz": "المعادلة مش تربيعية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The square root term vanishes, so the two roots of the formula coincide.",
+          "ar": "يختفي حد الجذر التربيعي، فيتطابق جذرا القانون.",
+          "arz": "حد الجذر التربيعي بيختفي، فجذرين القانون بيتطابقوا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u1.l3.quiz",
+    "lessonId": "math.sec1.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For x squared minus 5x plus 6 equals zero, what is the sum of the roots?",
+          "ar": "في x تربيع ناقص 5x زائد 6 يساوي صفرًا، ما مجموع الجذرين؟",
+          "arz": "في x تربيع ناقص 5x زائد 6 يساوي صفر، مجموع الجذرين كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "-5",
+              "ar": "-5",
+              "arz": "-5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "6",
+              "ar": "6",
+              "arz": "6"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "-6",
+              "ar": "-6",
+              "arz": "-6"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The sum is minus b over a, and with b equal to minus five and a equal to one it is five.",
+          "ar": "المجموع سالب b على a، وبما أن b سالب خمسة وa واحد فالمجموع خمسة.",
+          "arz": "المجموع سالب b على a، وبما إن b سالب خمسة و a واحد فالمجموع خمسة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The roots of an equation are 2 and 7. Which equation has these roots?",
+          "ar": "جذرا معادلة هما 2 و7. أي معادلة لهذين الجذرين؟",
+          "arz": "جذري معادلة هما 2 و 7. أنهي معادلة ليها الجذرين دول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "x squared minus 9x plus 14 equals zero",
+              "ar": "x تربيع ناقص 9x زائد 14 يساوي صفرًا",
+              "arz": "x تربيع ناقص 9x زائد 14 يساوي صفر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x squared plus 9x plus 14 equals zero",
+              "ar": "x تربيع زائد 9x زائد 14 يساوي صفرًا",
+              "arz": "x تربيع زائد 9x زائد 14 يساوي صفر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "x squared minus 9x minus 14 equals zero",
+              "ar": "x تربيع ناقص 9x ناقص 14 يساوي صفرًا",
+              "arz": "x تربيع ناقص 9x ناقص 14 يساوي صفر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "x squared minus 14x plus 9 equals zero",
+              "ar": "x تربيع ناقص 14x زائد 9 يساوي صفرًا",
+              "arz": "x تربيع ناقص 14x زائد 9 يساوي صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The sum is 9 and the product is 14, so the equation is x squared minus 9x plus 14 equals zero.",
+          "ar": "المجموع 9 وحاصل الضرب 14، فالمعادلة x تربيع ناقص 9x زائد 14 يساوي صفرًا.",
+          "arz": "المجموع 9 وحاصل الضرب 14، فالمعادلة x تربيع ناقص 9x زائد 14 يساوي صفر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "One root of x squared minus k x plus 12 equals zero is 3. What is k?",
+          "ar": "أحد جذري x تربيع ناقص k x زائد 12 يساوي صفرًا هو 3. ما قيمة k؟",
+          "arz": "جذر من جذري x تربيع ناقص k x زائد 12 يساوي صفر هو 3. k كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "7",
+              "ar": "7",
+              "arz": "7"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "9",
+              "ar": "9",
+              "arz": "9"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "12",
+              "ar": "12",
+              "arz": "12"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The product is 12, so the other root is 4, and the sum 3 plus 4 gives k equal to 7.",
+          "ar": "حاصل الضرب 12، فالجذر الآخر 4، ومجموعهما 3 زائد 4 يعطي k تساوي 7.",
+          "arz": "حاصل الضرب 12، فالجذر التاني 4، ومجموعهم 3 زائد 4 بيدي k تساوي 7."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u1.l4.quiz",
+    "lessonId": "math.sec1.u1.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The roots of a quadratic are 1 and 4, and a is positive. Where is the function negative?",
+          "ar": "جذرا دالة تربيعية 1 و4 وa موجبة. أين تكون الدالة سالبة؟",
+          "arz": "جذري دالة تربيعية 1 و 4 و a موجبة. الدالة سالبة فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Between 1 and 4",
+              "ar": "بين 1 و4",
+              "arz": "بين 1 و 4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Outside 1 and 4",
+              "ar": "خارج 1 و4",
+              "arz": "برّه 1 و 4"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Everywhere",
+              "ar": "في كل مكان",
+              "arz": "في كل مكان"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nowhere",
+              "ar": "لا تكون سالبة أبدًا",
+              "arz": "مابتبقاش سالبة خالص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "With a positive, the function is negative between the roots and positive outside them.",
+          "ar": "بما أن a موجبة تكون الدالة سالبة بين الجذرين وموجبة خارجهما.",
+          "arz": "بما إن a موجبة الدالة سالبة بين الجذرين وموجبة برّاهم."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A quadratic has no real roots and a is negative. What is its sign?",
+          "ar": "دالة تربيعية بلا جذور حقيقية وa سالبة. ما إشارتها؟",
+          "arz": "دالة تربيعية من غير جذور حقيقية و a سالبة. إشارتها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Positive everywhere",
+              "ar": "موجبة في كل مكان",
+              "arz": "موجبة في كل مكان"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Negative everywhere",
+              "ar": "سالبة في كل مكان",
+              "arz": "سالبة في كل مكان"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Positive then negative",
+              "ar": "موجبة ثم سالبة",
+              "arz": "موجبة وبعدين سالبة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Zero everywhere",
+              "ar": "صفر في كل مكان",
+              "arz": "صفر في كل مكان"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Without real roots the function never changes sign, so it keeps the sign of a throughout.",
+          "ar": "بلا جذور حقيقية لا تغيّر الدالة إشارتها أبدًا، فتبقى بإشارة a في كل مكان.",
+          "arz": "من غير جذور حقيقية الدالة مابتغيّرش إشارتها عمرها، فبتفضل بإشارة a في كل مكان."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is one sample enough on each interval between consecutive real zeros?",
+          "ar": "لماذا تكفي قيمة اختبار واحدة في كل فترة بين صفرين حقيقيين متتاليين؟",
+          "arz": "ليه اختبار قيمة واحدة يكفي في الفترة بين صفرين حقيقيين ورا بعض؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because this continuous function has no zero inside that interval",
+              "ar": "لأن الدالة متصلة ولا تنعدم داخل تلك الفترة",
+              "arz": "لأن الدالة متصلة ومالهاش صفر جوّه الفترة دي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the chart must be long",
+              "ar": "لأن الجدول يجب أن يكون طويلًا",
+              "arz": "لأن الجدول لازم يبقى طويل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because roots change",
+              "ar": "لأن الجذور تتغير",
+              "arz": "لأن الجذور بتتغير"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because a is unknown",
+              "ar": "لأن a مجهولة",
+              "arz": "لأن a مجهولة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A continuous function cannot change sign without passing through zero.",
+          "ar": "لا يمكن لدالة متصلة أن تغيّر إشارتها دون أن تمر بالصفر.",
+          "arz": "لو دالة متصلة غيّرت إشارتها، لازم تعدّي بالصفر في النص."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u1.l5.quiz",
+    "lessonId": "math.sec1.u1.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Solve (x−3)(x−8) < 0.",
+          "ar": "حل (x−3)(x−8) < 0.",
+          "arz": "حلّ المتباينة (x−3)(x−8) < 0."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(3, 8)",
+              "ar": "(3, 8)",
+              "arz": "(3, 8)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "[3, 8]",
+              "ar": "[3, 8]",
+              "arz": "[3, 8]"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(−∞, 3)",
+              "ar": "(−∞, 3)",
+              "arz": "(−∞, 3)"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "(8, ∞)",
+              "ar": "(8, ∞)",
+              "arz": "(8, ∞)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The factors have opposite signs only strictly between 3 and 8.",
+          "ar": "تختلف إشارتا العاملين بين 3 و8 دون الطرفين.",
+          "arz": "العاملين إشارتهم عكس بعض بين 3 و8 بس، من غير الطرفين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which value satisfies (x+2)² ≤ 0?",
+          "ar": "أي قيمة تحقق (x+2)² ≤ 0؟",
+          "arz": "أنهي قيمة بتحقق (x+2)² ≤ 0؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "−2",
+              "ar": "−2",
+              "arz": "−2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0",
+              "ar": "0",
+              "arz": "0"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A square cannot be negative, so x+2 must equal zero.",
+          "ar": "لا يكون المربع سالبًا، لذا يجب أن يساوي x+2 صفرًا.",
+          "arz": "المربع مايبقاش سالب، فلازم x+2 يساوي صفر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which value is NOT a solution of x² ≥ 9?",
+          "ar": "أي قيمة لا تحقق x² ≥ 9؟",
+          "arz": "أنهي قيمة مش من حلول x² ≥ 9؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "−4",
+              "ar": "−4",
+              "arz": "−4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "−3",
+              "ar": "−3",
+              "arz": "−3"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0",
+              "ar": "0",
+              "arz": "0"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Zero squared is less than 9. Both endpoints −3 and 3 are allowed by the equality.",
+          "ar": "مربع الصفر أقل من 9. والقيمتان −3 و3 تحققان المساواة.",
+          "arz": "مربع الصفر أقل من 9. إنما −3 و3 ينفعوا لأن المساواة مسموحة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u2.l1.quiz",
+    "lessonId": "math.sec1.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "ABCD is similar to PQRS in that order. Which side matches CD?",
+          "ar": "المضلع ABCD يشابه PQRS بهذا الترتيب. أي ضلع يناظر CD؟",
+          "arz": "لو ABCD بيشابه PQRS بالترتيب ده، أنهي ضلع قصاد CD؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "PQ",
+              "ar": "PQ",
+              "arz": "PQ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "QR",
+              "ar": "QR",
+              "arz": "QR"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "RS",
+              "ar": "RS",
+              "arz": "RS"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "SP",
+              "ar": "SP",
+              "arz": "SP"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "C matches R and D matches S because they occupy the third and fourth positions.",
+          "ar": "يناظر C الرأس R ويناظر D الرأس S لأنهما في المرتبتين الثالثة والرابعة.",
+          "arz": "الحرف التالت C قصاده R، والرابع D قصاده S."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A polygon of perimeter 26 cm is enlarged by a factor of 3. Find the new perimeter in cm.",
+          "ar": "كُبّر مضلع محيطه 26 سم بمعامل 3. ما المحيط الجديد بالسنتيمتر؟",
+          "arz": "مضلع محيطه 26 سم كبّرناه 3 مرات. المحيط الجديد كام سم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "29",
+              "ar": "29",
+              "arz": "29"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "78",
+              "ar": "78",
+              "arz": "78"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "52",
+              "ar": "52",
+              "arz": "52"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "234",
+              "ar": "234",
+              "arz": "234"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Each side triples, so their sum triples to 78.",
+          "ar": "يزداد طول كل ضلع إلى ثلاثة أمثاله، فيصبح المجموع 78.",
+          "arz": "كل ضلع بقى تلات أضعاف، فمجموعهم بقى 78."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which rectangle is similar to a 5 by 8 rectangle?",
+          "ar": "أي مستطيل يشابه مستطيلاً أبعاده 5 و8؟",
+          "arz": "أنهي مستطيل شبه مستطيل أبعاده 5 و8 بنفس النسب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "10 × 13",
+              "ar": "10 × 13",
+              "arz": "10 × 13"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "7 × 10",
+              "ar": "7 × 10",
+              "arz": "7 × 10"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "15 × 24",
+              "ar": "15 × 24",
+              "arz": "15 × 24"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "5 × 16",
+              "ar": "5 × 16",
+              "arz": "5 × 16"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Both 15/5 and 24/8 equal 3; the angles are all right angles.",
+          "ar": "تساوي كل من 15/5 و24/8 العدد 3، والزوايا كلها قائمة.",
+          "arz": "النسبتين 15/5 و24/8 بيساووا 3، والزوايا كلها قائمة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u2.l2.quiz",
+    "lessonId": "math.sec1.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Both triangles have angles 32° and 76°. Which test proves similarity?",
+          "ar": "لكل مثلث زاويتان قياسهما 32° و76°. ما معيار التشابه؟",
+          "arz": "في كل مثلث زاويتين 32° و76°. تثبت التشابه بإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two angles",
+              "ar": "تطابق زاويتين",
+              "arz": "زاويتين قد بعض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Three sides",
+              "ar": "تناسب ثلاثة أضلاع",
+              "arz": "تلات أضلاع متناسبة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One side",
+              "ar": "تساوي ضلع واحد",
+              "arz": "ضلع واحد زي نظيره"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The third angle in each is 72°.",
+          "ar": "الزاوية الثالثة في كل منهما 72°.",
+          "arz": "الزاوية التالتة في الاتنين 72°."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sides match a 4, 6, 7 triangle by similarity?",
+          "ar": "أي أطوال تكوّن مثلثًا مشابهًا لمثلث أطواله 4 و6 و7؟",
+          "arz": "أنهي أطوال تدي مثلث شبه اللي أضلاعه 4 و6 و7؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "8, 12, 15",
+              "ar": "8, 12, 15",
+              "arz": "8, 12, 15"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "8, 12, 14",
+              "ar": "8, 12, 14",
+              "arz": "8, 12, 14"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "9, 11, 14",
+              "ar": "9, 11, 14",
+              "arz": "9, 11, 14"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Each length is exactly twice its counterpart.",
+          "ar": "كل طول يساوي ضعف نظيره بالضبط.",
+          "arz": "كل ضلع بالظبط ضعف الضلع اللي قصاده."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For SAS, which angle is needed with sides AB and BC?",
+          "ar": "أي زاوية تُستخدم مع الضلعين AB وBC في معيار ضلعين وزاوية؟",
+          "arz": "لو معاك الضلعين AB وBC، تاخد الزاوية عند أنهي رأس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A",
+              "ar": "A",
+              "arz": "A"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "B",
+              "ar": "B",
+              "arz": "B"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "C",
+              "ar": "C",
+              "arz": "C"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "They meet at B, so the included angle is there.",
+          "ar": "يلتقي الضلعان عند B، فتقع الزاوية المحصورة عنده.",
+          "arz": "الضلعين بيتقابلوا عند B، فالزاوية المحصورة هناك."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u2.l3.quiz",
+    "lessonId": "math.sec1.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A scale factor is 3/5. What is the area factor?",
+          "ar": "معامل الأطوال 3/5. ما معامل المساحات؟",
+          "arz": "معامل الأطوال 3/5. المساحة هتتضرب في كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3/5",
+              "ar": "3/5",
+              "arz": "3/5"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6/10",
+              "ar": "6/10",
+              "arz": "6/10"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "9/25",
+              "ar": "9/25",
+              "arz": "9/25"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Square both numerator and denominator.",
+          "ar": "ربّع البسط والمقام.",
+          "arz": "ربّع الرقم اللي فوق واللي تحت."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Similar figures have areas 50 and 98. Find the length factor from the smaller to the larger.",
+          "ar": "مساحتا شكلين متشابهين 50 و98. أوجد معامل الأطوال من الأصغر إلى الأكبر.",
+          "arz": "مساحة شكلين متشابهين 50 و98. معامل الطول من الصغير للكبير كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "49/25",
+              "ar": "49/25",
+              "arz": "49/25"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "7/5",
+              "ar": "7/5",
+              "arz": "7/5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "5/7",
+              "ar": "5/7",
+              "arz": "5/7"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "98/50 = 49/25; its positive square root is 7/5.",
+          "ar": "النسبة 98/50 = 49/25، وجذرها الموجب 7/5.",
+          "arz": "بسّط 98/50 لـ 49/25 وبعدين خد الجذر، يطلع 7/5."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A 72 cm² polygon is shrunk by a length factor of 1/2. What is the new area in cm²?",
+          "ar": "صُغّر مضلع مساحته 72 سم² بمعامل أطوال 1/2. ما المساحة الجديدة بالسم²؟",
+          "arz": "صغّرنا مضلع مساحته 72 سم² لنص أطواله. مساحته الجديدة كام سم²؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "36",
+              "ar": "36",
+              "arz": "36"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "18",
+              "ar": "18",
+              "arz": "18"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "9",
+              "ar": "9",
+              "arz": "9"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Half the lengths means one quarter of the area, or 18.",
+          "ar": "نصف الأطوال يعني ربع المساحة، أي 18.",
+          "arz": "نص الطول في نص العرض يدي ربع المساحة، يعني 18."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u2.l4.quiz",
+    "lessonId": "math.sec1.u2.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Intersecting chords have segment pairs (4, 6) and (3, x). Find x.",
+          "ar": "أجزاء وترين متقاطعين هي (4, 6) و(3, x). أوجد x.",
+          "arz": "وترين متقاطعين، الأول اتقسم 4 و6 والتاني 3 وx. قيمة x كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "8",
+              "ar": "8",
+              "arz": "8"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6",
+              "ar": "6",
+              "arz": "6"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "12",
+              "ar": "12",
+              "arz": "12"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "4 × 6 = 3 × x, so x = 8.",
+          "ar": "بما أن 4 × 6 = 3 × x فإن x = 8.",
+          "arz": "حاصل الضرب الأول 24. اقسمه على 3 يطلع x = 8."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An exterior secant measures 2 outside and 10 inside. What is its product?",
+          "ar": "طول الجزء الخارجي لقاطع 2 وطول الجزء الداخلي 10. ما حاصل ضرب الجزء الخارجي في الطول الكلي؟",
+          "arz": "قاطع منه 2 برّه و10 جوّه. تضرب الجزء البرّاني في الطول كله يطلع كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "20",
+              "ar": "20",
+              "arz": "20"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "24",
+              "ar": "24",
+              "arz": "24"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "12",
+              "ar": "12",
+              "arz": "12"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The whole length is 12, so multiply 2 by 12.",
+          "ar": "الطول الكلي 12، فنضرب 2 في 12.",
+          "arz": "الطول كله 12. اضربه في 2."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A tangent and secant share an exterior endpoint. The secant product is 49. Find the tangent length.",
+          "ar": "لمماس وقاطع نقطة خارجية مشتركة. حاصل ضرب الجزء الخارجي للقاطع في طوله الكلي 49. ما طول المماس؟",
+          "arz": "مماس وقاطع خارجين من نفس النقطة. حاصل ضرب الجزء البرّاني من القاطع في طوله كله 49. طول المماس كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "49",
+              "ar": "49",
+              "arz": "49"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "24.5",
+              "ar": "24.5",
+              "arz": "24.5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "7",
+              "ar": "7",
+              "arz": "7"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The tangent length is the positive square root of 49.",
+          "ar": "طول المماس هو الجذر التربيعي الموجب للعدد 49.",
+          "arz": "خد الجذر التربيعي الموجب لـ49، يطلع 7."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u3.l1.quiz",
+    "lessonId": "math.sec1.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "DE is parallel to BC. AD=4, DB=6 and AE=10. Find EC.",
+          "ar": "إذا وازى DE الضلع BC، وكان AD=4 وDB=6 وAE=10، فأوجد EC.",
+          "arz": "لو DE موازي لـ BC، وAD=4 وDB=6 وAE=10، يبقى EC كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12",
+              "ar": "12",
+              "arz": "12"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "15",
+              "ar": "15",
+              "arz": "15"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "25",
+              "ar": "25",
+              "arz": "25"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "4/6 = 10/EC, so EC = 60/4 = 15.",
+          "ar": "من 4/6 = 10/EC نحصل على EC = 60/4 = 15.",
+          "arz": "اكتب 4/6 = 10/EC، وبعد الضرب التبادلي اقسم 60 على 4."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If D and E are midpoints of AB and AC, what is DE/BC?",
+          "ar": "إذا كانت D وE منتصفي AB وAC، فما قيمة DE/BC؟",
+          "arz": "لو D وE في نص AB وAC، النسبة DE/BC كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1/2",
+              "ar": "1/2",
+              "arz": "1/2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The equal midpoint ratios give parallelism, then the similar triangle has half the side lengths.",
+          "ar": "تساوي نسب التنصيف يثبت التوازي، فتكون أطوال المثلث الصغير نصف الأطوال المناظرة.",
+          "arz": "النسب عند النقطتين واحدة، فده يثبت التوازي. بعد كده كل ضلع في الصغير نص اللي قصاده في الكبير."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which ratio can be set equal to AD/AB when DE is parallel to BC?",
+          "ar": "أي نسبة تساوي AD/AB عندما يوازي DE الضلع BC؟",
+          "arz": "لو DE موازي لـ BC، AD/AB تساوي أنهي نسبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "AE/EC",
+              "ar": "AE/EC",
+              "arz": "AE/EC"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "AC/AE",
+              "ar": "AC/AE",
+              "arz": "AC/AE"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "AE/AC",
+              "ar": "AE/AC",
+              "arz": "AE/AC"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Compare a side of the smaller triangle with the whole matching side.",
+          "ar": "قارن ضلع المثلث الأصغر بالضلع المناظر الكامل.",
+          "arz": "قارِن ضلع المثلث الصغير بالضلع اللي قصاده كامل في الكبير."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u3.l2.quiz",
+    "lessonId": "math.sec1.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The adjacent sides have lengths AB=9 and AC=15. Find BD:DC for the internal bisector.",
+          "ar": "إذا كان AB=9 وAC=15، فأوجد BD:DC لمنصف الزاوية الداخلي.",
+          "arz": "لو AB=9 وAC=15، منصف الزاوية الداخلي بيقسّم القاعدة بنسبة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5:3",
+              "ar": "5:3",
+              "arz": "5:3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3:5",
+              "ar": "3:5",
+              "arz": "3:5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1:1",
+              "ar": "1:1",
+              "arz": "1:1"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "BD:DC follows AB:AC, so 9:15 simplifies to 3:5.",
+          "ar": "نسبة BD:DC تساوي AB:AC، وتُختصر 9:15 إلى 3:5.",
+          "arz": "BD قصاد AB وDC قصاد AC، فبسّط 9:15 تلاقيها 3:5."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A base of length 28 is divided internally in the ratio 3:4. Find the shorter segment.",
+          "ar": "قُسِّمت قاعدة طولها 28 داخليًّا بنسبة 3:4. ما طول القطعة الأقصر؟",
+          "arz": "قاعدة طولها 28 اتقسمت من جوّه بنسبة 3:4. القطعة الأقصر طولها كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12",
+              "ar": "12",
+              "arz": "12"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "16",
+              "ar": "16",
+              "arz": "16"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "7",
+              "ar": "7",
+              "arz": "7"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Each share is 28/7 = 4, and the shorter segment has three shares.",
+          "ar": "قيمة الحصة 28/7 = 4، والقطعة الأقصر ثلاث حصص.",
+          "arz": "اقسم 28 على 7 حصص، الحصة بـ4. الأقصر فيه 3 حصص يعني 12."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An external bisector meets BC extended at E, beyond C. BE=20 and CE=8. Find BC.",
+          "ar": "التقى المنصف الخارجي بامتداد BC عند E بعد C. إذا كان BE=20 وCE=8، فأوجد BC.",
+          "arz": "المنصف الخارجي قابل امتداد BC عند E بعد C، وBE=20 وCE=8. طول BC كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "28",
+              "ar": "28",
+              "arz": "28"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "12",
+              "ar": "12",
+              "arz": "12"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "8",
+              "ar": "8",
+              "arz": "8"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Since C is between B and E, BC = BE − CE = 12.",
+          "ar": "بما أن C تقع بين B وE، فإن BC = BE − CE = 12.",
+          "arz": "بما إن C في النص بين B وE، شيل CE من BE عشان يفضل BC = 12."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u4.l1.quiz",
+    "lessonId": "math.sec1.u4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where does 130° terminate?",
+          "ar": "في أي ربع تنتهي الزاوية 130°؟",
+          "arz": "ضلع انتهاء 130° في أنهي ربع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I",
+              "ar": "الأول",
+              "arz": "الأول"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "II",
+              "ar": "الثاني",
+              "arz": "التاني"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "III",
+              "ar": "الثالث",
+              "arz": "التالت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "130° is between 90° and 180°.",
+          "ar": "تقع 130° بين 90° و180°.",
+          "arz": "الزاوية أكبر من 90° وأصغر من 180°، فتبقى في الربع التاني."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which positive angle below 360° is coterminal with −70°?",
+          "ar": "أي زاوية موجبة أقل من 360° تشترك مع −70° في ضلع الانتهاء؟",
+          "arz": "أنهي زاوية موجبة أقل من 360° بتوصل لنفس ضلع −70°؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "70°",
+              "ar": "70°",
+              "arz": "70°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "250°",
+              "ar": "250°",
+              "arz": "250°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "290°",
+              "ar": "290°",
+              "arz": "290°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Add a full turn: −70° + 360° = 290°.",
+          "ar": "أضف دورة كاملة: −70° + 360° = 290°.",
+          "arz": "زوّد لفة كاملة: −70° + 360° = 290°."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where does the terminal side of −180° lie?",
+          "ar": "أين يقع ضلع انتهاء الزاوية −180°؟",
+          "arz": "ضلع انتهاء −180° بيقف فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Positive horizontal axis",
+              "ar": "الاتجاه الموجب للمحور الأفقي",
+              "arz": "على المحور الأفقي يمين نقطة الأصل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Negative horizontal axis",
+              "ar": "الاتجاه السالب للمحور الأفقي",
+              "arz": "على المحور الأفقي شمال نقطة الأصل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Quadrant III",
+              "ar": "الربع الثالث",
+              "arz": "جوه الربع التالت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A half-turn in either direction ends opposite the starting ray.",
+          "ar": "تنتهي نصف دورة في أي اتجاه مقابل شعاع البداية.",
+          "arz": "نص لفة في أي اتجاه يوقّفك قصاد شعاع البداية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u4.l2.quiz",
+    "lessonId": "math.sec1.u4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Convert 240° to radians.",
+          "ar": "حوّل 240° إلى راديان.",
+          "arz": "زاوية 240° تساوي كام بالراديان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2π/3",
+              "ar": "2π/3",
+              "arz": "2π/3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "4π/3",
+              "ar": "4π/3",
+              "arz": "4π/3"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3π/4",
+              "ar": "3π/4",
+              "arz": "3π/4"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "240 × π/180 simplifies to 4π/3.",
+          "ar": "الناتج 240 × π/180 ويُختصر إلى 4π/3.",
+          "arz": "اضرب 240 في π/180 وبسّط، يطلع 4π/3."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Convert π/12 radians to degrees.",
+          "ar": "حوّل π/12 راديان إلى درجات.",
+          "arz": "الزاوية π/12 راديان تساوي كام درجة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12°",
+              "ar": "12°",
+              "arz": "12°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "30°",
+              "ar": "30°",
+              "arz": "30°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "15°",
+              "ar": "15°",
+              "arz": "15°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Multiply by 180/π to obtain 180/12 = 15°.",
+          "ar": "بالضرب في 180/π نحصل على 180/12 = 15°.",
+          "arz": "اضرب في 180/π. هتختصر π وتفضل 180/12 = 15°."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An angle of 0.4 radians cuts an arc in a circle of radius 35 cm. Find its length in cm.",
+          "ar": "تقطع زاوية مقدارها 0.4 راديان قوسًا في دائرة نصف قطرها 35 سم. أوجد طول القوس بالسنتيمتر.",
+          "arz": "زاوية 0.4 راديان بتحدد قوس في دايرة نص قطرها 35 سم. طول القوس كام سم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "14",
+              "ar": "14",
+              "arz": "14"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "87.5",
+              "ar": "87.5",
+              "arz": "87.5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "35.4",
+              "ar": "35.4",
+              "arz": "35.4"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The arc length is 35 × 0.4 = 14 cm.",
+          "ar": "طول القوس 35 × 0.4 = 14 سم.",
+          "arz": "اضرب نص القطر 35 في 0.4، يطلع 14 سم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u4.l3.quiz",
+    "lessonId": "math.sec1.u4.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A terminal ray passes through (8, −15). What is its sine?",
+          "ar": "يمر ضلع الانتهاء بالنقطة (8, −15). ما قيمة الجيب؟",
+          "arz": "ضلع الانتهاء بيعدّي على (8, −15). جيب الزاوية كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "−15/17",
+              "ar": "−15/17",
+              "arz": "−15/17"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "8/17",
+              "ar": "8/17",
+              "arz": "8/17"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "−15/8",
+              "ar": "−15/8",
+              "arz": "−15/8"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The distance is 17 and sine uses the vertical coordinate −15.",
+          "ar": "البعد 17، والجيب يستخدم الإحداثي الرأسي −15.",
+          "arz": "المسافة 17، والجيب بياخد الإحداثي الرأسي −15."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which ratio is undefined at 90°?",
+          "ar": "أي نسبة غير معرّفة عند 90°؟",
+          "arz": "أنهي نسبة مش معرّفة عند 90°؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Sine",
+              "ar": "الجيب",
+              "arz": "الجيب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Tangent",
+              "ar": "الظل",
+              "arz": "الظل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Cosine",
+              "ar": "جيب التمام",
+              "arz": "جيب التمام"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "At 90° the point is (0, 1), so tangent would divide by zero.",
+          "ar": "النقطة عند 90° هي (0, 1)، فيؤدي حساب الظل إلى القسمة على صفر.",
+          "arz": "عند 90° النقطة (0, 1)، والظل هنا هيحتاج تقسم على صفر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the sign of cosine in quadrant III?",
+          "ar": "ما إشارة جيب التمام في الربع الثالث؟",
+          "arz": "إشارة جيب التمام في الربع التالت إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Positive",
+              "ar": "موجبة",
+              "arz": "موجب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Zero",
+              "ar": "صفر",
+              "arz": "صفر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Negative",
+              "ar": "سالبة",
+              "arz": "سالب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The horizontal coordinate is negative there.",
+          "ar": "الإحداثي الأفقي في هذا الربع سالب.",
+          "arz": "هناك النقطة شمال محور الصادات، فالإحداثي الأفقي سالب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u4.l4.quiz",
+    "lessonId": "math.sec1.u4.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find sin 150°.",
+          "ar": "أوجد جا 150°.",
+          "arz": "جيب 150° كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "−1/2",
+              "ar": "−1/2",
+              "arz": "−1/2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1/2",
+              "ar": "1/2",
+              "arz": "1/2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "√3/2",
+              "ar": "√3/2",
+              "arz": "√3/2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "150° is in quadrant II, with a 30° reference angle and a positive sine.",
+          "ar": "تقع 150° في الربع الثاني، وزاويتها المرجعية 30° وجيبها موجب.",
+          "arz": "150° في الربع التاني ومرجعها 30°. فوق المحور الأفقي فالجيب موجب."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find cos 330°.",
+          "ar": "أوجد جتا 330°.",
+          "arz": "جيب تمام 330° كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "−√3/2",
+              "ar": "−√3/2",
+              "arz": "−√3/2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1/2",
+              "ar": "1/2",
+              "arz": "1/2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "√3/2",
+              "ar": "√3/2",
+              "arz": "√3/2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The reference angle is 30° and cosine is positive in quadrant IV.",
+          "ar": "الزاوية المرجعية 30° وجيب التمام موجب في الربع الرابع.",
+          "arz": "الزاوية المرجعية 30°، والنقطة في الربع الرابع على يمين الأصل، فجيب التمام موجب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which equals tan 225°?",
+          "ar": "أي قيمة تساوي ظا 225°؟",
+          "arz": "ظل 225° بيساوي أنهي قيمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "−1",
+              "ar": "−1",
+              "arz": "−1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0",
+              "ar": "0",
+              "arz": "0"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "225° is 180° + 45°; tangent repeats after 180° and tan 45° = 1.",
+          "ar": "تساوي 225° مجموع 180° و45°. يتكرر الظل بعد 180° وظا 45° = 1.",
+          "arz": "225° هي 45° بعد نص لفة. الظل بيتكرر كل 180°، وظل 45° بيساوي 1."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u4.l5.quiz",
+    "lessonId": "math.sec1.u4.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the period of sin x in radians?",
+          "ar": "ما طول دورة جا x بالراديان؟",
+          "arz": "دورة جا x طولها كام راديان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "π",
+              "ar": "π",
+              "arz": "π"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2π",
+              "ar": "2π",
+              "arz": "2π"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "π/2",
+              "ar": "π/2",
+              "arz": "π/2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One full turn, 2π, brings the moving point back to the same place.",
+          "ar": "تعيد الدورة الكاملة 2π النقطة إلى موضعها نفسه.",
+          "arz": "عشان ترجع لنفس النقطة على الدائرة لازم لفة كاملة طولها 2π."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "At which of these angles is cos x at its minimum?",
+          "ar": "عند أي زاوية يبلغ جتا x قيمته الصغرى؟",
+          "arz": "جيب التمام أقل ما يمكن عند أنهي زاوية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0",
+              "ar": "0",
+              "arz": "0"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "π/2",
+              "ar": "π/2",
+              "arz": "π/2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "π",
+              "ar": "π",
+              "arz": "π"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "At π the unit-circle point is farthest left, with x-coordinate −1.",
+          "ar": "عند π تقع النقطة في أقصى يسار دائرة الوحدة، وإحداثيها الأفقي −1.",
+          "arz": "عند π النقطة في أقصى الشمال على دائرة الوحدة، فالإحداثي الأفقي −1."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the range of sin x?",
+          "ar": "ما مدى جا x؟",
+          "arz": "قيم جا x ممكن تقع ما بين إيه وإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "[−1, 1]",
+              "ar": "[−1, 1]",
+              "arz": "[−1, 1]"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "[0, 2π]",
+              "ar": "[0, 2π]",
+              "arz": "[0, 2π]"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "[0, 1]",
+              "ar": "[0, 1]",
+              "arz": "[0, 1]"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The vertical coordinate varies from −1 to 1 inclusive.",
+          "ar": "يتغير الإحداثي الرأسي من −1 إلى 1 مع شمول الطرفين.",
+          "arz": "الارتفاع بيمشي من −1 لحد 1، والطرفين نفسهم ممكن يحصلوا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec1.u4.l6.quiz",
+    "lessonId": "math.sec1.u4.l6",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Solve cos θ = 1/2 for 0° ≤ θ < 360°.",
+          "ar": "حل جتا θ = 1/2 في 0° ≤ θ < 360°.",
+          "arz": "أنهي زاويتين من صفر لحد قبل 360° جيب تمامهم 1/2؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "30°, 330°",
+              "ar": "30°, 330°",
+              "arz": "30°, 330°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "60°, 300°",
+              "ar": "60°, 300°",
+              "arz": "60°, 300°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "60°, 120°",
+              "ar": "60°, 120°",
+              "arz": "60°, 120°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The reference angle is 60° and cosine is positive to the right of the vertical axis.",
+          "ar": "الزاوية المرجعية 60°، وجيب التمام موجب يمين المحور الرأسي.",
+          "arz": "المرجع 60° وجيب التمام موجب يمين محور الصادات، في الربع الأول والرابع."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Solve tan θ = 1 for 0° ≤ θ < 360°.",
+          "ar": "حل ظا θ = 1 في 0° ≤ θ < 360°.",
+          "arz": "أنهي زاويتين في لفة واحدة ظلّهم 1؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "45°, 225°",
+              "ar": "45°, 225°",
+              "arz": "45°, 225°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "45°, 135°",
+              "ar": "45°, 135°",
+              "arz": "45°, 135°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "90°, 270°",
+              "ar": "90°, 270°",
+              "arz": "90°, 270°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The first solution is 45°; add 180° for the next solution.",
+          "ar": "الحل الأول 45°، ونضيف 180° لإيجاد الحل التالي.",
+          "arz": "ابدأ بـ45°. زوّد نص لفة، يعني 180°، تلاقي 225°."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How many solutions does sin θ = 1 have for 0° ≤ θ < 360°?",
+          "ar": "كم حلًّا لمعادلة جا θ = 1 في 0° ≤ θ < 360°؟",
+          "arz": "كام زاوية في لفة واحدة جيبها 1؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0",
+              "ar": "0",
+              "arz": "0"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2",
+              "ar": "2",
+              "arz": "2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Only the top of the unit circle has vertical coordinate 1, at 90°.",
+          "ar": "لا يكون الإحداثي الرأسي 1 إلا عند أعلى نقطة في دائرة الوحدة، أي عند 90°.",
+          "arz": "ارتفاع 1 بيحصل عند أعلى نقطة بس في دائرة الوحدة، عند 90°."
+        }
+      }
+    ]
+  }
+]

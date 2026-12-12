@@ -1,0 +1,954 @@
+[
+  {
+    "id": "is.sec1.u1.l1",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Water on Earth",
+      "ar": "الغلاف المائي على كوكب الأرض",
+      "arz": "الغلاف المائي على كوكب الأرض"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe how water is distributed on Earth.",
+        "Distinguish the stock of water from the renewable flow.",
+        "Explain why a country can be short of water in a dry year."
+      ],
+      "ar": [
+        "وصف توزيع الماء على الأرض.",
+        "التمييز بين مخزون الماء والتدفق المتجدد.",
+        "تفسير لماذا يمكن أن تعاني دولة نقصًا في الماء في سنة جافة."
+      ],
+      "arz": [
+        "توصف توزيع الماية على الأرض.",
+        "تفرّق بين مخزون الماية والتدفق المتجدد.",
+        "تفسّر ليه بلد ممكن تعاني نقص ماية في سنة جفاف."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Water covers about seventy per cent of the planet, but almost all of it is salt water in the oceans. Of the fresh water, most is locked in ice or stored underground, and only a small share sits in lakes, rivers and the atmosphere. The water cycle moves that small share: evaporation from the sea, condensation into clouds, precipitation over land, and return through rivers and groundwater. Egypt depends on one river and on groundwater, which is why water management here is a national question rather than a distant one.",
+          "ar": "يغطي الماء نحو سبعين في المائة من الكوكب، لكن معظمه ماء مالح في المحيطات. ومن الماء العذب يُحتجز معظمه في الجليد أو يُخزَّن تحت الأرض، ولا يستقر في البحيرات والأنهار والغلاف الجوي إلا نسبة صغيرة. وتحرك دورة الماء تلك النسبة: تبخر من البحر وتكاثف في السحب وتساقط على اليابسة وعودة عبر الأنهار والمياه الجوفية. وتعتمد مصر على نهر واحد وعلى المياه الجوفية، ولهذا تكون إدارة المياه هنا مسألة وطنية لا بعيدة.",
+          "arz": "الماية بتغطي حوالي سبعين في المية من الكوكب، بس أغلبها ماية مالحة في المحيطات. ومن الماية العذبة أغلبها محبوس في الجليد أو متخزن تحت الأرض، ومفيش في البحيرات والأنهار والهوا غير نسبة صغيرة. ودورة الماية بتحرّك النسبة دي: تبخّر من البحر وتكاثف في السحب وتساقط على اليابس ورجوع عن طريق الأنهار والماية الجوفية. ومصر بتعتمد على نهر واحد وعلى الماية الجوفية، وعشان كده إدارة الماية هنا مسألة وطنية مش بعيدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The total water on the planet is a stock, and the part the cycle replaces each year is a flow. A country can be rich on paper and short in practice, because what supports crops, cities and ecosystems in a given year is the renewable flow, not the stock. That is why a dry year is a problem even where groundwater exists: pumping a stock faster than it refills is spending, not income.",
+          "ar": "الماء الكلي على الكوكب مخزون، والجزء الذي تعوّضه الدورة كل عام تدفق. وقد تكون دولة غنية على الورق وفقيرة عمليًّا، لأن ما يدعم الزراعة والمدن والأنظمة البيئية في سنة معينة هو التدفق المتجدد لا المخزون. ولهذا تكون السنة الجافة مشكلة حتى حيث توجد مياه جوفية: فضخ المخزون أسرع من إعادة تعبئته إنفاق لا دخل.",
+          "arz": "الماية الكلية على الكوكب مخزون، والجزء اللي الدورة بتعوّضه كل سنة تدفق. وبلد ممكن يكون غني على الورق وفقير عمليًا، لأن اللي بيدعم الزراعة والمدن والأنظمة البيئية في سنة معينة هو التدفق المتجدد مش المخزون. وعشان كده السنة الجافة مشكلة حتى لو فيه ماية جوفية: ضخ المخزون أسرع من إعادة تعبئته صرف مش دخل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Separate stock from flow before answering any question about shortage. Total water on Earth is a stock; rain, river flow and recharge are the flow. A question about a dry year is always about the flow.",
+          "ar": "افصل المخزون عن التدفق قبل الإجابة عن أي سؤال عن النقص. فالماء الكلي على الأرض مخزون، والأمطار وجريان الأنهار والتغذية تدفق. والسؤال عن سنة جافة يتعلق دائمًا بالتدفق.",
+          "arz": "افصل المخزون عن التدفق قبل ما تجاوب أي سؤال عن النقص. الماية الكلية على الأرض مخزون، والأمطار وجريان الأنهار والتغذية تدفق. والسؤال عن سنة جافة بيتعلق دايمًا بالتدفق."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u1.l2",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Chemical properties of water",
+      "ar": "الخواص الكيميائية للماء",
+      "arz": "الخواص الكيميائية للماية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why a water molecule is polar.",
+        "Relate polarity to water's ability to dissolve substances.",
+        "Describe how dissolved gases change the acidity of water."
+      ],
+      "ar": [
+        "تفسير لماذا يكون جزيء الماء قطبيًّا.",
+        "ربط القطبية بقدرة الماء على إذابة المواد.",
+        "وصف كيف تغيّر الغازات الذائبة حموضة الماء."
+      ],
+      "arz": [
+        "تفسّر جزيء الماية قطبي ليه.",
+        "تربط القطبية بقدرة الماية على إذابة المواد.",
+        "توصف الغازات الذائبة بتغيّر حموضة الماية إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A water molecule is polar: the oxygen end carries a slight negative charge and the hydrogen ends a slight positive charge, so one molecule attracts its neighbours and forms hydrogen bonds with them. That is why water has an unusually high boiling point for so small a molecule, and why it dissolves salts and sugars so well. An ionic solid such as salt is pulled apart because the charged ends of water surround each ion, while oil, which is non-polar, is not attracted and does not mix.",
+          "ar": "جزيء الماء قطبي: طرف الأكسجين يحمل شحنة سالبة طفيفة وطرفا الهيدروجين شحنة موجبة طفيفة، فيجذب الجزيء جيرانه ويكوّن معهم روابط هيدروجينية. ولهذا يكون للماء درجة غليان مرتفعة بشكل غير عادي بالنسبة لجزيء بهذا الصغر، ولهذا يذيب الأملاح والسكريات جيدًا. والصلب الأيوني كالملح يتفكك لأن أطراف الماء المشحونة تحيط بكل أيون، أما الزيت غير القطبي فلا يُجذب ولا يمتزج.",
+          "arz": "جزيء الماية قطبي: طرف الأكسجين شايل شحنة سالبة خفيفة وطرفي الهيدروجين شحنة موجبة خفيفة، فالجزيء بيجذب اللي جنبه وبيكوّن معاهم روابط هيدروجينية. وعشان كده الماية درجة غليانها عالية بشكل غريب بالنسبة لجزيء صغير كده، وعشان كده بتذيب الأملاح والسكريات كويس. والملح اللي هو صلب أيوني بيتفكك لأن أطراف الماية المشحونة بتحيط بكل أيون، أما الزيت اللي مش قطبي فمابيتجذبش ومابيمتزجش."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Water is also a weak acid and a weak base at once: a few molecules split into hydrogen and hydroxide ions, which is why pure water has a pH of seven, neither acidic nor alkaline. Dissolving carbon dioxide changes that balance, because the gas forms carbonic acid and the water becomes slightly acidic. This matters in lakes and seas, where the dissolved gases set the pH that organisms are adapted to.",
+          "ar": "الماء أيضًا حمض ضعيف وقاعدة ضعيفة في الوقت نفسه: فقليل من جزيئاته يتفكك إلى أيونات هيدروجين وهيدروكسيد، ولهذا يكون الأس الهيدروجيني للماء النقي سبعة، لا حمضيًّا ولا قاعديًّا. ويغيّر ذوبان ثاني أكسيد الكربون ذلك التوازن، لأن الغاز يكوّن حمض الكربونيك فيصبح الماء حمضيًّا قليلًا. ويهم ذلك في البحيرات والبحار، حيث تحدد الغازات الذائبة الأس الهيدروجيني الذي تكيّفت معه الكائنات.",
+          "arz": "الماية كمان حمض ضعيف وقاعدة ضعيفة في نفس الوقت: شوية جزيئات بتتفكك لأيونات هيدروجين وهيدروكسيد، وعشان كده الأس الهيدروجيني للماية النقية سبعة، لا حمضي ولا قاعدي. وذوبان ثاني أكسيد الكربون بيغيّر التوازن ده، لأن الغاز بيكوّن حمض الكربونيك فالماية بتبقى حمضية شوية. وده مهم في البحيرات والبحار، حيث الغازات الذائبة بتحدد الأس الهيدروجيني اللي الكائنات اتكيفت معاه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "For any dissolving question, answer with polarity: like dissolves like. Ionic and polar substances dissolve in water; non-polar substances such as oil do not. Saying that water is 'strong' explains nothing.",
+          "ar": "في أي سؤال عن الذوبان أجب بالقطبية: الشبيه يذيب الشبيه. فالمواد الأيونية والقطبية تذوب في الماء، وغير القطبية كالزيت لا تذوب. والقول إن الماء «قوي» لا يفسر شيئًا.",
+          "arz": "في أي سؤال عن الذوبان جاوب بالقطبية: الشبيه بيذيب الشبيه. المواد الأيونية والقطبية بتذوب في الماية، وغير القطبية زي الزيت مابتدوبش. والكلام إن الماية «قوية» مابيفسّرش حاجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u1.l3",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Physical properties of water",
+      "ar": "الخواص الفيزيائية للماء",
+      "arz": "الخواص الفيزيائية للماية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why ice floats on water.",
+        "Relate water's high specific heat to its effect on climate.",
+        "Describe surface tension and one consequence for living things."
+      ],
+      "ar": [
+        "تفسير لماذا يطفو الجليد على الماء.",
+        "ربط الحرارة النوعية المرتفعة للماء بأثره في المناخ.",
+        "وصف التوتر السطحي ونتيجة له على الكائنات الحية."
+      ],
+      "arz": [
+        "تفسّر الجليد بيطفو على الماية ليه.",
+        "تربط الحرارة النوعية العالية للماية بأثرها في المناخ.",
+        "توصف التوتر السطحي ونتيجة ليه على الكائنات الحية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Water behaves unusually as it cools. Most substances contract and become denser, but water reaches its greatest density at about four degrees and then expands as it freezes, so ice is less dense than liquid water and floats. The consequence is large: a frozen surface insulates the water beneath it, so a lake freezes from the top and life survives underneath rather than being frozen from the bottom up.",
+          "ar": "يتصرف الماء تصرفًا غير معتاد عند التبريد. فمعظم المواد تنكمش ويزيد كثافتها، لكن الماء يبلغ أعلى كثافة له عند نحو أربع درجات ثم يتمدد عند التجمد، فيكون الجليد أقل كثافة من الماء السائل ويطفو. والنتيجة كبيرة: فالسطح المتجمد يعزل الماء تحته، فتتجمد البحيرة من أعلاها وتبقى الحياة تحتها بدلًا من أن تتجمد من القاع إلى الأعلى.",
+          "arz": "الماية بتتصرف بشكل غريب وهي بتبرد. أغلب المواد بتتكمش وكثافتها بتزيد، بس الماية بتوصل أعلى كثافة عند حوالي أربع درجات وبعدين بتتمدد وهي بتتجمد، فالجليد كثافته أقل من الماية السايلة وبيطفو. والنتيجة كبيرة: السطح المتجمد بيعزل الماية اللي تحته، فالبحيرة بتتجمد من فوق والحياة بتفضل تحتها بدل ما تتجمد من تحت لفوق."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Water also needs a lot of heat to change temperature, which is what specific heat means. Seas and large lakes therefore warm and cool slowly and moderate the air around them, which is why coastal cities are milder than inland ones. Surface tension is the same attraction at work at the surface: molecules pull each other inward, the surface behaves like a stretched skin, and small insects can stand on it.",
+          "ar": "يحتاج الماء أيضًا حرارة كبيرة لتغيير درجة حرارته، وهذا معنى الحرارة النوعية. ولهذا تدفأ البحار والبحيرات الكبيرة وتبرد ببطء وتعتدل الهواء حولها، ولهذا تكون المدن الساحلية ألطف من الداخلية. والتوتر السطحي هو التجاذب نفسه عند السطح: فالجزيئات تشد بعضها إلى الداخل، ويتصرف السطح كغشاء مشدود، وتستطيع حشرات صغيرة الوقوف عليه.",
+          "arz": "الماية كمان بتحتاج حرارة كبيرة عشان تتغير درجة حرارتها، وده معنى الحرارة النوعية. وعشان كده البحار والبحيرات الكبيرة بتدفى وبتبرد بالراحة وبتعدّل الهوا حواليها، وعشان كده المدن الساحلية ألطف من الداخلية. والتوتر السطحي هو نفس التجاذب عند السطح: الجزيئات بتشد بعضها لجوه، والسطح بيتصرف زي غشاء مشدود، وحشرات صغيرة بتقدر تقف عليه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Water's odd behaviour is always a hydrogen-bond answer. Ice floats because hydrogen bonds hold the molecules in an open arrangement when they freeze; the high specific heat exists because those bonds must be broken before the temperature can rise.",
+          "ar": "سلوك الماء الغريب جوابه دائمًا الروابط الهيدروجينية. فالجليد يطفو لأن الروابط الهيدروجينية تُبقي الجزيئات في ترتيب مفتوح عند التجمد؛ والحرارة النوعية المرتفعة موجودة لأن تلك الروابط يجب كسرها قبل أن ترتفع الحرارة.",
+          "arz": "سلوك الماية الغريب جوابه دايمًا الروابط الهيدروجينية. الجليد بيطفو لأن الروابط الهيدروجينية بتخلي الجزيئات في ترتيب مفتوح وقت التجمد؛ والحرارة النوعية العالية موجودة لأن الروابط دي لازم تتكسر قبل ما الحرارة تعلى."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u1.l4",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Aqueous solutions and their properties",
+      "ar": "المحاليل المائية وخواصها",
+      "arz": "المحاليل المائية وخواصها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Define solute, solvent and concentration.",
+        "Explain what saturation means and how temperature affects it.",
+        "Describe diffusion and osmosis in a water context."
+      ],
+      "ar": [
+        "تعريف المذاب والمذيب والتركيز.",
+        "تفسير معنى التشبع وأثر الحرارة فيه.",
+        "وصف الانتشار والتناضح في سياق الماء."
+      ],
+      "arz": [
+        "تعرّف المذاب والمذيب والتركيز.",
+        "تفسّر التشبع معناه والحرارة بتأثر فيه إزاي.",
+        "توصف الانتشار والتناضح في سياق الماية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In an aqueous solution the water is the solvent and the dissolved substance is the solute. Concentration says how much solute is present in a given volume, and it matters because organisms respond to concentration rather than to the total amount. A solution is saturated when no more solute will dissolve at that temperature; heating usually raises the amount that dissolves, and cooling a saturated solution can make the excess crystallise out again.",
+          "ar": "في المحلول المائي يكون الماء هو المذيب والمادة الذائبة هي المذاب. ويعبّر التركيز عن مقدار المذاب في حجم معين، وهو مهم لأن الكائنات تستجيب للتركيز لا للمقدار الكلي. ويكون المحلول مشبعًا حين لا يذوب مزيد من المذاب عند تلك الحرارة؛ والتسخين يرفع عادة المقدار الذائب، وتبريد محلول مشبع قد يعيد الفائض متبلورًا.",
+          "arz": "في المحلول المائي الماية هي المذيب والمادة الدايبة هي المذاب. والتركيز بيقول مقدار المذاب في حجم معين، وده مهم لأن الكائنات بتستجيب للتركيز مش للمقدار الكلي. والمحلول بيبقى مشبع لما مفيش مذاب زيادة بيدوب عند الحرارة دي؛ والتسخين بيرفع عادة المقدار الدايب، وتبريد محلول مشبع ممكن يرجّع الفايض متبلور."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two movements matter in water. Diffusion is the spreading of particles from where they are concentrated to where they are not, and it needs no membrane. Osmosis is the movement of water across a membrane that lets water through but not the solute, and it moves towards the more concentrated side. Both explain how cells gain and lose water without any pump, which is why a cell in a very salty solution shrinks.",
+          "ar": "حركتان مهمتان في الماء. فالانتشار هو توزع الجزيئات من موضع تركيزها إلى موضع نقصها، ولا يحتاج غشاء. والتناضح هو حركة الماء عبر غشاء يسمح بمرور الماء لا المذاب، ويتجه نحو الجانب الأعلى تركيزًا. ويفسر الاثنان كيف تكسب الخلايا الماء وتفقده دون أي مضخة، ولهذا تنكمش خلية في محلول شديد الملوحة.",
+          "arz": "حركتين مهمتين في الماية. الانتشار هو توزّع الجزيئات من مكان تركيزها لمكان نقصها، ومايحتاجش غشاء. والتناضح هو حركة الماية عبر غشاء بيسمح بمرور الماية مش المذاب، وبيتجه ناحية الجانب الأعلى تركيز. والاتنين بيفسّروا الخلايا بتكسب الماية وتفقدها إزاي من غير أي مضخة، وعشان كده خلية في محلول مالح جدًا بتنكمش."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Do not use diffusion and osmosis as synonyms. Diffusion moves any particles and needs no membrane; osmosis moves water only and needs a partially permeable membrane. Exam questions test exactly that difference.",
+          "ar": "لا تستخدم الانتشار والتناضح كمرادفين. فالانتشار ينقل أي جزيئات ولا يحتاج غشاء؛ والتناضح ينقل الماء وحده ويحتاج غشاءً منفذًا جزئيًّا. وأسئلة الامتحان تختبر هذا الفرق بالضبط.",
+          "arz": "ماتستخدمش الانتشار والتناضح كمرادفين. الانتشار بينقل أي جزيئات ومايحتاجش غشاء؛ والتناضح بينقل الماية بس ومحتاج غشاء منفذ جزئيًا. وأسئلة الامتحان بتختبر الفرق ده بالظبط."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u1.l5",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u1",
+    "sortOrder": 5,
+    "title": {
+      "en": "The biological importance of water",
+      "ar": "الأهمية البيولوجية للماء",
+      "arz": "الأهمية البيولوجية للماية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain water's role as the medium of life processes.",
+        "Describe how water regulates temperature in organisms.",
+        "Relate water's solvent property to transport in plants and animals."
+      ],
+      "ar": [
+        "تفسير دور الماء وسطًا للعمليات الحيوية.",
+        "وصف كيف ينظم الماء الحرارة في الكائنات.",
+        "ربط خاصية الإذابة في الماء بالنقل في النبات والحيوان."
+      ],
+      "arz": [
+        "تفسّر دور الماية وسط للعمليات الحيوية.",
+        "توصف الماية بتنظّم الحرارة في الكائنات إزاي.",
+        "تربط خاصية الإذابة في الماية بالنقل في النبات والحيوان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Life chemistry happens in water because water dissolves the substances that react and lets them meet. Sugars, amino acids and ions move dissolved in cell fluids, and a cell that loses too much water cannot keep those reactions going. Water is also a reactant: it is split in photosynthesis to release oxygen and used in digestion to break large molecules apart, so it is part of the chemistry rather than only the container for it.",
+          "ar": "تحدث كيمياء الحياة في الماء لأن الماء يذيب المواد المتفاعلة ويتيح لها اللقاء. فالسكريات والأحماض الأمينية والأيونات تنتقل ذائبة في سوائل الخلية، والخلية التي تفقد ماءً كثيرًا لا تستطيع إدامة تلك التفاعلات. والماء متفاعل أيضًا: فهو يتفكك في البناء الضوئي ليحرر الأكسجين، ويُستخدم في الهضم لتفكيك الجزيئات الكبيرة، فهو جزء من الكيمياء لا وعاؤها فقط.",
+          "arz": "كيميا الحياة بتحصل في الماية لأن الماية بتذيب المواد اللي بتتفاعل وبتخليها تتقابل. السكريات والأحماض الأمينية والأيونات بتنتقل دايبين في سوائل الخلية، والخلية اللي بتفقد ماية كتير مابتقدرش تكمل التفاعلات دي. والماية كمان متفاعل: بتتفكك في البناء الضوئي عشان تطلع أكسجين، وبتتستخدم في الهضم عشان تفكك الجزيئات الكبيرة، فهي جزء من الكيميا مش وعاء ليها بس."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Water regulates temperature in two ways. Evaporation from a leaf or from skin carries heat away, which is why sweating cools a body. Inside an organism, the high specific heat of water means a large change in the surroundings produces a small change in the body, so aquatic animals live in a far more stable temperature than the air above them. Transport is the third role: a plant moves water and minerals upward in xylem, and animals move dissolved nutrients in blood.",
+          "ar": "ينظم الماء الحرارة بطريقتين. فالتبخر من الورقة أو من الجلد يحمل الحرارة بعيدًا، ولهذا يبرد التعرق الجسم. وداخل الكائن تعني الحرارة النوعية المرتفعة للماء أن تغيرًا كبيرًا في المحيط ينتج تغيرًا صغيرًا في الجسم، فتعيش الكائنات المائية في حرارة أكثر استقرارًا بكثير من الهواء فوقها. والنقل هو الدور الثالث: فالنبات يرفع الماء والأملاح في الخشب، والحيوان ينقل الغذاء الذائب في الدم.",
+          "arz": "الماية بتنظّم الحرارة بطريقتين. التبخر من الورقة أو من الجلد بيشيل الحرارة بعيد، وعشان كده العرق بيبرّد الجسم. وجوه الكائن الحرارة النوعية العالية للماية معناها إن تغيير كبير في المحيط بيطلع تغيير صغير في الجسم، فالكائنات المائية بتعيش في حرارة أكثر استقرار بكتير من الهوا اللي فوقها. والنقل هو الدور التالت: النبات بيرفع الماية والأملاح في الخشب، والحيوان بينقل الغذاء الدايب في الدم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When a question asks for the importance of water, answer with a function and its mechanism, not a list of adjectives. 'Water is important for life' is a title; 'water dissolves reactants, so reactions can occur in the cell' is the answer.",
+          "ar": "حين يسأل السؤال عن أهمية الماء فأجب بوظيفة وآليتها لا بقائمة صفات. «الماء مهم للحياة» عنوان؛ أما «الماء يذيب المتفاعلات فتحدث التفاعلات في الخلية» فهو الإجابة.",
+          "arz": "لما السؤال يسأل عن أهمية الماية جاوب بوظيفة وآليتها مش بليستة صفات. «الماية مهمة للحياة» عنوان؛ أما «الماية بتذيب المتفاعلات فالتفاعلات بتحصل في الخلية» فده الجواب."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u1.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u1.l6",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u1",
+    "sortOrder": 6,
+    "title": {
+      "en": "Biological adaptations in the aquatic environment",
+      "ar": "التكيفات البيولوجية للكائنات الحية في البيئة المائية",
+      "arz": "التكيفات البيولوجية للكائنات في البيئة المائية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what an adaptation is and why aquatic life needs special ones.",
+        "Describe how organisms cope with salinity.",
+        "Relate body form and gas exchange to life in water."
+      ],
+      "ar": [
+        "تفسير معنى التكيف ولماذا تحتاج الحياة المائية تكيفات خاصة.",
+        "وصف كيف تتعامل الكائنات مع الملوحة.",
+        "ربط شكل الجسم وتبادل الغازات بالحياة في الماء."
+      ],
+      "arz": [
+        "تفسّر التكيف معناه وليه الحياة المائية محتاجة تكيفات خاصة.",
+        "توصف الكائنات بتتعامل مع الملوحة إزاي.",
+        "تربط شكل الجسم وتبادل الغازات بالحياة في الماية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An adaptation is an inherited feature that improves survival in a particular environment. Water demands its own set: it holds less oxygen than air, it resists movement, and its salt concentration varies between fresh water and the sea. Gills meet the first need by exposing a large, thin surface to a constant flow of water; a streamlined body meets the second; and the third is met by controlling how much water and salt cross the body's surfaces.",
+          "ar": "التكيف سمة موروثة تحسّن البقاء في بيئة معينة. والماء يفرض مجموعته الخاصة: فهو يحمل أكسجينًا أقل من الهواء، ويقاوم الحركة، ويتباين تركيز ملحه بين العذب والبحر. وتلبي الخياشيم الحاجة الأولى بتعريض سطح واسع رقيق لتدفق ثابت من الماء؛ ويلبي الجسم الانسيابي الثانية؛ وتُلبي الثالثة بالتحكم في مقدار الماء والملح العابر لأسطح الجسم.",
+          "arz": "التكيف سمة موروثة بتحسّن البقاء في بيئة معينة. والماية بتفرض مجموعتها: بتحمل أكسجين أقل من الهوا، وبتقاوم الحركة، وتركيز الملح فيها بيتباين بين العذب والبحر. والخياشيم بتلبي الأولى بتعريض سطح واسع رقيق لتدفق ثابت من الماية؛ والجسم الانسيابي بيلبي التانية؛ والتالتة بتتلبي بالتحكم في مقدار الماية والملح اللي بيعدّي على أسطح الجسم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Salinity is the hardest of the three. A freshwater fish lives in a fluid saltier than its surroundings, so water enters it and it must expel the excess; a marine fish faces the opposite problem and must replace the water it loses. Plants and algae handle the same pressure with thick walls and by storing salts. These solutions are called osmoregulation, and they cost energy, which is why organisms are adapted to one salinity range rather than to all of them.",
+          "ar": "الملوحة أصعب الثلاثة. فسمكة الماء العذب تعيش في سائل أكثر ملوحة من محيطها، فيدخلها الماء ويجب أن تطرح الفائض؛ وسمكة البحر تواجه المشكلة المعاكسة ويجب أن تعوّض ما تفقده من ماء. وتتعامل النباتات والطحالب مع الضغط نفسه بجدران سميكة وبخزن الأملاح. وتسمى هذه الحلول التنظيم الأسموزي، وهي تستهلك طاقة، ولهذا تتكيف الكائنات مع مدى ملوحة واحد لا مع كلها.",
+          "arz": "الملوحة أصعب التلاتة. سمكة الماية العذبة بتعيش في سايل أملح من محيطها، فالماية بتدخلها ولازم تطرح الفايض؛ وسمكة البحر عندها المشكلة بالعكس ولازم تعوّض اللي بتفقده من ماية. والنباتات والطحالب بتتعامل مع نفس الضغط بجدران سميكة وبخزن الأملاح. والحلول دي اسمها التنظيم الأسموزي، وبتستهلك طاقة، وعشان كده الكائنات بتتكيف مع مدى ملوحة واحد مش مع كلهم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An adaptation answer needs three parts: the feature, the problem it solves, and the advantage it gives. 'Fish have gills' is a fact; 'gills give a large thin surface for taking dissolved oxygen from water that holds little of it' is an adaptation explained.",
+          "ar": "إجابة التكيف تحتاج ثلاثة أجزاء: السمة، والمشكلة التي تحلها، والميزة التي تمنحها. «للأسماك خياشيم» حقيقة؛ أما «الخياشيم تمنح سطحًا واسعًا رقيقًا لأخذ الأكسجين الذائب من ماء يحمل القليل منه» فتفسير تكيف.",
+          "arz": "إجابة التكيف محتاجة تلات أجزاء: السمة، والمشكلة اللي بتحلها، والميزة اللي بتديها. «السمك عنده خياشيم» حقيقة؛ أما «الخياشيم بتدي سطح واسع رقيق لأخذ الأكسجين الدايب من ماية شايلة قليل منه» فتفسير تكيف."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u1.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u1.l7",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u1",
+    "sortOrder": 7,
+    "title": {
+      "en": "Effect of atmospheric gases on aquatic environments",
+      "ar": "تأثير غازات الهواء الجوي على البيئات المائية",
+      "arz": "تأثير غازات الهوا الجوي على البيئات المائية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how oxygen enters water and what limits its amount.",
+        "Describe how carbon dioxide changes water chemistry.",
+        "Explain how an excess of nutrients harms a water body."
+      ],
+      "ar": [
+        "تفسير كيف يدخل الأكسجين الماء وما يحد من مقداره.",
+        "وصف كيف يغيّر ثاني أكسيد الكربون كيمياء الماء.",
+        "تفسير كيف تضر زيادة المغذيات جسمًا مائيًّا."
+      ],
+      "arz": [
+        "تفسّر الأكسجين بيدخل الماية إزاي وإيه اللي بيحد من مقداره.",
+        "توصف ثاني أكسيد الكربون بيغيّر كيميا الماية إزاي.",
+        "تفسّر زيادة المغذيات بتضر جسم مائي إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The gases that matter most in water are oxygen and carbon dioxide. Oxygen enters by diffusion from the air and from photosynthesis of water plants, and its amount falls as temperature rises, which is why warm water holds less of it and why a hot summer can suffocate fish. Carbon dioxide dissolves to form carbonic acid, and together with the carbonate in rocks it sets the pH of the water and the availability of minerals that shells and skeletons are built from.",
+          "ar": "أهم الغازات في الماء هما الأكسجين وثاني أكسيد الكربون. يدخل الأكسجين بالانتشار من الهواء وبالبناء الضوئي للنباتات المائية، ويقل مقداره بارتفاع الحرارة، ولهذا يحمل الماء الدافئ أقل منه، ولهذا يمكن لصيف حار أن يخنق الأسماك. ويذوب ثاني أكسيد الكربون مكوّنًا حمض الكربونيك، وهو مع الكربونات في الصخور يحدد الأس الهيدروجيني للماء وتوافر المعادن التي تُبنى منها الأصداف والهياكل.",
+          "arz": "أهم غازين في الماية هما الأكسجين وثاني أكسيد الكربون. الأكسجين بيدخل بالانتشار من الهوا وبالبناء الضوئي للنباتات المائية، ومقداره بيقل لما الحرارة تعلى، وعشان كده الماية الدافية بتحمل منه أقل، وعشان كده صيف حر ممكن يخنق السمك. وثاني أكسيد الكربون بيذوب ويكوّن حمض الكربونيك، وهو مع الكربونات في الصخور بيحدد الأس الهيدروجيني للماية وتوافر المعادن اللي بتتبني منها الأصداف والهياكل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two human effects follow from that chemistry. Burning fuel releases nitrogen and sulfur oxides that dissolve in rain and make it acidic, and acid rain lowers the pH of lakes and streams faster than their rocks can neutralise it. Separately, fertilizer and sewage add nutrients, algae grow thickly, and when they die bacteria consume the oxygen while decomposing them, so the water loses oxygen and other life dies. That sequence is called eutrophication.",
+          "ar": "يتبع من تلك الكيمياء أثران بشريان. فاحتراق الوقود يطلق أكاسيد النيتروجين والكبريت التي تذوب في المطر وتجعله حمضيًّا، ويخفض المطر الحمضي الأس الهيدروجيني للبحيرات والجداول أسرع مما تستطيع صخورها معادلته. وبشكل منفصل تضيف الأسمدة ومياه الصرف مغذيات، فتنمو الطحالب بكثافة، وحين تموت تستهلك البكتيريا الأكسجين أثناء تحللها، فيفقد الماء أكسجينه وتموت الحياة الأخرى. وتسمى تلك السلسلة الإثراء الغذائي.",
+          "arz": "من الكيميا دي بيتبع أثرين بشريين. حرق الوقود بيطلع أكاسيد نيتروجين وكبريت بتذوب في المطر وبتخليه حمضي، والمطر الحمضي بيقلل الأس الهيدروجيني للبحيرات والجداول أسرع من ما صخورها تقدر تعادله. وبشكل تاني، الأسمدة ومياه الصرف بتضيف مغذيات، فالطحالب بتنمو بكثافة، ولما تموت البكتيريا بتستهلك الأكسجين وهي بتحللها، فالماية بتفقد أكسجينها وحياة تانية بتموت. والسلسلة دي اسمها الإثراء الغذائي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Eutrophication is a chain, and the marks are in the order: nutrients, algal growth, death, bacterial decomposition, oxygen loss, suffocation. Answering 'the water gets polluted' skips the mechanism that the question is testing.",
+          "ar": "الإثراء الغذائي سلسلة، والدرجات في ترتيبها: مغذيات، فنمو طحلبي، فموت، فتحلل بكتيري، ففقد أكسجين، فاختناق. أما «يتلوث الماء» فتتخطى الآلية التي يختبرها السؤال.",
+          "arz": "الإثراء الغذائي سلسلة، والدرجات في ترتيبها: مغذيات، فنمو طحلبي، فموت، فتحلل بكتيري، ففقد أكسجين، فاختناق. أما «الماية بتتلوث» فبتعدّي الآلية اللي السؤال بيختبرها."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u1.l7.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u1.l8",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u1",
+    "sortOrder": 8,
+    "title": {
+      "en": "Effect of light and solar radiation on aquatic environments",
+      "ar": "تأثير الضوء والإشعاع الشمسي على البيئات المائية",
+      "arz": "تأثير الضوء والإشعاع الشمسي على البيئات المائية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how light decreases with depth and what that limits.",
+        "Relate the photic zone to where photosynthesis can occur.",
+        "Describe how turbidity and ultraviolet radiation affect water life."
+      ],
+      "ar": [
+        "تفسير كيف يقل الضوء مع العمق وما يحد منه.",
+        "ربط المنطقة المضيئة بموضع حدوث البناء الضوئي.",
+        "وصف كيف تؤثر العكارة والأشعة فوق البنفسجية في حياة الماء."
+      ],
+      "arz": [
+        "تفسّر الضوء بيقل مع العمق إيه اللي بيحدده.",
+        "تربط المنطقة المضيئة بمكان البناء الضوئي.",
+        "توصف العكارة والأشعة فوق البنفسجية بتأثر في حياة الماية إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Sunlight entering water is absorbed and scattered, so the amount reaching a given depth falls quickly, and different wavelengths penetrate differently: red light is absorbed near the surface while blue reaches deeper, which is why deep water looks blue. The layer where enough light remains for photosynthesis is the photic zone, and its depth sets where plants and algae can live. Below it, life depends on material falling from above rather than on making food.",
+          "ar": "يُمتص ضوء الشمس الداخل إلى الماء ويتشتت، فيقل المقدار الواصل إلى عمق معين سريعًا، وتخترق الأطوال الموجية المختلفة أعماقًا مختلفة: فالضوء الأحمر يُمتص قرب السطح بينما يبلغ الأزرق عمقًا أكبر، ولهذا يبدو الماء العميق أزرق. والطبقة التي يبقى فيها ضوء كافٍ للبناء الضوئي هي المنطقة المضيئة، وعمقها يحدد أين تعيش النباتات والطحالب. وتحتها تعتمد الحياة على مواد تهبط من أعلى لا على صنع الغذاء.",
+          "arz": "ضوء الشمس لما بيدخل الماية بيتمتص ويتبعتر، فالمقدار اللي بيوصل لعمق معين بيقل بسرعة، والأطوال الموجية المختلفة بتخترق أعماق مختلفة: الأحمر بيتمتص قرب السطح والأزرق بيوصل أعمق، وعشان كده الماية العميقة بتبان زرقا. والطبقة اللي فيها ضوء كفاية للبناء الضوئي هي المنطقة المضيئة، وعمقها بيحدد النباتات والطحالب بتعيش فين. وتحتها الحياة بتعتمد على مواد بتهبط من فوق مش على صنع الغذاء."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two things change that picture. Turbidity, the cloudiness produced by soil particles, sewage or dense algae, scatters light near the surface and makes the photic zone shallower, so plants rooted in the bottom may lose the light they need even though the water looks bright from above. Ultraviolet radiation is the other: it damages cells and DNA, and aquatic organisms protect themselves with pigments, with depth, or by living under cover.",
+          "ar": "يغيّر أمران تلك الصورة. فالعكارة، وهي تعكّر ينتج عن حبيبات التربة أو مياه الصرف أو الطحالب الكثيفة، تشتت الضوء قرب السطح وتجعل المنطقة المضيئة أقل عمقًا، فتفقد النباتات المثبتة في القاع الضوء الذي تحتاجه وإن بدا الماء لامعًا من أعلى. والأشعة فوق البنفسجية هي الأخرى: فهي تضر الخلايا والحامض النووي، وتحمي الكائنات المائية نفسها بأصباغ أو بالعمق أو بالعيش تحت غطاء.",
+          "arz": "فيه حاجتين بيغيّروا الصورة دي. العكارة، وهي تعكير بيجي من حبيبات التربة أو مياه الصرف أو الطحالب الكتيفة، بتعتر الضوء قرب السطح وبتخلي المنطقة المضيئة أقل عمق، فالنباتات المثبتة في القاع بتفقد الضوء اللي محتاجاه حتى لو الماية باينة لامعة من فوق. والأشعة فوق البنفسجية هي التانية: بتضر الخلايا والحامض النووي، والكائنات المائية بتحمي نفسها بأصباغ أو بالعمق أو بالعيش تحت غطاء."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Depth questions are about a threshold, not a total. Light does not stop at a depth; it falls below the level photosynthesis needs. Say which threshold you mean.",
+          "ar": "أسئلة العمق تتعلق بحد فاصل لا بمجموع. فالضوء لا يتوقف عند عمق؛ بل ينخفض دون المستوى الذي يحتاجه البناء الضوئي. قل أي حد تقصد.",
+          "arz": "أسئلة العمق بتتعلق بحد فاصل مش بمجموع. الضوء مابيقفش عند عمق؛ هو بيقل تحت المستوى اللي البناء الضوئي محتاجه. قول تقصد أنهي حد."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u1.l8.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u1.l9",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u1",
+    "sortOrder": 9,
+    "title": {
+      "en": "Effect of water pressure on living organisms",
+      "ar": "تأثير الضغط المائي على الكائنات الحية",
+      "arz": "تأثير ضغط الماية على الكائنات الحية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain why pressure increases with depth.",
+        "Describe how pressure affects gases in an organism's body.",
+        "Give two adaptations that allow life at depth."
+      ],
+      "ar": [
+        "تفسير لماذا يزداد الضغط مع العمق.",
+        "وصف كيف يؤثر الضغط في غازات جسم الكائن.",
+        "ذكر تكيفين يتيحان الحياة في العمق."
+      ],
+      "arz": [
+        "تفسّر الضغط بيزيد مع العمق ليه.",
+        "توصف الضغط بيأثر في غازات جسم الكائن إزاي.",
+        "تذكر تكيفين بيسمحوا بالحياة في العمق."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Water pressure rises with depth because each metre of water above adds its weight, and water is far denser than air, so the increase is rapid: roughly one atmosphere for every ten metres. Organisms are mostly water and are not crushed, because the pressure inside their bodies balances the pressure outside. What does change is gas: a gas-filled space is compressed as depth increases, and a diver who rises too quickly carries expanding gas that must be released.",
+          "ar": "يزداد ضغط الماء مع العمق لأن كل متر من الماء فوق يضيف وزنه، والماء أكثف بكثير من الهواء، فالزيادة سريعة: نحو ضغط جوي واحد لكل عشرة أمتار. والكائنات معظمها ماء ولا تُسحق، لأن الضغط داخل أجسامها يوازن الضغط خارجها. وما يتغير فعلًا هو الغاز: فالحيز المملوء بالغاز ينضغط بزيادة العمق، والغواص الذي يصعد سريعًا يحمل غازًا متمددًا يجب أن يُطلق.",
+          "arz": "ضغط الماية بيزيد مع العمق لأن كل متر ماية فوق بيضيف وزنه، والماية أكثف بكتير من الهوا، فالزيادة سريعة: حوالي ضغط جوي لكل عشرة متر. والكائنات معظمها ماية ومابتتسحقش، لأن الضغط جوه جسمها بيوازن الضغط بره. واللي بيتغير فعلًا هو الغاز: الحيز المليان غاز بيتضغط بزيادة العمق، والغواص اللي بيطلع بسرعة شايل غاز بيتمدد ولازم يطلعه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Life at depth therefore adapts around gas and structure. Many deep fish have no gas-filled swim bladder, or fill it slowly, because a bladder that is easy to maintain near the surface becomes a liability below. Bodies are often watery and unsupported by rigid skeletons, and animals move slowly to spend less energy in a cold, dark, food-poor environment. Pressure itself is rarely the direct killer; the gas it compresses is.",
+          "ar": "تتكيف الحياة في العمق لذلك حول الغاز والتركيب. فكثير من أسماك الأعماق لا يملك مثانة هوائية مملوءة بالغاز أو يملؤها ببطء، لأن المثانة السهلة الصيانة قرب السطح تصبح عبئًا في العمق. والأجسام غالبًا مائية وغير مدعومة بهياكل صلبة، والحيوانات تتحرك ببطء لتستهلك طاقة أقل في بيئة باردة مظلمة فقيرة الغذاء. والضغط نفسه نادرًا ما يكون القاتل المباشر؛ بل الغاز الذي يضغطه.",
+          "arz": "الحياة في العمق بتتكيف حوالين الغاز والتركيب. كتير من أسماك الأعماق ماعندهاش مثانة هوا مليانة غاز أو بتملاها بالراحة، لأن المثانة السهلة الصيانة قرب السطح بتبقى عبء في العمق. والأجسام غالبًا مايية ومش مدعومة بهياكل صلبة، والحيوانات بتتحرك بالراحة عشان تستهلك طاقة أقل في بيئة باردة مظلمة قليلة الأكل. والضغط نفسه قليل ما يكون القاتل المباشر؛ الغاز اللي بيضغطه هو."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Answer pressure questions in two steps: the pressure change, then the gas response. Tissue is nearly incompressible and survives; a gas space changes volume and that is where the damage comes from.",
+          "ar": "أجب عن أسئلة الضغط في خطوتين: تغيّر الضغط ثم استجابة الغاز. فالنسيج شبه غير قابل للانضغاط وينجو؛ أما حيز الغاز فيتغير حجمه ومنه يأتي الضرر.",
+          "arz": "جاوب أسئلة الضغط في خطوتين: تغيير الضغط وبعدين استجابة الغاز. النسيج شبه مش قابل للانضغاط وبينجو؛ أما حيز الغاز فحجمه بيتغير ومنه بييجي الضرر."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u1.l9.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u1.l10",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u1",
+    "sortOrder": 10,
+    "title": {
+      "en": "Ecological balance and the human role in sustaining aquatic life",
+      "ar": "التوازن البيئي ودور الإنسان في استدامة الحياة المائية",
+      "arz": "التوازن البيئي ودور الإنسان في استدامة الحياة المائية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what ecological balance means in a water body.",
+        "Identify the main human pressures on aquatic ecosystems.",
+        "Describe one measure that restores balance and how it works."
+      ],
+      "ar": [
+        "تفسير معنى التوازن البيئي في جسم مائي.",
+        "تحديد أهم الضغوط البشرية على الأنظمة المائية.",
+        "وصف إجراء واحد يعيد التوازن وكيف يعمل."
+      ],
+      "arz": [
+        "تفسّر التوازن البيئي معناه في جسم مائي.",
+        "تحدد أهم الضغوط البشرية على الأنظمة المائية.",
+        "توصف إجراء واحد بيرجّع التوازن وبيشتغل إزاي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A water body is in ecological balance when the rates that add and remove materials are roughly equal: oxygen entering matches oxygen used, nutrients arriving match nutrients removed, and populations of predators and prey stay within limits. Balance is not stillness; it is a set of flows held near a range. That is why a healthy lake can absorb a shock and return, while a stressed one crosses a threshold and changes state, for example from clear water to algal soup.",
+          "ar": "يكون الجسم المائي في توازن بيئي حين تتساوى تقريبًا معدلات إضافة المواد وإزالتها: فيساوي الأكسجين الداخل الأكسجين المستهلك، وتوازي المغذيات الواصلة المغذيات المزالة، وتبقى أعداد المفترسات والفرائس داخل حدود. والتوازن ليس سكونًا؛ إنه مجموعة تدفقات تبقى قرب مدى معين. ولهذا يستطيع بحر صحي استيعاب صدمة والعودة، بينما يتجاوز بحر مجهد حدًّا فيتغير حاله، كأن يتحول من ماء صافٍ إلى حساء طحلبي.",
+          "arz": "الجسم المائي بيبقى في توازن بيئي لما معدلات إضافة المواد وإزالتها تتساوى تقريبًا: الأكسجين الداخل يساوي الأكسجين المستهلك، والمغذيات الواصلة تساوي المزالة، وأعداد المفترسات والفرائس تفضل في حدود. والتوازن مش سكون؛ هو مجموعة تدفقات بتفضل قرب مدى معين. وعشان كده بحر صحي بيقدر يستحمل صدمة ويرجع، بينما بحر مجهد بيعدّي حد فيتغير حاله، زي ما يتحول من ماية صافية لحساء طحلبي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The main human pressures are withdrawals, pollution and physical change. Taking more water than the flow renews lowers levels and concentrates whatever is dissolved in what remains. Waste adds nutrients and toxins, and engineering such as dams and canal lining changes flow and sediment. Restoration works by removing the pressure rather than by adding something: treat the waste before it enters, return part of the flow, restore a wetland that filters water, and monitor so that the effect can be seen.",
+          "ar": "الضغوط البشرية الرئيسة هي السحب والتلوث والتغيير المادي. فسحب ماء أكثر من المتجدد يخفض المناسيب ويركّز كل ما هو ذائب فيما يبقى. وتضيف المخلفات مغذيات وسمومًا، ويهيّر العمل الهندسي كالسدود وتبطين القنوات التدفق والرواسب. ويعمل الإصلاح بإزالة الضغط لا بإضافة شيء: عالج المخلفات قبل دخولها، وأعد جزءًا من التدفق، واستعد أرضًا رطبة ترشح الماء، وراقب حتى يظهر الأثر.",
+          "arz": "الضغوط البشرية الأساسية هي السحب والتلوث والتغيير المادي. سحب ماية أكتر من المتجدد بيقلل المناسيب وبيركّز كل اللي دايب في اللي فاضل. والمخلفات بتضيف مغذيات وسموم، والعمل الهندسي زي السدود وتبطين القنوات بيغيّر التدفق والرواسب. والإصلاح بيشتغل بإزالة الضغط مش بإضافة حاجة: عالج المخلفات قبل ما تدخل، ورجّع جزء من التدفق، واستعد أرض رطبة بترشح الماية، وراقب لحد ما الأثر يبان."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Balance questions want rates, not amounts. A lake with plenty of oxygen in the morning can lose it by dawn if the rate of use exceeds the rate of supply overnight. Say which rate changed.",
+          "ar": "أسئلة التوازن تريد معدلات لا مقادير. فبحيرة فيها أكسجين وفير صباحًا قد تفقده عند الفجر إذا تجاوز معدل الاستهلاك معدل الإمداد ليلًا. قل أي معدل تغيّر.",
+          "arz": "أسئلة التوازن عايزة معدلات مش مقادير. بحيرة فيها أكسجين كتير الصبح ممكن تفقده عند الفجر لو معدل الاستهلاك عدّى معدل الإمداد بالليل. قول أنهي معدل اتغير."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u1.l10.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u2.l1",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Composition and layers of the atmosphere",
+      "ar": "مكونات وطبقات الغلاف الجوي",
+      "arz": "مكونات وطبقات الغلاف الجوي"
+    },
+    "learningObjectives": {
+      "en": [
+        "State the main gases of the atmosphere and their approximate shares.",
+        "Name the layers of the atmosphere in order.",
+        "Explain where the ozone layer is and why it matters."
+      ],
+      "ar": [
+        "ذكر أهم غازات الغلاف الجوي ونسبها التقريبية.",
+        "تسمية طبقات الغلاف الجوي بالترتيب.",
+        "تفسير موضع طبقة الأوزون وأهميتها."
+      ],
+      "arz": [
+        "تذكر أهم غازات الغلاف الجوي ونسبها التقريبية.",
+        "تسمّي طبقات الغلاف الجوي بالترتيب.",
+        "تفسّر طبقة الأوزون فين وأهميتها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Dry air is mostly nitrogen, about seventy-eight per cent, with oxygen at about twenty-one per cent, argon near one per cent, and carbon dioxide and the other gases making up the small remainder. Water vapour varies from almost nothing to a few per cent and is the reason air is not really 'dry' in most places. The proportions are stable enough to treat as fixed, which is why a change of a few tenths of a per cent in carbon dioxide is significant: it is measured against a very steady background.",
+          "ar": "الهواء الجاف نيتروجين في معظمه، نحو ثمانية وسبعين في المائة، والأكسجين نحو واحد وعشرين في المائة، والأرجون قريبًا من واحد في المائة، وثاني أكسيد الكربون وسائر الغازات تشكل الباقي الصغير. ويتفاوت بخار الماء من لا شيء تقريبًا إلى بضعة في المائة، وهو سبب عدم كون الهواء «جافًّا» فعلًا في معظم الأماكن. والنسب مستقرة بما يكفي لتعاملها كثابتة، ولهذا يكون تغيّر أعشار قليلة في ثاني أكسيد الكربون دالًّا: فهو يُقاس مقابل خلفية ثابتة جدًّا.",
+          "arz": "الهوا الجاف نيتروجين في معظمه، حوالي تمانية وسبعين في المية، والأكسجين حوالي واحد وعشرين في المية، والأرجون قريب من واحد في المية، وثاني أكسيد الكربون وباقي الغازات بيعملوا الباقي الصغير. وبخار الماية بيتفاوت من ولا حاجة تقريبًا لبضعة في المية، وهو سبب إن الهوا مش «جاف» فعلًا في أغلب الأماكن. والنسب مستقرة كفاية تتعامل معاها كثابتة، وعشان كده تغيّر أعشار قليلة في ثاني أكسيد الكربون مهم: بيتقاس قصاد خلفية ثابتة جدًا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The atmosphere is layered by how temperature changes with height. In the troposphere, where weather happens, temperature falls as you rise. In the stratosphere it rises again, because ozone there absorbs ultraviolet radiation and warms the air; that absorption is also why the ozone layer is the reason life on land is possible. Above that come the mesosphere, where temperature falls again, and the thermosphere, where the remaining gas is so thin that temperature is measured differently.",
+          "ar": "تتطبق طبقات الغلاف الجوي بحسب تغيّر الحرارة مع الارتفاع. ففي التروبوسفير، حيث تحدث الأحوال الجوية، تنخفض الحرارة بالصعود. وفي الستراتوسفير ترتفع مرة أخرى، لأن الأوزون هناك يمتص الأشعة فوق البنفسجية ويدفئ الهواء؛ وهذا الامتصاص هو أيضًا سبب كون طبقة الأوزون شرطًا لوجود الحياة على اليابسة. وفوق ذلك يأتي الميزوسفير حيث تنخفض الحرارة مجددًا، ثم الثرموسفير حيث الغاز المتبقي رقيق جدًّا بحيث تُقاس الحرارة بطريقة مختلفة.",
+          "arz": "الغلاف الجوي بيتطبق حسب تغيّر الحرارة مع الارتفاع. في التروبوسفير، اللي فيه الأحوال الجوية، الحرارة بتقل وانت بتطلع. وفي الستراتوسفير بتعلى تاني، لأن الأوزون هناك بيمتص الأشعة فوق البنفسجية وبدفّي الهوا؛ والامتصاص ده كمان سبب إن طبقة الأوزون شرط لوجود الحياة على اليابس. وفوق كده الميزوسفير حيث الحرارة بتقل تاني، وبعده الثرموسفير حيث الغاز الفاضل رقيق جدًا والحرارة بتتقاس فيه بطريقة مختلفة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Do not describe the layers by height alone. Each boundary is defined by a change in the direction of temperature, and a question that gives you a temperature profile is testing that reversal.",
+          "ar": "لا تصف الطبقات بالارتفاع وحده. فكل حد يُعرَّف بتغيّر اتجاه الحرارة، والسؤال الذي يعطيك منحنى حرارة يختبر ذلك الانقلاب.",
+          "arz": "ماتوصفش الطبقات بالارتفاع بس. كل حد بيتعرف بتغيّر اتجاه الحرارة، والسؤال اللي بيديك منحنى حرارة بيختبر الانقلاب ده."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u2.l2",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Chemical reactions in the atmosphere",
+      "ar": "التفاعلات الكيميائية في الغلاف الجوي",
+      "arz": "التفاعلات الكيميائية في الغلاف الجوي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe reactions that produce and destroy ozone.",
+        "Explain how acidic gases form in the atmosphere.",
+        "Relate combustion products to environmental effects."
+      ],
+      "ar": [
+        "وصف التفاعلات التي تنتج الأوزون وتدمره.",
+        "تفسير كيف تتكون الغازات الحمضية في الغلاف الجوي.",
+        "ربط نواتج الاحتراق بالآثار البيئية."
+      ],
+      "arz": [
+        "توصف التفاعلات اللي بتنتج الأوزون وبتدمره.",
+        "تفسّر الغازات الحمضية بتتكون في الغلاف الجوي إزاي.",
+        "تربط نواتج الاحتراق بالآثار البيئية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The atmosphere is a reaction vessel, not a store of inert gas. Ultraviolet radiation breaks oxygen molecules into single atoms, and those atoms combine with oxygen molecules to form ozone, so ozone is created where ultraviolet is strong, which is the stratosphere. Chlorine released from certain industrial compounds catalyses the reverse reaction, destroying ozone far faster than it is made, and that is why the ozone layer thinned before those compounds were phased out.",
+          "ar": "الغلاف الجوي وعاء تفاعل لا مخزن غاز خامل. فالأشعة فوق البنفسجية تفكك جزيئات الأكسجين إلى ذرات منفردة، وتتحد تلك الذرات مع جزيئات أكسجين لتكوّن الأوزون، فيُنشأ الأوزون حيث تكون الأشعة قوية، أي في الستراتوسفير. والكلور المتحرر من مركبات صناعية معينة يحفّز التفاعل العكسي فيدمر الأوزون أسرع بكثير من تكوينه، ولهذا رقّت طبقة الأوزون قبل التخلص من تلك المركبات.",
+          "arz": "الغلاف الجوي وعاء تفاعل مش مخزن غاز خامل. الأشعة فوق البنفسجية بتفكك جزيئات الأكسجين لذرات لوحدها، والذرات دي بتتحد مع جزيئات أكسجين وتكوّن أوزون، فالأوزون بيتكوّن حيث الأشعة قوية، يعني في الستراتوسفير. والكلور اللي بيتحرر من مركبات صناعية معينة بيحفّز التفاعل العكسي فبيدمر الأوزون أسرع بكتير من تكوينه، وعشان كده طبقة الأوزون رقّت قبل ما المركبات دي تتشال."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The same chemistry produces acids. Burning fuel that contains sulfur gives sulfur dioxide; high-temperature combustion also gives nitrogen oxides, because nitrogen and oxygen combine at flame temperatures. Both gases oxidise further and dissolve in water droplets to form sulfuric and nitric acids, which fall as acid rain. Carbon dioxide is the milder case: it forms carbonic acid, so even unpolluted rain is slightly acidic, and the harm begins when the stronger acids push the pH lower than the local environment can buffer.",
+          "ar": "تنتج الكيمياء نفسها الأحماض. فاحتراق وقود يحتوي كبريتًا يعطي ثاني أكسيد الكبريت؛ والاحتراق عالي الحرارة يعطي أيضًا أكاسيد نيتروجين، لأن النيتروجين والأكسجين يتحدان عند حرارة اللهب. ويتأكسد الغازان أكثر ويذوبان في قطرات الماء مكوّنين حمضي الكبريتيك والنيتريك، فيتساقطان مطرًا حمضيًّا. وثاني أكسيد الكربون الحالة الألطف: فهو يكوّن حمض الكربونيك، فحتى المطر غير الملوث حمضي قليلًا، ويبدأ الضرر حين تدفع الأحماض الأقوى الأس الهيدروجيني إلى ما دون قدرة البيئة المحلية على المعادلة.",
+          "arz": "نفس الكيميا بتطلع أحماض. حرق وقود فيه كبريت بيدي ثاني أكسيد الكبريت؛ والاحتراق عالي الحرارة بيدي كمان أكاسيد نيتروجين، لأن النيتروجين والأكسجين بيتحدوا عند حرارة اللهب. والغازين بيتأكسدوا أكتر وبيذوبوا في قطرات الماية ويكوّنوا حمض كبريتيك ونيتريك، فبيتساقطوا مطر حمضي. وثاني أكسيد الكربون الحالة الألطف: بيكوّن حمض الكربونيك، فحتى المطر اللي مش ملوث حمضي شوية، والضرر بيبدأ لما الأحماض الأقوى تدفع الأس الهيدروجيني تحت قدرة البيئة المحلية على المعادلة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Name the reaction and the catalyst when a question asks about ozone destruction. 'Chemicals harm ozone' earns nothing; 'chlorine atoms catalyse the breakdown, so one atom destroys many ozone molecules' is the answer.",
+          "ar": "سمِّ التفاعل والحفاز حين يسأل السؤال عن تدمير الأوزون. «مواد كيميائية تضر الأوزون» لا تعطي درجة؛ أما «ذرات الكلور تحفّز التفكك فتدمّر ذرة واحدة جزيئات أوزون كثيرة» فهي الإجابة.",
+          "arz": "سمّي التفاعل والحفاز لما السؤال يسأل عن تدمير الأوزون. «مواد كيميائية بتضر الأوزون» مابتديش درجة؛ أما «ذرات الكلور بتحفّز التفكك فذرة واحدة بتدمر جزيئات أوزون كتير» فدي الإجابة."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u2.l3",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Physical factors and their effect on the atmosphere",
+      "ar": "العوامل الفيزيائية وتأثيرها في الغلاف الجوي",
+      "arz": "العوامل الفيزيائية وتأثيرها في الغلاف الجوي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how air pressure and temperature drive winds.",
+        "Describe how humidity and condensation produce clouds and rain.",
+        "Relate the radiation balance to the greenhouse effect."
+      ],
+      "ar": [
+        "تفسير كيف يقود ضغط الهواء والحرارة الرياح.",
+        "وصف كيف ينتج البخار والتكاثف السحب والمطر.",
+        "ربط توازن الإشعاع بالظاهرة الدفيئة."
+      ],
+      "arz": [
+        "تفسّر ضغط الهوا والحرارة بيقودوا الرياح إزاي.",
+        "توصف البخار والتكاثف بينتجوا سحب ومطر إزاي.",
+        "تربط توازن الإشعاع بالظاهرة الدفيئة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Air moves because pressure differs from place to place, and pressure differs because temperature differs: warm air expands, becomes less dense and rises, and cooler air flows in beneath it. That circulation is the wind, and it is modified by the earth's rotation, which turns the flow rather than letting it run straight from high to low pressure. Water enters the same system as vapour, evaporating where it is warm and condensing into cloud where rising air cools, and rain falls when droplets grow heavy enough.",
+          "ar": "يتحرك الهواء لأن الضغط يختلف من مكان لآخر، ويختلف الضغط لأن الحرارة تختلف: فالهواء الدافئ يتمدد وتقل كثافته ويصعد، ويتدفق الهواء الأبرد تحته. وتلك الدورة هي الريح، وتعدّلها دورة الأرض التي تحرف التدفق بدل أن تدعه يسير مستقيمًا من الضغط العالي إلى المنخفض. ويدخل الماء النظام نفسه بخارًا، فيتبخر حيث يكون دافئًا ويتكاثف سحابًا حيث يبرد الهواء الصاعد، وينزل المطر حين تكبر القطرات بما يكفي.",
+          "arz": "الهوا بيتحرك لأن الضغط بيختلف من مكان لمكان، والضغط بيختلف لأن الحرارة بتختلف: الهوا الدافي بيتمدد وكثافته بتقل وبيصعد، والهوا الأبرد بيتدفق تحته. والدورة دي هي الريح، ودورة الأرض بتعدّلها فبتحرف التدفق بدل ما تسيبه يمشي مستقيم من الضغط العالي للمنخفض. والماية بتدخل النظام نفسه بخار، فبتتبخر حيث الدفا وبتتكاثف سحاب حيث الهوا الصاعد بيبرد، والمطر بينزل لما القطرات تكبر كفاية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The whole system runs on radiation. Sunlight arrives as short-wave radiation, the surface absorbs part of it and re-emits energy as long-wave radiation, and certain gases in the air absorb that outgoing radiation and send part of it back down. That is the greenhouse effect, and without it the planet would be far colder than it is. The concern is not the effect itself but its strengthening, because adding those gases raises the amount of heat retained and shifts the balance.",
+          "ar": "يعمل النظام كله بالإشعاع. يصل ضوء الشمس إشعاعًا قصير الموجة، وتمتص السطح جزءًا منه وتعيدة إشعاعًا طويل الموجة، وتمتص غازات معينة في الهواء ذلك الإشعاع الصادر وترد جزءًا منه إلى أسفل. وتلك هي الظاهرة الدفيئة، وبدونها كان الكوكب أبرد بكثير مما هو. والقلق ليس من الظاهرة نفسها بل من تقويتها، لأن إضافة تلك الغازات ترفع مقدار الحرارة المحتجزة وتزيح التوازن.",
+          "arz": "النظام كله بيشتغل بالإشعاع. ضوء الشمس بيوصل إشعاع قصير الموجة، والسطح بيمتص جزء منه وبيبعت تاني إشعاع طويل الموجة، وغازات معينة في الهوا بتمتص الإشعاع الصادر وبترد جزء منه تحت. ودي الظاهرة الدفيئة، وبدونها الكوكب كان أبرد بكتير مما هو. والقلق مش من الظاهرة نفسها، لكن من تقويتها، لأن إضافة الغازات دي بترفع مقدار الحرارة المحتجزة وبتزحزح التوازن."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Separate the mechanism from the judgement in every answer. The greenhouse effect is a mechanism that makes the planet habitable; its strengthening is the problem. Mixing the two produces the commonest confusion in this unit.",
+          "ar": "افصل الآلية عن الحكم في كل إجابة. فالظاهرة الدفيئة آلية تجعل الكوكب صالحًا للحياة؛ وتقويتها هي المشكلة. والخلط بينهما ينتج أشيع التباسات هذه الوحدة.",
+          "arz": "افصل الآلية عن الحكم في كل إجابة. الظاهرة الدفيئة آلية بتخلي الكوكب صالح للحياة؛ وتقويتها هي المشكلة. والخلط بينهم بينتج أشيع التباسات الوحدة دي."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "is.sec1.u2.l4",
+    "subjectId": "integrated-science",
+    "gradeId": "secondary-1",
+    "unitId": "is.sec1.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "The atmosphere and the role of science in sustaining it",
+      "ar": "الغلاف الجوي ودور العلم في استدامته",
+      "arz": "الغلاف الجوي ودور العلم في استدامته"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe how air quality is measured.",
+        "Explain how evidence leads to a policy decision.",
+        "Evaluate one measure that reduces atmospheric pollution."
+      ],
+      "ar": [
+        "وصف كيف تُقاس جودة الهواء.",
+        "تفسير كيف يقود الدليل إلى قرار سياسي.",
+        "تقييم إجراء واحد يقلل تلوث الغلاف الجوي."
+      ],
+      "arz": [
+        "توصف جودة الهوا بتتقاس إزاي.",
+        "تفسّر الدليل بيقود لقرار سياسي إزاي.",
+        "تقيّم إجراء واحد بيقلل تلوث الغلاف الجوي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Sustaining the atmosphere is a measurement problem before it is a moral one. Air quality is assessed by monitoring stations that record the concentration of specific pollutants over time, and by instruments carried on satellites that show where a plume begins and where it travels. A single reading proves little; a series shows a trend, and a trend is what a decision can be based on. This is why monitoring networks, not slogans, are the first tool of atmospheric science.",
+          "ar": "استدامة الغلاف الجوي مسألة قياس قبل أن تكون مسألة أخلاق. فتُقيَّم جودة الهواء بمحطات رصد تسجل تركيز ملوثات معينة عبر الزمن، وبأجهزة محمولة على أقمار صناعية تبيّن من أين تبدأ سحابة التلوث وإلى أين تنتقل. والقراءة الواحدة لا تثبت شيئًا؛ أما السلسلة فتُظهر اتجاهًا، والاتجاه هو ما يمكن بناء قرار عليه. ولهذا تكون شبكات الرصد لا الشعارات أول أداة في علم الغلاف الجوي.",
+          "arz": "استدامة الغلاف الجوي مسألة قياس قبل ما تكون مسألة أخلاق. جودة الهوا بتتقيّم بمحطات رصد بتسجل تركيز ملوثات معينة مع الزمن، وبأجهزة على أقمار صناعية بتوضّح التلوث بيبدأ منين وبيتنقل لفين. القراية الواحدة مابتثبتش حاجة؛ أما السلسلة فبتوضّح اتجاه، والاتجاه هو اللي ينفع تبني عليه قرار. وعشان كده شبكات الرصد مش الشعارات أول أداة في علم الغلاف الجوي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Science informs the decision but does not make it. A study can show that a pollutant falls when a fuel is changed, and can estimate the cost of that change; whether to require it is a choice about who pays and how soon. The honest scientific contribution is to state the size of the effect, the uncertainty around it and what would show the estimate was wrong. That is what makes a policy debate answerable instead of endless.",
+          "ar": "يوجّه العلم القرار لكنه لا يتخذه. فقد تُظهر دراسة أن ملوثًا ينخفض عند تغيير وقود، وتقدّر تكلفة ذلك التغيير؛ أما هل يُفرض فهو خيار حول من يدفع ومتى. والمساهمة العلمية الأمينة هي ذكر حجم الأثر واللايقين حوله وما سيُظهر خطأ التقدير. وهذا ما يجعل جدل السياسة قابلًا للإجابة لا لا نهائيًّا.",
+          "arz": "العلم بيوجّه القرار بس مايتخذوش. دراسة ممكن توضّح إن ملوث بيقل لما الوقود يتغير، وتقدّر تكلفة التغيير ده؛ أما هل يتفرض فهو اختيار حول مين يدفع وإمتى. والمساهمة العلمية الأمينة هي ذكر حجم الأثر واللايقين حواليه وإيه اللي هيوضّح إن التقدير غلط. وده اللي بيخلي جدل السياسة قابل للإجابة مش لا نهائي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an evaluation of an environmental measure, name the effect, the cost and the limit. A measure described as entirely good is a slogan; one described with its cost and its limit is an argument.",
+          "ar": "في تقييم إجراء بيئي سمِّ الأثر والتكلفة والحد. فالإجراء الموصوف بأنه خير كله شعار؛ والموصوف بتكلفته وحده حجة.",
+          "arz": "في تقييم إجراء بيئي سمّي الأثر والتكلفة والحد. الإجراء اللي بيتوصف إنه خير كله شعار؛ واللي بيتوصف بتكلفته وحده حجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "is.sec1.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

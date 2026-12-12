@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "phil.sec1.u1.l1",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Human thinking and its applications",
+      "ar": "معنى التفكير الإنساني وتطبيقاته",
+      "arz": "التفكير عندنا واستخداماته"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish remembering, planning and problem solving."
+      ],
+      "ar": [
+        "تمييز التذكر والتخطيط وحل المشكلات."
+      ],
+      "arz": [
+        "فرّق بين إنك تفتكر أو تخطّط أو تحل مشكلة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Thinking lets you work with information even when the thing itself is absent. You might recall a route you used before, imagine what a change would do, or choose between several possible actions. The same situation can involve more than one of these activities.",
+          "ar": "يتيح لك التفكير التعامل مع المعلومات حتى في غياب الشيء الذي تدل عليه. فقد تسترجع طريقًا سبق أن سلكته، أو تتخيل نتيجة تغيير، أو تختار من بين أفعال ممكنة. وقد يجمع الموقف الواحد أكثر من نشاط منها.",
+          "arz": "التفكير يخليك تشتغل بالمعلومة حتى لو الحاجة نفسها مش قدّامك. ممكن تفتكر طريق مشيته قبل كده، أو تتخيّل إيه اللي هيحصل لو حاجة اتغيّرت، أو تختار تعمل إيه من كذا بديل. الموقف الواحد ممكن يجمع أكتر من نوع تفكير."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A book club misses its meeting because two members have different schedules. Checking last month’s notes is recall. Comparing possible meeting times helps solve the problem; reserving a room for the next date puts the plan into action.",
+          "ar": "تخلّف أعضاء نادٍ للقراءة عن اجتماع بسبب تعارض مواعيدهم. مراجعة ملاحظات الشهر الماضي استرجاع، ومقارنة أوقات اللقاء حل للمشكلة، وحجز قاعة للموعد التالي تنفيذ للخطة.",
+          "arz": "ناس في نادي القراءة فاتهم الاجتماع عشان مواعيدهم مختلفة. مراجعة ورق الشهر اللي فات فيها استرجاع. مقارنة المواعيد الجديدة تساعد تحل المشكلة، وحجز القاعة تنفيذ للخطة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Name the mental task, then point to the action that shows it.",
+          "ar": "سمِّ النشاط العقلي وحدد الفعل الذي يدل عليه.",
+          "arz": "سمّي نوع التفكير وقول أنهي فعل بيورّيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l2",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Ways of human thinking",
+      "ar": "أساليب التفكير الإنساني",
+      "arz": "طرق التفكير عند الناس"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify ways of thinking by how they justify an answer."
+      ],
+      "ar": [
+        "تصنيف أساليب التفكير وفق طريقة تبرير الإجابة."
+      ],
+      "arz": [
+        "حدّد طريقة التفكير من نوع السبب اللي ورا الإجابة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "People can ask different questions about the same event. Scientific inquiry tests explanations against observations. Philosophical inquiry can examine the concepts or assumptions behind an explanation. Religious reflection can consider meaning in the light of faith. A superstition asserts a link without suitable evidence.",
+          "ar": "قد يطرح الناس أسئلة مختلفة عن الحدث نفسه. يختبر البحث العلمي التفسير بالملاحظة، ويحلل التفكير الفلسفي المفاهيم والافتراضات، وقد يبحث التفكير الديني عن المعنى في ضوء الإيمان. أما التفكير الخرافي فيفترض صلة بلا دليل مناسب.",
+          "arz": "نفس الحدث ممكن ناس تسأل عنه بطرق مختلفة. العلمي بيختبر التفسير بالملاحظات، والفلسفي بيفحص المعنى والافتراضات، والديني ممكن يدور على معنى في ضوء الإيمان. والخرافي بيربط حاجتين من غير دليل مناسب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A gardener notices leaves turning yellow. Comparing plants given different amounts of light is a scientific test. Blaming a lucky charm simply because it was nearby does not test a cause.",
+          "ar": "لاحظ بستاني اصفرار الأوراق. مقارنة نباتات تلقت مقادير مختلفة من الضوء اختبار علمي. أما إلقاء اللوم على تميمة لأنها كانت قريبة فلا يختبر سببًا.",
+          "arz": "بستاني لاحظ إن الورق بيصفر. يقارن نباتات أخدت كميات نور مختلفة، ده اختبار علمي. إنما يلوم تميمة لمجرد إنها كانت قريبة، ده مش اختبار للسبب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Classify the approach from the reasoning, not from the topic alone.",
+          "ar": "صنّف الأسلوب من طريقة الاستدلال لا من الموضوع وحده.",
+          "arz": "بص على طريقة التفكير نفسها، مش على الموضوع بس."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l3",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Philosophy, religion and science",
+      "ar": "الفلسفة والدين والعلم",
+      "arz": "الفرق بين سؤال الفلسفة والدين والعلم"
+    },
+    "learningObjectives": {
+      "en": [
+        "Separate questions about evidence, meaning and value."
+      ],
+      "ar": [
+        "التمييز بين أسئلة الدليل والمعنى والقيمة."
+      ],
+      "arz": [
+        "فرّق بين سؤال عن دليل وسؤال عن معنى وسؤال عن قيمة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Science can estimate what a policy changes. Philosophy can ask whether the rule is fair or what fairness means here. Religious traditions can offer guidance on duties and values. A shared topic does not make the questions or methods identical.",
+          "ar": "يستطيع العلم تقدير أثر سياسة، وتسأل الفلسفة عن عدالتها أو معنى العدل فيها، وقد تقدم التقاليد الدينية إرشادًا بشأن الواجبات والقيم. ولا يجعل الموضوع المشترك الأسئلة والطرق متماثلة.",
+          "arz": "العلم يقدر يقيس قرار غيّر إيه. الفلسفة تسأل هل القاعدة عادلة، أو العدل هنا معناه إيه. والتقاليد الدينية ممكن توجّه الناس في الواجبات والقيم. نفس الموضوع مش معناه نفس السؤال أو الطريقة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In a drought, a rainfall study helps estimate the shortage. It cannot by itself tell you which allocation rule is fairest. That judgment needs reasons about how to weigh the needs of different people.",
+          "ar": "في الجفاف تساعد دراسة الأمطار على تقدير النقص، لكنها لا تحدد وحدها أي قاعدة للتوزيع أعدل. يحتاج ذلك إلى أسباب تبيّن كيفية الموازنة بين احتياجات الناس.",
+          "arz": "وقت الجفاف دراسة المطر تديك تقدير للعجز. بس مش هتقول لوحدها أنهي طريقة لتقسيم الماية أعدل. القرار ده محتاج أسباب توضّح هنوازن إزاي بين احتياجات الناس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Different kinds of question can inform one decision without replacing each other.",
+          "ar": "قد تسهم أنواع مختلفة من الأسئلة في القرار دون أن يقوم أحدها مقام الآخر.",
+          "arz": "كل نوع سؤال ممكن يفيد القرار، بس واحد منهم مش بديل عن التاني."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l4",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Critical and creative thinking",
+      "ar": "التفكير الناقد والتفكير الإبداعي",
+      "arz": "نفكّر بإبداع ونراجع الفكرة إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use creative thinking to form options and critical thinking to test them."
+      ],
+      "ar": [
+        "استخدام الإبداع لتوليد البدائل والنقد لاختبارها."
+      ],
+      "arz": [
+        "طلّع بدائل بالإبداع وبعدين اختبرها بالتفكير الناقد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Creative thinking produces possibilities you did not start with. Critical thinking checks which claims or plans hold up under evidence and objections. A good solution can require both: first produce a wider set of options, then compare them using relevant tests.",
+          "ar": "يولد التفكير الإبداعي احتمالات جديدة، ويفحص التفكير الناقد صمود الادعاءات أو الخطط أمام الأدلة والاعتراضات. وقد يجمع الحل الجيد بين توليد البدائل أولًا ومقارنتها ثانيًا وفق اختبارات ملائمة.",
+          "arz": "التفكير الإبداعي بيطلّع بدائل ماكنتش في الحسبان. والتفكير الناقد بيشوف أنهي خطة أو كلام يستحمل الدليل والاعتراض. ساعات الحل محتاج الاتنين: فكّر في كذا اختيار الأول وبعدها اختبرهم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "To reduce queues at a school kiosk, students propose preorders, a second line and staggered breaks. Then they estimate waiting time and staff effort for each. The proposals show creativity; the comparison tests them.",
+          "ar": "لتقليل الطوابير في مقصف المدرسة يقترح الطلاب الطلب المسبق وصفًّا ثانيًا وفترات راحة متعاقبة. ثم يقدّرون زمن الانتظار والجهد المطلوب لكل حل. الاقتراح إبداع والمقارنة فحص ناقد.",
+          "arz": "عشان طابور الكانتين يبقى أقصر، الطلبة يقترحوا طلب بدري أو طابور تاني أو فُسح في مواعيد مختلفة. بعدها يحسبوا وقت الانتظار ومجهود الشغل في كل حل. الاقتراح إبداع والمقارنة اختبار."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An original idea can be weak; a familiar idea can still work. Check both by the same criteria.",
+          "ar": "قد تضعف فكرة مبتكرة وتنجح فكرة مألوفة. اختبرهما بالمعايير نفسها.",
+          "arz": "ممكن فكرة جديدة ماتنفعش وفكرة معتادة تنجح. اختبر الاتنين بنفس المقاييس."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l5",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 5,
+    "title": {
+      "en": "Origins of philosophy",
+      "ar": "نشأة الفلسفة",
+      "arz": "الفلسفة بدأت إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish the history of a term from the history of an activity."
+      ],
+      "ar": [
+        "التمييز بين تاريخ المصطلح وتاريخ النشاط الفكري."
+      ],
+      "arz": [
+        "فرّق بين أصل الكلمة وبداية طريقة التفكير نفسها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "People reflected on justice, death and the order of the world in many societies before philosophy became a named discipline. Ancient Egyptian writings about conduct show reflection on how to live. In ancient Greece some thinkers developed explicit arguments about nature and knowledge, and the Greek name for the discipline later traveled widely.",
+          "ar": "تأمل الناس العدل والموت ونظام العالم في مجتمعات متعددة قبل أن تُعرف الفلسفة علمًا باسمها. وتكشف كتابات مصر القديمة عن السلوك تأملًا في طريقة العيش. وفي اليونان القديمة قدّم بعض المفكرين حججًا صريحة في الطبيعة والمعرفة، ثم انتشر الاسم اليوناني للمجال.",
+          "arz": "ناس من مجتمعات كتير فكّروا في العدل والموت ونظام الدنيا قبل ما يبقى فيه مجال اسمه الفلسفة. في كتابات مصر القديمة عن السلوك تلاقي تفكير في إزاي الواحد يعيش. وفي اليونان القديمة مفكّرين قدّموا حجج واضحة عن الطبيعة والمعرفة، وبعدها اسم المجال اليوناني انتشر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "An Egyptian instruction text and a Greek argument about knowledge can both matter to the history of thought. They need not belong to the same genre or come from the same institution.",
+          "ar": "قد يفيد نص تعليمي مصري وحجة يونانية عن المعرفة في دراسة تاريخ الفكر، دون أن ينتميا إلى النوع الأدبي أو المؤسسة نفسها.",
+          "arz": "نص مصري بيعلم الناس السلوك وحجة يونانية عن المعرفة الاتنين ينفعوا في دراسة تاريخ الفكر، بس مش لازم يكونوا نفس نوع الكتابة ولا طالعين من نفس المكان."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Do not infer that an activity began where its later name originated.",
+          "ar": "لا تستنتج أن النشاط بدأ حيث نشأ اسمه اللاحق.",
+          "arz": "أصل الاسم لوحده مايقولكش الناس بدأت تعمل الحاجة فين."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l6",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 6,
+    "title": {
+      "en": "Definitions of philosophy",
+      "ar": "تعريفات الفلسفة",
+      "arz": "يعني إيه فلسفة؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how rational examination differs from repeating an opinion."
+      ],
+      "ar": [
+        "تفسير الفرق بين الفحص العقلي وترديد الرأي."
+      ],
+      "arz": [
+        "افهم الفرق بين إنك تفحص فكرة وإنك تردد رأي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The Greek roots of philosophy are often rendered as love of wisdom. As a practice, philosophy asks basic questions about reality, knowledge and action. It makes ideas clearer and gives reasons for taking one answer over another.",
+          "ar": "يدل الأصل اليوناني للفلسفة على محبة الحكمة. وتسأل الفلسفة في ممارستها أسئلة أساسية عن الواقع والمعرفة والفعل، فتوضّح الأفكار وتستدل لترجيح إجابة على أخرى.",
+          "arz": "أصل الفلسفة في اليوناني معناه حب الحكمة. ولما تمارسها بتسأل أسئلة أساسية عن الواقع والمعرفة والتصرفات. بتوضّح الأفكار وبتقول إيه الأسباب اللي تخليك ترجّح إجابة على التانية."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Calling a rule fair is an opinion. Explaining what counts as fairness, testing the rule on two cases, and considering an objection turns the opinion into a philosophical inquiry.",
+          "ar": "وصف قاعدة بأنها عادلة رأي. ويصبح الرأي موضوع بحث فلسفي حين تحدد معنى العدل، وتختبر القاعدة في حالتين، وتنظر في اعتراض عليها.",
+          "arz": "لما تقول القاعدة عادلة ده رأي. لما تشرح قصدك بإيه عدل، وتجرّب القاعدة على حالتين وتفكّر في اعتراض، ساعتها بدأت تفحص الرأي فلسفيًّا."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A difficult word does not make a question philosophical. The reasoning is what matters.",
+          "ar": "لا تصير المسألة فلسفية لمجرد صعوبة ألفاظها؛ العبرة بطريقة النظر فيها.",
+          "arz": "الكلام الصعب لوحده مش فلسفة. المهم أنت بتفكّر في المسألة إزاي."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l7",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 7,
+    "title": {
+      "en": "Branches of philosophy and their core problems",
+      "ar": "مباحث الفلسفة ومشكلاتها الأساسية",
+      "arz": "فروع الفلسفة والأسئلة اللي بتبحثها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Match a philosophical question to the study of reality, knowledge or values."
+      ],
+      "ar": [
+        "ربط السؤال الفلسفي بمبحث الوجود أو المعرفة أو القيم."
+      ],
+      "arz": [
+        "حدّد السؤال ده عن الوجود ولا المعرفة ولا القيم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Metaphysics asks what exists and what kinds of thing make up reality. Epistemology asks when a belief counts as knowledge. The study of values includes ethics, which asks what we ought to do, and aesthetics, which examines beauty and artistic judgment.",
+          "ar": "يسأل مبحث الوجود عما يوجد وطبيعة الواقع، ويسأل مبحث المعرفة متى يُعد الاعتقاد معرفة. ويشمل مبحث القيم الأخلاق، التي تبحث فيما ينبغي فعله، والجمال، الذي يدرس الجمال والحكم الفني.",
+          "arz": "مبحث الوجود بيسأل إيه اللي موجود وطبيعة الواقع إيه. مبحث المعرفة يسأل إمتى اللي مصدّقه يبقى معرفة. ومبحث القيم فيه الأخلاق: المفروض نعمل إيه؟ وفيه الجمال: بنحكم على الفن منين؟"
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare these questions about a witness: Does the event exist only in memory? How reliable is the witness’s evidence? Is it right to hide the testimony to protect a friend? The second asks about knowledge; the third asks about ethics.",
+          "ar": "قارن بين ثلاثة أسئلة عن شاهد: هل يوجد الحدث في الذاكرة وحدها؟ ما مدى موثوقية دليل الشاهد؟ وهل يصح إخفاء الشهادة حمايةً لصديق؟ يتناول الثاني المعرفة والثالث الأخلاق.",
+          "arz": "قارن تلات أسئلة عن شاهد: هل الحدث موجود في الذاكرة بس؟ نثق في كلام الشاهد قد إيه؟ ينفع نخبي الشهادة عشان نحمي صاحبنا؟ التاني عن المعرفة، والتالت عن الأخلاق."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Classify by what the question asks for, even if all the questions share the same example.",
+          "ar": "صنّف وفق المطلوب من السؤال ولو اتفقت الأسئلة في المثال.",
+          "arz": "صنّف على حسب السؤال طالب إيه، حتى لو كلهم عن نفس الحكاية."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l7.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l8",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 8,
+    "title": {
+      "en": "Why philosophy matters to individuals and society",
+      "ar": "أهمية الفلسفة للإنسان والمجتمع",
+      "arz": "الفلسفة بتفيد الفرد والمجتمع إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how giving reasons improves a personal or public decision."
+      ],
+      "ar": [
+        "تفسير كيف يحسّن تسبيب الآراء قرارًا فرديًّا أو عامًّا."
+      ],
+      "arz": [
+        "وضّح إزاي شرح الأسباب يحسّن قرارك أو قرار يخص الناس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "For an individual, philosophy can expose a conflict between two commitments and help decide which has priority. For a community, it can make disagreement clearer by separating shared goals from disagreements about what is fair or effective.",
+          "ar": "تساعد الفلسفة الفرد على كشف التعارض بين التزامين وترجيح أحدهما عند الحاجة. وتساعد المجتمع على فهم الخلاف بتمييز الأهداف المشتركة من الاختلاف حول العدل أو جدوى الوسائل.",
+          "arz": "الفلسفة ممكن تخلّي الواحد يشوف تعارض بين التزامين ويقرّر أنهي أولى. وعلى مستوى الناس، بتفصل الهدف اللي الكل متفق عليه عن الخلاف حوالين العدل أو إيه اللي ينفع فعلًا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two students agree the library should be quiet but disagree on group study. One wants one rule; the other proposes a quiet room and a discussion room. Naming the shared aim and the opposing reasons gives them something to compare.",
+          "ar": "اتفق طالبان على ضرورة الهدوء في المكتبة واختلفا في المذاكرة الجماعية. اقترح أحدهما قاعدة واحدة، واقترح الآخر غرفة صامتة وأخرى للنقاش. تحديد الهدف المشترك والأسباب المختلفة يتيح مقارنة الحلين.",
+          "arz": "طالبين متفقين إن المكتبة لازم تبقى هادية، بس مختلفين على المذاكرة مع بعض. واحد عايز قاعدة واحدة، والتاني يقترح أوضة هادية وأوضة للنقاش. لما يقولوا الهدف المشترك وكل واحد يشرح سببه يقدروا يقارنوا الحلّين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Better disagreement means you can state the other side’s reason accurately before you answer it.",
+          "ar": "يصبح الخلاف أجدى حين تستطيع عرض سبب الطرف الآخر بدقة قبل الرد عليه.",
+          "arz": "الخلاف يبقى مفيد لما تقدر تقول سبب اللي قدامك زي ما يقصده قبل ما ترد."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l8.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l9",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 9,
+    "title": {
+      "en": "The philosophical stance",
+      "ar": "الموقف الفلسفي",
+      "arz": "إزاي تبصّ للمسألة بنظرة فلسفية؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Turn a familiar rule into a question about assumptions."
+      ],
+      "ar": [
+        "تحويل قاعدة مألوفة إلى سؤال عن الافتراضات."
+      ],
+      "arz": [
+        "خد قاعدة متعوّد عليها واسأل هي مبنية على إيه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A philosophical stance steps back from an immediate judgment and examines the ideas that guide it. It asks what a rule assumes, whether its reasons apply to new cases and which objections should change the answer.",
+          "ar": "يؤخر الموقف الفلسفي الحكم السريع ويفحص الأفكار التي توجّهه. ويسأل عمّا تفترضه القاعدة، وهل تمتد أسبابها إلى حالات جديدة، وأي اعتراض يستدعي تعديل الإجابة.",
+          "arz": "لما تاخد موقف فلسفي بتأجّل حكمك السريع وتبصّ للأفكار اللي وراه. بتسأل القاعدة مفترضة إيه، وأسبابها تنفع لحالات تانية ولا لأ، وأنهي اعتراض يخليك تغيّر رأيك."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The rule says the first person in line always goes first. Ask whether urgency should create exceptions. Comparing someone collecting a book with someone seeking urgent help reveals a limit of the original assumption.",
+          "ar": "تنص القاعدة على أولوية أول الواصلين دائمًا. اسأل هل تستدعي الضرورة استثناءً. تكشف مقارنة من جاء لاستعارة كتاب بمن يحتاج مساعدة عاجلة عن حد للافتراض الأول.",
+          "arz": "القاعدة بتقول أول واحد في الطابور يدخل الأول على طول. طب لو حد محتاج مساعدة عاجلة؟ لما تقارن حالته بواحد جاي يستعير كتاب، ممكن تكتشف إن القاعدة ليها حدود."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A philosophical stance can revise a rule instead of defending or rejecting it wholesale.",
+          "ar": "يستطيع الموقف الفلسفي تعديل القاعدة بدل الدفاع عنها أو رفضها بأكملها.",
+          "arz": "ممكن تعدّل القاعدة بدل ما تتمسك بيها كلها أو ترميها كلها."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l9.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l10",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 10,
+    "title": {
+      "en": "Features of the philosophical stance",
+      "ar": "خصائص الموقف الفلسفي",
+      "arz": "علامات التفكير بموقف فلسفي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognize questioning, precision and a willingness to reconsider."
+      ],
+      "ar": [
+        "التعرف على التساؤل والدقة والاستعداد لإعادة النظر."
+      ],
+      "arz": [
+        "اتعرّف على التساؤل والدقة والاستعداد تراجع رأيك."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Wonder makes a familiar practice worth questioning. Precision keeps words and reasons consistent. Patience and alertness help you spot a counterexample and consider what it does to the original claim rather than brushing it aside.",
+          "ar": "تجعل الدهشة المألوف جديرًا بالسؤال، وتحفظ الدقة اتساق الألفاظ والأسباب. ويساعد التروي واليقظة على اكتشاف مثال مضاد والنظر في أثره بدل تجاهله.",
+          "arz": "الدهشة بتخلّي المألوف حاجة تستاهل تسأل عنها. والدقة بتخلّي كلامك وأسبابك ماشية مع بعض. ولما تتمهّل وتفضل مركز تقدر تلاحظ مثال بيناقض كلامك وتفكّر فيه بدل ما تعدّيه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Someone claims every competition rewards skill. You ask what counts as skill and notice a contest decided by a draw. That case asks you to qualify the claim instead of switching meanings halfway through.",
+          "ar": "ادعى شخص أن كل مسابقة تكافئ المهارة. تسأل عن المقصود بالمهارة وتلاحظ مسابقة حُسمت بالقرعة. تدعوك الحالة إلى تقييد الادعاء بدل تغيير معنى الكلمة أثناء النقاش.",
+          "arz": "حد قال كل مسابقة بتكافئ المهارة. تسأل قصده إيه بالمهارة وتفتكر مسابقة نتيجتها بالقرعة. المثال ده يخليك تضيّق الادعاء بدل ما تغيّر معنى المهارة في نص الكلام."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Use the same meaning for an important term throughout one argument.",
+          "ar": "حافظ على معنى المصطلح المهم طوال الحجة الواحدة.",
+          "arz": "الكلمة المهمة خلّي معناها واحد طول الحجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l10.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l11",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 11,
+    "title": {
+      "en": "Challenges to the philosophical stance",
+      "ar": "تحديات الموقف الفلسفي",
+      "arz": "إيه اللي بيعطّل الفحص الفلسفي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify pressures that make people accept claims without checking."
+      ],
+      "ar": [
+        "تحديد الضغوط التي تدفع إلى قبول الادعاء بلا فحص."
+      ],
+      "arz": [
+        "اعرف إيه اللي ممكن يخلي الواحد يصدّق الكلام من غير ما يراجعه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Familiar habits, prestigious authorities and ready-made answers can all discourage examination. Expertise may be worth listening to, but a title alone does not answer every question. Ask whether the authority is relevant and what support the claim has.",
+          "ar": "قد تثني العادات المألوفة وسلطة أصحاب المكانة والإجابات الجاهزة عن الفحص. وتستحق الخبرة الاعتبار، لكن اللقب وحده لا يجيب عن كل سؤال. تحقّق من صلة الاختصاص والسند المتاح للادعاء.",
+          "arz": "العادة وكلام صاحب المنصب والإجابات الجاهزة ممكن يخلّوك ماتسألش. الخبرة مهمة، بس لقب الشخص مش إجابة على أي سؤال. شوف تخصصه له علاقة ولا لأ، والكلام ده له دليل إيه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A club says a rule must be good because it has always used it. Ask which problem the rule was meant to solve and whether that problem still exists. The age of the rule does not settle either question.",
+          "ar": "قال نادٍ إن قاعدته جيدة لأنه يتبعها منذ زمن. اسأل ما المشكلة التي وُضعت القاعدة لحلها وهل ما زالت قائمة؛ لا يحسم عمر القاعدة أيًّا من السؤالين.",
+          "arz": "نادٍ بيقول قاعدته كويسة عشان شغّال بيها من زمان. اسأل كانت معمولة تحل مشكلة إيه، وهل المشكلة لسه موجودة. قِدم القاعدة مش بيجاوب على السؤالين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Ask for reasons without assuming that every old practice or expert claim is wrong.",
+          "ar": "اطلب الأسباب دون افتراض خطأ كل عادة قديمة أو رأي خبير.",
+          "arz": "اطلب سبب من غير ما تعتبر أي عادة قديمة أو كلام خبير غلط من البداية."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l11.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u1.l12",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u1",
+    "sortOrder": 12,
+    "title": {
+      "en": "Philosophical thinking skills",
+      "ar": "مهارات التفكير الفلسفي",
+      "arz": "الشك والنقد والحوار"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use doubt, criticism and dialogue as distinct tools."
+      ],
+      "ar": [
+        "استخدام الشك والنقد والحوار بوصفها مهارات متمايزة."
+      ],
+      "arz": [
+        "استخدم الشك والنقد والحوار، وكل واحد في مكانه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Methodical doubt pauses assent to test a claim rather than treating uncertainty as the goal. Criticism identifies the reasons and checks how much they support. Constructive dialogue makes those reasons available for another person to question or improve.",
+          "ar": "يعلّق الشك المنهجي قبول الادعاء حتى يُفحص بدل أن يجعل الشك غاية. ويحدد النقد الأسباب ويختبر مقدار ما تسنده. ويعرض الحوار البنّاء تلك الأسباب على الآخرين كي يناقشوها أو يحسّنوها.",
+          "arz": "الشك المنهجي يخليك تستنى قبل التصديق عشان تختبر الكلام، مش عشان الشك يبقى الهدف. النقد يمسك الأسباب ويشوف شايلة الكلام قد إيه. والحوار المفيد بيخلّي الطرف التاني يقدر يسأل في الأسباب أو يحسّنها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student sees two reports that disagree about attendance. She waits before choosing one, checks how each group counted, then explains the difference to a classmate and invites a correction. Each step does a different job.",
+          "ar": "وجدت طالبة تقريرين مختلفين عن الحضور. تريّثت قبل الاختيار، وفحصت طريقة العد في كل تقرير، ثم شرحت الفرق لزميلة وطلبت منها تصحيح ما قد يفوتها. لكل خطوة وظيفة مختلفة.",
+          "arz": "طالبة شافت تقريرين فيهم أرقام حضور مختلفة. استنّت قبل ما تصدّق واحد، وراجعت كانوا بيعدّوا إزاي في كل تقرير، وبعدين شرحت الفرق لزميلتها وطلبت منها تصحّح لها لو فاتتها حاجة. كل خطوة ليها وظيفة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Criticize the reason or evidence, not the person offering it.",
+          "ar": "وجّه النقد إلى السبب أو الدليل، لا إلى من يقدمه.",
+          "arz": "انقد السبب أو الدليل نفسه، مش الشخص اللي قاله."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u1.l12.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l1",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Definition of logic",
+      "ar": "تعريف المنطق",
+      "arz": "يعني إيه منطق؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Test whether a conclusion follows from its premises."
+      ],
+      "ar": [
+        "فحص ما إذا كانت النتيجة تلزم عن مقدماتها."
+      ],
+      "arz": [
+        "اختبر النتيجة بتطلع من المقدمات ولا لأ."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Logic studies what makes reasoning good or bad. In a deductive argument, ask whether the premises could all be true while the conclusion is false. If they could, the conclusion does not follow necessarily.",
+          "ar": "يدرس المنطق معايير الاستدلال السليم. في الحجة الاستنباطية اسأل هل يمكن أن تصدق المقدمات جميعًا وتكذب النتيجة؛ فإن أمكن، فالنتيجة ليست لازمة عنها.",
+          "arz": "المنطق بيدرس إيه اللي يخلي الاستدلال سليم. في الحجة الاستنباطية اسأل: ينفع المقدمات كلها تبقى صح والنتيجة غلط؟ لو ينفع، يبقى النتيجة مش لازمة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Every square has four sides. This figure has four sides. It need not be a square: a non-square rectangle fits both premises and defeats the conclusion.",
+          "ar": "لكل مربع أربعة أضلاع، ولهذا الشكل أربعة أضلاع. لا يلزم أن يكون مربعًا؛ فمستطيل غير مربع يحقق المقدمتين وينقض النتيجة.",
+          "arz": "كل مربع له أربع أضلاع. الشكل ده له أربع أضلاع. مش لازم يبقى مربع: مستطيل مش مربع يحقق الكلام اللي فوق ويخلّي النتيجة غلط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The conclusion can happen to be true even when the argument for it is invalid.",
+          "ar": "قد تصدق النتيجة اتفاقًا رغم فساد الاستدلال عليها.",
+          "arz": "ممكن النتيجة تطلع صح بالصدفة مع إن طريقة الاستدلال غلط."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l2",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Logic in daily life",
+      "ar": "المنطق في حياتنا اليومية",
+      "arz": "المنطق في يومنا العادي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Make a missing premise explicit in an everyday decision."
+      ],
+      "ar": [
+        "التصريح بمقدمة مضمرة في قرار يومي."
+      ],
+      "arz": [
+        "طلّع الافتراض المستخبّي في قرار عادي."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Everyday conclusions often leave a premise unstated. Making it explicit lets you check whether you really accept it and whether it applies to the case.",
+          "ar": "كثيرًا ما تخفي الاستنتاجات اليومية مقدمة غير مصرح بها. وإظهارها يتيح فحص قبولها وصلاحية تطبيقها على الحالة.",
+          "arz": "كتير من استنتاجاتنا اليومية فيها افتراض مش متقال. لما تطلّعه للنور تقدر تشوف أنت مقتنع بيه أصلًا، وهل ينطبق على الحالة ولا لأ."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "You choose Bus A because it leaves first. The unstated premise may be that the first bus to leave also arrives first. Comparing routes and stopping times tests that premise.",
+          "ar": "اخترت الحافلة الأولى لأنها تغادر قبل غيرها. وقد تكون المقدمة المضمرة أن أول حافلة مغادرة أولها وصولًا أيضًا. تختبر مقارنة الطرق والتوقفات هذا الافتراض.",
+          "arz": "اخترت الأتوبيس الأول عشان هيمشي بدري. ممكن تكون مفترض إن اللي يمشي الأول يوصل الأول. قارن الطريق والوقفات عشان تختبر الافتراض."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Ask what would have to be true for your reason to support your choice.",
+          "ar": "اسأل عمّا يلزم صدقه حتى يدعم السبب اختيارك.",
+          "arz": "اسأل نفسك إيه اللي لازم يبقى صح عشان السبب ده يدعم اختيارك."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l3",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Why logic matters",
+      "ar": "أهمية المنطق",
+      "arz": "المنطق مهم ليه؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how logic separates support from persuasion."
+      ],
+      "ar": [
+        "تفسير كيف يميز المنطق بين السند والإقناع."
+      ],
+      "arz": [
+        "فرّق بين سبب بيدعم النتيجة وكلام بس بيشدّك."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An argument is easier to assess when its reasons and conclusion are stated separately. Logic helps you notice a missing link, a contradiction or evidence that supports a narrower claim than the speaker gives.",
+          "ar": "يسهل تقييم الحجة عند فصل أسبابها عن نتيجتها. ويساعد المنطق على كشف رابط مفقود أو تناقض أو دليل يؤيد ادعاء أضيق مما يقوله المتحدث.",
+          "arz": "الحجة أسهل في الفحص لما تفصل أسبابها عن نتيجتها. المنطق يخلّيك تاخد بالك لو فيه خطوة ناقصة أو تناقض أو دليل يثبت كلام أضيق من الكلام اللي اتقال."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "One well-attended club meeting does not establish that every meeting is popular. It supports a claim about that meeting and motivates collecting more evidence about the rest.",
+          "ar": "لا يثبت اجتماع واحد شهد حضورًا كبيرًا أن كل الاجتماعات رائجة. إنما يقدم دليلًا عن ذلك الاجتماع ويدعو إلى جمع بيانات عن بقية الاجتماعات.",
+          "arz": "اجتماع واحد اتملّى ناس مش دليل إن كل الاجتماعات عليها إقبال. الرقم يقول لك عن الاجتماع ده، ويفتح لك سؤال تجمع بيانات عن الباقي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Match the strength of the conclusion to the strength of the reasons.",
+          "ar": "اضبط قوة النتيجة على مقدار ما تسنده الأسباب.",
+          "arz": "ماتخلّيش النتيجة أكبر من اللي الأسباب تقدر تثبته."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l4",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "Causes of errors in thinking",
+      "ar": "عوامل الوقوع في أخطاء التفكير",
+      "arz": "إيه اللي بيوقّعنا في غلط التفكير؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify haste, emotion and bias in a judgment."
+      ],
+      "ar": [
+        "تحديد التسرع والعاطفة والتحيز في الحكم."
+      ],
+      "arz": [
+        "لاحظ إمتى الاستعجال أو المشاعر أو التحيّز بيغيّروا الحكم."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Rushing can make you decide before you have enough information. A strong feeling can make weak evidence seem stronger. Bias can make you look only for cases that support what you already think.",
+          "ar": "قد يحمل التسرع على اتخاذ القرار قبل توافر المعلومات. وقد تُظهر المشاعر القوية الدليل الضعيف أقوى مما هو، وقد يدفع التحيز إلى انتقاء الحالات التي تؤيد رأيًا سابقًا.",
+          "arz": "الاستعجال يخليك تحكم قبل ما تعرف كفاية. والمشاعر القوية ممكن تخلي دليل ضعيف يبان أقوى. والتحيّز يخليك تدوّر بس على اللي يؤيد رأيك من الأول."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student dislikes one proposal and reads only the comments against it. A fair check includes evidence for and against, with the same standards on both sides.",
+          "ar": "رفض طالب اقتراحًا فقرأ التعليقات المعارضة وحدها. يقتضي الفحص المنصف قراءة الأدلة المؤيدة والمعارضة بالمعايير نفسها.",
+          "arz": "طالب مش عاجبه اقتراح، فقرأ التعليقات اللي ضده بس. لو عايز يفحصه بعدل يقرا السند مع وضد ويحكم عليهم بنفس المقياس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Before deciding, name one piece of evidence that could change your mind.",
+          "ar": "قبل الحكم، حدد دليلًا واحدًا يمكن أن يغير رأيك.",
+          "arz": "قبل ما تحكم، قول إيه الدليل اللي لو ظهر ممكن يغيّر رأيك."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l5",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 5,
+    "title": {
+      "en": "Logic and language",
+      "ar": "المنطق واللغة",
+      "arz": "إزاي اللغة بتأثر في المنطق؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify an ambiguity before assessing an argument."
+      ],
+      "ar": [
+        "تحديد اللبس اللغوي قبل تقييم الحجة."
+      ],
+      "arz": [
+        "حدّد لو فيه كلمة ليها معنيين قبل ما تحكم على الحجة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Arguments are expressed in words, and one word can have several meanings. If a key word changes meaning between the premises and conclusion, its repetition can hide a break in the reasoning.",
+          "ar": "تُصاغ الحجج بالألفاظ، وقد يدل اللفظ الواحد على معانٍ متعددة. وإذا تغير معنى لفظ أساسي بين المقدمات والنتيجة، فقد يخفي تكراره انقطاع الاستدلال.",
+          "arz": "الحجج بنقولها بكلمات، ونفس الكلمة ممكن يبقى ليها كذا معنى. لو كلمة أساسية بدّلت معناها بين المقدمة والنتيجة، تكرارها ممكن يخبّي إن الاستدلال مش موصول."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The English word “light” can mean brightness or low weight; Arabic “عين” can mean an eye or a spring. Hearing the same word twice does not establish that it names the same thing.",
+          "ar": "قد تعني كلمة «عين» عضو الإبصار أو منبع الماء. ولا يثبت تكرار اللفظ مرتين أن مدلوله واحد في الموضعين.",
+          "arz": "كلمة «عين» ممكن تبقى العين اللي بنشوف بيها أو عين ماية. مجرد إن الكلمة اتقالت مرتين مش معناه إن المقصود نفس الحاجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Rewrite each use in unambiguous words and check whether the reasoning still works.",
+          "ar": "أعد صياغة كل استعمال بألفاظ واضحة ثم افحص بقاء الاستدلال سليمًا.",
+          "arz": "عبّر عن كل استعمال بكلام واضح وشوف الحجة لسه ماشية ولا لأ."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l6",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 6,
+    "title": {
+      "en": "Logical terms",
+      "ar": "الحدود المنطقية",
+      "arz": "الحدود جوّه القضية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify the subject and predicate terms in a statement."
+      ],
+      "ar": [
+        "تحديد حدي الموضوع والمحمول في قضية."
+      ],
+      "arz": [
+        "طلّع الموضوع والمحمول من الجملة الخبرية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In a categorical statement, the subject term names what the statement is about, and the predicate term names what is affirmed or denied of it. A term can contain several words. A term alone does not make a truth-evaluable claim.",
+          "ar": "في القضية الحملية يدل حد الموضوع على ما نتحدث عنه، ويدل حد المحمول على ما نثبته له أو ننفيه عنه. وقد يتألف الحد من عدة كلمات، ولا يفيد الحد وحده خبرًا نحكم عليه بالصدق أو الكذب.",
+          "arz": "في القضية الحملية الموضوع هو الحاجة اللي بنتكلم عنها، والمحمول هو اللي بنثبته أو ننفيه عنها. الحد ممكن يبقى أكتر من كلمة. الحد لوحده مش خبر تقدر تقول عليه صح أو غلط."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In “Some school clubs are volunteer groups,” the subject term is “school clubs” and the predicate term is “volunteer groups.” “Some” tells you how much of the subject class is being discussed.",
+          "ar": "في «بعض الأندية المدرسية مجموعات تطوعية» حد الموضوع «الأندية المدرسية» وحد المحمول «مجموعات تطوعية». وتحدد «بعض» القدر المقصود من أفراد الموضوع.",
+          "arz": "في «بعض الأندية المدرسية مجموعات تطوعية»، الموضوع «الأندية المدرسية»، والمحمول «مجموعات تطوعية». كلمة «بعض» بتقول بنتكلم عن قد إيه من الأندية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Identify the whole term rather than isolating one word from a phrase.",
+          "ar": "استخرج الحد كاملًا ولا تقتطع كلمة من العبارة.",
+          "arz": "خد الحد بكلامه كله، ماتقصّش كلمة لوحدها من التعبير."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l7",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 7,
+    "title": {
+      "en": "Intension and extension",
+      "ar": "المفهوم والماصدق",
+      "arz": "معنى الحد والحاجات اللي ينطبق عليها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish properties of a term from the things it applies to."
+      ],
+      "ar": [
+        "تمييز خصائص المفهوم من الأفراد الذين ينطبق عليهم."
+      ],
+      "arz": [
+        "فرّق بين صفات الكلمة والحاجات اللي تنطبق عليها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The intension of a term is what its meaning requires; the extension is the things that fit it. Adding a restrictive property can narrow the extension: “red notebook” applies only to notebooks that are red.",
+          "ar": "مفهوم الحد هو الصفات التي يحملها معناه، وماصدقه هو الأفراد الذين ينطبق عليهم. وقد يؤدي إضافة صفة مقيّدة إلى تضييق الماصدق؛ فحد «دفتر أحمر» لا ينطبق إلا على الدفاتر الحمراء.",
+          "arz": "المفهوم هو الصفات اللي المعنى بيطلبها، والماصدق هو الحاجات اللي ينطبق عليها الحد. لو زوّدت صفة بتقيّد المعنى ممكن تقلّل الحاجات اللي ينطبق عليها: «دفتر أحمر» مش أي دفتر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Every square is a rectangle, but it also has four equal sides. Adding that condition to “rectangle” leaves only the squares. An extra condition already guaranteed by a term may leave its extension unchanged.",
+          "ar": "كل مربع مستطيل وله أيضًا أربعة أضلاع متساوية. إضافة الشرط إلى «مستطيل» تُبقي المربعات فقط. أما الشرط المتحقق أصلًا في كل أفراد الحد فقد لا يغير ماصدقه.",
+          "arz": "كل مربع مستطيل، بس كمان أضلاعه الأربعة قد بعض. زوّد الشرط ده على «مستطيل» هيفضل المربعات بس. لكن لو الشرط موجود أصلًا في كل الحالات مش لازم العدد يتغيّر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Ask “what characteristics?” for intension and “which things?” for extension.",
+          "ar": "اسأل «ما الصفات؟» للمفهوم و«ما الأفراد المنطبق عليهم؟» للماصدق.",
+          "arz": "في المفهوم اسأل الصفات إيه، وفي الماصدق اسأل الكلام بينطبق على مين أو إيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l7.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l8",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 8,
+    "title": {
+      "en": "Logical propositions",
+      "ar": "القضايا المنطقية",
+      "arz": "الجمل اللي ينفع نحكم بصدقها أو كذبها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognize propositions and classify simple categorical forms."
+      ],
+      "ar": [
+        "التعرف على القضايا وتصنيف صورها الحملية البسيطة."
+      ],
+      "arz": [
+        "حدّد الجملة الخبرية ونوعها لو بتتكلم عن كل الفئة أو جزء منها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A proposition makes a claim that can be true or false. Questions and commands do not normally make that sort of claim. A categorical proposition can use a universal or particular quantity (“all” or “some”), and it can affirm or deny membership.",
+          "ar": "تتضمن القضية خبرًا يقبل الصدق أو الكذب. ولا يؤدي السؤال أو الأمر عادة وظيفة الإخبار تلك. وقد تكون القضية الحملية كلية أو جزئية في الكم، وموجبة أو سالبة في الكيف.",
+          "arz": "القضية بتقول خبر ينفع يبقى صح أو غلط. السؤال والأمر في العادة مش بيقولوا خبر من النوع ده. القضية الحملية ممكن تكون عن كل المجموعة أو بعضها، وممكن تثبت صفة أو تنفيها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "“Some bags are not waterproof” is particular because it says “some,” and negative because it denies being waterproof. “No bags are waterproof” is universal and negative. The first claim is weaker than the second when bags exist.",
+          "ar": "«بعض الحقائب ليست مقاومة للماء» قضية جزئية لقولها «بعض»، وسالبة لنفيها مقاومة الماء. و«لا حقيبة مقاومة للماء» كلية سالبة. الأولى أضعف من الثانية عند وجود الحقائب.",
+          "arz": "«بعض الشنط مش مقاومة للماية» جزئية عشان فيها «بعض»، وسالبة عشان بتنفي الصفة. «ولا شنطة مقاومة للماية» كلية سالبة. لو فيه شنط، الكلام الأول بيقول أقل من التاني."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Classify quantity and polarity separately; a negative statement can still be universal.",
+          "ar": "حدّد الكم والكيف كلًّا على حدة؛ فقد تكون القضية سالبة وكلية معًا.",
+          "arz": "شوف الكم لوحده وبعدين الإثبات أو النفي لوحده. ممكن القضية تبقى سالبة وكلية سوا."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l8.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l9",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 9,
+    "title": {
+      "en": "Definition of inference",
+      "ar": "تعريف الاستدلال",
+      "arz": "يعني إيه استدلال؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify premises and conclusion in a short argument."
+      ],
+      "ar": [
+        "تحديد المقدمات والنتيجة في حجة قصيرة."
+      ],
+      "arz": [
+        "طلّع المقدمات والنتيجة من حجة قصيرة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Inference moves from accepted or proposed reasons to a conclusion. The reasons are premises. In deduction the claim is that the conclusion must follow; other inferences can support a conclusion without guaranteeing it.",
+          "ar": "ينتقل الاستدلال من أسباب مقبولة أو مفترضة إلى نتيجة. وتسمى الأسباب مقدمات. وفي الاستنباط يُدّعى لزوم النتيجة، بينما قد تؤيد استدلالات أخرى نتيجتها دون أن تضمنها.",
+          "arz": "الاستدلال بينقلك من أسباب قبلتها أو افترضتها لنتيجة. الأسباب دي اسمها مقدمات. في الاستنباط المفروض النتيجة تبقى لازمة، لكن فيه استدلال بيدعم النتيجة من غير ما يضمنها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "All books on this shelf are library copies. This atlas is on the shelf. Therefore it is a library copy. The first two sentences support the last; moving the conclusion to the beginning would not change its role.",
+          "ar": "كل الكتب على هذا الرف نسخ للمكتبة، وهذا الأطلس على الرف؛ إذن هو من نسخ المكتبة. تسند الجملتان الأوليان الأخيرة، ولا يتغير دور النتيجة إذا قُدمت في الكلام.",
+          "arz": "كل الكتب على الرف ده نسخ المكتبة. الأطلس ده على الرف، يبقى نسخة المكتبة. الجملتين الأولانيين بيسندوا التالتة، ولو قلت النتيجة الأول دورها مش هيتغيّر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "“Therefore” is a clue, not a substitute for checking which claim the other sentences support.",
+          "ar": "لفظ «إذن» قرينة لا بديل عن تحديد القضية التي تسندها الجمل الأخرى.",
+          "arz": "كلمة «إذن» علامة، بس برضه شوف أنهي كلام الجمل التانية بتدعمه."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l9.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l10",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 10,
+    "title": {
+      "en": "Direct inference",
+      "ar": "الاستدلال المباشر",
+      "arz": "استدلال من مقدمة واحدة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use contradictory forms and recognize the existence assumption in the traditional square."
+      ],
+      "ar": [
+        "استخدام صور التناقض وفهم شرط الوجود في مربع التقابل التقليدي."
+      ],
+      "arz": [
+        "استخدم القضايا المتناقضة وخد بالك من افتراض الوجود في مربع التقابل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Direct inference draws a conclusion from one premise. In the traditional square of opposition, “All S are P” contradicts “Some S are not P,” and “No S are P” contradicts “Some S are P.” Contradictories cannot both be true and cannot both be false.",
+          "ar": "ينطلق الاستدلال المباشر من مقدمة واحدة. وفي مربع التقابل تتناقض «كل س هي ص» مع «بعض س ليست ص»، وتتـناقض «لا شيء من س هو ص» مع «بعض س هي ص». لا تصدق المتناقضتان معًا ولا تكذبان معًا.",
+          "arz": "الاستدلال المباشر بيبدأ بمقدمة واحدة. في مربع التقابل «كل س من ص» عكسها بالتناقض «بعض س مش من ص»، و«ولا واحدة من س من ص» عكسها «بعض س من ص». المتناقضتين مينفعش الاتنين صح ولا الاتنين غلط."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If it is false that all bags have zips, there is at least one bag without a zip. The traditional move from “All S are P” to “Some S are P” also needs the assumption that there is at least one S. With no S, the universal claim alone gives no existing example.",
+          "ar": "إذا كذبت «كل الحقائب مزودة بسحّاب»، فهناك حقيبة واحدة على الأقل بلا سحّاب. أما الانتقال في المربع التقليدي من «كل س هي ص» إلى «بعض س هي ص» فيفترض وجود فرد من س. وإذا خلا الموضوع من الأفراد فلا تثبت القضية الكلية بمفردها وجود مثال.",
+          "arz": "لو «كل الشنط فيها سوستة» طلعت غلط، يبقى فيه شنطة واحدة على الأقل من غير سوستة. وفي المربع التقليدي لو عايز تطلع «بعض س من ص» من «كل س من ص»، لازم تفترض إن فيه س أصلًا. الجملة الكلية لوحدها ماتثبتش إن فيه مثال موجود."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "“Not all” means “some are not,” not “none.”",
+          "ar": "تعني «ليس الكل» أن بعض الأفراد لا يتصفون، ولا تعني نفي الصفة عن الجميع.",
+          "arz": "«مش كلهم» يعني فيه على الأقل واحد مش كده، مش إن ولا واحد كده."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l10.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "phil.sec1.u2.l11",
+    "subjectId": "philosophy-and-logic",
+    "gradeId": "secondary-1",
+    "unitId": "phil.sec1.u2",
+    "sortOrder": 11,
+    "title": {
+      "en": "Indirect inference: syllogism",
+      "ar": "الاستدلال غير المباشر (القياس)",
+      "arz": "القياس: استدلال بمقدمتين"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify the middle term and test a simple syllogism."
+      ],
+      "ar": [
+        "تحديد الحد الأوسط واختبار قياس بسيط."
+      ],
+      "arz": [
+        "طلّع الحد الأوسط واختبر قياس بسيط."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A categorical syllogism uses two premises to link two terms by a middle term. The middle term appears in both premises and not in the conclusion. A repeated middle term is not enough: the premises must make it possible to connect the right classes.",
+          "ar": "يربط القياس الحملي حدين بواسطة حد أوسط في مقدمتين. ويظهر الحد الأوسط في المقدمتين دون النتيجة. ولا يكفي تكراره؛ إذ يجب أن تتيح المقدمتان ربط الفئتين المقصودتين.",
+          "arz": "القياس الحملي بيربط حدين عن طريق حد أوسط في مقدمتين. الحد الأوسط موجود في المقدمتين ومش في النتيجة. مجرد تكراره مش كفاية، لازم المقدمتين يربطوا الفئات المطلوبة فعلًا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "All swallows are birds. All birds are animals. Therefore all swallows are animals. Here “birds” is the middle term. But from “all swallows are birds” and “all sparrows are birds,” you cannot infer “all swallows are sparrows”: both classes can be different parts of the bird class.",
+          "ar": "كل طيور السنونو طيور، وكل الطيور حيوانات، إذن كل طيور السنونو حيوانات. الحد الأوسط «الطيور». ولكن من كون السنونو والعصافير طيورًا لا يلزم أن كل سنونو عصفور؛ فقد تكون الفئتان جزأين مختلفين من فئة الطيور.",
+          "arz": "السنونو كله من الطيور، والطيور كلها حيوانات، يبقى السنونو كله حيوانات. «الطيور» الحد الأوسط. بس لو السنونو والعصافير الاتنين طيور، ده مايخلّيش كل سنونو عصفور: ممكن يبقوا مجموعتين مختلفتين جوّه الطيور."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Try sketching class circles to see if the premises allow a false conclusion.",
+          "ar": "جرّب رسم دوائر للفئات كي ترى هل تسمح المقدمات بنتيجة كاذبة.",
+          "arz": "ارسم دواير للفئات وشوف ينفع المقدمات تصح والنتيجة تطلع غلط ولا لأ."
+        }
+      }
+    ],
+    "quizIds": [
+      "phil.sec1.u2.l11.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

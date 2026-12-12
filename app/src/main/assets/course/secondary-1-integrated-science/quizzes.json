@@ -1,0 +1,2298 @@
+[
+  {
+    "id": "is.sec1.u1.l1.quiz",
+    "lessonId": "is.sec1.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where is most of the planet's fresh water?",
+          "ar": "أين يوجد معظم الماء العذب على الكوكب؟",
+          "arz": "معظم الماية العذبة على الكوكب فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "In rivers and lakes",
+              "ar": "في الأنهار والبحيرات",
+              "arz": "في الأنهار والبحيرات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In ice and underground stores",
+              "ar": "في الجليد والمخازن الجوفية",
+              "arz": "في الجليد والمخازن الجوفية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "In the atmosphere",
+              "ar": "في الغلاف الجوي",
+              "arz": "في الغلاف الجوي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "In the oceans",
+              "ar": "في المحيطات",
+              "arz": "في المحيطات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Rivers and lakes hold only a small share; ice and groundwater hold most of the fresh water.",
+          "ar": "الأنهار والبحيرات تحمل نسبة صغيرة؛ والجليد والمياه الجوفية تحمل معظم العذب.",
+          "arz": "الأنهار والبحيرات شايلة نسبة صغيرة؛ والجليد والماية الجوفية شايلين معظم العذب."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the renewable flow of water?",
+          "ar": "ما التدفق المتجدد للماء؟",
+          "arz": "التدفق المتجدد للماية إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The total water stored on Earth",
+              "ar": "الماء الكلي المخزون على الأرض",
+              "arz": "الماية الكلية المتخزنة على الأرض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The part the water cycle replaces each year",
+              "ar": "الجزء الذي تعوّضه دورة الماء كل عام",
+              "arz": "الجزء اللي دورة الماية بتعوّضه كل سنة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Water frozen in glaciers",
+              "ar": "الماء المتجمد في الأنهار الجليدية",
+              "arz": "الماية المتجمدة في المثلجات"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Water in the oceans",
+              "ar": "الماء في المحيطات",
+              "arz": "الماية في المحيطات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The flow is annual renewal by rain, river flow and recharge, and it is what a year's use depends on.",
+          "ar": "التدفق هو التجدد السنوي بالأمطار وجريان الأنهار والتغذية، وهو ما يعتمد عليه استخدام السنة.",
+          "arz": "التدفق هو التجدد السنوي بالأمطار وجريان الأنهار والتغذية، وهو اللي استخدام السنة بيعتمد عليه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is pumping groundwater faster than it refills a problem?",
+          "ar": "لماذا يُعد ضخ المياه الجوفية أسرع من إعادة تعبئتها مشكلة؟",
+          "arz": "ليه ضخ الماية الجوفية أسرع من إعادة تعبئتها مشكلة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because groundwater is salt water",
+              "ar": "لأن المياه الجوفية مالحة",
+              "arz": "لأن الماية الجوفية مالحة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it spends a stock rather than using a flow",
+              "ar": "لأنه ينفق مخزونًا لا يستخدم تدفقًا",
+              "arz": "لأنه بيصرف مخزون مش بيستخدم تدفق"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it cools the ground",
+              "ar": "لأنه يبرد الأرض",
+              "arz": "لأنه بيبرّد الأرض"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it has no effect",
+              "ar": "لأنه بلا أثر",
+              "arz": "لأنه مفيش له أثر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Once extraction exceeds recharge, the store shrinks and future years inherit the loss.",
+          "ar": "حين يتجاوز السحب إعادة التغذية يتقلص المخزون وترث السنوات القادمة الخسارة.",
+          "arz": "لما السحب يعدي إعادة التغذية المخزون بيقل والسنين الجاية بترث الخسارة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u1.l2.quiz",
+    "lessonId": "is.sec1.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is a water molecule polar?",
+          "ar": "لماذا يكون جزيء الماء قطبيًّا؟",
+          "arz": "جزيء الماية قطبي ليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it contains oxygen only",
+              "ar": "لأنه يحتوي أكسجين فقط",
+              "arz": "لأنه فيه أكسجين بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because charge is unevenly shared between oxygen and hydrogen",
+              "ar": "لأن الشحنة موزعة بشكل غير متساوٍ بين الأكسجين والهيدروجين",
+              "arz": "لأن الشحنة متوزعة مش بالتساوي بين الأكسجين والهيدروجين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it is heavier than air",
+              "ar": "لأنه أثقل من الهواء",
+              "arz": "لأنه أتقل من الهوا"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it boils at 100 degrees",
+              "ar": "لأنه يغلي عند 100 درجة",
+              "arz": "لأنه بيغلي عند 100 درجة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The oxygen end is slightly negative and the hydrogen ends slightly positive, which is what polarity means.",
+          "ar": "طرف الأكسجين سالب قليلًا وأطراف الهيدروجين موجبة قليلًا، وهذا معنى القطبية.",
+          "arz": "طرف الأكسجين سالب شوية وأطراف الهيدروجين موجبة شوية، وده معنى القطبية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does salt dissolve in water but oil does not?",
+          "ar": "لماذا يذوب الملح في الماء ولا يذوب الزيت؟",
+          "arz": "ليه الملح بيذوب في الماية والزيت لأ؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because salt is heavier",
+              "ar": "لأن الملح أثقل",
+              "arz": "لأن الملح أتقل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because water's charged ends surround the ions, while oil is non-polar",
+              "ar": "لأن أطراف الماء المشحونة تحيط بالأيونات بينما الزيت غير قطبي",
+              "arz": "لأن أطراف الماية المشحونة بتحيط بالأيونات بينما الزيت مش قطبي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because oil is hotter",
+              "ar": "لأن الزيت أسخن",
+              "arz": "لأن الزيت أسخن"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because salt is a gas",
+              "ar": "لأن الملح غاز",
+              "arz": "لأن الملح غاز"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Ions are pulled from the crystal by water molecules; a non-polar substance has nothing to attract it.",
+          "ar": "تُنتزع الأيونات من البلورة بجزيئات الماء؛ والمادة غير القطبية لا شيء يجذبها.",
+          "arz": "الأيونات بتتشال من البلورة بجزيئات الماية؛ والمادة غير القطبية مفيش حاجة بتجذبها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens to water's pH when carbon dioxide dissolves in it?",
+          "ar": "ماذا يحدث للأس الهيدروجيني للماء عند ذوبان ثاني أكسيد الكربون فيه؟",
+          "arz": "بيحصل إيه للأس الهيدروجيني للماية لما ثاني أكسيد الكربون يذوب فيها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It becomes more acidic",
+              "ar": "يصبح أكثر حمضية",
+              "arz": "بيبقى حمضي أكتر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It becomes more alkaline",
+              "ar": "يصبح أكثر قلوية",
+              "arz": "بيبقى قلوي أكتر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays at seven",
+              "ar": "يبقى عند سبعة",
+              "arz": "بيفضل سبعة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It becomes zero",
+              "ar": "يصبح صفرًا",
+              "arz": "بيبقى صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Carbon dioxide forms carbonic acid, so the water becomes slightly acidic.",
+          "ar": "يكوّن ثاني أكسيد الكربون حمض الكربونيك، فيصبح الماء حمضيًّا قليلًا.",
+          "arz": "ثاني أكسيد الكربون بيكوّن حمض الكربونيك، فالماية بتبقى حمضية شوية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u1.l3.quiz",
+    "lessonId": "is.sec1.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does ice float on water?",
+          "ar": "لماذا يطفو الجليد على الماء؟",
+          "arz": "الجليد بيطفو على الماية ليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because ice is heavier",
+              "ar": "لأن الجليد أثقل",
+              "arz": "لأن الجليد أتقل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because ice is less dense than liquid water",
+              "ar": "لأن الجليد أقل كثافة من الماء السائل",
+              "arz": "لأن الجليد كثافته أقل من الماية السايلة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because ice contains air only",
+              "ar": "لأن الجليد هواء فقط",
+              "arz": "لأن الجليد هوا بس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because water is salty",
+              "ar": "لأن الماء مالح",
+              "arz": "لأن الماية مالحة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Freezing expands water, so a given volume of ice has less mass than the same volume of liquid.",
+          "ar": "التجمد يمدد الماء، فحجم معين من الجليد كتلته أقل من الحجم نفسه من السائل.",
+          "arz": "التجمد بيمدد الماية، فحجم معين من الجليد كتلته أقل من نفس الحجم سايل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why are coastal cities milder than inland ones?",
+          "ar": "لماذا تكون المدن الساحلية ألطف من الداخلية؟",
+          "arz": "ليه المدن الساحلية ألطف من الداخلية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because they are closer to the equator",
+              "ar": "لأنها أقرب إلى خط الاستواء",
+              "arz": "لأنها أقرب لخط الاستواء"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because water warms and cools slowly, moderating the air",
+              "ar": "لأن الماء يدفأ ويبرد ببطء فيعتدل الهواء",
+              "arz": "لأن الماية بتدفى وبتبرد بالراحة فالهوا بيعتدل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because they have more rain",
+              "ar": "لأنها أكثر مطرًا",
+              "arz": "لأنها أكتر مطر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because sea water is salt",
+              "ar": "لأن ماء البحر مالح",
+              "arz": "لأن ماية البحر مالحة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A high specific heat means a large heat change produces a small temperature change, which stabilises the air nearby.",
+          "ar": "الحرارة النوعية المرتفعة تعني أن تغيرًا حراريًّا كبيرًا ينتج تغيرًا صغيرًا في الحرارة، فيستقر الهواء القريب.",
+          "arz": "الحرارة النوعية العالية معناها تغيير حراري كبير بيطلع تغيير صغير في الحرارة، فالهوا القريب بيستقر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What causes surface tension?",
+          "ar": "ما سبب التوتر السطحي؟",
+          "arz": "سبب التوتر السطحي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Molecules at the surface are pulled inward by their neighbours",
+              "ar": "جزيئات السطح تُشد إلى الداخل بجيرانها",
+              "arz": "جزيئات السطح بتتشد لجوه بجيرانها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The water is cold",
+              "ar": "الماء بارد",
+              "arz": "الماية باردة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Salt is dissolved",
+              "ar": "الملح ذائب",
+              "arz": "الملح دايب"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Air pressure is zero",
+              "ar": "ضغط الهواء صفر",
+              "arz": "ضغط الهوا صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A molecule at the surface has neighbours below but none above, so the net pull is inward and the surface tightens.",
+          "ar": "جزيء السطح له جيران تحته ولا شيء فوقه، فمحصلة الشد إلى الداخل ويتشد السطح.",
+          "arz": "جزيء السطح ليه جيران تحته ومفيش حاجة فوقه، فمحصلة الشد لجوه والسطح بيتشد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u1.l4.quiz",
+    "lessonId": "is.sec1.u1.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In salt water, what is the solvent?",
+          "ar": "في الماء المالح، ما المذيب؟",
+          "arz": "في الماية المالحة، المذيب إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Salt",
+              "ar": "الملح",
+              "arz": "الملح"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Water",
+              "ar": "الماء",
+              "arz": "الماية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Both equally",
+              "ar": "الاثنان بالتساوي",
+              "arz": "الاتنين بالتساوي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Neither",
+              "ar": "لا شيء",
+              "arz": "ولا واحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The substance present in the larger amount and doing the dissolving is the solvent, here water.",
+          "ar": "المادة الموجودة بكمية أكبر والتي تُذيب هي المذيب، وهي هنا الماء.",
+          "arz": "المادة الموجودة بكمية أكبر واللي بتذيب هي المذيب، وهي هنا الماية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a saturated solution mean?",
+          "ar": "ماذا يعني المحلول المشبع؟",
+          "arz": "المحلول المشبع معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It contains no solute",
+              "ar": "لا يحتوي مذابًا",
+              "arz": "مافيهوش مذاب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "No more solute will dissolve at that temperature",
+              "ar": "لا يذوب مزيد من المذاب عند تلك الحرارة",
+              "arz": "مفيش مذاب زيادة بيدوب عند الحرارة دي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is frozen",
+              "ar": "إنه متجمد",
+              "arz": "إنه متجمد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It is pure water",
+              "ar": "إنه ماء نقي",
+              "arz": "إنه ماية نقية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Saturation is a limit at a given temperature; warming the solution usually raises that limit.",
+          "ar": "التشبع حد عند حرارة معينة؛ وتدفئة المحلول ترفع ذلك الحد عادة.",
+          "arz": "التشبع حد عند حرارة معينة؛ وتدفية المحلول بترفع الحد ده عادة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What moves during osmosis?",
+          "ar": "ما الذي ينتقل في التناضح؟",
+          "arz": "إيه اللي بينتقل في التناضح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Water across a partially permeable membrane",
+              "ar": "الماء عبر غشاء منفذ جزئيًّا",
+              "arz": "الماية عبر غشاء منفذ جزئيًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Any particles in any direction",
+              "ar": "أي جزيئات في أي اتجاه",
+              "arz": "أي جزيئات في أي اتجاه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Salt only",
+              "ar": "الملح فقط",
+              "arz": "الملح بس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Heat only",
+              "ar": "الحرارة فقط",
+              "arz": "الحرارة بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Osmosis is water movement through a membrane that blocks the solute, towards the more concentrated side.",
+          "ar": "التناضح حركة ماء عبر غشاء يحجب المذاب، نحو الجانب الأعلى تركيزًا.",
+          "arz": "التناضح حركة ماية عبر غشاء بيحجب المذاب، ناحية الجانب الأعلى تركيز."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u1.l5.quiz",
+    "lessonId": "is.sec1.u1.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is water called the medium of life processes?",
+          "ar": "لماذا يسمى الماء وسط العمليات الحيوية؟",
+          "arz": "ليه الماية بتتسمى وسط العمليات الحيوية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it is colourless",
+              "ar": "لأنه عديم اللون",
+              "arz": "لأنه ملهوش لون"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because reactions happen in it and its dissolved substances",
+              "ar": "لأن التفاعلات تحدث فيه وفي مواده الذائبة",
+              "arz": "لأن التفاعلات بتحصل فيه وفي مواده الدايبة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it freezes",
+              "ar": "لأنه يتجمد",
+              "arz": "لأنه بيتجمد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it is heavy",
+              "ar": "لأنه ثقيل",
+              "arz": "لأنه تقيل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It dissolves reactants and lets them meet, so cell chemistry can proceed.",
+          "ar": "إنه يذيب المتفاعلات ويتيح لها اللقاء، فتسير كيمياء الخلية.",
+          "arz": "إنه بيذيب المتفاعلات وبيخليها تتقابل، فكيميا الخلية بتمشي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does sweating cool a body?",
+          "ar": "كيف يبرد التعرق الجسم؟",
+          "arz": "العرق بيبرّد الجسم إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By adding salt",
+              "ar": "بإضافة الملح",
+              "arz": "بيضيف ملح"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "By evaporation carrying heat away",
+              "ar": "بالتبخر الذي يحمل الحرارة بعيدًا",
+              "arz": "بالتبخر اللي بيشيل الحرارة بعيد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By freezing the skin",
+              "ar": "بتجميد الجلد",
+              "arz": "بيجمّد الجلد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "By increasing body heat",
+              "ar": "بزيادة حرارة الجسم",
+              "arz": "بيزوّد حرارة الجسم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Evaporating water takes energy from the surface, so the surface loses heat.",
+          "ar": "الماء المتبخر يأخذ طاقة من السطح، فيفقد السطح حرارة.",
+          "arz": "الماية المتبخرة بتاخد طاقة من السطح، فالسطح بيفقد حرارة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which process moves water and minerals up a plant?",
+          "ar": "أي عملية ترفع الماء والأملاح في النبات؟",
+          "arz": "أنهي عملية بترفع الماية والأملاح في النبات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Transpiration and xylem transport",
+              "ar": "النتح والنقل في الخشب",
+              "arz": "النتح والنقل في الخشب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Osmosis into the soil",
+              "ar": "التناضح إلى التربة",
+              "arz": "التناضح للتربة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Diffusion through the roots only",
+              "ar": "الانتشار في الجذور فقط",
+              "arz": "الانتشار في الجذور بس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Evaporation from the roots",
+              "ar": "التبخر من الجذور",
+              "arz": "التبخر من الجذور"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Water is pulled up the xylem as transpiration from the leaves lowers pressure at the top.",
+          "ar": "يُسحب الماء في الخشب حين يخفض النتح من الأوراق الضغط عند القمة.",
+          "arz": "الماية بتتسحب في الخشب لما النتح من الأوراق بيقلل الضغط عند القمة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u1.l6.quiz",
+    "lessonId": "is.sec1.u1.l6",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is an adaptation?",
+          "ar": "ما التكيف؟",
+          "arz": "التكيف إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A behaviour learned in a lifetime",
+              "ar": "سلوك يُتعلم في العمر",
+              "arz": "سلوك بيتعلم في العمر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "An inherited feature that improves survival in an environment",
+              "ar": "سمة موروثة تحسّن البقاء في بيئة",
+              "arz": "سمة موروثة بتحسّن البقاء في بيئة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A change in the weather",
+              "ar": "تغير في الطقس",
+              "arz": "تغيير في الطقس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A type of pollution",
+              "ar": "نوع من التلوث",
+              "arz": "نوع من التلوث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It is inherited and it improves survival in a particular environment, which is what makes it an adaptation.",
+          "ar": "إنها موروثة وتحسّن البقاء في بيئة معينة، وهذا ما يجعلها تكيفًا.",
+          "arz": "هي موروثة وبتحسّن البقاء في بيئة معينة، وده اللي بيخليها تكيف."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why do fish need gills rather than lungs?",
+          "ar": "لماذا تحتاج الأسماك خياشيم لا رئات؟",
+          "arz": "ليه السمك محتاج خياشيم مش رئات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because water holds less oxygen than air",
+              "ar": "لأن الماء يحمل أكسجينًا أقل من الهواء",
+              "arz": "لأن الماية بتحمل أكسجين أقل من الهوا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because water is salty",
+              "ar": "لأن الماء مالح",
+              "arz": "لأن الماية مالحة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because fish are cold",
+              "ar": "لأن الأسماك باردة",
+              "arz": "لأن السمك بارد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because lungs are too small",
+              "ar": "لأن الرئات صغيرة جدًّا",
+              "arz": "لأن الرئات صغيرة جدًا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A dense medium with little oxygen needs a large thin exchange surface and a steady flow, which gills provide.",
+          "ar": "الوسط الكثيف قليل الأكسجين يحتاج سطح تبادل واسعًا رقيقًا وتدفقًا ثابتًا، وهو ما توفره الخياشيم.",
+          "arz": "الوسط الكثيف قليل الأكسجين محتاج سطح تبادل واسع رقيق وتدفق ثابت، وده اللي الخياشيم بتوفره."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why are most aquatic organisms limited to one salinity range?",
+          "ar": "لماذا تقتصر معظم الكائنات المائية على مدى ملوحة واحد؟",
+          "arz": "ليه أغلب الكائنات المائية محدودة بمدى ملوحة واحد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because osmoregulation costs energy",
+              "ar": "لأن التنظيم الأسموزي يستهلك طاقة",
+              "arz": "لأن التنظيم الأسموزي بيستهلك طاقة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because salt is poisonous",
+              "ar": "لأن الملح سام",
+              "arz": "لأن الملح سام"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because water is cold",
+              "ar": "لأن الماء بارد",
+              "arz": "لأن الماية باردة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because they cannot swim",
+              "ar": "لأنها لا تستطيع السباحة",
+              "arz": "لأنها ماتعرفش تعوم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Balancing water and salt against the surroundings costs energy, so each species is tuned to a range it can afford.",
+          "ar": "موازنة الماء والملح مع المحيط تستهلك طاقة، فكل نوع مضبوط على مدى يستطيع تحمله.",
+          "arz": "موازنة الماية والملح مع المحيط بتستهلك طاقة، فكل نوع متظبط على مدى يقدر عليه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u1.l7.quiz",
+    "lessonId": "is.sec1.u1.l7",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does warm water hold less oxygen?",
+          "ar": "لماذا يحمل الماء الدافئ أكسجينًا أقل؟",
+          "arz": "ليه الماية الدافية بتحمل أكسجين أقل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because gases are less soluble as temperature rises",
+              "ar": "لأن ذوبان الغازات يقل بارتفاع الحرارة",
+              "arz": "لأن ذوبان الغازات بيقل لما الحرارة تعلى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because warm water is saltier",
+              "ar": "لأن الماء الدافئ أكثر ملوحة",
+              "arz": "لأن الماية الدافية أملح"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because plants stop growing",
+              "ar": "لأن النباتات تتوقف عن النمو",
+              "arz": "لأن النباتات بتوقف النمو"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because oxygen is heavier",
+              "ar": "لأن الأكسجين أثقل",
+              "arz": "لأن الأكسجين أتقل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Solubility of gases falls with temperature, so a hot summer lowers dissolved oxygen exactly when fish need more.",
+          "ar": "ذوبان الغازات يقل بالحرارة، فالصيف الحار يخفض الأكسجين الذائب وقت حاجة الأسماك إليه.",
+          "arz": "ذوبان الغازات بيقل بالحرارة، فالصيف الحر بيقلل الأكسجين الدايب وقت حاجة السمك ليه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the correct order in eutrophication?",
+          "ar": "ما الترتيب الصحيح في الإثراء الغذائي؟",
+          "arz": "الترتيب الصح في الإثراء الغذائي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nutrients, algal growth, death, decomposition, oxygen loss",
+              "ar": "مغذيات، نمو طحلبي، موت، تحلل، فقد أكسجين",
+              "arz": "مغذيات، نمو طحلبي، موت، تحلل، فقد أكسجين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Oxygen loss, then nutrients",
+              "ar": "فقد أكسجين ثم مغذيات",
+              "arz": "فقد أكسجين وبعدين مغذيات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Death, then algal growth",
+              "ar": "موت ثم نمو طحلبي",
+              "arz": "موت وبعدين نمو طحلبي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Decomposition, then nutrients",
+              "ar": "تحلل ثم مغذيات",
+              "arz": "تحلل وبعدين مغذيات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Nutrients trigger the growth; the oxygen loss comes last, from bacteria decomposing the dead algae.",
+          "ar": "المغذيات تبدأ النمو؛ وفقد الأكسجين يأتي أخيرًا من تحلل البكتيريا للطحالب الميتة.",
+          "arz": "المغذيات بتبدأ النمو؛ وفقد الأكسجين بييجي آخر من تحلل البكتيريا للطحالب الميتة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does acid rain lower the pH of a lake?",
+          "ar": "كيف يخفض المطر الحمضي الأس الهيدروجيني للبحيرة؟",
+          "arz": "المطر الحمضي بيقلل الأس الهيدروجيني للبحيرة إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By adding sulfur and nitrogen oxides that form acids in water",
+              "ar": "بإضافة أكاسيد الكبريت والنيتروجين التي تكوّن أحماضًا في الماء",
+              "arz": "بيضيف أكاسيد كبريت ونيتروجين بتكوّن أحماض في الماية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "By heating the water",
+              "ar": "بتسخين الماء",
+              "arz": "بتسخين الماية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By removing carbonates",
+              "ar": "بإزالة الكربونات",
+              "arz": "بيشيل الكربونات"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "By adding oxygen",
+              "ar": "بإضافة الأكسجين",
+              "arz": "بيضيف أكسجين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The oxides dissolve into acids, and the lake's rocks neutralise them only up to a limit.",
+          "ar": "تذوب الأكاسيد أحماضًا، وصخور البحيرة تعادلها إلى حد فقط.",
+          "arz": "الأكاسيد بتذوب أحماض، وصخور البحيرة بتعادلها لحد بس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u1.l8.quiz",
+    "lessonId": "is.sec1.u1.l8",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the photic zone?",
+          "ar": "ما المنطقة المضيئة؟",
+          "arz": "المنطقة المضيئة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The deepest part of the lake",
+              "ar": "أعمق جزء من البحيرة",
+              "arz": "أعمق جزء في البحيرة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The layer with enough light for photosynthesis",
+              "ar": "الطبقة التي فيها ضوء كافٍ للبناء الضوئي",
+              "arz": "الطبقة اللي فيها ضوء كفاية للبناء الضوئي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The surface film",
+              "ar": "الغشاء السطحي",
+              "arz": "الغشاء السطحي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The bottom sediment",
+              "ar": "الرواسب القاعية",
+              "arz": "الرواسب في القاع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It is defined by a light threshold that allows photosynthesis, and its depth sets where plants can grow.",
+          "ar": "تُعرَّف بحد ضوئي يتيح البناء الضوئي، وعمقها يحدد أين تنمو النباتات.",
+          "arz": "بتتعرف بحد ضوئي بيسمح بالبناء الضوئي، وعمقها بيحدد النباتات بتنمو فين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does turbidity affect rooted plants?",
+          "ar": "كيف تؤثر العكارة في النباتات المثبتة؟",
+          "arz": "العكارة بتأثر في النباتات المثبتة إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It gives them more light",
+              "ar": "تمنحها ضوءًا أكثر",
+              "arz": "بتديها ضوء أكتر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It makes the photic zone shallower so they receive less light",
+              "ar": "تجعل المنطقة المضيئة أقل عمقًا فتستقبل ضوءًا أقل",
+              "arz": "بتخلي المنطقة المضيئة أقل عمق فبتاخد ضوء أقل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It adds oxygen",
+              "ar": "تضيف أكسجينًا",
+              "arz": "بتضيف أكسجين"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It has no effect",
+              "ar": "لا أثر لها",
+              "arz": "مفيش لها أثر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Scattering near the surface absorbs the light before it reaches the bottom.",
+          "ar": "التشتت قرب السطح يمتص الضوء قبل أن يبلغ القاع.",
+          "arz": "التشتت قرب السطح بيمتص الضوء قبل ما يوصل للقاع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does deep water appear blue?",
+          "ar": "لماذا يبدو الماء العميق أزرق؟",
+          "arz": "ليه الماية العميقة بتبان زرقا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because blue light penetrates deeper than red",
+              "ar": "لأن الضوء الأزرق يخترق أعمق من الأحمر",
+              "arz": "لأن الأزرق بيخترق أعمق من الأحمر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because water is blue by nature",
+              "ar": "لأن الماء أزرق بطبيعته",
+              "arz": "لأن الماية زرقا بطبيعتها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because of the salt",
+              "ar": "بسبب الملح",
+              "arz": "بسبب الملح"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because of the cold",
+              "ar": "بسبب البرودة",
+              "arz": "بسبب البرودة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Red is absorbed near the surface, so the light that returns from depth is mainly blue.",
+          "ar": "يُمتص الأحمر قرب السطح، فالضوء العائد من العمق أزرق في الأساس.",
+          "arz": "الأحمر بيتمتص قرب السطح، فالضوء الراجع من العمق أزرق في الأساس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u1.l9.quiz",
+    "lessonId": "is.sec1.u1.l9",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does pressure increase with depth?",
+          "ar": "لماذا يزداد الضغط مع العمق؟",
+          "arz": "الضغط بيزيد مع العمق ليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because water above adds weight",
+              "ar": "لأن الماء فوق يضيف وزنًا",
+              "arz": "لأن الماية اللي فوق بتضيف وزن"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the water gets colder",
+              "ar": "لأن الماء يبرد",
+              "arz": "لأن الماية بتبرد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because salt increases",
+              "ar": "لأن الملح يزيد",
+              "arz": "لأن الملح بيزيد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because light decreases",
+              "ar": "لأن الضوء يقل",
+              "arz": "لأن الضوء بيقل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Each metre of water above exerts its weight, and water's density makes the increase steep.",
+          "ar": "كل متر ماء فوق يبذل وزنه، وكثافة الماء تجعل الزيادة حادة.",
+          "arz": "كل متر ماية فوق بيبذل وزنه، وكثافة الماية بتخلي الزيادة حادة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What actually changes when an organism is taken deeper?",
+          "ar": "ما الذي يتغير فعلًا عند نقل كائن إلى عمق أكبر؟",
+          "arz": "إيه اللي بيتغير فعلًا لما كائن يتنقل لعمق أكبر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its tissues are crushed",
+              "ar": "تُسحق أنسجته",
+              "arz": "أنسجته بتتسحق"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The gas in its body is compressed",
+              "ar": "ينضغط الغاز في جسمه",
+              "arz": "الغاز في جسمه بيتضغط"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its water content increases",
+              "ar": "يزيد محتواه المائي",
+              "arz": "محتواه المائي بيزيد"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nothing changes",
+              "ar": "لا شيء يتغير",
+              "arz": "مفيش حاجة بتتغير"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Tissue is mostly water and nearly incompressible; gas spaces change volume.",
+          "ar": "النسيج ماء في معظمه وشبه غير قابل للانضغاط؛ وأحجام الغاز تتغير.",
+          "arz": "النسيج ماية في معظمه وشبه مش قابل للانضغاط؛ وأحجام الغاز بتتغير."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an adaptation to life at depth?",
+          "ar": "أي مما يلي تكيف للحياة في العمق؟",
+          "arz": "أنهي حاجة من دول تكيف للحياة في العمق؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A large gas-filled swim bladder",
+              "ar": "مثانة هوائية كبيرة مملوءة بالغاز",
+              "arz": "مثانة هوا كبيرة مليانة غاز"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Reduced or slow-filling gas spaces and a watery body",
+              "ar": "أحجام غازية قليلة أو بطيئة الملء وجسم مائي",
+              "arz": "أحجام غاز قليلة أو بطيئة الملء وجسم مايي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A heavier skeleton",
+              "ar": "هيكل أثقل",
+              "arz": "هيكل أتقل"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Fast continuous swimming",
+              "ar": "سباحة سريعة مستمرة",
+              "arz": "عوم سريع مستمر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Gas spaces are a liability at depth, and low-energy bodies suit a cold, dark, food-poor environment.",
+          "ar": "أحجام الغاز عبء في العمق، والأجسام منخفضة الطاقة تناسب بيئة باردة مظلمة فقيرة الغذاء.",
+          "arz": "أحجام الغاز عبء في العمق، والأجسام قليلة الطاقة بتناسب بيئة باردة مظلمة قليلة الأكل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u1.l10.quiz",
+    "lessonId": "is.sec1.u1.l10",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does ecological balance mean?",
+          "ar": "ماذا يعني التوازن البيئي؟",
+          "arz": "التوازن البيئي معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nothing ever changes",
+              "ar": "لا شيء يتغير أبدًا",
+              "arz": "مفيش حاجة بتتغير عمرها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Rates of adding and removing materials are roughly equal",
+              "ar": "معدلات إضافة المواد وإزالتها متساوية تقريبًا",
+              "arz": "معدلات إضافة المواد وإزالتها متساوية تقريبًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The water is clean",
+              "ar": "الماء نظيف",
+              "arz": "الماية نضيفة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "No animals are present",
+              "ar": "لا توجد حيوانات",
+              "arz": "مفيش حيوانات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Balance is about matched rates of flow, not stillness or appearance.",
+          "ar": "التوازن يتعلق بتساوي معدلات التدفق لا بالسكون أو المظهر.",
+          "arz": "التوازن بيتعلق بتساوي معدلات التدفق مش بالسكون أو المنظر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does taking more water than the flow renews concentrate dissolved substances?",
+          "ar": "لماذا يركّز سحب ماء أكثر من المتجدد المواد الذائبة؟",
+          "arz": "ليه سحب ماية أكتر من المتجدد بيركّز المواد الدايبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because less water remains to carry the same load",
+              "ar": "لأن ماءً أقل يبقى لحمل الحمل نفسه",
+              "arz": "لأن ماية أقل بتفضل تحمل نفس الحمل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because salt is added",
+              "ar": "لأن الملح يُضاف",
+              "arz": "لأن الملح بيتضاف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because the water warms",
+              "ar": "لأن الماء يدفأ",
+              "arz": "لأن الماية بتدفى"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because rain increases",
+              "ar": "لأن المطر يزيد",
+              "arz": "لأن المطر بيزيد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Concentration is amount per volume, so reducing the volume raises the concentration of what stays.",
+          "ar": "التركيز مقدار على حجم، فتقليل الحجم يرفع تركيز ما يبقى.",
+          "arz": "التركيز مقدار على حجم، فتقليل الحجم بيرفع تركيز اللي بيفضل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does restoration usually work?",
+          "ar": "كيف يعمل الإصلاح عادة؟",
+          "arz": "الإصلاح بيشتغل إزاي عادة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By adding more chemicals",
+              "ar": "بإضافة مزيد من المواد الكيميائية",
+              "arz": "بيضيف مواد كيميائية أكتر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "By removing the pressure and monitoring the effect",
+              "ar": "بإزالة الضغط ورصد الأثر",
+              "arz": "بيشيل الضغط وبيراقب الأثر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By draining the water body",
+              "ar": "بتجفيف الجسم المائي",
+              "arz": "بيجفف الجسم المائي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "By stopping all monitoring",
+              "ar": "بإيقاف كل رصد",
+              "arz": "بيوقف كل رصد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Removing the cause lets the system recover, and monitoring shows whether it did.",
+          "ar": "إزالة السبب تتيح للنظام التعافي، والرصد يبيّن هل تعافى.",
+          "arz": "إزالة السبب بتسمح للنظام يتعافى، والرصد بيوضّح هل اتعافى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u2.l1.quiz",
+    "lessonId": "is.sec1.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which gas makes up about 21 per cent of dry air?",
+          "ar": "أي غاز يشكل نحو 21 في المائة من الهواء الجاف؟",
+          "arz": "أنهي غاز بيعمل حوالي 21 في المية من الهوا الجاف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nitrogen",
+              "ar": "النيتروجين",
+              "arz": "النيتروجين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Oxygen",
+              "ar": "الأكسجين",
+              "arz": "الأكسجين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Carbon dioxide",
+              "ar": "ثاني أكسيد الكربون",
+              "arz": "ثاني أكسيد الكربون"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Argon",
+              "ar": "الأرجون",
+              "arz": "الأرجون"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Oxygen is about twenty-one per cent; nitrogen is about seventy-eight.",
+          "ar": "الأكسجين نحو واحد وعشرين في المائة، والنيتروجين نحو ثمانية وسبعين.",
+          "arz": "الأكسجين حوالي 21 في المية، والنيتروجين حوالي 78."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In which layer does temperature rise with height because of ozone?",
+          "ar": "في أي طبقة ترتفع الحرارة بالارتفاع بسبب الأوزون؟",
+          "arz": "في أنهي طبقة الحرارة بتعلى مع الارتفاع بسبب الأوزون؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Troposphere",
+              "ar": "التروبوسفير",
+              "arz": "التروبوسفير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Stratosphere",
+              "ar": "الستراتوسفير",
+              "arz": "الستراتوسفير"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Mesosphere",
+              "ar": "الميزوسفير",
+              "arz": "الميزوسفير"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Thermosphere",
+              "ar": "الثرموسفير",
+              "arz": "الثرموسفير"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Ozone absorbs ultraviolet radiation there, which warms the air and reverses the usual fall with height.",
+          "ar": "يمتص الأوزون الأشعة فوق البنفسجية هناك، فيدفئ الهواء ويعكس الانخفاض المعتاد مع الارتفاع.",
+          "arz": "الأوزون بيمتص الأشعة فوق البنفسجية هناك، فبيدفّي الهوا وبيعكس الانخفاض المعتاد مع الارتفاع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a small change in carbon dioxide matter?",
+          "ar": "لماذا يهم تغيّر صغير في ثاني أكسيد الكربون؟",
+          "arz": "ليه تغيير صغير في ثاني أكسيد الكربون مهم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it is measured against a very stable background",
+              "ar": "لأنه يُقاس مقابل خلفية مستقرة جدًّا",
+              "arz": "لأنه بيتقاس قصاد خلفية مستقرة جدًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it is the largest gas",
+              "ar": "لأنه أكبر غاز",
+              "arz": "لأنه أكبر غاز"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it has no effect",
+              "ar": "لأنه بلا أثر",
+              "arz": "لأنه مفيش له أثر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it is heavier than air",
+              "ar": "لأنه أثقل من الهواء",
+              "arz": "لأنه أتقل من الهوا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The other gases barely move, so a shift of tenths of a per cent stands out and can be attributed.",
+          "ar": "الغازات الأخرى تكاد لا تتغير، فانحراف أعشار في المائة يظهر ويمكن نسبته لسببه.",
+          "arz": "الغازات التانية تقريبًا مابتتغيرش، فانحراف أعشار في المية بيبان وينفع ينسب لسببه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u2.l2.quiz",
+    "lessonId": "is.sec1.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where is ozone mainly formed?",
+          "ar": "أين يتكون الأوزون أساسًا؟",
+          "arz": "الأوزون بيتكوّن أساسًا فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "In the troposphere",
+              "ar": "في التروبوسفير",
+              "arz": "في التروبوسفير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In the stratosphere, where ultraviolet is strong",
+              "ar": "في الستراتوسفير حيث الأشعة فوق البنفسجية قوية",
+              "arz": "في الستراتوسفير حيث الأشعة فوق البنفسجية قوية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "At the ground",
+              "ar": "عند سطح الأرض",
+              "arz": "عند سطح الأرض"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "In clouds",
+              "ar": "في السحب",
+              "arz": "في السحب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Ultraviolet splits oxygen molecules, and the atoms recombine to form ozone where the radiation is strongest.",
+          "ar": "الأشعة فوق البنفسجية تفكك جزيئات الأكسجين، وتتحد الذرات مكوّنة أوزون حيث الإشعاع أقوى.",
+          "arz": "الأشعة فوق البنفسجية بتفكك جزيئات الأكسجين، والذرات بتتحد وتكوّن أوزون حيث الإشعاع أقوى."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which gases form acid rain?",
+          "ar": "أي الغازات تكوّن المطر الحمضي؟",
+          "arz": "أنهي غازات بتكوّن المطر الحمضي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nitrogen and argon",
+              "ar": "النيتروجين والأرجون",
+              "arz": "النيتروجين والأرجون"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Sulfur dioxide and nitrogen oxides",
+              "ar": "ثاني أكسيد الكبريت وأكاسيد النيتروجين",
+              "arz": "ثاني أكسيد الكبريت وأكاسيد النيتروجين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Oxygen and ozone",
+              "ar": "الأكسجين والأوزون",
+              "arz": "الأكسجين والأوزون"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Methane only",
+              "ar": "الميثان فقط",
+              "arz": "الميثان بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "They oxidise and dissolve into sulfuric and nitric acids, which is what makes rain acidic.",
+          "ar": "تتأكسد وتذوب مكوّنة حمضي الكبريتيك والنيتريك، وهذا ما يجعل المطر حمضيًّا.",
+          "arz": "بتتأكسد وبتذوب وتكوّن حمض كبريتيك ونيتريك، وده اللي بيخلي المطر حمضي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is even unpolluted rain slightly acidic?",
+          "ar": "لماذا يكون المطر غير الملوث حمضيًّا قليلًا؟",
+          "arz": "ليه المطر اللي مش ملوث حمضي شوية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it contains carbonic acid from carbon dioxide",
+              "ar": "لأنه يحتوي حمض الكربونيك من ثاني أكسيد الكربون",
+              "arz": "لأنه فيه حمض كربونيك من ثاني أكسيد الكربون"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it contains sulfur",
+              "ar": "لأنه يحتوي كبريتًا",
+              "arz": "لأنه فيه كبريت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because of ozone",
+              "ar": "بسبب الأوزون",
+              "arz": "بسبب الأوزون"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it is cold",
+              "ar": "لأنه بارد",
+              "arz": "لأنه بارد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Dissolved carbon dioxide forms carbonic acid, so a natural pH slightly below neutral is expected.",
+          "ar": "ثاني أكسيد الكربون الذائب يكوّن حمض الكربونيك، فمن المتوقع أس هيدروجيني طبيعي أقل قليلًا من التعادل.",
+          "arz": "ثاني أكسيد الكربون الدايب بيكوّن حمض كربونيك، فمتوقع أس هيدروجيني طبيعي أقل شوية من التعادل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u2.l3.quiz",
+    "lessonId": "is.sec1.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does air rise when it is warmed?",
+          "ar": "لماذا يصعد الهواء عند تدفئته؟",
+          "arz": "ليه الهوا بيصعد لما يتدفى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It becomes denser",
+              "ar": "تصبح كثافته أكبر",
+              "arz": "كثافته بتزيد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It expands and becomes less dense",
+              "ar": "يتمدد وتقل كثافته",
+              "arz": "بيتمدد وكثافته بتقل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It gains oxygen",
+              "ar": "يكتسب أكسجينًا",
+              "arz": "بيكتسب أكسجين"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It loses water",
+              "ar": "يفقد ماءً",
+              "arz": "بيفقد ماية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Warming expands air, lowering its density, so it is pushed upward by denser cooler air.",
+          "ar": "التدفئة تمدد الهواء فتقل كثافته، فيُدفع لأعلى بالهواء الأبرد الأكثر كثافة.",
+          "arz": "التدفية بتمدد الهوا فكثافته بتقل، فبيتدفع لفوق بالهوا الأبرد الأكثف."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What makes cloud droplets fall as rain?",
+          "ar": "ما الذي يجعل قطرات السحاب تنزل مطرًا؟",
+          "arz": "إيه اللي بيخلي قطرات السحاب تنزل مطر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They grow heavy enough to fall",
+              "ar": "تكبر بما يكفي للسقوط",
+              "arz": "بتكبر كفاية تنزل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The air becomes warm",
+              "ar": "يصبح الهواء دافئًا",
+              "arz": "الهوا بيبقى دافي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Pressure falls to zero",
+              "ar": "ينخفض الضغط إلى الصفر",
+              "arz": "الضغط بيقل لصفر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Ozone increases",
+              "ar": "يزيد الأوزون",
+              "arz": "الأوزون بيزيد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Condensation first makes tiny droplets that the air holds; they fall once they grow heavy enough.",
+          "ar": "التكاثف يكوّن أولًا قطرات دقيقة يحملها الهواء، فتنزل حين تكبر بما يكفي.",
+          "arz": "التكاثف بيكوّن الأول قطرات دقيقة الهوا شايلها، فبتنزل لما تكبر كفاية."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the greenhouse effect?",
+          "ar": "ما الظاهرة الدفيئة؟",
+          "arz": "الظاهرة الدفيئة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A mechanism that keeps the planet warmer than it would otherwise be",
+              "ar": "آلية تُبقي الكوكب أدفأ مما كان سيكون",
+              "arz": "آلية بتخلي الكوكب أدفى مما كان هيكون"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A recent invention of industry",
+              "ar": "اختراع حديث من الصناعة",
+              "arz": "اختراع حديث من الصناعة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The same as pollution",
+              "ar": "الشيء نفسه كالتلوث",
+              "arz": "نفس حاجة التلوث"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A loss of oxygen",
+              "ar": "فقدان أكسجين",
+              "arz": "فقدان أكسجين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "It is a natural mechanism; the problem is its strengthening by added gases, not its existence.",
+          "ar": "إنها آلية طبيعية؛ والمشكلة في تقويتها بغازات مضافة لا في وجودها.",
+          "arz": "هي آلية طبيعية؛ والمشكلة في تقويتها بغازات مضافة مش في وجودها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "is.sec1.u2.l4.quiz",
+    "lessonId": "is.sec1.u2.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the first tool of atmospheric science?",
+          "ar": "ما أول أداة في علم الغلاف الجوي؟",
+          "arz": "أول أداة في علم الغلاف الجوي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Slogans",
+              "ar": "الشعارات",
+              "arz": "الشعارات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Monitoring networks that record trends",
+              "ar": "شبكات الرصد التي تسجل الاتجاهات",
+              "arz": "شبكات الرصد اللي بتسجل الاتجاهات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Single readings",
+              "ar": "قراءة واحدة",
+              "arz": "قراية واحدة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Opinion polls",
+              "ar": "استطلاعات الرأي",
+              "arz": "استطلاعات الرأي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A trend from repeated measurement is what a decision can rest on; one reading proves little.",
+          "ar": "الاتجاه الناتج عن قياس متكرر هو ما يمكن أن يستند إليه القرار؛ والقراءة الواحدة لا تثبت شيئًا.",
+          "arz": "الاتجاه اللي بييجي من قياس متكرر هو اللي القرار ينفع يستند عليه؛ والقراية الواحدة مابتثبتش حاجة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should a scientific contribution to a policy debate include?",
+          "ar": "ماذا يجب أن تتضمن المساهمة العلمية في جدل سياسي؟",
+          "arz": "المساهمة العلمية في جدل سياسي لازم تتضمن إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Only a recommendation",
+              "ar": "توصية فقط",
+              "arz": "توصية بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Effect size, uncertainty and what would falsify it",
+              "ar": "حجم الأثر واللايقين وما سيكذّبه",
+              "arz": "حجم الأثر واللايقين وإيه اللي هيكذّبه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A moral judgement",
+              "ar": "حكمًا أخلاقيًّا",
+              "arz": "حكم أخلاقي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A political position",
+              "ar": "موقفًا سياسيًّا",
+              "arz": "موقف سياسي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Stating size, uncertainty and falsifying evidence makes the claim answerable and usable.",
+          "ar": "ذكر الحجم واللايقين والدليل المكذّب يجعل الادعاء قابلًا للإجابة والاستخدام.",
+          "arz": "ذكر الحجم واللايقين والدليل المكذّب بيخلي الادعاء قابل للإجابة والاستخدام."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which description of an environmental measure is an argument rather than a slogan?",
+          "ar": "أي وصف لإجراء بيئي حجة لا شعار؟",
+          "arz": "أنهي وصف لإجراء بيئي حجة مش شعار؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is completely good.",
+              "ar": "إنه خير تمامًا.",
+              "arz": "إنه خير خالص."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It cuts a pollutant by a stated amount at a stated cost, but does not help in winter.",
+              "ar": "يقلل ملوثًا بمقدار مذكور وبتكلفة مذكورة لكنه لا يفيد في الشتاء.",
+              "arz": "بيقلل ملوث بمقدار مذكور وبتكلفة مذكورة بس مابيفيدش في الشتا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Everyone supports it.",
+              "ar": "الجميع يؤيده.",
+              "arz": "الكل بيأيده."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It is the only solution.",
+              "ar": "إنه الحل الوحيد.",
+              "arz": "إنه الحل الوحيد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It gives an effect, a cost and a limit, which is what makes it checkable.",
+          "ar": "إنه يذكر أثرًا وتكلفة وحدًّا، وهذا ما يجعله قابلًا للتحقق.",
+          "arz": "بيذكر أثر وتكلفة وحد، وده اللي بيخليه ينفع تتحقق منه."
+        }
+      }
+    ]
+  }
+]

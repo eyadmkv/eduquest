@@ -1,0 +1,1946 @@
+[
+  {
+    "id": "eng.sec1.u1.l1.quiz",
+    "lessonId": "eng.sec1.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which phrase gives evidence rather than praise?",
+          "ar": "أي عبارة تقدم دليلًا بدل المدح؟",
+          "arz": "أنهي جملة فيها دليل مش مجرد مدح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is wonderful.",
+              "ar": "It is wonderful.",
+              "arz": "It is wonderful."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is the best place.",
+              "ar": "It is the best place.",
+              "arz": "It is the best place."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its dated photos show the old street layout.",
+              "ar": "Its dated photos show the old street layout.",
+              "arz": "Its dated photos show the old street layout."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Dated photographs can be inspected; praise alone cannot be checked.",
+          "ar": "يمكن فحص الصور المؤرخة، خلافًا للمدح المجرد.",
+          "arz": "الصور اللي عليها تاريخ تقدر تبصّ عليها وتتحقّق، المدح لوحده لأ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u1.l2.quiz",
+    "lessonId": "eng.sec1.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which word introduces the reason she stayed?",
+          "ar": "أي كلمة تقدّم سبب بقائها؟",
+          "arz": "أنهي كلمة بتبدأ سبب إنها كمّلت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "after",
+              "ar": "after",
+              "arz": "after"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "because",
+              "ar": "because",
+              "arz": "because"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "next",
+              "ar": "next",
+              "arz": "next"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "“Because” links an action to its reason.",
+          "ar": "تربط because الفعل بسببه.",
+          "arz": "because بتوصل الفعل بالسبب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u1.l3.quiz",
+    "lessonId": "eng.sec1.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Choose the best completion: “While we ___ the maps, the guide arrived.”",
+          "ar": "أكمل الجملة بالصيغة الأنسب.",
+          "arz": "كمّل الجملة بالصيغة اللي تركب عليها."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "sort",
+              "ar": "sort",
+              "arz": "sort"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "were sorting",
+              "ar": "were sorting",
+              "arz": "were sorting"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "have sorted",
+              "ar": "have sorted",
+              "arz": "have sorted"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "“While” sets the arrival against an action already in progress in the past.",
+          "ar": "يضع الرابط while الوصول في أثناء فعل كان جاريًا في الماضي.",
+          "arz": "while بتربط وصول المرشد بالشغل اللي كان شغّال وقتها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u1.l4.quiz",
+    "lessonId": "eng.sec1.u1.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which claim is best supported by the tile example?",
+          "ar": "أي ادعاء تدعمه حكاية البلاط أكثر؟",
+          "arz": "أنهي كلام مثال البلاط بيسنده أكتر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The site had no visitors.",
+              "ar": "The site had no visitors.",
+              "arz": "The site had no visitors."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Preservation took careful work.",
+              "ar": "Preservation took careful work.",
+              "arz": "Preservation took careful work."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The repair happened overnight.",
+              "ar": "The repair happened overnight.",
+              "arz": "The repair happened overnight."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The record of damaged and original tiles points to deliberate work.",
+          "ar": "يشير سجل البلاط التالف والأصلي إلى عمل مدروس.",
+          "arz": "توثيق القطع المكسورة والأصلية دليل إن الشغل اتعمل بتخطيط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u1.l5.quiz",
+    "lessonId": "eng.sec1.u1.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is a thesis?",
+          "ar": "أي جملة تصلح فكرة رئيسة لمقال؟",
+          "arz": "أنهي جملة تنفع فكرة المقال الأساسية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Technology.",
+              "ar": "Technology.",
+              "arz": "Technology."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "This essay has three paragraphs.",
+              "ar": "This essay has three paragraphs.",
+              "arz": "This essay has three paragraphs."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Tablets help when they serve a specific classroom task.",
+              "ar": "Tablets help when they serve a specific classroom task.",
+              "arz": "Tablets help when they serve a specific classroom task."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "It makes a specific claim that the essay can explain and defend.",
+          "ar": "تقدم ادعاءً محددًا يمكن شرحه والدفاع عنه.",
+          "arz": "بتقول رأي واضح تقدر تشرحه وتسنده في المقال."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u2.l1.quiz",
+    "lessonId": "eng.sec1.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does Hala’s action most strongly suggest?",
+          "ar": "إلى ماذا يشير فعل هالة على الأرجح؟",
+          "arz": "حركة هالة بتوحي بإيه أكتر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She is thinking of her friend.",
+              "ar": "She is thinking of her friend.",
+              "arz": "She is thinking of her friend."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She has forgotten her lunch.",
+              "ar": "She has forgotten her lunch.",
+              "arz": "She has forgotten her lunch."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She wants to leave the room.",
+              "ar": "She wants to leave the room.",
+              "arz": "She wants to leave the room."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Setting aside food for the friend supports a reading of care.",
+          "ar": "تخصيص جزء من الطعام للصديقة يدعم تفسير الفعل بالاهتمام.",
+          "arz": "إنها شالت أكل لصاحبتها بيدعم فكرة إنها مهتمة بيها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u2.l2.quiz",
+    "lessonId": "eng.sec1.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence reflects learning?",
+          "ar": "أي جملة تبيّن ما تعلمه الكاتب؟",
+          "arz": "أنهي جملة بتورّينا الكاتب اتعلّم إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "We arrived at eight.",
+              "ar": "We arrived at eight.",
+              "arz": "We arrived at eight."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "There were four pots.",
+              "ar": "There were four pots.",
+              "arz": "There were four pots."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "I learned to check who would water the plants before I left.",
+              "ar": "I learned to check who would water the plants before I left.",
+              "arz": "I learned to check who would water the plants before I left."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "It identifies a specific change in the writer’s approach.",
+          "ar": "توضح تغيرًا محددًا في طريقة عمله.",
+          "arz": "بتسمّي حاجة محددة اتغيّرت في طريقته."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u2.l3.quiz",
+    "lessonId": "eng.sec1.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which form means bringing lunch is optional?",
+          "ar": "أي صيغة تعني أن إحضار الغداء اختياري؟",
+          "arz": "أنهي صيغة معناها إن الغدا مش إجباري؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "You mustn’t bring lunch.",
+              "ar": "You mustn’t bring lunch.",
+              "arz": "You mustn’t bring lunch."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "You don’t have to bring lunch.",
+              "ar": "You don’t have to bring lunch.",
+              "arz": "You don’t have to bring lunch."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "You must bring lunch.",
+              "ar": "You must bring lunch.",
+              "arz": "You must bring lunch."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Don’t have to removes the obligation without forbidding the action.",
+          "ar": "تنفي don’t have to الإلزام دون أن تمنع الفعل.",
+          "arz": "don’t have to بتشيل الإلزام، مش بتمنعك تعمل الحاجة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u2.l4.quiz",
+    "lessonId": "eng.sec1.u2.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the response in the storm example?",
+          "ar": "ما الاستجابة في مثال العاصفة؟",
+          "arz": "الناس تصرّفت إزاي في مثال العاصفة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Power failed.",
+              "ar": "Power failed.",
+              "arz": "Power failed."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Volunteers used a safe neighboring site.",
+              "ar": "Volunteers used a safe neighboring site.",
+              "arz": "Volunteers used a safe neighboring site."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A queue formed indoors.",
+              "ar": "A queue formed indoors.",
+              "arz": "A queue formed indoors."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Using the other site was an action taken to address the problem.",
+          "ar": "كان استخدام الموقع الآخر فعلًا لمعالجة المشكلة.",
+          "arz": "استخدام المكان التاني كان تصرّف اتعمل عشان يحل المشكلة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u2.l5.quiz",
+    "lessonId": "eng.sec1.u2.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence shows nervousness through action?",
+          "ar": "أي جملة تُظهر التوتر من خلال الفعل؟",
+          "arz": "أنهي جملة بتبيّن التوتر بحركة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She was very nervous.",
+              "ar": "She was very nervous.",
+              "arz": "She was very nervous."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She was quite upset.",
+              "ar": "She was quite upset.",
+              "arz": "She was quite upset."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She tapped her foot until they called her name.",
+              "ar": "She tapped her foot until they called her name.",
+              "arz": "She tapped her foot until they called her name."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The movement lets the reader infer the feeling.",
+          "ar": "تتيح الحركة للقارئ استنتاج الشعور.",
+          "arz": "الحركة تخلّي القارئ يستنتج هي حاسّة بإيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u3.l1.quiz",
+    "lessonId": "eng.sec1.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement is an observation?",
+          "ar": "أي عبارة ملاحظة؟",
+          "arz": "أنهي جملة بتوصف اللي ظاهر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The sign has blue letters.",
+              "ar": "The sign has blue letters.",
+              "arz": "The sign has blue letters."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The owners never lie.",
+              "ar": "The owners never lie.",
+              "arz": "The owners never lie."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The prices must be fair.",
+              "ar": "The prices must be fair.",
+              "arz": "The prices must be fair."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The letter color can be checked directly.",
+          "ar": "يمكن التحقق من لون الحروف مباشرة.",
+          "arz": "لون الحروف يتشاف ويتراجع على طول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u3.l2.quiz",
+    "lessonId": "eng.sec1.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which phrase pressures readers with a deadline?",
+          "ar": "أي عبارة تضغط على القارئ بمهلة؟",
+          "arz": "أنهي عبارة بتضغط عليك بالوقت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Read the terms.",
+              "ar": "Read the terms.",
+              "arz": "Read the terms."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Ask for details.",
+              "ar": "Ask for details.",
+              "arz": "Ask for details."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "You must decide by noon today.",
+              "ar": "You must decide by noon today.",
+              "arz": "You must decide by noon today."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "It sets a time limit for the decision.",
+          "ar": "تحدد وقتًا أقصى لاتخاذ القرار.",
+          "arz": "بتحط آخر وقت عشان تاخد القرار."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u3.l3.quiz",
+    "lessonId": "eng.sec1.u3.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Choose a real future possibility.",
+          "ar": "أي جملة تعرض احتمالًا مستقبليًّا واقعيًّا؟",
+          "arz": "أنهي جملة فيها احتمال ممكن يحصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "If the library opens, we will visit.",
+              "ar": "If the library opens, we will visit.",
+              "arz": "If the library opens, we will visit."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "If I lived on Mars, I would miss rain.",
+              "ar": "If I lived on Mars, I would miss rain.",
+              "arz": "If I lived on Mars, I would miss rain."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "If the battery is empty, the device stops.",
+              "ar": "If the battery is empty, the device stops.",
+              "arz": "If the battery is empty, the device stops."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The present in the condition and will in the result mark a real future possibility.",
+          "ar": "المضارع في الشرط وwill في النتيجة يشيران إلى احتمال مستقبلي.",
+          "arz": "المضارع في الأول وwill في النتيجة بيوضحوا إن ده احتمال قدّام."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u3.l4.quiz",
+    "lessonId": "eng.sec1.u3.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What best tests “This photo shows today’s flooding”?",
+          "ar": "ما أفضل طريقة لفحص ادعاء أن الصورة لفيضان اليوم؟",
+          "arz": "تختبر إزاي كلام إن الصورة لفيضان النهارده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Count reactions.",
+              "ar": "Count reactions.",
+              "arz": "Count reactions."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Check the original publication date and a current report.",
+              "ar": "Check the original publication date and a current report.",
+              "arz": "Check the original publication date and a current report."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Assume the large photo is recent.",
+              "ar": "Assume the large photo is recent.",
+              "arz": "Assume the large photo is recent."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The date and evidence from today test the exact time claim.",
+          "ar": "يختبر التاريخ والدليل الحديث الجزء الزمني من الادعاء.",
+          "arz": "التاريخ ودليل من النهارده يختبروا بالظبط ادعاء التوقيت."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u3.l5.quiz",
+    "lessonId": "eng.sec1.u3.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where should a reason and its example be developed?",
+          "ar": "أين يُطوَّر السبب ومثاله؟",
+          "arz": "تشرح السبب ومثاله فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Only in the title.",
+              "ar": "Only in the title.",
+              "arz": "Only in the title."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In a body paragraph.",
+              "ar": "In a body paragraph.",
+              "arz": "In a body paragraph."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "After the conclusion.",
+              "ar": "After the conclusion.",
+              "arz": "After the conclusion."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A body paragraph develops one reason in support of the thesis.",
+          "ar": "تطوّر الفقرة من صلب المقال سببًا يسند الأطروحة.",
+          "arz": "الفقرة في النص بتشرح سبب بيسند فكرة المقال."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u4.l1.quiz",
+    "lessonId": "eng.sec1.u4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence explains a direct effect?",
+          "ar": "أي جملة تفسر أثرًا مباشرًا؟",
+          "arz": "أنهي جملة بتقول التصرّف هيعمل إيه مباشرة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Let’s go green.",
+              "ar": "Let’s go green.",
+              "arz": "Let’s go green."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Turn off unused lights to reduce electricity use.",
+              "ar": "Turn off unused lights to reduce electricity use.",
+              "arz": "Turn off unused lights to reduce electricity use."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Everyone likes better choices.",
+              "ar": "Everyone likes better choices.",
+              "arz": "Everyone likes better choices."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It connects a defined action to lower electricity consumption.",
+          "ar": "تربط فعلًا محددًا بانخفاض استهلاك الكهرباء.",
+          "arz": "بتربط تصرّف واضح بتقليل استهلاك الكهربا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u4.l2.quiz",
+    "lessonId": "eng.sec1.u4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which comparison has a clear criterion?",
+          "ar": "أي مقارنة لها معيار واضح؟",
+          "arz": "أنهي مقارنة بتقول الأحسن في إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "This bag is simply better.",
+              "ar": "This bag is simply better.",
+              "arz": "This bag is simply better."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "This bag lasts longer because its seams are reinforced.",
+              "ar": "This bag lasts longer because its seams are reinforced.",
+              "arz": "This bag lasts longer because its seams are reinforced."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That bag looks like a bag.",
+              "ar": "That bag looks like a bag.",
+              "arz": "That bag looks like a bag."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It names durability and gives a reason related to it.",
+          "ar": "تحدد المتانة وتقدم سببًا يتصل بها.",
+          "arz": "بتتكلم عن العمر وبتقول سبب له علاقة بيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u4.l3.quiz",
+    "lessonId": "eng.sec1.u4.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Complete “We decided ___ our bottles.”",
+          "ar": "اختر متمم الفعل المناسب.",
+          "arz": "كمّل الجملة بالصيغة اللي تناسب decided."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "refilling",
+              "ar": "refilling",
+              "arz": "refilling"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "refill",
+              "ar": "refill",
+              "arz": "refill"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "to refill",
+              "ar": "to refill",
+              "arz": "to refill"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "In this pattern, decide takes to plus the base form.",
+          "ar": "تتبع decide في هذا التركيب صيغة to مع المصدر.",
+          "arz": "هنا decided بعدها to والفعل زي ما هو."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u4.l4.quiz",
+    "lessonId": "eng.sec1.u4.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is a measure of success for repairing leaks?",
+          "ar": "أي خيار يقيس نجاح إصلاح التسرب؟",
+          "arz": "أنهي حاجة تورّيك تصليح التسريب نجح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The color of the repair form.",
+              "ar": "The color of the repair form.",
+              "arz": "The color of the repair form."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The number of taps still leaking.",
+              "ar": "The number of taps still leaking.",
+              "arz": "The number of taps still leaking."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The name of the meeting room.",
+              "ar": "The name of the meeting room.",
+              "arz": "The name of the meeting room."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It measures whether the original problem is shrinking.",
+          "ar": "يقيس ما إذا كانت المشكلة الأصلية تتراجع.",
+          "arz": "بيبين المشكلة نفسها قلّت ولا لأ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u4.l5.quiz",
+    "lessonId": "eng.sec1.u4.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which subject line best identifies the request?",
+          "ar": "أي عنوان يحدد الطلب على أفضل وجه؟",
+          "arz": "أنهي عنوان يوضّح الطلب أحسن؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Request to use the science lab on Thursday",
+              "ar": "Request to use the science lab on Thursday",
+              "arz": "Request to use the science lab on Thursday"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Hi!!!",
+              "ar": "Hi!!!",
+              "arz": "Hi!!!"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Something important",
+              "ar": "Something important",
+              "arz": "Something important"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "It identifies the room, action and day without relying on the body.",
+          "ar": "يحدد المكان والفعل واليوم دون الرجوع إلى النص.",
+          "arz": "بيقول المكان والطلب واليوم من غير ما القارئ يفتح نص الإيميل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u5.l1.quiz",
+    "lessonId": "eng.sec1.u5.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which detail best supports “languages help us communicate”?",
+          "ar": "أي تفصيل يدعم فكرة أن اللغات تساعدنا على التواصل؟",
+          "arz": "أنهي تفصيلة تسند فكرة إن اللغات بتساعدنا نتواصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The book cover is red.",
+              "ar": "The book cover is red.",
+              "arz": "The book cover is red."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "I could ask visitors what information they needed.",
+              "ar": "I could ask visitors what information they needed.",
+              "arz": "I could ask visitors what information they needed."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The class has a window.",
+              "ar": "The class has a window.",
+              "arz": "The class has a window."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Asking visitors illustrates a real use of communication.",
+          "ar": "يقدّم سؤال الزوار استخدامًا حقيقيًّا للتواصل.",
+          "arz": "إنك تسأل الزوّار ده تواصل حصل بشكل واضح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u5.l2.quiz",
+    "lessonId": "eng.sec1.u5.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which phrase marks the starting stage?",
+          "ar": "أي عبارة تحدد مرحلة البداية؟",
+          "arz": "أنهي عبارة بتحدد مرحلة البداية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "After a month",
+              "ar": "After a month",
+              "arz": "After a month"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Later",
+              "ar": "Later",
+              "arz": "Later"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "At first",
+              "ar": "At first",
+              "arz": "At first"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "“At first” introduces the initial state or action.",
+          "ar": "تقدّم at first الحالة أو الفعل الأول.",
+          "arz": "at first بتبدأ باللي كان حاصل في الأول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u5.l3.quiz",
+    "lessonId": "eng.sec1.u5.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Choose the standard expression.",
+          "ar": "اختر التعبير القياسي.",
+          "arz": "اختار التعبير السليم."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "an advice",
+              "ar": "an advice",
+              "arz": "an advice"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "some advice",
+              "ar": "some advice",
+              "arz": "some advice"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "many advices",
+              "ar": "many advices",
+              "arz": "many advices"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Advice is normally uncountable and can follow some.",
+          "ar": "الاسم advice غير معدود عادة ويصح أن يأتي بعد some.",
+          "arz": "advice عادة مش معدود، فـsome تنفع قبله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u5.l4.quiz",
+    "lessonId": "eng.sec1.u5.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What strategy is described?",
+          "ar": "ما الاستراتيجية الموصوفة؟",
+          "arz": "إيه الطريقة اللي بيستخدمها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Checking understanding by asking for repetition",
+              "ar": "Checking understanding by asking for repetition",
+              "arz": "Checking understanding by asking for repetition"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Changing the subject every time",
+              "ar": "Changing the subject every time",
+              "arz": "Changing the subject every time"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Memorizing a spelling list",
+              "ar": "Memorizing a spelling list",
+              "arz": "Memorizing a spelling list"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Requesting repetition helps recover a missed phrase.",
+          "ar": "يساعد طلب الإعادة على استدراك عبارة لم تُفهم.",
+          "arz": "لما يطلب الإعادة يقدر يلحق العبارة اللي فاتته."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u5.l5.quiz",
+    "lessonId": "eng.sec1.u5.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which greeting best suits a close friend?",
+          "ar": "أي تحية تلائم صديقة مقرّبة؟",
+          "arz": "أنهي تحية أليق بصاحبتك القريبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To whom it may concern",
+              "ar": "To whom it may concern",
+              "arz": "To whom it may concern"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Hi Leila,",
+              "ar": "Hi Leila,",
+              "arz": "Hi Leila,"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Dear Admissions Officer,",
+              "ar": "Dear Admissions Officer,",
+              "arz": "Dear Admissions Officer,"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It uses the friend’s first name and a conversational greeting.",
+          "ar": "تستخدم الاسم الأول وتحمل نبرة ودية.",
+          "arz": "بتستخدم اسمها وطريقة سلام عادية بين أصحاب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u6.l1.quiz",
+    "lessonId": "eng.sec1.u6.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What best supports a requirement for weekly written updates?",
+          "ar": "أي مثال يدعم شرط كتابة تحديثات أسبوعية؟",
+          "arz": "إيه أنسب دليل لو الشغل طالب تحديثات مكتوبة كل أسبوع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A favorite song",
+              "ar": "A favorite song",
+              "arz": "A favorite song"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A school club report you wrote",
+              "ar": "A school club report you wrote",
+              "arz": "A school club report you wrote"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A blank calendar",
+              "ar": "A blank calendar",
+              "arz": "A blank calendar"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The report is an example of relevant writing experience.",
+          "ar": "التقرير مثال على خبرة كتابية ذات صلة.",
+          "arz": "التقرير مثال إنك كتبت حاجة شبه المطلوب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u6.l2.quiz",
+    "lessonId": "eng.sec1.u6.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which reply best shows teamwork with evidence?",
+          "ar": "أي رد يدل على العمل الجماعي بمثال؟",
+          "arz": "أنهي رد معاه مثال واضح على الشغل مع فريق؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I always work well.",
+              "ar": "I always work well.",
+              "arz": "I always work well."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "I coordinated the group’s tasks and we submitted on time.",
+              "ar": "I coordinated the group’s tasks and we submitted on time.",
+              "arz": "I coordinated the group’s tasks and we submitted on time."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Everyone says I am excellent.",
+              "ar": "Everyone says I am excellent.",
+              "arz": "Everyone says I am excellent."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It identifies an action and a result instead of giving a label.",
+          "ar": "يحدد فعلًا ونتيجة بدل الاكتفاء بوصف عام.",
+          "arz": "بيقول عملت إيه والنتيجة إيه بدل وصف وخلاص."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u6.l3.quiz",
+    "lessonId": "eng.sec1.u6.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Complete “I had ___ interview this morning.”",
+          "ar": "اختر أداة التعريف أو التنكير المناسبة.",
+          "arz": "اختار الأداة الصح قبل interview."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a",
+              "ar": "a",
+              "arz": "a"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "an",
+              "ar": "an",
+              "arz": "an"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "many",
+              "ar": "many",
+              "arz": "many"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Interview begins with a vowel sound and is singular and unspecified here.",
+          "ar": "تبدأ interview بصوت متحرك، وهي هنا مفردة غير معيّنة.",
+          "arz": "interview أولها صوت متحرّك، وهنا مقابلة واحدة مش معروفة من قبل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u6.l4.quiz",
+    "lessonId": "eng.sec1.u6.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which résumé line gives the clearest evidence?",
+          "ar": "أي سطر يقدم أوضح دليل في السيرة؟",
+          "arz": "أنهي سطر في السيرة فيه أوضح دليل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Very responsible.",
+              "ar": "Very responsible.",
+              "arz": "Very responsible."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Many different skills.",
+              "ar": "Many different skills.",
+              "arz": "Many different skills."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Organized sign-in for two club events.",
+              "ar": "Organized sign-in for two club events.",
+              "arz": "Organized sign-in for two club events."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "It states a specific action and scope.",
+          "ar": "يحدد فعلًا ونطاقًا واضحين.",
+          "arz": "بيقول عملت إيه وقد إيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u6.l5.quiz",
+    "lessonId": "eng.sec1.u6.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where does a dated library volunteering role belong?",
+          "ar": "أين تدرج خبرة تطوع مؤرخة في مكتبة؟",
+          "arz": "تحطّ التطوع في المكتبة مع تاريخه تحت أنهي عنوان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Experience",
+              "ar": "Experience",
+              "arz": "Experience"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Contact details",
+              "ar": "Contact details",
+              "arz": "Contact details"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Essay conclusion",
+              "ar": "Essay conclusion",
+              "arz": "Essay conclusion"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The role is relevant experience, even though it was unpaid.",
+          "ar": "الدور خبرة ذات صلة، وإن لم يكن بأجر.",
+          "arz": "ده شغل وخبرة مناسبة حتى لو من غير مرتب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u7.l1.quiz",
+    "lessonId": "eng.sec1.u7.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which contrast is most useful for interpreting the chapter?",
+          "ar": "أي مقابلة أنسب لتفسير الفصل؟",
+          "arz": "أنهي مقارنة تساعد أكتر في فهم الفصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Fishing success versus personal loyalty",
+              "ar": "Fishing success versus personal loyalty",
+              "arz": "Fishing success versus personal loyalty"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Boat color versus shirt color",
+              "ar": "Boat color versus shirt color",
+              "arz": "Boat color versus shirt color"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The size of two villages",
+              "ar": "The size of two villages",
+              "arz": "The size of two villages"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The contrast separates public measures of success from a personal bond.",
+          "ar": "تميّز المقابلة بين مقياس النجاح العام والرابطة الشخصية.",
+          "arz": "المقارنة بتفصل بين الناس بتحكم على النجاح إزاي وعلاقة الولد بالعجوز."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u7.l2.quiz",
+    "lessonId": "eng.sec1.u7.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can a preparation scene create suspense?",
+          "ar": "لماذا قد يبني مشهد الاستعداد تشويقًا؟",
+          "arz": "ليه مشهد التجهيز ممكن يخلّي القارئ مشدود؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It reveals the final result immediately.",
+              "ar": "It reveals the final result immediately.",
+              "arz": "It reveals the final result immediately."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It highlights uncertainty about whether the plan will work.",
+              "ar": "It highlights uncertainty about whether the plan will work.",
+              "arz": "It highlights uncertainty about whether the plan will work."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It removes every risk.",
+              "ar": "It removes every risk.",
+              "arz": "It removes every risk."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Readers see a plan but do not yet know how it will work out.",
+          "ar": "يرى القارئ الخطة ولا يعرف بعد إلى ماذا ستؤدي.",
+          "arz": "القارئ شاف الخطة، بس لسه مايعرفش هتمشي إزاي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u7.l3.quiz",
+    "lessonId": "eng.sec1.u7.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What makes the bite a turning point?",
+          "ar": "ما الذي يجعل التقاط الطعم نقطة تحول؟",
+          "arz": "إيه اللي يخلي مسك الطعم نقطة تحول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It introduces a challenge that requires a response.",
+              "ar": "It introduces a challenge that requires a response.",
+              "arz": "It introduces a challenge that requires a response."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It explains the title page.",
+              "ar": "It explains the title page.",
+              "arz": "It explains the title page."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It removes the conflict.",
+              "ar": "It removes the conflict.",
+              "arz": "It removes the conflict."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The fisherman must deal with a real struggle after waiting for a chance.",
+          "ar": "أصبح على الصياد مواجهة صراع فعلي بعد انتظار الفرصة.",
+          "arz": "بعد ما كان الصياد مستني فرصة، بقى لازم يتعامل مع مواجهة حقيقية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u7.l4.quiz",
+    "lessonId": "eng.sec1.u7.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement describes determination rather than physical effort?",
+          "ar": "أي عبارة تصف العزيمة لا الجهد البدني؟",
+          "arz": "أنهي جملة عن الإصرار مش التعب البدني؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "His arms hurt.",
+              "ar": "His arms hurt.",
+              "arz": "His arms hurt."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "He decided to continue despite fatigue.",
+              "ar": "He decided to continue despite fatigue.",
+              "arz": "He decided to continue despite fatigue."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "His muscles were tense.",
+              "ar": "His muscles were tense.",
+              "arz": "His muscles were tense."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The choice to continue shows resolve; aches and tension show strain.",
+          "ar": "يكشف قرار الاستمرار عن العزيمة، بينما يكشف الألم والتوتر عن الإجهاد.",
+          "arz": "قرار إنه يكمل هو الإصرار؛ الوجع والشد علامة تعب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u7.l5.quiz",
+    "lessonId": "eng.sec1.u7.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a reveal often do?",
+          "ar": "ما وظيفة الكشف السردي في الغالب؟",
+          "arz": "الكشف في الحكاية غالبًا بيعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Erases all earlier clues.",
+              "ar": "Erases all earlier clues.",
+              "arz": "Erases all earlier clues."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Makes the reader forget the conflict.",
+              "ar": "Makes the reader forget the conflict.",
+              "arz": "Makes the reader forget the conflict."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Lets the reader reassess earlier clues.",
+              "ar": "Lets the reader reassess earlier clues.",
+              "arz": "Lets the reader reassess earlier clues."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Seeing the fish helps interpret earlier signs of its size and power.",
+          "ar": "تساعد رؤية السمكة على تفسير القرائن السابقة عن حجمها وقوتها.",
+          "arz": "لما نشوف السمكة نفهم العلامات اللي كانت بتدل على حجمها وقوتها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "eng.sec1.u7.l6.quiz",
+    "lessonId": "eng.sec1.u7.l6",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which interpretation best separates result from character?",
+          "ar": "أي تفسير يميز النتيجة من صفات الشخصية؟",
+          "arz": "أنهي فهم بيفرّق بين النتيجة وطبع الشخص؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A lost catch does not erase evidence of persistence.",
+              "ar": "A lost catch does not erase evidence of persistence.",
+              "arz": "A lost catch does not erase evidence of persistence."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A loss proves a character never tried.",
+              "ar": "A loss proves a character never tried.",
+              "arz": "A loss proves a character never tried."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The catch is unrelated to the plot.",
+              "ar": "The catch is unrelated to the plot.",
+              "arz": "The catch is unrelated to the plot."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The outcome and the character’s response are different kinds of evidence.",
+          "ar": "النتيجة واستجابة الشخصية نوعان مختلفان من الأدلة.",
+          "arz": "اللي حصل في الآخر حاجة، وطريقة تصرّفه دليل على حاجة تانية."
+        }
+      }
+    ]
+  }
+]

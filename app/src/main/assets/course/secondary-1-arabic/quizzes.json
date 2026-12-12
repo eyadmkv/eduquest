@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "ar.sec1.u1.l1.quiz",
+    "lessonId": "ar.sec1.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which word is the predicate of kāna in «كانَ العطاءُ واسعًا»?",
+          "ar": "ما خبر كان في «كانَ العطاءُ واسعًا»؟",
+          "arz": "خبر كان إيه في «كانَ العطاءُ واسعًا»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "العطاءُ",
+              "ar": "العطاءُ",
+              "arz": "العطاءُ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "واسعًا",
+              "ar": "واسعًا",
+              "arz": "واسعًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "كانَ",
+              "ar": "كانَ",
+              "arz": "كانَ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The description واسعًا is the accusative predicate.",
+          "ar": "«واسعًا» وصف للعطاء وهو خبر كان المنصوب.",
+          "arz": "«واسعًا» بتوصف العطاء، فهي الخبر المنصوب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u1.l2.quiz",
+    "lessonId": "ar.sec1.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which expression is figurative?",
+          "ar": "أي تعبير مجازي؟",
+          "arz": "أنهي تعبير فيه مجاز؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "أضاءَ المصباحُ الغرفةَ.",
+              "ar": "أضاءَ المصباحُ الغرفةَ.",
+              "arz": "أضاءَ المصباحُ الغرفةَ."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "أضاءتِ الفكرةُ طريقَ الفريقِ.",
+              "ar": "أضاءتِ الفكرةُ طريقَ الفريقِ.",
+              "arz": "أضاءتِ الفكرةُ طريقَ الفريقِ."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "دخلَ الفريقُ الغرفةَ.",
+              "ar": "دخلَ الفريقُ الغرفةَ.",
+              "arz": "دخلَ الفريقُ الغرفةَ."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A thought does not give off physical light; here it guides the team.",
+          "ar": "لا تبعث الفكرة ضوءًا حسيًّا، وإنما تهدي الفريق.",
+          "arz": "الفكرة مابتطلعش نور زي اللمبة؛ هنا بتدلّ الفريق على الطريق."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u1.l3.quiz",
+    "lessonId": "ar.sec1.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the comparison marker in «الصبرُ كالجسرِ»?",
+          "ar": "ما أداة التشبيه في «الصبرُ كالجسرِ»؟",
+          "arz": "أداة التشبيه إيه في «الصبرُ كالجسرِ»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "الصبر",
+              "ar": "الصبر",
+              "arz": "الصبر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "الجسر",
+              "ar": "الجسر",
+              "arz": "الجسر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "الكاف",
+              "ar": "الكاف",
+              "arz": "الكاف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The prefixed kāf explicitly signals comparison.",
+          "ar": "تدل الكاف المتصلة صراحة على المقارنة.",
+          "arz": "الكاف اللي قبل الجسر بتقول بوضوح إن ده تشبيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u2.l1.quiz",
+    "lessonId": "ar.sec1.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does حاملة govern in «المتطوعةُ حاملةٌ الكتبَ الآنَ»?",
+          "ar": "ما معمول «حاملة» المنصوب في «المتطوعةُ حاملةٌ الكتبَ الآنَ»؟",
+          "arz": "حاملة نصبت أنهي كلمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "المتطوعةُ",
+              "ar": "المتطوعةُ",
+              "arz": "المتطوعةُ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "حاملةٌ",
+              "ar": "حاملةٌ",
+              "arz": "حاملةٌ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "الكتبَ",
+              "ar": "الكتبَ",
+              "arz": "الكتبَ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The books are what the volunteer is carrying.",
+          "ar": "الكتب هي ما تحمله المتطوعة.",
+          "arz": "الكتب هي الحاجة اللي المتطوعة شايلَاها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u2.l2.quiz",
+    "lessonId": "ar.sec1.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What points to a person in «ابتسم الصبح»?",
+          "ar": "ما الذي يدل على المشبّه به في «ابتسم الصبح»؟",
+          "arz": "إيه اللي خلّاك تتخيّل بني آدم في «ابتسم الصبح»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "ابتسم",
+              "ar": "ابتسم",
+              "arz": "ابتسم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "الصبح",
+              "ar": "الصبح",
+              "arz": "الصبح"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "زمن الجملة",
+              "ar": "زمن الجملة",
+              "arz": "زمن الجملة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Smiling is the action borrowed from a person.",
+          "ar": "الابتسام فعل مستعار من الإنسان.",
+          "arz": "الابتسام حركة بنعملها إحنا، وهي العلامة هنا."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u2.l3.quiz",
+    "lessonId": "ar.sec1.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which word names the borrowed comparison in «في الفصل شمسٌ تشرح المسألة»?",
+          "ar": "أي كلمة تصرّح بالمشبّه به في «في الفصل شمسٌ تشرح المسألة»؟",
+          "arz": "أنهي كلمة هي اللي بنشبّه المدرّس بيها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "الفصل",
+              "ar": "الفصل",
+              "arz": "الفصل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "شمس",
+              "ar": "شمس",
+              "arz": "شمس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "المسألة",
+              "ar": "المسألة",
+              "arz": "المسألة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The sun is named; the human teacher is inferred from the act of explaining.",
+          "ar": "ذُكرت الشمس واستُدل على المعلم من فعل الشرح.",
+          "arz": "الشمس هي المكتوبة، وفهمنا إن المقصود المدرّس من إنه بيشرح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u3.l1.quiz",
+    "lessonId": "ar.sec1.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does مكتوب raise in the example?",
+          "ar": "ماذا يرفع «مكتوب» في المثال؟",
+          "arz": "«مكتوب» رفعت أنهي كلمة في المثال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "التقريرُ",
+              "ar": "التقريرُ",
+              "arz": "التقريرُ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "عنوانُهُ",
+              "ar": "عنوانُهُ",
+              "arz": "عنوانُهُ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "بوضوحٍ",
+              "ar": "بوضوحٍ",
+              "arz": "بوضوحٍ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The title is what was written, so it functions as the deputy subject.",
+          "ar": "العنوان هو الذي وقع عليه فعل الكتابة، فهو نائب الفاعل.",
+          "arz": "العنوان هو اللي اتكتب، فده نائب الفاعل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u3.l2.quiz",
+    "lessonId": "ar.sec1.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which change best answers the contradiction?",
+          "ar": "أي تغيير يعالج التناقض بأوضح صورة؟",
+          "arz": "أنهي تغيير يحلّ التناقض ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The captain meets the same rule.",
+              "ar": "يلتزم القائد بالقاعدة نفسها.",
+              "arz": "القائد يلتزم بنفس القاعدة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The captain repeats the rule more loudly.",
+              "ar": "يرفع القائد صوته عند تكرار القاعدة.",
+              "arz": "القائد يعلي صوته وهو بيكرر القاعدة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The captain hides the clock.",
+              "ar": "يخفي القائد الساعة.",
+              "arz": "القائد يشيل الساعة من قدّامهم."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Applying the rule to oneself brings action and advice into agreement.",
+          "ar": "العمل بالقاعدة يجعل السلوك متفقًا مع النصح.",
+          "arz": "لما يعمل بالقاعدة، كلامه وتصرفه يبقوا ماشيين مع بعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u3.l3.quiz",
+    "lessonId": "ar.sec1.u3.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which line states the request most clearly?",
+          "ar": "أي سطر يبين الطلب بأوضح عبارة؟",
+          "arz": "أنهي سطر بيقول المطلوب من غير تخمين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Extend the return date by one day.",
+              "ar": "مدِّدوا موعد الإعادة يومًا واحدًا.",
+              "arz": "خلّوا ميعاد الإرجاع بعدها بيوم."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The library is wonderful.",
+              "ar": "المكتبة رائعة.",
+              "arz": "المكتبة حلوة جدًا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "We write about yesterday.",
+              "ar": "نكتب إليكم بشأن الأمس.",
+              "arz": "بنكتب لكم عن إمبارح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "It specifies what to change and by how much.",
+          "ar": "يحدد السطر التغيير المطلوب ومقداره.",
+          "arz": "الجملة بتقول نغيّر إيه وقد إيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l1.quiz",
+    "lessonId": "ar.sec1.u4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is direct evidence about sound?",
+          "ar": "أي دليل يتصل بالصوت مباشرة؟",
+          "arz": "أنهي حاجة دليل مباشر على الصوت؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A repeated rhythm",
+              "ar": "إيقاع متكرر",
+              "arz": "إيقاع بيتكرر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The length of the chapter",
+              "ar": "طول الفصل",
+              "arz": "الفصل طويل قد إيه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The print size",
+              "ar": "حجم الخط",
+              "arz": "الخط حجمه إيه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A rhythm describes how sound recurs in time.",
+          "ar": "الإيقاع يصف تعاقب الصوت عبر الزمن.",
+          "arz": "الإيقاع بيقول الصوت بيرجع إزاي مع الوقت."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l2.quiz",
+    "lessonId": "ar.sec1.u4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which contrast best supports a reading of defiance?",
+          "ar": "أي مقابلة أدل على الرفض؟",
+          "arz": "أنهي فرق يورّي إنه بيرفض الدور ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Night versus day",
+              "ar": "الليل والنهار",
+              "arz": "الليل قصاد النهار"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "An imposed role versus a rejected role",
+              "ar": "الدور المفروض ورفضه",
+              "arz": "الدور اللي فرضوه عليه ورفضه ليه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Near versus far",
+              "ar": "القريب والبعيد",
+              "arz": "القريب قصاد البعيد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Defiance is directed at a demand or constraint, not a time or distance.",
+          "ar": "يتجه التمرّد إلى مطلب أو قيد، لا إلى زمان أو مسافة.",
+          "arz": "الرفض هنا لحاجة فرضوها، مش للوقت ولا للمسافة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l3.quiz",
+    "lessonId": "ar.sec1.u4.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where does a guess about the reason for a pause go?",
+          "ar": "في أي عمود يوضع تخمين سبب الوقفة؟",
+          "arz": "تخمين سبب السكتة يتحط في أنهي عمود؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Explicit statement",
+              "ar": "التصريح",
+              "arz": "اللي اتقال صراحة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Inference",
+              "ar": "الاستنتاج",
+              "arz": "اللي استنتجته"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Neither, because inference is banned",
+              "ar": "لا موضع له لأن الاستنتاج ممنوع",
+              "arz": "مالوش مكان عشان مينفعش نستنتج"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The pause can be observed, but the reason must be inferred unless it is given.",
+          "ar": "يمكن ملاحظة الوقفة، أما سببها فيُستنتج إن لم يُذكر.",
+          "arz": "السكتة نفسها واضحة في النص، إنما سببها استنتاج لو محدش قاله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l4.quiz",
+    "lessonId": "ar.sec1.u4.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which observation best shows a shift in the conversation?",
+          "ar": "أي ملاحظة أوضح في الدلالة على تحوّل الحوار؟",
+          "arz": "أنهي ملاحظة تبيّن إن الحوار غيّر سكته؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The second speaker changes the question under discussion.",
+              "ar": "يغيّر المتكلم الثاني السؤال المطروح.",
+              "arz": "المتكلم التاني يغيّر الموضوع اللي بيتناقشوا فيه."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Both names have letters.",
+              "ar": "في الاسمين حروف.",
+              "arz": "الاسمين فيهم حروف."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The page has a border.",
+              "ar": "للصفحة إطار.",
+              "arz": "الصفحة ليها إطار."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Changing the question redirects the exchange.",
+          "ar": "تغيير السؤال ينقل الحوار إلى مسار آخر.",
+          "arz": "لما السؤال يتغيّر، الكلام بيروح في اتجاه تاني."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l5.quiz",
+    "lessonId": "ar.sec1.u4.l5",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which distinction best explains the tension?",
+          "ar": "أي تمييز يفسّر التوتر؟",
+          "arz": "أنهي فرق يشرح التوتر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Wish versus obstacle",
+              "ar": "الرغبة في مقابل العائق",
+              "arz": "اللي عايزه قدّام اللي واقف في طريقه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Font versus paper",
+              "ar": "الخط والورق",
+              "arz": "الخط قصاد الورق"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Beginning versus page number",
+              "ar": "البداية ورقم الصفحة",
+              "arz": "البداية قصاد رقم الصفحة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "An obstacle matters because it blocks a particular wish.",
+          "ar": "تكتسب العقبة أهميتها لأنها تحول دون رغبة معيّنة.",
+          "arz": "العقبة مهمة عشان مانعة حاجة محددة الشخصية عايزاها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l6.quiz",
+    "lessonId": "ar.sec1.u4.l6",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What would best show agency increasing?",
+          "ar": "ما أوضح علامة على اتساع القدرة على الاختيار؟",
+          "arz": "إيه أحسن دليل إن قدّامه اختيارات أكتر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A character can now decline a demand.",
+              "ar": "أصبح بإمكان الشخصية رفض مطلب.",
+              "arz": "بقى ينفع للشخصية ترفض طلب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The page is wider.",
+              "ar": "صارت الصفحة أعرض.",
+              "arz": "الصفحة بقت أعرض."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The scene starts at noon.",
+              "ar": "يبدأ المشهد عند الظهر.",
+              "arz": "المشهد بدأ الضهر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Being able to decline changes which options are real.",
+          "ar": "إمكان الرفض يجعل بديلًا جديدًا متاحًا بالفعل.",
+          "arz": "لما الرفض يبقى ممكن، يبقى ظهر اختيار حقيقي جديد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l7.quiz",
+    "lessonId": "ar.sec1.u4.l7",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should go in the middle of that chain?",
+          "ar": "ماذا يوضع في وسط السلسلة؟",
+          "arz": "نحط إيه في نص السلسلة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A page heading alone",
+              "ar": "عنوان الصفحة وحده",
+              "arz": "عنوان الصفحة لوحده"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A cause linking problem to outcome",
+              "ar": "سبب يصل المشكلة بالنتيجة",
+              "arz": "سبب بيربط المشكلة بالنتيجة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An unrelated earlier event",
+              "ar": "حدث أسبق لا صلة له",
+              "arz": "حدث قديم مالوش علاقة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A causal chain explains why the initial situation led to the outcome.",
+          "ar": "تفسّر السلسلة السببية لماذا أفضى الوضع الأول إلى النتيجة.",
+          "arz": "سلسلة السبب والنتيجة بتشرح ليه الموقف الأول وصل للنهاية دي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l8.quiz",
+    "lessonId": "ar.sec1.u4.l8",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What best supports the claim that trust remains unsettled?",
+          "ar": "ما أقوى ما يسند بقاء الثقة مضطربة؟",
+          "arz": "إيه أقوى دليل إن الثقة لسه مهزوزة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "New behavior showing hesitation",
+              "ar": "سلوك جديد يدل على التردد",
+              "arz": "تصرف جديد يورّي تردّد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A shorter title",
+              "ar": "عنوان أقصر",
+              "arz": "عنوان أقصر شوية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A different page color",
+              "ar": "لون مختلف للصفحة",
+              "arz": "الصفحة لونها مختلف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Hesitation in behavior can support an inference about trust.",
+          "ar": "يوفّر التردد في السلوك قرينة على حال الثقة.",
+          "arz": "التردد في التصرف يدلّك إن الثقة لسه مش راجعة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l9.quiz",
+    "lessonId": "ar.sec1.u4.l9",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which evidence would best support a change in mood?",
+          "ar": "أي قرينة أوضح في بيان تغيّر الجو؟",
+          "arz": "أنهي تفصيلة أوضح إن الجو اتغيّر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An activity associated with the place no longer occurs.",
+              "ar": "لم يعد نشاط ارتبط بالمكان يحدث.",
+              "arz": "حاجة كانت بتحصل في المكان بطّلت تحصل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The place has the same name.",
+              "ar": "احتفظ المكان باسمه.",
+              "arz": "المكان لسه بنفس الاسم."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The book has page numbers.",
+              "ar": "الكتاب مرقّم الصفحات.",
+              "arz": "الكتاب صفحاته مترقّمة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The missing activity marks a change the reader can observe.",
+          "ar": "غياب النشاط يكشف تغيرًا يستطيع القارئ ملاحظته.",
+          "arz": "الحاجة اللي اختفت بتخلّي القارئ يلاحظ تغيير واضح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l10.quiz",
+    "lessonId": "ar.sec1.u4.l10",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which conclusion fits the distinction?",
+          "ar": "أي نتيجة تلائم هذا التمييز؟",
+          "arz": "أنهي نتيجة راكبة على الفرق ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A welcomed guest can still miss home.",
+              "ar": "قد يحنّ الضيف إلى وطنه رغم حسن استقباله.",
+              "arz": "ممكن يرحّبوا بالضيف كويس ولسه يحنّ لبلده."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Hospitality removes every worry.",
+              "ar": "تمحو الضيافة كل قلق.",
+              "arz": "الضيافة بتلغي أي قلق."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Living away proves the hosts are unkind.",
+              "ar": "تثبت الغربة سوء معاملة المضيف.",
+              "arz": "العيش بعيد معناه إن المضيف وحش."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "How someone is treated and where they feel at home are different matters.",
+          "ar": "معاملة الإنسان وشعوره بالانتماء أمران مختلفان.",
+          "arz": "الناس بتعاملك إزاي وإنت حاسس إن بلدك فين حاجتين غير بعض."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l11.quiz",
+    "lessonId": "ar.sec1.u4.l11",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What makes a claim about nobility stronger?",
+          "ar": "ما الذي يقوّي حكمًا على النبل؟",
+          "arz": "إيه اللي يقوّي كلامك عن المروءة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A deliberate choice made when another option was possible",
+              "ar": "اختيار مقصود مع توفّر بديل",
+              "arz": "اختيار حصل عن قصد وكان فيه بديل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Repeating the title three times",
+              "ar": "تكرار العنوان ثلاث مرات",
+              "arz": "تكرر العنوان تلات مرات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Counting the paragraphs",
+              "ar": "عدّ الفقرات",
+              "arz": "تعدّ الفقرات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A choice among real options shows what the character is willing to do.",
+          "ar": "يكشف الاختيار بين بدائل واقعية عمّا تقبل الشخصية فعله.",
+          "arz": "لما يبقى قدامه كذا بديل بجد، الاختيار بيورّيك هو مستعد يعمل إيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l12.quiz",
+    "lessonId": "ar.sec1.u4.l12",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement is an inference about motive?",
+          "ar": "أي عبارة تمثل استنتاجًا عن الدافع؟",
+          "arz": "أنهي جملة بتستنتج نية حد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The condition was announced.",
+              "ar": "أُعلن الشرط.",
+              "arz": "الشرط اتقال."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The speaker may hope the condition will block agreement.",
+              "ar": "ربما يرجو المتكلم أن يحول الشرط دون الاتفاق.",
+              "arz": "ممكن صاحب الشرط يقصد يعطّل الاتفاق."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The title refers to a dowry.",
+              "ar": "يشير العنوان إلى مهر.",
+              "arz": "العنوان بيتكلم عن مهر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The hope behind the condition is inferred rather than directly stated here.",
+          "ar": "الرجاء الكامن وراء الشرط مستنتج لا مصرح به في هذا المثال.",
+          "arz": "هنا النية ورا الشرط استنتجناها، مش مكتوبة صراحة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l13.quiz",
+    "lessonId": "ar.sec1.u4.l13",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which detail belongs under uncertainty?",
+          "ar": "أي تفصيل يُدرج ضمن الأمور غير المضمونة؟",
+          "arz": "إيه اللي يتحط تحت الحاجة اللي مش مضمونة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Whether a barrier can be passed",
+              "ar": "إمكان تجاوز العقبة",
+              "arz": "هيقدر يعدّي العقبة ولا لأ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The stated purpose",
+              "ar": "الغرض المعلن",
+              "arz": "الهدف اللي اتقال"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The printed chapter number",
+              "ar": "رقم الفصل المطبوع",
+              "arz": "رقم الفصل في الكتاب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "An uncertainty is an outcome whose success or failure is not yet known.",
+          "ar": "الأمر غير المضمون نتيجة لا يُعرف نجاحها أو إخفاقها بعد.",
+          "arz": "الحاجة اللي مش مضمونة لسه مانعرفش هتظبط ولا لأ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l14.quiz",
+    "lessonId": "ar.sec1.u4.l14",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What shows a summary of time?",
+          "ar": "ما الذي يدلّ على تلخيص الزمن؟",
+          "arz": "إيه علامة إن السرد اختصر وقت طويل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Months pass in a sentence.",
+              "ar": "تمرّ أشهر في جملة.",
+              "arz": "شهور بتعدّي في جملة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One glance takes a page to describe.",
+              "ar": "تشغل نظرة واحدة صفحة.",
+              "arz": "نظرة واحدة وَصفها خد صفحة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Each line repeats one instant.",
+              "ar": "يكرر كل سطر لحظة واحدة.",
+              "arz": "كل سطر بيعيد نفس اللحظة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The text compresses a long period into little reading time.",
+          "ar": "يضغط النص مدة طويلة في حيّز قصير.",
+          "arz": "النص عدّى وقت طويل في كلام قليل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l15.quiz",
+    "lessonId": "ar.sec1.u4.l15",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which evidence best shows that return has emotional stakes?",
+          "ar": "أي دليل أوضح في بيان الأثر العاطفي للعودة؟",
+          "arz": "إيه أوضح دليل إن الرجوع يفرق معاه في مشاعره؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A familiar place brings up a specific worry.",
+              "ar": "يوقظ المكان المألوف قلقًا محددًا.",
+              "arz": "مكان عارفه يفكّره بحاجة مقلقاه."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The total page count is unchanged.",
+              "ar": "لم يتغير عدد صفحات الكتاب.",
+              "arz": "عدد صفحات الكتاب فضل زي ما هو."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The title takes one line.",
+              "ar": "يشغل العنوان سطرًا واحدًا.",
+              "arz": "العنوان واخد سطر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A specific worry shows what could be lost despite reaching the same place.",
+          "ar": "يكشف القلق المحدد ما قد يفقده العائد رغم بلوغه المكان نفسه.",
+          "arz": "الخوف من حاجة محددة بيورّي ممكن يخسر إيه حتى وهو راجع نفس المكان."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ar.sec1.u4.l16.quiz",
+    "lessonId": "ar.sec1.u4.l16",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pair best supports a claim of closure?",
+          "ar": "أي ثنائية تسند القول بحسم الخلاف؟",
+          "arz": "أنهي اتنين مع بعض يساعدوك تقول إن الخلاف اتحل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An open early question and a specific final outcome that answers it",
+              "ar": "سؤال سابق مفتوح ونتيجة أخيرة محددة تجيب عنه",
+              "arz": "سؤال كان مفتوح ونتيجة واضحة في الآخر ردت عليه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Two chapter numbers",
+              "ar": "رقما فصلين",
+              "arz": "رقمين لفصلين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A date and a typeface",
+              "ar": "تاريخ ونوع خط",
+              "arz": "تاريخ وشكل الخط"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Closure links the resolution to an earlier unresolved conflict.",
+          "ar": "تصل الخاتمة الحاسمة الحل بخلاف ظلّ مفتوحًا.",
+          "arz": "الخاتمة بتربط الحل بمشكلة كانت لسه معلّقة."
+        }
+      }
+    ]
+  }
+]
