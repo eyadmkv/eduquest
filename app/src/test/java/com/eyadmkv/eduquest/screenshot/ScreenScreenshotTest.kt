@@ -133,7 +133,10 @@ class ScreenScreenshotTest {
     }
 
     /** Waits until real data has arrived, then captures. Loading states are not screenshots. */
-    private fun waitForText(text: String, timeoutMs: Long = 15_000) {
+    // The CI runner is slower and busier than this machine: a 15 second budget timed out on a
+    // different render test on each of three runs, which is a budget problem rather than three
+    // defects. The wait is generous because a slow pass is honest and a flaky red is not.
+    private fun waitForText(text: String, timeoutMs: Long = 45_000) {
         composeRule.waitUntil(timeoutMs) {
             composeRule.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty()
         }
@@ -657,7 +660,7 @@ class ScreenScreenshotTest {
         openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
         // The row carries a test tag, so this can never drift from the label the list renders,
         // in English or in Arabic.
-        composeRule.waitUntil(15_000) {
+        composeRule.waitUntil(45_000) {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
@@ -723,7 +726,7 @@ class ScreenScreenshotTest {
         composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
         openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
-        composeRule.waitUntil(15_000) {
+        composeRule.waitUntil(45_000) {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
@@ -748,7 +751,7 @@ class ScreenScreenshotTest {
         composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
         openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
-        composeRule.waitUntil(15_000) {
+        composeRule.waitUntil(45_000) {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
@@ -789,7 +792,7 @@ class ScreenScreenshotTest {
         com.eyadmkv.eduquest.core.DebugHooks.loadDelayMs = 60_000
         composeRule.setContent { TestTheme { EduQuestApp(container) } }
         // Wait until the start destination has resolved and Home is showing its own loading shape.
-        composeRule.waitUntil(15_000) {
+        composeRule.waitUntil(45_000) {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("skeleton"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
@@ -836,7 +839,7 @@ class ScreenScreenshotTest {
         composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
         com.eyadmkv.eduquest.core.DebugHooks.failLoads = false
         composeRule.onNodeWithText(app.getString(com.eyadmkv.eduquest.R.string.common_retry)).performClick()
-        composeRule.waitUntil(15_000) {
+        composeRule.waitUntil(45_000) {
             composeRule.onAllNodesWithText(app.getString(com.eyadmkv.eduquest.R.string.error_load_title)).fetchSemanticsNodes().isEmpty()
         }
     }
@@ -888,7 +891,7 @@ class ScreenScreenshotTest {
         composeRule.setContent { TestTheme { EduQuestApp(container) } }
         waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
         openTab(app.getString(com.eyadmkv.eduquest.R.string.nav_learn))
-        composeRule.waitUntil(15_000) {
+        composeRule.waitUntil(45_000) {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
@@ -897,7 +900,7 @@ class ScreenScreenshotTest {
         composeRule.mainClock.autoAdvance = false
         // The back control is asserted present before it is clicked: the failure this replaces was
         // an index into an empty list, which is a race rather than a real state.
-        composeRule.waitUntil(15_000) {
+        composeRule.waitUntil(45_000) {
             composeRule.onAllNodesWithContentDescription(app.getString(com.eyadmkv.eduquest.R.string.cd_back))
                 .fetchSemanticsNodes().isNotEmpty()
         }
@@ -1033,7 +1036,7 @@ class ScreenScreenshotTest {
         // Waits on the list's own tag, then scrolls to the row's badge by tag. Waiting on the
         // badge's copy timed out on CI whenever the card sat below the fold, because a lazy list
         // has not composed it yet. The copy is asserted separately, once the row is on screen.
-        composeRule.waitUntil(15_000) {
+        composeRule.waitUntil(45_000) {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("packs-list"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
@@ -1228,7 +1231,7 @@ class ScreenScreenshotTest {
             composeRule.setContent { TestTheme { EduQuestApp(container) } }
             // Waits for the list itself, not the navigation bar: the bar draws while the screen is
             // still a skeleton, so waiting on it captures a loading state that is not the screen.
-            composeRule.waitUntil(15_000) {
+            composeRule.waitUntil(45_000) {
                 composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list"))
                     .fetchSemanticsNodes().isNotEmpty()
             }
@@ -1242,7 +1245,7 @@ class ScreenScreenshotTest {
             // The title can be on screen while the body is still loading, so the scrollable is
             // waited for before it is used. Indexing straight into the list made this fail on CI
             // with an empty list while it passed locally.
-            composeRule.waitUntil(15_000) {
+            composeRule.waitUntil(45_000) {
                 composeRule.onAllNodes(hasScrollAction()).fetchSemanticsNodes().isNotEmpty()
             }
             composeRule.onAllNodes(hasScrollAction())[0]
@@ -1309,7 +1312,7 @@ class ScreenScreenshotTest {
         }
         // Waits on the row's identity, not on a subject name: a name can be below the fold of a
         // lazy list, and it can change with the content. The copy is asserted separately.
-        composeRule.waitUntil(15_000) {
+        composeRule.waitUntil(45_000) {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
