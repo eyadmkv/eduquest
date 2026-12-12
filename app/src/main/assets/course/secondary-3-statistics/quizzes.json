@@ -1,0 +1,812 @@
+[
+  {
+    "id": "statistics.prep3.u1.l1.quiz",
+    "lessonId": "statistics.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a coefficient of r = -0.9 tell you?",
+          "ar": "ماذا يخبرك معامل ارتباط قيمته -0.9؟",
+          "arz": "معامل ارتباط قيمته -0.9 بيقولك إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A strong negative linear relation",
+              "ar": "علاقة خطية عكسية قوية",
+              "arz": "علاقة خطية عكسية قوية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A weak positive relation",
+              "ar": "علاقة طردية ضعيفة",
+              "arz": "علاقة طردية ضعيفة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "No relation at all",
+              "ar": "لا علاقة إطلاقًا",
+              "arz": "مفيش علاقة خالص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The sign gives the direction and the size near one gives the strength.",
+          "ar": "الإشارة تحدد الاتجاه والقيمة القريبة من الواحد تحدد القوة.",
+          "arz": "الإشارة بتحدد الاتجاه والقيمة القريبة من الواحد بتحدد القوة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u1.l2.quiz",
+    "lessonId": "statistics.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In y = a + b x, what does b represent?",
+          "ar": "في y = a + b x، ماذا يمثل b؟",
+          "arz": "في y = a + b x، b بيمثل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The value of y when x is largest",
+              "ar": "قيمة y عند أكبر قيمة لـ x",
+              "arz": "قيمة y عند أكبر قيمة لـ x"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The strength of the correlation",
+              "ar": "قوة الارتباط",
+              "arz": "قوة الارتباط"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The change in y for each unit change in x",
+              "ar": "مقدار تغير y لكل وحدة تغير في x",
+              "arz": "مقدار تغير y لكل وحدة في x"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The slope is the rate of change of y with x.",
+          "ar": "الميل هو معدل تغيّر y بتغيّر x.",
+          "arz": "الميل هو معدل تغير y مع x."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u2.l1.quiz",
+    "lessonId": "statistics.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a stem and leaf display keep that a histogram loses?",
+          "ar": "ماذا يحفظ عرض الساق والأوراق ويفقده المدرج التكراري؟",
+          "arz": "عرض الساق والأوراق بيحفظ إيه والمدرج التكراري بيضيعه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The number of observations",
+              "ar": "عدد المشاهدات",
+              "arz": "عدد المشاهدات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The individual data values",
+              "ar": "القيم الفردية للبيانات",
+              "arz": "القيم الفردية للبيانات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The overall shape of the data",
+              "ar": "الشكل العام للبيانات",
+              "arz": "الشكل العام للبيانات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Each original value appears as a leaf, so exact values survive.",
+          "ar": "كل قيمة أصلية تظهر ورقة، فتبقى القيم الدقيقة محفوظة.",
+          "arz": "كل قيمة أصلية بتظهر ورقة، فالقيم الدقيقة بتفضل محفوظة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u2.l2.quiz",
+    "lessonId": "statistics.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the box in a box plot represent?",
+          "ar": "ماذا يمثل الصندوق في الرسم البياني الصندوقي؟",
+          "arz": "الصندوق في الرسم البياني الصندوقي بيمثل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The middle half of the data, from the first to the third quartile",
+              "ar": "النصف الأوسط من البيانات، من الربيع الأول إلى الثالث",
+              "arz": "النص الأوسط من البيانات، من الربيع الأول للتالت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The smallest and largest values only",
+              "ar": "أصغر قيمة وأكبرها فقط",
+              "arz": "أصغر قيمة وأكبرها بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The mean of the data",
+              "ar": "متوسط البيانات",
+              "arz": "متوسط البيانات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The box spans the interquartile range, which holds the middle half.",
+          "ar": "الصندوق يمتد على المدى الربيعي الذي يحوي النصف الأوسط.",
+          "arz": "الصندوق بيمتد على المدى الربيعي اللي فيه النص الأوسط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u2.l3.quiz",
+    "lessonId": "statistics.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is the semi-interquartile range useful when data contain outliers?",
+          "ar": "لماذا يفيد نصف المدى الربيعي عند وجود قيم شاذة؟",
+          "arz": "نص المدى الربيعي بيفيد ليه لما فيه قيم شاذة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it includes the largest value",
+              "ar": "لأنه يشمل أكبر قيمة",
+              "arz": "لأنه بيشمل أكبر قيمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it equals the mean",
+              "ar": "لأنه يساوي المتوسط",
+              "arz": "لأنه بيساوي المتوسط"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it ignores the extreme values and measures the middle half",
+              "ar": "لأنه يتجاهل القيم المتطرفة ويقيس النصف الأوسط",
+              "arz": "لأنه بيتجاهل القيم المتطرفة وبيقيس النص الأوسط"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "It is built from quartiles, so the extremes do not affect it.",
+          "ar": "يُبنى من الرباعيات فلا تؤثر فيه الأطراف.",
+          "arz": "بيتبني من الرباعيات فالأطراف مش بتأثر فيه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u3.l1.quiz",
+    "lessonId": "statistics.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A fair die is thrown. What is the probability of an even number?",
+          "ar": "يُلقى حجر نرد منتظم. ما احتمال الحصول على عدد زوجي؟",
+          "arz": "حجر نرد منتظم اتلقى. احتمال العدد الزوجي كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two out of six",
+              "ar": "اثنان من ستة",
+              "arz": "اتنين من ستة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Three out of six, which is one half",
+              "ar": "ثلاثة من ستة، أي النصف",
+              "arz": "تلاتة من ستة، يعني النص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One out of six",
+              "ar": "واحد من ستة",
+              "arz": "واحد من ستة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The even outcomes are 2, 4 and 6, so three of six equally likely outcomes.",
+          "ar": "النواتج الزوجية 2 و4 و6، أي ثلاثة من ستة نواتج متساوية الاحتمال.",
+          "arz": "النواتج الزوجية 2 و4 و6، يعني تلاتة من ستة نواتج متساوية الاحتمال."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u3.l2.quiz",
+    "lessonId": "statistics.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the formula for conditional probability, what does the denominator represent?",
+          "ar": "في قانون الاحتمال الشرطي، ماذا يمثل المقام؟",
+          "arz": "في قانون الاحتمال الشرطي، المقام بيمثل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The probability of the condition",
+              "ar": "احتمال الشرط",
+              "arz": "احتمال الشرط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The probability of the whole sample space",
+              "ar": "احتمال فضاء العينة كله",
+              "arz": "احتمال فضاء العينة كله"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The probability of the complement",
+              "ar": "احتمال المتممة",
+              "arz": "احتمال المتممة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The condition restricts the space to B, so P of B is the denominator.",
+          "ar": "الشرط يحصر الفضاء في B، فاحتمال B هو المقام.",
+          "arz": "الشرط بيحصر الفضاء في B، فاحتمال B هو المقام."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u3.l3.quiz",
+    "lessonId": "statistics.prep3.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If P of A intersection B equals P of A times P of B, what follows?",
+          "ar": "إذا كان احتمال تقاطع A و B يساوي حاصل ضرب الاحتمالين، فما النتيجة؟",
+          "arz": "لو احتمال تقاطع A و B = حاصل ضرب الاحتمالين، النتيجة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The events are mutually exclusive",
+              "ar": "الحدثان متنافيان",
+              "arz": "الحدثين متنافيين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The events are impossible",
+              "ar": "الحدثان مستحيلان",
+              "arz": "الحدثين مستحيلين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The events are independent",
+              "ar": "الحدثان مستقلان",
+              "arz": "الحدثين مستقلين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The product rule is the test of independence.",
+          "ar": "قانون الضرب هو أداة اختبار الاستقلال.",
+          "arz": "قانون الضرب هو اختبار الاستقلال."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u4.l1.quiz",
+    "lessonId": "statistics.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What must the probabilities of a discrete distribution add to?",
+          "ar": "إلى كم يجب أن يجمع مجموع احتمالات التوزيع المتقطع؟",
+          "arz": "مجموع احتمالات التوزيع المتقطع لازم يساوي كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Any positive total",
+              "ar": "أي مجموع موجب",
+              "arz": "أي مجموع موجب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Exactly one",
+              "ar": "الواحد بالضبط",
+              "arz": "الواحد بالظبط"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The number of values",
+              "ar": "عدد القيم",
+              "arz": "عدد القيم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The total probability of all outcomes is one.",
+          "ar": "مجموع احتمالات النواتج جميعها واحد.",
+          "arz": "مجموع احتمالات كل النواتج واحد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u4.l2.quiz",
+    "lessonId": "statistics.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the expectation of a random variable represent?",
+          "ar": "ماذا يمثل توقع المتغير العشوائي؟",
+          "arz": "توقع المتغير العشوائي بيمثل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The average value over many trials",
+              "ar": "القيمة المتوسطة على مدى تجارب كثيرة",
+              "arz": "القيمة المتوسطة على تجارب كتير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The most frequent value",
+              "ar": "القيمة الأكثر تكرارًا",
+              "arz": "القيمة الأكثر تكرار"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The largest possible value",
+              "ar": "أكبر قيمة ممكنة",
+              "arz": "أكبر قيمة ممكنة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "It is a probability-weighted mean, so it describes the long run.",
+          "ar": "إنه متوسط موزون بالاحتمالات يصف المدى الطويل.",
+          "arz": "إنه متوسط موزون بالاحتمالات بيوصف المدى الطويل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u4.l3.quiz",
+    "lessonId": "statistics.prep3.u4.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which distribution has mean n p?",
+          "ar": "أي توزيع متوسطه n p؟",
+          "arz": "أنهي توزيع متوسطه n p؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The geometric",
+              "ar": "الهندسي",
+              "arz": "الهندسي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The normal",
+              "ar": "الطبيعي",
+              "arz": "الطبيعي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The binomial",
+              "ar": "ذو الحدين",
+              "arz": "ذو الحدين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The binomial has mean n p and variance n p q.",
+          "ar": "توزيع ذي الحدين متوسطه n p وتباينه n p q.",
+          "arz": "ذو الحدين متوسطه n p وتباينه n p q."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u4.l4.quiz",
+    "lessonId": "statistics.prep3.u4.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is the probability of one exact value zero for a continuous variable?",
+          "ar": "لماذا يكون احتمال قيمة واحدة بالضبط صفرًا في المتغير المتصل؟",
+          "arz": "ليه احتمال قيمة واحدة بالظبط صفر في المتغير المتصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because the density is zero everywhere",
+              "ar": "لأن الكثافة صفر في كل مكان",
+              "arz": "لأن الكثافة صفر في كل مكان"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because probability is an area, and a single point has no width",
+              "ar": "لأن الاحتمال مساحة، والنقطة الواحدة بلا عرض",
+              "arz": "لأن الاحتمال مساحة، والنقطة الواحدة مالهاش عرض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because such values are impossible",
+              "ar": "لأن مثل هذه القيم مستحيلة",
+              "arz": "لأن القيم دي مستحيلة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A point has no area, so its probability vanishes while intervals keep area.",
+          "ar": "النقطة بلا مساحة فيتلاشى احتمالها وتبقى المساحة للفترات.",
+          "arz": "النقطة مالهاش مساحة فاحتمالها بيتلاشى والمساحة بتفضل للفترات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u5.l1.quiz",
+    "lessonId": "statistics.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the symmetry of the normal curve about the mean imply?",
+          "ar": "ماذا يعني تماثل المنحنى الطبيعي حول المتوسط؟",
+          "arz": "تماثل المنحنى الطبيعي حول المتوسط معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Mean, median and mode coincide, and half the values lie on each side",
+              "ar": "يتطابق المتوسط والوسيط والمنوال، ونصف القيم على كل جانب",
+              "arz": "المتوسط والوسيط والمنوال واحد، ونص القيم على كل ناحية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "All values are equal",
+              "ar": "كل القيم متساوية",
+              "arz": "كل القيم متساوية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The variance is zero",
+              "ar": "التباين صفر",
+              "arz": "التباين صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Symmetry puts the three averages at one point and splits the area in half.",
+          "ar": "التماثل يجعل المتوسطات الثلاثة في نقطة واحدة ويقسم المساحة نصفين.",
+          "arz": "التماثل بيخلّي المتوسطات التلاتة في نقطة واحدة ويقسم المساحة نصين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u5.l2.quiz",
+    "lessonId": "statistics.prep3.u5.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When a problem gives a probability and asks for a value, what is the first step?",
+          "ar": "عندما تعطي المسألة احتمالًا وتطلب قيمة، ما الخطوة الأولى؟",
+          "arz": "لما المسألة تدّي احتمال وتطلب قيمة، أول خطوة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Read x directly from the table",
+              "ar": "قراءة x مباشرة من الجدول",
+              "arz": "تقرا x على طول من الجدول"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Double the probability",
+              "ar": "مضاعفة الاحتمال",
+              "arz": "تضاعف الاحتمال"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Find z from the given area, then solve for x",
+              "ar": "إيجاد z من المساحة المعطاة ثم حل المعادلة لإيجاد x",
+              "arz": "تلاقي z من المساحة اللي اتدت وبعدين تحل لـ x"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The table holds areas and z values, so the area gives z and z gives x.",
+          "ar": "الجدول يحوي المساحات وقيم z، فالمساحة تعطي z و z تعطي x.",
+          "arz": "الجدول فيه المساحات وقيم z، فالمساحة بتدّي z و z بتدّي x."
+        }
+      }
+    ]
+  },
+  {
+    "id": "statistics.prep3.u5.l3.quiz",
+    "lessonId": "statistics.prep3.u5.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a wider confidence interval indicate?",
+          "ar": "إلى ماذا تشير فترة الثقة الأوسع؟",
+          "arz": "فترة الثقة الأوسع بتدل على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A smaller standard deviation",
+              "ar": "انحراف معياري أصغر",
+              "arz": "انحراف معياري أصغر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Less precision about the population mean",
+              "ar": "دقة أقل في تقدير متوسط المجتمع",
+              "arz": "دقة أقل في تقدير متوسط المجتمع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A larger sample size",
+              "ar": "حجم عينة أكبر",
+              "arz": "حجم عينة أكبر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Wider comes from a smaller sample or larger spread, so the estimate is less precise.",
+          "ar": "الاتساع يأتي من عينة أصغر أو تشتت أكبر، فالتقدير أقل دقة.",
+          "arz": "الاتساع بييجي من عينة أصغر أو تشتت أكبر، فالتقدير أقل دقة."
+        }
+      }
+    ]
+  }
+]
