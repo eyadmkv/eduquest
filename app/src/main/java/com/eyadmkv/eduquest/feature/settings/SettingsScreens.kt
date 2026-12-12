@@ -74,7 +74,6 @@ fun SettingsScreen(
             body = stringResource(R.string.error_load_body),
             retryLabel = stringResource(R.string.common_retry),
             onRetry = viewModel::retry,
-            modifier = Modifier.padding(top = Space.lg),
         )
         return
     }
