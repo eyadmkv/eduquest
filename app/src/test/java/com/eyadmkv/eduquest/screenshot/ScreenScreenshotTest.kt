@@ -399,6 +399,38 @@ class ScreenScreenshotTest {
         capture("13k-quests-arz")
     }
 
+    /** The Arabic render pass across the screens a learner moves through. */
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun learnArabic() {
+        val vm = LearnViewModel(container)
+        composeRule.setContent {
+            TestTheme {
+                LearnScreen(viewModel = vm, contentPadding = PaddingValues(0.dp), onOpenSubject = {}, onOpenSettings = {})
+            }
+        }
+        waitForText("الرياضيات")
+        capture("13l-learn-ar")
+    }
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun progressArabic() {
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
+        composeRule.waitForIdle()
+        openTab("تقدّمي")
+        waitForText("أسئلة")
+        capture("13m-progress-ar")
+    }
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun homeArabic() {
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
+        waitForText("موادك")
+        capture("13n-home-ar")
+    }
+
     @Test
     fun lesson() {
         val vm = LessonViewModel(container)

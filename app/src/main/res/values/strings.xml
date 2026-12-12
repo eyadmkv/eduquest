@@ -385,4 +385,9 @@
     <string name="plurals_sessions_arz_two">%1$d practice sessions</string>
     <string name="plurals_sessions_arz_few">%1$d practice sessions</string>
     <string name="plurals_sessions_arz_other">%1$d practice sessions</string>
+    <!-- Category labels under a figure: they name the measure, not the count, so they do not
+         change shape with the number above them. -->
+    <string name="stat_lessons_completed">lessons completed</string>
+    <string name="stat_questions_answered">questions answered</string>
+    <string name="stat_days_active">days active</string>
 </resources>

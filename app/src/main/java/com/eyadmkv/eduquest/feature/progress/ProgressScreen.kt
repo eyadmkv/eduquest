@@ -193,11 +193,11 @@ fun ProgressScreen(
                     items = listOf(
                         StatItem(
                             value = EduQuestTheme.number(summary.lessonsCompleted),
-                            label = quantityText(R.plurals.noun_lessons_completed, summary.lessonsCompleted, EduQuestTheme.number(summary.lessonsCompleted)),
+                            label = stringResource(R.string.stat_lessons_completed),
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary.questionsAnswered),
-                            label = quantityText(R.plurals.noun_questions_answered, summary.questionsAnswered, EduQuestTheme.number(summary.questionsAnswered)),
+                            label = stringResource(R.string.stat_questions_answered),
                         ),
                     ),
                 )
@@ -211,7 +211,7 @@ fun ProgressScreen(
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary.activeDays),
-                            label = quantityText(R.plurals.noun_days_active, summary.activeDays, EduQuestTheme.number(summary.activeDays)),
+                            label = stringResource(R.string.stat_days_active),
                             tint = MaterialTheme.colorScheme.secondary,
                         ),
                     ),

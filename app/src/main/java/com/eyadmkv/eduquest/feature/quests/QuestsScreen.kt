@@ -317,15 +317,15 @@ fun QuestsScreen(
                     items = listOf(
                         StatItem(
                             value = EduQuestTheme.number(summary?.lessonsCompleted ?: 0),
-                            label = quantityText(R.plurals.noun_lessons_completed, summary?.lessonsCompleted ?: 0, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(summary?.lessonsCompleted ?: 0)),
+                            label = stringResource(R.string.stat_lessons_completed),
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary?.questionsAnswered ?: 0),
-                            label = quantityText(R.plurals.noun_questions_answered, summary?.questionsAnswered ?: 0, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(summary?.questionsAnswered ?: 0)),
+                            label = stringResource(R.string.stat_questions_answered),
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary?.activeDays ?: 0),
-                            label = quantityText(R.plurals.noun_days_active, summary?.activeDays ?: 0, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(summary?.activeDays ?: 0)),
+                            label = stringResource(R.string.stat_days_active),
                             tint = MaterialTheme.colorScheme.secondary,
                         ),
                     ),
