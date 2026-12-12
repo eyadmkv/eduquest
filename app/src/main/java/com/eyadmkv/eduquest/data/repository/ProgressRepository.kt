@@ -6,6 +6,7 @@ import com.eyadmkv.eduquest.data.db.ContentDao
 import com.eyadmkv.eduquest.data.db.LessonCompletionEntity
 import com.eyadmkv.eduquest.data.db.PracticeSessionEntity
 import com.eyadmkv.eduquest.data.db.ProgressDao
+import com.eyadmkv.eduquest.domain.rules.ChallengeRules
 import com.eyadmkv.eduquest.data.db.ProgressEventEntity
 import com.eyadmkv.eduquest.domain.model.AnswerFeedback
 import com.eyadmkv.eduquest.domain.model.LessonProgress
@@ -51,6 +52,26 @@ class ProgressRepository(
     private val clock: AppClock,
     private val xpAwarder: XpAwarder = XpAwarder(),
 ) {
+
+    /**
+     * Whether a topic's timed challenge is open, and how far along it is.
+     *
+     * The gate is the reviewed question count against the draw size (D-020): a challenge that
+     * draws ten questions cannot open on a pool of eight. The pool is what the draw selects from,
+     * so the screen can say how many questions it will choose between.
+     */
+    fun challengeGate(unitId: String): Flow<ChallengeGate> =
+        progressDao.reviewedQuestionCountInTopic(unitId).map { reviewed ->
+            ChallengeGate(
+                unitId = unitId,
+                reviewedQuestions = reviewed,
+                needed = ChallengeRules.UNLOCK_REVIEWED_QUESTIONS,
+            )
+        }
+
+    /** The pool a timed challenge draws from, in the order the draw uses. */
+    fun challengePool(unitId: String): Flow<List<String>> =
+        progressDao.reviewedQuestionIdsInTopic(unitId)
 
     suspend fun startSession(quizId: String, lessonId: String, subjectId: String, questionCount: Int): PracticeSessionEntity {
         // A session left open by a crash is abandoned rather than resumed, so a learner never
@@ -343,4 +364,17 @@ class ProgressRepository(
 
     /** True when reward rules are still awaiting an owner decision. Drives the honest UI state. */
     fun rewardRulesApproved(): Boolean = ProgressionRules.xpRules.isApproved && ProgressionRules.levelCurve.isApproved
+}
+
+/**
+ * A topic's challenge gate: how many of its questions the learner has reviewed, and how many the
+ * gate asks for. The screen states both, so a locked challenge says what would open it.
+ */
+data class ChallengeGate(
+    val unitId: String,
+    val reviewedQuestions: Int,
+    val needed: Int,
+) {
+    val unlocked: Boolean get() = reviewedQuestions >= needed
+    val remaining: Int get() = (needed - reviewedQuestions).coerceAtLeast(0)
 }

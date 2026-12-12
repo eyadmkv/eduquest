@@ -292,6 +292,18 @@ interface ProgressDao {
     @Query("SELECT COUNT(DISTINCT questionId) FROM attempt")
     fun distinctQuestionsAttempted(): Flow<Int>
 
+    /**
+     * Questions the learner has actually answered in one topic, which is what "reviewed" means
+     * for the challenge gates (D-020): a question counts once the learner has met it, not once it
+     * merely exists in the pack.
+     */
+    @Query("SELECT COUNT(DISTINCT questionId) FROM attempt WHERE unitId = :unitId")
+    fun reviewedQuestionCountInTopic(unitId: String): Flow<Int>
+
+    /** The ids a timed challenge draws from, ordered so the draw is deterministic. */
+    @Query("SELECT DISTINCT questionId FROM attempt WHERE unitId = :unitId ORDER BY questionId")
+    fun reviewedQuestionIdsInTopic(unitId: String): Flow<List<String>>
+
     @Query("SELECT COUNT(DISTINCT localDate) FROM attempt")
     fun activeDayCount(): Flow<Int>
 
