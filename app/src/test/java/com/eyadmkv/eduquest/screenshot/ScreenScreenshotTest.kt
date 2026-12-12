@@ -1295,97 +1295,60 @@ private fun TestTheme(content: @androidx.compose.runtime.Composable () -> Unit) 
         }
     }
 }
-    /** TEMP: the nav bar at 2x in English, to check wrapped labels and the grown bar. */
+    /**
+     * Every navigation label stays whole at a large font scale.
+     *
+     * At 2x a label is wider than its tab, so a naive bar truncated them to "Ho..." and a bar that
+     * only wrapped split the words ("Hom/e"). The label size now grows only as far as the longest
+     * word in the language allows, so each label still renders on a single line with its full text.
+     * A broken word shows up here as a second line, which is what this asserts against.
+     */
     @Test
-    fun debugNavWrap2x() {
+    fun navLabelsStayWholeAtLargeText() {
         org.robolectric.RuntimeEnvironment.setFontScale(2f)
         try {
             composeRule.setContent { TestTheme { EduQuestApp(container) } }
             composeRule.waitUntil(20_000) {
                 composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
             }
-            composeRule.waitForIdle()
-            capture("dbg-nav-en-2x")
+            assertNavLabelsOnOneLine()
         } finally {
             org.robolectric.RuntimeEnvironment.setFontScale(1f)
         }
     }
 
-    /** TEMP: the nav bar at the default scale, to prove the cap changed nothing there. */
-    @Test
-    fun debugNavWrap1x() {
-        composeRule.setContent { TestTheme { EduQuestApp(container) } }
-        composeRule.waitUntil(20_000) {
-            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
-        }
-        composeRule.waitForIdle()
-        capture("dbg-nav-en-1x")
-    }
-
-    /** TEMP: the nav bar at 1.5x in English. */
-    @Test
-    fun debugNavWrap15x() {
-        org.robolectric.RuntimeEnvironment.setFontScale(1.5f)
-        try {
-            composeRule.setContent { TestTheme { EduQuestApp(container) } }
-            composeRule.waitUntil(20_000) {
-                composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
-            }
-            composeRule.waitForIdle()
-            capture("dbg-nav-en-15x")
-        } finally {
-            org.robolectric.RuntimeEnvironment.setFontScale(1f)
-        }
-    }
-
-    /** TEMP: the nav bar at the largest scale the system offers, English. */
-    @Test
-    fun debugNavWrapMax() {
-        org.robolectric.RuntimeEnvironment.setFontScale(2f)
-        try {
-            composeRule.setContent { TestTheme { EduQuestApp(container) } }
-            composeRule.waitUntil(20_000) {
-                composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
-            }
-            composeRule.waitForIdle()
-            capture("dbg-nav-en-max")
-        } finally {
-            org.robolectric.RuntimeEnvironment.setFontScale(1f)
-        }
-    }
-
-    /** TEMP: the nav bar at the largest scale the system offers, Arabic. */
     @Test
     @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
-    fun debugNavWrapMaxArabic() {
+    fun navLabelsStayWholeAtLargeTextArabic() {
         org.robolectric.RuntimeEnvironment.setFontScale(2f)
         try {
             composeRule.setContent { TestTheme { EduQuestApp(container) } }
             composeRule.waitUntil(20_000) {
                 composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
             }
-            composeRule.waitForIdle()
-            capture("dbg-nav-ar-max")
+            assertNavLabelsOnOneLine()
         } finally {
             org.robolectric.RuntimeEnvironment.setFontScale(1f)
         }
     }
 
-    /** TEMP: the nav bar at 2x in Arabic, where the labels have different lengths. */
-    @Test
-    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
-    fun debugNavWrap2xArabic() {
-        org.robolectric.RuntimeEnvironment.setFontScale(2f)
-        try {
-            composeRule.setContent { TestTheme { EduQuestApp(container) } }
-            composeRule.waitUntil(20_000) {
-                composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("home-list")).fetchSemanticsNodes().isNotEmpty()
-            }
-            composeRule.waitForIdle()
-            capture("dbg-nav-ar-2x")
-        } finally {
-            org.robolectric.RuntimeEnvironment.setFontScale(1f)
+    private fun assertNavLabelsOnOneLine() {
+        listOf(
+            com.eyadmkv.eduquest.R.string.nav_home,
+            com.eyadmkv.eduquest.R.string.nav_learn,
+            com.eyadmkv.eduquest.R.string.nav_quests,
+            com.eyadmkv.eduquest.R.string.nav_progress,
+            com.eyadmkv.eduquest.R.string.nav_settings,
+        ).forEach { res ->
+            val text = app.getString(res)
+            val node = composeRule.onNodeWithText(text).fetchSemanticsNode()
+            val results = mutableListOf<androidx.compose.ui.text.TextLayoutResult>()
+            node.config
+                .getOrNull(androidx.compose.ui.semantics.SemanticsActions.GetTextLayoutResult)
+                ?.action?.invoke(results)
+            val layout = results.firstOrNull()
+            org.junit.Assert.assertNotNull("no text layout for $text", layout)
+            org.junit.Assert.assertEquals("$text broke across lines", 1, layout!!.lineCount)
         }
     }
-
 }
