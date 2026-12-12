@@ -644,7 +644,13 @@ private fun PackCard(
             MetaLabel(context)
         }
         Row(verticalAlignment = Alignment.CenterVertically) {
-            MetaLabel(pluralStringResource(R.plurals.noun_pack_items, pack.itemCount, pack.itemCount))
+            MetaLabel(
+                pluralStringResource(
+                    R.plurals.noun_pack_items,
+                    pack.itemCount,
+                    EduQuestTheme.number(pack.itemCount),
+                ),
+            )
             Spacer(Modifier.weight(1f))
             TextButton(
                 onClick = { detailsShown = !detailsShown },

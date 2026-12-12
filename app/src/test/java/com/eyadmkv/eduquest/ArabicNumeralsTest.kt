@@ -54,6 +54,17 @@ class ArabicNumeralsTest {
 
     @Test
     @Config(sdk = [34], qualifiers = "b+arz+EG-w411dp-h891dp-xxhdpi")
+    fun egyptianMinutesUseTheEgyptianPluralWordForFive() {
+        val arz = androidx.test.core.app.ApplicationProvider.getApplicationContext<android.content.Context>()
+        val text = com.eyadmkv.eduquest.core.localization.MinuteText.of(5, "arz", arz.resources)
+        println("arz five minutes = $text")
+        // Egyptian is دقايق, with a ي and no hamza. The MSA word inside an Egyptian sentence is
+        // exactly the kind of mistake that hides, so it is asserted rather than eyeballed.
+        assertEquals("\u0665 دقايق", text)
+    }
+
+    @Test
+    @Config(sdk = [34], qualifiers = "b+arz+EG-w411dp-h891dp-xxhdpi")
     fun egyptianResourcesReturnTheOtherFormForFive() {
         val arz = androidx.test.core.app.ApplicationProvider.getApplicationContext<android.content.Context>()
         val five = Digits.of(5, "arz")

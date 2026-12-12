@@ -359,6 +359,33 @@ class ScreenScreenshotTest {
         capture("13h-lesson-arz")
     }
 
+    /** The counters in Arabic: the digits must be the reader's own, not Latin ones. */
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun questsArabic() {
+        val vm = QuestsViewModel(container)
+        composeRule.setContent {
+            TestTheme {
+                QuestsScreen(viewModel = vm, contentPadding = PaddingValues(0.dp))
+            }
+        }
+        waitForText("شارات")
+        capture("13i-quests-ar")
+    }
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun contentPacksArabic() {
+        val vm = ContentPacksViewModel(container)
+        composeRule.setContent {
+            TestTheme {
+                ContentPacksScreen(viewModel = vm, onBack = {})
+            }
+        }
+        waitForText("المحتوى المثبّت")
+        capture("13j-packs-ar")
+    }
+
     @Test
     fun lesson() {
         val vm = LessonViewModel(container)

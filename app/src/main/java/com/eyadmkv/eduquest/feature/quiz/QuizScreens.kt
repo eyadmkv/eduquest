@@ -436,12 +436,12 @@ fun ResultScreen(
                     Spacer(Modifier.height(Space.md))
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Text(
-                            stringResource(R.string.result_level, level),
+                            stringResource(R.string.result_level, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(level)),
                             style = MaterialTheme.typography.titleSmall,
                             color = MaterialTheme.colorScheme.onSurface,
                         )
                         Spacer(Modifier.weight(1f))
-                        MetaLabel(stringResource(R.string.result_xp_total, state.totalXp))
+                        MetaLabel(stringResource(R.string.result_xp_total, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(state.totalXp)))
                     }
                     Spacer(Modifier.height(Space.sm))
                     val progress by animateFloatAsState(

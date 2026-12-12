@@ -197,12 +197,12 @@ fun QuestsScreen(
             EduCard(accent = MaterialTheme.colorScheme.secondary) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
-                        stringResource(R.string.result_level, state.level ?: 1),
+                        stringResource(R.string.result_level, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(state.level ?: 1)),
                         style = MaterialTheme.typography.titleMedium,
                         color = MaterialTheme.colorScheme.onSurface,
                     )
                     Spacer(Modifier.weight(1f))
-                    MetaLabel(stringResource(R.string.result_xp_total, state.recordedPoints))
+                    MetaLabel(stringResource(R.string.result_xp_total, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(state.recordedPoints)))
                 }
                 Spacer(Modifier.height(Space.sm))
                 val progress by androidx.compose.animation.core.animateFloatAsState(

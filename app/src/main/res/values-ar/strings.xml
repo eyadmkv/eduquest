@@ -121,8 +121,8 @@
     <string name="result_note">إجاباتك محفوظة على هذا الجهاز.</string>
     <string name="result_xp_earned">+%1$d نقطة خبرة في هذا التدريب</string>
     <string name="result_xp_none">لا نقاط جديدة هذه المرة. أنت كسبتها بالفعل لهذه الأسئلة.</string>
-    <string name="result_level">المستوى %1$d</string>
-    <string name="result_xp_total">%1$d نقطة خبرة</string>
+    <string name="result_level">المستوى %1$s</string>
+    <string name="result_xp_total">%1$s نقطة خبرة</string>
     <string name="result_xp_to_next_level">باقي %1$d نقطة خبرة للمستوى التالي</string>
     <string name="result_accuracy">الدقة %1$s%%</string>
     <string name="result_review_title">راجع هذه الأسئلة</string>
@@ -263,12 +263,12 @@
         <item quantity="other">%1$d سؤال</item>
     </plurals>
     <plurals name="noun_pack_items">
-        <item quantity="zero">%1$d عنصر</item>
-        <item quantity="one">%1$d عنصر واحد</item>
-        <item quantity="two">%1$d عنصران</item>
-        <item quantity="few">%1$d عناصر</item>
-        <item quantity="many">%1$d عنصرًا</item>
-        <item quantity="other">%1$d عنصر</item>
+        <item quantity="zero">%1$s عنصر</item>
+        <item quantity="one">%1$s عنصر واحد</item>
+        <item quantity="two">%1$s عنصران</item>
+        <item quantity="few">%1$s عناصر</item>
+        <item quantity="many">%1$s عنصرًا</item>
+        <item quantity="other">%1$s عنصر</item>
     </plurals>
     <plurals name="subjects_progress">
         <item quantity="zero">%1$s من %2$s درس مكتمل</item>

@@ -128,8 +128,8 @@
     <string name="result_note">Your answers are saved on this device.</string>
     <string name="result_xp_earned">+%1$d XP this practice</string>
     <string name="result_xp_none">No new XP this time. You already earned it for these questions.</string>
-    <string name="result_level">Level %1$d</string>
-    <string name="result_xp_total">%1$d XP</string>
+    <string name="result_level">Level %1$s</string>
+    <string name="result_xp_total">%1$s XP</string>
     <string name="result_xp_to_next_level">%1$d XP to the next level</string>
     <string name="result_accuracy">Accuracy %1$s%%</string>
     <string name="result_review_title">Look at these again</string>
@@ -265,8 +265,8 @@
         <item quantity="other">%1$d questions</item>
     </plurals>
     <plurals name="noun_pack_items">
-        <item quantity="one">%1$d item</item>
-        <item quantity="other">%1$d items</item>
+        <item quantity="one">%1$s item</item>
+        <item quantity="other">%1$s items</item>
     </plurals>
     <plurals name="subjects_progress">
         <item quantity="one">%1$s of %2$s lesson complete</item>

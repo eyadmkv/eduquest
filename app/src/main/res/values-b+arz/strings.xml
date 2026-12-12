@@ -122,8 +122,8 @@
     <string name="result_note">إجاباتك متسجلة على الجهاز ده.</string>
     <string name="result_xp_earned">+%1$d نقطة خبرة في التدريب ده</string>
     <string name="result_xp_none">مفيش نقاط جديدة المرة دي. إنت كسبتها خلاص للأسئلة دي.</string>
-    <string name="result_level">المستوى %1$d</string>
-    <string name="result_xp_total">%1$d نقطة خبرة</string>
+    <string name="result_level">المستوى %1$s</string>
+    <string name="result_xp_total">%1$s نقطة خبرة</string>
     <string name="result_xp_to_next_level">فاضل %1$d نقطة خبرة للمستوى اللي بعده</string>
     <string name="result_accuracy">الدقة %1$s%%</string>
     <string name="result_review_title">راجع الأسئلة دي</string>
@@ -264,12 +264,12 @@
         <item quantity="other">%1$d سؤال</item>
     </plurals>
     <plurals name="noun_pack_items">
-        <item quantity="zero">%1$d عنصر</item>
-        <item quantity="one">%1$d عنصر</item>
-        <item quantity="two">%1$d عنصرين</item>
-        <item quantity="few">%1$d عناصر</item>
-        <item quantity="many">%1$d عنصر</item>
-        <item quantity="other">%1$d عنصر</item>
+        <item quantity="zero">%1$s عنصر</item>
+        <item quantity="one">%1$s عنصر</item>
+        <item quantity="two">%1$s عنصرين</item>
+        <item quantity="few">%1$s عناصر</item>
+        <item quantity="many">%1$s عنصر</item>
+        <item quantity="other">%1$s عنصر</item>
     </plurals>
     <plurals name="subjects_progress">
         <item quantity="zero">%1$s من %2$s درس خلص</item>
@@ -377,6 +377,6 @@
          plural resource can never reach few or two. These are chosen in code instead. -->
     <string name="minutes_arz_one">دقيقة واحدة</string>
     <string name="minutes_arz_two">دقيقتين</string>
-    <string name="minutes_arz_few">%1$s دقائق</string>
+    <string name="minutes_arz_few">%1$s دقايق</string>
     <string name="minutes_arz_other">%1$s دقيقة</string>
 </resources>
