@@ -1,0 +1,982 @@
+[
+  {
+    "id": "biology.prep3.u1.l1.quiz",
+    "lessonId": "biology.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A young bean stem bends after a day without water. What has been lost?",
+          "ar": "ينحني ساق نبات فول بعد يوم دون ماء. ما الذي فُقد؟",
+          "arz": "ساق نبات فول بينحني بعد يوم من غير ماية. إيه اللي اتَفقد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The pressure of water inside the cells",
+              "ar": "ضغط الماء داخل الخلايا",
+              "arz": "ضغط الماية جوه الخلايا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The hard wall of the woody tissue",
+              "ar": "الجدار الصلب للنسيج الخشبي",
+              "arz": "الجدار الصلب للنسيج الخشبي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The green colour of the leaves",
+              "ar": "اللون الأخضر للأوراق",
+              "arz": "لون الورق الأخضر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A herbaceous stem is held up by turgor, so losing water removes the support and the stem bends.",
+          "ar": "الساق العشبية تنتصب بضغط الامتلاء، وفقد الماء يزيل الدعامة فينحني الساق.",
+          "arz": "الساق العشبية بتنتصب بضغط الامتلاء، وفقد الماية بيشيل الدعامة فالساق بينحني."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A student bends and straightens the arm again and again. Which pair of muscles makes this possible?",
+          "ar": "يثني طالب ذراعه ويفردها مرارًا. أي زوج من العضلات يجعل ذلك ممكنًا؟",
+          "arz": "طالب بيثني دراعه ويفرده كذا مرة. أنهي زوج عضلات بيخلي ده ممكن؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One muscle that pushes and pulls",
+              "ar": "عضلة واحدة تدفع وتشد",
+              "arz": "عضلة واحدة بتدفع وبتشد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Two muscles that both pull in the same direction",
+              "ar": "عضلتان تشدان في الاتجاه نفسه",
+              "arz": "عضلتين بتشدوا في نفس الاتجاه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Two muscles that pull in opposite directions",
+              "ar": "عضلتان تشدان في اتجاهين متعاكسين",
+              "arz": "عضلتين بتشدوا في اتجاهين متعاكسين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Muscles only pull, so a joint needs an opposing pair to return the bone.",
+          "ar": "العضلات تشد فقط، فالمفصل يحتاج زوجًا متعاكسًا لإعادة العظم.",
+          "arz": "العضلات بتشد بس، فالمفصل محتاج زوج متعاكس عشان يرجّع العضم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "After long hard exercise a muscle aches and loses force. What is the main reason?",
+          "ar": "بعد مجهود طويل تشعر العضلة بالألم وتفقد قوتها. ما السبب الرئيسي؟",
+          "arz": "بعد مجهود طويل العضلة بتوجعها وبتفقد قوتها. السبب الرئيسي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Loss of water from the blood only",
+              "ar": "فقد الماء من الدم وحده",
+              "arz": "فقد الماية من الدم بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Accumulation of lactic acid from work without enough oxygen",
+              "ar": "تراكم حمض اللاكتيك من العمل دون أكسجين كافٍ",
+              "arz": "تراكم حمض اللاكتيك من الشغل من غير أكسجين كفاية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Permanent damage to the bone",
+              "ar": "تلف دائم في العظم",
+              "arz": "تلف دايم في العضم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Fatigue follows anaerobic work and the acid that builds up in the muscle.",
+          "ar": "الإجهاد ينتج عن العمل اللاهوائي وتراكم الحمض في العضلة.",
+          "arz": "الإجهاد بيجي من الشغل اللاهوائي وتراكم الحمض في العضلة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "biology.prep3.u2.l1.quiz",
+    "lessonId": "biology.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which gland is called the master gland of the body?",
+          "ar": "أي غدة تسمى الغدة الرئيسية في الجسم؟",
+          "arz": "أنهي غدة بتتسمى الغدة الرئيسية في الجسم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The thyroid",
+              "ar": "الغدة الدرقية",
+              "arz": "الغدة الدرقية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The adrenal",
+              "ar": "الغدة الكظرية",
+              "arz": "الغدة الكظرية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The pituitary",
+              "ar": "الغدة النخامية",
+              "arz": "الغدة النخامية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The pituitary hormones control the work of several other glands.",
+          "ar": "هرمونات النخامية تتحكم في عمل عدة غدد أخرى.",
+          "arz": "هرمونات النخامية بتتحكم في شغل كذا غدة تانية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A person passes sugar in the urine and feels thirsty all the time. Which hormone is short?",
+          "ar": "شخص يخرج السكر في بوله ويشعر بالعطش دائمًا. أي هرمون ينقصه؟",
+          "arz": "شخص بيطلع السكر في بوله وبيحس بالعطش دايمًا. أنهي هرمون ناقصه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Adrenaline from the adrenal",
+              "ar": "الأدرينالين من الكظرية",
+              "arz": "الأدرينالين من الكظرية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Insulin from the pancreas",
+              "ar": "الإنسولين من البنكرياس",
+              "arz": "الإنسولين من البنكرياس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Thyroxine from the thyroid",
+              "ar": "الثيروكسين من الدرقية",
+              "arz": "الثيروكسين من الدرقية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Insulin moves glucose into the cells, and its shortage leaves sugar in the blood.",
+          "ar": "الإنسولين يدخل الجلوكوز إلى الخلايا، ونقصه يترك السكر في الدم.",
+          "arz": "الإنسولين بيدخل الجلوكوز للخلايا، ونقصه بيسيب السكر في الدم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What separates a ductless gland from a gland with a duct?",
+          "ar": "ما الذي يفرق الغدة الصماء عن الغدة ذات القناة؟",
+          "arz": "إيه اللي بيفرق الغدة الصماء عن الغدة اللي ليها قناة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It pours its hormone straight into the blood",
+              "ar": "تصب هرمونها في الدم مباشرة",
+              "arz": "بتحط هرمونها في الدم على طول"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It makes no hormone at all",
+              "ar": "لا تفرز هرمونًا أصلًا",
+              "arz": "مابتفرزش هرمون خالص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It pours its hormone onto the skin",
+              "ar": "تصب هرمونها على الجلد",
+              "arz": "بتحط هرمونها على الجلد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A ductless gland has no tube, so the blood carries its product away.",
+          "ar": "الغدة الصماء بلا أنبوب، فيحمل الدم إفرازها.",
+          "arz": "الغدة الصماء من غير أنبوبة، فالدم بيشيل إفرازها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "biology.prep3.u3.l1.quiz",
+    "lessonId": "biology.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is asexual reproduction?",
+          "ar": "أي مما يأتي تكاثر لاجنسي؟",
+          "arz": "أنهي واحد من دول تكاثر لاجنسي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Pollination followed by fertilisation",
+              "ar": "التلقيح ثم الإخصاب",
+              "arz": "التلقيح وبعده الإخصاب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Budding in yeast",
+              "ar": "تبرعم الخميرة",
+              "arz": "تبرعم الخميرة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Joining of sperm and egg",
+              "ar": "التحام الحيوان المنوي بالبويضة",
+              "arz": "التحام الحيوان المنوي بالبويضة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Budding uses one parent and copies it, with no joining of gametes.",
+          "ar": "التبرعم بأب واحد وينسخه دون التحام عرسين.",
+          "arz": "التبرعم بأب واحد وبيعمل نسخة منه من غير التحام عرسين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In a flowering plant, which structure becomes the fruit?",
+          "ar": "في النبات الزهري، أي تركيب يصير ثمرة؟",
+          "arz": "في النبات الزهري، أنهي تركيب بيبقى ثمرة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The ovary",
+              "ar": "المبيض",
+              "arz": "المبيض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The ovule",
+              "ar": "البويضة",
+              "arz": "البويضة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The pollen grain",
+              "ar": "حبة اللقاح",
+              "arz": "حبة اللقاح"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The ovary swells around the seeds and becomes the fruit.",
+          "ar": "المبيض ينتفخ حول البذور فيصير ثمرة.",
+          "arz": "المبيض بينتفخ حوالين البذور فبيبقى ثمرة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two children look exactly alike and came from one pregnancy. What explains this?",
+          "ar": "طفلان متطابقان في الشكل من حمل واحد. ما تفسير ذلك؟",
+          "arz": "طفلين متطابقين في الشكل من حمل واحد. تفسير ده إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two eggs and two sperms at once",
+              "ar": "بويضتان وحيوانان منويان في وقت واحد",
+              "arz": "بويضتين وحيوانين منويين في نفس الوقت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One egg fertilised twice",
+              "ar": "إخصاب بويضة واحدة مرتين",
+              "arz": "إخصاب بويضة واحدة مرتين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One zygote split into two embryos",
+              "ar": "انقسام زيجوت واحد إلى جنينين",
+              "arz": "انقسام زيجوت واحد لجنينين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Identical twins come from one fertilised egg that divides.",
+          "ar": "التوائم المتماثلة من بويضة مخصبة واحدة تنقسم.",
+          "arz": "التوائم المتماثلة من بويضة مخصبة واحدة بتتقسم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "biology.prep3.u4.l1.quiz",
+    "lessonId": "biology.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Skin and mucus belong to which kind of defence?",
+          "ar": "الجلد والمخاط ينتميان إلى أي نوع من الدفاع؟",
+          "arz": "الجلد والمخاط تابعين لأنهي نوع دفاع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Innate immunity that works the same against any invader",
+              "ar": "المناعة الفطرية التي تعمل بالقدر نفسه ضد أي مهاجم",
+              "arz": "المناعة الفطرية اللي بتعمل بنفس الشكل ضد أي مهاجم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Acquired immunity against one pathogen",
+              "ar": "المناعة المكتسبة ضد مسبب واحد",
+              "arz": "المناعة المكتسبة ضد ميكروب واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Immunity carried by antibodies only",
+              "ar": "مناعة تحملها الأجسام المضادة وحدها",
+              "arz": "مناعة شايلاها الأجسام المضادة بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Barriers are innate and act before any specific antibody is made.",
+          "ar": "الحواجز فطرية وتعمل قبل تكوين أي جسم مضاد نوعي.",
+          "arz": "الحواجز فطرية وبتعمل قبل تكوين أي جسم مضاد نوعي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A vaccine is given before the disease arrives. What does it do?",
+          "ar": "يعطى التطعيم قبل وصول المرض. فماذا يفعل؟",
+          "arz": "التطعيم بيتدي قبل ما المرض يوصل. بيعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It kills every pathogen in the blood at once",
+              "ar": "تقتل كل مسبب في الدم مرة واحدة",
+              "arz": "بتقتل كل الميكروبات في الدم مرة واحدة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It replaces the immune system for life",
+              "ar": "تستبدل الجهاز المناعي مدى الحياة",
+              "arz": "بتستبدل الجهاز المناعي طول العمر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It prepares lymphocytes so antibodies are ready early",
+              "ar": "تهيئ الخلايا الليمفاوية فتكون الأجسام المضادة جاهزة مبكرًا",
+              "arz": "بتهيّئ الخلايا الليمفاوية فتكون الأجسام المضادة جاهزة بدري"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A vaccine gives the body the memory of the pathogen without the disease.",
+          "ar": "التطعيم يمنح الجسم ذاكرة المسبب دون المرض نفسه.",
+          "arz": "التطعيم بيدّي الجسم ذاكرة الميكروب من غير المرض نفسه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which cells make antibodies?",
+          "ar": "أي خلايا تصنع الأجسام المضادة؟",
+          "arz": "أنهي خلايا بتصنع الأجسام المضادة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nerve cells",
+              "ar": "الخلايا العصبية",
+              "arz": "الخلايا العصبية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Lymphocytes",
+              "ar": "الخلايا الليمفاوية",
+              "arz": "الخلايا الليمفاوية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Red blood cells",
+              "ar": "كرات الدم الحمراء",
+              "arz": "كرات الدم الحمرا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Antibodies are proteins made by lymphocytes against one antigen.",
+          "ar": "الأجسام المضادة بروتينات تصنعها الخلايا الليمفاوية ضد مولد ضد بعينه.",
+          "arz": "الأجسام المضادة بروتينات بتصنعها الخلايا الليمفاوية ضد مولد ضد معين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "biology.prep3.u5.l1.quiz",
+    "lessonId": "biology.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A DNA nucleotide is made of a phosphate, a base and what else?",
+          "ar": "تتكون وحدة DNA من فوسفات وقاعدة وماذا أيضًا؟",
+          "arz": "وحدة DNA بتتكون من فوسفات وقاعدة وإيه كمان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An amino acid",
+              "ar": "حمض أميني",
+              "arz": "حمض أميني"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A protein chain",
+              "ar": "سلسلة بروتينية",
+              "arz": "سلسلة بروتين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The sugar deoxyribose",
+              "ar": "سكر ديوكسي رايبوز",
+              "arz": "سكر ديوكسي رايبوز"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The sugar of DNA is deoxyribose, while RNA carries ribose.",
+          "ar": "سكر DNA هو الديوكسي رايبوز، أما RNA فيحمل الرايبوز.",
+          "arz": "سكر DNA هو الديوكسي رايبوز، أما RNA فبيشيل الرايبوز."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "One strand reads A T G C. What does the other strand read?",
+          "ar": "إحدى السلسلتين تقرأ A T G C. فماذا تقرأ الأخرى؟",
+          "arz": "سلسلة منهم بتقرا A T G C. فالتانية بتقرا إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "G C A T",
+              "ar": "G C A T",
+              "arz": "G C A T"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "T A C G",
+              "ar": "T A C G",
+              "arz": "T A C G"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A T G C",
+              "ar": "A T G C",
+              "arz": "A T G C"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Each base pairs with its fixed partner, so the order is mirrored.",
+          "ar": "كل قاعدة تقابل شريكتها الثابتة، فينعكس الترتيب.",
+          "arz": "كل قاعدة بتقابل شريكتها الثابتة، فالترتيب بيتعكس."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A gene changes one base and the trait it controls changes. What is this called?",
+          "ar": "يتغير في الجين قاعدة واحدة فتتغير الصفة التي يضبطها. ماذا يسمى هذا؟",
+          "arz": "قاعدة واحدة في الجين بتتغير فالصفة اللي بيضبطها بتتغير. ده اسمه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A mutation",
+              "ar": "طفرة",
+              "arz": "طفرة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A replication",
+              "ar": "تضاعف",
+              "arz": "تضاعف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A transcription",
+              "ar": "نسخ",
+              "arz": "نسخ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A change in the base order of a gene is a mutation.",
+          "ar": "تغير ترتيب قواعد الجين طفرة.",
+          "arz": "تغير ترتيب قواعد الجين طفرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "biology.prep3.u6.l1.quiz",
+    "lessonId": "biology.prep3.u6.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which form of RNA carries amino acids to the ribosome?",
+          "ar": "أي صورة من RNA تحمل الأحماض الأمينية إلى الريبوسوم؟",
+          "arz": "أنهي صورة من RNA بتحمل الأحماض الأمينية للريبوسوم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Ribosomal RNA",
+              "ar": "RNA الريبوسومي",
+              "arz": "RNA الريبوسومي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Transfer RNA",
+              "ar": "RNA الناقل",
+              "arz": "RNA الناقل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Messenger RNA",
+              "ar": "RNA الرسول",
+              "arz": "RNA الرسول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The transfer form matches an amino acid to the triplet it reads.",
+          "ar": "الصورة الناقلة تطابق حمضًا أمينيًا مع الثلاثية التي تقرأها.",
+          "arz": "الصورة الناقلة بتطابق حمض أميني مع الثلاثية اللي بتقراها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Copying the message from DNA inside the nucleus is called what?",
+          "ar": "ماذا يسمى نسخ الرسالة من DNA داخل النواة؟",
+          "arz": "نسخ الرسالة من DNA جوه النواة اسمه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Transcription",
+              "ar": "النسخ",
+              "arz": "النسخ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Translation",
+              "ar": "الترجمة",
+              "arz": "الترجمة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Replication",
+              "ar": "التضاعف",
+              "arz": "التضاعف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Transcription makes the message, and translation reads it into a protein.",
+          "ar": "النسخ يصنع الرسالة، والترجمة تقرأها بروتينًا.",
+          "arz": "النسخ بيصنع الرسالة، والترجمة بتقراها بروتين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The message is read at the ribosome in groups of how many bases?",
+          "ar": "تقرأ الرسالة في الريبوسوم في مجموعات من كم قاعدة؟",
+          "arz": "الرسالة بتتقرا في الريبوسوم في مجموعات من كام قاعدة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Two",
+              "ar": "اثنتين",
+              "arz": "اتنين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Four",
+              "ar": "أربع",
+              "arz": "أربع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Three",
+              "ar": "ثلاث",
+              "arz": "تلات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Each triplet names one amino acid, and that triplet is the codon.",
+          "ar": "كل ثلاثية تحدد حمضًا أمينيًا، وتسمى الكودون.",
+          "arz": "كل ثلاثية بتحدد حمض أميني، وبتتسمى الكودون."
+        }
+      }
+    ]
+  },
+  {
+    "id": "biology.prep3.u7.l1.quiz",
+    "lessonId": "biology.prep3.u7.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which rock kind forms when melt cools and hardens?",
+          "ar": "أي نوع من الصخور يتكون عندما يبرد المصهور ويتصلب؟",
+          "arz": "أنهي نوع صخور بيتكوّن لما المصهور يبرد ويتصلب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Igneous rock",
+              "ar": "الصخور النارية",
+              "arz": "الصخور النارية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Sedimentary rock",
+              "ar": "الصخور الرسوبية",
+              "arz": "الصخور الرسوبية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Metamorphic rock",
+              "ar": "الصخور المتحولة",
+              "arz": "الصخور المتحولة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Cooling from melt is the mark of igneous rock.",
+          "ar": "التبريد من المصهور علامة الصخر الناري.",
+          "arz": "التبريد من المصهور علامة الصخر الناري."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Loose grains are carried by a river and settle on the sea floor. What has to happen next to make rock?",
+          "ar": "حبيبات سائبة يحملها نهر وتستقر في قاع البحر. ما الذي يجب أن يحدث بعدها لتصير صخرًا؟",
+          "arz": "حبيبات سائبة نهر بيشيلها وبتستقر في قاع البحر. إيه اللي لازم يحصل بعد كده عشان تبقى صخر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The grains are melted again at once",
+              "ar": "تُصهر الحبيبات ثانية فورًا",
+              "arz": "الحبيبات بتتصهر تاني على طول"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The grains dissolve in water",
+              "ar": "تذوب الحبيبات في الماء",
+              "arz": "الحبيبات بتدوب في الماية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The layers are pressed and cemented together",
+              "ar": "تُضغط الطبقات وتلتحم بأسمنت",
+              "arz": "الطبقات بتتضغط وبتلتحم بأسمنت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Compaction and cementation turn sediment into sedimentary rock.",
+          "ar": "الضغط والالتحام يحولان الرواسب إلى صخر رسوبي.",
+          "arz": "الضغط والالتحام بيحولوا الرواسب لصخر رسوبي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A mineral is scratched by a steel nail but not by a fingernail. What property does this show?",
+          "ar": "معدن يخدشه مسمار فولاذي ولا يخدشه الظفر. أي خاصية يبين ذلك؟",
+          "arz": "معدن مسمار فولاذي بيخدشه والظفر مابيخدشهوش. ده بيبين أنهي خاصية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Magnetism",
+              "ar": "المغناطيسية",
+              "arz": "المغناطيسية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Hardness",
+              "ar": "الصلابة",
+              "arz": "الصلابة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Colour",
+              "ar": "اللون",
+              "arz": "اللون"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Hardness is measured by what a mineral can scratch or be scratched by.",
+          "ar": "الصلابة تقاس بما يخدشه المعدن أو يخدشه هو.",
+          "arz": "الصلابة بتتقاس باللي المعدن بيخدشه أو اللي بيخدشه."
+        }
+      }
+    ]
+  }
+]

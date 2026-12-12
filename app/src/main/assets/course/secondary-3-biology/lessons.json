@@ -1,0 +1,436 @@
+[
+  {
+    "id": "biology.prep3.u1.l1",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Support and movement in living things",
+      "ar": "الدعامة والحركة في الكائنات الحية",
+      "arz": "الدعامة والحركة في الكائنات الحية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a plant and an animal each hold their shape and move."
+      ],
+      "ar": [
+        "يفسر كيف يحفظ النبات والحيوان شكلهما وكيف يتحركان."
+      ],
+      "arz": [
+        "بيفسر إزاي النبات والحيوان بيحافظوا على شكلهم وإزاي بيتحركوا."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A living thing keeps its shape either by the pressure of water inside its cells or by a firm framework. A herbaceous plant stands because its cells are full, and it wilts when it loses that water, while a woody plant adds a hard wall. An animal with a skeleton has bone, cartilage and joints, and it moves when muscles pull on the bones across those joints, so the skeletal, muscular and nervous systems work as one.",
+          "ar": "يحفظ الكائن شكله إما بضغط الماء داخل خلاياه أو بهيكل صلب. فالنبات العشبي ينتصب لامتلاء خلاياه بالماء ويذبل عند فقدانه، أما النبات الخشبي فيضيف جدارًا صلبًا. والحيوان ذو الهيكل له عظم وغضروف ومفاصل، ويتحرك عندما تشد العضلات العظام عبر المفاصل، فتتعاون الأجهزة الهيكلي والعضلي والعصبي معًا.",
+          "arz": "بيحافظ الكائن على شكله إما بضغط الماية جوه خلاياه أو بهيكل صلب. فالنبات العشبي بينتصب لامتلاء خلاياه بالماية وبيذبل لما يخسرها، أما النبات الخشبي فبيضيف جدار صلب. والحيوان اللي ليه هيكل عنده عضم وغضروف ومفاصل، وبيتحرك لما العضلات بتشد العضم عبر المفاصل، فالأجهزة الهيكلي والعضلي والعصبي بتتعاون مع بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A stem of a young bean plant is left without water for a day and bends over. Explain what changed inside the cells and why the bending is a support problem rather than a growth problem.",
+          "ar": "يُترك ساق نبات فول صغير دون ماء يومًا فينحني. فسر ما تغير داخل الخلايا ولماذا الانحناء مشكلة دعامة لا مشكلة نمو.",
+          "arz": "ساق نبات فول صغير بيفضل من غير ماية يوم فبينحني. فسّر إيه اللي اتغير جوه الخلايا وليه الانحناء مشكلة دعامة مش مشكلة نمو."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A herbaceous stem is held up by turgor, so losing water removes the support and the stem bends.",
+          "ar": "الساق العشبية تنتصب بضغط الامتلاء، وفقد الماء يزيل الدعامة فينحني الساق.",
+          "arz": "الساق العشبية بتنتصب بضغط الامتلاء، وفقد الماية بيشيل الدعامة فالساق بينحني."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u2.l1",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Hormonal coordination in living things",
+      "ar": "التنسيق الهرموني في الكائنات الحية",
+      "arz": "التنسيق الهرموني في الكائنات الحية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Say how a hormone reaches its target and name the main human glands."
+      ],
+      "ar": [
+        "يذكر كيف يصل الهرمون إلى هدفه ويسمي أهم الغدد في الإنسان."
+      ],
+      "arz": [
+        "بيقول إزاي الهرمون بيوصل لهدفه وبيسمي أهم الغدد في الإنسان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A hormone is a chemical made in one place that travels in the blood and changes the work of another organ. Ductless glands pour their hormones straight into the blood, while glands with ducts send their secretion through a tube. The pituitary controls other glands, the thyroid sets the rate of metabolism, the parathyroids set calcium, the adrenals prepare the body for effort, and the pancreas keeps blood glucose steady with insulin and glucagon.",
+          "ar": "الهرمون مادة كيميائية تُفرز في مكان وتنتقل بالدم فتغير عمل عضو آخر. والغدد الصماء تصب هرموناتها في الدم مباشرة، أما الغدد ذات القنوات فترسل إفرازها في أنبوب. والغدة النخامية تتحكم في غيرها، والدرقية تحدد معدل الأيض، والجار درقية تنظم الكالسيوم، والكظريتان تهيئان الجسم للجهد، والبنكرياس يضبط جلوكوز الدم بالإنسولين والجلوكاجون.",
+          "arz": "الهرمون مادة كيميائية بتتفرز في مكان وبتنتقل بالدم فبتغير شغل عضو تاني. والغدد الصماء بتحط هرموناتها في الدم على طول، أما الغدد اللي ليها قنوات فبتبعت إفرازها في أنبوبة. والنخامية بتتحكم في غيرها، والدرقية بتحدد معدل الأيض، والجار درقية بتنظم الكالسيوم، والكظريتين بيهيّئوا الجسم للجهد، والبنكرياس بيضبط جلوكوز الدم بالإنسولين والجلوكاجون."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A patient has a gland removed and now needs a daily tablet of a hormone. Explain what the gland used to do and why the hormone is taken as a tablet.",
+          "ar": "استُؤصلت غدة من مريض فأصبح يحتاج قرصًا يوميًا من هرمون. فسر ما كانت تفعله الغدة ولماذا يؤخذ الهرمون في صورة قرص.",
+          "arz": "غدة اتشالت من مريض فبقى محتاج قرص كل يوم من هرمون. فسّر الغدة كانت بتعمل إيه وليه الهرمون بيتاخد في صورة قرص."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The pituitary hormones control the work of several other glands.",
+          "ar": "هرمونات النخامية تتحكم في عمل عدة غدد أخرى.",
+          "arz": "هرمونات النخامية بتتحكم في شغل كذا غدة تانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u3.l1",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Reproduction in living things",
+      "ar": "التكاثر في الكائنات الحية",
+      "arz": "التكاثر في الكائنات الحية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare asexual and sexual reproduction and follow one life cycle."
+      ],
+      "ar": [
+        "يقارن بين التكاثر اللاجنسي والجنسي ويتتبع دورة حياة."
+      ],
+      "arz": [
+        "بيقارن بين التكاثر اللاجنسي والجنسي وبيتبع دورة حياة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In asexual reproduction one parent gives offspring that are alike, as when a cell divides or a yeast buds, while sexual reproduction joins two gametes so the offspring differ. In flowering plants the pollen grain carries the male gamete to the ovule, the ovule becomes the seed and the ovary becomes the fruit. In man the sperm and the egg join, the zygote divides, and hormones of the menstrual cycle prepare the uterus.",
+          "ar": "في التكاثر اللاجنسي يُنتج أب واحد نسلًا متشابهًا كما في انقسام الخلية أو تبرعم الخميرة، أما التكاثر الجنسي فيضم عرسين فيختلف النسل. وفي النبات الزهري تحمل حبة اللقاح العرس الذكري إلى البويضة، فتصير البويضة بذرة ويصير المبيض ثمرة. وفي الإنسان يلتحم الحيوان المنوي بالبويضة، وينقسم الزيجوت، وتهيئ هرمونات الدورة الرحم للتعشيش.",
+          "arz": "في التكاثر اللاجنسي أب واحد بيطلّع نسل متشابه زي انقسام الخلية أو تبرعم الخميرة، أما التكاثر الجنسي فبيضم عرسين فبيختلف النسل. وفي النبات الزهري حبة اللقاح بتحمل العرس الذكري للبويضة، فالبويضة بتبقى بذرة والمبيض بيبقى ثمرة. وفي الإنسان الحيوان المنوي بيلتحم بالبويضة، والزيجوت بينقسم، وهرمونات الدورة بتهيّئ الرحم للتعشيش."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A gardener wants the seeds of a red-flowered plant to keep the same colour every year. Explain why seeds may give different colours and what the gardener could do instead.",
+          "ar": "يريد بستاني أن تحفظ بذور نبات أحمر الزهر اللون نفسه كل عام. فسر لماذا قد تعطي البذور ألوانًا مختلفة وما البديل أمام البستاني.",
+          "arz": "بستاني عايز بذور نبات أحمر الزهر تحافظ على نفس اللون كل سنة. فسّر ليه البذور ممكن تدّي ألوان مختلفة وإيه البديل قدام البستاني."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Budding uses one parent and copies it, with no joining of gametes.",
+          "ar": "التبرعم بأب واحد وينسخه دون التحام عرسين.",
+          "arz": "التبرعم بأب واحد وبيعمل نسخة منه من غير التحام عرسين."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u4.l1",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Immunity in living things",
+      "ar": "المناعة في الكائنات الحية",
+      "arz": "المناعة في الكائنات الحية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Tell the two lines of defence apart and say what makes immunity specific."
+      ],
+      "ar": [
+        "يفرق بين خطي الدفاع ويبين ما يجعل المناعة نوعية."
+      ],
+      "arz": [
+        "بيفرّق بين خطي الدفاع وبيّن إيه اللي بيخلي المناعة نوعية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An animal body meets a pathogen first with fixed barriers and general responses such as skin, mucus and inflammation, and later with a specific response built by lymphocytes that make antibodies against one invader. A plant answers with a hard wall, resins and chemical compounds. Immunity gained after an infection or a vaccine is acquired, and it is specific and remembered.",
+          "ar": "يقابل جسم الحيوان المسبب المرضي أولًا بحواجز ثابتة واستجابات عامة كالجلد والمخاط والالتهاب، ثم باستجابة نوعية تبنيها الخلايا الليمفاوية التي تصنع أجسامًا مضادة ضد مهاجم بعينه. والنبات يجيب بجدار صلب وراتنجات ومركبات كيميائية. والمناعة المكتسبة بعد العدوى أو التطعيم نوعية وتحفظ الذاكرة.",
+          "arz": "جسم الحيوان بيقابل الميكروب الأول بحواجز ثابتة واستجابات عامة زي الجلد والمخاط والالتهاب، وبعدين باستجابة نوعية بتبنيها الخلايا الليمفاوية اللي بتصنع أجسام مضادة ضد مهاجم معين. والنبات بيرد بجدار صلب وراتنجات ومركبات كيميائية. والمناعة المكتسبة بعد العدوى أو التطعيم نوعية وبتحفظ الذاكرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A child who had measles once does not catch it again, but still catches colds. Explain the difference using the two kinds of immunity.",
+          "ar": "طفل أصيب بالحصبة مرة لا يصاب بها ثانية لكنه يصاب بالبرد. فسر الفرق بنوعي المناعة.",
+          "arz": "طفل جاله الحصبة مرة مابيجيلوش تاني بس بيجيله برد. فسّر الفرق بنوعي المناعة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Barriers are innate and act before any specific antibody is made.",
+          "ar": "الحواجز فطرية وتعمل قبل تكوين أي جسم مضاد نوعي.",
+          "arz": "الحواجز فطرية وبتعمل قبل تكوين أي جسم مضاد نوعي."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u5.l1",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "The nuclear DNA and genetic information",
+      "ar": "الحمض النووي DNA والمعلومات الوراثية",
+      "arz": "الحمض النووي DNA والمعلومات الوراثية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe the DNA molecule and how it copies itself."
+      ],
+      "ar": [
+        "يصف جزيء DNA وكيف ينسخ نفسه."
+      ],
+      "arz": [
+        "بيوصف جزيء DNA وإزاي بينسخ نفسه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "DNA is a double chain twisted into a spiral, and each unit of it is a phosphate, a sugar and one of four bases. The bases pair in a fixed way, so each strand can serve as a pattern for the other, which is how the molecule copies itself before a cell divides. A gene is a stretch of the chain that carries the information for one trait, and a change in its bases is a mutation.",
+          "ar": "DNA سلسلتان ملتفتان في صورة حلزون، ووحدته فوسفات وسكر وقاعدة من أربع قواعد. وتتقابل القواعد تقابلًا ثابتًا، فتصلح كل سلسلة قالبًا للأخرى، وبهذا ينسخ الجزيء نفسه قبل انقسام الخلية. والجين قطعة من السلسلة تحمل معلومات صفة واحدة، وتغير قواعده طفرة.",
+          "arz": "DNA سلسلتين ملتفتين في شكل حلزون، ووحدته فوسفات وسكر وقاعدة من أربع قواعد. والقواعد بتتقابل بشكل ثابت، فكل سلسلة بتصلح قالب للتانية، وبكده الجزيء بينسخ نفسه قبل انقسام الخلية. والجين قطعة من السلسلة شايلة معلومات صفة واحدة، وتغير قواعده طفرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "One strand of a DNA segment reads A T G C. Write the bases of the other strand and explain the rule you used.",
+          "ar": "إحدى سلسلتي قطعة DNA تقرأ A T G C. اكتب قواعد السلسلة الأخرى وفسر القاعدة التي استخدمتها.",
+          "arz": "سلسلة من الاتنين في قطعة DNA بتقرا A T G C. اكتب قواعد السلسلة التانية وفسّر القاعدة اللي استخدمتها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The sugar of DNA is deoxyribose, while RNA carries ribose.",
+          "ar": "سكر DNA هو الديوكسي رايبوز، أما RNA فيحمل الرايبوز.",
+          "arz": "سكر DNA هو الديوكسي رايبوز، أما RNA فبيشيل الرايبوز."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u6.l1",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "Nucleic acids and protein synthesis",
+      "ar": "الأحماض النووية وتخليق البروتين",
+      "arz": "الأحماض النووية وتخليق البروتين"
+    },
+    "learningObjectives": {
+      "en": [
+        "Follow the path from a gene to a protein."
+      ],
+      "ar": [
+        "يتتبع الطريق من الجين إلى البروتين."
+      ],
+      "arz": [
+        "بيتبع الطريق من الجين للبروتين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "RNA differs from DNA in its sugar and in carrying one strand, and it works in three forms: a copy that carries the message out of the nucleus, a form that builds the ribosome, and a form that carries amino acids. The message is copied from the DNA in the nucleus, then read at the ribosome three bases at a time, and each triplet names one amino acid, so the chain is built in the order the gene sets. Genetic engineering moves a gene from one organism to another.",
+          "ar": "يختلف RNA عن DNA في سكره وفي أنه سلسلة واحدة، ويعمل في ثلاث صور: نسخة تحمل الرسالة خارج النواة، وصورة تبني الريبوسوم، وصورة تحمل الأحماض الأمينية. وتُنسخ الرسالة من DNA في النواة، ثم تُقرأ في الريبوسوم ثلاثة قواعد في المرة، وكل ثلاثية تحدد حمضًا أمينيًا، فتُبنى السلسلة بترتيب الجين. والهندسة الوراثية تنقل جينًا من كائن إلى آخر.",
+          "arz": "RNA بيختلف عن DNA في سكره وفي إنه سلسلة واحدة، وبيشتغل في تلات صور: نسخة بتحمل الرسالة برة النواة، وصورة بتبني الريبوسوم، وصورة بتحمل الأحماض الأمينية. والرسالة بتتنسخ من DNA في النواة، وبعدين بتتقرا في الريبوسوم تلات قواعد كل مرة، وكل ثلاثية بتحدد حمض أميني، فالسلسلة بتتبني بترتيب الجين. والهندسة الوراثية بتنقل جين من كائن لكائن تاني."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A cell stops making one protein after a drug blocks the ribosomes. Explain which step of protein synthesis was stopped and why the message itself was not the problem.",
+          "ar": "توقف خلية عن تصنيع بروتين بعد أن أوقف دواء الريبوسومات. فسر أي خطوة توقفت ولماذا لم تكن الرسالة نفسها المشكلة.",
+          "arz": "خلية بطلت تصنع بروتين بعد ما دواء وقف الريبوسومات. فسّر أنهي خطوة اتوقفت وليه الرسالة نفسها ما كانتش المشكلة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The transfer form matches an amino acid to the triplet it reads.",
+          "ar": "الصورة الناقلة تطابق حمضًا أمينيًا مع الثلاثية التي تقرأها.",
+          "arz": "الصورة الناقلة بتطابق حمض أميني مع الثلاثية اللي بتقراها."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "biology.prep3.u7.l1",
+    "subjectId": "biology",
+    "gradeId": "secondary-3",
+    "unitId": "biology.prep3.u7",
+    "sortOrder": 1,
+    "title": {
+      "en": "Biology and earth sciences",
+      "ar": "الأحياء وعلوم الأرض",
+      "arz": "الأحياء وعلوم الأرض"
+    },
+    "learningObjectives": {
+      "en": [
+        "Read a rock by how it formed and place it in the rock cycle."
+      ],
+      "ar": [
+        "يقرأ الصخر بنشأته ويضعه في دورة الصخور."
+      ],
+      "arz": [
+        "بيقرا الصخر بنشأته وبيحطه في دورة الصخور."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Geology matters to biology because soil, water and the minerals of life all come from rock. Rock is igneous when it cooled from melt, sedimentary when its grains were carried, laid down and pressed together, and metamorphic when heat and pressure changed an older rock. A mineral is a natural solid with a fixed composition and known properties, and the rock cycle moves material between the three kinds.",
+          "ar": "الجيولوجيا تهم الأحياء لأن التربة والماء والمعادن اللازمة للحياة كلها من الصخور. والصخر ناري إذا برد من مصهور، ورسوبي إذا حُملت حبيباته وترسبت وانضغطت، ومتحول إذا غيره الحرارة والضغط من صخر أقدم. والمعدن جسم صلب طبيعي ثابت التركيب معلوم الخواص، ودورة الصخور تنقل المادة بين الأنواع الثلاثة.",
+          "arz": "الجيولوجيا بتهم الأحياء لأن التربة والماية والمعادن اللي الحياة محتاجاها كلها من الصخور. والصخر ناري لو برد من مصهور، ورسوبي لو حبيباته اتحملت واترسبت واتضغطت، ومتحول لو الحرارة والضغط غيروه من صخر أقدم. والمعدن جسم صلب طبيعي ثابت التركيب معلوم الخواص، ودورة الصخور بتنقل المادة بين التلات أنواع."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A layer of limestone full of sea shells is found high on a mountain. Explain how it formed and what had to happen for it to be there.",
+          "ar": "توجد طبقة من الحجر الجيري مليئة بأصداف بحرية عاليًا على جبل. فسر كيف تكونت وما الذي حدث لتصل إلى هناك.",
+          "arz": "طبقة حجر جيري مليانة أصداف بحرية موجودة عالي على جبل. فسّر إزاي اتكوّنت وإيه اللي حصل عشان توصل هناك."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Cooling from melt is the mark of igneous rock.",
+          "ar": "التبريد من المصهور علامة الصخر الناري.",
+          "arz": "التبريد من المصهور علامة الصخر الناري."
+        }
+      }
+    ],
+    "quizIds": [
+      "biology.prep3.u7.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
