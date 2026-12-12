@@ -886,6 +886,12 @@ class ScreenScreenshotTest {
         composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))[0].performClick()
         composeRule.waitForIdle()
         composeRule.mainClock.autoAdvance = false
+        // The back control is asserted present before it is clicked: the failure this replaces was
+        // an index into an empty list, which is a race rather than a real state.
+        composeRule.waitUntil(15_000) {
+            composeRule.onAllNodesWithContentDescription(app.getString(com.eyadmkv.eduquest.R.string.cd_back))
+                .fetchSemanticsNodes().isNotEmpty()
+        }
         composeRule.onAllNodesWithContentDescription(app.getString(com.eyadmkv.eduquest.R.string.cd_back))[0].performClick()
         repeat(4) { composeRule.mainClock.advanceTimeByFrame() }
         composeRule.mainClock.advanceTimeBy(150)
@@ -1174,10 +1180,18 @@ class ScreenScreenshotTest {
         org.robolectric.RuntimeEnvironment.setFontScale(scale)
         try {
             composeRule.setContent { TestTheme { EduQuestApp(container) } }
-            waitForText("Your subjects")
+            // At a large font scale the section header can sit below the fold, so the wait is on
+            // the navigation bar, which is always there, and the header is scrolled to.
+            waitForText(app.getString(com.eyadmkv.eduquest.R.string.nav_home))
+            composeRule.onAllNodes(hasScrollAction())[0]
+                .performScrollToNode(hasText("Your subjects"))
             capture("15-home-large-text-$scale")
             openTab("Progress")
-            waitForText("questions answered")
+            // The stat labels can be below the fold at a large font scale, so the wait is on the
+            // screen title and the label is scrolled to before it is captured.
+            waitForText(app.getString(com.eyadmkv.eduquest.R.string.progress_title))
+            composeRule.onAllNodes(hasScrollAction())[0]
+                .performScrollToNode(hasText(app.getString(com.eyadmkv.eduquest.R.string.stat_questions_answered)))
             capture("16-progress-large-text-$scale")
         } finally {
             org.robolectric.RuntimeEnvironment.setFontScale(1f)
@@ -1238,7 +1252,14 @@ class ScreenScreenshotTest {
                 LearnScreen(viewModel = vm, contentPadding = PaddingValues(0.dp), onOpenSubject = {}, onOpenSettings = {})
             }
         }
-        waitForText("Mathematics")
+        // Waits on the row's identity, not on a subject name: a name can be below the fold of a
+        // lazy list, and it can change with the content. The copy is asserted separately.
+        composeRule.waitUntil(15_000) {
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))
+                .fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.onNode(hasScrollAction()).performScrollToNode(hasText("Mathematics"))
+        composeRule.onNodeWithText("Mathematics").assertExists()
         capture("19-learn-secondary-2-all-packs")
     }
 
