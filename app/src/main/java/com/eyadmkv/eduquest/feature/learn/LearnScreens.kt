@@ -1,6 +1,7 @@
 package com.eyadmkv.eduquest.feature.learn
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -193,6 +194,7 @@ fun SubjectDetailScreen(
     onBack: () -> Unit,
     onOpenLesson: (String) -> Unit,
     onStartPractice: (String) -> Unit,
+    onOpenChallenge: (String, String) -> Unit = { _, _ -> },
 ) {
     LaunchedEffect(subjectId) { viewModel.load(subjectId) }
     val state by viewModel.state.collectAsStateWithLifecycle()
@@ -303,6 +305,12 @@ fun SubjectDetailScreen(
             item(key = unit.unit.id) {
                 Spacer(Modifier.height(Space.md))
                 SectionHeader(title = unit.unit.title.resolve(state.contentLocale))
+                // The two challenges sit with the topic they belong to, not in a menu: they are
+                // about this topic's questions, and a learner looks for them where the lessons are.
+                ChallengeRow(
+                    onTimed = { onOpenChallenge(unit.unit.id, "TIMED") },
+                    onMastery = { onOpenChallenge(unit.unit.id, "MASTERY") },
+                )
             }
             items(unit.lessons, key = { it.id }) { lesson ->
                 LessonRow(
@@ -385,5 +393,54 @@ private fun LessonRow(
                 )
             }
         }
+    }
+}
+
+/**
+ * The two ways into a topic's challenges. Both are always shown: a locked challenge that explains
+ * what would open it is more useful than a row that silently is not there.
+ */
+@Composable
+private fun ChallengeRow(onTimed: () -> Unit, onMastery: () -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .padding(bottom = Space.sm),
+        horizontalArrangement = Arrangement.spacedBy(Space.sm),
+    ) {
+        ChallengeChip(
+            icon = AppIcons.Trophy,
+            label = stringResource(R.string.challenge_timed_title),
+            onClick = onTimed,
+            modifier = Modifier.weight(1f),
+        )
+        ChallengeChip(
+            icon = AppIcons.CheckCircle,
+            label = stringResource(R.string.challenge_mastery_title),
+            onClick = onMastery,
+            modifier = Modifier.weight(1f),
+        )
+    }
+}
+
+@Composable
+private fun ChallengeChip(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    label: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Row(
+        modifier
+            .heightIn(min = Space.touchTarget)
+            .clip(RoundedCornerShape(Radius.button))
+            .background(MaterialTheme.colorScheme.surfaceContainerLow)
+            .clickable(onClick = onClick)
+            .padding(horizontal = Space.md, vertical = Space.sm),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(icon, contentDescription = null, modifier = Modifier.size(18.dp), tint = MaterialTheme.colorScheme.primary)
+        Spacer(Modifier.width(Space.sm))
+        Text(label, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurface)
     }
 }

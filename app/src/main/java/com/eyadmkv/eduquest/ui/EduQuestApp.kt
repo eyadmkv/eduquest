@@ -191,6 +191,7 @@ fun EduQuestApp(container: AppContainer) {
                     onBack = { navController.popBackStack() },
                     onOpenLesson = { lessonId -> navController.navigate(Routes.lesson(lessonId)) },
                     onStartPractice = { lessonId -> navController.navigate(Routes.quiz(lessonId)) },
+                    onOpenChallenge = { unitId, kind -> navController.navigate(Routes.challenge(unitId, kind)) },
                 )
             }
 
@@ -233,6 +234,65 @@ fun EduQuestApp(container: AppContainer) {
                     },
                     onBackToSubject = { navController.popBackStack(Routes.HOME, inclusive = false) },
                 )
+            }
+
+            composable(
+                Routes.CHALLENGE,
+                arguments = listOf(
+                    androidx.navigation.navArgument(Routes.ARG_UNIT_ID) { type = androidx.navigation.NavType.StringType },
+                    androidx.navigation.navArgument(Routes.ARG_KIND) { type = androidx.navigation.NavType.StringType },
+                ),
+            ) { entry ->
+                val unitId = entry.arguments?.getString(Routes.ARG_UNIT_ID).orEmpty()
+                val kind = com.eyadmkv.eduquest.domain.model.ChallengeKind.valueOf(
+                    entry.arguments?.getString(Routes.ARG_KIND) ?: com.eyadmkv.eduquest.domain.model.ChallengeKind.TIMED.name,
+                )
+                val vm: com.eyadmkv.eduquest.feature.challenge.ChallengeViewModel = viewModel(factory = factory)
+                val state by vm.state.collectAsStateWithLifecycle()
+                val languageTag = androidx.compose.ui.platform.LocalConfiguration.current.locales[0].toLanguageTag()
+                androidx.compose.runtime.LaunchedEffect(unitId, kind, languageTag) {
+                    vm.load(unitId, kind, languageTag)
+                }
+                val fontScale = androidx.compose.ui.platform.LocalDensity.current.fontScale
+                val back = { navController.popBackStack(); Unit }
+                when (state.phase) {
+                    com.eyadmkv.eduquest.feature.challenge.ChallengePhase.LOADING ->
+                        com.eyadmkv.eduquest.core.designsystem.component.LoadingState()
+                    com.eyadmkv.eduquest.feature.challenge.ChallengePhase.ENTRY ->
+                        com.eyadmkv.eduquest.feature.challenge.ChallengeEntryScreen(
+                            state = state.ui,
+                            onStart = { vm.start(fontScale) },
+                            onBack = back,
+                            onNotNow = back,
+                        )
+                    com.eyadmkv.eduquest.feature.challenge.ChallengePhase.IN_PROGRESS ->
+                        com.eyadmkv.eduquest.feature.challenge.ChallengeProgressScreen(
+                            state = state.ui,
+                            onSelect = vm::select,
+                            onNext = vm::next,
+                            onBack = { vm.finish() },
+                        )
+                    com.eyadmkv.eduquest.feature.challenge.ChallengePhase.RESULT ->
+                        com.eyadmkv.eduquest.feature.challenge.ChallengeResultScreen(
+                            state = state.ui,
+                            onReview = back,
+                            onAgain = vm::again,
+                            onDone = back,
+                            onBack = back,
+                        )
+                    com.eyadmkv.eduquest.feature.challenge.ChallengePhase.LOCKED ->
+                        com.eyadmkv.eduquest.feature.challenge.ChallengeLockedScreen(
+                            state = state.ui,
+                            onGoToUnit = back,
+                            onBack = back,
+                        )
+                    com.eyadmkv.eduquest.feature.challenge.ChallengePhase.UNAVAILABLE ->
+                        com.eyadmkv.eduquest.core.designsystem.component.EmptyState(
+                            icon = com.eyadmkv.eduquest.ui.component.AppIcons.Lock,
+                            title = stringResource(R.string.challenge_locked_headline),
+                            body = stringResource(R.string.challenge_locked_body, state.ui.topicName, state.ui.neededQuestions, state.ui.reviewedQuestions),
+                        )
+                }
             }
 
             composable(Routes.SETTINGS) {

@@ -23,16 +23,20 @@ object Routes {
     const val ARG_SUBJECT_ID = "subjectId"
     const val ARG_LESSON_ID = "lessonId"
     const val ARG_SESSION_ID = "sessionId"
+    const val ARG_UNIT_ID = "unitId"
+    const val ARG_KIND = "kind"
 
     const val SUBJECT = "subject/{$ARG_SUBJECT_ID}"
     const val LESSON = "lesson/{$ARG_LESSON_ID}"
     const val QUIZ = "quiz/{$ARG_LESSON_ID}"
     const val RESULT = "result/{$ARG_SESSION_ID}"
+    const val CHALLENGE = "challenge/{$ARG_UNIT_ID}/{$ARG_KIND}"
 
     fun subject(subjectId: String) = "subject/$subjectId"
     fun lesson(lessonId: String) = "lesson/$lessonId"
     fun quiz(lessonId: String) = "quiz/$lessonId"
     fun result(sessionId: String) = "result/$sessionId"
+    fun challenge(unitId: String, kind: String) = "challenge/$unitId/$kind"
 }
 
 /**
@@ -63,6 +67,8 @@ class EduQuestViewModelFactory(private val container: AppContainer) : ViewModelP
             com.eyadmkv.eduquest.feature.settings.SettingsViewModel(container) as T
         modelClass.isAssignableFrom(com.eyadmkv.eduquest.feature.settings.ContentPacksViewModel::class.java) ->
             com.eyadmkv.eduquest.feature.settings.ContentPacksViewModel(container) as T
+        modelClass.isAssignableFrom(com.eyadmkv.eduquest.feature.challenge.ChallengeViewModel::class.java) ->
+            com.eyadmkv.eduquest.feature.challenge.ChallengeViewModel(container) as T
         else -> error("No ViewModel registered for ${modelClass.name}")
     }
 }

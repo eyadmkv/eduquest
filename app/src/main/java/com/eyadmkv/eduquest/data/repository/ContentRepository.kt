@@ -331,6 +331,9 @@ class ContentRepository(
 
     fun subject(subjectId: String): Flow<Subject?> = contentDao.subject(subjectId).map { it?.toDomain() }
 
+    /** One topic, for a screen that was handed only its id. */
+    fun unit(unitId: String): Flow<Unit?> = contentDao.unit(unitId).map { it?.toDomain() }
+
     fun units(subjectId: String): Flow<List<Unit>> =
         contentDao.unitsForSubject(subjectId).map { list -> list.map { it.toDomain() } }
 
