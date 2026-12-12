@@ -654,5 +654,1645 @@
         }
       }
     ]
+  },
+  {
+    "id": "physics.sec2.c1.l1.quiz",
+    "lessonId": "physics.sec2.c1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A gas at 300 K and 1 atm is heated to 600 K at constant pressure. What happens to its volume?",
+          "ar": "غاز عند 300 كلفن وضغط جوي واحد يُسخَّن إلى 600 كلفن بثبات الضغط. ماذا يحدث لحجمه؟",
+          "arz": "غاز عند 300 كلفن وضغط جوي واحد اتسخّن لـ 600 كلفن بثبات الضغط. حجمه بيحصل فيه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It halves.",
+              "ar": "ينخفض إلى النصف.",
+              "arz": "بيبقى النص."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It doubles.",
+              "ar": "يتضاعف.",
+              "arz": "بيتضاعف."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays the same.",
+              "ar": "يبقى كما هو.",
+              "arz": "بيفضل زي ما هو."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It becomes four times larger.",
+              "ar": "يصبح أربعة أمثاله.",
+              "arz": "بيبقى أربع أمثاله."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "At constant pressure volume is proportional to absolute temperature, and 600 is twice 300, so the volume doubles.",
+          "ar": "بثبات الضغط يتناسب الحجم طرديًّا مع درجة الحرارة المطلقة، و600 ضعف 300، فيتضاعف الحجم.",
+          "arz": "بثبات الضغط الحجم بيتناسب طردي مع درجة الحرارة المطلقة، و 600 ضعف 300، فالحجم بيتضاعف."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why must temperature be in kelvin in the gas laws?",
+          "ar": "لماذا يجب أن تكون الحرارة بالكلفن في قوانين الغاز؟",
+          "arz": "ليه الحرارة لازم تكون بالكلفن في قوانين الغاز؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because kelvin numbers are larger.",
+              "ar": "لأن أرقام الكلفن أكبر.",
+              "arz": "لأن أرقام الكلفن أكبر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the laws are proportions and must start from absolute zero.",
+              "ar": "لأن القوانين تناسبات ويجب أن تبدأ من الصفر المطلق.",
+              "arz": "لأن القوانين تناسبات ولازم تبدأ من الصفر المطلق."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because pressure is measured in kelvin.",
+              "ar": "لأن الضغط يقاس بالكلفن.",
+              "arz": "لأن الضغط بيتقاس بالكلفن."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It does not matter.",
+              "ar": "لا يهم.",
+              "arz": "مابيفرقش."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A ratio requires a scale with a true zero, and only the kelvin scale has one for temperature.",
+          "ar": "النسبة تتطلب مقياسًا بصفر حقيقي، ومقياس الكلفن وحده له ذلك في الحرارة.",
+          "arz": "النسبة محتاجة مقياس بصفر حقيقي، ومقياس الكلفن لوحده عنده ده في الحرارة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In PV = nRT with pressure in pascals and volume in cubic metres, what is R approximately?",
+          "ar": "في PV = nRT بالضغط بالباسكال والحجم بالمتر المكعب، ما قيمة R تقريبًا؟",
+          "arz": "في PV = nRT بالضغط بالباسكال والحجم بالمتر المكعب، R تقريبًا كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "8.314",
+              "ar": "8.314",
+              "arz": "8.314"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.082",
+              "ar": "0.082",
+              "arz": "0.082"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "273",
+              "ar": "273",
+              "arz": "273"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "101325",
+              "ar": "101325",
+              "arz": "101325"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "R is 8.314 when the units are pascals and cubic metres. The value 0.082 belongs to litres and atmospheres, and using it with SI units gives a wrong answer.",
+          "ar": "R تساوي 8.314 حين تكون الوحدات باسكال ومتر مكعب. أما 0.082 فتنتمي إلى اللترات والضغوط الجوية، واستخدامها مع وحدات النظام الدولي يعطي إجابة خاطئة.",
+          "arz": "R بتساوي 8.314 لما الوحدات باسكال ومتر مكعب. أما 0.082 فبتخص اللترات والضغوط الجوية، واستخدامها مع وحدات النظام الدولي بيدي إجابة غلط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.c1.l2.quiz",
+    "lessonId": "physics.sec2.c1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the internal energy of an ideal gas depend on?",
+          "ar": "على ماذا تعتمد الطاقة الداخلية للغاز المثالي؟",
+          "arz": "الطاقة الداخلية للغاز المثالي بتعتمد على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Temperature only",
+              "ar": "درجة الحرارة فقط",
+              "arz": "درجة الحرارة بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pressure only",
+              "ar": "الضغط فقط",
+              "arz": "الضغط بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Volume only",
+              "ar": "الحجم فقط",
+              "arz": "الحجم بس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Pressure and volume",
+              "ar": "الضغط والحجم",
+              "arz": "الضغط والحجم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Internal energy is molecular kinetic energy, and temperature measures its average, so pressure and volume do not enter.",
+          "ar": "الطاقة الداخلية هي طاقة الحركة الجزيئية، ودرجة الحرارة تقيس متوسطها، فلا يدخل الضغط والحجم.",
+          "arz": "الطاقة الداخلية هي طاقة الحركة الجزيئية، ودرجة الحرارة بتقيس متوسطها، فالضغط والحجم مابيدخلوش."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is the molar heat capacity at constant pressure larger?",
+          "ar": "لماذا تكون السعة الحرارية المولية عند ثبات الضغط أكبر؟",
+          "arz": "ليه السعة الحرارية المولية عند ثبات الضغط أكبر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because the gas is denser.",
+              "ar": "لأن الغاز أكثر كثافة.",
+              "arz": "لأن الغاز أكتر كثافة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the gas expands and does work as well as heating up.",
+              "ar": "لأن الغاز يتمدد ويبذل شغلًا إلى جانب تسخينه.",
+              "arz": "لأن الغاز بيتمدد وبيبذل شغل جنب إنه بيسخّن."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because R changes with pressure.",
+              "ar": "لأن R تتغيّر بالضغط.",
+              "arz": "لأن R بتتغيّر بالضغط."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because the temperature rises faster.",
+              "ar": "لأن الحرارة ترتفع أسرع.",
+              "arz": "لأن الحرارة بتعلى أسرع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The extra heat supplies the work of expansion, which is exactly the difference between the two capacities, equal to R per mole.",
+          "ar": "الحرارة الإضافية تغطي شغل التمدد، وهو بالضبط الفرق بين السعتين، ويساوي R لكل مول.",
+          "arz": "الحرارة الزيادة بتغطي شغل التمدد، وهو بالظبط الفرق بين السعتين، وبيساوي R لكل مول."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For a monatomic ideal gas, what is the molar heat capacity at constant volume?",
+          "ar": "لغاز مثالي أحادي الذرة، ما السعة الحرارية المولية عند ثبات الحجم؟",
+          "arz": "لغاز مثالي أحادي الذرة، السعة الحرارية المولية عند ثبات الحجم كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "R",
+              "ar": "R",
+              "arz": "R"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1.5R",
+              "ar": "1.5R",
+              "arz": "1.5R"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2.5R",
+              "ar": "2.5R",
+              "arz": "2.5R"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "3R",
+              "ar": "3R",
+              "arz": "3R"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Three degrees of freedom each carrying half R gives 1.5R at constant volume, and 2.5R at constant pressure.",
+          "ar": "ثلاث درجات حرية تحمل كل منها نصف R تعطي 1.5R عند ثبات الحجم، و2.5R عند ثبات الضغط.",
+          "arz": "تلات درجات حرية كل واحدة شايلة نص R بتدي 1.5R عند ثبات الحجم، و 2.5R عند ثبات الضغط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.c2.l1.quiz",
+    "lessonId": "physics.sec2.c2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The distance between two charges is doubled. What happens to the force?",
+          "ar": "تضاعفت المسافة بين شحنتين. ماذا يحدث للقوة؟",
+          "arz": "المسافة بين شحنتين اتضاعفت. القوة بيحصل فيها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It doubles.",
+              "ar": "تتضاعف.",
+              "arz": "بتتضاعف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It becomes a quarter.",
+              "ar": "تصبح الربع.",
+              "arz": "بتبقى الربع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It halves.",
+              "ar": "تنخفض إلى النصف.",
+              "arz": "بتبقى النص."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It becomes four times larger.",
+              "ar": "تصبح أربعة أمثالها.",
+              "arz": "بتبقى أربع أمثالها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The force varies as one over r squared, so doubling r multiplies the force by one over four.",
+          "ar": "تتغيّر القوة كواحد على r²، فمضاعفة r تضرب القوة في واحد على أربعة.",
+          "arz": "القوة بتتغيّر كواحد على r²، فمضاعفة r بتضرب القوة في واحد على أربعة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the unit of electric field strength?",
+          "ar": "ما وحدة شدة المجال الكهربائي؟",
+          "arz": "وحدة شدة المجال الكهربائي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Newton per coulomb",
+              "ar": "نيوتن لكل كولوم",
+              "arz": "نيوتن لكل كولوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Coulomb per metre",
+              "ar": "كولوم لكل متر",
+              "arz": "كولوم لكل متر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Joule per coulomb",
+              "ar": "جول لكل كولوم",
+              "arz": "جول لكل كولوم"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Volt per metre per second",
+              "ar": "فولت لكل متر في الثانية",
+              "arz": "فولت لكل متر في الثانية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Field strength is force per charge, so newtons per coulomb. Joules per coulomb is the unit of potential, a different quantity.",
+          "ar": "شدة المجال قوة على شحنة، فهي نيوتن لكل كولوم. أما جول لكل كولوم فوحدة الجهد، وهو مقدار مختلف.",
+          "arz": "شدة المجال قوة على شحنة، فهي نيوتن لكل كولوم. أما جول لكل كولوم فوحدة الجهد، وهو مقدار مختلف."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why do electric field lines never cross?",
+          "ar": "لماذا لا تتقاطع خطوط المجال الكهربائي؟",
+          "arz": "ليه خطوط المجال الكهربائي مابتتقاطعش؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because they are drawn by hand.",
+              "ar": "لأنها تُرسم يدويًّا.",
+              "arz": "لأنها بتترسم بإيد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because a point would then have two field directions.",
+              "ar": "لأن النقطة سيكون لها عندئذ اتجاهان للمجال.",
+              "arz": "لأن النقطة سيكون ليها ساعتها اتجاهين للمجال."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because charges are always positive.",
+              "ar": "لأن الشحنات موجبة دائمًا.",
+              "arz": "لأن الشحنات موجبة دايمًا."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because the field is uniform.",
+              "ar": "لأن المجال منتظم.",
+              "arz": "لأن المجال منتظم."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The field at a point has one direction and one magnitude, so crossing lines would contradict the definition.",
+          "ar": "المجال عند نقطة له اتجاه واحد ومقدار واحد، فتقاطع الخطوط يناقض التعريف.",
+          "arz": "المجال عند نقطة ليه اتجاه واحد ومقدار واحد، فتقاطع الخطوط بيناقض التعريف."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.c2.l2.quiz",
+    "lessonId": "physics.sec2.c2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A 2 microfarad capacitor is connected to 10 volts. What charge does it store?",
+          "ar": "مكثف سعته 2 ميكروفاراد موصول بـ10 فولت. ما الشحنة المخزونة؟",
+          "arz": "مكثف سعته 2 ميكروفاراد موصول بـ 10 فولت. الشحنة المخزونة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "20 microcoulombs",
+              "ar": "20 ميكروكولوم",
+              "arz": "20 ميكروكولوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5 microcoulombs",
+              "ar": "5 ميكروكولوم",
+              "arz": "5 ميكروكولوم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.2 microcoulombs",
+              "ar": "0.2 ميكروكولوم",
+              "arz": "0.2 ميكروكولوم"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "200 microcoulombs",
+              "ar": "200 ميكروكولوم",
+              "arz": "200 ميكروكولوم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Q equals C times V, so 2 microfarads times 10 volts is 20 microcoulombs. Dividing instead of multiplying gives 0.2.",
+          "ar": "Q = C × V، فـ2 ميكروفاراد × 10 فولت = 20 ميكروكولوم. أما القسمة بدل الضرب فتعطي 0.2.",
+          "arz": "Q = C × V، فـ 2 ميكروفاراد × 10 فولت = 20 ميكروكولوم. أما القسمة بدل الضرب فبتدي 0.2."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What determines the capacitance of a parallel-plate capacitor?",
+          "ar": "ما الذي يحدد سعة المكثف ذي اللوحين المتوازيين؟",
+          "arz": "إيه اللي بيحدد سعة المكثف بلوحين متوازيين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The voltage applied",
+              "ar": "الجهد المطبق",
+              "arz": "الجهد المطبق"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Plate area and separation",
+              "ar": "مساحة اللوحين والمسافة بينهما",
+              "arz": "مساحة اللوحين والمسافة بينهم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The charge stored",
+              "ar": "الشحنة المخزونة",
+              "arz": "الشحنة المخزونة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The current",
+              "ar": "التيار",
+              "arz": "التيار"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Capacitance is geometric, so voltage and charge change together while C stays fixed.",
+          "ar": "السعة هندسية، فالجهد والشحنة يتغيّران معًا بينما تبقى C ثابتة.",
+          "arz": "السعة هندسية، فالجهد والشحنة بيتغيّروا مع بعض بينما C بتفضل ثابتة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is one volt equal to?",
+          "ar": "ما الذي يساويه الفولت الواحد؟",
+          "arz": "الفولت الواحد بيساوي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One joule per coulomb",
+              "ar": "جول واحد لكل كولوم",
+              "arz": "جول واحد لكل كولوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One coulomb per second",
+              "ar": "كولوم واحد لكل ثانية",
+              "arz": "كولوم واحد لكل ثانية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One newton per metre",
+              "ar": "نيوتن واحد لكل متر",
+              "arz": "نيوتن واحد لكل متر"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "One watt per ampere second",
+              "ar": "واط لكل أمبير ثانية",
+              "arz": "واط لكل أمبير ثانية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Potential difference is energy per charge, so joules per coulomb. Coulomb per second is the ampere, a current.",
+          "ar": "فرق الجهد طاقة على شحنة، فهو جول لكل كولوم. أما كولوم لكل ثانية فهو الأمبير، أي تيار.",
+          "arz": "فرق الجهد طاقة على شحنة، فهو جول لكل كولوم. أما كولوم لكل ثانية فهو الأمبير، يعني تيار."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.c3.l1.quiz",
+    "lessonId": "physics.sec2.c3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A 12 volt supply drives current through a 4 ohm resistor. What is the current?",
+          "ar": "مصدر 12 فولت يمرر تيارًا في مقاومة 4 أوم. ما التيار؟",
+          "arz": "مصدر 12 فولت بيمرر تيار في مقاومة 4 أوم. التيار كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 A",
+              "ar": "3 A",
+              "arz": "3 A"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "48 A",
+              "ar": "48 A",
+              "arz": "48 A"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.33 A",
+              "ar": "0.33 A",
+              "arz": "0.33 A"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "16 A",
+              "ar": "16 A",
+              "arz": "16 A"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "I equals V over R, so 12 divided by 4 is 3 amperes. Multiplying instead of dividing gives 48.",
+          "ar": "I = V على R، فـ12 على 4 يساوي 3 أمبير. أما الضرب بدل القسمة فيعطي 48.",
+          "arz": "I = V على R، فـ 12 على 4 بيساوي 3 أمبير. أما الضرب بدل القسمة فبيدي 48."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A wire is replaced by one of the same material, twice as long and with the same cross-section. What happens to its resistance?",
+          "ar": "استُبدل سلك بآخر من المادة نفسها وطوله ضعف ومساحة مقطعه نفسها. ماذا يحدث لمقاومته؟",
+          "arz": "سلك اتبدل بواحد من نفس المادة وطوله الضعف ومساحة مقطعه زي ما هي. مقاومته بيحصل فيها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It doubles.",
+              "ar": "تتضاعف.",
+              "arz": "بتتضاعف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It halves.",
+              "ar": "تنخفض إلى النصف.",
+              "arz": "بتبقى النص."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays the same.",
+              "ar": "تبقى كما هي.",
+              "arz": "بتفضل زي ما هي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It becomes four times larger.",
+              "ar": "تصبح أربعة أمثالها.",
+              "arz": "بتبقى أربع أمثالها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Resistance is proportional to length, so doubling the length doubles it. Area and material are unchanged.",
+          "ar": "المقاومة تتناسب طرديًّا مع الطول، فمضاعفته تضاعفها. والمساحة والمادة لم تتغيرا.",
+          "arz": "المقاومة بتتناسب طردي مع الطول، فمضاعفته بتضاعفها. والمساحة والمادة ماتغيّروش."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is a lamp filament non-ohmic?",
+          "ar": "لماذا يكون فتيل المصباح غير أومي؟",
+          "arz": "ليه فتيلة المصباح غير أومية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it has no resistance.",
+              "ar": "لأنه بلا مقاومة.",
+              "arz": "لأنه ملهوش مقاومة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because its resistance rises as it heats, so V is not proportional to I.",
+              "ar": "لأن مقاومته ترتفع بتسخينه، فلا يتناسب V طرديًّا مع I.",
+              "arz": "لأن مقاومته بتعلى بتسخينه، فـ V مابيتناسبش طردي مع I."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it carries alternating current.",
+              "ar": "لأنه يحمل تيارًا مترددًا.",
+              "arz": "لأنه بيحمل تيار متردد."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it is made of glass.",
+              "ar": "لأنه مصنوع من الزجاج.",
+              "arz": "لأنه معمول من زجاج."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Proportionality requires constant resistance, and a hot filament changes it, which bends the V-I graph.",
+          "ar": "التناسب يتطلب مقاومة ثابتة، والفتيل الساخن يغيّرها فينحني منحنى V-I.",
+          "arz": "التناسب بيحتاج مقاومة ثابتة، والفتيلة السخنة بتغيّرها فبينحني منحنى V-I."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.c3.l2.quiz",
+    "lessonId": "physics.sec2.c3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two 6 ohm resistors are connected in parallel. What is the total resistance?",
+          "ar": "مقاومتان 6 أوم موصولتان على التوازي. ما المقاومة الكلية؟",
+          "arz": "مقاومتين 6 أوم موصولين على التوازي. المقاومة الكلية كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12 ohms",
+              "ar": "12 أوم",
+              "arz": "12 أوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6 ohms",
+              "ar": "6 أوم",
+              "arz": "6 أوم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3 ohms",
+              "ar": "3 أوم",
+              "arz": "3 أوم"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1.5 ohms",
+              "ar": "1.5 أوم",
+              "arz": "1.5 أوم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Equal resistors in parallel give half the value, 3 ohms. Twelve is what series would give.",
+          "ar": "المقاومات المتساوية على التوازي تعطي نصف القيمة، 3 أوم. أما 12 فهي نتيجة التوالي.",
+          "arz": "المقاومات المتساوية على التوازي بتدي نص القيمة، 3 أوم. أما 12 فدي نتيجة التوالي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In a series circuit, which quantity is the same through every component?",
+          "ar": "في دائرة التوالي، أي مقدار يكون واحدًا في كل مكون؟",
+          "arz": "في دايرة التوالي، أنهي مقدار بيكون واحد في كل مكون؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Current",
+              "ar": "التيار",
+              "arz": "التيار"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Voltage",
+              "ar": "الجهد",
+              "arz": "الجهد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Power",
+              "ar": "القدرة",
+              "arz": "القدرة"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Resistance",
+              "ar": "المقاومة",
+              "arz": "المقاومة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "One path means one current; the voltages add and the powers differ with the resistances.",
+          "ar": "المسار الواحد يعني تيارًا واحدًا؛ أما الجهود فتُجمع والقدرات تختلف باختلاف المقاومات.",
+          "arz": "المسار الواحد يعني تيار واحد؛ أما الجهود فبتتجمع والقدرات بتختلف باختلاف المقاومات."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A current of 2 A passes through a 5 ohm resistor. What power is dissipated?",
+          "ar": "يمر تيار 2 A في مقاومة 5 أوم. ما القدرة المبددة؟",
+          "arz": "تيار 2 A بيمر في مقاومة 5 أوم. القدرة المبددة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "10 W",
+              "ar": "10 W",
+              "arz": "10 W"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "20 W",
+              "ar": "20 W",
+              "arz": "20 W"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "40 W",
+              "ar": "40 W",
+              "arz": "40 W"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "2.5 W",
+              "ar": "2.5 W",
+              "arz": "2.5 W"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "P equals I squared R, so 4 times 5 is 20 watts. Using I times R gives 10, which is the voltage, not the power.",
+          "ar": "P = I²R، فـ4 × 5 = 20 واط. أما I × R فيعطي 10، وهو الجهد لا القدرة.",
+          "arz": "P = I²R، فـ 4 × 5 = 20 واط. أما I × R فبيدي 10، وهو الجهد مش القدرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.c4.l1.quiz",
+    "lessonId": "physics.sec2.c4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When is the force on a current-carrying wire in a magnetic field zero?",
+          "ar": "متى تكون القوة على سلك يحمل تيارًا في مجال مغناطيسي صفرًا؟",
+          "arz": "إمتى القوة على سلك شايل تيار في مجال مغناطيسي بتساوي صفر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When the wire is parallel to the field.",
+              "ar": "عندما يكون السلك موازيًا للمجال.",
+              "arz": "لما السلك يبقى موازي للمجال."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When the wire is perpendicular to the field.",
+              "ar": "عندما يكون السلك عموديًّا على المجال.",
+              "arz": "لما السلك يبقى عمودي على المجال."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When the current is large.",
+              "ar": "عندما يكون التيار كبيرًا.",
+              "arz": "لما التيار يبقى كبير."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Never.",
+              "ar": "أبدًا.",
+              "arz": "عمرها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The sine of zero is zero, so a parallel wire feels no force. Perpendicular gives the maximum.",
+          "ar": "جيب الصفر يساوي صفرًا، فالسلك الموازي لا يشعر بقوة. أما العمودي فيعطي القيمة العظمى.",
+          "arz": "جيب الصفر بيساوي صفر، فالسلك الموازي مابيحسش بقوة. أما العمودي فبيدي القيمة العظمى."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the right-hand grip rule give?",
+          "ar": "ماذا تعطي قاعدة القبضة باليد اليمنى؟",
+          "arz": "قاعدة القبضة باليد اليمين بتدي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The direction of the magnetic field around a current-carrying wire.",
+              "ar": "اتجاه المجال المغناطيسي حول سلك يحمل تيارًا.",
+              "arz": "اتجاه المجال المغناطيسي حول سلك شايل تيار."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The magnitude of the force on a wire.",
+              "ar": "مقدار القوة على سلك.",
+              "arz": "مقدار القوة على سلك."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The resistance of the wire.",
+              "ar": "مقاومة السلك.",
+              "arz": "مقاومة السلك."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The power dissipated.",
+              "ar": "القدرة المبددة.",
+              "arz": "القدرة المبددة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The thumb follows the current and the curled fingers show the field direction. The left-hand rule is the one for force.",
+          "ar": "الإبهام يتبع التيار والأصابع الملتفة تبيّن اتجاه المجال. أما قاعدة اليد اليسرى فهي للقوة.",
+          "arz": "الإبهام بيتبع التيار والأصابع الملتفة بتوضّح اتجاه المجال. أما قاعدة اليد الشمال فدي للقوة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two parallel wires carry current in the same direction. What happens?",
+          "ar": "سلكان متوازيان يحملان تيارًا في الاتجاه نفسه. ماذا يحدث؟",
+          "arz": "سلكين متوازيين شايلين تيار في نفس الاتجاه. بيحصل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They attract.",
+              "ar": "يتجاذبان.",
+              "arz": "بيتجاذبوا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They repel.",
+              "ar": "يتنافران.",
+              "arz": "بيتنافروا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Nothing.",
+              "ar": "لا شيء.",
+              "arz": "مفيش حاجة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "They rotate.",
+              "ar": "يدوران.",
+              "arz": "بيلفوا."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Each wire sits in the other's field, and the resulting forces pull them together. Opposite currents repel.",
+          "ar": "كل سلك يقع في مجال الآخر، فتشدهما القوتان إلى بعضهما. والتيارات المتعاكسة تتنافر.",
+          "arz": "كل سلك بيقع في مجال التاني، فالقوتين بتشدهم لبعض. والتيارات المتعاكسة بتتنافر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.c4.l2.quiz",
+    "lessonId": "physics.sec2.c4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the induced emf depend on?",
+          "ar": "على ماذا يعتمد الجهد المستحث؟",
+          "arz": "الجهد المستحث بيعتمد على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The total flux present",
+              "ar": "الفيض الكلي الموجود",
+              "arz": "الفيض الكلي الموجود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The rate of change of flux",
+              "ar": "معدل تغيّر الفيض",
+              "arz": "معدل تغيير الفيض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The resistance only",
+              "ar": "المقاومة فقط",
+              "arz": "المقاومة بس"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The colour of the wire",
+              "ar": "لون السلك",
+              "arz": "لون السلك"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Faraday's law ties the emf to how fast the flux changes, which is why speed of motion matters and a static field does not.",
+          "ar": "يربط قانون فاراداي الجهد بسرعة تغيّر الفيض، ولهذا تهم سرعة الحركة ولا يفعل المجال الساكن شيئًا.",
+          "arz": "قانون فاراداي بيربط الجهد بسرعة تغيير الفيض، وعشان كده سرعة الحركة بتهم والمجال الساكن مابيعملش حاجة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A magnet is pushed towards a coil. What does the coil do?",
+          "ar": "يُدفع مغناطيس نحو ملف. ماذا يفعل الملف؟",
+          "arz": "مغناطيس بيتدفع ناحية ملف. الملف بيعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It attracts the magnet faster.",
+              "ar": "يجذب المغناطيس أسرع.",
+              "arz": "بيجذب المغناطيس أسرع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It opposes the motion by becoming the same pole.",
+              "ar": "يعارض الحركة بأن يصبح القطب نفسه.",
+              "arz": "بيعارض الحركة بأنه يبقى نفس القطب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It does nothing.",
+              "ar": "لا يفعل شيئًا.",
+              "arz": "مابيعملش حاجة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It reverses the field.",
+              "ar": "يعكس المجال.",
+              "arz": "بيعكس المجال."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Lenz's law: the induced current opposes the change, which here means repelling the approaching magnet.",
+          "ar": "قانون لينز: التيار المستحث يعارض التغيّر، وهذا يعني هنا دفع المغناطيس المقترب.",
+          "arz": "قانون لينز: التيار المستحث بيعارض التغيّر، وده معناه هنا دفع المغناطيس اللي بيقرب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a transformer not work with direct current?",
+          "ar": "لماذا لا يعمل المحول بالتيار المستمر؟",
+          "arz": "ليه المحول مابيشتغلش بالتيار المستمر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because direct current is too weak.",
+              "ar": "لأن التيار المستمر ضعيف جدًّا.",
+              "arz": "لأن التيار المستمر ضعيف جدًا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because a steady current gives a steady flux, which induces no emf.",
+              "ar": "لأن التيار الثابت يعطي فيضًا ثابتًا لا يستحث جهدًا.",
+              "arz": "لأن التيار الثابت بيدي فيض ثابت مايستحثش جهد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because transformers need no coils.",
+              "ar": "لأن المحولات لا تحتاج ملفات.",
+              "arz": "لأن المحولات مابتحتاجش ملفات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because direct current has no voltage.",
+              "ar": "لأن التيار المستمر بلا جهد.",
+              "arz": "لأن التيار المستمر ملهوش جهد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Induction needs change. A constant flux produces nothing, whatever its size.",
+          "ar": "الحث يحتاج تغيّرًا. والفيض الثابت لا ينتج شيئًا أيًّا كان مقداره.",
+          "arz": "الحث محتاج تغيير. والفيض الثابت مابينتجش حاجة أي كان مقداره."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.c5.l1.quiz",
+    "lessonId": "physics.sec2.c5.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Doubling the frequency of the incident light does what to each photon?",
+          "ar": "مضاعفة تردد الضوء الساقط تفعل ماذا بكل فوتون؟",
+          "arz": "مضاعفة تردد الضوء الساقط بتعمل إيه في كل فوتون؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Doubles its energy",
+              "ar": "تضاعف طاقته",
+              "arz": "بتضاعف طاقته"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Halves its energy",
+              "ar": "تنصف طاقته",
+              "arz": "بتنصّف طاقته"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Leaves it unchanged",
+              "ar": "تتركها كما هي",
+              "arz": "بتسيبها زي ما هي"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Squares it",
+              "ar": "تربّعها",
+              "arz": "بتربّعها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Photon energy is h f, proportional to frequency, so doubling f doubles E.",
+          "ar": "طاقة الفوتون h f، أي تتناسب مع التردد، فمضاعفة f تضاعف E.",
+          "arz": "طاقة الفوتون h f، يعني بتتناسب مع التردد، فمضاعفة f بتضاعف E."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Light below the threshold frequency strikes a metal. What happens if the intensity is increased a thousand times?",
+          "ar": "يسقط ضوء أقل من التردد الحرج على معدن. ماذا يحدث إذا زادت الشدة ألف مرة؟",
+          "arz": "ضوء أقل من التردد الحرج بيقع على معدن. لو الشدة زادت ألف مرة بيحصل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Electrons are emitted faster.",
+              "ar": "تنبعث الإلكترونات أسرع.",
+              "arz": "الإلكترونات بتطلع أسرع."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Electrons are emitted in greater numbers.",
+              "ar": "تنبعث الإلكترونات بأعداد أكبر.",
+              "arz": "الإلكترونات بتطلع بأعداد أكبر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "No electrons are emitted.",
+              "ar": "لا تنبعث إلكترونات.",
+              "arz": "مفيش إلكترونات بتطلع."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The metal melts.",
+              "ar": "ينصهر المعدن.",
+              "arz": "المعدن بيدوب."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Each photon still carries less than the work function, so no single photon can free an electron. Intensity only changes how many photons arrive.",
+          "ar": "كل فوتون ما زال يحمل أقل من دالة الشغل، فلا يستطيع فوتون واحد تحرير إلكترون. والشدة تغيّر عدد الفوتونات الواصلة فقط.",
+          "arz": "كل فوتون لسه شايل أقل من دالة الشغل، فمفيش فوتون واحد يقدر يحرّر إلكترون. والشدة بتغيّر عدد الفوتونات الواصلة بس."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the work function of a metal?",
+          "ar": "ما دالة شغل المعدن؟",
+          "arz": "دالة شغل المعدن إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The maximum kinetic energy of emitted electrons.",
+              "ar": "أكبر طاقة حركة للإلكترونات المتحررة.",
+              "arz": "أكبر طاقة حركة للإلكترونات المتحررة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The minimum energy needed to remove an electron from the surface.",
+              "ar": "أقل طاقة لازمة لانتزاع إلكترون من السطح.",
+              "arz": "أقل طاقة لازمة لانتزاع إلكترون من السطح."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The frequency of the light used.",
+              "ar": "تردد الضوء المستخدم.",
+              "arz": "تردد الضوء المستخدم."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The number of electrons emitted per second.",
+              "ar": "عدد الإلكترونات المتحررة في الثانية.",
+              "arz": "عدد الإلكترونات المتحررة في الثانية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It is a property of the metal, an energy threshold, and it sets the threshold frequency through h f zero equals the work function.",
+          "ar": "إنها خاصية للمعدن، حد أدنى للطاقة، وهي تحدد التردد الحرج عبر h f0 يساوي دالة الشغل.",
+          "arz": "دي خاصية للمعدن، حد أدنى للطاقة، وهي بتحدد التردد الحرج عن طريق h f0 يساوي دالة الشغل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "physics.sec2.c5.l2.quiz",
+    "lessonId": "physics.sec2.c5.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An electron falls between two levels whose energy difference is E. What is emitted?",
+          "ar": "ينزل إلكترون بين مستويين فرق طاقتهما E. ماذا ينبعث؟",
+          "arz": "إلكترون بينزل بين مستويين فرق طاقتهم E. بيطلع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One photon of energy E",
+              "ar": "فوتون واحد طاقته E",
+              "arz": "فوتون واحد طاقته E"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Two photons of energy E each",
+              "ar": "فوتونان طاقة كل منهما E",
+              "arz": "فوتونين طاقة كل واحد E"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An electron",
+              "ar": "إلكترون",
+              "arz": "إلكترون"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nothing",
+              "ar": "لا شيء",
+              "arz": "مفيش حاجة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The gap is released as a single photon, so h f equals E and the frequency follows.",
+          "ar": "يُحرَّر الفرق فوتونًا واحدًا، فيكون h f مساويًا E ويتبع التردد.",
+          "arz": "الفرق بيتحرر فوتون واحد، فبيبقى h f مساوي E والتردد بيتبع."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a gas produce a line spectrum rather than a continuous one?",
+          "ar": "لماذا ينتج الغاز طيف خطوط لا طيفًا متصلًا؟",
+          "arz": "ليه الغاز بينتج طيف خطوط مش طيف متصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because its atoms move quickly.",
+              "ar": "لأن ذراته تتحرك بسرعة.",
+              "arz": "لأن ذراته بتتحرك بسرعة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because only certain energy gaps exist, so only certain frequencies are emitted.",
+              "ar": "لأن فروق الطاقة الموجودة معينة فقط، فلا تنبعث إلا ترددات معينة.",
+              "arz": "لأن فروق الطاقة الموجودة معينة بس، فمابتنبعثش غير ترددات معينة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because the gas is cold.",
+              "ar": "لأن الغاز بارد.",
+              "arz": "لأن الغاز بارد."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because light is a wave.",
+              "ar": "لأن الضوء موجة.",
+              "arz": "لأن الضوء موجة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Discrete levels give discrete gaps and therefore discrete frequencies, each a sharp line.",
+          "ar": "المستويات المجزأة تعطي فروقًا مجزأة وبالتالي ترددات مجزأة، كل منها خط حاد.",
+          "arz": "المستويات المجزأة بتدي فروق مجزأة وبالتالي ترددات مجزأة، كل واحدة خط حاد."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The absorption spectrum of an element shows dark lines where its emission spectrum shows bright ones. What does this show?",
+          "ar": "يظهر طيف امتصاص عنصر خطوطًا داكنة حيث يظهر طيف انبعاثه خطوطًا مضيئة. ماذا يثبت ذلك؟",
+          "arz": "طيف امتصاص عنصر بيظهر خطوط غامقة في نفس مكان الخطوط المضيئة في طيف انبعاثه. ده بيثبت إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That the atom has continuous energy levels.",
+              "ar": "أن للذرة مستويات طاقة متصلة.",
+              "arz": "إن للذرة مستويات طاقة متصلة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That the same energy gaps both emit and absorb, so the levels are discrete.",
+              "ar": "أن فروق الطاقة نفسها تنبعث وتمتص، فالمستويات مجزأة.",
+              "arz": "إن نفس فروق الطاقة بتنبعث وبتمتص، فالمستويات مجزأة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That the gas is a mixture.",
+              "ar": "أن الغاز خليط.",
+              "arz": "إن الغاز خليط."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "That light has no energy.",
+              "ar": "أن الضوء بلا طاقة.",
+              "arz": "إن الضوء ملهوش طاقة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The symmetry shows the same fixed gaps absorbing and emitting, which only discrete levels explain.",
+          "ar": "التماثل يبيّن الفروق الثابتة نفسها تمتص وتنبعث، ولا تفسر ذلك إلا المستويات المجزأة.",
+          "arz": "التماثل بيوضّح نفس الفروق الثابتة بتمتص وبتنبعث، ومفيش اللي يفسّر ده غير المستويات المجزأة."
+        }
+      }
+    ]
   }
 ]
