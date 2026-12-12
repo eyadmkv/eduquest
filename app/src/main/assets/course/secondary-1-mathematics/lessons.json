@@ -1,0 +1,1080 @@
+[
+  {
+    "id": "math.sec1.u1.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Introduction to complex numbers",
+      "ar": "مقدمة عن الأعداد المركبة",
+      "arz": "مقدمة عن الأعداد المركبة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Define the imaginary unit and write a complex number in the form a + bi.",
+        "Compute powers of i using its cycle of four.",
+        "Solve an equation whose square is negative."
+      ],
+      "ar": [
+        "تعريف الوحدة التخيلية وكتابة العدد المركب في الصورة a + bi.",
+        "حساب قوى i باستخدام دورتها الرباعية.",
+        "حل معادلة مربعها عدد سالب."
+      ],
+      "arz": [
+        "تعرّف الوحدة التخيلية وتكتب العدد المركب في الصورة a + bi.",
+        "تحسب قوى i بدورتها الرباعية.",
+        "تحل معادلة مربعها سالب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The equation x squared equals minus one has no solution among the real numbers, because the square of a real number is never negative. Mathematics extends the number system instead of abandoning the equation: a new number i is defined so that i squared equals minus one, and every number of the form a plus b i, with a and b real, is called a complex number. The real part is a and the imaginary part is b, and two complex numbers are equal only when both parts are equal.",
+          "ar": "المعادلة x تربيع تساوي سالب واحد لا حل لها بين الأعداد الحقيقية، لأن مربع العدد الحقيقي لا يكون سالبًا أبدًا. فتوسّع الرياضيات نظام الأعداد بدل ترك المعادلة: يُعرَّف عدد جديد i بحيث يكون مربعه سالب واحد، وكل عدد على الصورة a + b i حيث a وb حقيقيان يسمى عددًا مركبًا. والجزء الحقيقي هو a والجزء التخيلي هو b، ولا يتساوى عددان مركبان إلا إذا تساوى الجزءان.",
+          "arz": "المعادلة x تربيع بتساوي سالب واحد ملهاش حل بين الأعداد الحقيقية، لأن مربع العدد الحقيقي عمره ما يبقى سالب. فالرياضة بتوسّع نظام الأعداد بدل ما تسيب المعادلة: بيتعرّف عدد جديد i مربعه سالب واحد، وكل عدد على الصورة a + b i حيث a و b حقيقيين اسمه عدد مركب. والجزء الحقيقي هو a والجزء التخيلي هو b، ومابيتساواش عددين مركبين غير لما الجزءين يتساووا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Powers of i repeat in a cycle of four: i to the first is i, i squared is minus one, i cubed is minus i, and i to the fourth is one, after which the pattern restarts. To simplify a high power, divide the exponent by four and use the remainder, because i to the power n equals i to the power of that remainder. That single rule replaces long multiplication and is worth memorising.",
+          "ar": "تتكرر قوى i في دورة رباعية: i للقوة الأولى هي i، ومربعها سالب واحد، ومكعبها سالب i، والرابعة واحد، ثم تعود الدورة. ولتبسيط قوة كبيرة اقسم الأس على أربعة واستخدم الباقي، لأن i أس n تساوي i أس ذلك الباقي. وهذه القاعدة الواحدة تغني عن الضرب الطويل وتستحق الحفظ.",
+          "arz": "قوى i بتتكرر في دورة رباعية: i للقوة الأولى هي i، ومربعها سالب واحد، ومكعبها سالب i، والرابعة واحد، وبعدها الدورة بتبدأ تاني. وعشان تبسّط قوة كبيرة اقسم الأس على أربعة واستخدم الباقي، لأن i أس n بتساوي i أس الباقي ده. والقاعدة الواحدة دي تغني عن الضرب الطويل وتستاهل تتحفظ."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Never write the square root of a negative number as a real answer. Root of minus nine is three i, not three, and a calculator that shows an error is telling you the same thing.",
+          "ar": "لا تكتب الجذر التربيعي لعدد سالب إجابة حقيقية. فجذر سالب تسعة هو ثلاثة i لا ثلاثة، والآلة التي تُظهر خطأً تقول الشيء نفسه.",
+          "arz": "عمرك ماتكتب الجذر التربيعي لعدد سالب إجابة حقيقية. جذر سالب تسعة هو تلاتة i مش تلاتة، والآلة اللي بتطلع خطأ بتقول نفس الحاجة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u1.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Determining the type of the roots of a quadratic equation",
+      "ar": "تحديد نوع جذري المعادلة التربيعية",
+      "arz": "تحديد نوع جذري المعادلة التربيعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compute the discriminant of a quadratic equation.",
+        "Use its sign to state whether the roots are real and distinct, real and equal, or complex.",
+        "Solve a quadratic equation using the general formula."
+      ],
+      "ar": [
+        "حساب المميز لمعادلة من الدرجة الثانية.",
+        "استخدام إشارته لتحديد هل الجذران حقيقيان مختلفان أو متساويان أو مركبان.",
+        "حل معادلة من الدرجة الثانية بالقانون العام."
+      ],
+      "arz": [
+        "تحسب المميز لمعادلة من الدرجة الثانية.",
+        "تستخدم إشارته تحدد إذا كان الجذرين حقيقيين مختلفين أو متساويين أو مركبين.",
+        "تحل معادلة من الدرجة الثانية بالقانون العام."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "For a quadratic equation written as a x squared plus b x plus c equals zero with a not zero, the quantity b squared minus four a c is called the discriminant. Its sign decides the type of the roots without solving anything: positive means two distinct real roots, zero means one repeated real root, and negative means a pair of complex conjugate roots. The discriminant is a shortcut, and the first line of an answer should be that value, not a guess.",
+          "ar": "في المعادلة التربيعية المكتوبة a x تربيع + b x + c = 0 حيث a لا يساوي صفرًا، يسمى المقدار b تربيع ناقص أربعة a c المميز. وإشارته تحدد نوع الجذرين دون حل شيء: موجب يعني جذرين حقيقيين مختلفين، وصفر يعني جذرًا حقيقيًّا مكررًا، وسالب يعني زوجًا من الجذرين المركبين المترافقين. والمميز اختصار، وأول سطر في الإجابة يجب أن يكون تلك القيمة لا تخمينًا.",
+          "arz": "في المعادلة التربيعية المكتوبة a x تربيع + b x + c = 0 حيث a مش صفر، المقدار b تربيع ناقص أربعة a c اسمه المميز. وإشارته بتحدد نوع الجذرين من غير حل: موجب يعني جذرين حقيقيين مختلفين، وصفر يعني جذر حقيقي مكرر، وسالب يعني زوج من جذرين مركبين مترافقين. والمميز اختصار، وأول سطر في الإجابة لازم يكون القيمة دي مش تخمين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The roots themselves come from the general formula: x equals minus b plus or minus the square root of the discriminant, all divided by two a. When the discriminant is negative that square root is imaginary, which is why the roots come out as a plus or minus b i. Checking the two roots back in the original equation takes a moment and catches the commonest arithmetic slip.",
+          "ar": "أما الجذران فيأتيان من القانون العام: x تساوي سالب b زائد أو ناقص جذر المميز، على اثنين a. وحين يكون المميز سالبًا يكون ذلك الجذر تخيليًّا، ولهذا يخرج الجذران في صورة a زائد أو ناقص b i. ومراجعة الجذرين في المعادلة الأصلية تستغرق لحظة وتكشف أشيع خطأ حسابي.",
+          "arz": "الجذرين نفسهم بيجوا من القانون العام: x بتساوي سالب b زائد أو ناقص جذر المميز، على اتنين a. ولما المميز يبقى سالب الجذر ده بيبقى تخيلي، وعشان كده الجذرين بيطلعوا في صورة a زائد أو ناقص b i. ومراجعة الجذرين في المعادلة الأصلية بتاخد لحظة وبتكشف أشيع غلط حسابي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Write the equation in standard form before reading off a, b and c. A term on the wrong side, or a missing sign, changes the discriminant and therefore the answer, and it is the commonest source of lost marks in this lesson.",
+          "ar": "اكتب المعادلة في الصورة القياسية قبل قراءة a وb وc. فحد في الطرف الخطأ أو إشارة ناقصة يغيّر المميز وبالتالي الإجابة، وهو أشيع مصادر فقدان الدرجات في هذا الدرس.",
+          "arz": "اكتب المعادلة في الصورة القياسية قبل ما تقرا a و b و c. حد في الطرف الغلط أو إشارة ناقصة بيغيّر المميز وبالتالي الإجابة، وهو أشيع مصادر فقدان الدرجات في الدرس ده."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u1.l3",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "The relation between the two roots and the coefficients",
+      "ar": "العلاقة بين جذري معادلة الدرجة الثانية ومعاملات حدودها",
+      "arz": "العلاقة بين جذري معادلة الدرجة الثانية ومعاملات حدودها"
+    },
+    "learningObjectives": {
+      "en": [
+        "State the sum and product of the roots in terms of a, b and c.",
+        "Find an unknown coefficient given a condition on the roots.",
+        "Form a quadratic equation from its two roots."
+      ],
+      "ar": [
+        "ذكر مجموع الجذرين وحاصل ضربهما بدلالة a وb وc.",
+        "إيجاد معامل مجهول بشرط على الجذرين.",
+        "تكوين معادلة تربيعية من جذريها."
+      ],
+      "arz": [
+        "تذكر مجموع الجذرين وحاصل ضربهم بدلالة a و b و c.",
+        "تلاقي معامل مجهول بشرط على الجذرين.",
+        "تكوّن معادلة تربيعية من جذريها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "If the roots of a x squared plus b x plus c equals zero are L and M, then their sum is minus b over a and their product is c over a. Those two relations turn questions about roots into questions about coefficients, so a condition such as 'one root is twice the other' or 'the roots differ by three' becomes an equation in a, b and c. Note the sign: the sum carries a minus and the product does not.",
+          "ar": "إذا كان جذرا a x تربيع + b x + c = 0 هما L وM، فمجموعهما سالب b على a وحاصل ضربهما c على a. وتحوّل هاتان العلاقتان الأسئلة عن الجذور إلى أسئلة عن المعاملات، فشرط مثل «أحد الجذرين ضعف الآخر» أو «الفرق بين الجذرين ثلاثة» يصبح معادلة في a وb وc. لاحظ الإشارة: المجموع يحمل سالبًا وحاصل الضرب لا.",
+          "arz": "لو جذري a x تربيع + b x + c = 0 هما L و M، فمجموعهم سالب b على a وحاصل ضربهم c على a. والعلاقتين دول بيحولوا الأسئلة عن الجذور لأسئلة عن المعاملات، فشرط زي «جذر ضعف التاني» أو «الفرق بينهم تلاتة» بيبقى معادلة في a و b و c. لاحظ الإشارة: المجموع شايل سالب وحاصل الضرب مش شايل."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The same relations run backwards to build an equation: if the sum is S and the product is P, then x squared minus S x plus P equals zero has those roots. This is the quickest way to answer 'form the equation whose roots are given', and it also explains why two different pairs of roots cannot share the same sum and product unless they are the same pair.",
+          "ar": "تسير العلاقتان في الاتجاه المعاكس لتكوين معادلة: فإذا كان المجموع S وحاصل الضرب P، فإن x تربيع ناقص S x زائد P يساوي صفرًا لهذين الجذرين. وهذه أسرع طريقة للإجابة عن «كوّن المعادلة التي جذراها كذا»، وتفسر أيضًا لماذا لا يشترك زوجان مختلفان من الجذور في المجموع وحاصل الضرب نفسه إلا إذا كانا الزوج نفسه.",
+          "arz": "العلاقتين بيمشوا بالعكس لتكوين معادلة: لو المجموع S وحاصل الضرب P، فـ x تربيع ناقص S x زائد P يساوي صفر ليه الجذرين دول. ودي أسرع طريقة تجاوب بيها على «كوّن المعادلة اللي جذريها كذا»، وبتفسّر كمان ليه زوجين مختلفين من الجذور مايشتركوش في نفس المجموع وحاصل الضرب غير لو كانوا نفس الزوج."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Write the two formulas at the top of the page before touching the question: sum equals minus b over a, product equals c over a. Most errors in this lesson are sign errors in the sum, not failures of method.",
+          "ar": "اكتب الصيغتين أعلى الصفحة قبل الاقتراب من السؤال: المجموع سالب b على a، وحاصل الضرب c على a. ومعظم أخطاء هذا الدرس أخطاء إشارة في المجموع لا فشل في الطريقة.",
+          "arz": "اكتب الصيغتين فوق الصفحة قبل ما تقرب من السؤال: المجموع سالب b على a، وحاصل الضرب c على a. وأغلب غلطات الدرس ده غلطات إشارة في المجموع مش فشل في الطريقة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u1.l4",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u1",
+    "sortOrder": 4,
+    "title": {
+      "en": "Sign of a function",
+      "ar": "إشارة الدالة",
+      "arz": "إشارة الدالة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Determine the sign of a quadratic function over the real numbers.",
+        "Relate the sign to the position of the roots and the sign of a.",
+        "Build a sign chart for a product of linear factors."
+      ],
+      "ar": [
+        "تحديد إشارة دالة تربيعية على الأعداد الحقيقية.",
+        "ربط الإشارة بموضع الجذرين وإشارة a.",
+        "بناء جدول إشارة لحاصل ضرب عاملين خطيين."
+      ],
+      "arz": [
+        "تحدد إشارة دالة تربيعية على الأعداد الحقيقية.",
+        "تربط الإشارة بمكان الجذرين وإشارة a.",
+        "تبني جدول إشارة لحاصل ضرب عاملين خطيين."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The sign of a quadratic function follows one rule once its roots are known: outside the interval between the roots the sign equals the sign of a, and between the roots it is the opposite. If there are no real roots the function keeps the sign of a everywhere, and if there is one repeated root it touches zero and keeps the sign of a on both sides. Drawing the parabola makes the rule visible instead of remembered.",
+          "ar": "تتبع إشارة الدالة التربيعية قاعدة واحدة حين تُعرف جذورها: خارج الفترة بين الجذرين تكون الإشارة هي إشارة a، وبين الجذرين تكون العكس. وإن لم توجد جذور حقيقية احتفظت الدالة بإشارة a في كل مكان، وإن وُجد جذر مكرر لمست الصفر واحتفظت بإشارة a على الجانبين. ورسم القطع المكافئ يجعل القاعدة مرئية لا محفوظة.",
+          "arz": "إشارة الدالة التربيعية بتتبع قاعدة واحدة لما جذورها تتعرّف: برّه الفترة بين الجذرين الإشارة هي إشارة a، وبين الجذرين بتكون العكس. ولو مفيش جذور حقيقية الدالة بتحتفظ بإشارة a في كل مكان، ولو فيه جذر مكرر بتمس الصفر وبتحتفظ بإشارة a على الجانبين. ورسم القطع المكافئ بيخلي القاعدة باينة مش محفوظة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For a product of factors, a sign chart does the same work: mark the values where each factor is zero, split the number line into intervals, and test one value in each interval to get the sign there. The chart is a tool, not decoration; without the test values the signs are guesses, and one wrong sign changes the whole solution set.",
+          "ar": "لحاصل ضرب عوامل يؤدي جدول الإشارة العمل نفسه: علّم القيم التي يكون عندها كل عامل صفرًا، وقسّم خط الأعداد إلى فترات، واختبر قيمة في كل فترة لتحصل على الإشارة هناك. والجدول أداة لا زينة؛ فبدون قيم الاختبار تكون الإشارات تخمينًا، وإشارة خاطئة واحدة تغيّر مجموعة الحل كلها.",
+          "arz": "لحاصل ضرب عوامل جدول الإشارة بيعمل نفس الشغل: علّم القيم اللي كل عامل بيساوي عندها صفر، وقسّم خط الأعداد لفترات، واختبر قيمة في كل فترة تجيب الإشارة هناك. والجدول أداة مش زينة؛ ومن غير قيم الاختبار الإشارات تبقى تخمين، وإشارة غلط واحدة بتغيّر مجموعة الحل كلها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Draw the parabola first, then read the answer off the drawing. A sketch of the curve with its roots marked answers every sign question faster than algebra, and it shows you when the answer is 'all real numbers' or 'no real numbers'.",
+          "ar": "ارسم القطع المكافئ أولًا ثم اقرأ الإجابة من الرسم. فرسم المنحنى وجذوره محددة يجيب عن كل سؤال إشارة أسرع من الجبر، ويظهر لك متى تكون الإجابة «كل الأعداد الحقيقية» أو «لا أعداد حقيقية».",
+          "arz": "ارسم القطع المكافئ الأول وبعدين اقرا الإجابة من الرسم. رسم المنحنى وجذوره متحددة بيجاوب أي سؤال إشارة أسرع من الجبر، وبيوضّح لك إمتى الإجابة «كل الأعداد الحقيقية» أو «مفيش أعداد حقيقية»."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u1.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u1.l5",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u1",
+    "sortOrder": 5,
+    "title": {
+      "en": "Quadratic inequalities in one variable",
+      "ar": "متباينات الدرجة الثانية في مجهول واحد",
+      "arz": "متباينات الدرجة التانية في مجهول واحد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Solve quadratic inequalities by checking signs and endpoints."
+      ],
+      "ar": [
+        "حل متباينات الدرجة الثانية بفحص الإشارة ونقاط الحدود."
+      ],
+      "arz": [
+        "حل متباينات الدرجة التانية عن طريق الإشارة وأطراف الفترات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Move every term to one side, find the real zeros, and use them to split the number line. On each interval, determine the sign of the quadratic. Keep the intervals whose signs satisfy the inequality. Include a zero for ≤ or ≥, but not for < or >.",
+          "ar": "انقل الحدود كلها إلى طرف واحد وأوجد الأصفار الحقيقية، ثم قسّم بها خط الأعداد. حدّد إشارة التعبير التربيعي في كل فترة واحتفظ بالفترات التي تحقق المتباينة. أدرج الصفر مع ≤ أو ≥، واستبعده مع < أو >.",
+          "arz": "انقل الحدود كلها ناحية واحدة وطلّع الأصفار الحقيقية، وبعدين قسّم بيها خط الأعداد. شوف إشارة المقدار في كل فترة وخد الفترات اللي بتحقق المتباينة. ضمّ الصفر لو فيه مساواة، وسيبه برّه لو مفيش."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "To solve (x−2)(x+5) ≤ 0, mark −5 and 2. At x=0 the factors are −2 and 5, so the product is negative between the roots. Outside them it is positive. Both roots make the product zero, so the answer is [−5, 2].",
+          "ar": "لحل (x−2)(x+5) ≤ 0 حدّد −5 و2. عند x=0 العاملان −2 و5، فحاصل الضرب سالب بين الجذرين وموجب خارجهما. ويُدرج الجذران لأن حاصل الضرب عندهما صفر، فيكون الحل [−5, 2].",
+          "arz": "عشان تحل (x−2)(x+5) ≤ 0 علّم على −5 و2. عند الصفر العاملين −2 و5، فالضرب سالب بين الجذرين وموجب برّه. الجذرين نفسهم بيخلّوا الضرب صفر، فالحل [−5, 2]."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A repeated root need not split the sign: (x−4)² is positive on both sides of 4, so (x−4)² ≤ 0 has only the solution x=4.",
+          "ar": "قد لا تتغير الإشارة عند الجذر المكرر. فالمربع (x−4)² موجب على جانبي 4، ولذلك لا تحقق المتباينة (x−4)² ≤ 0 إلا القيمة x=4.",
+          "arz": "الجذر المكرر مش لازم يغيّر الإشارة. المربع (x−4)² موجب على الناحيتين من 4، فالحل الوحيد لـ (x−4)² ≤ 0 هو x=4."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u1.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u2.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Similar polygons",
+      "ar": "تشابه المضلعات",
+      "arz": "إمتى مضلعين يبقوا متشابهين؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find missing lengths and perimeters from a similarity ratio."
+      ],
+      "ar": [
+        "إيجاد الأطوال والمحيطات المجهولة باستخدام معامل التشابه."
+      ],
+      "arz": [
+        "طلّع الأطوال والمحيط من معامل التشابه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Imagine enlarging a floor plan without stretching it in either direction. The angles stay the same and all side lengths are multiplied by one factor. For similar polygons, match the vertices in order: if ABCD corresponds to PQRS, side BC corresponds to QR, even if the drawing is rotated.",
+          "ar": "تخيّل تكبير مخطط أرضية دون مطّه في أي اتجاه. لن تتغير الزوايا، وتُضرب الأطوال كلها في معامل واحد. عند مقارنة مضلعين متشابهين طابق الرؤوس بالترتيب: إذا ناظر ABCD المضلع PQRS، فإن BC يناظر QR ولو اختلف اتجاه الرسم.",
+          "arz": "تخيّل إنك بتكبّر رسمة أرضية من غير ما تمطّها ناحية معيّنة. الزوايا هتفضل زي ما هي، وكل الأطوال هتتضرب في نفس المعامل. لو ABCD بيناظر PQRS، يبقى BC قصاده QR حتى لو لفيت الرسمة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A 4 cm × 7 cm rectangle is enlarged so its shorter side is 6 cm. The scale factor from old to new is 6/4 = 1.5. Its longer side becomes 10.5 cm. Its perimeter goes from 22 cm to 33 cm because each length in the sum was multiplied by 1.5.",
+          "ar": "كُبّر مستطيل أبعاده 4 سم و7 سم فأصبح ضلعه الأقصر 6 سم. معامل التكبير من القديم إلى الجديد هو 6/4 = 1.5، فيصبح طول الضلع الآخر 10.5 سم. ويتغير المحيط من 22 سم إلى 33 سم لأن كل طول في المجموع ضُرب في 1.5.",
+          "arz": "مستطيل أضلاعه 4 سم و7 سم كبّرناه، فالضلع القصير بقى 6 سم. معامل التكبير 6/4 يعني 1.5، فالضلع الطويل بقى 10.5 سم. المحيط كان 22 سم وبقى 33 سم، لأن كل ضلع في المجموع اتضرب في 1.5."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Equal angles alone do not prove two rectangles are similar. Compare 2 by 3 with 2 by 5: one matching side stays fixed and the other changes, so there is no single scale factor.",
+          "ar": "لا يكفي تساوي الزوايا لإثبات تشابه مستطيلين. فالمستطيل 2 في 3 والمستطيل 2 في 5 لهما طول متناظر ثابت وطول متناظر متغير، فلا يوجد معامل واحد.",
+          "arz": "زوايا المستطيلين كلها قائمة، بس ده مش دليل على التشابه. مستطيل 2 في 3 مع مستطيل 2 في 5: ضلع فضل زي ما هو والتاني اتغيّر، فمفيش معامل واحد."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u2.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Similar triangles",
+      "ar": "تشابه المثلثات",
+      "arz": "إزاي تثبت تشابه مثلثين؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Choose and apply a triangle similarity test."
+      ],
+      "ar": [
+        "اختيار معيار مناسب لإثبات تشابه مثلثين وتطبيقه."
+      ],
+      "arz": [
+        "اختار واستخدم الطريقة المناسبة عشان تثبت التشابه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Two equal pairs of angles prove similarity (AA), since the remaining angles must also match. You can also use three proportional sides (SSS), or two proportional sides and equal angles between them (SAS).",
+          "ar": "يكفي تطابق زوجين من الزوايا لإثبات التشابه، لأن الزاويتين الباقيتين ستتطابقان. ويكفي أيضًا تناسب الأضلاع الثلاثة، أو تناسب ضلعين وتطابق الزاويتين المحصورتين بينهما.",
+          "arz": "لو زاويتين بيناظروا زاويتين قدّهم يبقى المثلثين متشابهين، لأن الزاويتين الباقيين هيبقوا قد بعض. وينفع كمان تثبت التشابه بتلات أضلاع متناسبة، أو بضلعين متناسبين والزاوية اللي بينهم قد نظيرتها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The side lengths 5, 7, 9 and 10, 14, 18 give a ratio of 2 for every matching pair. The triangles are similar even without knowing any angle measures.",
+          "ar": "أطوال الأضلاع 5 و7 و9 تقابل 10 و14 و18، والنسبة 2 في كل زوج. إذن المثلثان متشابهان دون الحاجة إلى معرفة قياسات الزوايا.",
+          "arz": "الأطوال 5 و7 و9 قصاد 10 و14 و18. في كل زوج الطول التاني ضعف الأول، فالمثلثين متشابهين من غير ما نقيس ولا زاوية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "For SAS, the angle must be between the two sides used in the ratios. An angle elsewhere is not enough.",
+          "ar": "عند استخدام ضلعين وزاوية، يجب أن تقع الزاوية بين الضلعين اللذين كوّنا النسبتين. لا تكفي زاوية أخرى.",
+          "arz": "لو هتستخدم ضلعين وزاوية، خد الزاوية اللي بين الضلعين نفسهم. أي زاوية تانية ماتكفيش."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u2.l3",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Areas of similar polygons",
+      "ar": "مساحتا مضلعين متشابهين",
+      "arz": "المساحة بتتغيّر إزاي مع التشابه؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the square of a scale factor to compare areas."
+      ],
+      "ar": [
+        "استخدام مربع معامل التشابه لمقارنة المساحات."
+      ],
+      "arz": [
+        "قارن المساحتين بمربع معامل التشابه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "When lengths scale by k, area scales by k². For a triangle, the base and the matching height both scale by k, so their product scales by k². Divide a polygon into triangles to apply the same idea to its total area.",
+          "ar": "عندما تُضرب الأطوال في k، تُضرب المساحة في k². ففي المثلث تُضرب القاعدة والارتفاع المناظر في k، فيُضرب حاصل ضربهما في k². وبقسمة المضلع إلى مثلثات تنطبق الفكرة على مساحته الكلية.",
+          "arz": "لما الأطوال تتضرب في k، المساحة بتتضرب في k². في المثلث القاعدة والارتفاع اللي عليها الاتنين بيتضربوا في k، فحاصل ضربهم بيتضرب في k². قسّم المضلع لمثلثات وهتلاقي نفس الفكرة شغّالة على المساحة كلها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two similar signs have widths of 12 cm and 18 cm. The length factor is 3/2 and the area factor is 9/4. If the smaller sign has area 80 cm², the bigger one has area 180 cm².",
+          "ar": "عرضا لافتتين متشابهتين 12 سم و18 سم. معامل الأطوال 3/2 ومعامل المساحات 9/4. إذا كانت مساحة الصغيرة 80 سم² فمساحة الكبيرة 180 سم².",
+          "arz": "لافتتين متشابهتين، عرض الأولى 12 سم والتانية 18 سم. معامل الطول 3/2، فمعامل المساحة 9/4. لو مساحة الصغيرة 80 سم²، مساحة الكبيرة تبقى 180 سم²."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Work backwards by taking the positive square root of the area ratio. An area factor of 16 means a length factor of 4.",
+          "ar": "لاستخراج معامل الأطوال من نسبة المساحتين، خذ الجذر التربيعي الموجب. فإذا كانت النسبة 16 فمعامل الأطوال 4.",
+          "arz": "لو بتبدأ بنسبة المساحتين، خد جذرها التربيعي الموجب. مساحة أكبر 16 مرة معناها أطوال أكبر 4 مرات."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u2.l4",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u2",
+    "sortOrder": 4,
+    "title": {
+      "en": "Similarity in circles",
+      "ar": "تطبيقات التشابه في الدائرة",
+      "arz": "تطبيق التشابه جوّه الدائرة وبرّاها"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use chord, secant and tangent products to find missing lengths."
+      ],
+      "ar": [
+        "استخدام حواصل ضرب أجزاء الأوتار والقواطع والمماسات لإيجاد الأطوال المجهولة."
+      ],
+      "arz": [
+        "استخدم حاصل ضرب الأطوال عشان تحسب الجزء الناقص في وتر أو قاطع أو مماس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "When chords AB and CD meet inside a circle at P, the triangles PAC and PDB are similar. Their angles at P are vertical angles, and the matching angles at A and D intercept the same arc BC. The resulting proportion gives PA × PB = PC × PD.",
+          "ar": "إذا تقاطع الوتران AB وCD داخل الدائرة عند P، تشابه المثلثان PAC وPDB. فالزاويتان عند P متقابلتان بالرأس، والزاويتان عند A وD تقابلان القوس نفسه BC. ومن تناسب الأضلاع نجد PA × PB = PC × PD.",
+          "arz": "لو الوترين AB وCD اتقاطعوا جوّه الدائرة عند P، المثلثين PAC وPDB بيبقوا متشابهين. الزاويتين عند P متقابلتين بالرأس، وعند A وD الزاويتين قصاد نفس القوس BC. النسب في المثلثين بتدي PA × PB = PC × PD."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "From a point outside the circle, multiply the outside segment of each secant by its whole length. Both products are equal. If a tangent is drawn from the same point, its length squared equals that product. A secant with outside length 4 and whole length 9 gives a tangent of length 6.",
+          "ar": "من نقطة خارج الدائرة، اضرب طول الجزء الخارجي من كل قاطع في طوله الكلي. يتساوى الحاصلان ويساويان مربع طول المماس من النقطة نفسها. فإذا كان الجزء الخارجي 4 والطول الكلي 9، فطول المماس 6.",
+          "arz": "لو النقطة برّه الدائرة، اضرب الجزء اللي برّه من القاطع في طول القاطع كله. هتطلع نفس القيمة للقاطعين. ولو رسمت مماس من نفس النقطة، مربع طوله هو القيمة دي. لو الجزء البرّاني 4 والطول كله 9، المماس طوله 6."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "If a secant has 3 outside and 5 inside, its whole length is 8; use 3 × 8, not 3 × 5.",
+          "ar": "إذا كان الجزء الخارجي 3 والداخلي 5، فالطول الكلي 8. استخدم 3 × 8 لا 3 × 5.",
+          "arz": "لو برّه 3 وجوّه 5 يبقى القاطع كله 8. اضرب 3 في 8، مش في 5."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u2.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u3.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Parallel lines and proportional segments",
+      "ar": "المستقيمات المتوازية والأجزاء المتناسبة",
+      "arz": "التوازي والنسب بين الأجزاء"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply triangle proportionality and its converse."
+      ],
+      "ar": [
+        "تطبيق نظرية التناسب في المثلث وعكسها."
+      ],
+      "arz": [
+        "استخدم نظرية التناسب في المثلث واعرف إمتى ينفع تستخدم العكس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In triangle ABC, let D lie on AB and E on AC. If DE is parallel to BC, equal corresponding angles give similar triangles ADE and ABC. Hence AD/AB = AE/AC. Writing the whole sides as sums also gives AD/DB = AE/EC.",
+          "ar": "في المثلث ABC تقع D على AB وE على AC. إذا وازى DE الضلع BC تساوت الزوايا المتناظرة، فتشابه المثلثان ADE وABC. إذن AD/AB = AE/AC. وبكتابة الضلعين الكاملين في صورة مجموعين نحصل على AD/DB = AE/EC.",
+          "arz": "في المثلث ABC، حط D على AB وE على AC. لو DE موازي لـ BC الزوايا المتناظرة تبقى قد بعض، فالمثلثين ADE وABC متشابهين. ده بيدي AD/AB = AE/AC، ولو قارنت الجزء الأول بالتاني هتلاقي AD/DB = AE/EC."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If AD = 6, DB = 9 and AE = 8, parallelism gives 6/9 = 8/EC, so EC = 12. Conversely, if those ratios agree and D and E are interior points on the two sides, DE is parallel to BC.",
+          "ar": "إذا كان AD = 6 وDB = 9 وAE = 8 فإن التوازي يعطي 6/9 = 8/EC، ومنه EC = 12. وبالعكس، إذا تساوت النسبتان وكانت D وE داخل الضلعين، فإن DE يوازي BC.",
+          "arz": "لو AD = 6 وDB = 9 وAE = 8، التوازي يديك 6/9 = 8/EC، يعني EC = 12. والعكس ينفع: لو النسبتين متساويين والنقطتين D وE جوّه الضلعين، يبقى DE موازي لـ BC."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The idea extends to several parallel lines crossing two transversals. Compare segments between the same pairs of parallel lines, not just segments that look alike.",
+          "ar": "يمتد التناسب إلى عدة مستقيمات متوازية تقطع قاطعين. قارن القطع الواقعة بين الزوج نفسه من المستقيمات المتوازية على القاطعين، لا القطع التي تتشابه في شكلها.",
+          "arz": "لو فيه كذا خط موازي بيقطع خطين، قارن الحتت المحصورة بين نفس الزوج من الخطوط المتوازية في الناحيتين. ماتختارش قطعة عشان شكلها بس."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u3.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Angle bisectors and proportional segments",
+      "ar": "منصفا الزاوية والأجزاء المتناسبة",
+      "arz": "منصف الزاوية بيقسّم الضلع إزاي؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use internal and external angle-bisector ratios."
+      ],
+      "ar": [
+        "استخدام نسبتي منصف الزاوية الداخلي والخارجي."
+      ],
+      "arz": [
+        "استخدم نسبة منصف الزاوية سواء كان جوّه المثلث أو برّه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "If the internal bisector of angle A in triangle ABC meets BC at D, then BD/DC = AB/AC. The angle is split into equal angles, but the base is split in the ratio of the adjacent sides. Two triangles ABD and ACD have the same height from A, so their area ratio is BD/DC. Using the sides around A to compute the areas gives AB/AC because AD is common and the split angles are equal.",
+          "ar": "إذا التقى منصف الزاوية الداخلية A في المثلث ABC بالضلع BC عند D فإن BD/DC = AB/AC. ينصف المستقيم الزاوية، لكنه يقسّم القاعدة بنسبة الضلعين المجاورين. للمثلثين ABD وACD الارتفاع نفسه من A، فنسبة المساحتين BD/DC. وبحساب المساحتين بالضلعين المحيطين بكل زاوية عند A تصبح النسبة AB/AC لأن AD مشترك والزاويتين متساويتان.",
+          "arz": "لو منصف الزاوية الداخلية A في المثلث ABC قابل BC عند D، يبقى BD/DC = AB/AC. المنصف بيقسم الزاوية نصين، بس القاعدة بتتقسم على نسبة الضلعين اللي جنب A. المثلثين ABD وACD ليهم نفس الارتفاع من A، فنسبة المساحتين BD/DC. ولو حسبت المساحتين بالضلعين حوالين كل زاوية عند A تطلع النسبة AB/AC، لأن AD مشترك والزاويتين قد بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Suppose AB = 8, AC = 12 and BC = 15. The ratio 8:12 simplifies to 2:3, so each share is 15/5 = 3. The internal bisector therefore makes BD = 6 and DC = 9.",
+          "ar": "إذا كان AB = 8 وAC = 12 وBC = 15، فالنسبة 8:12 تختصر إلى 2:3. قيمة الجزء الواحد 15/5 = 3، ومنه BD = 6 وDC = 9 لمنصف الزاوية الداخلي.",
+          "arz": "لو AB = 8 وAC = 12 وBC = 15، بسّط 8:12 تبقى 2:3. اقسم الـ15 على مجموع الحصص، اللي هو 5، فتطلع الحصة بـ3. كده BD = 6 وDC = 9."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An external bisector that crosses the line BC at E gives BE/CE = AB/AC too, but E lies beyond B or C. The two distances from E differ by BC rather than adding up to BC.",
+          "ar": "إذا قطع منصف الزاوية الخارجية المستقيم BC عند E فإن BE/CE = AB/AC أيضًا، ولكن E تقع بعد B أو C. الفرق بين المسافتين إلى E يساوي BC، لا مجموعهما.",
+          "arz": "لو المنصف الخارجي قابل خط BC عند E، برضه BE/CE = AB/AC. بس E برّه القطعة بعد B أو بعد C، فاطرح المسافتين من بعض عشان تجيب BC بدل ما تجمعهم."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u4.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Directed angles",
+      "ar": "الزاوية الموجهة",
+      "arz": "الزاوية بتلف في أنهي اتجاه؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify direction, quadrant and coterminal angles."
+      ],
+      "ar": [
+        "تحديد اتجاه الدوران والربع والزوايا المشتركة في ضلع الانتهاء."
+      ],
+      "arz": [
+        "حدّد اتجاه اللفة والربع واعرف الزوايا اللي بتوصل لنفس الضلع."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A directed angle tells you how far and in which direction a ray turns. In standard position, start from the positive horizontal axis. Counterclockwise turns are positive, and clockwise turns are negative. The ray where you stop is the terminal side.",
+          "ar": "تصف الزاوية الموجهة مقدار دوران الشعاع واتجاهه. في الوضع القياسي يبدأ الشعاع من الاتجاه الموجب للمحور الأفقي. يكون الدوران عكس عقارب الساعة موجبًا، ومعها سالبًا. والموضع الأخير للشعاع هو ضلع الانتهاء.",
+          "arz": "الزاوية الموجّهة بتقول الشعاع لفّ قد إيه ولفّ ناحية فين. في الوضع القياسي ابدأ من الاتجاه الموجب للمحور الأفقي. عكس عقارب الساعة موجب، ومع العقارب سالب. المكان اللي وقف فيه الشعاع هو ضلع الانتهاء."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The angle −135° turns clockwise into quadrant III. Adding 360° gives 225°, which turns counterclockwise to the same terminal side. Subtracting another 360° from −135° gives −495°, also coterminal.",
+          "ar": "تدور الزاوية −135° مع عقارب الساعة حتى تصل إلى الربع الثالث. وبإضافة 360° نحصل على 225°، التي تدور عكس عقارب الساعة إلى ضلع الانتهاء نفسه. كما أن طرح 360° من −135° يعطي −495° وله ضلع الانتهاء نفسه.",
+          "arz": "لو لفيت −135° فأنت ماشي مع العقارب وهتوصل للربع التالت. زوّد 360° تطلع 225°، ودي لفة عكس العقارب بس بتقف في نفس المكان. حتى −495° بتوصل لنفس الضلع بعد لفة كاملة زيادة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "If the ray stops exactly on an axis, do not assign it to a quadrant. For example, 270° stops on the negative vertical axis.",
+          "ar": "إذا انتهى الشعاع على أحد المحورين فلا تنسبه إلى أي ربع؛ فالزاوية 270° تنتهي على الاتجاه السالب للمحور الرأسي.",
+          "arz": "لو الشعاع وقف على محور بالظبط، ماتقولش إنه في ربع. زاوية 270° بتنتهي على المحور الرأسي تحت نقطة الأصل."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u4.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Degrees and radians",
+      "ar": "القياس الستيني والقياس الدائري للزاوية",
+      "arz": "قياس الزاوية بالدرجات والراديان"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert between degrees and radians and calculate arc length."
+      ],
+      "ar": [
+        "التحويل بين الدرجات والراديان وحساب طول القوس."
+      ],
+      "arz": [
+        "حوّل بين الدرجة والراديان واحسب طول القوس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "One radian is the central angle that cuts off an arc as long as the radius. A full circle has circumference 2πr, so one revolution is 2π radians, or 360°. To convert degrees to radians multiply by π/180; for the reverse multiply by 180/π.",
+          "ar": "الراديان هو قياس الزاوية المركزية التي تقابل قوسًا طوله يساوي نصف القطر. محيط الدائرة 2πr، فالدورة الكاملة 2π راديان أو 360°. للتحويل من الدرجات إلى الراديان اضرب في π/180، وللعكس اضرب في 180/π.",
+          "arz": "الراديان هو زاوية عند مركز الدايرة بتحدد قوس طوله قدّ نص القطر. محيط الدايرة 2πr، فاللفة الكاملة 2π راديان أو 360°. من درجة لراديان اضرب في π/180، ومن راديان لدرجة اضرب في 180/π."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A sector of radius 15 cm has central angle 72°. Convert first: 72π/180 = 2π/5 radians. The arc length is then rθ = 15 × 2π/5 = 6π cm. The angle is one fifth of a full turn, so the arc is one fifth of 30π cm.",
+          "ar": "في قطاع نصف قطره 15 سم وزاويته المركزية 72°، نحول أولًا: 72π/180 = 2π/5 راديان. إذن طول القوس rθ = 15 × 2π/5 = 6π سم. والزاوية خُمس دورة، فيساوي القوس خُمس المحيط 30π سم.",
+          "arz": "قطاع نص قطره 15 سم وزاويته 72°. حوّل الأول: 72π/180 = 2π/5 راديان. طول القوس يطلع 15 × 2π/5 = 6π سم. وده منطقي: الزاوية خُمس لفة، فالقوس خُمس المحيط 30π سم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Use radians in s = rθ. For degree measures, 1° = 60 arcminutes and 1 arcminute = 60 arcseconds; 18°30′ is 18.5°, not 18.30°.",
+          "ar": "استخدم الراديان في العلاقة s = rθ. وفي القياس الستيني الدرجة 60 دقيقة قوسية، والدقيقة 60 ثانية قوسية؛ لذلك 18°30′ تساوي 18.5° لا 18.30°.",
+          "arz": "في s = rθ لازم الزاوية تبقى بالراديان. الدرجة فيها 60 دقيقة قوسية، والدقيقة فيها 60 ثانية قوسية، يعني 18°30′ تساوي 18.5° مش 18.30°."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u4.l3",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u4",
+    "sortOrder": 3,
+    "title": {
+      "en": "Trigonometric functions",
+      "ar": "الدوال المثلثية",
+      "arz": "الجيب وجيب التمام والظل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find trigonometric ratios from a point on the terminal ray."
+      ],
+      "ar": [
+        "حساب النسب المثلثية من إحداثيات نقطة على ضلع الانتهاء."
+      ],
+      "arz": [
+        "احسب النسب المثلثية من إحداثيات نقطة واقعة على ضلع الانتهاء."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "For a point (x, y) on the terminal ray other than the origin, set r = √(x²+y²). Then sin θ = y/r, cos θ = x/r and tan θ = y/x when x ≠ 0. On the unit circle r = 1, so the coordinates are (cos θ, sin θ).",
+          "ar": "إذا كانت (x, y) نقطة على ضلع الانتهاء غير نقطة الأصل، فلتكن r = √(x²+y²). عندئذ جا θ = y/r، وجتا θ = x/r، وظا θ = y/x عندما لا يساوي x صفرًا. وفي دائرة الوحدة r = 1، فتكون الإحداثيات (جتا θ، جا θ).",
+          "arz": "خد نقطة (x, y) على ضلع الانتهاء غير نقطة الأصل، واحسب بعدها عن الأصل: r = √(x²+y²). الجيب y/r، وجيب التمام x/r، والظل y/x لو x مش صفر. على دائرة الوحدة البعد r بيساوي 1، فالإحداثي الأفقي هو جيب التمام والرأسي هو الجيب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "If (−12, 5) lies on the ray, r = 13. The sine is 5/13, the cosine is −12/13 and the tangent is −5/12. The signs tell you the point is in quadrant II: above the horizontal axis and left of the vertical one.",
+          "ar": "إذا وقعت (−12, 5) على الشعاع، فإن r = 13. والجيب 5/13، وجيب التمام −12/13، والظل −5/12. تكشف الإشارات أن النقطة في الربع الثاني: فوق المحور الأفقي ويسار المحور الرأسي.",
+          "arz": "لو النقطة (−12, 5) على الشعاع، المسافة للأصل 13. الجيب 5/13 وجيب التمام −12/13 والظل −5/12. من الإشارات تعرف إنها في الربع التاني: فوق المحور الأفقي وشمال المحور الرأسي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The reciprocals are cosecant = 1/sin θ, secant = 1/cos θ and cotangent = x/y. Any ratio with a zero denominator is undefined.",
+          "ar": "قاطع التمام مقلوب الجيب، والقاطع مقلوب جيب التمام، وظل التمام هو x/y. لا تُعرّف أي نسبة مقامها صفر.",
+          "arz": "قاطع التمام هو 1 على الجيب، والقاطع 1 على جيب التمام، وظل التمام x على y. لو اللي تحت صفر فالنسبة مش معرّفة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u4.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u4.l4",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u4",
+    "sortOrder": 4,
+    "title": {
+      "en": "Related angles",
+      "ar": "الزوايا المنتسبة",
+      "arz": "الزوايا المرتبطة ببعض"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find exact trigonometric values using reference angles and signs."
+      ],
+      "ar": [
+        "إيجاد القيم المثلثية الدقيقة بالزاوية المرجعية والإشارات."
+      ],
+      "arz": [
+        "طلّع القيمة المثلثية بالظبط من الزاوية المرجعية والإشارة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Reflecting a unit-circle point across an axis changes one coordinate sign but preserves the magnitudes. Reduce the angle to a turn between 0° and 360°, then find its acute angle to the horizontal axis, unless it lies on an axis. That reference angle gives the magnitudes; the final quadrant gives the signs.",
+          "ar": "يعكس الانعكاس حول أحد المحورين إشارة أحد إحداثيي نقطة دائرة الوحدة مع بقاء المقدارين المطلقين. اختزل القياس إلى دورة بين 0° و360°، ثم أوجد الزاوية الحادة مع المحور الأفقي ما لم يقع ضلع الانتهاء على محور. تعطي الزاوية المرجعية المقادير، ويحدد ربع الانتهاء الإشارات.",
+          "arz": "لو عكست نقطة من دائرة الوحدة حوالين محور، إشارة إحداثي واحد بتتغيّر بس مقدار الاتنين بيفضل زي ما هو. رجّع الزاوية للفة واحدة من 0° لحد قبل 360°، وبعدين شوف الزاوية الحادة بينها وبين المحور الأفقي لو مش واقفة على محور. الزاوية المرجعية تديك المقدار والربع يديك الإشارة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For 210° the reference angle is 30°. Both coordinates in quadrant III are negative, so sin 210° = −1/2 and cos 210° = −√3/2. For angles based on a quarter turn, the roles can swap: sin(90°−θ) = cos θ, and sin(90°+θ) = cos θ for acute θ.",
+          "ar": "الزاوية المرجعية لـ210° هي 30°. كلا الإحداثيين سالب في الربع الثالث، لذا جا 210° = −1/2 وجتا 210° = −√3/2. وقد تتبادل الدالتان الأدوار عند الارتباط بربع دورة: جا(90°−θ) = جتا θ، وكذلك جا(90°+θ) = جتا θ للزاوية الحادة θ.",
+          "arz": "الزاوية 210° تبعد 30° عن الاتجاه الأفقي السالب. في الربع التالت الإحداثيين سالبين، فالجيب −1/2 وجيب التمام −√3/2. ومع ربع لفة الجيب وجيب التمام ممكن يبدّلوا أماكنهم: جيب 90° ناقص θ أو 90° زائد θ بيساوي جيب تمام θ لو θ حادة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Adding 360° leaves both coordinates unchanged. Adding 180° reverses both signs, so their quotient, the tangent, stays the same where defined.",
+          "ar": "إضافة 360° تترك الإحداثيين دون تغيير. أما إضافة 180° فتعكس الإشارتين، فيظل حاصل قسمتهما، أي الظل، كما هو حيث يكون معرّفًا.",
+          "arz": "لو زوّدت 360° هترجع لنفس النقطة. لو زوّدت 180° الإشارتين هيتقلبوا، بس ناتج القسمة اللي هو الظل يفضل زي ما هو طالما متعرّف."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u4.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u4.l5",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u4",
+    "sortOrder": 5,
+    "title": {
+      "en": "Graphing trigonometric functions",
+      "ar": "التمثيل البياني للدوال المثلثية",
+      "arz": "رسم منحنيات الجيب وجيب التمام"
+    },
+    "learningObjectives": {
+      "en": [
+        "Sketch one cycle of sine and cosine from their key points."
+      ],
+      "ar": [
+        "رسم دورة كاملة للجيب وجيب التمام بالاستعانة بالنقاط الأساسية."
+      ],
+      "arz": [
+        "ارسم دورة كاملة للجيب وجيب التمام من أهم النقط."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Plot the vertical coordinate of a point moving around the unit circle against its angle to get the sine graph. At angles 0, π/2, π, 3π/2 and 2π, the heights are 0, 1, 0, −1 and 0. Join them with a smooth curve. The graph repeats every 2π and stays between −1 and 1.",
+          "ar": "لرسم منحنى الجيب، مثّل الإحداثي الرأسي لنقطة تتحرك على دائرة الوحدة مقابل زاويتها. عند الزوايا 0 وπ/2 وπ و3π/2 و2π تكون الارتفاعات 0 و1 و0 و−1 و0. صِلها بمنحنى أملس. يتكرر الرسم كل 2π وتبقى قيمه بين −1 و1.",
+          "arz": "عشان ترسم الجيب، خُد نقطة بتلف على دائرة الوحدة وارسم ارتفاعها قدّام كل زاوية. عند 0 وπ/2 وπ و3π/2 و2π القيم هي 0 و1 و0 و−1 و0. وصّلهم بخط منحني ناعم. الرسم يعيد نفسه كل 2π ومابيطلعش فوق 1 ولا بينزل تحت −1."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Cosine tracks the horizontal coordinate. At the same angles, its values are 1, 0, −1, 0 and 1. Its peak comes π/2 earlier than sine’s: cos x = sin(x+π/2). Both curves have maximum 1 and minimum −1.",
+          "ar": "يتتبّع جيب التمام الإحداثي الأفقي. عند الزوايا نفسها تكون القيم 1 و0 و−1 و0 و1. يبلغ قمته قبل الجيب بمقدار π/2، أي إن جتا x = جا(x+π/2). القيمة العظمى في المنحنيين 1 والصغرى −1.",
+          "arz": "جيب التمام بياخد الإحداثي الأفقي. عند نفس الزوايا القيم 1 و0 و−1 و0 و1. قمّته بتيجي قبل قمّة الجيب بربع لفة، يعني جيب تمام x هو جيب (x+π/2). أعلى قيمة في الاتنين 1 وأقل قيمة −1."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The period measures horizontal repetition. The range measures vertical values. Do not give 2π as the graph’s highest value.",
+          "ar": "تقيس الدورة التكرار أفقيًّا، بينما يصف المدى القيم الرأسية. لا تُعطِ 2π بوصفها أعلى قيمة للمنحنى.",
+          "arz": "الدورة بتتقاس أفقي، والمدى هو القيم على المحور الرأسي. ماتخلطش بين طول الدورة وأعلى ارتفاع للرسم."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u4.l5.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec1.u4.l6",
+    "subjectId": "math",
+    "gradeId": "secondary-1",
+    "unitId": "math.sec1.u4",
+    "sortOrder": 6,
+    "title": {
+      "en": "Finding an angle from a trigonometric ratio",
+      "ar": "إيجاد قياس زاوية بمعلومية إحدى نسبها المثلثية",
+      "arz": "إزاي تجيب الزاوية من نسبتها المثلثية؟"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find all angles in a stated interval that match a given ratio."
+      ],
+      "ar": [
+        "إيجاد جميع الزوايا التي تحقق نسبة مثلثية معلومة في فترة محددة."
+      ],
+      "arz": [
+        "طلّع كل الزوايا في الفترة المطلوبة اللي بتدي نفس النسبة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A calculator’s inverse trigonometric key gives one angle. To find other solutions in a full turn, use the sign of the given ratio and the symmetry of the unit circle. Work in the requested unit, and check the interval before reporting each angle.",
+          "ar": "تعطي الدالة المثلثية العكسية في الآلة الحاسبة زاوية واحدة. لإيجاد الحلول الأخرى في دورة كاملة، اعتمد على إشارة النسبة المعطاة وتناظر دائرة الوحدة. اعمل بوحدة القياس المطلوبة وتحقق من وقوع كل زاوية في الفترة.",
+          "arz": "زر الدالة العكسية على الآلة بيدي زاوية واحدة. عشان تلاقي الباقي في لفة كاملة، شوف إشارة النسبة واستعمل تناظر دائرة الوحدة. اشتغل بالوحدة المطلوبة واتأكد إن كل زاوية في الفترة اللي السؤال طالبها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Solve sin θ = −√2/2 for 0° ≤ θ < 360°. The reference angle is 45°. Sine is negative in quadrants III and IV, so the solutions are 180°+45° = 225° and 360°−45° = 315°. For all real angles, add any integer multiple of 360° to either solution.",
+          "ar": "لحل جا θ = −√2/2 في 0° ≤ θ < 360°، نبدأ بزاوية مرجعية 45°. الجيب سالب في الربعين الثالث والرابع، فالحلان 180°+45° = 225° و360°−45° = 315°. وللحل العام نضيف إلى أيّ منهما مضاعفًا صحيحًا لـ360°.",
+          "arz": "عايز تحل جا θ = −√2/2 من صفر لحد قبل 360°؟ الزاوية المرجعية 45°. الجيب سالب تحت المحور الأفقي، في الربع التالت والرابع، فخد 180°+45° = 225° و360°−45° = 315°. لو عايز الحل العام، زوّد أو اطرح أي عدد صحيح من اللفات الكاملة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "For tangent, solutions repeat every 180°, not only every 360°. In radians replace the half-turn by π and the full turn by 2π.",
+          "ar": "تتكرر حلول معادلة الظل كل 180° لا كل 360° فقط. وفي القياس الدائري قابل نصف الدورة بـπ والدورة الكاملة بـ2π.",
+          "arz": "مع الظل الحل بيتكرر كل نص لفة، يعني كل 180°. لو بتشتغل بالراديان فنص اللفة π واللفة الكاملة 2π."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec1.u4.l6.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

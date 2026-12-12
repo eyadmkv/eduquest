@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary1.mathematics.2026",
+  "packVersion": "1.0.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.baccalaureate-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "secondary",
+  "gradeIds": [
+    "secondary-1"
+  ],
+  "subjectIds": [
+    "math"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Mathematics - Grade 10",
+    "ar": "الرياضيات - الصف الأول الثانوي",
+    "arz": "الرياضيات - أولى ثانوي"
+  },
+  "notes": "Original practice material for EDUQUEST. Unit and lesson scope checked against the four unit-opening lesson lists of the Grade 10 term 1 Mathematics student book (Arabic edition) in the 2026/2027 Ministry textbook library. Covers term 1 only; a 2026/2027 term 2 edition was not verified. This is draft material, not Ministry-approved or teacher-reviewed. Rights not confirmed."
+}
