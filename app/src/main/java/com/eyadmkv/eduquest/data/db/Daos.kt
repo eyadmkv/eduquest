@@ -334,6 +334,30 @@ interface ProgressDao {
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     suspend fun insertProgressEvent(event: ProgressEventEntity): Long
 
+
+    /**
+     * Records an attempt and the XP it earned in one transaction.
+     *
+     * Two separate writes would leave a window where the attempt is stored but its XP is not:
+     * a process death in that window loses the XP for good, because the stored attempt makes
+     * every later submit an AlreadyAnswered. The row id is returned so the caller can tell a
+     * lost race (-1) from a recorded answer, and the award is skipped in that case.
+     */
+    @Transaction
+    suspend fun recordAttemptAndAward(attempt: AttemptEntity, event: ProgressEventEntity?): Long {
+        val rowId = insertAttempt(attempt)
+        if (rowId == -1L) return -1L
+        if (event != null) insertProgressEvent(event)
+        return rowId
+    }
+
+    /** The same guarantee for a lesson completion and the XP it earned. */
+    @Transaction
+    suspend fun recordCompletionAndAward(completion: LessonCompletionEntity, event: ProgressEventEntity?) {
+        upsertCompletion(completion)
+        if (event != null) insertProgressEvent(event)
+    }
+
     @Query("SELECT COALESCE(SUM(xpDelta), 0) FROM progress_event")
     fun totalXp(): Flow<Int>
 

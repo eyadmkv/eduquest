@@ -43,7 +43,10 @@ class XpAwarder(private val rules: XpRuleSet = ProgressionRules.xpRules) {
             attemptIndex = attemptIndex,
             isFirstAttemptForQuestion = isFirstAttemptForQuestion,
         )
-        return award(type, context, sourceId = questionId)
+        // The key is the question, not the event type: a question pays once in its life. Without
+        // that, the second correct answer on the same question in a later session would arrive as
+        // CORRECT_AFTER_RETRY, get a different key, and pay again.
+        return award(type, context, sourceId = questionId, keyType = "ANSWER")
     }
 
     fun forLessonCompletion(lessonId: String): XpAward? =
@@ -52,12 +55,17 @@ class XpAwarder(private val rules: XpRuleSet = ProgressionRules.xpRules) {
     fun forQuizCompletion(quizId: String, score: Score): XpAward? =
         award(XpEventType.QUIZ_COMPLETION, XpContext(quizId = quizId), sourceId = quizId)
 
-    private fun award(type: XpEventType, context: XpContext, sourceId: String): XpAward? {
+    private fun award(
+        type: XpEventType,
+        context: XpContext,
+        sourceId: String,
+        keyType: String = type.name,
+    ): XpAward? {
         if (!rules.isApproved) return null
         val value = rules.xpFor(type, context) ?: return null
         if (value == 0) return null
         return XpAward(
-            eventId = "${rules.version}:${type.name}:$sourceId",
+            eventId = "${rules.version}:$keyType:$sourceId",
             type = type,
             sourceId = sourceId,
             xpDelta = value,

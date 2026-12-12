@@ -113,32 +113,36 @@ class ProgressRepository(
             contentVersion = contentVersion,
             attemptIndex = priorAttempts + 1,
         )
-        val rowId = progressDao.insertAttempt(attempt)
-        if (rowId == -1L) {
-            // Lost a race with a second tap: the first write stands.
-            return@withContext SubmitOutcome.AlreadyAnswered(feedbackFor(question, selectedOptionId))
-        }
-
-        if (isCorrect) {
+        val award = if (isCorrect) {
             xpAwarder.forCorrectAnswer(
                 questionId = question.id,
                 lessonId = lessonId,
                 quizId = quizId,
                 isFirstAttemptForQuestion = priorAttempts == 0,
                 attemptIndex = priorAttempts + 1,
-            )?.let { award ->
-                progressDao.insertProgressEvent(
-                    ProgressEventEntity(
-                        eventId = award.eventId,
-                        type = award.type.name,
-                        sourceId = award.sourceId,
-                        xpDelta = award.xpDelta,
-                        rulesVersion = award.rulesVersion,
-                        occurredAt = now,
-                        localDate = clock.localDateOf(now).toString(),
-                    ),
+            )
+        } else {
+            null
+        }
+        // The attempt and its XP land together or not at all, so a kill between them can never
+        // leave an answered question that was never paid for.
+        val rowId = progressDao.recordAttemptAndAward(
+            attempt = attempt,
+            event = award?.let { a ->
+                ProgressEventEntity(
+                    eventId = a.eventId,
+                    type = a.type.name,
+                    sourceId = a.sourceId,
+                    xpDelta = a.xpDelta,
+                    rulesVersion = a.rulesVersion,
+                    occurredAt = now,
+                    localDate = clock.localDateOf(now).toString(),
                 )
-            }
+            },
+        )
+        if (rowId == -1L) {
+            // Lost a race with a second tap: the first write stands.
+            return@withContext SubmitOutcome.AlreadyAnswered(feedbackFor(question, selectedOptionId))
         }
 
         SubmitOutcome.Recorded(feedbackFor(question, selectedOptionId), attemptIndex = priorAttempts + 1)
@@ -168,28 +172,28 @@ class ProgressRepository(
     suspend fun markLessonCompleted(lessonId: String) {
         val now = clock.nowMillis()
         val existing = progressDao.completion(lessonId)
-        progressDao.upsertCompletion(
-            if (existing == null) {
-                LessonCompletionEntity(lessonId = lessonId, firstCompletedAt = now, lastCompletedAt = now, completionCount = 1)
-            } else {
-                existing.copy(lastCompletedAt = now, completionCount = existing.completionCount + 1)
+        val completion = if (existing == null) {
+            LessonCompletionEntity(lessonId = lessonId, firstCompletedAt = now, lastCompletedAt = now, completionCount = 1)
+        } else {
+            existing.copy(lastCompletedAt = now, completionCount = existing.completionCount + 1)
+        }
+        // A first completion and its 20 XP are one write. A replay writes the new timestamp and
+        // earns nothing, which is the owner's rule.
+        val award = if (existing == null) xpAwarder.forLessonCompletion(lessonId) else null
+        progressDao.recordCompletionAndAward(
+            completion = completion,
+            event = award?.let { a ->
+                ProgressEventEntity(
+                    eventId = a.eventId,
+                    type = a.type.name,
+                    sourceId = a.sourceId,
+                    xpDelta = a.xpDelta,
+                    rulesVersion = a.rulesVersion,
+                    occurredAt = now,
+                    localDate = clock.localDateOf(now).toString(),
+                )
             },
         )
-        if (existing == null) {
-            xpAwarder.forLessonCompletion(lessonId)?.let { award ->
-                progressDao.insertProgressEvent(
-                    ProgressEventEntity(
-                        eventId = award.eventId,
-                        type = award.type.name,
-                        sourceId = award.sourceId,
-                        xpDelta = award.xpDelta,
-                        rulesVersion = award.rulesVersion,
-                        occurredAt = now,
-                        localDate = clock.localDateOf(now).toString(),
-                    ),
-                )
-            }
-        }
     }
 
     fun attemptsForSession(sessionId: String): Flow<List<com.eyadmkv.eduquest.domain.model.Attempt>> =
