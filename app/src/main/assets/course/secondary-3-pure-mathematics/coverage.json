@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.pure-mathematics.2026",
+  "packVersion": "1.0.0",
+  "subject": "pure_mathematics",
+  "gradeId": "secondary-3",
+  "academicYear": "2026/2027",
+  "packTitle": {
+    "en": "Pure mathematics - Secondary 3",
+    "ar": "الرياضيات البحتة - الصف الثالث الثانوي",
+    "arz": "الرياضيات البحتة - تالتة ثانوي"
+  },
+  "scopeSummary": "Pure mathematics for Secondary 3, covering both parts of the volume: part one, algebra and solid geometry, four units and eleven sections, and part two, differentiation and integration, a preliminaries section and eleven sections in three units, twenty four lessons in all, each titled with the printed section title in printed order. The contents pages were read; the section pages themselves have not been opened, which is why the pack stays draft.",
+  "coverageLevel": "every printed section of both parts, one lesson per section",
+  "sourceBook": {
+    "file": "pure_Mathematics_ARABIC_Sec3.pdf",
+    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+    "textLayer": "none (scanned images)",
+    "pagesRead": "both contents pages (PDF 4 and 5) as images",
+    "pagesNotRead": "the section body pages of both parts",
+    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
+  },
+  "covered": {
+    "units": 8,
+    "lessons": 24,
+    "questions": 72,
+    "questionDepth": "three questions per lesson, one of them applied",
+    "unitList": [
+      {
+        "id": "pure_mathematics.prep3.u1",
+        "title": {
+          "en": "The binomial theorem",
+          "ar": "نظرية ذات الحدين",
+          "arz": "نظرية ذات الحدين"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u1.l1",
+            "title": {
+              "en": "The binomial theorem for a positive integer exponent",
+              "ar": "نظرية ذات الحدين بأُس صحيح موجب",
+              "arz": "نظرية ذات الحدين بأُس صحيح موجب"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u1.l2",
+            "title": {
+              "en": "The term containing a given power of x",
+              "ar": "إيجاد الحد المشتمل على س ك من المفكوك",
+              "arz": "إيجاد الحد المشتمل على س ك من المفكوك"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u1.l3",
+            "title": {
+              "en": "The ratio between two consecutive terms",
+              "ar": "النسبة بين حدين متتاليين من المفكوك",
+              "arz": "النسبة بين حدين متتاليين من المفكوك"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u2",
+        "title": {
+          "en": "Complex numbers",
+          "ar": "الأعداد المركبة",
+          "arz": "الأعداد المركبة"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u2.l1",
+            "title": {
+              "en": "The trigonometric form of a complex number",
+              "ar": "الصورة المثلثية للعدد المركب",
+              "arz": "الصورة المثلثية للعدد المركب"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u2.l2",
+            "title": {
+              "en": "The theorem of de Moivre",
+              "ar": "نظرية ديموافر",
+              "arz": "نظرية ديموافر"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u2.l3",
+            "title": {
+              "en": "The cube roots of unity",
+              "ar": "الجذور التكعيبية للواحد الصحيح",
+              "arz": "الجذور التكعيبية للواحد الصحيح"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u3",
+        "title": {
+          "en": "Geometry and measurement in two and three dimensions",
+          "ar": "الهندسة والقياس في بعدين وثلاثة أبعاد",
+          "arz": "الهندسة والقياس في بعدين وثلاثة أبعاد"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u3.l1",
+            "title": {
+              "en": "The rectangular coordinate system in three dimensions",
+              "ar": "النظام الإحداثي المتعامد في ثلاثة أبعاد",
+              "arz": "النظام الإحداثي المتعامد في ثلاثة أبعاد"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u3.l2",
+            "title": {
+              "en": "Vectors in space",
+              "ar": "المتجهات في الفراغ",
+              "arz": "المتجهات في الفراغ"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u3.l3",
+            "title": {
+              "en": "The product of vectors",
+              "ar": "ضرب المتجهات",
+              "arz": "ضرب المتجهات"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u4",
+        "title": {
+          "en": "Lines and planes in space",
+          "ar": "الخطوط المستقيمة والمستويات في الفراغ",
+          "arz": "الخطوط المستقيمة والمستويات في الفراغ"
+        },
+        "lessonCount": 2,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u4.l1",
+            "title": {
+              "en": "The equation of a line in space",
+              "ar": "معادلة المستقيم في الفراغ",
+              "arz": "معادلة المستقيم في الفراغ"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u4.l2",
+            "title": {
+              "en": "The equation of a plane in space",
+              "ar": "معادلة المستوى في الفراغ",
+              "arz": "معادلة المستوى في الفراغ"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u5",
+        "title": {
+          "en": "Preliminaries in differentiation and integration",
+          "ar": "مقدمات في التفاضل والتكامل",
+          "arz": "مقدمات في التفاضل والتكامل"
+        },
+        "lessonCount": 1,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u5.l1",
+            "title": {
+              "en": "Preliminaries in differentiation and integration",
+              "ar": "مقدمات في التفاضل والتكامل",
+              "arz": "مقدمات في التفاضل والتكامل"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u6",
+        "title": {
+          "en": "Differentiation and its applications",
+          "ar": "الاشتقاق وتطبيقاته",
+          "arz": "الاشتقاق وتطبيقاته"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u6.l1",
+            "title": {
+              "en": "Implicit and parametric differentiation",
+              "ar": "الاشتقاق الضمني والبارامتري",
+              "arz": "الاشتقاق الضمني والبارامتري"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u6.l2",
+            "title": {
+              "en": "Higher derivatives",
+              "ar": "المشتقات العليا",
+              "arz": "المشتقات العليا"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u6.l3",
+            "title": {
+              "en": "Derivatives of exponential and logarithmic functions",
+              "ar": "مشتقات الدوال الأسية واللوغاريتمية",
+              "arz": "مشتقات الدوال الأسية واللوغاريتمية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u6.l4",
+            "title": {
+              "en": "Related rates of change",
+              "ar": "المعدلات الزمنية المرتبطة",
+              "arz": "المعدلات الزمنية المرتبطة"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u7",
+        "title": {
+          "en": "The behaviour of a function and curve sketching",
+          "ar": "سلوك الدالة ورسم المنحنيات",
+          "arz": "سلوك الدالة ورسم المنحنيات"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u7.l1",
+            "title": {
+              "en": "Increasing and decreasing functions",
+              "ar": "تزايد وتناقص الدوال",
+              "arz": "تزايد وتناقص الدوال"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u7.l2",
+            "title": {
+              "en": "Maximum and minimum values",
+              "ar": "القيم العظمى والصغرى",
+              "arz": "القيم العظمى والصغرى"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u7.l3",
+            "title": {
+              "en": "Studying a curve",
+              "ar": "دراسة المنحنيات",
+              "arz": "دراسة المنحنيات"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u7.l4",
+            "title": {
+              "en": "Applications of maximum and minimum values",
+              "ar": "تطبيقات على القيم العظمى والصغرى",
+              "arz": "تطبيقات على القيم العظمى والصغرى"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u8",
+        "title": {
+          "en": "The definite integral and its applications",
+          "ar": "التكامل المحدد وتطبيقاته",
+          "arz": "التكامل المحدد وتطبيقاته"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u8.l1",
+            "title": {
+              "en": "Integrating exponential and logarithmic functions",
+              "ar": "تكامل الدوال الأسية واللوغاريتمية",
+              "arz": "تكامل الدوال الأسية واللوغاريتمية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u8.l2",
+            "title": {
+              "en": "Methods of integration",
+              "ar": "طرق التكامل",
+              "arz": "طرق التكامل"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u8.l3",
+            "title": {
+              "en": "The definite integral",
+              "ar": "التكامل المحدد",
+              "arz": "التكامل المحدد"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u8.l4",
+            "title": {
+              "en": "Applications of the definite integral",
+              "ar": "تطبيقات على التكامل المحدد",
+              "arz": "تطبيقات على التكامل المحدد"
+            },
+            "questions": 3
+          }
+        ]
+      }
+    ]
+  },
+  "missing": [
+    {
+      "item": "the lesson body pages are not read yet",
+      "why": "the pack was built from the contents and heading pages, so the detail is ours",
+      "status": "named gap; the pack stays draft until the pages are read"
+    },
+    {
+      "item": "the printed worked examples and exercises are not reproduced",
+      "why": "printed matter that is not a lesson list",
+      "status": "read or known and deliberately not reproduced"
+    }
+  ],
+  "sourcesConsulted": [
+    "the book PDF named above, at the pages listed",
+    "the pack own page or heading notes kept while reading"
+  ],
+  "needsVerification": [
+    "figures, dates and values should be checked against the current print run before classroom use",
+    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
+    "the lesson body pages must be read before this pack leaves draft"
+  ],
+  "licence": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "teacherReviewed": false,
+  "teacherReviewNote": "no qualified teacher has reviewed this pack",
+  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry"
+}
