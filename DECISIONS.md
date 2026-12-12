@@ -231,6 +231,31 @@ rather than in a string review.
   scale change cannot shorten or extend a run already in progress.
 - **Owner / approver:** Product owner.
 
+### D-023 — A timed attempt's clock, and what happens when the app is interrupted
+- **Status:** Accepted
+- **Date:** 2026-12-12
+- **Context:** TESTPLAN LRN-007 requires a timed activity to handle background and lifecycle
+  interruptions by documented rules. Without them the clock is either an off switch or a trap.
+- **Options considered:** Pause the clock whenever the app loses focus; keep it running and let an
+  interrupted attempt resume; keep it running and discard an attempt whose process died.
+- **Decision:**
+  1. The clock keeps running while the app is in the background or the screen is locked. A clock
+     that pauses on focus loss is an off switch reached by another route.
+  2. If the process dies mid-attempt, the attempt is discarded: no score, no mastery credit, no
+     streak, and the learner starts a fresh attempt next time. A partial attempt is never persisted
+     or resumed.
+  3. If the clock runs out while the app is backgrounded, the attempt resolves when the learner
+     returns, with the unanswered questions counted as skipped, the same as running out in the
+     foreground.
+  4. A discarded attempt does not consume a daily attempt allowance if one is counted, and it never
+     moves mastery in either direction.
+- **Consequences:** Backgrounding is normal on a phone, so the penalty for it is losing the attempt
+  and never losing progress. That is the difference between an honest clock and a punishing one.
+  The clock is expressed against the attempt's start time rather than a running counter, so a
+  background round trip cannot hand back time. `ChallengeClock` holds the rules and its tests cover
+  time away, a clock that jumps backwards, and the fixed deadline of an extended attempt.
+- **Owner / approver:** Product owner.
+
 ## Decision record template
 
 ### D-XXX — Short decision title
