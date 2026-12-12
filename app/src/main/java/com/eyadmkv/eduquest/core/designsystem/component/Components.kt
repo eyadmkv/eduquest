@@ -80,10 +80,13 @@ fun EduCard(
         .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier)
     Row(base.height(androidx.compose.foundation.layout.IntrinsicSize.Min)) {
         if (accent != null) {
+            // The tab is clipped to the card's own start corners so it can never jut past the
+            // rounded edge, whatever the row's height turns out to be.
             Box(
                 Modifier
                     .width(5.dp)
                     .fillMaxHeight()
+                    .clip(RoundedCornerShape(topStart = Radius.card, bottomStart = Radius.card))
                     .background(accent),
             )
         }

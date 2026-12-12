@@ -1,0 +1,284 @@
+package com.eyadmkv.eduquest.screenshot
+
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.unit.dp
+import androidx.test.core.app.ApplicationProvider
+import com.eyadmkv.eduquest.EduQuestApplication
+import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
+import com.eyadmkv.eduquest.data.repository.AssetPackReader
+import com.eyadmkv.eduquest.data.repository.LessonDetail
+import com.eyadmkv.eduquest.feature.learn.LearnViewModel
+import com.eyadmkv.eduquest.feature.learn.SubjectDetailViewModel
+import com.eyadmkv.eduquest.feature.learn.SubjectDetailScreen
+import com.eyadmkv.eduquest.feature.learn.LearnScreen
+import com.eyadmkv.eduquest.feature.lesson.LessonScreen
+import com.eyadmkv.eduquest.feature.lesson.LessonViewModel
+import com.eyadmkv.eduquest.feature.progress.ProgressScreen
+import com.eyadmkv.eduquest.feature.progress.ProgressViewModel
+import com.eyadmkv.eduquest.feature.quests.QuestsScreen
+import com.eyadmkv.eduquest.feature.quests.QuestsViewModel
+import com.eyadmkv.eduquest.feature.quiz.QuizScreen
+import com.eyadmkv.eduquest.feature.quiz.QuizViewModel
+import com.eyadmkv.eduquest.feature.quiz.ResultScreen
+import com.eyadmkv.eduquest.feature.settings.ContentPacksScreen
+import com.eyadmkv.eduquest.feature.settings.ContentPacksViewModel
+import com.eyadmkv.eduquest.feature.settings.SettingsScreen
+import com.eyadmkv.eduquest.feature.settings.SettingsViewModel
+import com.eyadmkv.eduquest.ui.EduQuestApp
+import com.github.takahirom.roborazzi.captureRoboImage
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+import org.robolectric.annotation.GraphicsMode
+
+/**
+ * Renders the shipped screens with real data on the JVM.
+ *
+ * The content comes from the bundled pack installed through the real installer, and the
+ * progress numbers come from real attempts written through the real repository. Nothing here is
+ * a mock-up: a screenshot that shows two lessons completed means two lessons were completed.
+ */
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [34], qualifiers = "en-rGB-w411dp-h891dp-xxhdpi")
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+class ScreenScreenshotTest {
+
+    @get:Rule
+    val composeRule = createComposeRule()
+
+    private val app: EduQuestApplication get() = ApplicationProvider.getApplicationContext()
+    private val container get() = app.container
+
+    private val mathLesson = "math.prep1.fractions.lesson-01"
+    private val scienceLesson = "science.prep1.matter.lesson-01"
+
+    @Before
+    fun seed() = runBlocking {
+        container.contentRepository.install(
+            AssetPackReader(app.assets).read("sample-pack"),
+        )
+        container.preferencesRepository.completeOnboarding("preparatory", "prep-1", setOf("math"))
+
+        // A completed lesson and a part-finished one, written through the real repository.
+        practice(mathLesson, answers = listOf(0, 1, 0, 0), markComplete = true)
+        practice(scienceLesson, answers = listOf(1, 2, 0), markComplete = false)
+    }
+
+    /** Answers the first questions of a lesson, correctly or not, then optionally completes it. */
+    private suspend fun practice(lessonId: String, answers: List<Int>, markComplete: Boolean) {
+        val detail: LessonDetail = container.contentRepository.lessonDetail(lessonId).first() ?: return
+        val quiz = detail.quiz ?: return
+        val session = container.progressRepository.startSession(
+            quizId = quiz.id,
+            lessonId = lessonId,
+            subjectId = detail.lesson.subjectId,
+            questionCount = quiz.questions.size,
+        )
+        var correct = 0
+        answers.forEachIndexed { index, pick ->
+            val question = quiz.questions.getOrNull(index) ?: return@forEachIndexed
+            val option = question.options.getOrNull(pick % question.options.size) ?: return@forEachIndexed
+            val outcome = container.progressRepository.submitAnswer(
+                sessionId = session.id,
+                quizId = quiz.id,
+                lessonId = lessonId,
+                subjectId = detail.lesson.subjectId,
+                unitId = detail.lesson.unitId,
+                contentVersion = detail.lesson.contentVersion,
+                question = question,
+                selectedOptionId = option.id,
+            )
+            if (outcome is com.eyadmkv.eduquest.data.repository.SubmitOutcome.Recorded && outcome.feedback.isCorrect) correct++
+        }
+        container.progressRepository.completeSession(
+            session.id,
+            com.eyadmkv.eduquest.domain.model.Score(correct, quiz.questions.size),
+        )
+        if (markComplete) container.progressRepository.markLessonCompleted(lessonId)
+    }
+
+    /** Waits until real data has arrived, then captures. Loading states are not screenshots. */
+    private fun waitForText(text: String, timeoutMs: Long = 15_000) {
+        composeRule.waitUntil(timeoutMs) {
+            composeRule.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty()
+        }
+    }
+
+    private fun capture(name: String) {
+        composeRule.waitForIdle()
+        composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
+    }
+
+    @Test
+    fun home() {
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        waitForText("Your subjects")
+        capture("03-home")
+    }
+
+    @Test
+    fun learn() {
+        val vm = LearnViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                LearnScreen(viewModel = vm, contentPadding = PaddingValues(0.dp), onOpenSubject = {}, onOpenSettings = {})
+            }
+        }
+        waitForText("Mathematics")
+        capture("04-learn")
+    }
+
+    @Test
+    fun progress() {
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        composeRule.waitForIdle()
+        composeRule.onNodeWithText("Progress", useUnmergedTree = true).performClick()
+        waitForText("questions answered")
+        capture("05-progress")
+    }
+
+    @Test
+    fun quests() {
+        val vm = QuestsViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                QuestsScreen(viewModel = vm, contentPadding = PaddingValues(0.dp))
+            }
+        }
+        waitForText("waiting for approval")
+        capture("06-quests")
+    }
+
+    @Test
+    fun subjectDetail() {
+        val vm = SubjectDetailViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                SubjectDetailScreen(
+                    subjectId = "math",
+                    viewModel = vm,
+                    onBack = {},
+                    onOpenLesson = {},
+                    onStartPractice = {},
+                )
+            }
+        }
+        waitForText("Mathematics")
+        capture("07-subject-math")
+    }
+
+    @Test
+    fun lesson() {
+        val vm = LessonViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                LessonScreen(lessonId = mathLesson, viewModel = vm, onBack = {}, onStartPractice = {})
+            }
+        }
+        waitForText("What you will learn")
+        capture("08-lesson")
+    }
+
+    @Test
+    fun practiceQuestion() {
+        val vm = QuizViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                QuizScreen(lessonId = mathLesson, viewModel = vm, onBack = {}, onFinished = {})
+            }
+        }
+        waitForText("Question 1 of")
+        capture("09-practice")
+    }
+
+    @Test
+    fun practiceFeedback() {
+        val vm = QuizViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                QuizScreen(lessonId = mathLesson, viewModel = vm, onBack = {}, onFinished = {})
+            }
+        }
+        waitForText("Question 1 of")
+        composeRule.onNodeWithText("1/2", useUnmergedTree = true).performClick()
+        composeRule.onNodeWithText("Check answer", useUnmergedTree = true).performClick()
+        capture("10-practice-feedback")
+    }
+
+    @Test
+    fun result() {
+        val vm = QuizViewModel(container)
+        val sessionId = runBlocking {
+            val detail = container.contentRepository.lessonDetail(mathLesson).first()!!
+            val quiz = detail.quiz!!
+            val session = container.progressRepository.startSession(quiz.id, mathLesson, "math", quiz.questions.size)
+            var correct = 0
+            quiz.questions.forEachIndexed { index, question ->
+                val option = if (index == 0) question.options.first { it.id !in question.correctOptionIds } else question.options.first { it.id in question.correctOptionIds }
+                val outcome = container.progressRepository.submitAnswer(
+                    session.id, quiz.id, mathLesson, "math", detail.lesson.unitId,
+                    detail.lesson.contentVersion, question, option.id,
+                )
+                if (outcome is com.eyadmkv.eduquest.data.repository.SubmitOutcome.Recorded && outcome.feedback.isCorrect) correct++
+            }
+            container.progressRepository.completeSession(session.id, com.eyadmkv.eduquest.domain.model.Score(correct, quiz.questions.size))
+            session.id
+        }
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                ResultScreen(sessionId = sessionId, viewModel = vm, onRetry = {}, onBackToSubject = {})
+            }
+        }
+        waitForText("Practice complete")
+        capture("11-result")
+    }
+
+    @Test
+    fun settings() {
+        val vm = SettingsViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                SettingsScreen(viewModel = vm, onBack = {}, onOpenPacks = {}, onPreferencesChanged = {})
+            }
+        }
+        waitForText("Language")
+        capture("12-settings")
+    }
+
+    @Test
+    fun contentPacks() {
+        val vm = ContentPacksViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                ContentPacksScreen(viewModel = vm, onBack = {})
+            }
+        }
+        waitForText("Installed content")
+        capture("13-content-packs")
+    }
+
+    @Test
+    fun learnEmptyGrade() {
+        runBlocking {
+            container.preferencesRepository.updateStageAndGrade("secondary", "secondary-2")
+        }
+        val vm = LearnViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                LearnScreen(viewModel = vm, contentPadding = PaddingValues(0.dp), onOpenSubject = {}, onOpenSettings = {})
+            }
+        }
+        waitForText("Nothing installed for this grade")
+        capture("14-learn-empty-grade")
+    }
+}

@@ -28,6 +28,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
@@ -140,32 +141,54 @@ fun ProgressScreen(
 
         item {
             EduCard {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    StatBlock(EduQuestTheme.number(summary.lessonsCompleted), stringResource(R.string.progress_lessons))
-                    StatBlock(EduQuestTheme.number(summary.questionsAnswered), stringResource(R.string.progress_questions))
+                // A 2x2 block reads evenly and leaves no hole where a fifth stat would be.
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.lg)) {
                     StatBlock(
-                        "${EduQuestTheme.number(summary.accuracyPercent)}%",
-                        stringResource(R.string.progress_accuracy),
-                        tint = EduQuestTheme.colors.success,
+                        value = EduQuestTheme.number(summary.lessonsCompleted),
+                        label = pluralStringResource(
+                            R.plurals.noun_lessons_completed,
+                            summary.lessonsCompleted,
+                        ),
+                        modifier = Modifier.weight(1f),
+                    )
+                    StatBlock(
+                        value = EduQuestTheme.number(summary.questionsAnswered),
+                        label = pluralStringResource(
+                            R.plurals.noun_questions_answered,
+                            summary.questionsAnswered,
+                        ),
+                        modifier = Modifier.weight(1f),
                     )
                 }
-                Spacer(Modifier.height(Space.md))
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                Spacer(Modifier.height(Space.lg))
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.lg)) {
                     StatBlock(
-                        EduQuestTheme.number(summary.sessionsCompleted),
-                        stringResource(R.string.progress_sessions),
-                        tint = MaterialTheme.colorScheme.tertiary,
+                        value = "${EduQuestTheme.number(summary.accuracyPercent)}%",
+                        label = stringResource(R.string.progress_accuracy),
+                        modifier = Modifier.weight(1f),
+                        tint = EduQuestTheme.colors.success,
                     )
                     StatBlock(
-                        EduQuestTheme.number(summary.activeDays),
-                        stringResource(R.string.progress_active_days),
+                        value = EduQuestTheme.number(summary.activeDays),
+                        label = pluralStringResource(R.plurals.noun_days_active, summary.activeDays),
+                        modifier = Modifier.weight(1f),
                         tint = MaterialTheme.colorScheme.secondary,
                     )
                 }
+                Spacer(Modifier.height(Space.md))
+                Text(
+                    pluralStringResource(
+                        R.plurals.plurals_sessions,
+                        summary.sessionsCompleted,
+                        summary.sessionsCompleted,
+                    ),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
             }
         }
 
-        item { ActivityChart(summary.practiceDays) }
+        item { ActivityBlock(summary) }
 
         if (summary.reviewSuggestions.isNotEmpty()) {
             item { SectionHeader(stringResource(R.string.progress_review_title)) }
@@ -261,22 +284,63 @@ private fun TopicRow(topic: TopicProgress, contentLocale: String) {
 }
 
 /** Fourteen-day practice strip. Bar height is answers; the filled part is correct answers. */
+/**
+ * Activity block.
+ *
+ * With fewer than three active days a chart is not information, it is noise: one bar next to
+ * thirteen empty slots reads as a broken graph. So thin data gets a sentence that says exactly
+ * what has been recorded, and the strip only appears once there is a shape worth reading.
+ */
 @Composable
-private fun ActivityChart(days: List<PracticeDay>) {
+private fun ActivityBlock(summary: ProgressSummary) {
+    val activeDays = summary.practiceDays.count { it.attempts > 0 }
+    if (activeDays < 3) {
+        EduCard {
+            Text(
+                stringResource(R.string.progress_chart_low_title),
+                style = MaterialTheme.typography.titleSmall,
+                color = MaterialTheme.colorScheme.onSurface,
+            )
+            Spacer(Modifier.height(Space.xs))
+            Text(
+                stringResource(
+                    R.string.progress_chart_low_body,
+                    EduQuestTheme.number(summary.questionsAnswered),
+                    pluralStringResource(R.plurals.plurals_days, activeDays, activeDays),
+                ),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        return
+    }
+
     val today = LocalDate.now()
-    val byDate = days.associateBy { it.localDate }
+    val byDate = summary.practiceDays.associateBy { it.localDate }
     val window = (13 downTo 0).map { offset -> today.minusDays(offset.toLong()).toString() }
-    val max = (days.maxOfOrNull { it.attempts } ?: 0).coerceAtLeast(1)
+    val max = summary.practiceDays.maxOf { it.attempts }.coerceAtLeast(1)
     EduCard {
-        Text(
-            stringResource(R.string.progress_history),
-            style = MaterialTheme.typography.labelMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
+        Row(
+            Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween,
+        ) {
+            Text(
+                stringResource(R.string.progress_history),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Row(horizontalArrangement = Arrangement.spacedBy(Space.md)) {
+                LegendSwatch(EduQuestTheme.colors.success, stringResource(R.string.progress_legend_correct))
+                LegendSwatch(MaterialTheme.colorScheme.primaryContainer, stringResource(R.string.progress_legend_answers))
+            }
+        }
         Spacer(Modifier.height(Space.md))
         Row(
-            Modifier.fillMaxWidth().height(96.dp),
-            horizontalArrangement = Arrangement.spacedBy(4.dp),
+            Modifier
+                .fillMaxWidth()
+                .height(88.dp),
+            horizontalArrangement = Arrangement.spacedBy(5.dp),
             verticalAlignment = Alignment.Bottom,
         ) {
             window.forEach { date ->
@@ -292,14 +356,14 @@ private fun ActivityChart(days: List<PracticeDay>) {
                     Box(
                         Modifier
                             .fillMaxWidth()
-                            .height((72 * heightFraction).dp.coerceAtLeast(if (answers == 0) 2.dp else 4.dp))
+                            .height((72 * heightFraction).dp.coerceAtLeast(if (answers == 0) 3.dp else 6.dp))
                             .clip(RoundedCornerShape(Radius.tab))
                             .background(
                                 if (answers == 0) MaterialTheme.colorScheme.surfaceContainerHighest
                                 else MaterialTheme.colorScheme.primaryContainer,
                             ),
                     ) {
-                        if (answers > 0) {
+                        if (answers > 0 && correct > 0) {
                             Box(
                                 Modifier
                                     .fillMaxWidth()
@@ -312,11 +376,24 @@ private fun ActivityChart(days: List<PracticeDay>) {
                 }
             }
         }
-        Spacer(Modifier.height(Space.sm))
-        Row(horizontalArrangement = Arrangement.spacedBy(Space.lg)) {
-            MetaLabel(stringResource(R.string.progress_legend_answers))
-            MetaLabel(stringResource(R.string.progress_legend_correct))
-        }
+    }
+}
+
+@Composable
+private fun LegendSwatch(color: androidx.compose.ui.graphics.Color, label: String) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Box(
+            Modifier
+                .size(10.dp)
+                .clip(RoundedCornerShape(3.dp))
+                .background(color),
+        )
+        Spacer(Modifier.width(6.dp))
+        Text(
+            label,
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
     }
 }
 

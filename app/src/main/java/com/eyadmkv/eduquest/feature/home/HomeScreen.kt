@@ -29,6 +29,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -294,7 +295,7 @@ private fun ActivityStrip(state: HomeState, contentLocale: String) {
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             StatBlock(
                 value = EduQuestTheme.number(summary.questionsAnswered),
-                label = stringResource(R.string.progress_questions),
+                label = pluralStringResource(R.plurals.noun_questions_answered, summary.questionsAnswered),
             )
             StatBlock(
                 value = "${EduQuestTheme.number(summary.accuracyPercent)}%",
@@ -303,7 +304,7 @@ private fun ActivityStrip(state: HomeState, contentLocale: String) {
             )
             StatBlock(
                 value = EduQuestTheme.number(summary.activeDays),
-                label = stringResource(R.string.progress_active_days),
+                label = pluralStringResource(R.plurals.noun_days_active, summary.activeDays),
                 tint = MaterialTheme.colorScheme.secondary,
             )
         }
@@ -321,7 +322,7 @@ private fun SubjectRow(
         Row(verticalAlignment = Alignment.CenterVertically) {
             Box(
                 Modifier
-                    .size(44.dp)
+                    .size(40.dp)
                     .clip(RoundedCornerShape(Radius.button))
                     .background(tint.container),
                 contentAlignment = Alignment.Center,
@@ -329,7 +330,7 @@ private fun SubjectRow(
                 SubjectGlyph(
                     subjectId = card.subject.id,
                     tint = tint.onContainer,
-                    modifier = Modifier.size(22.dp),
+                    modifier = Modifier.size(20.dp),
                 )
             }
             Spacer(Modifier.width(Space.md))
@@ -339,10 +340,10 @@ private fun SubjectRow(
                     style = MaterialTheme.typography.titleSmall,
                     color = MaterialTheme.colorScheme.onSurface,
                 )
-                Spacer(Modifier.height(4.dp))
+                Spacer(Modifier.height(2.dp))
                 ProgressRail(
                     fraction = if (card.lessonCount == 0) 0f else card.completedLessons.toFloat() / card.lessonCount,
-                    height = 6.dp,
+                    height = 5.dp,
                     color = tint.accent,
                 )
             }

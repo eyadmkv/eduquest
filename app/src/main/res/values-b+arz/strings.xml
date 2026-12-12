@@ -79,7 +79,7 @@
     <string name="subject_empty_lessons">المادة دي ملهاش دروس لسه.</string>
     <string name="subject_mascot_placeholder">تميمة %1$s</string>
 
-    <string name="lesson_read_time">قراية %1$s</string>
+    <string name="lesson_read_time">قراية %1$s دقيقة</string>
     <string name="lesson_objectives">هتتعلم إيه</string>
     <string name="lesson_block_tip">نصيحة</string>
     <string name="lesson_block_warning">خد بالك</string>
@@ -144,6 +144,9 @@
     <string name="progress_legend_answers">إجابات</string>
     <string name="progress_legend_correct">صح</string>
     <string name="progress_no_data_for_day">مفيش تدريب</string>
+    <string name="progress_chart_low_title">مفيش بيانات كفاية للرسم لسه</string>
+    <string name="progress_chart_low_body">%1$s إجابة في %2$s لحد دلوقتي. الشريط بيظهر بعد ما تتدرب في تلات أيام.</string>
+    <string name="progress_sessions_meta">جلسات تدريب متسجلة: %1$s</string>
 
     <string name="quests_title">المهام</string>
     <string name="quests_pending_title">المكافآت مستنية الموافقة</string>
@@ -251,6 +254,54 @@
         <item quantity="few">%1$d أسئلة</item>
         <item quantity="many">%1$d سؤال</item>
         <item quantity="other">%1$d سؤال</item>
+    </plurals>
+    <plurals name="noun_lessons_completed">
+        <item quantity="zero">درس خلص</item>
+        <item quantity="one">درس خلص</item>
+        <item quantity="two">درسين خلصوا</item>
+        <item quantity="few">دروس خلصت</item>
+        <item quantity="many">درس خلص</item>
+        <item quantity="other">درس خلص</item>
+    </plurals>
+    <plurals name="noun_questions_answered">
+        <item quantity="zero">سؤال اتجاوب</item>
+        <item quantity="one">سؤال اتجاوب</item>
+        <item quantity="two">سؤالين اتجاوبوا</item>
+        <item quantity="few">أسئلة اتجاوبت</item>
+        <item quantity="many">سؤال اتجاوب</item>
+        <item quantity="other">سؤال اتجاوب</item>
+    </plurals>
+    <plurals name="noun_days_active">
+        <item quantity="zero">يوم نشاط</item>
+        <item quantity="one">يوم نشاط</item>
+        <item quantity="two">يومين نشاط</item>
+        <item quantity="few">أيام نشاط</item>
+        <item quantity="many">يوم نشاط</item>
+        <item quantity="other">يوم نشاط</item>
+    </plurals>
+    <plurals name="noun_sessions_recorded">
+        <item quantity="zero">جلسة تدريب</item>
+        <item quantity="one">جلسة تدريب</item>
+        <item quantity="two">جلستين تدريب</item>
+        <item quantity="few">جلسات تدريب</item>
+        <item quantity="many">جلسة تدريب</item>
+        <item quantity="other">جلسة تدريب</item>
+    </plurals>
+    <plurals name="plurals_sessions">
+        <item quantity="zero">مفيش جلسات تدريب</item>
+        <item quantity="one">جلسة تدريب واحدة</item>
+        <item quantity="two">جلستين تدريب</item>
+        <item quantity="few">%1$d جلسات تدريب</item>
+        <item quantity="many">%1$d جلسة تدريب</item>
+        <item quantity="other">%1$d جلسة تدريب</item>
+    </plurals>
+    <plurals name="plurals_days">
+        <item quantity="zero">مفيش أيام</item>
+        <item quantity="one">يوم واحد</item>
+        <item quantity="two">يومين</item>
+        <item quantity="few">%1$d أيام</item>
+        <item quantity="many">%1$d يوم</item>
+        <item quantity="other">%1$d يوم</item>
     </plurals>
     <plurals name="plurals_minutes">
         <item quantity="zero">%1$d دقيقة</item>

@@ -230,7 +230,9 @@ class AssetPackReader(private val assets: AssetManager) {
                 }
             }
         }
-        walk("$root/assets", "")
+        // The pack declares asset paths relative to the pack root ("assets/foo.png"), so the
+        // walk has to keep that prefix. Dropping it made every image block fail validation.
+        walk("$root/assets", "assets")
         return PackSource(files = files, assetPaths = assetPaths, totalBytes = totalBytes)
     }
 }

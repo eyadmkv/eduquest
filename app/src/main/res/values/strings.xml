@@ -83,7 +83,7 @@
     <string name="subject_mascot_placeholder">%1$s mascot</string>
 
     <!-- Lesson -->
-    <string name="lesson_read_time">%1$s read</string>
+    <string name="lesson_read_time">%1$s min read</string>
     <string name="lesson_objectives">What you will learn</string>
     <string name="lesson_block_tip">Tip</string>
     <string name="lesson_block_warning">Careful</string>
@@ -151,6 +151,9 @@
     <string name="progress_legend_answers">Answers</string>
     <string name="progress_legend_correct">Correct</string>
     <string name="progress_no_data_for_day">No practice</string>
+    <string name="progress_chart_low_title">Not much to chart yet</string>
+    <string name="progress_chart_low_body">%1$s answers on %2$s so far. The 14-day strip appears once you have practised on three days.</string>
+    <string name="progress_sessions_meta">%1$s practice sessions recorded</string>
 
     <!-- Quests -->
     <string name="quests_title">Quests</string>
@@ -252,6 +255,30 @@
     <plurals name="plurals_questions">
         <item quantity="one">%1$d question</item>
         <item quantity="other">%1$d questions</item>
+    </plurals>
+    <plurals name="noun_lessons_completed">
+        <item quantity="one">lesson completed</item>
+        <item quantity="other">lessons completed</item>
+    </plurals>
+    <plurals name="noun_questions_answered">
+        <item quantity="one">question answered</item>
+        <item quantity="other">questions answered</item>
+    </plurals>
+    <plurals name="noun_days_active">
+        <item quantity="one">active day</item>
+        <item quantity="other">active days</item>
+    </plurals>
+    <plurals name="noun_sessions_recorded">
+        <item quantity="one">practice session</item>
+        <item quantity="other">practice sessions</item>
+    </plurals>
+    <plurals name="plurals_sessions">
+        <item quantity="one">%1$d practice session</item>
+        <item quantity="other">%1$d practice sessions</item>
+    </plurals>
+    <plurals name="plurals_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
     </plurals>
     <plurals name="plurals_minutes">
         <item quantity="one">%1$d min</item>

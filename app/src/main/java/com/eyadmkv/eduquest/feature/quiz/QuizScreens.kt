@@ -38,7 +38,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.AnswerOption
 import com.eyadmkv.eduquest.core.designsystem.component.AnswerVisualState
-import com.eyadmkv.eduquest.core.designsystem.component.DotProgress
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
 import com.eyadmkv.eduquest.core.designsystem.component.EduPrimaryButton
 import com.eyadmkv.eduquest.core.designsystem.component.EduSecondaryButton
@@ -93,11 +92,15 @@ fun QuizScreen(
                 }
                 Spacer(Modifier.height(Space.md))
                 ProgressRail(fraction = (state.questionIndex + 1).toFloat() / state.total)
-                Spacer(Modifier.height(Space.sm))
-                DotProgress(total = state.total, current = state.questionIndex, correct = state.correctIndices)
-                Spacer(Modifier.height(Space.xl))
+                Spacer(Modifier.height(Space.xxl))
 
+                // The question, its answers and the action are one composed block, optically
+                // centred between the header and the bottom edge. The button sits next to what it
+                // acts on instead of being stranded at the foot of the screen.
                 Column(Modifier.weight(1f)) {
+                    // Optical centring: slightly above true centre, which is where a block of
+                    // text and controls looks balanced on a tall screen.
+                    Spacer(Modifier.weight(1f))
                     Text(
                         question.prompt.resolve(state.contentLocale),
                         style = MaterialTheme.typography.titleLarge,
@@ -132,23 +135,24 @@ fun QuizScreen(
                             explanation = feedback.explanation?.resolve(state.contentLocale),
                         )
                     }
-                }
 
-                Spacer(Modifier.height(Space.md))
-                if (state.feedback == null) {
-                    EduPrimaryButton(
-                        text = stringResource(R.string.quiz_submit),
-                        onClick = viewModel::submit,
-                        enabled = state.canSubmit,
-                        modifier = Modifier.fillMaxWidth(),
-                    )
-                } else {
-                    EduPrimaryButton(
-                        text = if (state.isLastQuestion) stringResource(R.string.quiz_finish) else stringResource(R.string.quiz_next),
-                        onClick = { viewModel.next(onFinished) },
-                        modifier = Modifier.fillMaxWidth(),
-                        icon = Icons.AutoMirrored.Rounded.ArrowForward,
-                    )
+                    Spacer(Modifier.height(Space.xl))
+                    if (state.feedback == null) {
+                        EduPrimaryButton(
+                            text = stringResource(R.string.quiz_submit),
+                            onClick = viewModel::submit,
+                            enabled = state.canSubmit,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                    } else {
+                        EduPrimaryButton(
+                            text = if (state.isLastQuestion) stringResource(R.string.quiz_finish) else stringResource(R.string.quiz_next),
+                            onClick = { viewModel.next(onFinished) },
+                            modifier = Modifier.fillMaxWidth(),
+                            icon = Icons.AutoMirrored.Rounded.ArrowForward,
+                        )
+                    }
+                    Spacer(Modifier.weight(1.15f))
                 }
                 Spacer(Modifier.height(Space.xl))
             }
