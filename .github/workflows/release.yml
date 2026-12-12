@@ -35,8 +35,41 @@ jobs:
           echo "code=$code" >> "$GITHUB_OUTPUT"
           echo "tag=v$name-$code" >> "$GITHUB_OUTPUT"
 
+      # The key comes from the repository's secrets and is written outside the checkout, so it
+      # never exists inside the working tree and cannot be picked up by a later git command.
+      - name: Unpack the signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.EDUQUEST_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.EDUQUEST_KEYSTORE_PASSWORD }}
+        run: |
+          set -euo pipefail
+          if [ -z "${KEYSTORE_BASE64:-}" ] || [ -z "${KEYSTORE_PASSWORD:-}" ]; then
+            echo "The signing secrets are missing: EDUQUEST_KEYSTORE_BASE64 and EDUQUEST_KEYSTORE_PASSWORD."
+            exit 1
+          fi
+          key="$RUNNER_TEMP/eduquest-release.jks"
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$key"
+          chmod 600 "$key"
+          {
+            echo "EDUQUEST_KEYSTORE=$key"
+            echo "EDUQUEST_KEY_ALIAS=eduquest"
+            echo "EDUQUEST_KEYSTORE_PASSWORD<<EOF_KEYSTORE_PASSWORD"
+            echo "$KEYSTORE_PASSWORD"
+            echo "EOF_KEYSTORE_PASSWORD"
+          } >> "$GITHUB_ENV"
+
       - name: Build release APK
         run: ./gradlew :app:assembleRelease --stacktrace
+
+      # The point of the key is that the next APK installs over the last one, so the job prints the
+      # certificate it actually signed with rather than assuming.
+      - name: Verify the signer
+        run: |
+          set -euo pipefail
+          apksigner=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort | tail -1)
+          "$apksigner" verify --print-certs app/build/outputs/apk/release/app-release.apk | tee signer.txt
+          grep -q "SHA-256 digest: d76baeef56b0cb5640299da85dd762b1fc2387f9d6ca01d255be17ea3ef64f4f" signer.txt \
+            || { echo "The APK is not signed with EduQuest's release key."; exit 1; }
 
       - name: Name the APK
         run: |
@@ -53,7 +86,7 @@ jobs:
             echo "Release $tag already exists; uploading the APK to it."
             gh release upload "$tag" dist/*.apk --clobber
           else
-            gh release create "$tag" dist/*.apk --title "EDUQUEST ${{ steps.version.outputs.name }}" --notes "Release build with R8 and resource shrinking. Signed with the Android debug key: it installs on a phone and is not a Play upload. Built from ${{ github.sha }}."
+            gh release create "$tag" dist/*.apk --title "EDUQUEST ${{ steps.version.outputs.name }}" --notes "Release build with R8 and resource shrinking, signed with EduQuest's release key so it installs over the previous version. Built from ${{ github.sha }}."
           fi
 
       - uses: actions/upload-artifact@v4

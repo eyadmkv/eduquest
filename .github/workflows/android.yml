@@ -17,6 +17,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # This repository is public, so a keystore committed by mistake would be a leaked key, and
+      # a leak cannot be undone by deleting the file later. Signing material belongs in Actions
+      # secrets and nowhere else, so the build refuses to run if any is in the tree.
+      - name: No key material in the tree
+        run: |
+          set -euo pipefail
+          bad=$(find . -path ./.git -prune -o -type f \
+                \( -name '*.jks' -o -name '*.keystore' -o -name '*.p12' -o -name '*.pfx' \
+                   -o -name '*.pem' -o -name '*.p8' -o -name '*.key' -o -name '*.b64' \
+                   -o -name 'keystore.properties' -o -name 'signing.properties' \) -print | sort)
+          if [ -n "$bad" ]; then
+            echo "Key material must never be committed to this repository:"
+            echo "$bad"
+            exit 1
+          fi
+          if git grep -I -l -E 'BEGIN (RSA |EC |OPENSSH |PGP )?PRIVATE KEY' -- . ':!.github/workflows' ':!*.md'; then
+            echo "A private key block is committed."
+            exit 1
+          fi
+          echo "No key material found."
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
