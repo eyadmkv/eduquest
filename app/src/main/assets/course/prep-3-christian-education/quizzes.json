@@ -1,0 +1,974 @@
+[
+  {
+    "id": "christian-education.prep3.u1.l1.quiz",
+    "lessonId": "christian-education.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is one of the reasons the book gives for belief in God?",
+          "ar": "أي مما يلي من الأسباب التي يذكرها الكتاب للإيمان بوجود الله؟",
+          "arz": "أنهي واحد من دول من الأسباب اللي الكتاب بيذكرها للإيمان بوجود ربنا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The order of creation and the conscience",
+              "ar": "نظام الخلق والضمير",
+              "arz": "نظام الخلق والضمير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The number of ancient languages",
+              "ar": "عدد اللغات القديمة",
+              "arz": "عدد اللغات القديمة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The size of the largest cities",
+              "ar": "حجم أكبر المدن",
+              "arz": "حجم أكبر المدن"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The lesson builds on creation, conscience and revelation as signs.",
+          "ar": "الدرس يقوم على الخلق والضمير والوحي كعلامات.",
+          "arz": "الدرس قايم على الخلق والضمير والوحي كعلامات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u1.l2.quiz",
+    "lessonId": "christian-education.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is the creed short and ordered?",
+          "ar": "لماذا جاء قانون الإيمان قصيرًا ومنظمًا؟",
+          "arz": "قانون الإيمان جه قصير ومنظم ليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To replace the reading of the scriptures",
+              "ar": "ليحل محل قراءة الكتب المقدسة",
+              "arz": "عشان يغني عن قراءة الكتب المقدسة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To record the history of the councils only",
+              "ar": "ليوثق تاريخ المجامع فقط",
+              "arz": "عشان يوثّق تاريخ المجامع بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To gather the main points of faith in a text a believer can hold and keep",
+              "ar": "ليجمع أصول الإيمان في نص يحمله المؤمن ويحافظ عليه",
+              "arz": "عشان يجمع أصول الإيمان في نص المؤمن يشيله ويحافظ عليه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Its purpose is a compact, ordered confession of the main points of faith.",
+          "ar": "غايته إقرار موجز منظم بأصول الإيمان.",
+          "arz": "هدفه إقرار مختصر منظم بأصول الإيمان."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u1.l3.quiz",
+    "lessonId": "christian-education.prep3.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the lesson mean by revelation?",
+          "ar": "ما المقصود بالوحي في الدرس؟",
+          "arz": "الوحي في الدرس معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A historical record written without guidance",
+              "ar": "سجل تاريخي كُتب دون إرشاد",
+              "arz": "سجل تاريخي اتكتب من غير إرشاد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "God making himself and his will known",
+              "ar": "أن يُعرّف الله نفسه ويريد إرادته",
+              "arz": "إن ربنا يعرّفنا نفسه ويريد إرادته"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A personal opinion about religion",
+              "ar": "رأي شخصي في الدين",
+              "arz": "رأي شخصي في الدين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Revelation is God self-disclosure through prophets, events and Christ.",
+          "ar": "الوحي تعريف الله بنفسه بالأنبياء والأحداث والابن.",
+          "arz": "الوحي تعريف ربنا بنفسه بالأنبياء والأحداث والابن."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u1.l4.quiz",
+    "lessonId": "christian-education.prep3.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What were the first disciples doing when they were called?",
+          "ar": "ماذا كان التلاميذ الأوائل يفعلون حين دُعوا؟",
+          "arz": "التلاميذ الأوائل كانوا بيعملوا إيه وقت الدعوة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Fishing on the lake",
+              "ar": "الصيد في البحيرة",
+              "arz": "الصيد في البحيرة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Studying in a school",
+              "ar": "الدراسة في مدرسة",
+              "arz": "الدراسة في مدرسة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Serving in a temple",
+              "ar": "الخدمة في الهيكل",
+              "arz": "الخدمة في الهيكل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The call came to them at their work as fishermen.",
+          "ar": "جاءتهم الدعوة وهم يعملون صيادين.",
+          "arz": "الدعوة جتلهم وهما شغّالين صيادين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u1.l5.quiz",
+    "lessonId": "christian-education.prep3.u1.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In which year was the Council of Nicaea held?",
+          "ar": "في أي عام انعقد مجمع نيقية؟",
+          "arz": "مجمع نيقية انعقد سنة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "381",
+              "ar": "381",
+              "arz": "381"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "431",
+              "ar": "431",
+              "arz": "431"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "325",
+              "ar": "325",
+              "arz": "325"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Nicaea met in 325, while 381 is Constantinople and 431 is Ephesus.",
+          "ar": "انعقد نيقية عام 325، أما 381 فالقسطنطينية و431 أفسس.",
+          "arz": "نيقية انعقد سنة 325، أما 381 فالقسطنطينية و431 أفسس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u1.l6.quiz",
+    "lessonId": "christian-education.prep3.u1.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement matches the lesson on obedience?",
+          "ar": "أي عبارة تتفق مع الدرس عن الطاعة؟",
+          "arz": "أنهي عبارة تتفق مع الدرس عن الطاعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Obedience is only words without action",
+              "ar": "الطاعة كلام بلا عمل",
+              "arz": "الطاعة كلام من غير عمل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Obedience listens to those responsible and refuses what leads to harm",
+              "ar": "الطاعة إصغاء للمسؤولين ورفض لما يؤدي إلى الأذى",
+              "arz": "الطاعة سماع كلام المسؤولين ورفض اللي بيوصل لأذى"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Obedience means doing anything anyone asks",
+              "ar": "الطاعة تعني فعل أي شيء يطلبه أي شخص",
+              "arz": "الطاعة معناها تعمل أي حاجة أي حد يطلبها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The lesson joins obedience with responsibility and sets a limit at harm.",
+          "ar": "الدرس يقرن الطاعة بالمسؤولية ويضع حدًا عند الأذى.",
+          "arz": "الدرس بيربط الطاعة بالمسؤولية وبيحط حد عند الأذى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u2.l1.quiz",
+    "lessonId": "christian-education.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the lesson guard against in its wording?",
+          "ar": "ممَّ يحذر الدرس في ألفاظه؟",
+          "arz": "الدرس بيحذّر من إيه في ألفاظه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Understanding the Trinity as three gods or as one person in three forms",
+              "ar": "فهم الثالوث ثلاثة آلهة أو أقنومًا واحدًا في ثلاثة أشكال",
+              "arz": "فهم الثالوث تلات آلهة أو أقنوم واحد في تلات أشكال"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Reading the creed in worship",
+              "ar": "قراءة قانون الإيمان في العبادة",
+              "arz": "قراءة قانون الإيمان في العبادة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Learning the names of the Fathers",
+              "ar": "معرفة أسماء الآباء",
+              "arz": "معرفة أسماء الآباء"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The precise wording protects the faith from both misunderstandings.",
+          "ar": "الألفاظ الدقيقة تحمي الإيمان من الفهمين الخاطئين.",
+          "arz": "الكلمات الدقيقة بتحمي الإيمان من الفهمين الغلط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u2.l2.quiz",
+    "lessonId": "christian-education.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a doxology?",
+          "ar": "ما هي التسبحة؟",
+          "arz": "التسبحة إيه هي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A long sermon for a feast",
+              "ar": "عظة طويلة لعيد",
+              "arz": "عظة طويلة لعيد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A list of the councils",
+              "ar": "قائمة بالمجامع",
+              "arz": "قايمة بالمجامع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A short sentence of praise offered to the Trinity",
+              "ar": "عبارة قصيرة من التسبيح تُقدم للثالوث",
+              "arz": "عبارة قصيرة من التسبيح بتتقدم للثالوث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "It is a brief formula of praise used at the end of prayers.",
+          "ar": "هي صيغة قصيرة للتسبيح تُستخدم في ختام الصلوات.",
+          "arz": "هي صيغة قصيرة للتسبيح بتتقال في آخر الصلوات."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u2.l3.quiz",
+    "lessonId": "christian-education.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where is the Coptic creed said?",
+          "ar": "أين يُقال قانون الإيمان القبطي؟",
+          "arz": "قانون الإيمان القبطي بيتقال فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "In school assemblies only",
+              "ar": "في طابور المدرسة فقط",
+              "arz": "في طابور المدرسة بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In the liturgy",
+              "ar": "في القداس",
+              "arz": "في القداس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Only in private prayer",
+              "ar": "في الصلاة الخاصة فقط",
+              "arz": "في الصلاة الخاصة بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It is professed in the liturgy and follows Nicaea and Constantinople.",
+          "ar": "يُقرأ في القداس ويتبع نيقية والقسطنطينية.",
+          "arz": "بيتقال في القداس وبيتبع نيقية والقسطنطينية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u2.l4.quiz",
+    "lessonId": "christian-education.prep3.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What were the twelve sent to do?",
+          "ar": "إلى ماذا أُرسل الاثنا عشر؟",
+          "arz": "الاثنا عشر اتبعتوا يعملوا إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To preach, to heal and to call people to repentance",
+              "ar": "ليكرزوا ويشفوا ويدعوا الناس إلى التوبة",
+              "arz": "ليكرزوا ويشفوا ويدعوا الناس للتوبة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To collect money for the temple",
+              "ar": "ليجمعوا مالًا للهيكل",
+              "arz": "ليجمعوا فلوس للهيكل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To write the laws of the city",
+              "ar": "ليكتبوا قوانين المدينة",
+              "arz": "ليكتبوا قوانين المدينة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Preaching, healing and the call to repentance are the three tasks named.",
+          "ar": "الكرازة والشفاء والدعوة إلى التوبة هي المهام الثلاث.",
+          "arz": "الكرازة والشفاء والدعوة للتوبة هي التلات مهام."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u2.l5.quiz",
+    "lessonId": "christian-education.prep3.u2.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did the Council of Constantinople in 381 complete?",
+          "ar": "ما الذي أكمل مجمع القسطنطينية عام 381؟",
+          "arz": "مجمع القسطنطينية سنة 381 كمّل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The canon of the psalms",
+              "ar": "قانون المزامير",
+              "arz": "قانون المزامير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The calendar of feasts",
+              "ar": "تقويم الأعياد",
+              "arz": "تقويم الأعياد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The creed wording about the Holy Spirit",
+              "ar": "صياغة قانون الإيمان عن الروح القدس",
+              "arz": "صياغة قانون الإيمان عن الروح القدس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The council completed the article of the creed on the Holy Spirit.",
+          "ar": "أكمل المجمع عبارة الإيمان الخاصة بالروح القدس.",
+          "arz": "المجمع كمّل عبارة الإيمان الخاصة بالروح القدس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u2.l6.quiz",
+    "lessonId": "christian-education.prep3.u2.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement describes trust in God in this lesson?",
+          "ar": "أي عبارة تصف الثقة بالله في هذا الدرس؟",
+          "arz": "أنهي عبارة بتوصف الثقة بالله في الدرس ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Refusing to plan",
+              "ar": "رفض التخطيط",
+              "arz": "ترفض التخطيط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Doing your work and leaving the outcome to God",
+              "ar": "القيام بعملك وترك النتيجة لله",
+              "arz": "تعمل شغلك وتسيب النتيجة لربنا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Stopping work and waiting",
+              "ar": "التوقف عن العمل والانتظار",
+              "arz": "تسيب الشغل وتستنى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Trust is effort followed by acceptance, not the abandonment of work.",
+          "ar": "الثقة جهد يتبعه قبول، لا ترك للعمل.",
+          "arz": "الثقة مجهود وبعده قبول، مش سيب الشغل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u3.l1.quiz",
+    "lessonId": "christian-education.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the lesson say about the union in Christ?",
+          "ar": "ماذا يقول الدرس عن الاتحاد في المسيح؟",
+          "arz": "الدرس بيقول إيه عن الاتحاد في المسيح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Divine and human united in one person without mixture or change",
+              "ar": "اتحاد اللاهوت والناسوت في أقنوم واحد بغير امتزاج ولا تغيير",
+              "arz": "اتحاد اللاهوت والناسوت في أقنوم واحد من غير امتزاج ولا تغيير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Two separate persons acting together",
+              "ar": "أقنومان منفصلان يعملان معًا",
+              "arz": "أقنومين منفصلين بيعملوا مع بعض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The human nature changed into the divine",
+              "ar": "تحول الناسوت إلى لاهوت",
+              "arz": "الناسوت اتحول للاهوت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The lesson holds one person, without mixture and without change.",
+          "ar": "الدرس يقرر أقنومًا واحدًا بغير امتزاج ولا تغيير.",
+          "arz": "الدرس بيقرر أقنوم واحد من غير امتزاج ولا تغيير."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u3.l2.quiz",
+    "lessonId": "christian-education.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the phrase maker of all things visible and invisible affirm?",
+          "ar": "ماذا تؤكد عبارة خالق كل ما يُرى وما لا يُرى؟",
+          "arz": "عبارة خالق كل ما يُرى وما لا يُرى بتأكد إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That matter has no beginning",
+              "ar": "أن المادة بلا بداية",
+              "arz": "إن المادة مالهاش بداية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That only visible things were created",
+              "ar": "أن المخلوق هو المرئي فقط",
+              "arz": "إن المخلوق هو اللي بنشوفه بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That God is the source of all creation",
+              "ar": "أن الله مصدر الخلق كله",
+              "arz": "إن ربنا مصدر الخلق كله"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The phrase makes God the source of everything created, seen or unseen.",
+          "ar": "العبارة تجعل الله مصدر كل خلق، مرئيًا أو غير مرئي.",
+          "arz": "العبارة بتخلّي ربنا مصدر كل خلق، اللي بنشوفه واللي مش بنشوفه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u3.l3.quiz",
+    "lessonId": "christian-education.prep3.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is named as a condition of accepted prayer?",
+          "ar": "أي مما يلي من شروط الصلاة المقبولة؟",
+          "arz": "أنهي واحد من دول من شروط الصلاة المقبولة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Praying only on feast days",
+              "ar": "الصلاة في الأعياد فقط",
+              "arz": "الصلاة في الأعياد بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Faith, humility and a heart at peace with others",
+              "ar": "الإيمان والاتضاع والقلب المتصالح مع الآخرين",
+              "arz": "الإيمان والتواضع والقلب المتصالح مع الناس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Long words and a loud voice",
+              "ar": "الكلام الطويل والصوت العالي",
+              "arz": "الكلام الطويل والصوت العالي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The lesson joins faith, humility, peace with others and persistence.",
+          "ar": "الدرس يقرن الإيمان والاتضاع والتصالح مع الآخرين والمواظبة.",
+          "arz": "الدرس بيربط الإيمان والتواضع والتصالح مع الناس والمواظبة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u3.l4.quiz",
+    "lessonId": "christian-education.prep3.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does Mary answer at the end of the passage?",
+          "ar": "ماذا تجيب مريم في نهاية المقطع؟",
+          "arz": "مريم بترد إيه في آخر المقطع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She accepts what God wills",
+              "ar": "تقبل مشيئة الله",
+              "arz": "بتقبل مشيئة ربنا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She refuses and leaves",
+              "ar": "ترفض وترحل",
+              "arz": "بترفض وتمشي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She asks for a sign",
+              "ar": "تطلب آية",
+              "arz": "بتطلب آية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Her answer is acceptance, which the lesson presents as a model of obedience.",
+          "ar": "إجابتها قبول، ويقدمها الدرس مثالًا للطاعة.",
+          "arz": "إجابتها قبول، والدرس بيقدمها مثال للطاعة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u3.l5.quiz",
+    "lessonId": "christian-education.prep3.u3.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did the Council of Ephesus in 431 affirm?",
+          "ar": "ماذا أقر مجمع أفسس عام 431؟",
+          "arz": "مجمع أفسس سنة 431 أقرّ إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That the creed should be shortened",
+              "ar": "أن يُختصر قانون الإيمان",
+              "arz": "إن قانون الإيمان يتقصّر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That the councils should stop",
+              "ar": "أن تتوقف المجامع",
+              "arz": "إن المجامع تتوقف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That Mary is truly the mother of God and Christ is one person",
+              "ar": "أن مريم والدة الإله بالحقيقة والمسيح أقنوم واحد",
+              "arz": "إن مريم والدة الإله بالحقيقة والمسيح أقنوم واحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Ephesus affirmed the title of Mary and the unity of Christ person.",
+          "ar": "أقر أفسس لقب مريم ووحدة أقنوم المسيح.",
+          "arz": "أفسس أقرّ لقب مريم ووحدة أقنوم المسيح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "christian-education.prep3.u3.l6.quiz",
+    "lessonId": "christian-education.prep3.u3.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the lesson ask of every believer through the example of Pope Peter?",
+          "ar": "ماذا يطلب الدرس من كل مؤمن من خلال مثال البابا بطرس؟",
+          "arz": "الدرس بيطلب من كل مؤمن إيه من خلال مثال البابا بطرس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Withdrawal from study and work",
+              "ar": "الانقطاع عن الدراسة والعمل",
+              "arz": "السيبان عن الدراسة والشغل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Faithfulness in what was entrusted to each one",
+              "ar": "الأمانة في ما أُعطي لكل واحد",
+              "arz": "الأمانة في اللي اتدا لكل واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The same end as the martyrs for everyone",
+              "ar": "نهاية الشهداء نفسها للجميع",
+              "arz": "نهاية الشهداء نفسها للكل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The example calls for faithfulness in each one own trust, not martyrdom for all.",
+          "ar": "المثال يدعو إلى الأمانة في أمانة كل واحد لا إلى الشهادة للجميع.",
+          "arz": "المثال بيدعو للأمانة في أمانة كل واحد مش للشهادة للكل."
+        }
+      }
+    ]
+  }
+]
