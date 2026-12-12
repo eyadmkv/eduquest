@@ -33,7 +33,9 @@ class AppOnDeviceTest {
     private val app: EduQuestApplication get() = ApplicationProvider.getApplicationContext()
     private val container get() = app.container
 
-    private val gradeId = "secondary-2"
+    // The demonstration pack ships in every checkout; the Grade 12 course packs live on their own
+    // branch, so a device run on this branch has to walk the pack that is actually here.
+    private val gradeId = "prep-1"
 
     @Before
     fun seed() = runBlocking {
@@ -41,7 +43,7 @@ class AppOnDeviceTest {
         val subjectIds = container.contentRepository.subjectsOnce(gradeId).map { it.id }.toSet()
         // Onboarding is stored in the database, so a fresh install starts on the welcome flow.
         // Seeding the completed state keeps each test on the screen it is about.
-        container.preferencesRepository.completeOnboarding("secondary", gradeId, subjectIds)
+        container.preferencesRepository.completeOnboarding("preparatory", gradeId, subjectIds)
     }
 
     /** The application installs the bundled packs off the main thread on first launch. */

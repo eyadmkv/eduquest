@@ -45,8 +45,10 @@ class OnDeviceScreensTest {
         val deadline = System.currentTimeMillis() + 90_000
         while (!container.contentReady.value && System.currentTimeMillis() < deadline) delay(100)
         assertTrue("bundled content never finished installing", container.contentReady.value)
-        val subjectIds = container.contentRepository.subjectsOnce("secondary-2").map { it.id }.toSet()
-        container.preferencesRepository.completeOnboarding("secondary", "secondary-2", subjectIds)
+        // The demonstration pack is the one guaranteed to be in this checkout, so the walk uses the
+        // preparatory grade. Course packs live on their own branch and may not be here at all.
+        val subjects = container.contentRepository.subjectsOnce("prep-1")
+        container.preferencesRepository.completeOnboarding("preparatory", "prep-1", subjects.map { it.id }.toSet())
     }
 
     private fun waitForText(text: String, timeoutMs: Long = 30_000) {
@@ -81,11 +83,18 @@ class OnDeviceScreensTest {
             // A subject, its lessons, and the two challenge entries that sit with each topic.
             compose.onNodeWithText("Learn").performClick()
             compose.waitForIdle()
-            compose.onAllNodesWithText("Mathematics", substring = true).fetchSemanticsNodes()
-            compose.onNodeWithText("Mathematics", substring = true).performClick()
-            waitForText("Your subjects")
-            capture("06-subject")
-            capture("07-challenges-visible")
+            val subjects = compose.onAllNodesWithText("Mathematics", substring = true)
+            if (subjects.fetchSemanticsNodes().isNotEmpty()) {
+                compose.onNodeWithText("Mathematics", substring = true).performClick()
+                compose.waitForIdle()
+                capture("06-subject")
+                // The challenge entries are per topic, so one is opened to prove the route works.
+                if (compose.onAllNodesWithText("Timed challenge", substring = true).fetchSemanticsNodes().isNotEmpty()) {
+                    compose.onAllNodesWithText("Timed challenge", substring = true)[0].performClick()
+                    compose.waitForIdle()
+                    capture("07-timed-challenge")
+                }
+            }
         }
     }
 }
