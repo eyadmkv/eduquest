@@ -1,0 +1,650 @@
+[
+  {
+    "id": "arabic.prep3.u1.l1.quiz",
+    "lessonId": "arabic.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should you do first when listening to an informative passage?",
+          "ar": "ماذا تفعل أولًا عند الاستماع إلى نص معلوماتي؟",
+          "arz": "بتعمل إيه الأول لما تسمع نص معلوماتي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Identify the main idea before the details",
+              "ar": "تحديد الفكرة الرئيسة قبل التفاصيل",
+              "arz": "تحدد الفكرة الرئيسة قبل التفاصيل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Memorise the first sentence word by word",
+              "ar": "حفظ الجملة الأولى كلمة بكلمة",
+              "arz": "تحفظ أول جملة كلمة بكلمة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Write the details before listening",
+              "ar": "كتابة التفاصيل قبل الاستماع",
+              "arz": "تكتب التفاصيل قبل ما تسمع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The main idea frames the passage, so the details are easier to place.",
+          "ar": "الفكرة الرئيسة تؤطر النص فتسهل نسبة التفاصيل إليها.",
+          "arz": "الفكرة الرئيسة بتأطر النص فبيسهل تحدد مكان كل تفصيلة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u1.l2.quiz",
+    "lessonId": "arabic.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which word is an active participle?",
+          "ar": "أي كلمة اسم فاعل؟",
+          "arz": "أنهي كلمة اسم فاعل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "مكتوب",
+              "ar": "مكتوب",
+              "arz": "مكتوب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "كتابة",
+              "ar": "كتابة",
+              "arz": "كتابة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "كاتب",
+              "ar": "كاتب",
+              "arz": "كاتب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Katib follows the pattern fa-il and names the doer, while maktub names the one acted upon.",
+          "ar": "كاتب على وزن فاعل ويدل على الفاعل، أما مكتوب فيدل على المفعول.",
+          "arz": "كاتب على وزن فاعل وبدل على الفاعل، أما مكتوب فبدل على المفعول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u1.l3.quiz",
+    "lessonId": "arabic.prep3.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which word is a passive participle?",
+          "ar": "أي كلمة اسم مفعول؟",
+          "arz": "أنهي كلمة اسم مفعول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "حفظ",
+              "ar": "حفظ",
+              "arz": "حفظ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "محفوظ",
+              "ar": "محفوظ",
+              "arz": "محفوظ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "حافظ",
+              "ar": "حافظ",
+              "arz": "حافظ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Mahfuz follows the pattern maf-ul and names what is preserved.",
+          "ar": "محفوظ على وزن مفعول ويدل على ما وقع عليه الحفظ.",
+          "arz": "محفوظ على وزن مفعول وبدل على اللي وقع عليه الحفظ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u1.l4.quiz",
+    "lessonId": "arabic.prep3.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the poet ask of the young in this poem?",
+          "ar": "ماذا يطلب الشاعر من الشباب في القصيدة؟",
+          "arz": "الشاعر بيطلب من الشباب إيه في القصيدة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Work and learn for the sake of the nation",
+              "ar": "العمل والعلم من أجل الوطن",
+              "arz": "العمل والعلم عشان الوطن"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To leave the country and travel",
+              "ar": "ترك الوطن والسفر",
+              "arz": "يسيبوا البلد ويسافروا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To stop studying and rest",
+              "ar": "التوقف عن الدراسة والراحة",
+              "arz": "يسيبوا الدراسة ويرتاحوا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The address and the verbs of command point to work and learning for the nation.",
+          "ar": "النداء وأفعال الأمر يدلان على العمل والعلم من أجل الوطن.",
+          "arz": "النداء وأفعال الأمر بيدلوا على العمل والعلم عشان الوطن."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u2.l1.quiz",
+    "lessonId": "arabic.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is an opinion rather than a fact?",
+          "ar": "أي مما يلي رأي لا حقيقة؟",
+          "arz": "أنهي واحد من دول رأي مش حقيقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The book has two hundred pages",
+              "ar": "الكتاب مئتا صفحة",
+              "arz": "الكتاب ميتين صفحة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The lesson begins at nine",
+              "ar": "يبدأ الدرس في التاسعة",
+              "arz": "الدرس بيبدأ الساعة تسعة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Reading is the most useful habit",
+              "ar": "القراءة أنفع عادة",
+              "arz": "القراءة أنفع عادة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The word most useful expresses a judgement, not a checkable number.",
+          "ar": "كلمة أنفع تعبر عن حكم لا عن عدد يمكن التحقق منه.",
+          "arz": "كلمة أنفع بتعبّر عن حكم مش عن عدد نتأكد منه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u2.l2.quiz",
+    "lessonId": "arabic.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What do patterns of intensity express?",
+          "ar": "ماذا تعبر عنه صيغ المبالغة؟",
+          "arz": "صيغ المبالغة بتعبّر عن إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The place of the action",
+              "ar": "مكان الفعل",
+              "arz": "مكان الفعل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Excess in the action",
+              "ar": "كثرة الفعل",
+              "arz": "كثرة الفعل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The time of the action",
+              "ar": "زمن الفعل",
+              "arz": "زمن الفعل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The pattern itself signals abundance of the action.",
+          "ar": "الوزن نفسه يدل على كثرة الفعل.",
+          "arz": "الوزن نفسه بيدل على كثرة الفعل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u2.l3.quiz",
+    "lessonId": "arabic.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which word is a noun of place?",
+          "ar": "أي كلمة اسم مكان؟",
+          "arz": "أنهي كلمة اسم مكان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "ملعب",
+              "ar": "ملعب",
+              "arz": "ملعب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "لاعب",
+              "ar": "لاعب",
+              "arz": "لاعب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "لعب",
+              "ar": "لعب",
+              "arz": "لعب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Mal-ab follows the pattern maf-al and names the place of play.",
+          "ar": "ملعب على وزن مفعَل ويدل على موضع اللعب.",
+          "arz": "ملعب على وزن مفعَل وبدل على مكان اللعب."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u2.l4.quiz",
+    "lessonId": "arabic.prep3.u2.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What gives the advice in such a poem its force?",
+          "ar": "ما الذي يمنح النصح في مثل هذه القصيدة قوته؟",
+          "arz": "إيه اللي بيدّي النصيحة في القصيدة دي قوتها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The length of the poem",
+              "ar": "طول القصيدة",
+              "arz": "طول القصيدة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The number of difficult words",
+              "ar": "عدد الكلمات الصعبة",
+              "arz": "عدد الكلمات الصعبة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The balance between the two halves of each line",
+              "ar": "التوازن بين شطري البيت",
+              "arz": "التوازن بين شطري البيت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The second half completes or contrasts the first, which fixes the advice in memory.",
+          "ar": "الشطر الثاني يكمل الأول أو يقابله، فيثبت النصح في الذاكرة.",
+          "arz": "الشطر التاني بيكمّل الأول أو بيقابله، فبيثبت النصيحة في الذاكرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u3.l1.quiz",
+    "lessonId": "arabic.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why do you compare notes after listening?",
+          "ar": "لماذا تقارن ملاحظاتك بعد الاستماع؟",
+          "arz": "بتقارن ملاحظاتك بعد الاستماع ليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To copy another student answer",
+              "ar": "لنسخ إجابة طالب آخر",
+              "arz": "عشان تنقل إجابة طالب تاني"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To fill the gaps, because no listener records everything",
+              "ar": "لتكميل الناقص، لأن المستمع لا يسجل كل شيء",
+              "arz": "لتكمّل الناقص، لأن اللي بيسمع مش بيسجل كل حاجة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To prove your notes were perfect",
+              "ar": "لإثبات أن ملاحظاتك كاملة",
+              "arz": "عشان تثبت إن ملاحظاتك كاملة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Comparing notes fills what a single listener could not record.",
+          "ar": "المقارنة تكمل ما لم يستطع مستمع واحد تسجيله.",
+          "arz": "المقارنة بتكمّل اللي مستمع واحد مش قدر يسجله."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u3.l2.quiz",
+    "lessonId": "arabic.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What decides whether maf-al means a place or a time?",
+          "ar": "ما الذي يحدد أيدل وزن مفعَل على مكان أم زمان؟",
+          "arz": "إيه اللي بيحدد إذا كان وزن مفعَل بدل على مكان ولا زمان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The context of the sentence",
+              "ar": "سياق الجملة",
+              "arz": "سياق الجملة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The number of letters in the verb",
+              "ar": "عدد حروف الفعل",
+              "arz": "عدد حروف الفعل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The tense of the verb only",
+              "ar": "زمن الفعل فقط",
+              "arz": "زمن الفعل بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Place and time share one pattern, so the sentence decides the meaning.",
+          "ar": "المكان والزمان يشتركان في الوزن، فالجملة تحدد المعنى.",
+          "arz": "المكان والزمان بيتشاركوا الوزن، فالجملة بتحدد المعنى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u3.l3.quiz",
+    "lessonId": "arabic.prep3.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which word is a noun of instrument?",
+          "ar": "أي كلمة اسم آلة؟",
+          "arz": "أنهي كلمة اسم آلة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "حراثة",
+              "ar": "حراثة",
+              "arz": "حراثة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "حارث",
+              "ar": "حارث",
+              "arz": "حارث"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "محراث",
+              "ar": "محراث",
+              "arz": "محراث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Mihrath follows the pattern mif-al and names the tool of ploughing.",
+          "ar": "محراث على وزن مفعال ويدل على أداة الحرث.",
+          "arz": "محراث على وزن مفعال وبدل على أداة الحرث."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u3.l4.quiz",
+    "lessonId": "arabic.prep3.u3.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the poem prefer to an inherited name?",
+          "ar": "ماذا تفضل القصيدة على الاسم الموروث؟",
+          "arz": "القصيدة بتفضّل إيه على الاسم الموروث؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Waiting for help from others",
+              "ar": "انتظار عون الآخرين",
+              "arz": "الاستنى من الناس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Glory earned by one own work",
+              "ar": "المجد المكتسب بالعمل",
+              "arz": "المجد اللي بيتكسب بالشغل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Wealth taken from relatives",
+              "ar": "المال المأخوذ من الأقارب",
+              "arz": "الفلوس اللي بتتاخد من القرايب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The poem contrasts inherited name with glory built by work.",
+          "ar": "تقابل القصيدة بين الاسم الموروث والمجد المبني بالعمل.",
+          "arz": "القصيدة بتقابل بين الاسم الموروث والمجد المبني بالشغل."
+        }
+      }
+    ]
+  }
+]
