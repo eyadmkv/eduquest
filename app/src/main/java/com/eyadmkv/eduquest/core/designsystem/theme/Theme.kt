@@ -32,6 +32,9 @@ val LocalMotionEnabled = compositionLocalOf { true }
 /** Locale-aware integer formatting so Arabic screens show Arabic-Indic digits. */
 val LocalNumberFormat = compositionLocalOf<NumberFormat> { NumberFormat.getIntegerInstance(Locale.ENGLISH) }
 
+/** True when the screen is Arabic, so every printed number uses Arabic-Indic digits. */
+val LocalArabicDigits = compositionLocalOf { false }
+
 @Immutable
 data class EduQuestThemeTokens(
     val colors: EduQuestExtraColors,
@@ -72,6 +75,9 @@ fun EduQuestTheme(
         LocalIsArabic provides isArabic,
         LocalMotionEnabled provides motionEnabled,
         LocalNumberFormat provides numberFormat,
+        LocalArabicDigits provides com.eyadmkv.eduquest.core.localization.Digits.usesArabicIndicDigits(
+            locale.toLanguageTag(),
+        ),
     ) {
         MaterialTheme(
             colorScheme = colorScheme,
@@ -109,5 +115,14 @@ object EduQuestTheme {
 
     /** Formats an integer with the current locale's digits. */
     @Composable
-    fun number(value: Int): String = LocalNumberFormat.current.format(value)
+    fun number(value: Int): String {
+        val formatted = LocalNumberFormat.current.format(value)
+        // NumberFormat picks Latin digits for arz, which is not a numbering locale Android knows,
+        // so the digits are mapped after formatting rather than trusting the formatter.
+        return if (LocalArabicDigits.current) {
+            com.eyadmkv.eduquest.core.localization.Digits.of(formatted, "ar")
+        } else {
+            formatted
+        }
+    }
 }

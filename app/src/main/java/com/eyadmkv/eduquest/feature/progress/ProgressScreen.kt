@@ -27,6 +27,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
+import com.eyadmkv.eduquest.core.designsystem.component.quantityText
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
@@ -192,11 +193,11 @@ fun ProgressScreen(
                     items = listOf(
                         StatItem(
                             value = EduQuestTheme.number(summary.lessonsCompleted),
-                            label = pluralStringResource(R.plurals.noun_lessons_completed, summary.lessonsCompleted),
+                            label = quantityText(R.plurals.noun_lessons_completed, summary.lessonsCompleted, EduQuestTheme.number(summary.lessonsCompleted)),
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary.questionsAnswered),
-                            label = pluralStringResource(R.plurals.noun_questions_answered, summary.questionsAnswered),
+                            label = quantityText(R.plurals.noun_questions_answered, summary.questionsAnswered, EduQuestTheme.number(summary.questionsAnswered)),
                         ),
                     ),
                 )
@@ -210,7 +211,7 @@ fun ProgressScreen(
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary.activeDays),
-                            label = pluralStringResource(R.plurals.noun_days_active, summary.activeDays),
+                            label = quantityText(R.plurals.noun_days_active, summary.activeDays, EduQuestTheme.number(summary.activeDays)),
                             tint = MaterialTheme.colorScheme.secondary,
                         ),
                     ),
@@ -360,7 +361,7 @@ private fun ActivityBlock(summary: ProgressSummary) {
                 stringResource(
                     R.string.progress_chart_low_body,
                     EduQuestTheme.number(summary.questionsAnswered),
-                    pluralStringResource(R.plurals.plurals_days, activeDays, activeDays),
+                    quantityText(R.plurals.plurals_days, activeDays, EduQuestTheme.number(activeDays)),
                 ),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,

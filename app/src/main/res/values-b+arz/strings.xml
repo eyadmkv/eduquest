@@ -124,7 +124,7 @@
     <string name="result_xp_none">مفيش نقاط جديدة المرة دي. إنت كسبتها خلاص للأسئلة دي.</string>
     <string name="result_level">المستوى %1$s</string>
     <string name="result_xp_total">%1$s نقطة خبرة</string>
-    <string name="result_xp_to_next_level">فاضل %1$d نقطة خبرة للمستوى اللي بعده</string>
+    <string name="result_xp_to_next_level">فاضل %1$s نقطة خبرة للمستوى اللي بعده</string>
     <string name="result_accuracy">الدقة %1$s%%</string>
     <string name="result_review_title">راجع الأسئلة دي</string>
     <string name="result_no_review">كل الأسئلة كانت صح.</string>
@@ -243,25 +243,25 @@
         <item quantity="zero">مفيش دروس</item>
         <item quantity="one">درس واحد</item>
         <item quantity="two">درسين</item>
-        <item quantity="few">%1$d دروس</item>
-        <item quantity="many">%1$d درس</item>
-        <item quantity="other">%1$d درس</item>
+        <item quantity="few">%1$s دروس</item>
+        <item quantity="many">%1$s درس</item>
+        <item quantity="other">%1$s درس</item>
     </plurals>
     <plurals name="plurals_answers">
         <item quantity="zero">مفيش إجابات</item>
         <item quantity="one">إجابة واحدة</item>
         <item quantity="two">إجابتين</item>
-        <item quantity="few">%1$d إجابات</item>
-        <item quantity="many">%1$d إجابة</item>
-        <item quantity="other">%1$d إجابة</item>
+        <item quantity="few">%1$s إجابات</item>
+        <item quantity="many">%1$s إجابة</item>
+        <item quantity="other">%1$s إجابة</item>
     </plurals>
     <plurals name="plurals_questions">
         <item quantity="zero">مفيش أسئلة</item>
         <item quantity="one">سؤال واحد</item>
         <item quantity="two">سؤالين</item>
-        <item quantity="few">%1$d أسئلة</item>
-        <item quantity="many">%1$d سؤال</item>
-        <item quantity="other">%1$d سؤال</item>
+        <item quantity="few">%1$s أسئلة</item>
+        <item quantity="many">%1$s سؤال</item>
+        <item quantity="other">%1$s سؤال</item>
     </plurals>
     <plurals name="noun_pack_items">
         <item quantity="zero">%1$s عنصر</item>
@@ -315,17 +315,17 @@
         <item quantity="zero">مفيش جلسات تدريب</item>
         <item quantity="one">جلسة تدريب واحدة</item>
         <item quantity="two">جلستين تدريب</item>
-        <item quantity="few">%1$d جلسات تدريب</item>
-        <item quantity="many">%1$d جلسة تدريب</item>
-        <item quantity="other">%1$d جلسة تدريب</item>
+        <item quantity="few">%1$s جلسات تدريب</item>
+        <item quantity="many">%1$s جلسة تدريب</item>
+        <item quantity="other">%1$s جلسة تدريب</item>
     </plurals>
     <plurals name="plurals_days">
         <item quantity="zero">مفيش أيام</item>
         <item quantity="one">يوم واحد</item>
         <item quantity="two">يومين</item>
-        <item quantity="few">%1$d أيام</item>
-        <item quantity="many">%1$d يوم</item>
-        <item quantity="other">%1$d يوم</item>
+        <item quantity="few">%1$s أيام</item>
+        <item quantity="many">%1$s يوم</item>
+        <item quantity="other">%1$s يوم</item>
     </plurals>
     <plurals name="plurals_minutes">
         <item quantity="zero">%1$s دقيقة</item>
@@ -394,4 +394,36 @@
     <string name="badge_perfect_quiz_body">جاوب على كل أسئلة تدريب واحد صح.</string>
     <string name="badge_seven_day_streak_title">سبع أيام ورا بعض</string>
     <string name="badge_seven_day_streak_body">خلّص درس في سبع أيام ورا بعض.</string>
+    <string name="noun_lessons_completed_arz_one">درس خلص</string>
+    <string name="noun_lessons_completed_arz_two">درسين خلصوا</string>
+    <string name="noun_lessons_completed_arz_few">دروس خلصت</string>
+    <string name="noun_lessons_completed_arz_other">درس خلص</string>
+    <string name="noun_questions_answered_arz_one">سؤال اتجاوب</string>
+    <string name="noun_questions_answered_arz_two">سؤالين اتجاوبوا</string>
+    <string name="noun_questions_answered_arz_few">أسئلة اتجاوبت</string>
+    <string name="noun_questions_answered_arz_other">سؤال اتجاوب</string>
+    <string name="noun_days_active_arz_one">يوم نشاط</string>
+    <string name="noun_days_active_arz_two">يومين نشاط</string>
+    <string name="noun_days_active_arz_few">أيام نشاط</string>
+    <string name="noun_days_active_arz_other">يوم نشاط</string>
+    <string name="plurals_days_arz_one">يوم واحد</string>
+    <string name="plurals_days_arz_two">يومين</string>
+    <string name="plurals_days_arz_few">%1$d أيام</string>
+    <string name="plurals_days_arz_other">%1$d يوم</string>
+    <string name="plurals_lessons_arz_one">درس واحد</string>
+    <string name="plurals_lessons_arz_two">درسين</string>
+    <string name="plurals_lessons_arz_few">%1$d دروس</string>
+    <string name="plurals_lessons_arz_other">%1$d درس</string>
+    <string name="plurals_answers_arz_one">إجابة واحدة</string>
+    <string name="plurals_answers_arz_two">إجابتين</string>
+    <string name="plurals_answers_arz_few">%1$d إجابات</string>
+    <string name="plurals_answers_arz_other">%1$d إجابة</string>
+    <string name="plurals_questions_arz_one">سؤال واحد</string>
+    <string name="plurals_questions_arz_two">سؤالين</string>
+    <string name="plurals_questions_arz_few">%1$d أسئلة</string>
+    <string name="plurals_questions_arz_other">%1$d سؤال</string>
+    <string name="plurals_sessions_arz_one">جلسة تدريب واحدة</string>
+    <string name="plurals_sessions_arz_two">جلستين تدريب</string>
+    <string name="plurals_sessions_arz_few">%1$d جلسات تدريب</string>
+    <string name="plurals_sessions_arz_other">%1$d جلسة تدريب</string>
 </resources>

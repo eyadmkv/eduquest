@@ -27,6 +27,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
+import com.eyadmkv.eduquest.core.designsystem.component.quantityText
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -347,7 +348,7 @@ private fun ActivityStrip(state: HomeState, contentLocale: String) {
             items = listOf(
                 StatItem(
                     value = EduQuestTheme.number(summary.questionsAnswered),
-                    label = pluralStringResource(R.plurals.noun_questions_answered, summary.questionsAnswered),
+                    label = quantityText(R.plurals.noun_questions_answered, summary.questionsAnswered, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(summary.questionsAnswered)),
                 ),
                 StatItem(
                     value = "${EduQuestTheme.number(summary.accuracyPercent)}%",
@@ -356,7 +357,7 @@ private fun ActivityStrip(state: HomeState, contentLocale: String) {
                 ),
                 StatItem(
                     value = EduQuestTheme.number(summary.activeDays),
-                    label = pluralStringResource(R.plurals.noun_days_active, summary.activeDays),
+                    label = quantityText(R.plurals.noun_days_active, summary.activeDays, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(summary.activeDays)),
                     tint = MaterialTheme.colorScheme.secondary,
                 ),
             ),

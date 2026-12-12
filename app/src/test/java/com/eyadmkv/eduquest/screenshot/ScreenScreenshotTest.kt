@@ -387,6 +387,19 @@ class ScreenScreenshotTest {
     }
 
     @Test
+    @Config(sdk = [34], qualifiers = "b+arz+EG-w411dp-h891dp-xxhdpi")
+    fun questsEgyptianArabic() {
+        val vm = QuestsViewModel(container)
+        composeRule.setContent {
+            TestTheme {
+                QuestsScreen(viewModel = vm, contentPadding = PaddingValues(0.dp))
+            }
+        }
+        waitForText("الشارات")
+        capture("13k-quests-arz")
+    }
+
+    @Test
     fun lesson() {
         val vm = LessonViewModel(container)
         composeRule.setContent {

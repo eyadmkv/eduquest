@@ -130,7 +130,7 @@
     <string name="result_xp_none">No new XP this time. You already earned it for these questions.</string>
     <string name="result_level">Level %1$s</string>
     <string name="result_xp_total">%1$s XP</string>
-    <string name="result_xp_to_next_level">%1$d XP to the next level</string>
+    <string name="result_xp_to_next_level">%1$s XP to the next level</string>
     <string name="result_accuracy">Accuracy %1$s%%</string>
     <string name="result_review_title">Look at these again</string>
     <string name="result_no_review">Every question was correct.</string>
@@ -253,16 +253,16 @@
 
     <!-- Plurals -->
     <plurals name="plurals_lessons">
-        <item quantity="one">%1$d lesson</item>
-        <item quantity="other">%1$d lessons</item>
+        <item quantity="one">%1$s lesson</item>
+        <item quantity="other">%1$s lessons</item>
     </plurals>
     <plurals name="plurals_answers">
-        <item quantity="one">%1$d answer</item>
-        <item quantity="other">%1$d answers</item>
+        <item quantity="one">%1$s answer</item>
+        <item quantity="other">%1$s answers</item>
     </plurals>
     <plurals name="plurals_questions">
-        <item quantity="one">%1$d question</item>
-        <item quantity="other">%1$d questions</item>
+        <item quantity="one">%1$s question</item>
+        <item quantity="other">%1$s questions</item>
     </plurals>
     <plurals name="noun_pack_items">
         <item quantity="one">%1$s item</item>
@@ -289,12 +289,12 @@
         <item quantity="other">practice sessions</item>
     </plurals>
     <plurals name="plurals_sessions">
-        <item quantity="one">%1$d practice session</item>
-        <item quantity="other">%1$d practice sessions</item>
+        <item quantity="one">%1$s practice session</item>
+        <item quantity="other">%1$s practice sessions</item>
     </plurals>
     <plurals name="plurals_days">
-        <item quantity="one">%1$d day</item>
-        <item quantity="other">%1$d days</item>
+        <item quantity="one">%1$s day</item>
+        <item quantity="other">%1$s days</item>
     </plurals>
     <plurals name="plurals_minutes">
         <item quantity="one">%1$s min</item>
@@ -353,4 +353,36 @@
     <string name="badge_perfect_quiz_body">Answer every question in one practice correctly.</string>
     <string name="badge_seven_day_streak_title">Seven-day streak</string>
     <string name="badge_seven_day_streak_body">Finish a lesson on seven days in a row.</string>
+    <string name="noun_lessons_completed_arz_one">lesson completed</string>
+    <string name="noun_lessons_completed_arz_two">lessons completed</string>
+    <string name="noun_lessons_completed_arz_few">lessons completed</string>
+    <string name="noun_lessons_completed_arz_other">lessons completed</string>
+    <string name="noun_questions_answered_arz_one">question answered</string>
+    <string name="noun_questions_answered_arz_two">questions answered</string>
+    <string name="noun_questions_answered_arz_few">questions answered</string>
+    <string name="noun_questions_answered_arz_other">questions answered</string>
+    <string name="noun_days_active_arz_one">active day</string>
+    <string name="noun_days_active_arz_two">active days</string>
+    <string name="noun_days_active_arz_few">active days</string>
+    <string name="noun_days_active_arz_other">active days</string>
+    <string name="plurals_days_arz_one">%1$d day</string>
+    <string name="plurals_days_arz_two">%1$d days</string>
+    <string name="plurals_days_arz_few">%1$d days</string>
+    <string name="plurals_days_arz_other">%1$d days</string>
+    <string name="plurals_lessons_arz_one">%1$d lesson</string>
+    <string name="plurals_lessons_arz_two">%1$d lessons</string>
+    <string name="plurals_lessons_arz_few">%1$d lessons</string>
+    <string name="plurals_lessons_arz_other">%1$d lessons</string>
+    <string name="plurals_answers_arz_one">%1$d answer</string>
+    <string name="plurals_answers_arz_two">%1$d answers</string>
+    <string name="plurals_answers_arz_few">%1$d answers</string>
+    <string name="plurals_answers_arz_other">%1$d answers</string>
+    <string name="plurals_questions_arz_one">%1$d question</string>
+    <string name="plurals_questions_arz_two">%1$d questions</string>
+    <string name="plurals_questions_arz_few">%1$d questions</string>
+    <string name="plurals_questions_arz_other">%1$d questions</string>
+    <string name="plurals_sessions_arz_one">%1$d practice session</string>
+    <string name="plurals_sessions_arz_two">%1$d practice sessions</string>
+    <string name="plurals_sessions_arz_few">%1$d practice sessions</string>
+    <string name="plurals_sessions_arz_other">%1$d practice sessions</string>
 </resources>

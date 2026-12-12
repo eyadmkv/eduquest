@@ -25,6 +25,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.pluralStringResource
+import com.eyadmkv.eduquest.core.designsystem.component.quantityText
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
@@ -316,15 +317,15 @@ fun QuestsScreen(
                     items = listOf(
                         StatItem(
                             value = EduQuestTheme.number(summary?.lessonsCompleted ?: 0),
-                            label = pluralStringResource(R.plurals.noun_lessons_completed, summary?.lessonsCompleted ?: 0),
+                            label = quantityText(R.plurals.noun_lessons_completed, summary?.lessonsCompleted ?: 0, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(summary?.lessonsCompleted ?: 0)),
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary?.questionsAnswered ?: 0),
-                            label = pluralStringResource(R.plurals.noun_questions_answered, summary?.questionsAnswered ?: 0),
+                            label = quantityText(R.plurals.noun_questions_answered, summary?.questionsAnswered ?: 0, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(summary?.questionsAnswered ?: 0)),
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary?.activeDays ?: 0),
-                            label = pluralStringResource(R.plurals.noun_days_active, summary?.activeDays ?: 0),
+                            label = quantityText(R.plurals.noun_days_active, summary?.activeDays ?: 0, com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.number(summary?.activeDays ?: 0)),
                             tint = MaterialTheme.colorScheme.secondary,
                         ),
                     ),
