@@ -23,8 +23,12 @@
             android:name=".MainActivity"
             android:exported="true"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|uiMode|density|fontScale|locale|layoutDirection|keyboardHidden"
-            android:windowSoftInputMode="adjustResize"
-            android:theme="@style/Theme.EduQuest">
+            android:windowSoftInputMode="adjustResize">
+            <!-- No theme override here on purpose. The activity must start on
+                 Theme.EduQuest.Starting, because installSplashScreen() inflates the splash layout
+                 against the activity theme on API 30 and earlier; declaring the post-splash theme
+                 on the activity left that layout without its attributes and the app failed to
+                 start on Android 11. postSplashScreenTheme does the switch instead. -->
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
