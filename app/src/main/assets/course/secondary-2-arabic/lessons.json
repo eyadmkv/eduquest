@@ -1,0 +1,745 @@
+[
+  {
+    "id": "arabic.sec2.u1.l1",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Science between law and conscience",
+      "ar": "العلم بين القانون والضمير",
+      "arz": "العلم بين القانون والضمير"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify the thesis of an informational text and the evidence used for it.",
+        "Separate a fact, an example and an opinion in the same paragraph.",
+        "Explain why something can be legal and still wrong."
+      ],
+      "ar": [
+        "تحديد فكرة النص المعلوماتي والأدلة المستخدمة فيها.",
+        "الفصل بين الحقيقة والمثال والرأي في الفقرة نفسها.",
+        "تفسير كيف يكون الأمر قانونيًّا ومع ذلك خطأً."
+      ],
+      "arz": [
+        "تحدد فكرة النص المعلوماتي والأدلة اللي بنى عليها.",
+        "تفرّق بين الحقيقة والمثال والرأي في نفس الفقرة.",
+        "تفسّر إزاي الحاجة تبقى قانونية وبرضه غلط."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An informational text does not list information; it makes a claim and defends it. The claim is the sentence the rest of the text exists to support, and everything else is either evidence for it or explanation of it. Your first job with a text like this one is to find that sentence, even when the writer puts it in the middle or leaves it to the end.",
+          "ar": "النص المعلوماتي لا يسرد معلومات، بل يقدّم فكرة ويدافع عنها. والفكرة هي الجملة التي وُجد بقية النص لدعمها، وما عداها دليل عليها أو شرح لها. ومهمتك الأولى مع نص كهذا أن تجد تلك الجملة، حتى إن وضعها الكاتب في الوسط أو تركها إلى النهاية.",
+          "arz": "النص المعلوماتي ما بيسردش معلومات، هو بيقول فكرة ويدافع عنها. والفكرة هي الجملة اللي باقي النص موجود عشان يدعمها، والباقي يا دليل عليها يا شرح ليها. وأول شغلة ليك مع نص زي ده إنك تلاقي الجملة دي، حتى لو الكاتب حطها في النص أو سابها للآخر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The subject of the lesson is a gap that people often miss: what is legal is not always right, and what is right is not always written in law. Law sets a minimum that can be enforced. Conscience and professional ethics add what the law cannot check, such as whether a researcher reported an inconvenient result, gave credit for someone else's work, or asked for consent before using a person's data. Both matter, and they work at different levels.",
+          "ar": "موضوع الدرس فجوة يغفلها كثيرون: فما هو قانوني ليس دائمًا صوابًا، وما هو صواب ليس دائمًا مكتوبًا في القانون. يضع القانون حدًّا أدنى قابلًا للتنفيذ، ويضيف الضمير وأخلاقيات المهنة ما لا يستطيع القانون فحصه، مثل: هل أعلن الباحث نتيجة لا تخدمه، وهل نسب العمل إلى صاحبه، وهل حصل على الموافقة قبل استخدام بيانات إنسان؟ الأمران مهمان، ويعملان على مستويين مختلفين.",
+          "arz": "موضوع الدرس فجوة كتير من الناس بتفوتها: اللي قانوني مش دايمًا صح، واللي صح مش دايمًا مكتوب في القانون. القانون بيحدد حد أدنى ممكن يتنفذ، والضمير وأخلاقيات المهنة بيضيفوا اللي القانون مايقدرش يفحصه، زي: هل الباحث قال نتيجة ماجتش على هواه، وهل نسب الشغل لصاحبه، وهل خد موافقة قبل ما يستخدم بيانات إنسان؟ الاتنين مهمين، وبيشتغلوا على مستويين مختلفين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In any paragraph, test each sentence with three questions: is it a fact that can be checked, an example that illustrates, or an opinion that can be argued? A text that mixes the three without saying so is asking you to do the sorting yourself.",
+          "ar": "في أي فقرة، اختبر كل جملة بثلاثة أسئلة: هل هي حقيقة يمكن التحقق منها، أم مثال يوضح، أم رأي يمكن الجدال فيه؟ والنص الذي يخلط الثلاثة دون تنبيه يطلب منك أن تصنّفها بنفسك.",
+          "arz": "في أي فقرة، اختبر كل جملة بتلات أسئلة: دي حقيقة ممكن نتأكد منها، ولا مثال بيوضّح، ولا رأي ممكن نتناقش فيه؟ والنص اللي بيخلط التلاتة من غير ما يقول بيطلب منك تصنّفهم بنفسك."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A model paragraph you can copy the shape of: 'A law can require a doctor to explain a procedure, but it cannot require honesty about a mistake. A surgeon who follows every rule and hides a complication has done nothing illegal and has done something wrong. The difference is not in the rule book; it is in whether the patient could make a real decision.' Notice the order: a claim, a concrete case, then the interpretation that connects them. That is how an informational paragraph earns its conclusion.",
+          "ar": "فقرة نموذجية يمكنك محاكاة بنائها: «يستطيع القانون أن يُلزم الطبيب بشرح إجراء، لكنه لا يستطيع أن يُلزمه بالصدق في خطأ. فالجرّاح الذي يتبع كل القواعد ويخفي مضاعفة لم يفعل شيئًا غير قانوني، وفعل شيئًا خطأ. والفرق ليس في دفتر القواعد، بل في قدرة المريض على اتخاذ قرار حقيقي». لاحظ الترتيب: فكرة، ثم حالة محددة، ثم التفسير الذي يربطهما. وهكذا تكتسب الفقرة المعلوماتية نتيجتها.",
+          "arz": "فقرة نموذج تقدر تقلّد شكلها: «القانون يقدر يلزم الدكتور يشرح العملية، بس مايقدرش يلزمه يكون صادق في غلطة. الجرّاح اللي بيمشي على كل القواعد ويخفي مضاعفة ماعملش حاجة غير قانونية، وعمل حاجة غلط. والفرق مش في دفتر القواعد، الفرق في إن المريض يقدر ياخد قرار حقيقي ولا لأ». خد بالك من الترتيب: فكرة، وبعدين حالة محددة، وبعدين التفسير اللي بيربطهم. ودي طريقة الفقرة المعلوماتية توصّل لنتيجتها."
+        }
+      },
+      {
+        "id": "b5",
+        "type": "callout",
+        "tone": "warning",
+        "body": {
+          "en": "An example is not evidence. 'A doctor once...' illustrates a claim; it does not prove it. If a text offers only examples, say so in your answer, and say what evidence would have been needed.",
+          "ar": "المثال ليس دليلًا. فقول «طبيبًا ما فعل كذا» يوضح الفكرة ولا يثبتها. وإذا قدّم النص أمثلة فقط فاذكر ذلك في إجابتك، وبيّن أي دليل كان يلزم.",
+          "arz": "المثال مش دليل. «دكتور عمل كده مرة» بيوضّح الفكرة ومايثبتهاش. ولو النص جايب أمثلة بس، قول كده في إجابتك وقول كان محتاج دليل إيه."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u1.l2",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Character as the essence of virtue",
+      "ar": "الخلق جوهر الفضيلة",
+      "arz": "الخُلق جوهر الفضيلة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a prose text builds a moral argument.",
+        "Identify the writer's purpose and tone from the choices in the text.",
+        "Write a paragraph that proves a value through a person's behaviour, not through a slogan."
+      ],
+      "ar": [
+        "بيان كيف يبني النص النثري حجة أخلاقية.",
+        "تحديد غرض الكاتب ونبرته من خياراته في النص.",
+        "كتابة فقرة تثبت قيمة من خلال سلوك شخص لا من خلال شعار."
+      ],
+      "arz": [
+        "توضّح إزاي النص النثري بيبني حجة أخلاقية.",
+        "تحدد غرض الكاتب ونبرته من اختياراته في النص.",
+        "تكتب فقرة تثبت قيمة من خلال سلوك شخص مش شعار."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A moral argument in prose is built, not announced. The writer usually starts by defining the value, then shows it in a situation where it costs something, and finally draws the consequence: this is what the value is worth, and this is what happens without it. If you can mark those three moves in a text, you can summarise it in one sentence.",
+          "ar": "الحجة الأخلاقية في النثر تُبنى ولا تُعلن. يبدأ الكاتب عادةً بتعريف القيمة، ثم يعرضها في موقف يكلّف صاحبها شيئًا، ثم يستخلص النتيجة: هذا ما تستحقه القيمة، وهذا ما يحدث بدونها. وإذا استطعت تحديد هذه الحركات الثلاث في نص، أمكنك تلخيصه في جملة واحدة.",
+          "arz": "الحجة الأخلاقية في النثر بتتبني مابتتعلنش. الكاتب عادةً بيبدأ بتعريف القيمة، وبعدين يعرضها في موقف بيكلّف صاحبه حاجة، وبعدين يستخلص النتيجة: دي قيمة القيمة، وده اللي بيحصل من غيرها. ولو قدرت تحدد الحركات التلاتة دول في نص، تقدر تلخّصه في جملة واحدة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The title already tells you the argument: character is not a decoration added to virtue, it is its substance. Knowing what is right is cheap; doing it when it is inconvenient is what the word means. So look in the text for the moment of cost: a person who could lie and does not, who could stay silent and speaks, who could take credit and names someone else. That moment is the evidence the writer is using, and it is stronger than any general statement about morals.",
+          "ar": "العنوان نفسه يخبرك بالحجة: الخلق ليس زينة تُضاف إلى الفضيلة، بل هو جوهرها. فمعرفة الصواب رخيصة، وفعله حين يكون مكلفًا هو ما تعنيه الكلمة. فابحث في النص عن لحظة التكلفة: شخص يستطيع أن يكذب فلا يفعل، ويستطيع أن يصمت فيتكلم، ويستطيع أن ينسب العمل إلى نفسه فيذكر غيره. تلك اللحظة هي الدليل الذي يستخدمه الكاتب، وهي أقوى من أي عبارة عامة عن الأخلاق.",
+          "arz": "العنوان نفسه بيقولك الحجة: الخُلق مش زينة بتتحط على الفضيلة، هو جوهرها. معرفة الصح رخيصة، وعملها لما تكون مكلّفة هو اللي الكلمة معناها. فدوّر في النص على لحظة التكلفة: واحد يقدر يكدب ومايكدبش، ويقدر يسكت فيتكلم، ويقدر ينسب الشغل لنفسه فيذكر غيره. اللحظة دي هي الدليل اللي الكاتب بيستخدمه، وهي أقوى من أي كلام عام عن الأخلاق."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Purpose and tone are read from choices, not guessed from the topic. Ask: which details did the writer keep, which did they cut, and which word carries the judgement? A single adjective can tell you whether the writer is admiring, warning or mocking.",
+          "ar": "يُقرأ الغرض والنبرة من الخيارات لا من الموضوع. اسأل: أي التفاصيل أبقاها الكاتب، وأيها حذف، وأي كلمة تحمل الحكم؟ فصفة واحدة قد تخبرك هل الكاتب معجب أم محذّر أم ساخر.",
+          "arz": "الغرض والنبرة بيتقروا من الاختيارات مش من الموضوع. اسأل: أنهي تفاصيل الكاتب سابها، وأنهي شالها، وأنهي كلمة شايلة الحكم؟ صفة واحدة ممكن تقولك الكاتب معجب ولا بيحذّر ولا بيسخر."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Practice the writing move the text rewards. Instead of 'honesty is important', write: 'When the examiner left the room, two students had the answers in front of them. One copied and one closed the paper. The second student gained nothing that day and kept the only thing that could not be taken back.' The value is not named as a slogan; it is shown as a choice with a cost, and the reader draws the conclusion. That is the difference between preaching and arguing.",
+          "ar": "تدرّب على الحركة الكتابية التي يكافئها النص. فبدلًا من «الصدق مهم»، اكتب: «حين خرج المراقب من القاعة كان أمام طالبين الإجابات. أحدهما نقل والآخر أغلق الورقة. لم يكسب الثاني شيئًا في ذلك اليوم، واحتفظ بالشيء الوحيد الذي لا يمكن انتزاعه». لم تُسمَّ القيمة شعارًا، بل عُرضت اختيارًا له تكلفة، ويستخلص القارئ النتيجة. وهذا الفرق بين الوعظ والاستدلال.",
+          "arz": "اتدرّب على الحركة الكتابية اللي النص بيكافئها. بدل ما تقول «الصدق مهم»، اكتب: «لما المراقب خرج من اللجنة، كان قدام طالبين الإجابات. واحد نقل والتاني قفل الورقة. التاني مكسبش حاجة اليوم ده، وحافظ على الحاجة الوحيدة اللي مفيش حد يقدر ياخدها منه». القيمة ماتسمّتش شعار، اتعرّضت كاختيار ليه تكلفة، والقارئ بيستخلص النتيجة. وده الفرق بين الوعظ والاستدلال."
+        }
+      },
+      {
+        "id": "b5",
+        "type": "callout",
+        "tone": "note",
+        "body": {
+          "en": "A moral text is not automatically a good argument. If it only praises virtue and blames vice, it has given you a verdict without evidence. Say that plainly in an exam answer; examiners reward a judgement you can defend.",
+          "ar": "النص الأخلاقي ليس بالضرورة حجة جيدة. فإن اقتصر على مدح الفضيلة وذم الرذيلة فقد أعطاك حكمًا بلا دليل. قل ذلك صريحًا في إجابة الامتحان؛ فالمصححون يكافئون الحكم الذي تستطيع الدفاع عنه.",
+          "arz": "النص الأخلاقي مش بالضرورة حجة كويسة. لو وقف على مدح الفضيلة وذم الرذيلة يبقى أدّاك حكم من غير دليل. قول ده صريح في إجابة الامتحان؛ المصححين بيكافئوا الحكم اللي تقدر تدافع عنه."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u1.l3",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Poetry: knowledge as light",
+      "ar": "العلم نور (نص شعري)",
+      "arz": "العلم نور (نص شعري)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Read a poem in three steps: literal meaning, figurative meaning, purpose.",
+        "Identify a comparison and explain what it adds that a plain sentence would not.",
+        "Support an interpretation with words from the text."
+      ],
+      "ar": [
+        "قراءة القصيدة في ثلاث خطوات: المعنى الحرفي، والمعنى المجازي، والغرض.",
+        "تحديد المقارنة وبيان ما تضيفه عن الجملة المباشرة.",
+        "تدعيم التفسير بألفاظ من النص."
+      ],
+      "arz": [
+        "تقرا القصيدة بتلات خطوات: المعنى الحرفي، والمعنى المجازي، والغرض.",
+        "تحدد المقارنة وتقول بتضيف إيه عن الجملة المباشرة.",
+        "تدعم تفسيرك بألفاظ من النص."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A poem does not say its idea once in a plain sentence; it builds the idea out of images. The title 'knowledge is light' is already a comparison, and the poem works by making you feel what the comparison means: light shows a way, light is shared without being used up, and darkness is not fought by cursing it but by lighting something.",
+          "ar": "القصيدة لا تقول فكرتها مرة واحدة في جملة مباشرة، بل تبني الفكرة من الصور. فعنوان «العلم نور» مقارنة من البداية، والقصيدة تعمل بأن تجعلك تحسّ بما تعنيه المقارنة: فالنور يهدي الطريق، ويُشارك دون أن ينقص، والظلام لا يُحارب بلعنه بل بإشعال شيء.",
+          "arz": "القصيدة مابتقولش فكرتها مرة واحدة في جملة مباشرة، هي بتبني الفكرة من الصور. وعنوان «العلم نور» مقارنة من الأول، والقصيدة بتشتغل بأنها تخلّيك تحس المقارنة معناها إيه: النور بيهدي الطريق، وبيتشارك من غير مايقل، والضلمة مابتتحارَبش باللعن، بتتحارَب بإشعال حاجة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Three steps will carry you through almost any poem on this syllabus. First, the literal reading: what is happening on the surface, who is speaking and to whom. Second, the figurative reading: what is being compared with what, and on which point of similarity. Third, the purpose: why the poet chose this image rather than a direct statement. Skipping the first step is the most common error, because a reader who jumps to interpretation has nothing to check the interpretation against.",
+          "ar": "ثلاث خطوات تنقلك عبر معظم قصائد هذا المقرر. أولًا القراءة الحرفية: ما الذي يحدث على السطح، ومن المتكلم ولمن. ثانيًا القراءة المجازية: ما الذي يُقارن بماذا، وعلى أي وجه شبه. ثالثًا الغرض: لماذا اختار الشاعر هذه الصورة بدل التصريح. وتخطي الخطوة الأولى أكثر الأخطاء شيوعًا، لأن القارئ الذي يقفز إلى التفسير لا يجد ما يتحقق به من تفسيره.",
+          "arz": "تلات خطوات بيوصلوك لأي قصيدة في المقرر تقريبًا. الأول القراءة الحرفية: بيحصل إيه على السطح، ومين بيتكلم ولمين. التاني القراءة المجازية: إيه اللي بيتقارن بإيه، وعلى أنهي وجه شبه. التالت الغرض: ليه الشاعر اختار الصورة دي بدل ما يقولها صريحة. وتخطّي الخطوة الأولى أشهر غلطة، لأن اللي بينط للتفسير مابيبقاش عنده حاجة يتأكد بيها من تفسيره."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Ask two questions of any image: what is compared to what, and why this comparison and not another? 'Knowledge is light' carries ideas of guidance and sharing. 'Knowledge is a weapon' would carry power and conflict. The choice of image is the poet's argument.",
+          "ar": "اسأل أي صورة سؤالين: ما الذي يُقارن بماذا، ولماذا هذه المقارنة لا غيرها؟ فـ«العلم نور» يحمل معنى الهداية والمشاركة، و«العلم سلاح» يحمل معنى القوة والصراع. واختيار الصورة هو حجة الشاعر.",
+          "arz": "اسأل أي صورة سؤالين: إيه اللي بيتقارن بإيه، وليه المقارنة دي مش غيرها؟ «العلم نور» فيه هداية ومشاركة، و«العلم سلاح» فيه قوة وصراع. واختيار الصورة هو حجة الشاعر."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Here is how the three steps look on a line of our own, not from the set poem: 'I lit a lamp and the street changed its face.' Literal: someone lit a lamp at night. Figurative: the street is treated as a person with a face, so light is not only illumination but a change of mood and possibility. Purpose: to show that a small act of knowledge changes a whole shared space, not just one person. Now do the same with the poem in front of you, and quote the words that justify each step.",
+          "ar": "وهكذا تبدو الخطوات الثلاث على بيت من عندنا لا من القصيدة المقررة: «أشعلتُ مصباحًا فتغيّر وجه الشارع». حرفيًّا: شخص أشعل مصباحًا في الليل. مجازيًّا: الشارع يُعامَل كإنسان له وجه، فالنور ليس إضاءة فقط بل تغيّرًا في المزاج والاحتمالات. وغرضًا: بيان أن فعلًا صغيرًا من المعرفة يغيّر فضاءً مشتركًا كاملًا لا شخصًا واحدًا. افعل ذلك الآن مع القصيدة التي أمامك، واقتبس الألفاظ التي تبرّر كل خطوة.",
+          "arz": "وده شكل التلات خطوات على بيت من عندنا مش من القصيدة المقررة: «أشعلت مصباح فتغيّر وش الشارع». حرفيًا: واحد أشعل مصباح في الليل. مجازيًا: الشارع اتعامل كإنسان ليه وش، فالنور مش إضاءة بس، هو تغيّر في المزاج والاحتمالات. وغرضًا: يوضّح إن فعل صغير من المعرفة بيغيّر مكان مشترك كامل مش شخص واحد. اعمل كده دلوقتي مع القصيدة اللي قدامك، واقتبس الألفاظ اللي بتبرّر كل خطوة."
+        }
+      },
+      {
+        "id": "b5",
+        "type": "callout",
+        "tone": "warning",
+        "body": {
+          "en": "Do not over-read. If you claim the poet is attacking a government, a reader must be able to point to the words that say so. An interpretation that could fit any poem is not an interpretation of this one.",
+          "ar": "لا تُفرط في التفسير. فإن زعمت أن الشاعر يهاجم حكومة وجب أن يستطيع القارئ الإشارة إلى الألفاظ التي تقول ذلك. والتفسير الذي يصلح لأي قصيدة ليس تفسيرًا لهذه القصيدة.",
+          "arz": "ماتزوّدش في التفسير. لو قلت إن الشاعر بيهاجم حكومة، لازم القارئ يقدر يشاور على الألفاظ اللي بتقول كده. والتفسير اللي يمشي على أي قصيدة مش تفسير للقصيدة دي."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u2.l1",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Technology and the making of public opinion",
+      "ar": "التقنية وصناعة الرأي العام",
+      "arz": "التقنية وصناعة الرأي العام"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain three ways technology shapes what people think is important.",
+        "Detect framing by comparing two descriptions of the same event.",
+        "Apply a source check to a claim before repeating it."
+      ],
+      "ar": [
+        "بيان ثلاث طرق تشكّل بها التقنية ما يعتبره الناس مهمًّا.",
+        "كشف التأطير بمقارنة وصفين للحدث نفسه.",
+        "تطبيق فحص للمصدر على أي دعوى قبل تكرارها."
+      ],
+      "arz": [
+        "توضّح تلات طرق التقنية بتشكّل بيها اللي الناس بتشوفه مهم.",
+        "تكشف التأطير بمقارنة وصفين لنفس الحدث.",
+        "تطبّق فحص للمصدر على أي كلام قبل ما تكرره."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Public opinion is not made by one newspaper any more. It is shaped by selection, repetition and framing. Selection decides what reaches you at all: a platform that shows you one kind of story a hundred times is not lying, and it is not showing you the world either. Repetition makes frequency feel like truth, because a claim heard twenty times is easier to accept than a claim heard once. Framing decides which words carry the meaning: 'a crowd gathered' and 'a mob formed' describe one event and produce two opinions.",
+          "ar": "لم يعد الرأي العام يُصنع بصحيفة واحدة. بل يصنعه الاختيار والتكرار والتأطير. فالاختيار يحدد ما يصل إليك أصلًا: فمنصة تعرض لك نوعًا واحدًا من الأخبار مئة مرة لا تكذب، ولا تعرض عليك العالم أيضًا. والتكرار يجعل الشيوع يبدو حقيقة، لأن دعوى تُسمع عشرين مرة أسهل قبولًا من دعوى تُسمع مرة. والتأطير يحدد الكلمات التي تحمل المعنى: «تجمّع حشد» و«تشكّل غوغاء» يصفان حدثًا واحدًا وينتجان رأيين.",
+          "arz": "الرأي العام مابقاش بيتعمل بجريدة واحدة. بيعمله الاختيار والتكرار والتأطير. الاختيار بيحدد اللي بيوصلك أصلًا: منصة بتوريك نوع واحد من الأخبار مية مرة مابتكدبش، وبرضه مابتوريكش الدنيا. والتكرار بيخلّي الشيوع يبان حقيقة، لأن كلام بتسمعه عشرين مرة أسهل تقبله من كلام بتسمعه مرة. والتأطير بيحدد الكلمات اللي شايلة المعنى: «ناس اتجمعت» و«غوغاء اتشكلت» بيوصفوا حدث واحد وبيطلّعوا رأيين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The skill that protects you is small and it can be practised in a minute. When a claim reaches you, ask: who is speaking, what do they gain if I believe it, what would the same event look like described by the other side, and what is missing? Then ask the question examiners love: is this a fact, an opinion, or a prediction? A fact can be checked, an opinion can be argued, and a prediction can only be waited for.",
+          "ar": "المهارة التي تحميك صغيرة ويمكن التدرّب عليها في دقيقة. حين تصل إليك دعوى اسأل: من يتكلم، وماذا يكسب إن صدّقته، وكيف يبدو الحدث نفسه لو وصفه الطرف الآخر، وما الذي ينقص؟ ثم اسأل السؤال الذي يحبه المصححون: هل هذا حقيقة أم رأي أم تنبؤ؟ فالحقيقة يمكن التحقق منها، والرأي يمكن الجدال فيه، والتنبؤ لا يُنتظر إلا حدوثه.",
+          "arz": "المهارة اللي بتحميك صغيرة وتقدر تتدرّب عليها في دقيقة. لما يوصلك كلام اسأل: مين بيتكلم، وبيكسب إيه لو صدّقته، والحدث نفسه هيبان إزاي لو الطرف التاني وصفه، وإيه الناقص؟ وبعدين اسأل السؤال اللي المصححين بيحبوه: ده حقيقة ولا رأي ولا توقع؟ الحقيقة ممكن نتأكد منها، والرأي ممكن نتناقش فيه، والتوقع مفيش غير إننا نستناه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The fastest question in media literacy: who benefits if I believe this? If the answer is the person telling you, slow down. If nobody in particular benefits and the claim is checkable, it may simply be information.",
+          "ar": "أسرع سؤال في التربية الإعلامية: من يستفيد إن صدّقت هذا؟ فإن كان المستفيد هو من يخبرك فتأنَّ. وإن لم يستفد أحد بعينه وكانت الدعوى قابلة للتحقق فقد تكون مجرد معلومة.",
+          "arz": "أسرع سؤال في التربية الإعلامية: مين اللي بيستفيد لو صدّقت الكلام ده؟ لو المستفيد هو اللي بيقولك، خد وقتك. ولو مفيش حد بعينه مستفيد والكلام ممكن نتأكد منه، يبقى يمكن يكون معلومة عادية."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Try it on one sentence: 'Experts say students study less than they did ten years ago.' Who are the experts, and in what field? What is being measured, hours or material covered? Compared with which ten years ago, in which country? Nothing in the sentence is checkable as written, and that is the point. A sentence built to be repeated is not built to be checked, and a reader who asks for the missing details has already done the work the sentence was designed to prevent.",
+          "ar": "جرّبها على جملة واحدة: «يقول الخبراء إن الطلاب يدرسون أقل مما كانوا قبل عشر سنوات». من هؤلاء الخبراء وفي أي تخصص؟ وما الذي يُقاس: الساعات أم المادة المدرّسة؟ ومقارنة بأي عشر سنوات وفي أي بلد؟ لا شيء في الجملة قابل للتحقق كما هي مكتوبة، وهذا هو المقصود. فالجملة المصممة للتكرار ليست مصممة للتحقق، والقارئ الذي يطلب التفاصيل الناقصة أنجز العمل الذي صُمّمت الجملة لمنعه.",
+          "arz": "جرّبها على جملة واحدة: «الخبراء بيقولوا إن الطلبة بيدرسوا أقل من عشر سنين فاتوا». مين الخبراء دول وفي أنهي تخصص؟ وبيتقاس إيه: الساعات ولا المادة؟ ومقارنة بأنهي عشر سنين وفي أنهي بلد؟ مفيش حاجة في الجملة ممكن نتأكد منها زي ما هي مكتوبة، وده بالظبط المقصود. الجملة اللي معمولة تتكرر مش معمولة تتحقق، والقارئ اللي بيطلب التفاصيل الناقصة عمل الشغل اللي الجملة معمولة عشان تمنعه."
+        }
+      },
+      {
+        "id": "b5",
+        "type": "callout",
+        "tone": "warning",
+        "body": {
+          "en": "Popularity is not evidence. A post shared a million times has been repeated, not checked. In an exam answer, distinguish between 'many people say' and 'the evidence shows'; mixing them costs marks.",
+          "ar": "الشيوع ليس دليلًا. فمنشور تُركّبه مليون مرة قد تكرّر لا تُحقّق. وميّز في إجابة الامتحان بين «يقول كثيرون» و«يُظهر الدليل»، فالخلط بينهما يكلّفك درجات.",
+          "arz": "الانتشار مش دليل. بوست اتعمله شير مليون مرة اتكرر مااتحققش. وفرّق في إجابة الامتحان بين «ناس كتير بتقول» و«الدليل بيقول»، والخلط بينهم بيكلّفك درجات."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u2.l2",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Between taste and reason",
+      "ar": "بين الذوق والعقل",
+      "arz": "بين الذوق والعقل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish a preference from a judgement that others can examine.",
+        "Build an evaluation using a criterion and evidence.",
+        "Recognise when a text replaces argument with admiration."
+      ],
+      "ar": [
+        "التمييز بين التفضيل الشخصي والحكم القابل للفحص من الآخرين.",
+        "بناء تقييم باستخدام معيار ودليل.",
+        "كشف النص الذي يستبدل الاستدلال بالإعجاب."
+      ],
+      "arz": [
+        "تفرّق بين الذوق الشخصي والحكم اللي غيرك يقدر يفحصه.",
+        "تبني تقييم بمعيار ودليل.",
+        "تكشف النص اللي بيستبدل الاستدلال بالإعجاب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Taste is what you like. A judgement is what you can defend. The two are not enemies: taste gives you the first response, and reason turns it into something another person can examine. 'I liked it' ends a conversation; 'it works because the ending answers the question the opening raised' invites one.",
+          "ar": "الذوق ما تحبه، والحكم ما تستطيع الدفاع عنه. وهما ليسا عدوين: فالذوق يمنحك الاستجابة الأولى، والعقل يحوّلها إلى شيء يستطيع غيرك فحصه. فقول «أعجبني» ينهي الحديث، وقول «هو ناجح لأن الخاتمة أجابت عن السؤال الذي طرحته البداية» يدعو إلى حديث.",
+          "arz": "الذوق هو اللي بتحبه، والحكم هو اللي تقدر تدافع عنه. والاتنين مش أعداء: الذوق بيديك أول إحساس، والعقل بيحوّله لحاجة غيرك يقدر يفحصها. «عجبني» بتقفل الكلام، و«نجح لأن النهاية جاوبت على السؤال اللي البداية طرحته» بتفتح كلام."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A defensible evaluation has three parts: a criterion, evidence from the work, and a conclusion that follows. The criterion is what you are judging by, and it must be stated, because a reader cannot check a standard you kept hidden. 'It is good because it is realistic' is not a judgement until you say which details make it realistic and why realism is the standard you chose.",
+          "ar": "التقييم القابل للدفاع ثلاثة أجزاء: معيار، ودليل من العمل، ونتيجة تتبع. والمعيار هو ما تحكم به، ولا بد من ذكره، لأن القارئ لا يستطيع فحص معيار أخفيته. فقول «هو جيد لأنه واقعي» ليس حكمًا حتى تبيّن أي التفاصيل تجعله واقعيًّا ولماذا اخترت الواقعية معيارًا.",
+          "arz": "التقييم اللي تقدر تدافع عنه تلات أجزاء: معيار، ودليل من العمل، ونتيجة بتتبع. المعيار هو اللي بتحكم بيه، ولازم تقوله، لأن القارئ مش هيقدر يفحص معيار مخبّيه. «حلو لأنه واقعي» مش حكم لحد ما تقول أنهي تفاصيل بتخلّيه واقعي وليه اخترت الواقعية معيار."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "If a sentence can be answered with 'that is your opinion' and nothing more, it was a preference. Add a criterion and evidence and it becomes a judgement, which is what a written answer is asking for.",
+          "ar": "إذا كانت الجملة يمكن الرد عليها بـ«هذا رأيك» ولا شيء أكثر فهي تفضيل. أضف معيارًا ودليلًا تصبح حكمًا، وهو ما تطلبه الإجابة المكتوبة.",
+          "arz": "لو الجملة ممكن حد يرد عليها بـ«ده رأيك» ومفيش أكتر، تبقى تفضيل. زوّد معيار ودليل تبقى حكم، وده اللي الإجابة المكتوبة بتطلبه."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Watch for the substitution that weakens most student writing: admiration offered in place of argument. 'The writer's style is beautiful and his ideas are deep' contains no evidence at all. Replace it with something a reader can check: 'the writer uses one short sentence after every long one, so the reader is stopped at the point he wants emphasised.' Same praise, now supported.",
+          "ar": "احذر الاستبدال الذي يضعف معظم كتابة الطلاب: إعجاب يُقدَّم بدل الاستدلال. فقول «أسلوب الكاتب جميل وأفكاره عميقة» لا يحوي دليلًا أصلًا. استبدله بما يستطيع القارئ فحصه: «يستخدم الكاتب جملة قصيرة بعد كل جملة طويلة، فيتوقف القارئ عند النقطة التي يريد التأكيد عليها». الثناء نفسه، لكنه مدعوم الآن.",
+          "arz": "خد بالك من الاستبدال اللي بيضعّف كتابة معظم الطلبة: إعجاب بيتقدّم بدل الاستدلال. «أسلوب الكاتب جميل وأفكاره عميقة» مفيش فيها دليل خالص. بدّلها بحاجة القارئ يقدر يفحصها: «الكاتب بيستخدم جملة قصيرة بعد كل جملة طويلة، فالقارئ بيقف عند النقطة اللي عايز يأكد عليها». نفس المدح، بس بقى مدعوم."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u2.l3",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Poetry: the weight of a word and guarding the tongue",
+      "ar": "أثر الكلمة وحفظ اللسان (نص شعري)",
+      "arz": "أثر الكلمة وحفظ اللسان (نص شعري)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a poem makes speech itself the subject.",
+        "Identify hyperbole and say what it achieves.",
+        "Link the poem's images to its moral claim."
+      ],
+      "ar": [
+        "بيان كيف تجعل القصيدة الكلام نفسه موضوعًا لها.",
+        "تحديد المبالغة وبيان ما تحققه.",
+        "ربط صور القصيدة بدعواها الأخلاقية."
+      ],
+      "arz": [
+        "توضّح إزاي القصيدة بتخلّي الكلام نفسه هو الموضوع.",
+        "تحدد المبالغة وتقول بتعمل إيه.",
+        "تربط صور القصيدة بدعواها الأخلاقية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "This poem takes something invisible and makes it physical. A word leaves the mouth and cannot be brought back, so the poem treats speech as an act with consequences rather than as air. That is why the images matter: a word compared to a wound, a fire or a seed is not decoration, it is an argument that speech does something in the world.",
+          "ar": "تأخذ هذه القصيدة شيئًا غير مرئي وتجعله ماديًّا. فالكلمة تخرج من الفم ولا يمكن استعادتها، فتعامل القصيدة الكلام فعلًا له نتائج لا هواءً. ولهذا تهم الصور: فكلمة تُشبَّه بجرح أو بنار أو ببذرة ليست زينة، بل حجة على أن الكلام يفعل شيئًا في العالم.",
+          "arz": "القصيدة دي بتاخد حاجة مش باينة وتخلّيها ملموسة. الكلمة بتطلع من البق ومفيش طريقة ترجّعها، فالقصيدة بتعامل الكلام كفعل ليه نتايج مش هوا. وعشان كده الصور مهمة: كلمة بتتشبّه بجرح أو بنار أو ببذرة مش زينة، دي حجة إن الكلام بيعمل حاجة في الدنيا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Hyperbole is the tool such poems use most. When the poet says a word can kill or revive, the statement is not literally true and is not meant to be. It compresses a real effect into a vivid image so the reader feels the weight. Your job is to name the exaggeration, then say what truth it is carrying, and then check that the poem supports that truth elsewhere and not only in one line.",
+          "ar": "المبالغة هي الأداة التي تستخدمها مثل هذه القصائد أكثر من غيرها. فحين يقول الشاعر إن كلمة قد تقتل أو تحيي، فالقول ليس صحيحًا حرفيًّا ولا يُقصد به ذلك. إنه يضغط أثرًا حقيقيًّا في صورة بليغة ليشعر القارئ بالثقل. ومهمتك أن تسمّي المبالغة، ثم تقول أي حقيقة تحملها، ثم تتحقق أن القصيدة تدعم تلك الحقيقة في أكثر من موضع لا في بيت واحد.",
+          "arz": "المبالغة هي الأداة اللي قصائد زي دي بتستخدمها أكتر. لما الشاعر يقول إن كلمة ممكن تقتل أو تحيي، الكلام مش صح حرفيًا ومش المقصود يكون كده. هو بيضغط أثر حقيقي في صورة قوية عشان القارئ يحس بالثقل. وشغلتك إنك تسمّي المبالغة، وبعدين تقول شايلة أنهي حقيقة، وبعدين تتأكد إن القصيدة بتدعم الحقيقة دي في أكتر من مكان مش في بيت واحد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "For any rhetorical device, answer three questions in order: what is it called, what does it do to the reader, and what does it prove about the poet's idea? Naming the device alone earns a mark; the other two earn the rest.",
+          "ar": "لأي أداة بلاغية أجب عن ثلاثة أسئلة بالترتيب: ما اسمها، وما تفعله بالقارئ، وما تثبته عن فكرة الشاعر؟ تسمية الأداة وحدها تكسب درجة، والباقي يكسب البقية.",
+          "arz": "لأي أداة بلاغية جاوب على تلات أسئلة بالترتيب: اسمها إيه، وبتعمل إيه في القارئ، وبتثبت إيه عن فكرة الشاعر؟ تسمية الأداة لوحدها بتجيب درجة، والباقي بيجيب الباقي."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Then the poem turns from description to obligation: if a word can do that, then guarding the tongue is not politeness but protection. Notice the shift in grammatical person, from describing what words do to addressing the reader about what to do. That shift is where a poem of description becomes a poem of instruction, and identifying it is often the difference between a summary and an analysis.",
+          "ar": "ثم تنتقل القصيدة من الوصف إلى الإلزام: فإن كانت الكلمة تفعل ذلك، فحفظ اللسان ليس مجاملة بل حماية. لاحظ التحول في ضمير الخطاب، من وصف ما تفعله الكلمات إلى مخاطبة القارئ بما ينبغي أن يفعل. وهذا التحول هو حيث تتحول قصيدة الوصف إلى قصيدة توجيه، وتحديده غالبًا هو الفرق بين التلخيص والتحليل.",
+          "arz": "وبعدها القصيدة بتنتقل من الوصف للإلزام: لو الكلمة بتعمل كده، يبقى حفظ اللسان مش مجاملة، ده حماية. خد بالك من التحول في ضمير الخطاب، من وصف اللي الكلمات بتعمله لمخاطبة القارئ باللي لازم يعمله. والتحول ده هو اللي بيخلّي قصيدة الوصف تبقى قصيدة توجيه، وتحديده غالبًا هو الفرق بين التلخيص والتحليل."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u3.l1",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Human rights between the universal and the particular",
+      "ar": "حقوق الإنسان بين العالمية والخصوصية",
+      "arz": "حقوق الإنسان بين العالمية والخصوصية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Define both terms before comparing them.",
+        "Set out two positions fairly, with a common criterion.",
+        "Spot a straw man in an argument about culture and rights."
+      ],
+      "ar": [
+        "تعريف المصطلحين قبل المقارنة بينهما.",
+        "عرض موقفين عرضًا منصفًا بمعيار مشترك.",
+        "كشف المغالطة في حجة عن الثقافة والحقوق."
+      ],
+      "arz": [
+        "تعرّف المصطلحين قبل ما تقارن.",
+        "تعرض موقفين عرض منصف بمعيار مشترك.",
+        "تكشف المغالطة في حجة عن الثقافة والحقوق."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A comparison question is not answered by choosing a side first. It is answered by defining the terms, choosing a criterion, and then testing both positions against it. 'Universal' means a right claimed for every person regardless of state or culture. 'Particular' means a right or a practice understood within a specific community's history and values. Those are definitions, and the argument starts after them, not before.",
+          "ar": "لا يُجاب عن سؤال المقارنة باختيار طرف أولًا، بل بتعريف المصطلحين واختيار معيار ثم اختبار الموقفين به. فـ«العالمية» تعني حقًّا يُطالب به لكل إنسان بصرف النظر عن الدولة أو الثقافة، و«الخصوصية» تعني حقًّا أو ممارسة تُفهم داخل تاريخ جماعة بعينها وقيمها. هذه تعريفات، والحجة تبدأ بعدها لا قبلها.",
+          "arz": "سؤال المقارنة مابيتجاوبش بإنك تختار طرف الأول، بيتجاوب بتعريف المصطلحين واختيار معيار وبعدين تختبر الموقفين بيه. «العالمية» معناها حق بيتطالب بيه لكل إنسان مهما كانت دولته أو ثقافته، و«الخصوصية» معناها حق أو ممارسة بتتفهم جوه تاريخ جماعة معينة وقيمها. دي تعريفات، والحجة بتبدأ بعدها مش قبلها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The most common failure in this kind of writing is the straw man: describing the opposing position in its weakest form so it is easy to knock down. 'They want to impose foreign values' is a straw man if the other side actually argues for a minimum standard that every state can be held to. Fair comparison means stating the other position as its holder would state it, then answering that.",
+          "ar": "أكثر ما يفشل في هذا النوع من الكتابة هو «الرجل القش»: وصف الموقف المخالف في أضعف صوره ليسهل إسقاطه. فقول «يريدون فرض قيم أجنبية» رجل قش إذا كان الطرف الآخر يحتج فعلًا بحد أدنى يمكن محاسبة كل دولة عليه. والمقارنة المنصفة تعني عرض الموقف الآخر كما يعرضه صاحبه، ثم الرد على ذلك.",
+          "arz": "أكتر حاجة بتفشل في الكتابة دي هي «الرجل القش»: توصف الموقف المخالف في أضعف صورة عشان يسهل تسقيطه. «عايزين يفرضوا قيم أجنبية» دي رجل قش لو الطرف التاني بيحتج فعليًا بحد أدنى كل دولة تتسأل عليه. والمقارنة المنصفة معناها تعرض الموقف التاني زي ما صاحبه بيعرضه، وبعدين ترد على ده."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Before you write a comparison, write the criterion as a question. 'Does this position protect the weakest person in the community?' is a criterion you can test. 'Which side is right?' is not a criterion; it is the conclusion you have not reached yet.",
+          "ar": "قبل أن تكتب مقارنة اكتب المعيار في صورة سؤال: «هل يحمي هذا الموقف أضعف فرد في الجماعة؟» معيار قابل للاختبار. أما «أي الطرفين على حق؟» فليس معيارًا بل نتيجة لم تصل إليها بعد.",
+          "arz": "قبل ما تكتب مقارنة اكتب المعيار في شكل سؤال: «الموقف ده بيحمي أضعف واحد في الجماعة؟» ده معيار ممكن نختبره. أما «مين الطرف الصح؟» فده مش معيار، ده نتيجة لسه مأوصلتلهاش."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A worked shape: 'Both positions agree that a person must not be tortured; they disagree about who may define the exception. On the universal reading, the exception cannot be left to the state, because the state is the party that might torture. On the particular reading, standards should come from the community's own tradition. Tested against the criterion of protecting the weakest person, the first position is stronger here, because the second leaves the victim's protection to the authority the victim fears.' That is a comparison, not a verdict announced in advance.",
+          "ar": "شكل عملي: «يتفق الموقفان على أن الإنسان لا يُعذَّب، ويختلفان في من يحدد الاستثناء. ففي القراءة العالمية لا يمكن ترك الاستثناء للدولة، لأن الدولة هي الطرف الذي قد يعذّب. وفي القراءة الخصوصية ينبغي أن تأتي المعايير من تراث الجماعة نفسه. وباختبارهما بمعيار حماية أضعف فرد يكون الموقف الأول أقوى هنا، لأن الثاني يترك حماية الضحية للسلطة التي تخشاها الضحية». تلك مقارنة لا حكمًا معلنًا سلفًا.",
+          "arz": "شكل عملي: «الموقفين متفقين إن الإنسان مايتعذّبش، ومختلفين في مين يحدد الاستثناء. في القراءة العالمية الاستثناء ماينفعش يتساب للدولة، لأن الدولة هي الطرف اللي ممكن يعذّب. وفي القراءة الخصوصية المعايير تيجي من تراث الجماعة نفسها. ولو اختبرناهم بمعيار حماية أضعف واحد، الموقف الأول أقوى هنا، لأن التاني بيسيب حماية الضحية للسلطة اللي الضحية خايفة منها». دي مقارنة مش حكم معلن من الأول."
+        }
+      },
+      {
+        "id": "b5",
+        "type": "callout",
+        "tone": "warning",
+        "body": {
+          "en": "Do not let the two words do the work. 'Universal' does not mean Western, and 'particular' does not mean backward. If your answer depends on that equivalence, it has replaced analysis with a slogan, and a careful reader will notice.",
+          "ar": "لا تدع الكلمتين تقومان بالعمل. فـ«العالمية» لا تعني الغربية، و«الخصوصية» لا تعني التخلف. فإن كانت إجابتك تعتمد على هذه المعادلة فقد استبدلت التحليل بشعار، وسيلاحظ ذلك قارئ متأنٍّ.",
+          "arz": "ماتسيبش الكلمتين يعملوا الشغل. «العالمية» مش معناها غربي، و«الخصوصية» مش معناها متخلف. لو إجابتك قايمة على المعادلة دي تبقى بدّلت التحليل بشعار، والقارئ المتأني هيلاحظ."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u3.l2",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Intellectual freedom",
+      "ar": "الحرية الفكرية",
+      "arz": "الحرية الفكرية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish freedom of thought from freedom of expression.",
+        "State a limit on expression without destroying the principle.",
+        "Argue a position on a contested case using evidence and a stated criterion."
+      ],
+      "ar": [
+        "التمييز بين حرية الفكر وحرية التعبير.",
+        "تحديد حد للتعبير دون هدم المبدأ.",
+        "الدفاع عن موقف في قضية خلافية بالدليل والمعيار المعلن."
+      ],
+      "arz": [
+        "تفرّق بين حرية الفكر وحرية التعبير.",
+        "تحدد حد للتعبير من غير ما تهدم المبدأ.",
+        "تدافع عن موقف في قضية خلافية بالدليل والمعيار المعلن."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Freedom of thought is internal and cannot be policed: no authority can inspect what you privately conclude. Freedom of expression is external and can be regulated, because it acts on other people. Confusing the two produces bad arguments in both directions: treating an opinion as if it were an action, or treating an action as if it were only an opinion.",
+          "ar": "حرية الفكر داخلية لا يمكن ضبطها: فلا سلطة تفحص ما تخلص إليه في نفسك. وحرية التعبير خارجية يمكن تنظيمها لأنها تؤثر في الآخرين. والخلط بينهما ينتج حججًا فاسدة في الاتجاهين: معاملة الرأي كأنه فعل، أو معاملة الفعل كأنه مجرد رأي.",
+          "arz": "حرية الفكر داخلية ومفيش حد يقدر يضبطها: مفيش سلطة تفحص اللي بتوصل له في نفسك. وحرية التعبير خارجية وممكن تتنظم لأنها بتأثر في الناس. والخلط بينهم بيعمل حجج فاسدة في الاتجاهين: تعامل الرأي كأنه فعل، أو تعامل الفعل كأنه مجرد رأي."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A limit that does not destroy the principle is stated narrowly and with a reason. 'Speech that directly incites violence against an identified person or group' is narrow, and the reason is that it converts speech into a plan of harm. 'Speech that offends' is broad, and it would let any listener close any argument. The test is whether the limit can be applied by a judge without deciding which ideas are true.",
+          "ar": "الحد الذي لا يهدم المبدأ يُصاغ ضيقًا ولسبب. فقول «الكلام الذي يحرض مباشرة على العنف ضد شخص أو جماعة محددة» حد ضيق، وسببه أنه يحوّل الكلام إلى خطة أذى. أما «الكلام الجارح» فحد واسع، ويتيح لأي مستمع إغلاق أي حجة. والاختبار هو: هل يستطيع قاضٍ تطبيق الحد دون أن يقرر أي الأفكار صحيح؟",
+          "arz": "الحد اللي مابيهدش المبدأ بيتصاغ ضيق وبسبب. «الكلام اللي بيحرض على طول على العنف ضد شخص أو جماعة محددة» حد ضيق، وسببه إنه بيحوّل الكلام لخطة أذى. أما «الكلام الجارح» فحد واسع، وبيسمح لأي حد يسمع يقفل أي كلام. والاختبار هو: قاضي يقدر يطبّق الحد من غير ما يقرر أنهي أفكار صح؟"
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In a debate answer, state the principle, then the limit, then the reason the limit does not swallow the principle. Three sentences, in that order, will score better than a page of indignation.",
+          "ar": "في إجابة المناظرة، اذكر المبدأ ثم الحد ثم سبب عدم ابتلاع الحد للمبدأ. ثلاث جمل بهذا الترتيب أفضل من صفحة من الغضب.",
+          "arz": "في إجابة المناظرة، قول المبدأ وبعدين الحد وبعدين سبب إن الحد مايبلعش المبدأ. تلات جمل بالترتيب ده أحسن من صفحة زعل."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Apply it to a real dispute from the unit: a student publishes a claim that a famous scientist faked his results. If the claim is evidence-based, restricting it is an attack on the principle, and the scientist's reputation is protected by answering the evidence, not by silencing it. If the claim is a fabricated screenshot, it is not an opinion but a false statement of fact, and the limit applies to the fabrication, not to the criticism.",
+          "ar": "طبّق ذلك على خلاف واقعي من الوحدة: طالب ينشر زعمًا بأن عالمًا شهيرًا زوّر نتائجه. فإن كان الزعم مبنيًّا على دليل، فمنعه هجوم على المبدأ، وتُحمى سمعة العالم بالرد على الدليل لا بإسكاته. وإن كان الزعم صورة مفبركة، فهو ليس رأيًا بل قولًا كاذبًا في واقعة، ويُطبَّق الحد على التلفيق لا على النقد.",
+          "arz": "طبّق ده على خلاف واقعي من الوحدة: طالب بينشر كلام إن عالم مشهور زوّر نتايجه. لو الكلام مبني على دليل، فمنعه هجوم على المبدأ، وسمعة العالم بتتحمي بالرد على الدليل مش بإسكاته. ولو الكلام صورة مفبركة، فده مش رأي، ده كلام كدب في واقعة، والحد بيتطبق على التلفيق مش على النقد."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u3.l3",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u3",
+    "sortOrder": 3,
+    "title": {
+      "en": "Poetry: 'O my brother, the human being'",
+      "ar": "يا أخي الإنسان (نص شعري)",
+      "arz": "يا أخي الإنسان (نص شعري)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain what direct address does in a poem.",
+        "Identify repetition and say what it builds.",
+        "Turn an emotional response into a supported reading."
+      ],
+      "ar": [
+        "بيان ما يفعله النداء المباشر في القصيدة.",
+        "تحديد التكرار وبيان ما يبنيه.",
+        "تحويل الاستجابة الانفعالية إلى قراءة مدعومة."
+      ],
+      "arz": [
+        "توضّح النداء المباشر بيعمل إيه في القصيدة.",
+        "تحدد التكرار وتقول بيبني إيه.",
+        "تحوّل الإحساس لقراءة مدعومة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The title is already a device. Addressing 'my brother, the human being' makes every reader a relative before a single argument is made. Direct address in poetry does two things at once: it creates intimacy, and it creates obligation, because a person you have been told is your brother is harder to ignore than a stranger in the abstract.",
+          "ar": "العنوان نفسه أداة. فمناداة «يا أخي الإنسان» تجعل كل قارئ قريبًا قبل أن تُقدَّم حجة واحدة. والنداء المباشر في الشعر يفعل أمرين معًا: يخلق حميمية، ويخلق إلزامًا، لأن من قيل لك إنه أخوك أصعب تجاهلًا من غريب مجرّد.",
+          "arz": "العنوان نفسه أداة. نداء «يا أخي الإنسان» بيخلّي كل قارئ قريب قبل ما تتقال حجة واحدة. والنداء المباشر في الشعر بيعمل حاجتين مع بعض: بيعمل قرب، وبيعمل إلزام، لأن اللي اتقالك إنه أخوك صعب تتجاهله أكتر من واحد غريب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Repetition is the second device. A phrase repeated at the start of successive lines (anaphora) builds pressure: each return makes the claim harder to set aside, and the reader begins to expect the next one. Repetition in a poem is never only emphasis; it is structure, and it tells you which idea the poem cannot leave alone.",
+          "ar": "التكرار هو الأداة الثانية. فالعبارة المتكررة في بداية أبيات متتابعة (الترديد) تبني ضغطًا: كل عودة تجعل الدعوى أصعب في التجاهل، ويبدأ القارئ في توقّع التالية. والتكرار في القصيدة ليس تأكيدًا فقط، بل بنية، وهو يخبرك بالفكرة التي لا يستطيع النص تركها.",
+          "arz": "التكرار هو الأداة التانية. العبارة اللي بتتكرر في أول أبيات ورا بعض (الترديد) بتبني ضغط: كل رجعة بتخلّي الدعوى أصعب في التجاهل، والقارئ بيبدأ يتوقع اللي جاي. والتكرار في القصيدة مش تأكيد بس، ده بنية، وبيقولك الفكرة اللي النص مش قادر يسيبها."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When a poem moves you, write down the line that did it before you write anything else. Emotion is a good starting point and a poor answer. The line is the evidence; the emotion is what the evidence produced in you.",
+          "ar": "حين تؤثر فيك قصيدة فاكتب البيت الذي فعل ذلك قبل أن تكتب أي شيء آخر. الانفعال بداية جيدة وإجابة رديئة. البيت هو الدليل، والانفعال ما أنتجه الدليل فيك.",
+          "arz": "لما قصيدة تأثر فيك، اكتب البيت اللي عمل كده قبل ما تكتب أي حاجة تانية. الإحساس بداية كويسة وإجابة وحشة. البيت هو الدليل، والإحساس هو اللي الدليل عمله فيك."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A supported reading of the title, as a model: 'The vocative makes the reader a participant rather than an observer, and calling him a brother sets a standard the poem then holds him to: if you accept the address, you have accepted the obligation. The poem does not need to prove that all people are equal, because the grammar of the title has already assumed it.' Notice that the interpretation quotes the text and then argues from it, rather than announcing a moral.",
+          "ar": "قراءة مدعومة للعنوان كنموذج: «النداء يجعل القارئ مشاركًا لا مراقبًا، وتسميته أخًا تضع معيارًا يحاسبه النص عليه: فإن قبلت النداء فقد قبلت الإلزام. ولا تحتاج القصيدة إلى إثبات أن الناس جميعًا متساوون، لأن نحو العنوان افترض ذلك سلفًا». لاحظ أن التفسير يقتبس النص ثم يستدل منه، بدلًا من إعلان حكمة.",
+          "arz": "قراءة مدعومة للعنوان كنموذج: «النداء بيخلّي القارئ مشارك مش مراقب، وتسميته أخ بتحط معيار النص بيحاسبه عليه: لو قبلت النداء تبقى قبلت الإلزام. والقصيدة مش محتاجة تثبت إن الناس كلهم متساويين، لأن نحو العنوان افترض ده من الأول». خد بالك إن التفسير بيقتبس النص وبعدين يستدل منه، بدل ما يعلن حكمة."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u3.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

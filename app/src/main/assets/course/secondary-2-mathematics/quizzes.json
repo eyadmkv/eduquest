@@ -1,0 +1,986 @@
+[
+  {
+    "id": "math.sec2.u1.l1.quiz",
+    "lessonId": "math.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the correct first step in proving directly that if n is odd then n squared is odd?",
+          "ar": "ما الخطوة الأولى الصحيحة في البرهان المباشر على أن مربع العدد الفردي فردي؟",
+          "arz": "إيه أول خطوة صح في البرهان المباشر إن مربع الفردي فردي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Assume n squared is even.",
+              "ar": "افترض أن n² زوجي.",
+              "arz": "افترض إن n² زوجي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Write n = 2k + 1 for some integer k.",
+              "ar": "اكتب n = 2k + 1 لعدد صحيح k.",
+              "arz": "اكتب n = 2k + 1 لعدد صحيح k."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Test n = 3 and n = 5.",
+              "ar": "اختبر n = 3 و n = 5.",
+              "arz": "جرّب n = 3 و n = 5."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Assume n = 2k.",
+              "ar": "افترض أن n = 2k.",
+              "arz": "افترض إن n = 2k."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A direct proof begins from the hypothesis. 'n is odd' means n = 2k + 1 by definition, and the rest follows by algebra.",
+          "ar": "البرهان المباشر يبدأ من الفرض. و«n فردي» تعني بحسب التعريف n = 2k + 1، والباقي يتبع جبريًّا.",
+          "arz": "البرهان المباشر بيبدأ من الفرض. و«n فردي» معناها بحسب التعريف n = 2k + 1، والباقي بيتبع جبريًا."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which single statement refutes 'every prime number is odd'?",
+          "ar": "أي عبارة واحدة تنقض «كل عدد أولي فردي»؟",
+          "arz": "أنهي عبارة واحدة تنقض «كل عدد أولي فردي»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 is prime and odd.",
+              "ar": "٣ أولي وفردي.",
+              "arz": "٣ أولي وفردي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2 is prime and even.",
+              "ar": "٢ أولي وزوجي.",
+              "arz": "٢ أولي وزوجي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "9 is odd and not prime.",
+              "ar": "٩ فردي وغير أولي.",
+              "arz": "٩ فردي ومش أولي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "All primes are greater than 1.",
+              "ar": "كل الأعداد الأولية أكبر من ١.",
+              "arz": "كل الأعداد الأولية أكبر من ١."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One counterexample is enough to refute a universal statement, and 2 is the only even prime, so it does the job.",
+          "ar": "مثال مضاد واحد يكفي لنقض عبارة كلية، والعدد 2 هو الأولي الزوجي الوحيد، فهو يكفي.",
+          "arz": "مثال مضاد واحد بيكفي لنقض عبارة كلية، والعدد 2 هو الأولي الزوجي الوحيد، فهو بيكفي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does a proof by contradiction that root 2 is irrational begin?",
+          "ar": "كيف يبدأ البرهان بالتناقض على أن جذر 2 عدد غير نسبي؟",
+          "arz": "برهان التناقض إن جذر 2 غير نسبي بيبدأ إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Assume root 2 is irrational.",
+              "ar": "افترض أن جذر 2 غير نسبي.",
+              "arz": "افترض إن جذر 2 غير نسبي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Assume root 2 = a/b where a and b are integers with no common factor.",
+              "ar": "افترض أن جذر 2 = a/b حيث a و b عددان صحيحان لا عامل مشترك بينهما.",
+              "arz": "افترض إن جذر 2 = a/b حيث a و b عددين صحيحين مفيش عامل مشترك بينهم."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Calculate root 2 on a calculator.",
+              "ar": "احسب جذر 2 بالآلة الحاسبة.",
+              "arz": "احسب جذر 2 بالآلة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Show that root 2 is about 1.414.",
+              "ar": "بيّن أن جذر 2 يقارب 1.414.",
+              "arz": "وضّح إن جذر 2 حوالي 1.414."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The proof assumes the opposite of the claim, in the strongest form: a fraction in lowest terms. The contradiction comes from showing that a and b must share a factor.",
+          "ar": "يفترض البرهان نقيض الدعوى في أقوى صورها: كسر في أبسط صورة. ويأتي التناقض من إثبات أن a و b لا بد أن يشتركا في عامل.",
+          "arz": "البرهان بيفترض عكس الدعوى في أقوى صورة: كسر في أبسط صورة. والتناقض بييجي من إثبات إن a و b لازم يشتركوا في عامل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u1.l2.quiz",
+    "lessonId": "math.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement is false and needs a counterexample?",
+          "ar": "أي العبارات الآتية خاطئة وتحتاج مثالًا مضادًّا؟",
+          "arz": "أنهي عبارة غلط ومحتاجة مثال مضاد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The sum of two even integers is even.",
+              "ar": "مجموع عددين زوجيين زوجي.",
+              "arz": "مجموع عددين زوجيين زوجي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The sum of two odd integers is odd.",
+              "ar": "مجموع عددين فرديين فردي.",
+              "arz": "مجموع عددين فرديين فردي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The product of two odd integers is odd.",
+              "ar": "حاصل ضرب عددين فرديين فردي.",
+              "arz": "حاصل ضرب عددين فرديين فردي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The product of two even integers is even.",
+              "ar": "حاصل ضرب عددين زوجيين زوجي.",
+              "arz": "حاصل ضرب عددين زوجيين زوجي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "3 + 5 = 8, which is even. The other three are true and provable by writing each integer in the form 2k or 2k + 1.",
+          "ar": "٣ + ٥ = ٨ وهو زوجي. والثلاث الأخرى صحيحة ويمكن إثباتها بكتابة كل عدد على الصورة 2k أو 2k + 1.",
+          "arz": "٣ + ٥ = ٨ وهو زوجي. والتلاتة التانيين صح وممكن نثبتهم بكتابة كل عدد على صورة 2k أو 2k + 1."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How do you prove that n squared plus n is even for every integer n?",
+          "ar": "كيف تثبت أن n² + n زوجي لكل عدد صحيح n؟",
+          "arz": "إزاي تثبت إن n² + n زوجي لكل عدد صحيح n؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Test n = 1, 2 and 3.",
+              "ar": "اختبر n = 1 و2 و3.",
+              "arz": "تجرّب n = 1 و 2 و 3."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Factorise to n(n + 1) and use cases: n even or n odd.",
+              "ar": "حلّل إلى n(n + 1) واستخدم الحالات: n زوجي أو فردي.",
+              "arz": "تحلّل لـ n(n + 1) وتستخدم الحالات: n زوجي أو فردي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Assume the statement is false and stop there.",
+              "ar": "افترض أن العبارة خاطئة وتوقف عند ذلك.",
+              "arz": "تفترض العبارة غلط وتقف عند كده."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Draw a graph of the expression.",
+              "ar": "ارسم تمثيلًا بيانيًّا للمقدار.",
+              "arz": "ترسم التمثيل البياني للمقدار."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The factorised form exposes the structure: one of any two consecutive integers is even. Cases then cover every integer without gaps.",
+          "ar": "الصورة المحللة تكشف البنية: أحد أي عددين متتاليين زوجي. والحالات بعد ذلك تغطي كل الأعداد دون ثغرات.",
+          "arz": "الصورة المحللة بتكشف البنية: واحد من أي عددين ورا بعض زوجي. والحالات بعد كده بتغطي كل الأعداد من غير ثغرات."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the counterexample to 'if x squared equals 9 then x equals 3'?",
+          "ar": "ما المثال المضاد لـ«إذا كان x² = 9 فإن x = 3»؟",
+          "arz": "إيه المثال المضاد لـ«لو x² = 9 يبقى x = 3»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "x = 9",
+              "ar": "x = 9",
+              "arz": "x = 9"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x = -3",
+              "ar": "x = -3",
+              "arz": "x = -3"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "x = 0",
+              "ar": "x = 0",
+              "arz": "x = 0"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "x = 81",
+              "ar": "x = 81",
+              "arz": "x = 81"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "(-3) squared = 9, so the hypothesis holds while the conclusion fails. The implication would need to read x = 3 or x = -3.",
+          "ar": "(-3)² = 9، فالفرض يتحقق والنتيجة لا تتحقق. وكان يلزم أن تكون النتيجة x = 3 أو x = -3.",
+          "arz": "(-3)² = 9، فالفرض بيتحقق والنتيجة ماتتحققش. وكان لازم النتيجة تكون x = 3 أو x = -3."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u2.l1.quiz",
+    "lessonId": "math.sec2.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the arithmetic sequence 5, 8, 11, ..., what is the 10th term?",
+          "ar": "في المتتابعة الحسابية 5، 8، 11، ... ما الحد العاشر؟",
+          "arz": "في المتتابعة الحسابية 5، 8، 11، ... إيه الحد العاشر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "29",
+              "ar": "29",
+              "arz": "29"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "30",
+              "ar": "30",
+              "arz": "30"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "32",
+              "ar": "32",
+              "arz": "32"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "35",
+              "ar": "35",
+              "arz": "35"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "a = 5 and d = 3, so a_10 = 5 + 9 × 3 = 32. Choosing 35 means adding d ten times instead of nine.",
+          "ar": "a = 5 و d = 3، إذن a_10 = 5 + 9 × 3 = 32. واختيار 35 يعني إضافة d عشر مرات بدل تسع.",
+          "arz": "a = 5 و d = 3، يبقى a_10 = 5 + 9 × 3 = 32. واختيار 35 معناه إنك ضفت d عشر مرات بدل تسع."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the sum of the integers from 1 to 100?",
+          "ar": "ما مجموع الأعداد الصحيحة من 1 إلى 100؟",
+          "arz": "إيه مجموع الأعداد الصحيحة من 1 لـ 100؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5000",
+              "ar": "5000",
+              "arz": "5000"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5050",
+              "ar": "5050",
+              "arz": "5050"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "5500",
+              "ar": "5500",
+              "arz": "5500"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "10100",
+              "ar": "10100",
+              "arz": "10100"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "S_100 = (100/2)(1 + 100) = 50 × 101 = 5050.",
+          "ar": "S_100 = (100/2)(1 + 100) = 50 × 101 = 5050.",
+          "arz": "S_100 = (100/2)(1 + 100) = 50 × 101 = 5050."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sequence is arithmetic?",
+          "ar": "أي المتتابعات الآتية حسابية؟",
+          "arz": "أنهي متتابعة من دول حسابية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2, 4, 8, 16",
+              "ar": "2، 4، 8، 16",
+              "arz": "2، 4، 8، 16"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3, 7, 11, 15",
+              "ar": "3، 7، 11، 15",
+              "arz": "3، 7، 11، 15"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1, 4, 9, 16",
+              "ar": "1، 4، 9، 16",
+              "arz": "1، 4، 9، 16"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1, 1, 2, 3",
+              "ar": "1، 1، 2، 3",
+              "arz": "1، 1، 2، 3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The differences are all 4. The first is geometric with ratio 2, the third has differences 3, 5, 7, and the fourth has differences 0, 1, 1.",
+          "ar": "الفروق كلها 4. الأولى هندسية بأساس 2، والثالثة فروقها 3 و5 و7، والرابعة فروقها 0 و1 و1.",
+          "arz": "الفروق كلها 4. الأولى هندسية بأساس 2، والتالتة فروقها 3 و 5 و 7، والرابعة فروقها 0 و 1 و 1."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u2.l2.quiz",
+    "lessonId": "math.sec2.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the 6th term of 3, 6, 12, 24, ...?",
+          "ar": "ما الحد السادس في 3، 6، 12، 24، ...؟",
+          "arz": "إيه الحد السادس في 3، 6، 12، 24، ...؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "48",
+              "ar": "48",
+              "arz": "48"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "96",
+              "ar": "96",
+              "arz": "96"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "192",
+              "ar": "192",
+              "arz": "192"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "63",
+              "ar": "63",
+              "arz": "63"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "a = 3 and r = 2, so a_6 = 3 × 2^5 = 96. The value 48 is the fifth term, which is the usual slip.",
+          "ar": "a = 3 و r = 2، إذن a_6 = 3 × 2^5 = 96. والقيمة 48 هي الحد الخامس، وهو الخطأ المعتاد.",
+          "arz": "a = 3 و r = 2، يبقى a_6 = 3 × 2^5 = 96. والقيمة 48 هي الحد الخامس، ودي الغلطة المعتادة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the sum to infinity of 8, 4, 2, 1, ...?",
+          "ar": "ما مجموع 8، 4، 2، 1، ... إلى ما لا نهاية؟",
+          "arz": "إيه مجموع 8، 4، 2، 1، ... لما لا نهاية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12",
+              "ar": "12",
+              "arz": "12"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "16",
+              "ar": "16",
+              "arz": "16"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "24",
+              "ar": "24",
+              "arz": "24"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It has no sum.",
+              "ar": "ليس له مجموع.",
+              "arz": "مالوش مجموع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "a = 8 and r = 0.5, and the absolute value of r is less than 1, so S = 8/(1 - 0.5) = 16.",
+          "ar": "a = 8 و r = 0.5، والقيمة المطلقة لـ r أقل من 1، إذن S = 8/(1 - 0.5) = 16.",
+          "arz": "a = 8 و r = 0.5، والقيمة المطلقة لـ r أقل من 1، يبقى S = 8/(1 - 0.5) = 16."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sequence is geometric?",
+          "ar": "أي المتتابعات الآتية هندسية؟",
+          "arz": "أنهي متتابعة من دول هندسية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2, 5, 8, 11",
+              "ar": "2، 5، 8، 11",
+              "arz": "2، 5، 8، 11"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5, -10, 20, -40",
+              "ar": "5، -10، 20، -40",
+              "arz": "5، -10، 20، -40"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1, 1/2, 1/3, 1/4",
+              "ar": "1، 1/2، 1/3، 1/4",
+              "arz": "1، 1/2، 1/3، 1/4"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1, 2, 4, 7",
+              "ar": "1، 2، 4، 7",
+              "arz": "1، 2، 4، 7"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Each term is the previous one multiplied by -2. The first is arithmetic, the third has no constant ratio, and the fourth has differences 1, 2, 3.",
+          "ar": "كل حد هو السابق مضروبًا في -2. الأولى حسابية، والثالثة لا نسبة ثابتة لها، والرابعة فروقها 1 و2 و3.",
+          "arz": "كل حد هو اللي قبله مضروب في -2. الأولى حسابية، والتالتة ملهاش نسبة ثابتة، والرابعة فروقها 1 و 2 و 3."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u3.l1.quiz",
+    "lessonId": "math.sec2.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is i raised to the power 4?",
+          "ar": "ما قيمة i أس 4؟",
+          "arz": "إيه قيمة i أس 4؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "-1",
+              "ar": "-1",
+              "arz": "-1"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "i",
+              "ar": "i",
+              "arz": "i"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "-i",
+              "ar": "-i",
+              "arz": "-i"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "i² = -1, so i⁴ = (i²)² = 1. Powers of i repeat every four steps.",
+          "ar": "i² = -1، إذن i⁴ = (i²)² = 1. وقوى i تتكرر كل أربع خطوات.",
+          "arz": "i² = -1، يبقى i⁴ = (i²)² = 1. وقوى i بتتكرر كل أربع خطوات."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is (3 + 2i) + (1 - 5i)?",
+          "ar": "ما ناتج (3 + 2i) + (1 - 5i)؟",
+          "arz": "إيه ناتج (3 + 2i) + (1 - 5i)؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4 - 3i",
+              "ar": "4 - 3i",
+              "arz": "4 - 3i"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2 + 7i",
+              "ar": "2 + 7i",
+              "arz": "2 + 7i"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4 + 7i",
+              "ar": "4 + 7i",
+              "arz": "4 + 7i"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "3 - 3i",
+              "ar": "3 - 3i",
+              "arz": "3 - 3i"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Real parts add: 3 + 1 = 4. Imaginary parts add: 2 - 5 = -3. The result is 4 - 3i.",
+          "ar": "الجزء الحقيقي: 3 + 1 = 4. والجزء التخيلي: 2 - 5 = -3. فالناتج 4 - 3i.",
+          "arz": "الجزء الحقيقي: 3 + 1 = 4. والجزء التخيلي: 2 - 5 = -3. يبقى الناتج 4 - 3i."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is (2 + 3i)(2 - 3i)?",
+          "ar": "ما ناتج (2 + 3i)(2 - 3i)؟",
+          "arz": "إيه ناتج (2 + 3i)(2 - 3i)؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4 - 9i",
+              "ar": "4 - 9i",
+              "arz": "4 - 9i"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "13",
+              "ar": "13",
+              "arz": "13"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "-5",
+              "ar": "-5",
+              "arz": "-5"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "4 + 9i",
+              "ar": "4 + 9i",
+              "arz": "4 + 9i"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A number times its conjugate is a² + b², here 4 + 9 = 13, which is real. That is exactly why the conjugate is used for division.",
+          "ar": "حاصل ضرب العدد في مرافقه a² + b²، وهنا 4 + 9 = 13، وهو حقيقي. ولهذا بالضبط يُستخدم المرافق في القسمة.",
+          "arz": "حاصل ضرب العدد في مرافقه a² + b²، وهنا 4 + 9 = 13، وهو حقيقي. وعشان كده بالظبط المرافق بيتستخدم في القسمة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u3.l2.quiz",
+    "lessonId": "math.sec2.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the modulus of 3 - 4i?",
+          "ar": "ما مقياس العدد 3 - 4i؟",
+          "arz": "إيه مقياس العدد 3 - 4i؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "7",
+              "ar": "7",
+              "arz": "7"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "25",
+              "ar": "25",
+              "arz": "25"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The modulus is the square root of (9 + 16) = 5. The value 25 is the square of the modulus, a common slip.",
+          "ar": "المقياس هو جذر (9 + 16) = 5. والقيمة 25 هي مربع المقياس، وهو خطأ شائع.",
+          "arz": "المقياس هو جذر (9 + 16) = 5. والقيمة 25 هي مربع المقياس، ودي غلطة شايعة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What are the roots of x² + 9 = 0?",
+          "ar": "ما جذرا المعادلة x² + 9 = 0؟",
+          "arz": "إيه جذري المعادلة x² + 9 = 0؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 and -3",
+              "ar": "3 و -3",
+              "arz": "3 و -3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3i and -3i",
+              "ar": "3i و -3i",
+              "arz": "3i و -3i"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "9i and -9i",
+              "ar": "9i و -9i",
+              "arz": "9i و -9i"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "No roots",
+              "ar": "لا جذور",
+              "arz": "مفيش جذور"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "x² = -9, so x = ±3i. A negative discriminant gives a conjugate pair, not 'no roots'.",
+          "ar": "x² = -9، إذن x = ±3i. والمميز السالب يعطي جذرين مترافقين لا «لا جذور».",
+          "arz": "x² = -9، يبقى x = ±3i. والمميز السالب بيدي جذرين مترافقين مش «مفيش جذور»."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For 2x² - 7x + 3 = 0, what are the sum and the product of the roots?",
+          "ar": "في المعادلة 2x² - 7x + 3 = 0، ما مجموع الجذرين وحاصل ضربهما؟",
+          "arz": "في المعادلة 2x² - 7x + 3 = 0، إيه مجموع الجذرين وحاصل ضربهم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Sum 7, product 3",
+              "ar": "المجموع 7، الحاصل 3",
+              "arz": "المجموع 7، الحاصل 3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Sum 7/2, product 3/2",
+              "ar": "المجموع 7/2، الحاصل 3/2",
+              "arz": "المجموع 7/2، الحاصل 3/2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Sum -7/2, product 3/2",
+              "ar": "المجموع -7/2، الحاصل 3/2",
+              "arz": "المجموع -7/2، الحاصل 3/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Sum 3/2, product 7/2",
+              "ar": "المجموع 3/2، الحاصل 7/2",
+              "arz": "المجموع 3/2، الحاصل 7/2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The sum is -b/a = 7/2 and the product is c/a = 3/2. Dropping the a is the mistake the first option makes.",
+          "ar": "المجموع -b/a = 7/2 والحاصل c/a = 3/2. وإسقاط a هو الخطأ الذي يقع فيه الاختيار الأول.",
+          "arz": "المجموع -b/a = 7/2 والحاصل c/a = 3/2. وإسقاط a هو الغلطة اللي بيقع فيها الاختيار الأول."
+        }
+      }
+    ]
+  }
+]

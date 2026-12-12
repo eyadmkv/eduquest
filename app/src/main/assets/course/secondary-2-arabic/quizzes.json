@@ -1,0 +1,1478 @@
+[
+  {
+    "id": "arabic.sec2.u1.l1.quiz",
+    "lessonId": "arabic.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is a thesis rather than evidence?",
+          "ar": "أي الجمل الآتية فكرة لا دليل؟",
+          "arz": "أنهي جملة فكرة مش دليل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "In 2019 a hospital reported 12 cases.",
+              "ar": "في ٢٠١٩ أبلغ مستشفى عن ١٢ حالة.",
+              "arz": "في ٢٠١٩ مستشفى بلّغ عن ١٢ حالة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A law can require disclosure but cannot require honesty.",
+              "ar": "يستطيع القانون أن يُلزم بالإفصاح لكنه لا يستطيع أن يُلزم بالصدق.",
+              "arz": "القانون يقدر يلزم بالإفصاح بس مايقدرش يلزم بالصدق."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The surgeon completed the operation in ninety minutes.",
+              "ar": "أتمّ الجرّاح العملية في تسعين دقيقة.",
+              "arz": "الجرّاح خلّص العملية في تسعين دقيقة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The hospital has four operating rooms.",
+              "ar": "للمستشفى أربع غرف عمليات.",
+              "arz": "المستشفى فيه أربع غرف عمليات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A thesis is the claim the text argues for and can be argued against. The other three are checkable facts.",
+          "ar": "الفكرة هي الدعوى التي يدافع عنها النص ويمكن مجادلتها، أما الثلاث الأخرى فحقائق قابلة للتحقق.",
+          "arz": "الفكرة هي الدعوى اللي النص بيدافع عنها وممكن نتناقش فيها، أما التلاتة التانيين فحقائق ممكن نتأكد منها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A writer supports a claim with one story about one person. What is the correct comment?",
+          "ar": "يدعم كاتب فكرة بقصة واحدة عن شخص واحد. ما التعليق الصحيح؟",
+          "arz": "كاتب بيدعم فكرة بحكاية واحدة عن شخص واحد. إيه التعليق الصح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The claim is proved.",
+              "ar": "الفكرة قد أُثبتت.",
+              "arz": "الفكرة ثبتت."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The story illustrates the claim but does not prove it; evidence would need a wider pattern.",
+              "ar": "القصة توضح الفكرة ولا تثبتها؛ وكان الدليل يحتاج نمطًا أوسع.",
+              "arz": "الحكاية بتوضّح الفكرة ومابتثبتهاش؛ والدليل كان محتاج نمط أوسع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The story is irrelevant.",
+              "ar": "القصة غير ذات صلة.",
+              "arz": "الحكاية مالهاش لازمة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The claim is false.",
+              "ar": "الفكرة خاطئة.",
+              "arz": "الفكرة غلط."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One case shows that something is possible, not that it is usual. Proof of a general claim needs more than one example.",
+          "ar": "الحالة الواحدة تُظهر أن الأمر ممكن، لا أنه شائع. وإثبات دعوى عامة يحتاج أكثر من مثال.",
+          "arz": "الحالة الواحدة بتوضّح إن الحاجة ممكنة، مش إنها عادة. وإثبات دعوى عامة محتاج أكتر من مثال."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can an act be legal and still wrong, according to the lesson?",
+          "ar": "لماذا يمكن أن يكون الفعل قانونيًّا ومع ذلك خطأً وفق الدرس؟",
+          "arz": "ليه الفعل ممكن يبقى قانوني وبرضه غلط، على حسب الدرس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because laws are always wrong.",
+              "ar": "لأن القوانين دائمًا خاطئة.",
+              "arz": "لأن القوانين دايمًا غلط."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because law sets an enforceable minimum, while conscience covers what it cannot check.",
+              "ar": "لأن القانون يضع حدًّا أدنى قابلًا للتنفيذ، بينما يغطي الضمير ما لا يستطيع فحصه.",
+              "arz": "لأن القانون بيحط حد أدنى ممكن يتنفذ، والضمير بيغطي اللي مايقدرش يفحصه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because courts do not exist.",
+              "ar": "لأن المحاكم غير موجودة.",
+              "arz": "لأن المحاكم مش موجودة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because ethics is illegal.",
+              "ar": "لأن الأخلاق غير قانونية.",
+              "arz": "لأن الأخلاق غير قانونية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The law can require a form and cannot inspect a motive. That is the gap the lesson names, and it is why professional ethics exists alongside law.",
+          "ar": "يستطيع القانون أن يفرض شكلًا ولا يستطيع أن يفحص باعثًا. تلك هي الفجوة التي يسميها الدرس، وهي سبب وجود أخلاقيات المهنة إلى جانب القانون.",
+          "arz": "القانون يقدر يفرض شكل ومش قادر يفحص النية. دي الفجوة اللي الدرس بيسميها، وعشان كده أخلاقيات المهنة موجودة جنب القانون."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u1.l2.quiz",
+    "lessonId": "arabic.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which detail would best support the claim that character is the substance of virtue?",
+          "ar": "أي التفاصيل أدعم للقول بأن الخلق جوهر الفضيلة؟",
+          "arz": "أنهي تفصيلة بتدعم أكتر إن الخُلق جوهر الفضيلة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A person can recite the definition of honesty.",
+              "ar": "شخص يستطيع أن يستظهر تعريف الأمانة.",
+              "arz": "واحد يقدر يحفظ تعريف الأمانة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A person returns money that nobody saw them take.",
+              "ar": "شخص يعيد مالًا لم يره أحد يأخذه.",
+              "arz": "واحد يرجّع فلوس محدش شافه بياخدها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A person owns many books about ethics.",
+              "ar": "شخص يملك كتبًا كثيرة عن الأخلاق.",
+              "arz": "واحد عنده كتب كتير عن الأخلاق."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A person praises honesty in a speech.",
+              "ar": "شخص يمدح الأمانة في خطاب.",
+              "arz": "واحد بيمدح الأمانة في خطاب."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The claim is about action under no supervision. Returning money nobody saw you take is a choice with a cost and no audience, which is exactly the evidence the argument needs.",
+          "ar": "الفكرة عن الفعل بلا رقابة. إعادة مال لم يره أحد أخذك اختيار له تكلفة وبلا جمهور، وهو الدليل الذي تحتاجه الحجة بالضبط.",
+          "arz": "الفكرة عن الفعل من غير رقابة. ترجّع فلوس محدش شافك واخدها ده اختيار ليه تكلفة ومن غير جمهور، وده بالظبط الدليل اللي الحجة محتاجاه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the best way to state the writer's purpose in a text like this?",
+          "ar": "ما أفضل طريقة لبيان غرض الكاتب في نص كهذا؟",
+          "arz": "إيه أحسن طريقة تقول بيها غرض الكاتب في نص زي ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To prove that the topic is interesting.",
+              "ar": "إثبات أن الموضوع شائق.",
+              "arz": "يثبت إن الموضوع مشوّق."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To show that virtue without practice is empty, using a case where acting well costs something.",
+              "ar": "بيان أن الفضيلة بلا ممارسة فارغة، عبر حالة يكلّف فيها الفعل الحسن شيئًا.",
+              "arz": "يوضّح إن الفضيلة من غير ممارسة فاضية، بحالة الفعل الحسن فيها بيكلّف حاجة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To list the names of famous philosophers.",
+              "ar": "سرد أسماء فلاسفة مشهورين.",
+              "arz": "يسرد أسماء فلاسفة مشهورين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "To describe a place in detail.",
+              "ar": "وصف مكان بتفصيل.",
+              "arz": "يوصف مكان بتفصيل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Purpose is stated as what the text is trying to make the reader accept, and it is supported by the structure: definition, case, consequence.",
+          "ar": "يُصاغ الغرض بما يحاول النص أن يجعل القارئ يقبله، ويُدعم بالبنية: تعريف، ثم حالة، ثم نتيجة.",
+          "arz": "الغرض بيتصاغ باللي النص بيحاول يخلّي القارئ يقبله، وبيتدعم بالبنية: تعريف، وبعدين حالة، وبعدين نتيجة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence preaches instead of arguing?",
+          "ar": "أي الجمل الآتية تعظ بدلًا من أن تستدل؟",
+          "arz": "أنهي جملة بتعظ بدل ما تستدل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "He closed the paper and said nothing.",
+              "ar": "أغلق الورقة ولم يقل شيئًا.",
+              "arz": "قفل الورقة وماقالش حاجة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Virtue is noble and vice is shameful, and every right-thinking person knows it.",
+              "ar": "الفضيلة نبيلة والرذيلة عار، وكل صاحب عقل سليم يعرف ذلك.",
+              "arz": "الفضيلة نبيلة والرذيلة عار، وكل واحد عقله سليم عارف كده."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She returned the money the next morning.",
+              "ar": "أعادت المال في الصباح التالي.",
+              "arz": "رجّعت الفلوس الصبح اللي بعده."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The examiner had already left the hall.",
+              "ar": "كان المراقب قد خرج من القاعة بالفعل.",
+              "arz": "المراقب كان خرج من اللجنة خلاص."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It asserts a verdict and appeals to the reader's agreement instead of offering a case. The others are events a reader can evaluate.",
+          "ar": "إنها تُقرّر حكمًا وتستنجد بموافقة القارئ بدلًا من تقديم حالة. أما غيرها فأحداث يستطيع القارئ تقييمها.",
+          "arz": "هي بتقرّر حكم وبتستنجد بموافقة القارئ بدل ما تقدّم حالة. أما غيرها فأحداث القارئ يقدر يقيّمها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u1.l3.quiz",
+    "lessonId": "arabic.sec2.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the first step in reading a poem, according to the lesson?",
+          "ar": "ما الخطوة الأولى في قراءة القصيدة وفق الدرس؟",
+          "arz": "إيه أول خطوة في قراءة القصيدة على حسب الدرس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Deciding what the poet feels.",
+              "ar": "تحديد ما يشعر به الشاعر.",
+              "arz": "تحدد الشاعر حاسس بإيه."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Establishing what happens on the surface, who speaks and to whom.",
+              "ar": "تحديد ما يحدث على السطح، ومن المتكلم ولمن.",
+              "arz": "تحدد بيحصل إيه على السطح، ومين بيتكلم ولمين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Memorising the rhyme scheme.",
+              "ar": "حفظ نظام القافية.",
+              "arz": "تحفظ نظام القافية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Comparing it with other poems.",
+              "ar": "مقارنتها بقصائد أخرى.",
+              "arz": "تقارنها بقصائد تانية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The literal reading gives you something to check the interpretation against. Without it, any reading seems possible.",
+          "ar": "القراءة الحرفية تعطيك ما تتحقق به من التفسير؛ وبدونها يبدو أي تفسير ممكنًا.",
+          "arz": "القراءة الحرفية بتديك حاجة تتأكد بيها من التفسير؛ ومن غيرها أي تفسير يبان ممكن."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "'Knowledge is light' and 'knowledge is a weapon' differ mainly in what?",
+          "ar": "«العلم نور» و«العلم سلاح» يختلفان أساسًا في ماذا؟",
+          "arz": "«العلم نور» و«العلم سلاح» بيختلفوا أساسًا في إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The number of words.",
+              "ar": "عدد الكلمات.",
+              "arz": "عدد الكلمات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The idea the image carries: guidance and sharing versus power and conflict.",
+              "ar": "الفكرة التي تحملها الصورة: الهداية والمشاركة مقابل القوة والصراع.",
+              "arz": "الفكرة اللي شايلاها الصورة: الهداية والمشاركة في مقابل القوة والصراع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The rhyme.",
+              "ar": "القافية.",
+              "arz": "القافية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nothing; they mean the same.",
+              "ar": "لا شيء؛ فمعناهما واحد.",
+              "arz": "مفيش؛ معنى الاتنين واحد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "An image brings its own associations. Choosing light brings guidance and sharing; choosing a weapon brings force and an enemy, which is a different argument about knowledge.",
+          "ar": "الصورة تجرّ معها دلالاتها. فاختيار النور يجلب الهداية والمشاركة، واختيار السلاح يجلب القوة ووجود عدو، وهي حجة مختلفة عن العلم.",
+          "arz": "الصورة بتجر معاها دلالاتها. اختيار النور بيجيب هداية ومشاركة، واختيار السلاح بيجيب قوة وعدو، ودي حجة مختلفة عن العلم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which interpretation is properly supported?",
+          "ar": "أي التفسيرات الآتية مدعوم دعمًا صحيحًا؟",
+          "arz": "أنهي تفسير مدعوم دعم صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The poet attacks the government, though no line mentions it.",
+              "ar": "الشاعر يهاجم الحكومة، رغم أن أي بيت لا يذكرها.",
+              "arz": "الشاعر بيهاجم الحكومة، رغم إن مفيش بيت بيذكرها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The poem treats light as shared and renewing, because the images show it spreading rather than being consumed.",
+              "ar": "القصيدة تعامل النور بوصفه مشتركًا متجددًا، لأن الصور تُظهره منتشرًا لا مستهلكًا.",
+              "arz": "القصيدة بتعامل النور كحاجة مشتركة بتتجدد، لأن الصور بتوضّحه بينتشر مش بيستهلك."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The poem is about the sea because the word appears once.",
+              "ar": "القصيدة عن البحر لأن الكلمة وردت مرة.",
+              "arz": "القصيدة عن البحر لأن الكلمة جت مرة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The poem has no meaning beyond its literal words.",
+              "ar": "لا معنى للقصيدة يتجاوز ألفاظها الحرفية.",
+              "arz": "مفيش معنى للقصيدة أبعد من ألفاظها الحرفية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A supported interpretation names the words that justify it. The others either add what the text does not say or deny figurative meaning altogether.",
+          "ar": "التفسير المدعوم يسمّي الألفاظ التي تبرّره. أما البقية فإما تضيف ما لا يقوله النص أو تنكر المعنى المجازي كليةً.",
+          "arz": "التفسير المدعوم بيسمّي الألفاظ اللي بتبرّره. والباقي يا بيضيف حاجة النص مابيقولهاش يا بينكر المعنى المجازي خالص."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u2.l1.quiz",
+    "lessonId": "arabic.sec2.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "'A crowd gathered' and 'a mob formed' describe the same event. What is the difference?",
+          "ar": "«تجمّع حشد» و«تشكّل غوغاء» يصفان الحدث نفسه. فما الفرق؟",
+          "arz": "«ناس اتجمعت» و«غوغاء اتشكلت» بيوصفوا نفس الحدث. فالفرق إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A factual error in one of them.",
+              "ar": "خطأ واقعي في إحداهما.",
+              "arz": "غلطة في المعلومة في واحدة منهم."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Framing: the second word carries a judgement the first does not.",
+              "ar": "التأطير: الكلمة الثانية تحمل حكمًا لا تحمله الأولى.",
+              "arz": "التأطير: الكلمة التانية شايلة حكم مش موجود في الأولى."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A difference in length.",
+              "ar": "اختلاف في الطول.",
+              "arz": "اختلاف في الطول."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "No difference at all.",
+              "ar": "لا فرق على الإطلاق.",
+              "arz": "مفيش فرق خالص."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Both can be accurate about the same event, and the word chosen decides what the reader feels before they evaluate anything. That is framing.",
+          "ar": "كلتاهما قد تكون دقيقة عن الحدث نفسه، والكلمة المختارة تحدد ما يشعر به القارئ قبل أن يقيّم شيئًا. وذلك هو التأطير.",
+          "arz": "الاتنين ممكن يكونوا دقيقين عن نفس الحدث، والكلمة اللي اتختارت بتحدد القارئ بيحس بإيه قبل ما يقيّم أي حاجة. وده التأطير."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which question best tests a claim before you repeat it?",
+          "ar": "أي سؤال أفضل لفحص دعوى قبل تكرارها؟",
+          "arz": "أنهي سؤال أحسن تفحص بيه كلام قبل ما تكرره؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Is it written well?",
+              "ar": "هل هي مكتوبة جيدًا؟",
+              "arz": "هي مكتوبة حلو؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Who benefits if I believe it, and what is missing?",
+              "ar": "من يستفيد إن صدّقتها، وما الذي ينقص؟",
+              "arz": "مين بيستفيد لو صدّقتها، وإيه الناقص؟"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Is it long?",
+              "ar": "هل هي طويلة؟",
+              "arz": "هي طويلة؟"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Did a friend send it?",
+              "ar": "هل أرسلها صديق؟",
+              "arz": "صاحبي هو اللي بعتها؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Benefit and omission are the two checks that most often change the answer. Style, length and the sender's identity tell you nothing about truth.",
+          "ar": "المصلحة والإغفال هما الفحصان اللذان يغيّران الإجابة في أغلب الأحيان. أما الأسلوب والطول وهوية المرسل فلا تخبرك بشيء عن الصدق.",
+          "arz": "المصلحة والإغفال هما الفحصين اللي بيغيّروا الإجابة في أغلب الأحيان. أما الأسلوب والطول ومين بعتها فمابيقولولكش حاجة عن الصدق."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is 'many people say' weaker than 'the evidence shows'?",
+          "ar": "لماذا «يقول كثيرون» أضعف من «يُظهر الدليل»؟",
+          "arz": "ليه «ناس كتير بتقول» أضعف من «الدليل بيقول»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because many people are usually wrong.",
+              "ar": "لأن كثيرين عادةً مخطئون.",
+              "arz": "لأن ناس كتير عادةً غلط."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because repetition measures how often a claim has spread, not whether it is true.",
+              "ar": "لأن التكرار يقيس مدى انتشار الدعوى لا صدقها.",
+              "arz": "لأن التكرار بيقيس انتشار الكلام مش صحته."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because evidence is always official.",
+              "ar": "لأن الدليل رسمي دائمًا.",
+              "arz": "لأن الدليل دايمًا رسمي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because there is no difference.",
+              "ar": "لأنه لا فرق.",
+              "arz": "لأنه مفيش فرق."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Frequency and truth are different properties. A widely repeated claim can be true or false; only evidence settles which.",
+          "ar": "الشيوع والصدق خاصيتان مختلفتان. فالدعوى واسعة الانتشار قد تكون صادقة أو كاذبة، ولا يحسم ذلك إلا الدليل.",
+          "arz": "الانتشار والصدق حاجتين مختلفين. الكلام المنتشر ممكن يكون صح أو غلط، ومفيش حاجة تحدد غير الدليل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u2.l2.quiz",
+    "lessonId": "arabic.sec2.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement is a judgement rather than a preference?",
+          "ar": "أي العبارات الآتية حكم لا تفضيل؟",
+          "arz": "أنهي عبارة حكم مش تفضيل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I enjoyed the story.",
+              "ar": "استمتعت بالقصة.",
+              "arz": "اتمتعّت بالقصة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The story succeeds because the ending resolves the conflict the opening set up.",
+              "ar": "تنجح القصة لأن الخاتمة تحل الصراع الذي أقامته البداية.",
+              "arz": "القصة نجحت لأن النهاية حلّت الصراع اللي البداية عملته."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The story is my favourite.",
+              "ar": "القصة هي المفضلة عندي.",
+              "arz": "القصة دي المفضلة عندي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The story is boring.",
+              "ar": "القصة مملة.",
+              "arz": "القصة مملة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It names a criterion (resolution of the conflict) and points to evidence in the text, so another reader can check it.",
+          "ar": "إنها تسمّي معيارًا (حل الصراع) وتشير إلى دليل في النص، فيستطيع قارئ آخر فحصها.",
+          "arz": "هي بتسمّي معيار (حل الصراع) وبتشاور على دليل في النص، فقارئ تاني يقدر يفحصها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What must a defensible evaluation state openly?",
+          "ar": "ما الذي يجب أن يعلنه التقييم القابل للدفاع؟",
+          "arz": "إيه اللي لازم التقييم القابل للدفاع يقوله صريح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The writer's biography.",
+              "ar": "سيرة الكاتب.",
+              "arz": "سيرة الكاتب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The criterion being used.",
+              "ar": "المعيار المستخدم.",
+              "arz": "المعيار اللي بيستخدمه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The length of the work.",
+              "ar": "طول العمل.",
+              "arz": "طول العمل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The reader's age.",
+              "ar": "عمر القارئ.",
+              "arz": "عمر القارئ."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A hidden standard cannot be checked. Stating the criterion is what lets a reader disagree with you precisely instead of vaguely.",
+          "ar": "المعيار المخفي لا يمكن فحصه. وذكر المعيار هو ما يتيح للقارئ أن يخالفك بدقة لا بشكل غامض.",
+          "arz": "المعيار المخفي مش ممكن يتحقق منه. وذكر المعيار هو اللي بيخلّي القارئ يخالفك بدقة مش بشكل غامض."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "'His style is beautiful and his ideas are deep.' What is wrong with this as an exam sentence?",
+          "ar": "«أسلوبه جميل وأفكاره عميقة». ما الخطأ في هذه الجملة كإجابة امتحان؟",
+          "arz": "«أسلوبه جميل وأفكاره عميقة». إيه الغلط في الجملة دي كإجابة امتحان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is too short.",
+              "ar": "إنها قصيرة جدًّا.",
+              "arz": "هي قصيرة جدًا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It offers admiration without evidence a reader could check.",
+              "ar": "إنها تقدّم إعجابًا بلا دليل يمكن للقارئ فحصه.",
+              "arz": "هي بتقدّم إعجاب من غير دليل القارئ يقدر يفحصه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It uses the wrong tense.",
+              "ar": "تستخدم زمنًا خاطئًا.",
+              "arz": "بتستخدم زمن غلط."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It mentions the writer.",
+              "ar": "تذكر الكاتب.",
+              "arz": "بتذكر الكاتب."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Every word in it is an evaluation with no supporting detail. The fix is to point at what the writer does and let the reader judge.",
+          "ar": "كل كلمة فيها تقييم بلا تفصيل داعم. والعلاج أن تشير إلى ما يفعله الكاتب وتترك القارئ يحكم.",
+          "arz": "كل كلمة فيها تقييم من غير تفصيل بيدعمه. والعلاج إنك تشاور على اللي الكاتب بيعمله وتسيب القارئ يحكم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u2.l3.quiz",
+    "lessonId": "arabic.sec2.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "'A word can kill.' What is the best analysis of this line?",
+          "ar": "«الكلمة قد تقتل». ما أفضل تحليل لهذا البيت؟",
+          "arz": "«الكلمة ممكن تقتل». إيه أحسن تحليل للبيت ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is a literal claim about violence.",
+              "ar": "إنه قول حرفي عن العنف.",
+              "arz": "ده كلام حرفي عن العنف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is hyperbole that makes the real harm of speech felt, and the poem supports it by showing lasting effects.",
+              "ar": "إنه مبالغة تجعل ضرر الكلام الحقيقي محسوسًا، والقصيدة تدعمه ببيان آثاره الباقية.",
+              "arz": "دي مبالغة بتخلّي ضرر الكلام الحقيقي محسوس، والقصيدة بتدعمها ببيان آثاره اللي بتفضل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It proves the poet dislikes language.",
+              "ar": "إنه يثبت أن الشاعر يكره اللغة.",
+              "arz": "ده بيثبت إن الشاعر بيكره اللغة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It is a historical fact.",
+              "ar": "إنه حقيقة تاريخية.",
+              "arz": "ده حقيقة تاريخية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Hyperbole compresses a real effect into a vivid image. The analysis is complete only when it names the device and shows the poem supporting the underlying truth.",
+          "ar": "المبالغة تضغط أثرًا حقيقيًّا في صورة بليغة. ولا يكتمل التحليل إلا بتسمية الأداة وبيان دعم القصيدة للحقيقة الكامنة.",
+          "arz": "المبالغة بتضغط أثر حقيقي في صورة قوية. والتحليل مايكملش غير لما تسمّي الأداة وتوضّح إن القصيدة بتدعم الحقيقة اللي ورا."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does the shift from describing words to addressing the reader matter?",
+          "ar": "لماذا يهم التحول من وصف الكلمات إلى مخاطبة القارئ؟",
+          "arz": "ليه التحول من وصف الكلمات لمخاطبة القارئ مهم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It changes the poem's metre.",
+              "ar": "إنه يغيّر وزن القصيدة.",
+              "arz": "ده بيغيّر وزن القصيدة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It turns the poem from description into instruction, which is its purpose.",
+              "ar": "إنه يحوّل القصيدة من وصف إلى توجيه، وهو غرضها.",
+              "arz": "ده بيحوّل القصيدة من وصف لتوجيه، وده غرضها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It shows the poet has stopped writing.",
+              "ar": "إنه يدل على أن الشاعر توقف عن الكتابة.",
+              "arz": "ده بيبيّن إن الشاعر بطّل يكتب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It has no significance.",
+              "ar": "لا أهمية له.",
+              "arz": "مالوش أي أهمية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A poem that describes a danger and then addresses the reader is doing something with that description: it is asking for a change of conduct.",
+          "ar": "القصيدة التي تصف خطرًا ثم تخاطب القارئ تفعل شيئًا بذلك الوصف: إنها تطلب تغييرًا في السلوك.",
+          "arz": "القصيدة اللي بتوصف خطر وبعدين بتخاطب القارئ بتعمل حاجة بالوصف ده: بتطلب تغيير في السلوك."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is the complete way to analyse a rhetorical device in an exam?",
+          "ar": "أي الطرق الآتية تحليل كامل لأداة بلاغية في الامتحان؟",
+          "arz": "أنهي طريقة تحليل كامل لأداة بلاغية في الامتحان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Name it.",
+              "ar": "تسميتها.",
+              "arz": "تسمّيها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Name it, say its effect on the reader, and show what it proves about the idea.",
+              "ar": "تسميتها، وبيان أثرها في القارئ، وإظهار ما تثبته عن الفكرة.",
+              "arz": "تسمّيها، وتقول أثرها في القارئ، وتوضّح بتثبت إيه عن الفكرة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Say you liked it.",
+              "ar": "القول بأنها أعجبتك.",
+              "arz": "تقول إنها عجبتك."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Translate it.",
+              "ar": "ترجمتها.",
+              "arz": "تترجمها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The device, its effect, and its relation to the idea are the three parts of an analysis. Naming alone is recognition, not analysis.",
+          "ar": "الأداة وأثرها وعلاقتها بالفكرة أجزاء التحليل الثلاثة. أما التسمية وحدها فمعرفة لا تحليل.",
+          "arz": "الأداة وأثرها وعلاقتها بالفكرة تلات أجزاء للتحليل. أما التسمية لوحدها فمعرفة مش تحليل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u3.l1.quiz",
+    "lessonId": "arabic.sec2.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should come first in a comparison answer?",
+          "ar": "ما الذي ينبغي أن يأتي أولًا في إجابة مقارنة؟",
+          "arz": "إيه اللي يجي الأول في إجابة مقارنة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The conclusion.",
+              "ar": "النتيجة.",
+              "arz": "النتيجة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Definitions of the terms and a criterion.",
+              "ar": "تعريف المصطلحين ومعيار.",
+              "arz": "تعريف المصطلحين ومعيار."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A quotation from a famous writer.",
+              "ar": "اقتباس من كاتب مشهور.",
+              "arz": "اقتباس من كاتب مشهور."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The writer's personal experience.",
+              "ar": "تجربة الكاتب الشخصية.",
+              "arz": "تجربة الكاتب الشخصية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Without definitions the two positions are not comparable, and without a criterion the comparison has no standard to settle it.",
+          "ar": "بدون تعريفات لا يمكن مقارنة الموقفين، وبدون معيار لا يوجد للمقارنة ما يحسمها.",
+          "arz": "من غير تعريفات الموقفين مش ممكن نقارنهم، ومن غير معيار المقارنة ملهاش حاجة تحسمها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a straw man?",
+          "ar": "ما هو «الرجل القش»؟",
+          "arz": "إيه هو «الرجل القش»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A weak argument that nobody holds.",
+              "ar": "حجة ضعيفة لا يقول بها أحد.",
+              "arz": "حجة ضعيفة مفيش حد بيقولها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Describing the opposing position in its weakest form so it is easy to defeat.",
+              "ar": "وصف الموقف المخالف في أضعف صوره ليسهل هزيمته.",
+              "arz": "توصف الموقف المخالف في أضعف صورة عشان يسهل تهزمه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A quotation taken out of context.",
+              "ar": "اقتباس خارج سياقه.",
+              "arz": "اقتباس بره سياقه."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A statistical error.",
+              "ar": "خطأ إحصائي.",
+              "arz": "غلطة إحصائية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The straw man is a distortion of the opponent's case. Fair comparison states the other position as its holder would, then answers it.",
+          "ar": "الرجل القش تحريف لحجة الخصم. والمقارنة المنصفة تعرض الموقف الآخر كما يعرضه صاحبه ثم ترد عليه.",
+          "arz": "الرجل القش تحريف لحجة الخصم. والمقارنة المنصفة بتعرض موقف التاني زي ما صاحبه بيعرضه وبعدين ترد عليه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence states a criterion rather than a conclusion?",
+          "ar": "أي الجمل الآتية تعرض معيارًا لا نتيجة؟",
+          "arz": "أنهي جملة بتعرض معيار مش نتيجة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Universalism is correct.",
+              "ar": "العالمية صحيحة.",
+              "arz": "العالمية صح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A position should be judged by whether it protects the weakest person affected.",
+              "ar": "ينبغي الحكم على الموقف بمدى حمايته أضعف متأثر به.",
+              "arz": "الموقف لازم يتحكم عليه بمدى حمايته لأضعف واحد متأثر بيه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Tradition is always right.",
+              "ar": "التراث صحيح دائمًا.",
+              "arz": "التراث دايمًا صح."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Both sides are wrong.",
+              "ar": "الطرفان مخطئان.",
+              "arz": "الطرفين غلط."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A criterion is a test you can apply to more than one position. The other three are verdicts already reached.",
+          "ar": "المعيار اختبار يمكن تطبيقه على أكثر من موقف. أما الثلاث الأخرى فأحكام وصلت إليها سلفًا.",
+          "arz": "المعيار اختبار ممكن تطبقه على أكتر من موقف. أما التلاتة التانية فأحكام وصلتلها من الأول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u3.l2.quiz",
+    "lessonId": "arabic.sec2.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which freedom cannot be regulated by any authority?",
+          "ar": "أي حرية لا تستطيع أي سلطة تنظيمها؟",
+          "arz": "أنهي حرية مفيش سلطة تقدر تنظمها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Freedom of expression.",
+              "ar": "حرية التعبير.",
+              "arz": "حرية التعبير."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Freedom of thought.",
+              "ar": "حرية الفكر.",
+              "arz": "حرية الفكر."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Freedom of assembly.",
+              "ar": "حرية التجمع.",
+              "arz": "حرية التجمع."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Freedom of publication.",
+              "ar": "حرية النشر.",
+              "arz": "حرية النشر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Thought is internal and cannot be inspected. Expression is an act with effects on others, which is why it is the one that gets discussed and limited.",
+          "ar": "الفكر داخلي لا يمكن فحصه. أما التعبير ففعل له آثار على الآخرين، ولهذا هو الذي يُناقش ويُحدّ.",
+          "arz": "الفكر داخلي ومش ممكن يتفحص. أما التعبير ففعل ليه آثار على الناس، وعشان كده هو اللي بيتناقش وبيتحد."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which limit is narrow enough to leave the principle intact?",
+          "ar": "أي حد ضيق بما يكفي ليُبقي المبدأ سليمًا؟",
+          "arz": "أنهي حد ضيق كفاية يسيب المبدأ سليم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Speech that offends people.",
+              "ar": "الكلام الذي يجرح الناس.",
+              "arz": "الكلام اللي بيجرح الناس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Speech that directly incites violence against an identified person or group.",
+              "ar": "الكلام الذي يحرض مباشرة على العنف ضد شخص أو جماعة محددة.",
+              "arz": "الكلام اللي بيحرض على طول على العنف ضد شخص أو جماعة محددة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Speech that criticises officials.",
+              "ar": "الكلام الذي ينتقد المسؤولين.",
+              "arz": "الكلام اللي بينتقد المسؤولين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Speech that most people dislike.",
+              "ar": "الكلام الذي يكرهه معظم الناس.",
+              "arz": "الكلام اللي معظم الناس بيكرهوه."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It names a specific act and a specific target, so a judge can apply it without judging the truth of ideas. 'Offends' and 'most people dislike' would let any majority silence any argument.",
+          "ar": "إنه يسمّي فعلًا محددًا وهدفًا محددًا، فيستطيع القاضي تطبيقه دون الحكم على صحة الأفكار. أما «يجرح» و«يكرهه معظم الناس» فيتيحان لأي أغلبية إسكات أي حجة.",
+          "arz": "هو بيسمّي فعل محدد وهدف محدد، فالقاضي يقدر يطبقه من غير ما يحكم على صحة الأفكار. أما «بيجرح» و«معظم الناس بيكرهوه» فبيسمحوا لأي أغلبية تسكّت أي كلام."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A fabricated screenshot is published as proof that a scientist faked results. How does the lesson classify it?",
+          "ar": "نُشرت صورة مفبركة كدليل على أن عالمًا زوّر نتائجه. كيف يصنّفها الدرس؟",
+          "arz": "صورة مفبركة اتنشرت كدليل إن عالم زوّر نتايجه. الدرس بيصنّفها إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "As an opinion protected in full.",
+              "ar": "رأيًا محميًّا بالكامل.",
+              "arz": "رأي محمي بالكامل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "As a false statement of fact, where the limit applies to the fabrication, not to criticism.",
+              "ar": "قولًا كاذبًا في واقعة، ويُطبَّق الحد على التلفيق لا على النقد.",
+              "arz": "كلام كدب في واقعة، والحد بيتطبق على التلفيق مش على النقد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "As legitimate scientific debate.",
+              "ar": "جدلًا علميًّا مشروعًا.",
+              "arz": "جدل علمي مشروع."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "As a matter for the scientist's employer only.",
+              "ar": "أمرًا يخص جهة عمل العالم فقط.",
+              "arz": "أمر يخص جهة عمل العالم بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The distinction is between a claim offered with evidence and a fabricated document. Protecting the second in the name of free speech protects fraud, not thought.",
+          "ar": "التمييز بين دعوى تُقدَّم بدليل ومستند مفبرك. وحماية الثاني باسم حرية التعبير تحمي الغش لا الفكر.",
+          "arz": "الفرق بين كلام متقدّم بدليل ومستند مفبرك. وحماية التاني باسم حرية التعبير بتحمي الغش مش الفكر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u3.l3.quiz",
+    "lessonId": "arabic.sec2.u3.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the vocative 'O my brother' achieve before any argument?",
+          "ar": "ما الذي يحققه النداء «يا أخي» قبل أي حجة؟",
+          "arz": "النداء «يا أخي» بيعمل إيه قبل أي حجة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It rhymes with the next line.",
+              "ar": "إنه يناغم البيت التالي.",
+              "arz": "بيتناغم مع البيت اللي بعده."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It creates intimacy and obligation, making the reader a participant.",
+              "ar": "إنه يخلق حميمية وإلزامًا فيجعل القارئ مشاركًا.",
+              "arz": "بيعمل قرب وإلزام، فبيخلّي القارئ مشارك."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It shortens the poem.",
+              "ar": "إنه يقصّر القصيدة.",
+              "arz": "بيقصر القصيدة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It hides the poet's view.",
+              "ar": "إنه يخفي رأي الشاعر.",
+              "arz": "بيخفي رأي الشاعر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Address makes the reader a party to the poem, and the word 'brother' adds a duty. That is a rhetorical act, not decoration.",
+          "ar": "النداء يجعل القارئ طرفًا في القصيدة، وكلمة «أخ» تضيف واجبًا. وذلك فعل بلاغي لا زينة.",
+          "arz": "النداء بيخلّي القارئ طرف في القصيدة، وكلمة «أخ» بتضيف واجب. وده فعل بلاغي مش زينة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does repetition at the start of successive lines do?",
+          "ar": "ماذا يفعل التكرار في بداية الأبيات المتتابعة؟",
+          "arz": "التكرار في أول الأبيات اللي ورا بعض بيعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It fills space.",
+              "ar": "إنه يملأ الفراغ.",
+              "arz": "بيملا الفراغ."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It builds pressure and marks the idea the poem cannot leave alone.",
+              "ar": "إنه يبني ضغطًا ويحدد الفكرة التي لا يستطيع النص تركها.",
+              "arz": "بيبني ضغط وبيحدد الفكرة اللي النص مش قادر يسيبها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It changes the subject.",
+              "ar": "إنه يغيّر الموضوع.",
+              "arz": "بيغيّر الموضوع."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It shows the poet forgot the words.",
+              "ar": "إنه يدل على أن الشاعر نسي الكلمات.",
+              "arz": "بيوضّح إن الشاعر نسي الكلمات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Repetition is structure. It tells you where the poem's insistence lies, which is usually where its argument is.",
+          "ar": "التكرار بنية. إنه يخبرك أين يقع إصرار القصيدة، وهو عادةً موضع حجتها.",
+          "arz": "التكرار بنية. بيقولك إصرار القصيدة فين، وده عادةً مكان حجتها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which response to a poem is an analysis rather than an impression?",
+          "ar": "أي استجابة للقصيدة تحليل لا انطباع؟",
+          "arz": "أنهي استجابة للقصيدة تحليل مش انطباع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It made me sad.",
+              "ar": "لقد أحزنتني.",
+              "arz": "خلّتني زعلان."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The poem repeats 'we' in four lines, which turns a personal memory into a shared one.",
+              "ar": "تكرر القصيدة «نحن» في أربعة أبيات، وهو ما يحوّل ذكرى شخصية إلى ذكرى مشتركة.",
+              "arz": "القصيدة بتكرر «إحنا» في أربع أبيات، وده بيحوّل ذكرى شخصية لذكرى مشتركة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The poet is a great writer.",
+              "ar": "الشاعر كاتب عظيم.",
+              "arz": "الشاعر كاتب عظيم."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "I did not understand it.",
+              "ar": "لم أفهمها.",
+              "arz": "مفهمتهاش."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It names a feature in the text and states its effect, so another reader can check it. Impression and praise cannot be checked.",
+          "ar": "إنها تسمّي سمة في النص وتبين أثرها، فيستطيع قارئ آخر فحصها. أما الانطباع والثناء فلا يمكن فحصهما.",
+          "arz": "هي بتسمّي سمة في النص وبتوضّح أثرها، فقارئ تاني يقدر يفحصها. أما الانطباع والمدح فمش ممكن يتحققوا."
+        }
+      }
+    ]
+  }
+]

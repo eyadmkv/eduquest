@@ -1,0 +1,1970 @@
+[
+  {
+    "id": "history.sec2.u1.l1.quiz",
+    "lessonId": "history.sec2.u1.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which finding is the strongest evidence that the Egyptian state continued after a change of rulers?",
+          "ar": "أي النتائج الآتية أقوى دليل على استمرار الدولة المصرية بعد تغيّر الحكام؟",
+          "arz": "أنهي نتيجة أقوى دليل على إن الدولة المصرية كمّلت بعد ما الحكام اتغيّروا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A new royal title was adopted.",
+              "ar": "اتخاذ لقب ملكي جديد.",
+              "arz": "إنهم خدوا لقب ملكي جديد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The same districts, tax records and courts kept working.",
+              "ar": "استمرار الأقاليم نفسها وسجلات الضرائب والمحاكم في العمل.",
+              "arz": "إن نفس الأقاليم وسجلات الضرايب والمحاكم فضلت شغالة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The capital was moved to a new site.",
+              "ar": "نقل العاصمة إلى موقع جديد.",
+              "arz": "إن العاصمة اتنقلت لمكان جديد."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A new official language appeared.",
+              "ar": "ظهور لغة رسمية جديدة.",
+              "arz": "إن ظهرت لغة رسمية جديدة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Institutions are what make a state a state. Districts, records and courts surviving a conquest show the administrative machine outlived the ruler; a new title, capital or language shows change, not continuity.",
+          "ar": "المؤسسات هي التي تجعل الدولة دولة. فبقاء الأقاليم والسجلات والمحاكم بعد الاحتلال يدل على أن الجهاز الإداري عاش أطول من الحاكم، أما اللقب أو العاصمة أو اللغة الجديدة فتدل على التغيّر لا على الاستمرارية.",
+          "arz": "المؤسسات هي اللي بتخلي الدولة دولة. فبقاء الأقاليم والسجلات والمحاكم بعد الاحتلال بيوضّح إن الجهاز الإداري عاش أطول من الحاكم، أما اللقب أو العاصمة أو اللغة الجديدة فدي حاجات بتوضّح التغيّر مش الاستمرارية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why did irrigation give the Egyptian state a strong centre so early?",
+          "ar": "لماذا منح الري الدولة المصرية مركزًا قويًّا مبكرًا؟",
+          "arz": "ليه الري خلّى الدولة المصرية يبقى عندها مركز قوي من بدري؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It removed the need for an army.",
+              "ar": "ألغى الحاجة إلى جيش.",
+              "arz": "خلّى الجيش مش محتاجينه."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It required many farmers and long waterworks to be coordinated across the valley.",
+              "ar": "احتاج تنسيق عدد كبير من المزارعين وأعمال مائية طويلة في الوادي كله.",
+              "arz": "كان محتاج تنسيق بين مزارعين كتير وأشغال مية طويلة في الوادي كله."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It made each village independent of its neighbours.",
+              "ar": "جعل كل قرية مستقلة عن جيرانها.",
+              "arz": "خلّى كل قرية مستقلة عن اللي جنبها."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It ended the need to keep written records.",
+              "ar": "أنهى الحاجة إلى حفظ سجلات مكتوبة.",
+              "arz": "خلّى مفيش لزوم لسجلات مكتوبة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One village cannot dig and maintain a basin system alone. The scale of the work is what made a central authority, with scribes to record and officials to enforce, worth building.",
+          "ar": "لا تستطيع قرية واحدة حفر نظام أحواض وصيانته وحدها، وحجم العمل هو ما جعل وجود سلطة مركزية، مع كتبة يسجلون وموظفين ينفذون، أمرًا لازمًا.",
+          "arz": "قرية لوحدها مش هتقدر تحفر نظام أحواض وتصونه. وحجم الشغل هو اللي خلّى وجود سلطة مركزية، مع كتبة بيسجلوا وموظفين بينفذوا، حاجة لازمة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Ma'at gave the Egyptian king legitimacy by tying his rule to what?",
+          "ar": "منحت «ماعت» الملك المصري الشرعية بربط حكمه بماذا؟",
+          "arz": "«ماعت» كانت بتدي الملك المصري شرعية بربط حكمه بإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Military victory abroad.",
+              "ar": "الانتصار العسكري في الخارج.",
+              "arz": "الانتصار العسكري بره."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Order and justice in the world.",
+              "ar": "النظام والعدل في العالم.",
+              "arz": "النظام والعدل في الدنيا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The size of his treasury.",
+              "ar": "حجم خزانته.",
+              "arz": "حجم خزانته."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The number of his monuments.",
+              "ar": "عدد آثاره.",
+              "arz": "عدد الآثار اللي بناها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Ma'at is order, truth and justice. The king was legitimate because he kept the world balanced, which is why the concept appears in law, in art and in the afterlife judgement.",
+          "ar": "«ماعت» هي النظام والحق والعدل. كان الملك شرعيًّا لأنه يحفظ توازن العالم، ولهذا تظهر الفكرة في القانون والفن وحساب الآخرة.",
+          "arz": "«ماعت» هي النظام والحق والعدل. الملك كان شرعي لأنه بيحافظ على توازن الدنيا، وعشان كده الفكرة ظاهرة في القانون والفن وفي حساب الآخرة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u1.l2.quiz",
+    "lessonId": "history.sec2.u1.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is Ahmose I a turning point in this lesson?",
+          "ar": "لماذا يُعدّ أحمس الأول نقطة تحول في هذا الدرس؟",
+          "arz": "ليه أحمس الأول يعتبر نقطة تحول في الدرس ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "He built the largest pyramid.",
+              "ar": "بنى أكبر هرم.",
+              "arz": "بنى أكبر هرم."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "He expelled the Hyksos and opened the New Kingdom.",
+              "ar": "طرد الهكسوس وبدأ الدولة الحديثة.",
+              "arz": "طرد الهكسوس وبدأ الدولة الحديثة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "He moved the capital to Alexandria.",
+              "ar": "نقل العاصمة إلى الإسكندرية.",
+              "arz": "نقل العاصمة للإسكندرية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "He signed a treaty with Rome.",
+              "ar": "وقّع معاهدة مع روما.",
+              "arz": "وقّع معاهدة مع روما."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Taking Avaris and ending Hyksos rule around 1550 BC is the event historians use to start the New Kingdom, the period of Egypt's imperial expansion.",
+          "ar": "الاستيلاء على أواريس وإنهاء حكم الهكسوس حوالي ١٥٥٠ ق.م هو الحدث الذي يؤرخ به المؤرخون بداية الدولة الحديثة، عصر التوسع الإمبراطوري المصري.",
+          "arz": "خد أواريس وإنهاء حكم الهكسوس حوالي ١٥٥٠ قبل الميلاد هو الحدث اللي المؤرخين بيأرّخوا بيه بداية الدولة الحديثة، عصر التوسع المصري."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is cultural rather than military resistance under Roman rule?",
+          "ar": "أي مما يأتي مقاومة ثقافية لا عسكرية في عهد الحكم الروماني؟",
+          "arz": "أنهي واحدة من دول مقاومة ثقافية مش عسكرية في عهد الرومان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Paying taxes on time.",
+              "ar": "سداد الضرائب في موعدها.",
+              "arz": "دفع الضرايب في وقتها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Keeping the Egyptian language and religious practice alive in daily life.",
+              "ar": "إبقاء اللغة المصرية والممارسة الدينية حية في الحياة اليومية.",
+              "arz": "إن اللغة المصرية والعبادة تفضل عايشة في الحياة اليومية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Serving in the Roman legions.",
+              "ar": "الخدمة في الفيالق الرومانية.",
+              "arz": "الخدمة في الفيالق الرومانية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Building new temples for the emperor.",
+              "ar": "بناء معابد جديدة للإمبراطور.",
+              "arz": "بناء معابد جديدة للإمبراطور."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "When military options close, resistance moves to language, religion, law and records. Keeping them alive preserves the identity that a foreign administration would otherwise erase.",
+          "ar": "عندما تُغلق الخيارات العسكرية تنتقل المقاومة إلى اللغة والدين والقانون والسجلات؛ فإبقاؤها حية يحفظ الهوية التي كانت الإدارة الأجنبية ستطمسها.",
+          "arz": "لما الخيارات العسكرية بتتقفل، المقاومة بتنتقل للغة والدين والقانون والسجلات؛ والحفاظ عليها بيحفظ الهوية اللي الإدارة الأجنبية كانت هتمسحها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does 525 BC mark in this lesson?",
+          "ar": "بماذا يؤرَّخ عام ٥٢٥ ق.م في هذا الدرس؟",
+          "arz": "سنة ٥٢٥ قبل الميلاد بتأرّخ لإيه في الدرس ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The start of the Persian occupation of Egypt.",
+              "ar": "بداية الاحتلال الفارسي لمصر.",
+              "arz": "بداية الاحتلال الفارسي لمصر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The end of the Roman occupation.",
+              "ar": "نهاية الاحتلال الروماني.",
+              "arz": "نهاية الاحتلال الروماني."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The unification of Upper and Lower Egypt.",
+              "ar": "توحيد القطرين.",
+              "arz": "توحيد القطرين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The founding of Alexandria.",
+              "ar": "تأسيس الإسكندرية.",
+              "arz": "تأسيس الإسكندرية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Cambyses entered Egypt in 525 BC. Alexandria was founded later, in 331 BC, by Alexander, and Roman rule began in 30 BC.",
+          "ar": "دخل قمبيز مصر سنة ٥٢٥ ق.م. أما الإسكندرية فقد أُسست لاحقًا سنة ٣٣١ ق.م على يد الإسكندر، وبدأ الحكم الروماني سنة ٣٠ ق.م.",
+          "arz": "قمبيز دخل مصر سنة ٥٢٥ قبل الميلاد. أما الإسكندرية فاتأسست بعدها سنة ٣٣١ على إيد الإسكندر، والحكم الروماني بدأ سنة ٣٠ قبل الميلاد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u1.l3.quiz",
+    "lessonId": "history.sec2.u1.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What changed in 969?",
+          "ar": "ما الذي تغيّر سنة ٩٦٩؟",
+          "arz": "إيه اللي اتغيّر سنة ٩٦٩؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Egypt became a province of Baghdad.",
+              "ar": "صارت مصر ولاية تابعة لبغداد.",
+              "arz": "مصر بقت ولاية تابعة لبغداد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Cairo was founded as the Fatimid capital and Egypt became the seat of a caliphate.",
+              "ar": "أُسست القاهرة عاصمة فاطمية وصارت مصر مقرًّا لخلافة.",
+              "arz": "القاهرة اتأسست عاصمة فاطمية ومصر بقت مقر خلافة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Ottomans conquered Egypt.",
+              "ar": "احتل العثمانيون مصر.",
+              "arz": "العثمانيين احتلوا مصر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The Mamluks defeated the Mongols.",
+              "ar": "هزم المماليك المغول.",
+              "arz": "المماليك هزموا المغول."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Jawhar al-Siqilli founded Cairo in 969 and al-Azhar followed. The Ottoman conquest is 1517 and Ain Jalut is 1260.",
+          "ar": "أسس جوهر الصقلي القاهرة سنة ٩٦٩ وتبعه الأزهر. أما الاحتلال العثماني فسنة ١٥١٧ وعين جالوت سنة ١٢٦٠.",
+          "arz": "جوهر الصقلي أسّس القاهرة سنة ٩٦٩ وبعده الأزهر. أما الاحتلال العثماني فسنة ١٥١٧ وعين جالوت سنة ١٢٦٠."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does 1260 matter beyond Egypt's borders?",
+          "ar": "لماذا تتجاوز أهمية ١٢٦٠ حدود مصر؟",
+          "arz": "ليه ١٢٦٠ مهمة أبعد من حدود مصر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It ended the Crusades everywhere.",
+              "ar": "أنهت الحروب الصليبية في كل مكان.",
+              "arz": "أنهت الحروب الصليبية في كل حتة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The Mamluks stopped the Mongol advance into the region at Ain Jalut.",
+              "ar": "أوقف المماليك تقدم المغول في المنطقة بعين جالوت.",
+              "arz": "المماليك وقّفوا تقدم المغول في المنطقة في عين جالوت."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It marked the founding of Cairo.",
+              "ar": "أرّخت لتأسيس القاهرة.",
+              "arz": "أرّخت لتأسيس القاهرة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It opened the Suez Canal.",
+              "ar": "افتتحت قناة السويس.",
+              "arz": "فتحت قناة السويس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Ain Jalut was a battle between the Mamluks and the Mongols. It halted the Mongol advance westward into the region, which is why it is treated as a regional turning point and not only an Egyptian one.",
+          "ar": "عين جالوت معركة بين المماليك والمغول أوقفت تقدم المغول غربًا في المنطقة، ولهذا تُعدّ نقطة تحول إقليمية لا مصرية فقط.",
+          "arz": "عين جالوت معركة بين المماليك والمغول وقّفت تقدم المغول غربًا في المنطقة، وعشان كده بتعتبر نقطة تحول إقليمية مش مصرية بس."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A student writes: 'Egypt was always an independent state from 641 onwards.' What is wrong with this?",
+          "ar": "كتب طالب: «ظلت مصر دولة مستقلة من ٦٤١ فصاعدًا». ما الخطأ في ذلك؟",
+          "arz": "طالب كتب: «مصر فضلت دولة مستقلة من ٦٤١ وطالع». إيه الغلط في الكلام ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nothing; it is accurate.",
+              "ar": "لا شيء، فهو دقيق.",
+              "arz": "مفيش، الكلام دقيق."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "From 641 Egypt was a province of larger empires, and it only became the seat of its own power with the Fatimids in 969.",
+              "ar": "من ٦٤١ كانت مصر ولاية داخل إمبراطوريات أكبر، ولم تصبح مقرًّا لسلطتها إلا مع الفاطميين سنة ٩٦٩.",
+              "arz": "من ٦٤١ مصر كانت ولاية جوه إمبراطوريات أكبر، ومابقتش مقر لسلطتها إلا مع الفاطميين سنة ٩٦٩."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Egypt was independent only after 1517.",
+              "ar": "لم تكن مصر مستقلة إلا بعد ١٥١٧.",
+              "arz": "مصر مابقتش مستقلة إلا بعد ١٥١٧."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Egypt was a Roman province until 1250.",
+              "ar": "ظلت مصر ولاية رومانية حتى ١٢٥٠.",
+              "arz": "مصر فضلت ولاية رومانية لحد ١٢٥٠."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The word 'independent' is doing too much work. Between 641 and 969 Egypt was governed from outside; the Fatimid conquest is what made it a centre of power in its own right, and 1517 reversed that again.",
+          "ar": "كلمة «مستقلة» هنا واسعة أكثر من اللازم. فبين ٦٤١ و٩٦٩ كانت مصر تُحكم من الخارج، والفتح الفاطمي هو ما جعلها مركز قوة بذاتها، ثم عكس ١٥١٧ ذلك.",
+          "arz": "كلمة «مستقلة» هنا واسعة زيادة. بين ٦٤١ و٩٦٩ مصر كانت بتتحكم من برّه، والفتح الفاطمي هو اللي خلّاها مركز قوة لوحدها، وبعدين ١٥١٧ عكست ده تاني."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u1.l4.quiz",
+    "lessonId": "history.sec2.u1.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sequence is correct?",
+          "ar": "أي التسلسلات الآتية صحيح؟",
+          "arz": "أنهي تسلسل صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Canal opens 1869, foreign financial control 1876, British occupation 1882.",
+              "ar": "افتتاح القناة ١٨٦٩، الرقابة المالية الأجنبية ١٨٧٦، الاحتلال البريطاني ١٨٨٢.",
+              "arz": "القناة اتفتحت ١٨٦٩، الرقابة المالية الأجنبية ١٨٧٦، الاحتلال البريطاني ١٨٨٢."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "British occupation 1869, canal opens 1882, financial control 1876.",
+              "ar": "الاحتلال البريطاني ١٨٦٩، افتتاح القناة ١٨٨٢، الرقابة المالية ١٨٧٦.",
+              "arz": "الاحتلال البريطاني ١٨٦٩، القناة ١٨٨٢، الرقابة المالية ١٨٧٦."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Financial control 1882, canal opens 1876, occupation 1869.",
+              "ar": "الرقابة المالية ١٨٨٢، افتتاح القناة ١٨٧٦، الاحتلال ١٨٦٩.",
+              "arz": "الرقابة المالية ١٨٨٢، القناة ١٨٧٦، الاحتلال ١٨٦٩."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Canal opens 1882, occupation 1869, financial control 1876.",
+              "ar": "افتتاح القناة ١٨٨٢، الاحتلال ١٨٦٩، الرقابة المالية ١٨٧٦.",
+              "arz": "القناة ١٨٨٢، الاحتلال ١٨٦٩، الرقابة المالية ١٨٧٦."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Debt came before the occupation. The canal opened in 1869, financial control was imposed in 1876, Ismail was deposed in 1879, and the occupation followed the Urabi movement in 1882.",
+          "ar": "جاء الدين قبل الاحتلال. افتُتحت القناة ١٨٦٩، وفُرضت الرقابة المالية ١٨٧٦، وعُزل إسماعيل ١٨٧٩، وجاء الاحتلال بعد الحركة العرابية سنة ١٨٨٢.",
+          "arz": "الدين جه قبل الاحتلال. القناة اتفتحت ١٨٦٩، والرقابة المالية اتفرضت ١٨٧٦، وإسماعيل اتعزل ١٨٧٩، والاحتلال جه بعد الحركة العرابية سنة ١٨٨٢."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did the French campaign of 1798 actually change?",
+          "ar": "ما الذي غيّرته الحملة الفرنسية سنة ١٧٩٨ فعليًّا؟",
+          "arz": "الحملة الفرنسية سنة ١٧٩٨ غيّرت إيه فعليًا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It made Egypt a French colony for a century.",
+              "ar": "جعلت مصر مستعمرة فرنسية قرنًا كاملًا.",
+              "arz": "خلّت مصر مستعمرة فرنسية قرن كامل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It ended Mamluk military dominance and exposed the technological gap, but it did not last.",
+              "ar": "أنهت تفوّق المماليك العسكري وكشفت الفجوة التقنية، لكنها لم تستمر.",
+              "arz": "أنهت تفوّق المماليك العسكري وكشفت الفجوة التقنية، بس مكمّلتش."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It created the modern Egyptian army.",
+              "ar": "أنشأت الجيش المصري الحديث.",
+              "arz": "عملت الجيش المصري الحديث."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It ended Ottoman sovereignty over Egypt.",
+              "ar": "أنهت السيادة العثمانية على مصر.",
+              "arz": "أنهت السيادة العثمانية على مصر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The French left in 1801. What lasted was the effect on the Mamluk order and the demonstration of the gap in weapons, organization and printing, which the next rulers tried to close.",
+          "ar": "غادر الفرنسيون سنة ١٨٠١. وما استمر هو أثره على نظام المماليك وكشفه للفجوة في السلاح والتنظيم والطباعة، وهي الفجوة التي حاول الحكام التالون سدّها.",
+          "arz": "الفرنساويين مشيوا سنة ١٨٠١. اللي فضل هو تأثيره على نظام المماليك وكشفه للفجوة في السلاح والتنظيم والطباعة، وهي الفجوة اللي الحكام اللي بعدهم حاولوا يسدوها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why did the 1840 London settlement matter for Muhammad Ali's project?",
+          "ar": "لماذا كانت تسوية لندن ١٨٤٠ مهمة لمشروع محمد علي؟",
+          "arz": "ليه تسوية لندن ١٨٤٠ كانت مهمة لمشروع محمد علي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It gave him the Suez Canal concession.",
+              "ar": "منحته امتياز قناة السويس.",
+              "arz": "أدّته امتياز قناة السويس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It forced him to reduce his army, which limited the state he had built around it.",
+              "ar": "أجبرته على تقليص جيشه، وهو ما حدّ من الدولة التي بناها حوله.",
+              "arz": "جبرته يقلّل جيشه، وده حدّد الدولة اللي كان بانيها حواليه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It made Egypt fully independent.",
+              "ar": "جعلت مصر مستقلة تمامًا.",
+              "arz": "خلّت مصر مستقلة خالص."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It ended Ottoman rule in Egypt.",
+              "ar": "أنهت الحكم العثماني في مصر.",
+              "arz": "أنهت الحكم العثماني في مصر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The settlement capped his army and his expansion. Since the schools, factories and administration had been built to serve that army, cutting it cut the project's scale.",
+          "ar": "وضعت التسوية سقفًا لجيشه وتوسعه. ولأن المدارس والمصانع والإدارة بُنيت لخدمة ذلك الجيش، فقد أدى تقليصه إلى تقليص حجم المشروع.",
+          "arz": "التسوية حدّدت جيشه وتوسعه. وعشان المدارس والمصانع والإدارة اتبنت لخدمة الجيش ده، تقليصه قلّل حجم المشروع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u2.l1.quiz",
+    "lessonId": "history.sec2.u2.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is the period after 1882 called a veiled protectorate?",
+          "ar": "لماذا تُسمّى الفترة بعد ١٨٨٢ «الاحتلال المستتر»؟",
+          "arz": "ليه الفترة بعد ١٨٨٢ بتتسمّى «الاحتلال المستتر»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because Egypt was formally a British colony.",
+              "ar": "لأن مصر كانت مستعمرة بريطانية رسميًّا.",
+              "arz": "لأن مصر كانت مستعمرة بريطانية رسميًا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because Egyptian institutions were kept while real power sat with British officials.",
+              "ar": "لأن المؤسسات المصرية أُبقيت بينما كانت السلطة الحقيقية في يد مسؤولين بريطانيين.",
+              "arz": "لأن المؤسسات المصرية فضلت موجودة والسلطة الحقيقية كانت في إيد مسؤولين إنجليز."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because Britain ruled through the Ottoman sultan.",
+              "ar": "لأن بريطانيا حكمت من خلال السلطان العثماني.",
+              "arz": "لأن بريطانيا حكمت من خلال السلطان العثماني."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because the khedive was removed in 1882.",
+              "ar": "لأن الخديوي أُزيل سنة ١٨٨٢.",
+              "arz": "لأن الخديوي اتشال سنة ١٨٨٢."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The form was Egyptian, the power was British. That is the difference between annexation and a veiled protectorate, and it is why 1914, when the protectorate was declared openly, reads as a change of form rather than of fact.",
+          "ar": "الشكل مصري والسلطة بريطانية. هذا هو الفرق بين الضم والاحتلال المستتر، ولهذا يُقرأ إعلان الحماية صراحة في ١٩١٤ كتغيّر في الشكل لا في الجوهر.",
+          "arz": "الشكل مصري والسلطة إنجليزية. ده الفرق بين الضم والاحتلال المستتر، وعشان كده إعلان الحماية صريحة سنة ١٩١٤ بيتقرا كتغيّر في الشكل مش في الجوهر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which economic policy of the occupation made Egypt most vulnerable?",
+          "ar": "أي سياسة اقتصادية للاحتلال جعلت مصر أكثر عرضة للخطر؟",
+          "arz": "أنهي سياسة اقتصادية للاحتلال خلّت مصر أكتر عرضة للخطر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Building new railways.",
+              "ar": "بناء سكك حديدية جديدة.",
+              "arz": "بناء سكك حديدية جديدة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pushing the country towards cotton for one export market.",
+              "ar": "دفع البلاد نحو القطن لسوق تصدير واحدة.",
+              "arz": "دفع البلد ناحية القطن لسوق تصدير واحدة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Expanding primary schools.",
+              "ar": "توسيع المدارس الابتدائية.",
+              "arz": "توسيع المدارس الابتدائية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Reforming the courts.",
+              "ar": "إصلاح المحاكم.",
+              "arz": "إصلاح المحاكم."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "One crop and one buyer means a price fall or a pest outbreak hits the whole country at once. Cotton dependence is the clearest example of an economy shaped to serve the occupier's industry.",
+          "ar": "محصول واحد ومشترٍ واحد يعني أن انخفاض السعر أو انتشار آفة يصيب البلد كله دفعة واحدة. والاعتماد على القطن أوضح مثال على اقتصاد صُوغ لخدمة صناعة المحتل.",
+          "arz": "محصول واحد ومشتري واحد يعني لو السعر نزل أو ظهرت آفة، البلد كله بيضرب في نفس اللحظة. والاعتماد على القطن أوضح مثال على اقتصاد اتعمل لخدمة صناعة المحتل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An occupation report says a new canal 'brought prosperity'. What should you check first?",
+          "ar": "يقول تقرير للاحتلال إن ترعة جديدة «جلبت الرخاء». ما أول ما تفحصه؟",
+          "arz": "تقرير للاحتلال بيقول إن ترعة جديدة «جابت الرخاء». أول حاجة تفحصها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Whether the report is long enough.",
+              "ar": "هل التقرير طويل بما يكفي.",
+              "arz": "هل التقرير طويل كفاية."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Who benefits from the canal and what the report leaves out, such as land ownership and who pays for the water.",
+              "ar": "من الذي يستفيد من الترعة وما يغفله التقرير، مثل ملكية الأرض ومن يدفع ثمن المياه.",
+              "arz": "مين اللي بيستفيد من الترعة وإيه اللي التقرير ساكت عنه، زي ملكية الأرض ومين بيدفع تمن المية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Whether the canal still exists.",
+              "ar": "هل الترعة ما زالت موجودة.",
+              "arz": "هل الترعة لسه موجودة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Whether the report mentions the khedive.",
+              "ar": "هل يذكر التقرير الخديوي.",
+              "arz": "هل التقرير بيذكر الخديوي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A source can be accurate about what it says and still mislead by what it omits. Benefit and cost are distributed, so ask who gains and who pays before accepting the word 'prosperity'.",
+          "ar": "قد يكون المصدر دقيقًا فيما يقوله ومع ذلك مضلِّلًا بما يغفله. فالمصلحة والتكلفة موزّعتان، فاسأل من يكسب ومن يدفع قبل قبول كلمة «رخاء».",
+          "arz": "المصدر ممكن يبقى دقيق في اللي بيقوله وبرضه يضلّلك باللي ساكت عنه. المصلحة والتكلفة موزّعين، فاسأل مين بيكسب ومين بيدفع قبل ما تقبل كلمة «رخاء»."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u2.l2.quiz",
+    "lessonId": "history.sec2.u2.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What made the 1919 revolution different from 1882?",
+          "ar": "ما الذي جعل ثورة ١٩١٩ مختلفة عن ١٨٨٢؟",
+          "arz": "إيه اللي خلّى ثورة ١٩١٩ مختلفة عن ١٨٨٢؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It was led by the army.",
+              "ar": "كانت بقيادة الجيش.",
+              "arz": "كانت بقيادة الجيش."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It was broad and civilian, with demonstrations, strikes and women's participation.",
+              "ar": "كانت واسعة ومدنية، بمظاهرات وإضرابات ومشاركة نسائية.",
+              "arz": "كانت واسعة ومدنية، بمظاهرات وإضرابات ومشاركة نسائية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It ended the occupation completely.",
+              "ar": "أنهت الاحتلال تمامًا.",
+              "arz": "أنهت الاحتلال خالص."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It was confined to Alexandria.",
+              "ar": "كانت محصورة في الإسكندرية.",
+              "arz": "كانت محصورة في الإسكندرية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "1919 was a national, civilian mobilization across classes and including women, which is why it changed the political language even though the 1922 independence was conditional.",
+          "ar": "كانت ١٩١٩ تعبئة وطنية مدنية عبر الطبقات وشملت النساء، ولهذا غيّرت الخطاب السياسي رغم أن استقلال ١٩٢٢ كان مشروطًا.",
+          "arz": "١٩١٩ كانت تعبئة وطنية مدنية بين الطبقات وشملت الستات، وعشان كده غيّرت الكلام السياسي رغم إن استقلال ١٩٢٢ كان مشروط."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What were the 'reserved points' of the 1922 declaration?",
+          "ar": "ما «النقاط المحفوظة» في تصريح ١٩٢٢؟",
+          "arz": "إيه «النقاط المحفوظة» في تصريح ١٩٢٢؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Matters Britain kept under its own control, including the canal, foreign interests and the Sudan.",
+              "ar": "أمور أبقيتها بريطانيا تحت سيطرتها، منها القناة والمصالح الأجنبية والسودان.",
+              "arz": "أمور بريطانيا سابتها تحت سيطرتها، منها القناة والمصالح الأجنبية والسودان."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Points the Wafd refused to discuss.",
+              "ar": "نقاط رفض الوفد مناقشتها.",
+              "arz": "نقاط الوفد رفض يناقشها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Clauses of the 1923 constitution.",
+              "ar": "مواد دستور ١٩٢٣.",
+              "arz": "مواد دستور ١٩٢٣."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Terms of the 1936 treaty.",
+              "ar": "شروط معاهدة ١٩٣٦.",
+              "arz": "شروط معاهدة ١٩٣٦."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The reserved points are the reason 1922 is called conditional independence: the declaration gave Egypt a state without full control of the four matters Britain kept for itself.",
+          "ar": "النقاط المحفوظة هي سبب وصف ١٩٢٢ بالاستقلال المشروط: فقد منح التصريح مصر دولة دون سيطرة كاملة على الأمور الأربعة التي أبقيتها بريطانيا لنفسها.",
+          "arz": "النقاط المحفوظة هي سبب وصف ١٩٢٢ بالاستقلال المشروط: التصريح أدى مصر دولة من غير سيطرة كاملة على الأربع أمور اللي بريطانيا سابتها لنفسها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which incident in 1906 pushed Egyptian public opinion towards organized politics?",
+          "ar": "أي حادث سنة ١٩٠٦ دفع الرأي العام المصري نحو العمل السياسي المنظم؟",
+          "arz": "أنهي حادث سنة ١٩٠٦ دفع الرأي العام المصري للعمل السياسي المنظم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The opening of the Suez Canal.",
+              "ar": "افتتاح قناة السويس.",
+              "arz": "افتتاح قناة السويس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The Dinshaway incident.",
+              "ar": "حادث دنشواي.",
+              "arz": "حادثة دنشواي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The 1936 treaty.",
+              "ar": "معاهدة ١٩٣٦.",
+              "arz": "معاهدة ١٩٣٦."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The founding of the Arab League.",
+              "ar": "تأسيس جامعة الدول العربية.",
+              "arz": "تأسيس جامعة الدول العربية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The collective punishment of Dinshaway turned a local incident into a national grievance, and the parties founded in 1907 grew out of that anger.",
+          "ar": "حوّل العقاب الجماعي في دنشواي حادثًا محليًّا إلى مظلمة وطنية، ومن ذلك الغضب نبتت الأحزاب التي تأسست سنة ١٩٠٧.",
+          "arz": "العقاب الجماعي في دنشواي حوّل حادث محلي لمظلمة وطنية، ومن الغضب ده طلعت الأحزاب اللي اتأسست سنة ١٩٠٧."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u2.l3.quiz",
+    "lessonId": "history.sec2.u2.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is the 1952 land reform treated as a political act, not only an economic one?",
+          "ar": "لماذا يُعدّ إصلاح ١٩٥٢ الزراعي عملًا سياسيًّا لا اقتصاديًّا فقط؟",
+          "arz": "ليه إصلاح ١٩٥٢ الزراعي بيتعتبر عمل سياسي مش اقتصادي بس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it increased exports.",
+              "ar": "لأنه زاد الصادرات.",
+              "arz": "لأنه زوّد الصادرات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it broke the land base of the old ruling class.",
+              "ar": "لأنه كسر القاعدة الأرضية للطبقة الحاكمة القديمة.",
+              "arz": "لأنه كسر القاعدة الأرضية للطبقة الحاكمة القديمة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it was written by the British.",
+              "ar": "لأن البريطانيين كتبوه.",
+              "arz": "لأن الإنجليز كتبوه."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because it ended the monarchy.",
+              "ar": "لأنه أنهى الملكية.",
+              "arz": "لأنه أنهى الملكية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Large landownership was the economic foundation of the political order that had governed Egypt. Capping and redistributing land changed who held local power, which is why the law belongs in a political history.",
+          "ar": "كانت الملكية الكبيرة للأرض الأساس الاقتصادي للنظام السياسي الذي حكم مصر. وتحديدها وإعادة توزيعها غيّر من يملك السلطة المحلية، ولهذا ينتمي القانون إلى التاريخ السياسي.",
+          "arz": "الملكية الكبيرة للأرض كانت الأساس الاقتصادي للنظام السياسي اللي حكم مصر. وتحديدها وإعادة توزيعها غيّر مين بيمسك السلطة المحلية، وعشان كده القانون ده تبع التاريخ السياسي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happened to the Suez Canal after the 1956 war?",
+          "ar": "ماذا حدث لقناة السويس بعد حرب ١٩٥٦؟",
+          "arz": "حصل إيه لقناة السويس بعد حرب ١٩٥٦؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It returned to foreign shareholders.",
+              "ar": "عادت إلى المساهمين الأجانب.",
+              "arz": "رجعت للمساهمين الأجانب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The nationalization stood, though the canal was blocked during the war.",
+              "ar": "صمد التأميم رغم إغلاق القناة أثناء الحرب.",
+              "arz": "التأميم فضل رغم إن القناة اتقفلت في الحرب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It was handed to the United Nations.",
+              "ar": "سُلّمت إلى الأمم المتحدة.",
+              "arz": "اتسلّمت للأمم المتحدة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It was closed permanently.",
+              "ar": "أُغلقت نهائيًّا.",
+              "arz": "اتقفلت خالص."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The military attack did not reverse the nationalization. Egypt kept the canal company, which is the outcome that mattered politically even though the canal was unusable for months.",
+          "ar": "لم يعكس الهجوم العسكري التأميم. فقد أبقت مصر شركة القناة، وهي النتيجة المهمة سياسيًّا رغم تعطّل القناة شهورًا.",
+          "arz": "الهجوم العسكري مارجّعش التأميم. مصر سابت شركة القناة، ودي النتيجة المهمة سياسيًا رغم إن القناة اتعطّلت شهور."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement about 1973 is accurate?",
+          "ar": "أي العبارات الآتية عن ١٩٧٣ دقيقة؟",
+          "arz": "أنهي عبارة عن ١٩٧٣ دقيقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It recovered all occupied land immediately.",
+              "ar": "استعادت كل الأرض المحتلة فورًا.",
+              "arz": "رجّعت كل الأرض المحتلة على طول."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It restored the army's standing and changed the negotiating position, opening the way to later agreements.",
+              "ar": "أعادت مكانة الجيش وغيّرت موقف التفاوض وفتحت الطريق لاتفاقات لاحقة.",
+              "arz": "رجّعت مكانة الجيش وغيّرت موقف التفاوض وفتحت الطريق لاتفاقات بعدها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It ended in a complete Egyptian withdrawal.",
+              "ar": "انتهت بانسحاب مصري كامل.",
+              "arz": "خلصت بانسحاب مصري كامل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It had no effect on the canal.",
+              "ar": "لم يكن لها أثر على القناة.",
+              "arz": "مكنش ليها أثر على القناة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "1973 changed the balance that negotiations rested on. Land was recovered in stages afterwards, and the canal reopened in 1975, so 'immediately' and 'no effect' are both wrong.",
+          "ar": "غيّرت ١٩٧٣ التوازن الذي قامت عليه المفاوضات. وقد استُعيدت الأرض على مراحل بعدها، وأُعيد افتتاح القناة سنة ١٩٧٥، فوصف «فورًا» و«لا أثر» كلاهما خطأ.",
+          "arz": "١٩٧٣ غيّرت التوازن اللي كانت المفاوضات قايمة عليه. والأرض اترجعت على مراحل بعدها، والقناة اتعاد فتحها سنة ١٩٧٥، فـ«على طول» و«مفيش أثر» الاتنين غلط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u2.l4.quiz",
+    "lessonId": "history.sec2.u2.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which feature belongs to the new colonialism rather than direct occupation?",
+          "ar": "أي سمة تنتمي إلى الاستعمار الجديد لا إلى الاحتلال المباشر؟",
+          "arz": "أنهي سمة بتخص الاستعمار الجديد مش الاحتلال المباشر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A foreign governor appoints ministers.",
+              "ar": "والي أجنبي يعيّن الوزراء.",
+              "arz": "والي أجنبي بيعيّن الوزرا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Loan conditions decide the national budget.",
+              "ar": "شروط القروض تحدد الميزانية الوطنية.",
+              "arz": "شروط القروض بتحدد الميزانية الوطنية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Foreign troops hold the canal zone.",
+              "ar": "قوات أجنبية تحتل منطقة القناة.",
+              "arz": "قوات أجنبية محتلة منطقة القناة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A protectorate is declared.",
+              "ar": "إعلان الحماية.",
+              "arz": "إعلان الحماية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Loans and their conditions influence policy without a single foreign soldier. The other three are marks of direct rule.",
+          "ar": "القروض وشروطها تؤثر في السياسة دون جندي أجنبي واحد. والثلاثة الأخرى علامات على الحكم المباشر.",
+          "arz": "القروض وشروطها بتأثر في السياسة من غير عسكري أجنبي واحد. والتلاتة التانيين علامات على الحكم المباشر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Using the lesson's test, when does openness turn into dependence?",
+          "ar": "باستخدام اختبار الدرس، متى يتحول الانفتاح إلى تبعية؟",
+          "arz": "باختبار الدرس، إمتى الانفتاح يتحول لتبعية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When a country imports any foreign goods.",
+              "ar": "عندما تستورد الدولة أي سلع أجنبية.",
+              "arz": "لما البلد يستورد أي سلع أجنبية."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When the decision about what to do with what is imported is made elsewhere.",
+              "ar": "عندما يُتخذ قرار ما يُفعل بالمستورد في مكان آخر.",
+              "arz": "لما قرار تعمل إيه بالمستورد يتاخد في مكان تاني."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "When students study abroad.",
+              "ar": "عندما يدرس الطلاب في الخارج.",
+              "arz": "لما الطلبة يدرسوا برّه."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "When a country joins an international organization.",
+              "ar": "عندما تنضم الدولة إلى منظمة دولية.",
+              "arz": "لما البلد ينضم لمنظمة دولية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Importing is not the issue; losing the decision is. That is why the lesson asks who decides rather than who supplies.",
+          "ar": "الاستيراد ليس المشكلة، بل فقدان القرار. ولهذا يسأل الدرس من يقرر لا من يورّد.",
+          "arz": "الاستيراد مش المشكلة، فقدان القرار هو المشكلة. وعشان كده الدرس بيسأل مين بيقرر مش مين بيورّد."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is soft power in this lesson?",
+          "ar": "ما القوة الناعمة في هذا الدرس؟",
+          "arz": "إيه القوة الناعمة في الدرس ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The ability to compel other states with the army.",
+              "ar": "القدرة على إجبار الدول الأخرى بالجيش.",
+              "arz": "القدرة على إجبار الدول التانية بالجيش."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The ability to attract and influence through culture, education and diplomacy.",
+              "ar": "القدرة على الجذب والتأثير عبر الثقافة والتعليم والدبلوماسية.",
+              "arz": "القدرة على الجذب والتأثير بالثقافة والتعليم والدبلوماسية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The size of the gold reserve.",
+              "ar": "حجم الاحتياطي من الذهب.",
+              "arz": "حجم الاحتياطي من الدهب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Membership in military alliances.",
+              "ar": "العضوية في الأحلاف العسكرية.",
+              "arz": "العضوية في الأحلاف العسكرية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Soft power works by attraction, which is why al-Azhar, universities and diplomacy count, and why they stop counting when the institutions behind them stop working.",
+          "ar": "تعمل القوة الناعمة بالجذب، ولهذا يُحسب للأزهر والجامعات والدبلوماسية، ولهذا يتوقف حسابها حين تتوقف المؤسسات التي تحملها عن العمل.",
+          "arz": "القوة الناعمة بتشتغل بالجذب، وعشان كده الأزهر والجامعات والدبلوماسية بيتحسبوا، وعشان كده الحساب بيتوقف لما المؤسسات اللي شايلاها تتوقف."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u3.l1.quiz",
+    "lessonId": "history.sec2.u3.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which country was a French colony rather than a protectorate?",
+          "ar": "أي دولة كانت مستعمرة فرنسية لا محمية؟",
+          "arz": "أنهي دولة كانت مستعمرة فرنسية مش محمية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Tunisia.",
+              "ar": "تونس.",
+              "arz": "تونس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Morocco.",
+              "ar": "المغرب.",
+              "arz": "المغرب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Algeria.",
+              "ar": "الجزائر.",
+              "arz": "الجزائر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Lebanon.",
+              "ar": "لبنان.",
+              "arz": "لبنان."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Algeria was annexed and settled, which is why its independence war was the longest. Tunisia and Morocco were protectorates and Lebanon was a mandate.",
+          "ar": "ضُمّت الجزائر ووُطّنت، ولهذا كانت حرب استقلالها الأطول. أما تونس والمغرب فكانتا محميتين ولبنان انتدابًا.",
+          "arz": "الجزائر اتضمت واتوطّنت، وعشان كده حرب استقلالها كانت الأطول. أما تونس والمغرب فكانوا محميتين ولبنان انتداب."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Omar al-Mukhtar is associated with resistance in which country?",
+          "ar": "عمر المختار يرتبط بالمقاومة في أي دولة؟",
+          "arz": "عمر المختار مرتبط بالمقاومة في أنهي بلد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Libya.",
+              "ar": "ليبيا.",
+              "arz": "ليبيا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Syria.",
+              "ar": "سوريا.",
+              "arz": "سوريا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Algeria.",
+              "ar": "الجزائر.",
+              "arz": "الجزائر."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Morocco.",
+              "ar": "المغرب.",
+              "arz": "المغرب."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "He led the resistance in Cyrenaica against the Italian occupation and was executed in 1931. Libya became independent in 1951.",
+          "ar": "قاد المقاومة في برقة ضد الاحتلال الإيطالي وأُعدم سنة ١٩٣١، واستقلت ليبيا سنة ١٩٥١.",
+          "arz": "قاد المقاومة في برقة ضد الاحتلال الإيطالي واتعدم سنة ١٩٣١، وليبيا استقلت سنة ١٩٥١."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does the legal status of a territory change how resistance works?",
+          "ar": "لماذا يغيّر الوضع القانوني للإقليم طريقة عمل المقاومة؟",
+          "arz": "ليه الوضع القانوني للإقليم بيغيّر طريقة المقاومة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it decides whether there is a local ruler and a local administration to work through or against.",
+              "ar": "لأنه يحدد وجود حاكم محلي وإدارة محلية يمكن العمل من خلالها أو ضدها.",
+              "arz": "لأنه بيحدد إذا كان فيه حاكم محلي وإدارة محلية تقدر تشتغل من خلالها أو ضدها."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because colonies are always richer.",
+              "ar": "لأن المستعمرات أغنى دائمًا.",
+              "arz": "لأن المستعمرات دايمًا أغنى."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because mandates last longer than colonies.",
+              "ar": "لأن الانتدابات أطول من المستعمرات.",
+              "arz": "لأن الانتدابات أطول من المستعمرات."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because the League of Nations abolished protectorates.",
+              "ar": "لأن عصبة الأمم ألغت المحميات.",
+              "arz": "لأن عصبة الأمم ألغت المحميات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "In a protectorate the local ruler and administration survive, so a movement can pressure them or use them. In a colony with settlers, the occupier is the whole structure, so resistance starts with the land itself.",
+          "ar": "في الحماية يبقى الحاكم والإدارة المحلية، فيمكن للحركة أن تضغط عليهما أو تستخدمهما. وفي مستعمرة بها مستوطنون يكون المحتل هو البنية كلها، فتبدأ المقاومة من الأرض نفسها.",
+          "arz": "في الحماية الحاكم والإدارة المحلية بيفضلوا، فالحركة تقدر تضغط عليهم أو تستخدمهم. وفي مستعمرة فيها مستوطنين المحتل هو البنية كلها، فالمقاومة بتبدأ من الأرض نفسها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u3.l2.quiz",
+    "lessonId": "history.sec2.u3.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which Arab territory was a British mandate whose 1920 revolution changed how it was governed?",
+          "ar": "أي إقليم عربي كان انتدابًا بريطانيًّا وثورة ١٩٢٠ غيّرت طريقة حكمه؟",
+          "arz": "أنهي إقليم عربي كان انتداب إنجليزي وثورة ١٩٢٠ غيّرت طريقة حكمه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Iraq.",
+              "ar": "العراق.",
+              "arz": "العراق."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Morocco.",
+              "ar": "المغرب.",
+              "arz": "المغرب."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Libya.",
+              "ar": "ليبيا.",
+              "arz": "ليبيا."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Algeria.",
+              "ar": "الجزائر.",
+              "arz": "الجزائر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Iraq was a British mandate from 1920. The revolution of that year pushed Britain towards a treaty relationship and then independence in 1932.",
+          "ar": "كان العراق انتدابًا بريطانيًّا من ١٩٢٠، ودفعت ثورة ذلك العام بريطانيا نحو علاقة معاهدات ثم الاستقلال سنة ١٩٣٢.",
+          "arz": "العراق كان انتداب إنجليزي من ١٩٢٠، وثورة السنة دي دفعت بريطانيا لعلاقة معاهدات وبعدها الاستقلال سنة ١٩٣٢."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the Rif war of 1921 to 1926 show?",
+          "ar": "ماذا توضح حرب الريف ١٩٢١-١٩٢٦؟",
+          "arz": "حرب الريف ١٩٢١-١٩٢٦ بتوضّح إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That organized resistance can win battles but still be defeated by a larger coalition.",
+              "ar": "أن المقاومة المنظمة قد تكسب معارك لكن تُهزم بتحالف أكبر.",
+              "arz": "إن المقاومة المنظمة ممكن تكسب معارك وبرضه تتهزم بتحالف أكبر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That Spain left Morocco in 1921.",
+              "ar": "أن إسبانيا غادرت المغرب سنة ١٩٢١.",
+              "arz": "إن إسبانيا مشيت من المغرب سنة ١٩٢١."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That the League of Nations ended the mandate.",
+              "ar": "أن عصبة الأمم أنهت الانتداب.",
+              "arz": "إن عصبة الأمم أنهت الانتداب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "That resistance always fails.",
+              "ar": "أن المقاومة تفشل دائمًا.",
+              "arz": "إن المقاومة بتفشل دايمًا."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Abd el-Krim defeated a Spanish army at Annual in 1921, yet Spain, with French help, ended the resistance by 1926. Winning a battle and winning a war are different questions.",
+          "ar": "هزم عبد الكريم جيشًا إسبانيًّا في أنوال سنة ١٩٢١، ومع ذلك أنهت إسبانيا بمساعدة فرنسية المقاومة بحلول ١٩٢٦. الفوز بمعركة والفوز بحرب سؤالان مختلفان.",
+          "arz": "عبد الكريم هزم جيش إسباني في أنوال سنة ١٩٢١، وبرضه إسبانيا بمساعدة فرنسية خلصت المقاومة سنة ١٩٢٦. تكسب معركة وتكسب حرب حاجتين مختلفين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did the Arab League add to the liberation file?",
+          "ar": "ماذا أضافت جامعة الدول العربية إلى ملف التحرر؟",
+          "arz": "الجامعة العربية ضافت إيه لملف التحرر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It abolished the mandates.",
+              "ar": "ألغت الانتدابات.",
+              "arz": "ألغت الانتدابات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It turned separate national causes into a shared political file that members could raise collectively.",
+              "ar": "حوّلت القضايا الوطنية المنفصلة إلى ملف سياسي مشترك يمكن للأعضاء طرحه جماعيًّا.",
+              "arz": "حوّلت القضايا الوطنية المنفصلة لملف سياسي مشترك الأعضاء يقدروا يطرحوه مع بعض."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It created a joint army that liberated Palestine.",
+              "ar": "أنشأت جيشًا مشتركًا حرّر فلسطين.",
+              "arz": "عملت جيش مشترك حرّر فلسطين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It replaced the United Nations.",
+              "ar": "حلّت محل الأمم المتحدة.",
+              "arz": "حلّت محل الأمم المتحدة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The League's contribution was political coordination and voice, not automatic liberation. It made each case a matter the whole group could discuss.",
+          "ar": "إسهام الجامعة كان تنسيقًا سياسيًّا وصوتًا، لا تحريرًا تلقائيًّا. فقد جعلت كل قضية أمرًا يمكن للمجموعة كلها مناقشته.",
+          "arz": "مساهمة الجامعة كانت تنسيق سياسي وصوت، مش تحرير تلقائي. خلت كل قضية أمر المجموعة كلها تقدر تناقشه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u3.l3.quiz",
+    "lessonId": "history.sec2.u3.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is a soft power asset?",
+          "ar": "أي مما يأتي مقوم من مقومات القوة الناعمة؟",
+          "arz": "أنهي واحد من دول مقوم من مقومات القوة الناعمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An armored division.",
+              "ar": "فرقة مدرعة.",
+              "arz": "فرقة مدرعة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A university system that students from other countries attend.",
+              "ar": "نظام جامعي يقصده طلاب من دول أخرى.",
+              "arz": "نظام جامعي طلبة من بلاد تانية بيدرسوا فيه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Control of a strait.",
+              "ar": "التحكم في مضيق.",
+              "arz": "التحكم في مضيق."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A naval base.",
+              "ar": "قاعدة بحرية.",
+              "arz": "قاعدة بحرية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Soft power works by attraction. Universities, language, culture and a trusted diplomacy attract; armies and bases compel.",
+          "ar": "تعمل القوة الناعمة بالجذب. فالجامعات واللغة والثقافة والدبلوماسية الموثوقة تجذب، أما الجيوش والقواعد فتُلزم.",
+          "arz": "القوة الناعمة بتشتغل بالجذب. الجامعات واللغة والثقافة والدبلوماسية الموثوقة بتجذب، أما الجيوش والقواعد فبتجبر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does the lesson say a regional role depends on internal strength?",
+          "ar": "لماذا يقول الدرس إن الدور الإقليمي يعتمد على القوة الداخلية؟",
+          "arz": "ليه الدرس بيقول إن الدور الإقليمي بيعتمد على القوة الداخلية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because influence costs money and credibility, which are produced at home.",
+              "ar": "لأن النفوذ يكلّف مالًا ومصداقية، وكلاهما يُنتج في الداخل.",
+              "arz": "لأن النفوذ بيكلّف فلوس ومصداقية، والاتنين بيتعملوا في الداخل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because other states vote on it.",
+              "ar": "لأن الدول الأخرى تصوّت عليه.",
+              "arz": "لأن الدول التانية بتصوّت عليه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because geography changes quickly.",
+              "ar": "لأن الجغرافيا تتغيّر سريعًا.",
+              "arz": "لأن الجغرافيا بتتغيّر بسرعة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Because armies are unnecessary.",
+              "ar": "لأن الجيوش غير ضرورية.",
+              "arz": "لأن الجيوش مش ضرورية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Influence is spent, not stored. Schools, currency stability and working institutions are what produce the resources a foreign policy uses.",
+          "ar": "النفوذ يُنفق لا يُخزَّن. فالمدارس واستقرار العملة والمؤسسات العاملة هي ما ينتج الموارد التي تستخدمها السياسة الخارجية.",
+          "arz": "النفوذ بيتصرف ومابيتخزنش. المدارس واستقرار العملة والمؤسسات الشغالة هي اللي بتنتج الموارد اللي السياسة الخارجية بتستخدمها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which date belongs to Egypt's role in the non-aligned movement?",
+          "ar": "أي تاريخ ينتمي إلى دور مصر في حركة عدم الانحياز؟",
+          "arz": "أنهي تاريخ بيخص دور مصر في حركة عدم الانحياز؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1945, the Arab League.",
+              "ar": "١٩٤٥، جامعة الدول العربية.",
+              "arz": "١٩٤٥، الجامعة العربية."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1961, the Belgrade conference.",
+              "ar": "١٩٦١، مؤتمر بلغراد.",
+              "arz": "١٩٦١، مؤتمر بلغراد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1979, the peace treaty.",
+              "ar": "١٩٧٩، معاهدة السلام.",
+              "arz": "١٩٧٩، معاهدة السلام."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "2002, the African Union.",
+              "ar": "٢٠٠٢، الاتحاد الأفريقي.",
+              "arz": "٢٠٠٢، الاتحاد الأفريقي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The non-aligned movement took shape at the Belgrade conference of 1961, with Egypt among its central participants. 1945 belongs to the Arab League and 2002 to the African Union.",
+          "ar": "تشكّلت حركة عدم الانحياز في مؤتمر بلغراد ١٩٦١ وكانت مصر من أبرز مشاركيها. أما ١٩٤٥ فلجامعة الدول العربية و٢٠٠٢ للاتحاد الأفريقي.",
+          "arz": "حركة عدم الانحياز اتشكلت في مؤتمر بلغراد ١٩٦١ ومصر كانت من أبرز المشاركين. أما ١٩٤٥ فللجامعة العربية و٢٠٠٢ للاتحاد الأفريقي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "history.sec2.u3.l4.quiz",
+    "lessonId": "history.sec2.u3.l4",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which was a form of Egyptian support that reached ordinary people directly?",
+          "ar": "أي مما يأتي صورة دعم مصري وصلت إلى الناس العاديين مباشرة؟",
+          "arz": "أنهي واحد صورة دعم مصري وصلت للناس العاديين على طول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Training camps.",
+              "ar": "معسكرات التدريب.",
+              "arz": "معسكرات التدريب."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Voice of the Arabs radio broadcasts from Cairo.",
+              "ar": "بث إذاعة صوت العرب من القاهرة.",
+              "arz": "بث إذاعة صوت العرب من القاهرة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Weapons shipments.",
+              "ar": "شحنات السلاح.",
+              "arz": "شحنات السلاح."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Scholarships.",
+              "ar": "المنح الدراسية.",
+              "arz": "المنح الدراسية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Radio crossed borders without permission and entered homes, which is why it is the form of support with the widest reach. The others reached movements, students or armies.",
+          "ar": "تجاوزت الإذاعة الحدود دون إذن ودخلت البيوت، ولهذا هي صورة الدعم الأوسع انتشارًا. أما غيرها فكان يصل إلى الحركات أو الطلاب أو الجيوش.",
+          "arz": "الراديو عدّى الحدود من غير إذن ودخل البيوت، وعشان كده هو صورة الدعم الأوسع انتشار. أما غيرها فكان بيوصل للحركات أو الطلبة أو الجيوش."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which conference in 1955 gave the Afro-Asian group a common platform?",
+          "ar": "أي مؤتمر سنة ١٩٥٥ أعطى المجموعة الأفريقية الآسيوية منصة مشتركة؟",
+          "arz": "أنهي مؤتمر سنة ١٩٥٥ أدى المجموعة الأفريقية الآسيوية منصة مشتركة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Belgrade.",
+              "ar": "بلغراد.",
+              "arz": "بلغراد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Bandung.",
+              "ar": "باندونج.",
+              "arz": "باندونج."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "San Francisco.",
+              "ar": "سان فرانسيسكو.",
+              "arz": "سان فرانسيسكو."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Evian.",
+              "ar": "إيفيان.",
+              "arz": "إيفيان."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Bandung in 1955 brought African and Asian states together. Belgrade 1961 belongs to the non-aligned movement, and Evian 1962 to the end of the Algerian war.",
+          "ar": "جمع مؤتمر باندونج ١٩٥٥ الدول الأفريقية والآسيوية. أما بلغراد ١٩٦١ فلحركة عدم الانحياز، وإيفيان ١٩٦٢ لنهاية حرب الجزائر.",
+          "arz": "باندونج ١٩٥٥ جمعت الدول الأفريقية والآسيوية. أما بلغراد ١٩٦١ فلحركة عدم الانحياز، وإيفيان ١٩٦٢ لنهاية حرب الجزائر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A student argues that supporting liberation movements was pure generosity. What is the strongest correction?",
+          "ar": "يحتج طالب بأن دعم حركات التحرر كان كرمًا خالصًا. ما أقوى تصحيح لذلك؟",
+          "arz": "طالب بيقول إن دعم حركات التحرر كان كرم خالص. إيه أقوى تصحيح للكلام ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It was entirely self-interested.",
+              "ar": "كان مصلحة ذاتية بالكامل.",
+              "arz": "كان مصلحة شخصية بالكامل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It combined principle with national interest, and it carried a cost, as 1956 showed.",
+              "ar": "جمع بين المبدأ والمصلحة الوطنية، وكان له ثمن كما أظهرت ١٩٥٦.",
+              "arz": "جمع بين المبدأ والمصلحة الوطنية، وكان ليه تمن زي ما ١٩٥٦ وضّحت."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It had no effect on other countries.",
+              "ar": "لم يكن له أثر في دول أخرى.",
+              "arz": "مكنش ليه أثر في بلاد تانية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It was opposed by the Arab League.",
+              "ar": "عارضته جامعة الدول العربية.",
+              "arz": "الجامعة العربية عارضته."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The evidence supports both: independent neighbours served Egypt's interests, and the policy was principled and expensive. Saying it was 'pure generosity' drops the interest; saying it was 'entirely self-interested' drops the principle.",
+          "ar": "يدعم الدليل الأمرين: فالجيران المستقلون خدموا مصالح مصر، وكانت السياسة مبدئية ومكلفة. القول بأنها «كرم خالص» يُسقط المصلحة، والقول بأنها «مصلحة بالكامل» يُسقط المبدأ.",
+          "arz": "الدليل بيدعم الاتنين: الجيران المستقلين خدموا مصالح مصر، والسياسة كانت مبدئية وغالية. تقول «كرم خالص» تبقى شلت المصلحة، وتقول «مصلحة بالكامل» تبقى شلت المبدأ."
+        }
+      }
+    ]
+  }
+]

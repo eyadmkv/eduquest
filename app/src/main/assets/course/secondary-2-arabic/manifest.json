@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary2.arabic.2026",
+  "packVersion": "1.0.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.baccalaureate-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "secondary",
+  "gradeIds": [
+    "secondary-2"
+  ],
+  "subjectIds": [
+    "arabic"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Arabic - Grade 11",
+    "ar": "اللغة العربية - الصف الثاني الثانوي",
+    "arz": "اللغة العربية - تانية ثانوي"
+  },
+  "notes": "Original teaching written for EDUQUEST. The three units and their nine lesson titles follow the contents pages of the Ministry of Education's 2026/2027 Arabic textbook for Grade 11, Part 1, read directly from the official PDF (units: العلم والضمير، سلطان الكلمة الرقمية، الإنسان وكرامته). The set texts themselves are not reproduced; each lesson teaches the reading, writing, language and rhetoric skills the unit works on, with examples written by EDUQUEST. Not approved by the Ministry of Education, not aligned with any curriculum authority, and not yet reviewed by a teacher. Rights not confirmed."
+}

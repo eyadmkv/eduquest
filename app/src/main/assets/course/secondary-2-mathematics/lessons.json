@@ -1,0 +1,474 @@
+[
+  {
+    "id": "math.sec2.u1.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Direct proof and proof by contradiction",
+      "ar": "البرهان المباشر والبرهان بالتناقض",
+      "arz": "البرهان المباشر والبرهان بالتناقض"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write a direct proof from a definition, step by step.",
+        "Use proof by contradiction correctly, including the assumption it starts from.",
+        "Say what a proof establishes that examples cannot."
+      ],
+      "ar": [
+        "كتابة برهان مباشر انطلاقًا من التعريف خطوة بخطوة.",
+        "استخدام البرهان بالتناقض استخدامًا صحيحًا مع افتراضه الذي يبدأ به.",
+        "بيان ما يثبته البرهان ولا تستطيعه الأمثلة."
+      ],
+      "arz": [
+        "تكتب برهان مباشر من التعريف خطوة بخطوة.",
+        "تستخدم البرهان بالتناقض صح، مع الافتراض اللي بيبدأ بيه.",
+        "تقول البرهان بيثبت إيه والأمثلة مش بتقدر تثبته."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An integer n is even when n = 2k for some integer k, and odd when n = 2k + 1. Those are definitions, and a proof is only a chain of statements each of which follows from the definitions, from what was given, or from a result already proved. Nothing else is allowed in, and that is why a proof settles a question that ten examples cannot.",
+          "ar": "العدد الصحيح n يكون زوجيًّا إذا كان n = 2k لعدد صحيح k، وفرديًّا إذا كان n = 2k + 1. هذان تعريفان، والبرهان ليس إلا سلسلة عبارات كل منها ينتج من التعريفات أو من المعطى أو من نتيجة سبق إثباتها. ولا يُسمح بدخول شيء آخر، ولهذا يحسم البرهان سؤالًا لا تحسمه عشرة أمثلة.",
+          "arz": "العدد الصحيح n يبقى زوجي لو n = 2k لعدد صحيح k، وفردي لو n = 2k + 1. دول تعريفين، والبرهان مش أكتر من سلسلة عبارات كل واحدة بتنتج من التعريفات أو من المعطى أو من نتيجة اتثبتت قبل كده. ومفيش حاجة تانية مسموح بيها تدخل، وعشان كده البرهان بيحسم سؤال عشرة أمثلة مش بتحسمه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Direct proof: to prove 'if n is odd then n squared is odd', assume the hypothesis and reach the conclusion. Let n = 2k + 1. Then n squared = (2k + 1) squared = 4k squared + 4k + 1 = 2(2k squared + 2k) + 1. Since 2k squared + 2k is an integer, n squared has the form 2m + 1, so n squared is odd. Every step is justified: expanding, factorising, then matching the definition again.",
+          "ar": "البرهان المباشر: لإثبات «إذا كان n فرديًّا فإن مربعه فردي»، افترض الفرض وصولًا إلى النتيجة. ليكن n = 2k + 1، فإن مربع n = (2k + 1)² = 4k² + 4k + 1 = 2(2k² + 2k) + 1. ولأن 2k² + 2k عدد صحيح فإن n² على الصورة 2m + 1، أي أنه فردي. كل خطوة مبرَّرة: فك القوس، ثم التحليل، ثم مطابقة التعريف مرة أخرى.",
+          "arz": "البرهان المباشر: عشان تثبت «لو n فردي يبقى مربعه فردي»، افترض الفرض ووصل للنتيجة. خلّي n = 2k + 1، يبقى n² = (2k + 1)² = 4k² + 4k + 1 = 2(2k² + 2k) + 1. وبما إن 2k² + 2k عدد صحيح، يبقى n² على صورة 2m + 1، يعني فردي. كل خطوة مبرَّرة: فك القوس، وبعدين التحليل، وبعدين مطابقة التعريف تاني."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Proof by contradiction starts by assuming the opposite of what you want to prove, then shows that the assumption forces something impossible. To prove that the square root of 2 is not rational, assume it equals a/b in lowest terms, derive that a and b are both even, and conclude that the fraction was not in lowest terms after all.",
+          "ar": "البرهان بالتناقض يبدأ بافتراض نقيض ما تريد إثباته، ثم يبيّن أن الافتراض يفرض شيئًا مستحيلًا. فلإثبات أن جذر 2 ليس عددًا نسبيًّا، افترض أنه يساوي a/b في أبسط صورة، ثم استنتج أن a وb زوجيان، فتبيّن أن الكسر لم يكن في أبسط صورة.",
+          "arz": "البرهان بالتناقض بيبدأ بافتراض عكس اللي عايز تثبته، وبعدين يوضّح إن الافتراض بيجبرك على حاجة مستحيلة. عشان تثبت إن جذر 2 مش عدد نسبي، افترض إنه بيساوي a/b في أبسط صورة، وبعدين استنتج إن a و b الاتنين زوجيين، فتبيّن إن الكسر مكانش في أبسط صورة."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Two errors cost the most marks. The first is starting a contradiction proof by assuming what you want to prove, which proves nothing. The second is using an example as a step: 'n = 3 gives 9, which is odd, so it is true'. An example can only refute a universal statement; it can never establish one, because the next integer might behave differently.",
+          "ar": "خطآن يكلّفان أكبر عدد من الدرجات. الأول أن تبدأ برهان التناقض بافتراض ما تريد إثباته، وهذا لا يثبت شيئًا. والثاني أن تستخدم مثالًا خطوةً في البرهان: «عند n = 3 يكون الناتج 9 وهو فردي، إذن العبارة صحيحة». فالمثال لا يستطيع إلا أن ينقض عبارة كلية، ولا يستطيع إثباتها أبدًا، لأن العدد التالي قد يسلك سلوكًا مختلفًا.",
+          "arz": "فيه غلطتين بيكلّفوا أكبر عدد درجات. الأولى إنك تبدأ برهان التناقض بافتراض اللي عايز تثبته، وده مايثبتش حاجة. والتانية إنك تستخدم مثال كخطوة في البرهان: «عند n = 3 الناتج 9 وهو فردي، يبقى العبارة صح». المثال مايقدرش غير ينقض عبارة كلية، وعمره مايثبتها، لأن العدد اللي بعده ممكن يتصرف غير كده."
+        }
+      },
+      {
+        "id": "b5",
+        "type": "callout",
+        "tone": "warning",
+        "body": {
+          "en": "In an exam, write the assumption in words before you use symbols. A sentence like 'suppose, for contradiction, that there exist integers a and b with no common factor and a/b equal to the square root of 2' is worth writing; it is the step markers look for.",
+          "ar": "في الامتحان اكتب الافتراض بالكلمات قبل أن تستخدم الرموز. فجملة مثل «افترض جدلًا وجود عددين صحيحين a وb لا عامل مشترك بينهما و a/b يساوي جذر 2» تستحق أن تُكتب؛ فهي الخطوة التي يبحث عنها المصحح.",
+          "arz": "في الامتحان اكتب الافتراض بالكلام قبل ما تستخدم الرموز. جملة زي «افترض جدلًا إن فيه عددين صحيحين a و b مفيش عامل مشترك بينهم و a/b بيساوي جذر 2» تستاهل تتكتب؛ دي الخطوة اللي المصحح بيدور عليها."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u1.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Counterexamples and proofs by cases",
+      "ar": "الأمثلة المضادة والبرهان بالحالات",
+      "arz": "الأمثلة المضادة والبرهان بالحالات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Refute a universal statement with one counterexample.",
+        "Prove a statement about integers by splitting into cases.",
+        "Decide when a statement needs proof and when one case settles it."
+      ],
+      "ar": [
+        "نقض عبارة كلية بمثال مضاد واحد.",
+        "إثبات عبارة عن الأعداد الصحيحة بتقسيمها إلى حالات.",
+        "تحديد متى تحتاج العبارة برهانًا ومتى تحسمها حالة واحدة."
+      ],
+      "arz": [
+        "تنقض عبارة كلية بمثال مضاد واحد.",
+        "تثبت عبارة عن الأعداد الصحيحة بتقسيمها حالات.",
+        "تحدد إمتى العبارة محتاجة برهان وإمتى حالة واحدة بتحسمها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A statement of the form 'for all integers n, P(n)' is destroyed by one integer for which P fails, and that integer is called a counterexample. 'For all n, n squared plus n is even' survives every test you can run, so testing is not enough; but 'if x squared equals 9 then x equals 3' dies immediately at x = -3. Knowing which kind of statement you are looking at decides your strategy.",
+          "ar": "العبارة على الصورة «لكل عدد صحيح n، P(n)» تنقضها قيمة واحدة تفشل عندها P، وتسمى مثالًا مضادًّا. فالعبارة «لكل n، فإن n² + n زوجي» تصمد أمام كل اختبار تجريه، فالاختبار لا يكفي؛ أما «إذا كان x² = 9 فإن x = 3» فتنقضها x = -3 فورًا. ومعرفة نوع العبارة تحدد استراتيجيتك.",
+          "arz": "العبارة على صورة «لكل عدد صحيح n، P(n)» بتتكسر بقيمة واحدة P بتفشل عندها، ودي بتتسمّى مثال مضاد. «لكل n، n² + n زوجي» بتصمد في كل اختبار تعمله، فالاختبار مش كفاية؛ أما «لو x² = 9 يبقى x = 3» فبتنقضها x = -3 على طول. ومعرفة نوع العبارة بتحدد استراتيجيتك."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Proof by cases: n² + n = n(n + 1), a product of two consecutive integers. Either n is even, so n = 2k and the product carries the factor 2, or n is odd, so n + 1 = 2k + 2 is even and the product again carries the factor 2. The two cases cover every integer, so the statement is proved. The cases must be exhaustive and each must be argued, not assumed.",
+          "ar": "البرهان بالحالات: n² + n = n(n + 1)، وهو حاصل ضرب عددين صحيحين متتاليين. فإما أن يكون n زوجيًّا، فيكون n = 2k ويحمل الحاصل العامل 2، وإما أن يكون فرديًّا، فيكون n + 1 = 2k + 2 زوجيًّا ويحمل الحاصل العامل 2 أيضًا. والحالتان تغطيان كل الأعداد الصحيحة، فتُثبت العبارة. ويجب أن تكون الحالات شاملة وأن يُستدل لكل منها لا أن تُفترض.",
+          "arz": "البرهان بالحالات: n² + n = n(n + 1)، وده حاصل ضرب عددين صحيحين ورا بعض. يا إما n زوجي، يبقى n = 2k والحاصل فيه العامل 2، يا إما n فردي، يبقى n + 1 = 2k + 2 زوجي والحاصل برضه فيه العامل 2. والحالتين بيغطوا كل الأعداد الصحيحة، فالعبارة بتتثبت. ولازم الحالات تكون شاملة وكل واحدة فيها استدلال مش افتراض."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Before you write a counterexample, read the quantifier. 'For all' needs one failure to die. 'There exists' needs one example to live. Most lost marks in this chapter come from proving an existential statement by cases, or refuting a universal one with a diagram.",
+          "ar": "قبل أن تكتب مثالًا مضادًّا اقرأ أداة الكم. فـ«لكل» تحتاج فشلًا واحدًا لتنقض، و«يوجد» تحتاج مثالًا واحدًا لتصدق. ومعظم الدرجات المفقودة في هذا الفصل تأتي من إثبات عبارة وجودية بالحالات، أو نقض عبارة كلية برسم.",
+          "arz": "قبل ما تكتب مثال مضاد اقرأ أداة الكم. «لكل» محتاجة فشل واحد تتنقض، و«يوجد» محتاجة مثال واحد تصدق. وأغلب الدرجات اللي بتضيع في الفصل ده بتيجي من إثبات عبارة وجودية بالحالات، أو نقض عبارة كلية برسمة."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "A useful property to carry forward: divisibility statements are best handled by writing the definition out. 'a divides b' means b = a·m for some integer m. So 'if 3 divides n then 3 divides n squared' becomes: n = 3m, hence n² = 9m² = 3(3m²), so 3 divides n². The same move works for parity, for multiples, and for remainders.",
+          "ar": "خاصية مفيدة تحملها معك: عبارات القابلية للقسمة يعالجها أفضلَ معالجةٍ كتابةُ التعريف. فـ«a يقسم b» تعني b = a·m لعدد صحيح m. ولذلك تصبح «إذا كان 3 يقسم n فإن 3 يقسم n²» كالآتي: n = 3m، ومنه n² = 9m² = 3(3m²)، أي أن 3 يقسم n². والحركة نفسها تصلح للزوجية وللمضاعفات وللبواقي.",
+          "arz": "خاصية مفيدة تاخدها معاك: كلام القسمة أحسن حاجة تتعامل بيه هي إنك تكتب التعريف. «a يقسم b» معناها b = a·m لعدد صحيح m. فعشان كده «لو 3 بيقسم n يبقى 3 بيقسم n²» بتبقى كده: n = 3m، ومنه n² = 9m² = 3(3m²)، يعني 3 بيقسم n². ونفس الحركة تنفع للزوجية وللمضاعفات وللبواقي."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u2.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Arithmetic sequences",
+      "ar": "المتتابعة الحسابية",
+      "arz": "المتتابعة الحسابية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognise an arithmetic sequence and find its common difference.",
+        "Use the nth term formula to find any term.",
+        "Use the sum formula for the first n terms."
+      ],
+      "ar": [
+        "التعرف على المتتابعة الحسابية وإيجاد أساسها.",
+        "استخدام قانون الحد العام لإيجاد أي حد.",
+        "استخدام قانون مجموع أول n حدًا."
+      ],
+      "arz": [
+        "تتعرف على المتتابعة الحسابية وتطلع أساسها.",
+        "تستخدم قانون الحد العام تطلع أي حد.",
+        "تستخدم قانون مجموع أول n حد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An arithmetic sequence adds the same number at every step. That number is the common difference d, and it can be negative. From the first term a the terms are a, a + d, a + 2d and so on, so the nth term is a_n = a + (n - 1)d. The (n - 1) is the part students lose: you add d once to reach the second term, not n times.",
+          "ar": "المتتابعة الحسابية تضيف العدد نفسه في كل خطوة. وهذا العدد هو الأساس d، وقد يكون سالبًا. فمن الحد الأول a تكون الحدود a وa + d وa + 2d وهكذا، فيكون الحد العام a_n = a + (n - 1)d. والجزء (n - 1) هو ما يفقده الطلاب: فأنت تضيف d مرة واحدة للوصول إلى الحد الثاني لا n مرة.",
+          "arz": "المتتابعة الحسابية بتضيف نفس العدد في كل خطوة. والعدد ده هو الأساس d، وممكن يكون سالب. فمن الحد الأول a الحدود بتبقى a و a + d و a + 2d وهكذا، فيبقى الحد العام a_n = a + (n - 1)d. والجزء (n - 1) هو اللي الطلبة بيضيّعوه: إنت بتضيف d مرة واحدة عشان توصل للحد التاني مش n مرة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Worked example: for 5, 8, 11, 14, ... we have a = 5 and d = 3, so a_10 = 5 + 9 × 3 = 32. The sum of the first n terms is S_n = (n/2)(2a + (n - 1)d), which is the same as (n/2)(first term + last term). For n = 20: S_20 = 10 × (10 + 57) = 670. Check one term by hand, and the formula on a small case, before you trust either.",
+          "ar": "مثال محلول: في 5، 8، 11، 14، ... لدينا a = 5 وd = 3، إذن a_10 = 5 + 9 × 3 = 32. ومجموع أول n حدًا هو S_n = (n/2)(2a + (n - 1)d)، وهو نفسه (n/2)(الحد الأول + الحد الأخير). وعند n = 20: S_20 = 10 × (10 + 57) = 670. تحقق من حد واحد يدويًّا ومن القانون بحالة صغيرة قبل أن تثق بأي منهما.",
+          "arz": "مثال محلول: في 5، 8، 11، 14، ... عندنا a = 5 و d = 3، يبقى a_10 = 5 + 9 × 3 = 32. ومجموع أول n حد هو S_n = (n/2)(2a + (n - 1)d)، وهو نفسه (n/2)(الحد الأول + الحد الأخير). وعند n = 20: S_20 = 10 × (10 + 57) = 670. اتأكد من حد واحد بإيدك ومن القانون بحالة صغيرة قبل ما تثق في أي منهم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two unknowns, a and d, need two facts. When a problem gives you two terms, write each as a + (n - 1)d and subtract: the difference of the equations gives d immediately, and a follows from either one.",
+          "ar": "مجهولان، a و d، يحتاجان معلومتين. فإذا أعطتك المسألة حدين فاكتب كلًّا منهما a + (n - 1)d ثم اطرح: يعطيك فرق المعادلتين d فورًا، ويتبع a من أي منهما.",
+          "arz": "مجهولين، a و d، محتاجين معلومتين. لو المسألة أدّتك حدين، اكتب كل واحد a + (n - 1)d وبعدين اطرح: فرق المعادلتين بيديك d على طول، و a بييجي من أي واحدة فيهم."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Sequences are not only about term numbers; they model real situations. A saving plan that puts 200 pounds in the first month and 50 more each month is arithmetic with a = 200 and d = 50, and the sum formula answers 'how much after a year?' exactly. Writing the model down usually earns more marks than the arithmetic that follows it.",
+          "ar": "المتتابعات ليست عن أرقام الحدود فقط، بل تصف مواقف واقعية. فخطة ادخار تضع 200 جنيه في الشهر الأول و50 زيادة كل شهر هي متتابعة حسابية فيها a = 200 وd = 50، وقانون المجموع يجيب عن سؤال «كم بعد سنة؟» بدقة. وكتابة النموذج عادةً تستحق درجات أكثر من الحساب الذي يليه.",
+          "arz": "المتتابعات مش عن أرقام الحدود بس، هي بتوصف مواقف حقيقية. خطة توفير بتحط 200 جنيه في الشهر الأول و50 زيادة كل شهر، دي متتابعة حسابية فيها a = 200 و d = 50، وقانون المجموع بيجاوب على «كام بعد سنة؟» بدقة. وكتابة النموذج عادةً بتجيب درجات أكتر من الحساب اللي بعده."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u2.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Geometric sequences",
+      "ar": "المتتابعة الهندسية",
+      "arz": "المتتابعة الهندسية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Recognise a geometric sequence and find its common ratio.",
+        "Use the nth term and the sum of a finite geometric series.",
+        "Decide when an infinite geometric series has a sum."
+      ],
+      "ar": [
+        "التعرف على المتتابعة الهندسية وإيجاد أساسها.",
+        "استخدام الحد العام ومجموع المتسلسلة الهندسية المنتهية.",
+        "تحديد متى يكون للمتسلسلة الهندسية اللانهائية مجموع."
+      ],
+      "arz": [
+        "تتعرف على المتتابعة الهندسية وتطلع أساسها.",
+        "تستخدم الحد العام ومجموع المتسلسلة الهندسية المحدودة.",
+        "تحدد إمتى المتسلسلة الهندسية اللانهائية يكون ليها مجموع."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A geometric sequence multiplies by the same number at every step. That number is the ratio r, and the nth term is a_n = a·r^(n-1). For 3, 6, 12, 24, ... we have a = 3 and r = 2, so a_6 = 3 × 2^5 = 96. If r lies between 0 and 1 the terms shrink; if r is negative they alternate in sign; if r is 1 the sequence is constant and not growing at all.",
+          "ar": "المتتابعة الهندسية تضرب في العدد نفسه في كل خطوة. وهذا العدد هو الأساس r، والحد العام a_n = a·r^(n-1). ففي 3، 6، 12، 24، ... لدينا a = 3 وr = 2، إذن a_6 = 3 × 2^5 = 96. وإذا كان r بين 0 و1 صغرت الحدود، وإذا كان سالبًا تبادلت الإشارة، وإذا كان 1 كانت المتتابعة ثابتة ولم تنم أصلًا.",
+          "arz": "المتتابعة الهندسية بتضرب في نفس العدد في كل خطوة. والعدد ده هو الأساس r، والحد العام a_n = a·r^(n-1). في 3، 6، 12، 24، ... عندنا a = 3 و r = 2، يبقى a_6 = 3 × 2^5 = 96. ولو r بين 0 و 1 الحدود بتصغر، ولو سالب الإشارة بتتبادل، ولو 1 المتتابعة ثابتة ومش بتنمو خالص."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The sum of the first n terms is S_n = a(r^n - 1)/(r - 1) for r not equal to 1. For 3, 6, 12, ... with n = 5: S_5 = 3(2^5 - 1)/(2 - 1) = 3 × 31 = 93. Check it by adding the terms: 3 + 6 + 12 + 24 + 48 = 93. That check takes fifteen seconds and catches the commonest error, using n instead of n - 1 in the exponent.",
+          "ar": "مجموع أول n حدًا هو S_n = a(r^n - 1)/(r - 1) بشرط ألا يساوي r الواحد. ففي 3، 6، 12، ... عند n = 5: S_5 = 3(2^5 - 1)/(2 - 1) = 3 × 31 = 93. تحقق بالجمع: 3 + 6 + 12 + 24 + 48 = 93. وهذا التحقق يستغرق خمس عشرة ثانية ويكشف أشهر خطأ، وهو استخدام n بدل n - 1 في الأس.",
+          "arz": "مجموع أول n حد هو S_n = a(r^n - 1)/(r - 1) بشرط إن r مايساويش 1. في 3، 6، 12، ... عند n = 5: S_5 = 3(2^5 - 1)/(2 - 1) = 3 × 31 = 93. اتأكد بالجمع: 3 + 6 + 12 + 24 + 48 = 93. والتحقق ده بياخد خمستاشر ثانية وبيكشف أشهر غلطة، وهي إنك تستخدم n بدل n - 1 في الأس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An infinite geometric series has a finite sum only when the absolute value of r is less than 1, and then S = a/(1 - r). For 8, 4, 2, ... the sum is 8/(1 - 0.5) = 16. If the absolute value of r is 1 or more the terms do not shrink, the sum grows without bound, and the formula does not apply.",
+          "ar": "للمتسلسلة الهندسية اللانهائية مجموع منتهٍ فقط إذا كانت القيمة المطلقة لـ r أقل من 1، وعندها S = a/(1 - r). ففي 8، 4، 2، ... يكون المجموع 8/(1 - 0.5) = 16. أما إذا كانت القيمة المطلقة لـ r تساوي 1 أو تزيد فلا تصغر الحدود، وينمو المجموع بلا حد، ولا ينطبق القانون.",
+          "arz": "المتسلسلة الهندسية اللانهائية ليها مجموع منتهي بس لو القيمة المطلقة لـ r أقل من 1، وساعتها S = a/(1 - r). في 8، 4، 2، ... المجموع 8/(1 - 0.5) = 16. أما لو القيمة المطلقة لـ r واحد أو أكتر فالحدود مابتصرش، والمجموع بيكبر من غير حد، والقانون ماينفعش."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Compare the two families before you answer any question. Arithmetic grows by adding, so it grows in a straight line; geometric grows by multiplying, so it can explode or settle. In an exam the fastest first move is to subtract consecutive terms: a constant difference means arithmetic, a constant ratio means geometric, and neither means the question is about something else.",
+          "ar": "قارن العائلتين قبل أن تجيب عن أي سؤال. فالحسابية تنمو بالجمع، فتنمو في خط مستقيم؛ والهندسية تنمو بالضرب، فقد تنفجر أو تستقر. وفي الامتحان أسرع خطوة أولى أن تطرح الحدود المتتالية: فرق ثابت يعني حسابية، ونسبة ثابتة يعني هندسية، ولا هذا ولا ذاك يعني أن السؤال عن شيء آخر.",
+          "arz": "قارن العيلتين قبل ما تجاوب على أي سؤال. الحسابية بتنمو بالجمع، فبتنمو في خط مستقيم؛ والهندسية بتنمو بالضرب، فممكن تنفجر أو تستقر. وفي الامتحان أسرع خطوة أولى إنك تطرح الحدود اللي ورا بعض: فرق ثابت يبقى حسابية، ونسبة ثابتة يبقى هندسية، ومفيش واحد منهم يبقى السؤال عن حاجة تانية."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u3.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Complex numbers: algebraic form and operations",
+      "ar": "الأعداد المركبة: الصورة الجبرية والعمليات",
+      "arz": "الأعداد المركبة: الصورة الجبرية والعمليات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Write a complex number in algebraic form and identify its real and imaginary parts.",
+        "Add, subtract and multiply complex numbers.",
+        "Use the conjugate to divide and to simplify powers of i."
+      ],
+      "ar": [
+        "كتابة العدد المركب في صورته الجبرية وتحديد جزئه الحقيقي والتخيلي.",
+        "جمع الأعداد المركبة وطرحها وضربها.",
+        "استخدام المرافق للقسمة ولتبسيط قوى i."
+      ],
+      "arz": [
+        "تكتب العدد المركب في صورته الجبرية وتحدد جزئه الحقيقي والتخيلي.",
+        "تجمع وتطرح وتضرب أعداد مركبة.",
+        "تستخدم المرافق للقسمة ولتبسيط قوى i."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The equation x² = -1 has no real solution, because the square of a real number is never negative. So we define a new number i with i² = -1, and a complex number is written a + bi where a and b are real. The real part is a, the imaginary part is b, and equality means both parts are equal. Nothing more mysterious is happening: it is a pair of real numbers with a rule for multiplication.",
+          "ar": "المعادلة x² = -1 ليس لها حل حقيقي، لأن مربع العدد الحقيقي لا يكون سالبًا أبدًا. فنتعرف عددًا جديدًا i بحيث i² = -1، ويُكتب العدد المركب a + bi حيث a وb عددان حقيقيان. الجزء الحقيقي هو a، والتخيلي هو b، والمساواة تعني تساوي الجزأين. ولا شيء أغرب من ذلك: إنه زوج من الأعداد الحقيقية مع قاعدة للضرب.",
+          "arz": "المعادلة x² = -1 ملهاش حل حقيقي، لأن مربع العدد الحقيقي عمره ما يبقى سالب. فبنعرّف عدد جديد i بحيث i² = -1، والعدد المركب بيتكتب a + bi حيث a و b عددين حقيقيين. الجزء الحقيقي هو a، والتخيلي هو b، والمساواة معناها الجزأين متساويين. ومفيش حاجة أغرب من كده: ده زوج أعداد حقيقية مع قاعدة للضرب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Addition and subtraction work part by part: (3 + 2i) + (1 - 5i) = 4 - 3i. Multiplication is the ordinary expansion with i² replaced by -1: (2 + 3i)(4 - i) = 8 - 2i + 12i - 3i² = 8 + 10i + 3 = 11 + 10i. Powers of i cycle with period four: i, -1, -i, 1, then repeat, so to simplify i^37 divide 37 by 4, take the remainder 1, and the answer is i.",
+          "ar": "الجمع والطرح جزءًا بجزء: (3 + 2i) + (1 - 5i) = 4 - 3i. والضرب هو فك عادي مع استبدال i² بـ -1: (2 + 3i)(4 - i) = 8 - 2i + 12i - 3i² = 8 + 10i + 3 = 11 + 10i. وقوى i تتكرر بدورة رباعية: i، -1، -i، 1 ثم تعود، فتبسيط i^37 يكون بقسمة 37 على 4 وأخذ الباقي 1، فيكون الناتج i.",
+          "arz": "الجمع والطرح جزء بجزء: (3 + 2i) + (1 - 5i) = 4 - 3i. والضرب فك عادي مع استبدال i² بـ -1: (2 + 3i)(4 - i) = 8 - 2i + 12i - 3i² = 8 + 10i + 3 = 11 + 10i. وقوى i بتتكرر بدورة رباعية: i، -1، -i، 1 وبعدين تعيد، فتبسيط i^37 بقسمة 37 على 4 وخد الباقي 1، يبقى الناتج i."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The conjugate of a + bi is a - bi, and their product is always real: (a + bi)(a - bi) = a² + b². That is why division works: multiply numerator and denominator by the conjugate of the denominator, and the denominator becomes a real number you can divide by.",
+          "ar": "مرافق a + bi هو a - bi، وحاصل ضربهما حقيقي دائمًا: (a + bi)(a - bi) = a² + b². ولهذا تعمل القسمة: اضرب البسط والمقام في مرافق المقام، فيصبح المقام عددًا حقيقيًّا يمكن القسمة عليه.",
+          "arz": "مرافق a + bi هو a - bi، وحاصل ضربهم حقيقي دايمًا: (a + bi)(a - bi) = a² + b². وعشان كده القسمة بتشتغل: اضرب البسط والمقام في مرافق المقام، فيبقى المقام عدد حقيقي تقدر تقسم عليه."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Worked division: (1 + 2i)/(3 - i). Multiply above and below by 3 + i: the denominator becomes 9 + 1 = 10, and the numerator becomes 3 + i + 6i + 2i² = 1 + 7i. So the result is (1 + 7i)/10 = 0.1 + 0.7i. Write the denominator first every time; most errors in this topic are a sign lost while expanding the numerator.",
+          "ar": "قسمة محلولة: (1 + 2i)/(3 - i). اضرب البسط والمقام في 3 + i: يصبح المقام 9 + 1 = 10، والبسط 3 + i + 6i + 2i² = 1 + 7i. فالناتج (1 + 7i)/10 = 0.1 + 0.7i. اكتب المقام أولًا في كل مرة؛ فمعظم أخطاء هذا الموضوع إشارة تُفقد أثناء فك البسط.",
+          "arz": "قسمة محلولة: (1 + 2i)/(3 - i). اضرب فوق وتحت في 3 + i: المقام يبقى 9 + 1 = 10، والبسط يبقى 3 + i + 6i + 2i² = 1 + 7i. يبقى الناتج (1 + 7i)/10 = 0.1 + 0.7i. اكتب المقام الأول كل مرة؛ لأن معظم غلطات الموضوع ده إشارة بتضيع وانت بتفك البسط."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u3.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Modulus, argument and quadratic equations",
+      "ar": "المقياس والسعة والمعادلة التربيعية",
+      "arz": "المقياس والسعة والمعادلة التربيعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find the modulus of a complex number and interpret it geometrically.",
+        "Relate the roots of a quadratic to its coefficients.",
+        "Solve a quadratic equation with a negative discriminant."
+      ],
+      "ar": [
+        "إيجاد مقياس العدد المركب وتفسيره هندسيًّا.",
+        "ربط جذري المعادلة التربيعية بمعامليها.",
+        "حل معادلة تربيعية مميزها سالب."
+      ],
+      "arz": [
+        "تطلع مقياس العدد المركب وتفسّره هندسيًا.",
+        "تربط جذري المعادلة التربيعية بمعامليها.",
+        "تحل معادلة تربيعية مميزها سالب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The modulus of a + bi is its distance from the origin on the plane: |a + bi| = the square root of (a² + b²). So |3 + 4i| = 5 and |3 - 4i| = 5 as well, because the sign does not change a distance. The argument is the angle the segment makes with the positive real axis, and together modulus and argument give the polar form, which is the form that makes multiplication and division easy.",
+          "ar": "مقياس a + bi هو بعده عن نقطة الأصل في المستوى: |a + bi| = جذر (a² + b²). فـ|3 + 4i| = 5 و|3 - 4i| = 5 أيضًا، لأن الإشارة لا تغيّر المسافة. والسعة هي الزاوية التي يصنعها القطاع مع المحور الحقيقي الموجب، ويعطينا المقياس والسعة معًا الصورة القطبية، وهي الصورة التي تسهّل الضرب والقسمة.",
+          "arz": "مقياس a + bi هو بعده عن نقطة الأصل في المستوى: |a + bi| = جذر (a² + b²). فـ|3 + 4i| = 5 و|3 - 4i| = 5 برضه، لأن الإشارة مابتغيّرش المسافة. والسعة هي الزاوية اللي بيعملها القطاع مع المحور الحقيقي الموجب، والمقياس والسعة مع بعض بيدونا الصورة القطبية، وهي اللي بتسهّل الضرب والقسمة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "For a quadratic ax² + bx + c = 0, the sum of the roots is -b/a and the product is c/a. Those two relations let you answer questions about roots without solving: if a quadratic has roots 2 and 3, it can be written x² - 5x + 6 = 0. They also let you build an equation from information about its roots, which is a standard exam task.",
+          "ar": "في المعادلة التربيعية ax² + bx + c = 0 يكون مجموع الجذرين -b/a وحاصل ضربهما c/a. وهاتان العلاقتان تتيحان الإجابة عن أسئلة في الجذور دون حل: فإذا كان جذرا معادلة 2 و3 أمكن كتابتها x² - 5x + 6 = 0. وتتيحان أيضًا بناء معادلة من معلومات عن جذريها، وهي مهمة امتحانية معتادة.",
+          "arz": "في المعادلة التربيعية ax² + bx + c = 0 مجموع الجذرين -b/a وحاصل ضربهم c/a. والعلاقتين دول بيخلّوك تجاوب على أسئلة في الجذور من غير ما تحل: لو جذري معادلة 2 و 3، تبقى تتكتب x² - 5x + 6 = 0. وكمان بيخلّوك تبني معادلة من معلومات عن جذريها، ودي مهمة امتحانية معتادة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "When the discriminant b² - 4ac is negative, the two roots are a conjugate pair: they have the same real part and opposite imaginary parts. For x² + 9 = 0 the roots are 3i and -3i, and for x² + 2x + 5 = 0 they are -1 + 2i and -1 - 2i.",
+          "ar": "حين يكون المميز b² - 4ac سالبًا يكون الجذران مترافقين: لهما الجزء الحقيقي نفسه وجزءان تخيليان متعاكسان. فجذرا x² + 9 = 0 هما 3i و-3i، وجذرا x² + 2x + 5 = 0 هما -1 + 2i و-1 - 2i.",
+          "arz": "لما المميز b² - 4ac يبقى سالب، الجذرين بيبقوا مترافقين: نفس الجزء الحقيقي وجزأين تخيليين متعاكسين. جذري x² + 9 = 0 هما 3i و -3i، وجذري x² + 2x + 5 = 0 هما -1 + 2i و -1 - 2i."
+        }
+      },
+      {
+        "id": "b4",
+        "type": "text",
+        "body": {
+          "en": "Do not confuse the modulus with the discriminant. The modulus is a property of a complex number; the discriminant decides whether a quadratic's roots are real or complex. A student who writes |z| = b² - 4ac has merged two different ideas, and that single slip usually costs the whole question.",
+          "ar": "لا تخلط بين المقياس والمميز. فالمقياس خاصية لعدد مركب، والمميز يحدد هل جذور المعادلة حقيقية أم مركبة. والطالب الذي يكتب |z| = b² - 4ac قد دمج فكرتين مختلفتين، وهذا الخطأ الواحد عادةً يكلّف السؤال كله.",
+          "arz": "ماتخلطش بين المقياس والمميز. المقياس خاصية لعدد مركب، والمميز بيحدد هل جذور المعادلة حقيقية ولا مركبة. والطالب اللي بيكتب |z| = b² - 4ac دمج فكرتين مختلفتين، والغلطة الواحدة دي عادةً بتكلّف السؤال كله."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]
