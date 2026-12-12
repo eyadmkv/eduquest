@@ -982,5 +982,661 @@
         }
       }
     ]
+  },
+  {
+    "id": "math.sec2.u4.l1.quiz",
+    "lessonId": "math.sec2.u4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is 90 degrees in radians?",
+          "ar": "ما قيمة 90 درجة بالراديان؟",
+          "arz": "90 درجة بالراديان كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "π/6",
+              "ar": "π/6",
+              "arz": "π/6"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "π/4",
+              "ar": "π/4",
+              "arz": "π/4"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "π/2",
+              "ar": "π/2",
+              "arz": "π/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "π",
+              "ar": "π",
+              "arz": "π"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "180 degrees is π, so 90 is half of that, π/2. π/6 is 30 and π/4 is 45.",
+          "ar": "180 درجة تساوي π، إذن 90 نصفها أي π/2. وπ/6 هي 30 وπ/4 هي 45.",
+          "arz": "180 درجة تساوي π، يبقى 90 نصها يعني π/2. و π/6 هي 30 و π/4 هي 45."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is sine 30 degrees?",
+          "ar": "ما قيمة جا 30 درجة؟",
+          "arz": "جا 30 درجة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1/2",
+              "ar": "1/2",
+              "arz": "1/2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "√2/2",
+              "ar": "√2/2",
+              "arz": "√2/2"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "√3/2",
+              "ar": "√3/2",
+              "arz": "√3/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1",
+              "ar": "1",
+              "arz": "1"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The standard values rise with the angle: 1/2, then √2/2, then √3/2. Cosine gives the same list in reverse.",
+          "ar": "القيم القياسية تزيد مع الزاوية: 1/2 ثم √2/2 ثم √3/2، ويعطي جيب التمام القائمة نفسها بترتيب معاكس.",
+          "arz": "القيم القياسية بتزيد مع الزاوية: 1/2 وبعدين √2/2 وبعدين √3/2، وجتا بيدي نفس القايمة بترتيب معاكس."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If sine of an angle is 0.6 and the angle is in the first quadrant, what is its cosine?",
+          "ar": "إذا كان جا زاوية 0.6 والزاوية في الربع الأول، فما جتاها؟",
+          "arz": "لو جا زاوية 0.6 والزاوية في الربع الأول، جتاها كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.4",
+              "ar": "0.4",
+              "arz": "0.4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.8",
+              "ar": "0.8",
+              "arz": "0.8"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.64",
+              "ar": "0.64",
+              "arz": "0.64"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1.6",
+              "ar": "1.6",
+              "arz": "1.6"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "From sine squared plus cosine squared equals one: cosine squared = 1 - 0.36 = 0.64, so cosine = 0.8, positive in the first quadrant.",
+          "ar": "من المتطابقة: جتا² = 1 - 0.36 = 0.64، إذن جتا = 0.8، وموجبة في الربع الأول.",
+          "arz": "من المتطابقة: جتا² = 1 - 0.36 = 0.64، يبقى جتا = 0.8، وموجبة في الربع الأول."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u4.l2.quiz",
+    "lessonId": "math.sec2.u4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the period of y = sin(2x)?",
+          "ar": "ما الزمن الدوري لـ y = جا(2x)؟",
+          "arz": "الزمن الدوري لـ y = جا(2x) كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2π",
+              "ar": "2π",
+              "arz": "2π"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "π",
+              "ar": "π",
+              "arz": "π"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "π/2",
+              "ar": "π/2",
+              "arz": "π/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "4π",
+              "ar": "4π",
+              "arz": "4π"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The period is 2π divided by B, here 2, which gives π. Doubling B halves the period.",
+          "ar": "الزمن الدوري 2π على B، وهنا B = 2، فيكون π. ومضاعفة B تنصّف الزمن الدوري.",
+          "arz": "الزمن الدوري 2π على B، وهنا B = 2، فيبقى π. ومضاعفة B بتنصّف الزمن الدوري."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the amplitude of y = 3 sin x?",
+          "ar": "ما سعة y = 3 جا x؟",
+          "arz": "سعة y = 3 جا x كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3",
+              "ar": "3",
+              "arz": "3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6",
+              "ar": "6",
+              "arz": "6"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2π",
+              "ar": "2π",
+              "arz": "2π"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "1/3",
+              "ar": "1/3",
+              "arz": "1/3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Amplitude is the absolute value of the coefficient A, which is 3. The 6 would be peak to trough.",
+          "ar": "السعة هي القيمة المطلقة للمعامل A، وهي 3. أما 6 فهي المسافة من قمة إلى قاع.",
+          "arz": "السعة هي القيمة المطلقة للمعامل A، وهي 3. أما 6 فهي المسافة من قمة لقاع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the period of the tangent function?",
+          "ar": "ما الزمن الدوري لدالة الظل؟",
+          "arz": "الزمن الدوري لدالة الظل كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2π",
+              "ar": "2π",
+              "arz": "2π"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "π",
+              "ar": "π",
+              "arz": "π"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "π/2",
+              "ar": "π/2",
+              "arz": "π/2"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It has none.",
+              "ar": "ليس لها زمن دوري.",
+              "arz": "ملهاش زمن دوري."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Tangent repeats after half a turn, so its period is π, unlike sine and cosine at 2π.",
+          "ar": "الظل يتكرر بعد نصف دورة، فزمنه الدوري π، بخلاف الجيب وجيب التمام 2π.",
+          "arz": "الظل بيتكرر بعد نص دورة، فزمنه الدوري π، بخلاف جا وجتا 2π."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u5.l1.quiz",
+    "lessonId": "math.sec2.u5.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is 2 to the 3 times 2 to the 4?",
+          "ar": "ما ناتج 2 أس 3 × 2 أس 4؟",
+          "arz": "2 أس 3 × 2 أس 4 = كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2 to the 12",
+              "ar": "2 أس 12",
+              "arz": "2 أس 12"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2 to the 7",
+              "ar": "2 أس 7",
+              "arz": "2 أس 7"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4 to the 7",
+              "ar": "4 أس 7",
+              "arz": "4 أس 7"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "2 to the 1",
+              "ar": "2 أس 1",
+              "arz": "2 أس 1"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Multiplying powers of the same base adds the exponents: 3 + 4 = 7, so the answer is 2 to the 7, which is 128. Multiplying the exponents would be the error.",
+          "ar": "ضرب القوى للأساس نفسه يجمع الأسس: 3 + 4 = 7، فالناتج 2 أس 7 أي 128. وضرب الأسس هو الخطأ.",
+          "arz": "ضرب القوى لنفس الأساس بيجمع الأسس: 3 + 4 = 7، فالناتج 2 أس 7 يعني 128. وضرب الأسس هو الغلط."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is an exponential function?",
+          "ar": "أي الدوال الآتية أسية؟",
+          "arz": "أنهي دالة من دول أسية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "y = x squared",
+              "ar": "y = x²",
+              "arz": "y = x²"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "y = 2 to the x",
+              "ar": "y = 2 أس x",
+              "arz": "y = 2 أس x"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "y = 2x",
+              "ar": "y = 2x",
+              "arz": "y = 2x"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "y = x/2",
+              "ar": "y = x/2",
+              "arz": "y = x/2"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The variable is in the exponent. x squared is a power function and 2x is linear, which is the distinction this lesson tests.",
+          "ar": "المتغير في الأس. أما x² فدالة قوة و2x خطية، وهذا هو التمييز الذي يختبره الدرس.",
+          "arz": "المتغير في الأس. أما x² فدالة قوة و 2x خطية، وده التمييز اللي الدرس بيختبره."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Solve 3 to the x equals 81.",
+          "ar": "حل 3 أس x = 81.",
+          "arz": "حل 3 أس x = 81."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "x = 3",
+              "ar": "x = 3",
+              "arz": "x = 3"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x = 4",
+              "ar": "x = 4",
+              "arz": "x = 4"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "x = 27",
+              "ar": "x = 27",
+              "arz": "x = 27"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "x = 81/3",
+              "ar": "x = 81/3",
+              "arz": "x = 81/3"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "81 is 3 to the 4, so the exponents are equal and x is 4. Dividing 81 by 3 treats an exponential like a linear equation.",
+          "ar": "81 هي 3 أس 4، فالأسسان متساويان وx = 4. أما قسمة 81 على 3 فتعامل الأسية كأنها خطية.",
+          "arz": "81 هي 3 أس 4، فالأسين متساويين و x = 4. أما قسمة 81 على 3 فبتعامل الأسية كأنها خطية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "math.sec2.u5.l2.quiz",
+    "lessonId": "math.sec2.u5.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is log base 2 of 32?",
+          "ar": "ما قيمة لوغاريتم 32 للأساس 2؟",
+          "arz": "لوغاريتم 32 للأساس 2 كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4",
+              "ar": "4",
+              "arz": "4"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5",
+              "ar": "5",
+              "arz": "5"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "16",
+              "ar": "16",
+              "arz": "16"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "6",
+              "ar": "6",
+              "arz": "6"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "2 to the 5 is 32, so the logarithm is 5. The answer 16 comes from halving 32, which is not what a logarithm does.",
+          "ar": "2 أس 5 تساوي 32، فاللوغاريتم 5. أما 16 فمن تنصيف 32، وهو ليس عمل اللوغاريتم.",
+          "arz": "2 أس 5 تساوي 32، فاللوغاريتم 5. أما 16 فمن تنصيف 32، وده مش شغل اللوغاريتم."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is log of a product equal to?",
+          "ar": "ما يساويه لوغاريتم حاصل الضرب؟",
+          "arz": "لوغاريتم الضرب بيساوي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The product of the logarithms.",
+              "ar": "حاصل ضرب اللوغاريتمين.",
+              "arz": "حاصل ضرب اللوغاريتمين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The sum of the logarithms.",
+              "ar": "مجموع اللوغاريتمين.",
+              "arz": "مجموع اللوغاريتمين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The difference of the logarithms.",
+              "ar": "فرق اللوغاريتمين.",
+              "arz": "فرق اللوغاريتمين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The logarithm of the sum.",
+              "ar": "لوغاريتم المجموع.",
+              "arz": "لوغاريتم المجموع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Because multiplying powers adds exponents, the log of a product is the sum of the logs. This is the law that turns multiplication into addition.",
+          "ar": "لأن ضرب القوى يجمع الأسس فلوغاريتم الضرب مجموع اللوغاريتمات. وهذا القانون هو ما يحوّل الضرب إلى جمع.",
+          "arz": "لأن ضرب القوى بيجمع الأسس فلوغاريتم الضرب مجموع اللوغاريتمات. والقانون ده هو اللي بيحوّل الضرب لجمع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which condition must a logarithmic base satisfy?",
+          "ar": "أي شرط يجب أن يحققه أساس اللوغاريتم؟",
+          "arz": "أنهي شرط لازم يحققه أساس اللوغاريتم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Positive and not equal to 1.",
+              "ar": "موجب ولا يساوي 1.",
+              "arz": "موجب ومش بيساوي 1."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Any real number.",
+              "ar": "أي عدد حقيقي.",
+              "arz": "أي عدد حقيقي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Negative.",
+              "ar": "سالب.",
+              "arz": "سالب."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Equal to 1.",
+              "ar": "يساوي 1.",
+              "arz": "بيساوي 1."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A negative base gives no real logarithm for many arguments, and a base of 1 gives the same value for every argument, so neither works.",
+          "ar": "الأساس السالب لا يعطي لوغاريتمًا حقيقيًّا لكثير من الحجج، والأساس 1 يعطي القيمة نفسها لكل حجة، فلا يصلح أي منهما.",
+          "arz": "الأساس السالب مابيديش لوغاريتم حقيقي لحجات كتير، والأساس 1 بيدي نفس القيمة لكل حجة، فمفيش واحد منهم ينفع."
+        }
+      }
+    ]
   }
 ]

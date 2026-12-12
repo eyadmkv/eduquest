@@ -470,5 +470,277 @@
       "reviewerIds": [],
       "reviewedAt": null
     }
+  },
+  {
+    "id": "math.sec2.u4.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Angles, radians and the trigonometric ratios",
+      "ar": "الزوايا والقياس الدائري والنسب المثلثية",
+      "arz": "الزوايا والقياس الدائري والنسب المثلثية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert between degrees and radians.",
+        "Read sine and cosine from the unit circle for the standard angles.",
+        "Use the identity sine squared plus cosine squared equals one."
+      ],
+      "ar": [
+        "التحويل بين الدرجات والراديان.",
+        "قراءة الجيب وجيب التمام من الدائرة الوحدة للزوايا القياسية.",
+        "استخدام المتطابقة جا² + جتا² = 1."
+      ],
+      "arz": [
+        "تحوّل بين الدرجات والراديان.",
+        "تقرا الجيب وجيب التمام من دايرة الوحدة للزوايا القياسية.",
+        "تستخدم المتطابقة جا² + جتا² = 1."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A radian measures an angle by the arc it cuts on a circle of radius one, so a full turn is 2π radians and a half turn is π. That gives the only conversion you need: 180 degrees equals π radians, and every other conversion is a proportion. Thirty degrees is π/6, forty-five is π/4, sixty is π/3, ninety is π/2. In this chapter the calculator must be in the mode the question uses, and mixing degrees with radians is the error that costs the most.",
+          "ar": "يقيس الراديان الزاوية بالقوس الذي تقطعه على دائرة نصف قطرها واحد، فالدورة الكاملة 2π راديان ونصف الدورة π. ومن ذلك التحويل الوحيد الذي تحتاجه: 180 درجة تساوي π راديان، وكل تحويل آخر تناسب. فثلاثون درجة π/6، وخمس وأربعون π/4، وستون π/3، وتسعون π/2. وفي هذا الفصل يجب أن تكون الآلة على الوضع الذي يستخدمه السؤال، وخلط الدرجات بالراديان هو الخطأ الأغلى.",
+          "arz": "الراديان بيقيس الزاوية بالقوس اللي بتقطعه على دايرة نصف قطرها واحد، فالدورة الكاملة 2π راديان ونص الدورة π. ومن ده التحويل الوحيد اللي محتاجه: 180 درجة تساوي π راديان، وكل تحويل تاني تناسب. تلاتين درجة π/6، وخمسة وأربعين π/4، وستين π/3، وتسعين π/2. وفي الفصل ده الآلة لازم تكون على الوضع اللي السؤال بيستخدمه، وخلط الدرجات بالراديان هو أغلى غلطة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "On the unit circle, the cosine of an angle is the x-coordinate of the point and the sine is the y-coordinate, which is why both stay between -1 and 1 and why the signs change by quadrant. For the standard angles: sine 30 is one half, sine 45 is root two over two, sine 60 is root three over two, and cosine runs the same values in reverse order. From the coordinates comes the identity sine squared plus cosine squared equals one, which holds for every angle and turns many questions into simple substitution.",
+          "ar": "على الدائرة الوحدة، جيب تمام الزاوية هو الإحداثي السيني للنقطة والجيب هو الإحداثي الصادي، ولهذا يبقى كلاهما بين -1 و1 وتتغيّر الإشارات بحسب الربع. وللزوايا القياسية: جا 30 نصف، وجا 45 جذر 2 على 2، وجا 60 جذر 3 على 2، وجتا يأخذ القيم نفسها بترتيب معاكس. ومن الإحداثيات تأتي المتطابقة جا² + جتا² = 1، وهي صحيحة لكل زاوية وتحوّل أسئلة كثيرة إلى تعويض بسيط.",
+          "arz": "على دايرة الوحدة، جتا الزاوية هو الإحداثي السيني للنقطة وجا هو الإحداثي الصادي، وعشان كده الاتنين بيفضلوا بين -1 و 1 والإشارات بتتغيّر حسب الربع. للزوايا القياسية: جا 30 نص، وجا 45 جذر 2 على 2، وجا 60 جذر 3 على 2، وجتا بياخد نفس القيم بترتيب معاكس. ومن الإحداثيات بتيجي المتطابقة جا² + جتا² = 1، وهي صح لكل زاوية وبتحوّل أسئلة كتير لتعويض بسيط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Three checks that catch most errors in this chapter: the answer for sine or cosine must lie between -1 and 1; the sign must match the quadrant; and a result in radians should be a multiple of π when the input was a standard angle. If your answer for sine 60 comes out larger than 1, the calculator was in the wrong mode.",
+          "ar": "ثلاثة فحوص تكشف معظم أخطاء هذا الفصل: أن تكون إجابة الجيب أو جيب التمام بين -1 و1، وأن تطابق الإشارة الربع، وأن تكون النتيجة بالراديان مضاعفًا لـ π حين كان المدخل زاوية قياسية. فإن جاءت إجابتك لـ جا 60 أكبر من 1 فالآلة كانت على الوضع الخطأ.",
+          "arz": "تلات فحوص بيكشفوا معظم غلطات الفصل ده: الإجابة بتاعة جا أو جتا لازم تكون بين -1 و 1، والإشارة لازم تطابق الربع، والنتيجة بالراديان لازم تكون مضاعف لـ π لما المدخل زاوية قياسية. لو إجابتك لـ جا 60 طلعت أكبر من 1 تبقى الآلة على الوضع الغلط."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u4.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Graphs of trigonometric functions",
+      "ar": "التمثيل البياني للدوال المثلثية",
+      "arz": "التمثيل البياني للدوال المثلثية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Find the amplitude and period of a sine or cosine graph.",
+        "Sketch y = A sin(Bx) and describe the effect of A and B.",
+        "State the period of the tangent function and why it differs."
+      ],
+      "ar": [
+        "إيجاد السعة والزمن الدوري لمنحنى الجيب أو جيب التمام.",
+        "رسم y = A جا(Bx) ووصف أثر A وB.",
+        "ذكر الزمن الدوري لدالة الظل وسبب اختلافه."
+      ],
+      "arz": [
+        "تطلع السعة والزمن الدوري لمنحنى جا أو جتا.",
+        "ترسم y = A جا(Bx) وتوصف أثر A و B.",
+        "تقول الزمن الدوري لدالة الظل وسبب اختلافه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The sine and cosine curves repeat every 2π radians, so their period is 2π before any change. Writing the function as y = A sin(Bx) separates the two effects: A sets the amplitude, the distance from the middle line to a peak, so amplitude is the absolute value of A and never negative; B sets how many cycles fit into the standard interval, so the period becomes 2π divided by B. Doubling B halves the period and makes the curve twice as crowded.",
+          "ar": "يتكرر منحنى الجيب وجيب التمام كل 2π راديان، فزمنهما الدوري 2π قبل أي تغيير. وكتابة الدالة y = A جا(Bx) تفصل الأثرين: A تحدد السعة، وهي البعد من الخط الأوسط إلى القمة، فالسعة هي القيمة المطلقة لـ A ولا تكون سالبة؛ وB تحدد عدد الدورات التي تدخل في الفترة القياسية، فيصبح الزمن الدوري 2π على B. ومضاعفة B تنصّف الزمن الدوري وتجعل المنحنى أكثر ازدحامًا بالضعف.",
+          "arz": "منحنى جا وجتا بيتكرر كل 2π راديان، فزمنهم الدوري 2π قبل أي تغيير. وكتابة الدالة y = A جا(Bx) بتفصل الأثرين: A بتحدد السعة، يعني البعد من الخط الأوسط للقمة، فالسعة هي القيمة المطلقة لـ A وعمرها ماتبقى سالبة؛ و B بتحدد عدد الدورات اللي تدخل في الفترة القياسية، فالزمن الدوري بيبقى 2π على B. ومضاعفة B بتنصّف الزمن الدوري وبتخلّي المنحنى مزحوم الضعف."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Tangent is different and students lose marks by treating it like the others. Its period is π, not 2π, because the curve repeats after half a turn, and it has vertical asymptotes where cosine is zero, at π/2 and its repetitions. So a question about the period of tan(2x) gives π/2, and a question about where the graph is undefined expects those asymptote values rather than a range.",
+          "ar": "الظل مختلف، ويخسر الطلاب درجات بمعاملته كغيره. فزمنه الدوري π لا 2π، لأن المنحنى يتكرر بعد نصف دورة، وله أعراض رأسية حيث يكون جيب التمام صفرًا، عند π/2 وتكراراتها. فسؤال عن الزمن الدوري لـ ظا(2x) جوابه π/2، وسؤال عن أين يكون المنحنى غير معرّف يتوقع تلك القيم لا مدى.",
+          "arz": "الظل مختلف، والطلبة بيخسروا درجات بمعاملته زي غيره. زمنه الدوري π مش 2π، لأن المنحنى بيتكرر بعد نص دورة، وليه أعراض رأسية حيث جتا بتساوي صفر، عند π/2 وتكراراتها. فسؤال عن الزمن الدوري لـ ظا(2x) جوابه π/2، وسؤال عن المنحنى غير معرّف فين بيتوقع القيم دي مش مدى."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Read the graph, then the equation. On a given sketch, measure the height from the middle line to a peak for the amplitude, and the distance between two consecutive peaks for the period; then solve for A and B. Doing it in that order catches the case where the graph is shifted, which a formula-first approach usually misses.",
+          "ar": "اقرأ المنحنى ثم المعادلة. فعلى رسم معطى، قس الارتفاع من الخط الأوسط إلى قمة للسعة، والمسافة بين قمتين متتاليتين للزمن الدوري، ثم حل لإيجاد A وB. وهذا الترتيب يكشف حالة إزاحة المنحنى التي يفوّتها عادةً من يبدأ بالصيغة.",
+          "arz": "اقرا المنحنى وبعدين المعادلة. على رسم معطى، قيس الارتفاع من الخط الأوسط للقمة للسعة، والمسافة بين قمتين ورا بعض للزمن الدوري، وبعدين حل لـ A و B. والترتيب ده بيكشف حالة إزاحة المنحنى اللي بيفوّتها عادةً اللي بيبدأ بالصيغة."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u5.l1",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "Exponents and the exponential function",
+      "ar": "الأسس والدالة الأسية",
+      "arz": "الأسس والدالة الأسية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Apply the laws of exponents, including zero and negative powers.",
+        "Distinguish a power function from an exponential function.",
+        "Solve a simple exponential equation by matching bases."
+      ],
+      "ar": [
+        "تطبيق قوانين الأسس، بما فيها الأس الصفري والسالب.",
+        "التمييز بين دالة القوة والدالة الأسية.",
+        "حل معادلة أسية بسيطة بتوحيد الأساس."
+      ],
+      "arz": [
+        "تطبّق قوانين الأسس، ومنها الأس الصفري والسالب.",
+        "تفرّق بين دالة القوة والدالة الأسية.",
+        "تحل معادلة أسية بسيطة بتوحيد الأساس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The laws of exponents come from counting factors. Multiplying a to the m by a to the n gives a to the m plus n, because you are joining two lists of factors; dividing subtracts the powers; a power raised to a power multiplies them. Two consequences look like rules but are just consistency: a to the zero is 1 because a to the n divided by a to the n must be 1, and a to the minus n is 1 over a to the n for the same reason.",
+          "ar": "تأتي قوانين الأسس من عد العوامل. فضرب a أس m في a أس n يعطي a أس m + n لأنك تضم قائمتين من العوامل؛ والقسمة تطرح الأسس؛ وأس مرفوع لأس يضربهما. ونتيجتان تبدوان قاعدتين وهما اتساق فقط: a أس صفر تساوي 1 لأن a أس n على a أس n يجب أن تساوي 1، وa أس سالب n تساوي 1 على a أس n للسبب نفسه.",
+          "arz": "قوانين الأسس بتيجي من عد العوامل. ضرب a أس m في a أس n بيدي a أس m + n لأنك بتضم قايمتين من العوامل؛ والقسمة بتطرح الأسس؛ وأس مرفوع لأس بيضربهم. ونتيجتين بيبانوا قاعدتين وهما اتساق بس: a أس صفر بتساوي 1 لأن a أس n على a أس n لازم تساوي 1، و a أس سالب n بتساوي 1 على a أس n لنفس السبب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The exponential function has the variable in the exponent: f(x) = 2 to the x, not x squared. That single position changes everything. A power function grows by a factor that keeps increasing, while an exponential doubles at a fixed rate, which is why it overtakes any power eventually and why it models growth with a constant percentage. If the base is between 0 and 1 the function decreases instead, which is decay.",
+          "ar": "في الدالة الأسية يكون المتغير في الأس: f(x) = 2 أس x لا x تربيع. وهذا الموضع الواحد يغيّر كل شيء. فدالة القوة تنمو بمعامل يتزايد، والأسية تتضاعف بمعدل ثابت، ولهذا تتجاوز أي قوة في النهاية، ولهذا تُستخدم لنمذجة النمو بنسبة مئوية ثابتة. وإذا كان الأساس بين 0 و1 كانت الدالة متناقصة، وهذا هو التلاشي.",
+          "arz": "في الدالة الأسية المتغير في الأس: f(x) = 2 أس x مش x تربيع. والموضع الواحد ده بيغيّر كل حاجة. دالة القوة بتنمو بمعامل بيتزايد، والأسية بتتضاعف بمعدل ثابت، وعشان كده بتعدّي أي قوة في الآخر، وعشان كده بتستخدم لنمذجة النمو بنسبة مئوية ثابتة. ولو الأساس بين 0 و 1 الدالة بتبقى متناقصة، وده التلاشي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "To solve an exponential equation, make both sides a power of the same base: 3 to the x equals 81 becomes 3 to the x equals 3 to the 4, so x is 4. When the bases cannot be matched, logarithms are the tool, which is the next lesson. Never take a root or a division as a shortcut on an exponential equation; it almost always loses a solution.",
+          "ar": "لحل معادلة أسية اجعل الطرفين قوة للأساس نفسه: 3 أس x تساوي 81 تصبح 3 أس x تساوي 3 أس 4، إذن x = 4. وحين يتعذر توحيد الأساس فاللوغاريتمات هي الأداة، وهو درس المرحلة التالية. ولا تتخذ جذرًا أو قسمة طريقًا مختصرًا في معادلة أسية، فذلك يفقد حلًّا في معظم الحالات.",
+          "arz": "لحل معادلة أسية خلّي الطرفين قوة لنفس الأساس: 3 أس x تساوي 81 بتبقى 3 أس x تساوي 3 أس 4، يبقى x = 4. ولما الأساس مايتوحدش فاللوغاريتمات هي الأداة، وهو درس المرحلة اللي بعدها. وماتاخدش جذر أو قسمة طريق مختصر في معادلة أسية، لأن ده بيفقد حل في أغلب الحالات."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "math.sec2.u5.l2",
+    "subjectId": "math",
+    "gradeId": "secondary-2",
+    "unitId": "math.sec2.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "Logarithms: definition, laws and equations",
+      "ar": "اللوغاريتمات: التعريف والقوانين والمعادلات",
+      "arz": "اللوغاريتمات: التعريف والقوانين والمعادلات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Convert between exponential and logarithmic form.",
+        "Apply the product, quotient and power laws of logarithms.",
+        "Solve an exponential equation using logarithms."
+      ],
+      "ar": [
+        "التحويل بين الصورة الأسية واللوغاريتمية.",
+        "تطبيق قوانين الضرب والقسمة والقوة في اللوغاريتمات.",
+        "حل معادلة أسية باستخدام اللوغاريتمات."
+      ],
+      "arz": [
+        "تحوّل بين الصورة الأسية واللوغاريتمية.",
+        "تطبّق قوانين الضرب والقسمة والقوة في اللوغاريتمات.",
+        "تحل معادلة أسية باللوغاريتمات."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A logarithm is an exponent written from the other side. The statement log base a of b equals c means exactly that a to the c equals b, and nothing more. So log base 2 of 32 is 5 because 2 to the 5 is 32, and log base 10 of 100 is 2. Reading the definition this way prevents most errors in the chapter, because every logarithm question can be turned back into a power question.",
+          "ar": "اللوغاريتم أس مكتوب من الجهة الأخرى. فالقول لوغاريتم b للأساس a يساوي c يعني بالضبط أن a أس c تساوي b، ولا شيء أكثر. فلوغاريتم 32 للأساس 2 يساوي 5 لأن 2 أس 5 تساوي 32، ولوغاريتم 100 للأساس 10 يساوي 2. وقراءة التعريف هكذا تمنع معظم أخطاء الفصل، لأن كل سؤال لوغاريتمي يمكن ردّه إلى سؤال قوة.",
+          "arz": "اللوغاريتم أس مكتوب من الناحية التانية. «لوغاريتم b للأساس a يساوي c» معناها بالظبط إن a أس c تساوي b، ومفيش أكتر. فلوغاريتم 32 للأساس 2 يساوي 5 لأن 2 أس 5 تساوي 32، ولوغاريتم 100 للأساس 10 يساوي 2. وقراية التعريف كده بتمنع معظم غلطات الفصل، لأن كل سؤال لوغاريتمي ممكن يترد لسؤال قوة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The laws follow from the exponent laws, which is why they are worth deriving rather than memorising: the log of a product is the sum of the logs, the log of a quotient is the difference, and the log of a power brings the exponent down as a multiplier. That last law is the whole reason logarithms solve exponential equations: 2 to the x equals 20 becomes x times log 2 equals log 20, so x is log 20 divided by log 2.",
+          "ar": "تتبع القوانين من قوانين الأسس، ولهذا تستحق الاستنتاج لا الحفظ: فلوغاريتم حاصل الضرب مجموع اللوغاريتمات، ولوغاريتم القسمة فرقها، ولوغاريتم القوة ينزل بالأس مضروبًا. وهذا القانون الأخير هو سبب حل اللوغاريتمات للمعادلات الأسية كله: 2 أس x تساوي 20 تصبح x في لو 2 تساوي لو 20، إذن x هي لو 20 على لو 2.",
+          "arz": "القوانين بتتبع من قوانين الأسس، وعشان كده تستاهل الاستنتاج مش الحفظ: لوغاريتم الضرب مجموع اللوغاريتمات، ولوغاريتم القسمة فرقهم، ولوغاريتم القوة بينزّل الأس مضروب. والقانون الأخير ده هو سبب حل اللوغاريتمات للمعادلات الأسية كله: 2 أس x تساوي 20 بتبقى x في لو 2 تساوي لو 20، يبقى x هي لو 20 على لو 2."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Two conditions that carry marks and are usually forgotten: the base must be positive and not equal to 1, and the argument must be positive. A question that asks for the domain of a logarithmic expression is asking you to solve an inequality, not to draw a graph, and 'x greater than zero' alone is not always the answer.",
+          "ar": "شرطان يحملان درجات ويُنسيان عادةً: أن يكون الأساس موجبًا ولا يساوي 1، وأن تكون الحجة موجبة. فالسؤال الذي يطلب مجال مقدار لوغاريتمي يطلب حل متباينة لا رسم منحنى، و«x أكبر من صفر» وحدها ليست الإجابة دائمًا.",
+          "arz": "شرطين بيحملوا درجات وبيتنسوا عادةً: الأساس موجب ومش بيساوي 1، والحجة موجبة. والسؤال اللي بيطلب مجال مقدار لوغاريتمي بيطلب حل متباينة مش رسم منحنى، و«x أكبر من صفر» لوحدها مش الإجابة دايمًا."
+        }
+      }
+    ],
+    "quizIds": [
+      "math.sec2.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
   }
 ]
