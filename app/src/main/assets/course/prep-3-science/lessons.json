@@ -1,0 +1,622 @@
+[
+  {
+    "id": "science.prep3.u1.l1",
+    "subjectId": "science",
+    "gradeId": "prep-3",
+    "unitId": "science.prep3.u1",
+    "sortOrder": 1,
+    "title": {
+      "en": "Recognise reaction patterns",
+      "ar": "تعرّف أنماط التفاعلات",
+      "arz": "اعرف شكل كل نوع من التفاعلات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Classify paper models and check that atoms are conserved."
+      ],
+      "ar": [
+        "صنّف نماذج ورقية وتحقّق من حفظ الذرات."
+      ],
+      "arz": [
+        "صنّف النماذج على ورق واتأكّد إن عدد الذرات محفوظ."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A combination has multiple reactants and one product type; decomposition starts with one reactant type and makes several. In a model equation, coefficients count particles, while subscripts define the particles themselves.",
+          "ar": "في الاتحاد تتعدد المواد المتفاعلة ويتكوّن نوع واحد من الناتج؛ وفي التحلل يبدأ التفاعل بنوع واحد وينتهي بأكثر من نوع. وتعدّ المعاملات الجسيمات، أما الأرقام السفلية فتحدّد تركيب الجسيم نفسه.",
+          "arz": "في الاتحاد فيه أكتر من مادة داخلة ونوع واحد ناتج، والتحلل بيبدأ بنوع واحد ويطلع منه كذا نوع. العدد الكبير قبل الصيغة بيعدّ الجسيمات، والرقم الصغير تحت بيحدّد تركيب الجسيم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Draw two toy particles of AB and separate them into A and B on paper. Count the atoms before and after, and give the pattern a name.",
+          "ar": "ارسم جسيمين افتراضيين كل منهما من أ وب، ثم افصل الذرات على الورق. عدّ كل نوع قبل الفصل وبعده وصنّف النمط.",
+          "arz": "ارسم جسيمين من أ وب على الورق وافصلهم. عُدّ ذرات كل نوع قبل وبعد وقول ده أنهي نمط."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Multiple product types start from one reactant type, so the pattern is decomposition.",
+          "ar": "تعدّد النواتج انطلاقًا من نوع متفاعل واحد يدل على التحلل.",
+          "arz": "لما نوع واحد يدخل وأكتر من نوع يطلع، يبقى ده تحلّل."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep3.u1.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep3.u1.l2",
+    "subjectId": "science",
+    "gradeId": "prep-3",
+    "unitId": "science.prep3.u1",
+    "sortOrder": 2,
+    "title": {
+      "en": "Combustion and air quality",
+      "ar": "الاحتراق وجودة الهواء",
+      "arz": "الاحتراق والهواء اللي بنتنفّسه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Interpret a safe paper comparison between complete and incomplete combustion."
+      ],
+      "ar": [
+        "فسّر مقارنة ورقية آمنة بين الاحتراق التام وغير التام."
+      ],
+      "arz": [
+        "فسّر مقارنة على ورق بين الاحتراق التام والناقص من غير تجربة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "For a hydrocarbon fuel, complete combustion produces carbon dioxide and water. Incomplete combustion can produce carbon monoxide or soot. Carbon monoxide is dangerous even though it cannot be seen or smelled.",
+          "ar": "ينتج عن الاحتراق التام لوقود هيدروكربوني ثاني أكسيد الكربون والماء. وقد ينتج عن الاحتراق غير التام أول أكسيد الكربون أو السخام. وأول أكسيد الكربون خطِر رغم أنه لا يُرى ولا يُشمّ.",
+          "arz": "الوقود الهيدروكربوني في الاحتراق التام بيطلع ثاني أكسيد الكربون ومية. وفي الاحتراق الناقص ممكن يطلع أول أكسيد الكربون أو سناج. أول أكسيد الكربون خطير حتى لو مش باين ومالوش ريحة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "In a fictional report, an air monitor detected carbon monoxide near a faulty heater. Underline the measured evidence and explain why smell would not be an adequate check. Do not test a real heater.",
+          "ar": "في تقرير افتراضي، رصد جهاز أول أكسيد الكربون قرب مدفأة معطّلة. ضع خطًّا تحت الدليل المقاس وبيّن لماذا لا تكفي الرائحة للتحقق. لا تختبر مدفأة حقيقية.",
+          "arz": "في تقرير من خيالنا، جهاز لقى أول أكسيد الكربون جنب دفاية فيها عطل. حط خط تحت القياس اللي يعتبر دليل، وقول ليه الريحة ماتكفيش. ماتجرّبش على دفاية حقيقية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A hazardous gas can be present without a smell or visible warning.",
+          "ar": "قد يوجد غاز خطِر دون رائحة أو علامة تُرى.",
+          "arz": "ممكن غاز خطر يبقى موجود حتى لو مافيش ريحة ولا علامة باينة."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep3.u1.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep3.u1.l3",
+    "subjectId": "science",
+    "gradeId": "prep-3",
+    "unitId": "science.prep3.u1",
+    "sortOrder": 3,
+    "title": {
+      "en": "Tobacco smoke and exposure",
+      "ar": "دخان التبغ والتعرّض له",
+      "arz": "دخان التبغ ومين بيتأثر بيه"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish direct smoking from exposure to secondhand smoke."
+      ],
+      "ar": [
+        "ميّز التدخين المباشر من التعرّض لدخان الآخرين."
+      ],
+      "arz": [
+        "فرّق بين واحد بيدخّن وحد بيتعرّض لدخان غيره."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A person does not have to smoke to breathe tobacco smoke. In a shared room or car, smoke can reach others. A smoke-free shared space prevents that source of exposure.",
+          "ar": "لا يلزم أن يدخّن المرء حتى يستنشق دخان التبغ. ففي غرفة أو سيارة مشتركة قد يصل الدخان إلى غير المدخنين. والمكان الخالي من التدخين يجنبهم هذا المصدر للتعرّض.",
+          "arz": "مش لازم الواحد يدخّن عشان يتنفس دخان التبغ. في أوضة أو عربية مشتركة الدخان ممكن يوصل لناس مش بتدخّن. لو مفيش تدخين في المكان، بنمنع مصدر التعرّض ده."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Use a fictional bus stop notice to write one clear no-smoking message. Explain whom it protects without blaming a person.",
+          "ar": "اكتب عبارة واضحة لمنع التدخين في إعلان افتراضي لموقف حافلات، وبيّن من تحميه دون لوم شخص بعينه.",
+          "arz": "اكتب جملة واضحة تمنع التدخين في يافطة موقف من خيالك، وقول هي بتحمي مين من غير لوم حد."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The person breathes tobacco smoke without smoking.",
+          "ar": "الشخص يستنشق دخان التبغ دون أن يدخّن.",
+          "arz": "الشخص اتنفس دخان تبغ وهو مش بيدخّن."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep3.u1.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep3.u2.l1",
+    "subjectId": "science",
+    "gradeId": "prep-3",
+    "unitId": "science.prep3.u2",
+    "sortOrder": 1,
+    "title": {
+      "en": "Electric current as charge per second",
+      "ar": "التيار الكهربائي: شحنة في الثانية",
+      "arz": "التيار الكهربائي يعني شحنة بتعدّي في كل ثانية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Calculate current from charge and elapsed time."
+      ],
+      "ar": [
+        "احسب شدة التيار من الشحنة والزمن."
+      ],
+      "arz": [
+        "احسب شدة التيار من كمية الشحنة والوقت."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Average current is I = Q ÷ t. Charge is measured in coulombs and time in seconds. If 12 C passes in 4 s at a steady rate, the current is 3 A.",
+          "ar": "متوسط شدة التيار يساوي الشحنة مقسومة على الزمن. وحدة الشحنة الكولوم ووحدة الزمن الثانية. مرور ١٢ كولوم في ٤ ثوان بانتظام يعطي ٣ أمبير.",
+          "arz": "متوسط شدة التيار هو الشحنة على الزمن. بنقيس الشحنة بالكولوم والوقت بالثانية. لو عدّى ١٢ كولوم في ٤ ثوان بمعدل ثابت، يبقى التيار ٣ أمبير."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Compare two paper readings: 16 C in 8 s and 15 C in 5 s. Calculate both currents and identify the greater rate.",
+          "ar": "قارن قراءتين افتراضيتين: ١٦ كولوم في ٨ ثوان و١٥ كولوم في ٥ ثوان. احسب الشدتين وعين المعدل الأكبر.",
+          "arz": "قارن قياسين على الورق: ١٦ كولوم في ٨ ثوان و١٥ كولوم في ٥ ثوان. احسب كل تيار وقول أنهي معدل أكبر."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Divide 15 C by 5 s to get 3 coulombs per second, or 3 amperes.",
+          "ar": "بقسمة ١٥ كولوم على ٥ ثوان نحصل على ٣ كولوم في الثانية، أي ٣ أمبير.",
+          "arz": "اقسم ١٥ كولوم على ٥ ثوان يطلع ٣ كولوم في الثانية، يعني ٣ أمبير."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep3.u2.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep3.u2.l2",
+    "subjectId": "science",
+    "gradeId": "prep-3",
+    "unitId": "science.prep3.u2",
+    "sortOrder": 2,
+    "title": {
+      "en": "Series and parallel on paper",
+      "ar": "التوالي والتوازي على الورق",
+      "arz": "التوالي والتوازي في الرسمة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Trace what happens when one branch is opened."
+      ],
+      "ar": [
+        "تتبّع أثر فتح فرع من الدائرة."
+      ],
+      "arz": [
+        "شوف هيحصل إيه لما فرع من الدايرة يتفتح."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A series circuit has one path for current. In a parallel circuit there are branches: opening one branch stops its own current, while an intact branch can still provide a closed path to the source.",
+          "ar": "لدائرة التوالي مسار واحد للتيار. وفي التوازي توجد فروع؛ فتح فرع يقطع تياره، بينما يمكن لفرع سليم أن يُبقي مسارًا مغلقًا إلى المصدر.",
+          "arz": "في التوالي التيار له طريق واحد. في التوازي فيه فروع؛ لو فتحت فرع هيقف التيار فيه، لكن فرع تاني سليم ممكن يفضل موصّل في مسار مقفول مع المصدر."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Sketch two lamps in separate parallel branches. Mark a break in one branch and trace the remaining closed path with a pencil. Do not use an outlet or real wiring.",
+          "ar": "ارسم مصباحين في فرعين متوازيين منفصلين. علّم موضع قطع في فرع وتتبّع المسار المغلق الباقي بقلم. لا تستخدم مأخذًا أو توصيلات كهربائية.",
+          "arz": "ارسم لمبتين في فرعين متوازيين. علّم على قطع في فرع وامشِ بقلم على المسار التاني المقفول. ماتستخدمش فيشة أو أسلاك حقيقية."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The intact branch can still complete a path through its own lamp and the source.",
+          "ar": "يبقى للفرع السليم مسار مغلق يمرّ بمصباحه والمصدر.",
+          "arz": "الفرع السليم لسه عنده طريق مقفول بيعدّي على لمبته والمصدر."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep3.u2.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep3.u2.l3",
+    "subjectId": "science",
+    "gradeId": "prep-3",
+    "unitId": "science.prep3.u2",
+    "sortOrder": 3,
+    "title": {
+      "en": "Electric and magnetic forces at a distance",
+      "ar": "القوى الكهربية والمغناطيسية عن بعد",
+      "arz": "القوى الكهربية والمغناطيسية من مسافة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Describe how a field model explains action at a distance."
+      ],
+      "ar": [
+        "اشرح كيف يفسّر نموذج المجال التأثير عن بعد."
+      ],
+      "arz": [
+        "اشرح إزاي نموذج المجال بيفسّر التأثير من بعيد."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A charged object or a magnet can exert a force on another object without touching it. A field describes the region where that force can act. Unlike poles attract and like poles repel; charged objects can attract or repel depending on their charges.",
+          "ar": "يمكن لجسم مشحون أو مغناطيس أن يؤثر بقوة في جسم آخر دون تلامس. ويصف المجال المنطقة التي تعمل فيها هذه القوة. وتتجاذب الأقطاب المختلفة وتتنافر المتماثلة؛ ويمكن للأجسام المشحونة أن تتجاذب أو تتنافر حسب شحناتها.",
+          "arz": "جسم مشحون أو مغناطيس يقدر يأثر بقوة في جسم تاني من غير ما يلمسه. المجال بيوصف المنطقة اللي القوة دي بتشتغل فيها. الأقطاب المختلفة بتتجاذب والمتشابهة بتتنافر؛ والأجسام المشحونة ممكن تتجاذب أو تتنافر حسب شحنتها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Draw a bar magnet and mark where iron filings would cluster on paper. Then sketch two magnets with like poles facing and label the force between them.",
+          "ar": "ارسم مغناطيسًا قضيبيًا وحدّد مواضع تجمّع برادة الحديد على الورق. ثم ارسم مغناطيسين متقابلين بقطبين متماثلين وسمِّ القوة بينهما.",
+          "arz": "ارسم مغناطيس قضيبي وحدّد فين برادة الحديد هتتجمع على الورق. وبعدين ارسم مغناطيسين قدام بعض بأقطاب متشابهة وسمّي القوة بينهم."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A field model explains forces that act across a distance without contact.",
+          "ar": "يفسّر نموذج المجال القوى التي تعمل عن بعد دون تلامس.",
+          "arz": "نموذج المجال بيفسّر القوى اللي بتشتغل من بعيد من غير لمس."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep3.u2.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep3.u3.l1",
+    "subjectId": "science",
+    "gradeId": "prep-3",
+    "unitId": "science.prep3.u3",
+    "sortOrder": 1,
+    "title": {
+      "en": "Inherited and acquired traits",
+      "ar": "الصفات الوراثية والمكتسبة",
+      "arz": "صفات بتورث وصفات بتتكسّب"
+    },
+    "learningObjectives": {
+      "en": [
+        "Sort traits by whether they are inherited or acquired."
+      ],
+      "ar": [
+        "صنّف الصفات إلى وراثية ومكتسبة."
+      ],
+      "arz": [
+        "رتّب الصفات: أنهي بتورث وأنهي بتتكسّب."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Inherited traits come through genes passed from parents. Acquired traits come from the environment or from what an organism does during its life, such as a scar or a learned skill, and are not passed on through genes.",
+          "ar": "تنتقل الصفات الوراثية عبر جينات تأتي من الأبوين. أما الصفات المكتسبة فتنشأ من البيئة أو من أفعال الكائن أثناء حياته، مثل أثر جرح أو مهارة متعلّمة، ولا تنتقل عبر الجينات.",
+          "arz": "الصفات الوراثية بتيجي من جينات من الأب والأم. الصفات المكتسبة بتيجي من البيئة أو من حاجات الكائن بيعملها في حياته، زي أثر جرح أو مهارة اتعلمها، ومش بتنتقل بالجينات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Make a two-column table for five traits of a fictional plant: leaf colour, height after extra water, a bent stem, flower colour and a trimmed branch. Put each in the inherited or acquired column and give a reason.",
+          "ar": "اعمل جدولًا بعمودين لخمس صفات لنبات خيالي: لون الورقة، والطول بعد زيادة الماء، وساق منحنية، ولون الزهرة، وفرع مقصوص. ضع كل صفة في عمودها مع السبب.",
+          "arz": "اعمل جدول بعمودين لخمس صفات لنبات من خيالك: لون الورقة، والطول بعد مية زيادة، وساق مايلة، ولون الزهرة، وفرع مقصوص. حط كل صفة في عمودها وقول ليه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Only traits coded in genes are inherited, so an environmental change to the body is not passed on.",
+          "ar": "الصفات المرمّزة في الجينات وحدها تُورَّث، لذا لا ينتقل تغيّر الجسم الناتج عن البيئة.",
+          "arz": "الصفات اللي في الجينات هي بس اللي بتورث، فأي تغيير في الجسم بسبب البيئة مش بيتنقل."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep3.u3.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep3.u3.l2",
+    "subjectId": "science",
+    "gradeId": "prep-3",
+    "unitId": "science.prep3.u3",
+    "sortOrder": 2,
+    "title": {
+      "en": "Natural and artificial selection",
+      "ar": "الانتخاب الطبيعي والصناعي",
+      "arz": "الانتخاب الطبيعي والانتخاب الصناعي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare who does the selecting in each process."
+      ],
+      "ar": [
+        "قارن بين من يقوم بالانتخاب في كل عملية."
+      ],
+      "arz": [
+        "قارن مين اللي بينتقي في كل عملية."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "In natural selection, the environment favours individuals whose inherited traits help them survive and reproduce. In artificial selection, people choose which individuals breed, for example to keep a desired trait. Neither process creates new genes on demand.",
+          "ar": "في الانتخاب الطبيعي تفضّل البيئة أفرادًا تساعدهم صفاتهم الوراثية على البقاء والتكاثر. وفي الانتخاب الصناعي يختار الإنسان الأفراد التي تتكاثر، مثلًا للحفاظ على صفة مرغوبة. ولا تخلق العملية جينات جديدة عند الطلب.",
+          "arz": "في الانتخاب الطبيعي البيئة هي اللي بتفضّل الأفراد اللي صفاتهم الوراثية تساعدهم يعيشوا ويتكاثروا. في الانتخاب الصناعي الإنسان هو اللي بيختار مين يتكاثر، مثلًا عشان يحافظ على صفة عايزها. العملية مش بتصنع جينات جديدة على الطلب."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two fictional farmers describe their flocks. One keeps the sheep with the thickest wool for breeding. The other notes that after a cold season, more of the thick-woolled sheep survived. Label which description shows artificial selection and which shows natural selection.",
+          "ar": "يصف مزارعان خياليان قطعانهما. أحدهما يبقي الأغنام الأكثر صوفًا للتكاثر، والآخر يلاحظ أنه بعد موسم بارد نجا عدد أكبر من الأغنام كثيفة الصوف. حدّد أي وصف يمثل الانتخاب الصناعي وأيهما يمثل الطبيعي.",
+          "arz": "مزارعين من خيالنا بيحكوا عن غنمهم. واحد بيخلّي الأغنام اللي صوفها أكتر تتكاثر، والتاني لاحظ إن بعد موسم برد ناس أكتر من الغنم كثيفة الصوف عاشت. حدّد مين انتخاب صناعي ومين طبيعي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Artificial selection means people choose the parents, while natural selection leaves survival and reproduction to environmental pressures.",
+          "ar": "الانتخاب الصناعي اختيار بشري للآباء، أما الطبيعي فيترك البقاء والتكاثر لضغوط البيئة.",
+          "arz": "الانتخاب الصناعي إن الناس تختار الآباء، أما الطبيعي فبيسيب البقاء والتكاثر لضغط البيئة."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep3.u3.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep3.u4.l1",
+    "subjectId": "science",
+    "gradeId": "prep-3",
+    "unitId": "science.prep3.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Reading the fossil record",
+      "ar": "قراءة السجل الحفري",
+      "arz": "نقرا السجل الحفري إزاي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Infer the order of past life from rock layers."
+      ],
+      "ar": [
+        "استنتج ترتيب صور الحياة القديمة من طبقات الصخور."
+      ],
+      "arz": [
+        "استنتج ترتيب الكائنات القديمة من طبقات الصخور."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Fossils are preserved remains or traces of past living things. In undisturbed sedimentary layers, lower layers are usually older, so their fossils show older forms of life. A layer that has been folded or broken needs care before you order it.",
+          "ar": "الحفريات بقايا أو آثار محفوظة لكائنات حية قديمة. وفي الطبقات الرسوبية غير المضطربة تكون الطبقات السفلى عادة أقدم، فحفرياتها تدل على صور حياة أقدم. وإذا كانت الطبقة مطوية أو مكسورة فلا بد من الحذر قبل ترتيبها.",
+          "arz": "الحفريات بقايا أو آثار كائنات قديمة محفوظة. في الطبقات الرسوبية اللي ماتحركتش، الطبقات اللي تحت غالبًا أقدم، فحفرياتها بتدل على كائنات أقدم. لو الطبقة مطوية أو متكسّرة لازم ناخد بالنا قبل ما نرتّبها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Study a fictional section with three undisturbed layers: a shell in the lowest, a fish in the middle, a bird footprint in the top. Write the order of life from oldest to youngest and name the evidence you used.",
+          "ar": "ادرس قطاعًا افتراضيًا من ثلاث طبقات غير مضطربة: صدفة في السفلى، وسمكة في الوسطى، وأثر قدم طائر في العليا. اكتب ترتيب صور الحياة من الأقدم إلى الأحدث واذكر الدليل المستخدم.",
+          "arz": "ادرس قطاع من خيالنا فيه تلات طبقات ثابتة: صدفة في الأقل، وسمكة في الوسط، وأثر رجل طير في الأعلى. اكتب الترتيب من الأقدم للأحدث وقول استخدمت أنهي دليل."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Deposition builds upward, so the earliest sediment sits at the bottom of an undisturbed sequence.",
+          "ar": "الترسّب يتكوّن من الأسفل إلى الأعلى، فأقدم رواسب تبقى في أسفل التتابع غير المضطرب.",
+          "arz": "الترسّب بيبني من تحت لفوق، فأقدم رواسب تفضل في قاع التتابع اللي ماتحركش."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep3.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "science.prep3.u4.l2",
+    "subjectId": "science",
+    "gradeId": "prep-3",
+    "unitId": "science.prep3.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Geological time and the scale of change",
+      "ar": "الزمن الجيولوجي ومقياس التغيّر",
+      "arz": "الزمن الجيولوجي ومقياس التغير"
+    },
+    "learningObjectives": {
+      "en": [
+        "Compare very long geological spans with human timescales."
+      ],
+      "ar": [
+        "قارن الفترات الجيولوجية الطويلة بالزمن الإنساني."
+      ],
+      "arz": [
+        "قارن الفترات الجيولوجية الطويلة بعمر الإنسان."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Earth’s history is divided into vast intervals of millions of years. Human history covers a very small part of that record. Slow processes acting over such spans can produce large changes in landscapes and in living things.",
+          "ar": "يقسّم تاريخ الأرض إلى فترات هائلة تقاس بملايين السنين. ولا يشغل تاريخ الإنسان إلا جزءًا صغيرًا جدًا من هذا السجل. وقد تُحدث عمليات بطيئة عبر هذه الفترات تغيّرات كبيرة في أشكال الأرض والكائنات الحية.",
+          "arz": "تاريخ الأرض متقسّم لفترات ضخمة بتتقاس بملايين السنين. وتاريخ الإنسان جزء صغير جدًا من السجل ده. العمليات البطيئة عبر الفترات دي ممكن تعمل تغييرات كبيرة في شكل الأرض والكائنات."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Use a 100 cm paper strip to stand for one billion years. Mark the last 0.3 cm as the span of recorded human history and describe the strip in one sentence about scale.",
+          "ar": "استخدم شريطًا ورقيًا طوله ١٠٠ سم ليمثل مليار سنة. علّم آخر ٠٫٣ سم كمدى تاريخ الإنسان المكتوب وصف الشريط في جملة عن المقياس.",
+          "arz": "استخدم شريط ورق طوله ١٠٠ سم يمثل مليار سنة. علّم آخر ٠٫٣ سم كعمر تاريخ الإنسان المكتوب، ووصف الشريط في جملة عن المقاس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Earth’s record is far longer than human history, which is why slow processes have had so much time to act.",
+          "ar": "سجل الأرض أطول بكثير من تاريخ الإنسان، ولهذا أتيح للعمليات البطيئة وقت طويل لتعمل.",
+          "arz": "سجل الأرض أطول بكتير من تاريخ الإنسان، وعشان كده العمليات البطيئة كان عندها وقت طويل تشتغل."
+        }
+      }
+    ],
+    "quizIds": [
+      "science.prep3.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  }
+]

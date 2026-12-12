@@ -1,0 +1,542 @@
+[
+  {
+    "id": "science.prep3.u1.l1.quiz",
+    "lessonId": "science.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pattern does one reactant type producing two product types illustrate?",
+          "ar": "ما نمط تفاعل يبدأ بنوع واحد من المتفاعلات ويعطي نوعين من النواتج؟",
+          "arz": "لو بدأنا بنوع واحد وطلع نوعين، ده أنهي نمط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Decomposition",
+              "ar": "التحلل",
+              "arz": "مادة بتتحلل لنوعين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Combination",
+              "ar": "الاتحاد",
+              "arz": "مواد بتتحد في نوع واحد."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "No change",
+              "ar": "لا تغير",
+              "arz": "مفيش تغيير."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Multiple product types start from one reactant type, so the pattern is decomposition.",
+          "ar": "تعدّد النواتج انطلاقًا من نوع متفاعل واحد يدل على التحلل.",
+          "arz": "لما نوع واحد يدخل وأكتر من نوع يطلع، يبقى ده تحلّل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep3.u1.l2.quiz",
+    "lessonId": "science.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is smell an unreliable check for carbon monoxide?",
+          "ar": "لماذا لا يُعتمد على الشم للكشف عن أول أكسيد الكربون؟",
+          "arz": "ليه الشم مش طريقة نعتمد عليها عشان نكتشف أول أكسيد الكربون؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Every combustion product smells the same.",
+              "ar": "كل نواتج الاحتراق متطابقة الرائحة.",
+              "arz": "كل اللي بيطلع من الاحتراق له نفس الريحة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Carbon monoxide is always visible first.",
+              "ar": "يكون أول أكسيد الكربون مرئيًّا دائمًا قبل غيره.",
+              "arz": "الغاز ده دايمًا بيتشاف الأول."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Carbon monoxide has no smell.",
+              "ar": "أول أكسيد الكربون عديم الرائحة.",
+              "arz": "الغاز ده مالوش ريحة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A hazardous gas can be present without a smell or visible warning.",
+          "ar": "قد يوجد غاز خطِر دون رائحة أو علامة تُرى.",
+          "arz": "ممكن غاز خطر يبقى موجود حتى لو مافيش ريحة ولا علامة باينة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep3.u1.l3.quiz",
+    "lessonId": "science.prep3.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which example illustrates secondhand exposure?",
+          "ar": "أي مثال يبيّن التعرض لدخان الآخرين؟",
+          "arz": "أنهي مثال فيه حد بيتعرّض لدخان غيره؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A class studies a diagram with no smoke present.",
+              "ar": "يدرس صفّ رسمًا دون وجود دخان.",
+              "arz": "الفصل بيدرس رسمة ومفيش دخان."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A nonsmoker breathes smoke from someone nearby.",
+              "ar": "يستنشق غير مدخن دخان شخص قريب.",
+              "arz": "واحد مش بيدخّن بيتنفس دخان حد قريب منه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A pupil reads a smoke-free sign in clean air.",
+              "ar": "يقرأ طالب لافتة منع التدخين في هواء نقي.",
+              "arz": "طالب شاف يافطة منع التدخين والهوا نضيف."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The person breathes tobacco smoke without smoking.",
+          "ar": "الشخص يستنشق دخان التبغ دون أن يدخّن.",
+          "arz": "الشخص اتنفس دخان تبغ وهو مش بيدخّن."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep3.u2.l1.quiz",
+    "lessonId": "science.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What current corresponds to 15 C passing in 5 s?",
+          "ar": "ما شدة التيار إذا مرّت ١٥ كولوم في ٥ ثوان؟",
+          "arz": "لو ١٥ كولوم عدّوا في ٥ ثوان، شدة التيار تبقى كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 A",
+              "ar": "٣ أمبير",
+              "arz": "تلاتة أمبير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "5 A",
+              "ar": "٥ أمبير",
+              "arz": "خمسة أمبير"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "75 A",
+              "ar": "٧٥ أمبير",
+              "arz": "خمسة وسبعين أمبير"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Divide 15 C by 5 s to get 3 coulombs per second, or 3 amperes.",
+          "ar": "بقسمة ١٥ كولوم على ٥ ثوان نحصل على ٣ كولوم في الثانية، أي ٣ أمبير.",
+          "arz": "اقسم ١٥ كولوم على ٥ ثوان يطلع ٣ كولوم في الثانية، يعني ٣ أمبير."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep3.u2.l2.quiz",
+    "lessonId": "science.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens to a lamp on an intact parallel branch when the other branch opens?",
+          "ar": "ماذا يحدث لمصباح في فرع توازٍ سليم عند فتح الفرع الآخر؟",
+          "arz": "إيه اللي يحصل للمبة في فرع توازي سليم لو الفرع التاني اتفتح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It cannot stay lit in any parallel circuit.",
+              "ar": "لا يمكن أن يبقى مضيئًا في أي دائرة توازٍ.",
+              "arz": "مستحيل تفضل منوّرة في أي دايرة توازي."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It becomes the power source.",
+              "ar": "يتحول إلى مصدر للقدرة.",
+              "arz": "هي نفسها بتبقى مصدر الكهربا."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It can stay lit.",
+              "ar": "يمكن أن يظل مضيئًا.",
+              "arz": "ممكن تفضل منوّرة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The intact branch can still complete a path through its own lamp and the source.",
+          "ar": "يبقى للفرع السليم مسار مغلق يمرّ بمصباحه والمصدر.",
+          "arz": "الفرع السليم لسه عنده طريق مقفول بيعدّي على لمبته والمصدر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep3.u2.l3.quiz",
+    "lessonId": "science.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can a magnet move a steel clip without touching it?",
+          "ar": "لماذا يستطيع مغناطيس تحريك مشبك فولاذي دون لمسه؟",
+          "arz": "ليه المغناطيس يقدر يحرّك مشبك صلب من غير ما يلمسه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Air pushes the clip towards the magnet.",
+              "ar": "يدفع الهواء المشبك نحو المغناطيس.",
+              "arz": "الهوا بيدفع المشبك ناحية المغناطيس."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its field exerts a magnetic force across the gap.",
+              "ar": "يؤثر مجاله بقوة مغناطيسية عبر الفراغ بينهما.",
+              "arz": "مجاله بيأثر بقوة مغناطيسية عبر المسافة بينهم."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The clip loses all its mass.",
+              "ar": "يفقد المشبك كل كتلته.",
+              "arz": "المشبك بيفقد كل كتلته."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A field model explains forces that act across a distance without contact.",
+          "ar": "يفسّر نموذج المجال القوى التي تعمل عن بعد دون تلامس.",
+          "arz": "نموذج المجال بيفسّر القوى اللي بتشتغل من بعيد من غير لمس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep3.u3.l1.quiz",
+    "lessonId": "science.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A pupil says a sun-tanned arm will be passed to that pupil’s children. What is the best correction?",
+          "ar": "يقول تلميذ إن ذراعًا اسمرّت من الشمس ستنتقل إلى أبنائه. ما أدق تصحيح؟",
+          "arz": "طالب قال إن دراعه اللي اسمرّ من الشمس هينتقل لعياله. إيه أصح تصحيح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Skin darkening from sun exposure is acquired and is not carried by genes to children.",
+              "ar": "تغيّر لون الجلد من التعرّض للشمس صفة مكتسبة ولا تنتقل بالجينات إلى الأبناء.",
+              "arz": "اسمرار الجلد من الشمس صفة مكتسبة ومش بتنتقل بالجينات للعيال."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "All traits of a parent pass to the children unchanged.",
+              "ar": "كل صفات الأب تنتقل إلى الأبناء كما هي.",
+              "arz": "كل صفات الأب بتنتقل للعيال زي ما هي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Acquired traits pass on more strongly than inherited ones.",
+              "ar": "الصفات المكتسبة تنتقل أقوى من الوراثية.",
+              "arz": "الصفات المكتسبة بتنتقل أقوى من الوراثية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Only traits coded in genes are inherited, so an environmental change to the body is not passed on.",
+          "ar": "الصفات المرمّزة في الجينات وحدها تُورَّث، لذا لا ينتقل تغيّر الجسم الناتج عن البيئة.",
+          "arz": "الصفات اللي في الجينات هي بس اللي بتورث، فأي تغيير في الجسم بسبب البيئة مش بيتنقل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep3.u3.l2.quiz",
+    "lessonId": "science.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Who does the selecting in artificial selection?",
+          "ar": "من يقوم بالانتخاب في الانتخاب الصناعي؟",
+          "arz": "مين اللي بينتقي في الانتخاب الصناعي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The environment alone decides.",
+              "ar": "البيئة وحدها تقرر.",
+              "arz": "البيئة لوحدها بتقرر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Genes choose themselves.",
+              "ar": "الجينات تختار نفسها.",
+              "arz": "الجينات بتختار نفسها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "People decide which individuals breed.",
+              "ar": "يقرر الإنسان أي الأفراد تتكاثر.",
+              "arz": "الناس هما اللي بيقرروا مين يتكاثر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Artificial selection means people choose the parents, while natural selection leaves survival and reproduction to environmental pressures.",
+          "ar": "الانتخاب الصناعي اختيار بشري للآباء، أما الطبيعي فيترك البقاء والتكاثر لضغوط البيئة.",
+          "arz": "الانتخاب الصناعي إن الناس تختار الآباء، أما الطبيعي فبيسيب البقاء والتكاثر لضغط البيئة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep3.u4.l1.quiz",
+    "lessonId": "science.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why are lower undisturbed sedimentary layers usually older?",
+          "ar": "لماذا تكون الطبقات الرسوبية السفلى غير المضطربة عادة أقدم؟",
+          "arz": "ليه الطبقات الرسوبية اللي تحت بتعتبر غالبًا أقدم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They were pushed down from the surface later.",
+              "ar": "دُفعت من السطح إلى الأسفل لاحقًا.",
+              "arz": "اتدفعت من السطح لتحت بعدين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They were laid down first, with later layers building above them.",
+              "ar": "ترسّبت أولًا ثم تراكمت فوقها الطبقات الأحدث.",
+              "arz": "اتكوّنت الأول وبعدها الطبقات الأحدث اتجمعت فوقها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They contain harder minerals only.",
+              "ar": "تحتوي على معادن أصلد فقط.",
+              "arz": "فيها معادن أصلد بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Deposition builds upward, so the earliest sediment sits at the bottom of an undisturbed sequence.",
+          "ar": "الترسّب يتكوّن من الأسفل إلى الأعلى، فأقدم رواسب تبقى في أسفل التتابع غير المضطرب.",
+          "arz": "الترسّب بيبني من تحت لفوق، فأقدم رواسب تفضل في قاع التتابع اللي ماتحركش."
+        }
+      }
+    ]
+  },
+  {
+    "id": "science.prep3.u4.l2.quiz",
+    "lessonId": "science.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a very short human span on a billion-year scale suggest?",
+          "ar": "ماذا يدل عليه المدى الإنساني القصير جدًا على مقياس مليار سنة؟",
+          "arz": "لو عمر الإنسان قصير جدًا على مقياس مليار سنة، ده يدل على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Human history is a small fraction of Earth’s history.",
+              "ar": "تاريخ الإنسان جزء صغير من تاريخ الأرض.",
+              "arz": "تاريخ الإنسان جزء صغير من تاريخ الأرض."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Earth is only as old as human writing.",
+              "ar": "عمر الأرض يساوي عمر الكتابة الإنسانية.",
+              "arz": "عمر الأرض قد عمر الكتابة بس."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Geological change stopped once humans appeared.",
+              "ar": "توقف التغيّر الجيولوجي عند ظهور الإنسان.",
+              "arz": "التغير الجيولوجي وقف لما الإنسان ظهر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Earth’s record is far longer than human history, which is why slow processes have had so much time to act.",
+          "ar": "سجل الأرض أطول بكثير من تاريخ الإنسان، ولهذا أتيح للعمليات البطيئة وقت طويل لتعمل.",
+          "arz": "سجل الأرض أطول بكتير من تاريخ الإنسان، وعشان كده العمليات البطيئة كان عندها وقت طويل تشتغل."
+        }
+      }
+    ]
+  }
+]
