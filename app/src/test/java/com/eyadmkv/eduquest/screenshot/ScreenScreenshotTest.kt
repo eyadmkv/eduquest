@@ -498,6 +498,7 @@ class ScreenScreenshotTest {
                     com.eyadmkv.eduquest.core.designsystem.theme.subjectKey(it.id),
                 )
             }
+            println("glyph keys for " + gradeId + ": " + subjects.map { it.id } + " -> " + keys)
             org.junit.Assert.assertEquals(
                 "two subjects in " + gradeId + " share a glyph: " + keys,
                 keys.size,
@@ -535,6 +536,30 @@ class ScreenScreenshotTest {
         }
         waitForText("Practice complete")
         capture("11-result")
+    }
+
+    /**
+     * Removing a pack asks first. The dialog is driven through the real screen: tap Remove on the
+     * first pack, then capture the confirmation that appears.
+     */
+    @Test
+    fun packRemovalAsksFirst() {
+        val vm = ContentPacksViewModel(container)
+        composeRule.setContent {
+            EduQuestTheme(dynamicColor = false) {
+                com.eyadmkv.eduquest.feature.settings.ContentPacksScreen(viewModel = vm, onBack = {})
+            }
+        }
+        waitForText("Remove")
+        composeRule.onAllNodesWithText("Remove")[0].performClick()
+        waitForText("Remove this pack?")
+        composeRule.onNodeWithText("Remove this pack?").assertExists()
+        // The confirmation is its own window over the list, so the screen has two roots now.
+        // Capturing the dialog's root shows the thing this test is about.
+        val roots = composeRule.onAllNodes(androidx.compose.ui.test.isRoot()).fetchSemanticsNodes()
+        org.junit.Assert.assertEquals("the confirmation should be its own window", 2, roots.size)
+        composeRule.onAllNodes(androidx.compose.ui.test.isRoot())[1]
+            .captureRoboImage("build/screenshots/37-pack-removal-confirm.png")
     }
 
     @Test

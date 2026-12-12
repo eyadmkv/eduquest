@@ -428,66 +428,94 @@ fun ContentPacksScreen(
     onBack: () -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
-    LazyColumn(
-        modifier = Modifier.fillMaxSize(),
-        contentPadding = PaddingValues(
-            start = Space.screenInset,
-            end = Space.screenInset,
-            top = Space.md,
-            bottom = Space.xxxl,
-        ),
-        verticalArrangement = Arrangement.spacedBy(Space.md),
-    ) {
-        item {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
-                    Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
-                }
-            }
-            ScreenHeader(
-                title = stringResource(R.string.packs_title),
-                subtitle = stringResource(R.string.packs_install_hint),
-            )
-        }
+    // Removing a pack deletes its lessons from the device, so it asks first. The dialog has to
+    // live beside the list, not inside it: a dialog composed as a lazy item would only exist
+    // once that item had been scrolled into view.
+    var pendingRemoval by remember { mutableStateOf<String?>(null) }
 
-        if (state.isLoading) {
-            item { LoadingState() }
-        } else if (state.packs.isEmpty()) {
+    Box(Modifier.fillMaxSize()) {
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(
+                start = Space.screenInset,
+                end = Space.screenInset,
+                top = Space.md,
+                bottom = Space.xxxl,
+            ),
+            verticalArrangement = Arrangement.spacedBy(Space.md),
+        ) {
             item {
-                EmptyState(
-                    icon = AppIcons.Inventory,
-                    title = stringResource(R.string.packs_empty_title),
-                    body = stringResource(R.string.packs_empty_body),
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
+                        Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+                    }
+                }
+                ScreenHeader(
+                    title = stringResource(R.string.packs_title),
+                    subtitle = stringResource(R.string.packs_install_hint),
                 )
             }
-        } else {
-            items(state.packs, key = { it.packId }) { pack ->
-                PackCard(pack, onRemove = { viewModel.removePack(pack.packId) })
-            }
-        }
 
-        state.lastResult?.let { result ->
-            item {
-                EduCard {
-                    Text(
-                        if (result.startsWith("installed:")) {
-                            stringResource(R.string.packs_install_success, result.removePrefix("installed:"))
-                        } else {
-                            stringResource(R.string.packs_install_failed)
-                        },
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurface,
+            if (state.isLoading) {
+                item { LoadingState() }
+            } else if (state.packs.isEmpty()) {
+                item {
+                    EmptyState(
+                        icon = AppIcons.Inventory,
+                        title = stringResource(R.string.packs_empty_title),
+                        body = stringResource(R.string.packs_empty_body),
                     )
-                    if (result.startsWith("rejected:")) {
-                        Spacer(Modifier.height(Space.sm))
+                }
+            } else {
+                items(state.packs, key = { it.packId }) { pack ->
+                    PackCard(pack, onRemove = { pendingRemoval = pack.packId })
+                }
+            }
+
+            state.lastResult?.let { result ->
+                item {
+                    EduCard {
                         Text(
-                            result.removePrefix("rejected:"),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            if (result.startsWith("installed:")) {
+                                stringResource(R.string.packs_install_success, result.removePrefix("installed:"))
+                            } else {
+                                stringResource(R.string.packs_install_failed)
+                            },
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurface,
                         )
+                        if (result.startsWith("rejected:")) {
+                            Spacer(Modifier.height(Space.sm))
+                            Text(
+                                result.removePrefix("rejected:"),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
                     }
                 }
             }
+        }
+
+        pendingRemoval?.let { packId ->
+            AlertDialog(
+                onDismissRequest = { pendingRemoval = null },
+                title = { Text(stringResource(R.string.packs_remove_title)) },
+                text = { Text(stringResource(R.string.packs_remove_body)) },
+                confirmButton = {
+                    TextButton(onClick = {
+                        viewModel.removePack(packId)
+                        pendingRemoval = null
+                    }) {
+                        Text(stringResource(R.string.packs_remove), color = MaterialTheme.colorScheme.error)
+                    }
+                },
+                dismissButton = {
+                    TextButton(onClick = { pendingRemoval = null }) {
+                        Text(stringResource(R.string.common_cancel))
+                    }
+                },
+            )
         }
     }
 }
