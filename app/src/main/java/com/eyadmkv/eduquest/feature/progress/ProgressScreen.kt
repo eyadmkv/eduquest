@@ -43,7 +43,8 @@ import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
 import com.eyadmkv.eduquest.core.designsystem.component.ProgressRail
 import com.eyadmkv.eduquest.core.designsystem.component.ScreenHeader
 import com.eyadmkv.eduquest.core.designsystem.component.SectionHeader
-import com.eyadmkv.eduquest.core.designsystem.component.StatBlock
+import com.eyadmkv.eduquest.core.designsystem.component.StatItem
+import com.eyadmkv.eduquest.core.designsystem.component.StatRow
 import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
 import com.eyadmkv.eduquest.core.designsystem.theme.Radius
 import com.eyadmkv.eduquest.core.designsystem.theme.Space
@@ -141,40 +142,35 @@ fun ProgressScreen(
 
         item {
             EduCard {
-                // A 2x2 block reads evenly and leaves no hole where a fifth stat would be.
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.lg)) {
-                    StatBlock(
-                        value = EduQuestTheme.number(summary.lessonsCompleted),
-                        label = pluralStringResource(
-                            R.plurals.noun_lessons_completed,
-                            summary.lessonsCompleted,
+                // A 2x2 block on an equal grid: no hole where a fifth stat would sit and no
+                // cell sized by its own label.
+                StatRow(
+                    items = listOf(
+                        StatItem(
+                            value = EduQuestTheme.number(summary.lessonsCompleted),
+                            label = pluralStringResource(R.plurals.noun_lessons_completed, summary.lessonsCompleted),
                         ),
-                        modifier = Modifier.weight(1f),
-                    )
-                    StatBlock(
-                        value = EduQuestTheme.number(summary.questionsAnswered),
-                        label = pluralStringResource(
-                            R.plurals.noun_questions_answered,
-                            summary.questionsAnswered,
+                        StatItem(
+                            value = EduQuestTheme.number(summary.questionsAnswered),
+                            label = pluralStringResource(R.plurals.noun_questions_answered, summary.questionsAnswered),
                         ),
-                        modifier = Modifier.weight(1f),
-                    )
-                }
+                    ),
+                )
                 Spacer(Modifier.height(Space.lg))
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.lg)) {
-                    StatBlock(
-                        value = "${EduQuestTheme.number(summary.accuracyPercent)}%",
-                        label = stringResource(R.string.progress_accuracy),
-                        modifier = Modifier.weight(1f),
-                        tint = EduQuestTheme.colors.success,
-                    )
-                    StatBlock(
-                        value = EduQuestTheme.number(summary.activeDays),
-                        label = pluralStringResource(R.plurals.noun_days_active, summary.activeDays),
-                        modifier = Modifier.weight(1f),
-                        tint = MaterialTheme.colorScheme.secondary,
-                    )
-                }
+                StatRow(
+                    items = listOf(
+                        StatItem(
+                            value = "${EduQuestTheme.number(summary.accuracyPercent)}%",
+                            label = stringResource(R.string.progress_accuracy),
+                            tint = EduQuestTheme.colors.success,
+                        ),
+                        StatItem(
+                            value = EduQuestTheme.number(summary.activeDays),
+                            label = pluralStringResource(R.plurals.noun_days_active, summary.activeDays),
+                            tint = MaterialTheme.colorScheme.secondary,
+                        ),
+                    ),
+                )
                 Spacer(Modifier.height(Space.md))
                 Text(
                     pluralStringResource(

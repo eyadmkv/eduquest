@@ -71,6 +71,19 @@ Maintain a matrix covering Android 11/API 30, a current Android version, a compa
 - SEC-003: Imported content is validated.
 - SEC-004: Release build excludes debug-only behaviour.
 
+## Implemented coverage
+
+- Unit: `ScoringRulesTest`, `LevelCurveTest` (fixture curve, no production curve exists),
+  `ProgressionGateTest` (shipped rules award nothing), `ReviewSuggestionRulesTest`,
+  `ContentPackValidatorTest` (bundled pack passes as a draft; schema version, missing locale,
+  dangling unit, two correct options and unresolved published rights are all rejected),
+  `LocalizedTextTest`.
+- Render: `ScreenScreenshotTest` and `OnboardingScreenshotTest` render twelve screens plus
+  onboarding in English and Arabic RTL, seeded through the real installer and repository, and
+  each capture asserts the rendered text contains no singular-count-plus-plural-noun mistake.
+- Not run here: instrumented tests, API 30 device pass, TalkBack pass, performance profiling.
+  No emulator or device exists in this environment; TESTPLAN still requires them before release.
+
 ## Merge gates
 Relevant unit/data/UI tests, lint/static checks, API 30 build, English and Arabic RTL checks, and documentation updates must pass.
 

@@ -34,7 +34,8 @@ import com.eyadmkv.eduquest.core.designsystem.component.EduCard
 import com.eyadmkv.eduquest.core.designsystem.component.Hairline
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.ScreenHeader
-import com.eyadmkv.eduquest.core.designsystem.component.StatBlock
+import com.eyadmkv.eduquest.core.designsystem.component.StatItem
+import com.eyadmkv.eduquest.core.designsystem.component.StatRow
 import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
 import com.eyadmkv.eduquest.core.designsystem.theme.Space
 import com.eyadmkv.eduquest.domain.model.ProgressSummary
@@ -186,21 +187,23 @@ fun QuestsScreen(
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 Spacer(Modifier.height(Space.md))
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    StatBlock(
-                        EduQuestTheme.number(summary?.lessonsCompleted ?: 0),
-                        pluralStringResource(R.plurals.noun_lessons_completed, summary?.lessonsCompleted ?: 0),
-                    )
-                    StatBlock(
-                        EduQuestTheme.number(summary?.questionsAnswered ?: 0),
-                        pluralStringResource(R.plurals.noun_questions_answered, summary?.questionsAnswered ?: 0),
-                    )
-                    StatBlock(
-                        EduQuestTheme.number(summary?.activeDays ?: 0),
-                        pluralStringResource(R.plurals.noun_days_active, summary?.activeDays ?: 0),
-                        tint = MaterialTheme.colorScheme.secondary,
-                    )
-                }
+                StatRow(
+                    items = listOf(
+                        StatItem(
+                            value = EduQuestTheme.number(summary?.lessonsCompleted ?: 0),
+                            label = pluralStringResource(R.plurals.noun_lessons_completed, summary?.lessonsCompleted ?: 0),
+                        ),
+                        StatItem(
+                            value = EduQuestTheme.number(summary?.questionsAnswered ?: 0),
+                            label = pluralStringResource(R.plurals.noun_questions_answered, summary?.questionsAnswered ?: 0),
+                        ),
+                        StatItem(
+                            value = EduQuestTheme.number(summary?.activeDays ?: 0),
+                            label = pluralStringResource(R.plurals.noun_days_active, summary?.activeDays ?: 0),
+                            tint = MaterialTheme.colorScheme.secondary,
+                        ),
+                    ),
+                )
                 Spacer(Modifier.height(Space.md))
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(

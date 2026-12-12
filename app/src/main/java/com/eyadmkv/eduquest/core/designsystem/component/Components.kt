@@ -224,6 +224,38 @@ fun StatBlock(
 }
 
 /**
+ * A row of statistics laid out on an equal-column grid.
+ *
+ * Labels have wildly different lengths ("1 active day" next to "7 questions answered"), so
+ * spacing them by their own width makes the row look broken. Each cell takes the same share of
+ * the width and its label wraps inside it.
+ */
+@Composable
+fun StatRow(
+    items: List<StatItem>,
+    modifier: Modifier = Modifier,
+) {
+    Row(modifier.fillMaxWidth()) {
+        items.forEachIndexed { index, item ->
+            StatBlock(
+                value = item.value,
+                label = item.label,
+                modifier = Modifier
+                    .weight(1f)
+                    .then(if (index < items.lastIndex) Modifier.padding(end = Space.md) else Modifier),
+                tint = item.tint ?: MaterialTheme.colorScheme.primary,
+            )
+        }
+    }
+}
+
+data class StatItem(
+    val value: String,
+    val label: String,
+    val tint: Color? = null,
+)
+
+/**
  * Horizontal progress rail.
  *
  * Colour is never the only signal: the same value is always printed as a number beside it.

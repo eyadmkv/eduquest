@@ -2,6 +2,8 @@ package com.eyadmkv.eduquest.screenshot
 
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
@@ -33,6 +35,7 @@ import com.eyadmkv.eduquest.ui.EduQuestApp
 import com.github.takahirom.roborazzi.captureRoboImage
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -114,8 +117,32 @@ class ScreenScreenshotTest {
         }
     }
 
+    /**
+     * Reads the text that actually rendered and fails on a plural mistake.
+     *
+     * This is deliberately a render-level check: a singular count followed by a plural noun is
+     * invisible in the source and obvious on the screen, so the assertion runs against the
+     * semantics tree of every captured screen rather than against the string resources.
+     */
+    private fun assertNoPluralBugs() {
+        // A singular count followed by a plural noun is invisible in the source and obvious on
+        // screen, so this reads the rendered text instead of the string resources.
+        val wrongForms = listOf(
+            "1 lessons", "1 questions", "1 answers", "1 days", "1 sessions",
+            "1 active days", "1 questions answered", "1 lessons completed",
+            "day days", "days days", "1 practice sessions",
+        )
+        val offenders = wrongForms.filter { form ->
+            composeRule.onAllNodesWithText(form, substring = true, useUnmergedTree = true)
+                .fetchSemanticsNodes()
+                .isNotEmpty()
+        }
+        assertTrue("plural bug rendered on this screen: $offenders", offenders.isEmpty())
+    }
+
     private fun capture(name: String) {
         composeRule.waitForIdle()
+        assertNoPluralBugs()
         composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
     }
 

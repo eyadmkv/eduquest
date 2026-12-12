@@ -153,7 +153,7 @@ private fun WelcomeStep() {
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
-        Spacer(Modifier.weight(1f))
+        Spacer(Modifier.height(Space.xxl))
         // One card that carries the product promise. No stacked layers behind it: a half-stack
         // reads as a rendering fault, so the space is earned by content instead.
         EduCard(

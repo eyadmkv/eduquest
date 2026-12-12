@@ -61,6 +61,51 @@ Do not author or label production lessons as curriculum-aligned until OD-001 thr
 
 Do not ship XP, levels, streaks, or badge thresholds until OD-004 is approved and the corresponding deterministic rules and boundary tests are recorded.
 
+
+### D-009 — Content schema v1 additions
+**Status:** Accepted (implementation)
+**Context:** The proposed v1 pack layout had no way to declare which grades a pack covers, and no
+unit catalogue, so a lesson's `unitId` pointed at nothing.
+**Decision:** Schema version 1 now includes `units.json`, `manifest.gradeIds` (a pack may cover
+several grades of one stage) and a required `gradeId` on each subject. Validation enforces that
+subjects, units and lessons agree on grade, and that every referenced id exists.
+**Consequences:** Packs authored against the original example need `units.json` and a `gradeId`
+per subject. Schema version stays 1 because no pack has shipped.
+
+### D-010 — Review suggestion thresholds are implementation defaults
+**Status:** Proposed (needs product approval)
+**Decision:** A topic is suggested for review when the learner has answered at least five
+questions in it in the last 30 days with accuracy below 70%. The numbers are in
+`ReviewRuleDefaults` and are shown to the learner with the suggestion.
+**Consequences:** These decide only what to suggest, never a score or a reward. Product can
+change the three constants without touching a screen.
+
+### D-011 — Application id and package
+**Decision:** `com.eyadmkv.eduquest`, single `:app` module, package root `com.eyadmkv.eduquest`.
+**Consequences:** Matches the owner's existing app-id convention without importing any other
+application's id or configuration.
+
+### D-012 — Unapproved reward rules are enforced by tests, not by comment
+**Decision:** `ProgressionRules` ships implementations that answer "no value approved" for XP,
+levels, badges and streaks, and `ProgressionGateTest` fails if any of them is approved without a
+recorded decision. Nothing is awarded and no threshold exists in the app.
+**Consequences:** Approving a policy means writing a new implementation and updating that test,
+which forces the decision into DECISIONS.md first.
+
+### D-013 — Screenshots are rendered on the JVM
+**Decision:** UI screenshots are produced with Roborazzi and Robolectric from the shipped
+composables, driven by real installed content and real recorded attempts.
+**Context:** No emulator is available in the build environment (no hardware acceleration, one
+CPU).
+**Consequences:** Screenshots are evidence about layout, text and state, not about device
+rendering. A device pass is still required before release, and TESTPLAN.md says so.
+
+### D-014 — Plural correctness is asserted at render level
+**Decision:** Every screenshot capture first fails the test if the rendered text contains a
+singular count followed by a plural noun.
+**Consequences:** Plural regressions are caught on the screen, which is where they are visible,
+rather than in a string review.
+
 ## Decision record template
 
 ### D-XXX — Short decision title

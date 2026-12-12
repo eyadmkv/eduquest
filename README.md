@@ -2,7 +2,18 @@
 
 Native Android learning app for school students across primary, preparatory, and secondary stages. EDUQUEST combines structured learning and practice with motivating game mechanics.
 
-**Status:** planning foundation only; application code is not yet implemented.
+**Status:** application implemented through the learning flow. Content is demonstration content
+only; the curriculum, reward rules and brand decisions are still open (see DECISIONS.md).
+
+## Build and verify
+
+```
+./gradlew :app:assembleDebug        # debug APK
+./gradlew :app:testDebugUnitTest    # unit tests + JVM screenshot renders
+./gradlew :app:assembleRelease      # release build with R8 (signing not configured)
+```
+
+Screenshots are written to `app/build/screenshots/` by the test run.
 
 ## Stack
 - Kotlin, Jetpack Compose, Material 3 / Material You expressive

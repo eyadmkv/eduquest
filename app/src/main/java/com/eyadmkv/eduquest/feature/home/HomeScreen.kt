@@ -40,7 +40,8 @@ import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.ProgressRail
 import com.eyadmkv.eduquest.core.designsystem.component.SectionHeader
-import com.eyadmkv.eduquest.core.designsystem.component.StatBlock
+import com.eyadmkv.eduquest.core.designsystem.component.StatItem
+import com.eyadmkv.eduquest.core.designsystem.component.StatRow
 import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
 import com.eyadmkv.eduquest.core.designsystem.theme.Radius
 import com.eyadmkv.eduquest.core.designsystem.theme.Space
@@ -292,22 +293,24 @@ private fun ActivityStrip(state: HomeState, contentLocale: String) {
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
         Spacer(Modifier.height(Space.md))
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-            StatBlock(
-                value = EduQuestTheme.number(summary.questionsAnswered),
-                label = pluralStringResource(R.plurals.noun_questions_answered, summary.questionsAnswered),
-            )
-            StatBlock(
-                value = "${EduQuestTheme.number(summary.accuracyPercent)}%",
-                label = stringResource(R.string.progress_accuracy),
-                tint = EduQuestTheme.colors.success,
-            )
-            StatBlock(
-                value = EduQuestTheme.number(summary.activeDays),
-                label = pluralStringResource(R.plurals.noun_days_active, summary.activeDays),
-                tint = MaterialTheme.colorScheme.secondary,
-            )
-        }
+        StatRow(
+            items = listOf(
+                StatItem(
+                    value = EduQuestTheme.number(summary.questionsAnswered),
+                    label = pluralStringResource(R.plurals.noun_questions_answered, summary.questionsAnswered),
+                ),
+                StatItem(
+                    value = "${EduQuestTheme.number(summary.accuracyPercent)}%",
+                    label = stringResource(R.string.progress_accuracy),
+                    tint = EduQuestTheme.colors.success,
+                ),
+                StatItem(
+                    value = EduQuestTheme.number(summary.activeDays),
+                    label = pluralStringResource(R.plurals.noun_days_active, summary.activeDays),
+                    tint = MaterialTheme.colorScheme.secondary,
+                ),
+            ),
+        )
     }
 }
 
