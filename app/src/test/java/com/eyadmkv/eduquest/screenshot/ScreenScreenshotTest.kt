@@ -1183,7 +1183,7 @@ class ScreenScreenshotTest {
             // At a large font scale the section header can sit below the fold, so the wait is on
             // the navigation bar, which is always there, and the header is scrolled to.
             waitForText(app.getString(com.eyadmkv.eduquest.R.string.nav_home))
-            composeRule.onAllNodes(hasScrollAction())[0]
+            composeRule.onNode(androidx.compose.ui.test.hasTestTag("home-list"))
                 .performScrollToNode(hasText("Your subjects"))
             capture("15-home-large-text-$scale")
             openTab("Progress")
