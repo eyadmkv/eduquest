@@ -1,4 +1,6 @@
-# Engineering Skills and Practices
+# EDUQUEST Engineering Skills and Practices
+
+This is the short, project-specific engineering baseline. The specialist agent references and complete skill guides live in [`skills/`](skills/README.md).
 
 ## Android and Kotlin
 Kotlin, null safety, sealed types, coroutines, Android lifecycle, process recreation, Gradle Kotlin DSL, build variants, API 30 compatibility, and reproducible builds.
@@ -28,4 +30,4 @@ Git hygiene, focused commits, code review, decision records, CI build/test/lint,
 User value, scope, dependencies, acceptance criteria, data impact, localization impact, and verification plan are clear.
 
 ## Definition of done
-Implementation, tests, accessibility/localization checks, documentation updates, and review are complete. A preview or screenshot alone is not proof of functionality.
+Implementation, tests, accessibility/localization checks, documentation updates, and review are complete. A preview or screenshot alone is not proof.

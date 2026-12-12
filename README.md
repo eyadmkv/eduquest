@@ -19,7 +19,9 @@ Onboarding, grade-aware subjects, lessons, quizzes, quests, XP, levels, badges, 
 - [PRD](PRD.md) — product requirements and scope
 - [DESIGN](DESIGN.md) — UX and design system
 - [AGENTS](AGENTS.md) — contributor and coding-agent rules
-- [SKILLS](SKILLS.md) — engineering practices
+- [SKILLS](SKILLS.md) — project engineering practices
+- [Agent skill library](skills/README.md) — imported specialist skills, references, provenance, and licences
+- [Agent execution prompt](AGENT_EXECUTION_PROMPT.md) — detailed autonomous implementation brief
 - [TASKS](TASKS.md) — full-product roadmap
 - [DECISIONS](DECISIONS.md) — decision log
 - [TESTPLAN](TESTPLAN.md) — test strategy
