@@ -63,6 +63,17 @@ fun LessonScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
 
     when {
+        state.hasError -> Column(Modifier.fillMaxSize()) {
+            IconButton(onClick = onBack, modifier = Modifier.padding(Space.sm).size(48.dp)) {
+                Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
+            }
+            com.eyadmkv.eduquest.core.designsystem.component.ErrorState(
+                title = stringResource(R.string.error_load_title),
+                body = stringResource(R.string.error_load_body),
+                retryLabel = stringResource(R.string.common_retry),
+                onRetry = viewModel::retry,
+            )
+        }
         state.isLoading -> ListSkeleton(
             heights = listOf(56.dp, 24.dp, 24.dp, 24.dp, 24.dp, 24.dp, 120.dp),
             modifier = Modifier.fillMaxSize().padding(top = Space.xxl),

@@ -35,6 +35,7 @@ import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
 import com.eyadmkv.eduquest.core.designsystem.component.EduPrimaryButton
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
+import com.eyadmkv.eduquest.core.designsystem.component.ErrorState
 import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.ProgressRail
@@ -62,6 +63,16 @@ fun HomeScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
     val locale = state.grade?.let { _ -> null }
 
+    if (state.hasError) {
+        ErrorState(
+            title = stringResource(R.string.error_load_title),
+            body = stringResource(R.string.error_load_body),
+            retryLabel = stringResource(R.string.common_retry),
+            onRetry = viewModel::retry,
+            modifier = Modifier.padding(contentPadding),
+        )
+        return
+    }
     if (state.isLoading) {
         ListSkeleton(
             heights = listOf(150.dp, 96.dp, 96.dp),

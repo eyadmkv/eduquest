@@ -646,6 +646,49 @@ class ScreenScreenshotTest {
         composeRule.onRoot().captureRoboImage("build/screenshots/53-reading-skeletons.png")
     }
 
+    @org.junit.After
+    fun resetDebugHooks() = com.eyadmkv.eduquest.core.DebugHooks.reset()
+
+    /** Cold start: Home's own first load is held open, so the real loading branch is framed. */
+    private fun captureHomeColdStart(name: String) {
+        com.eyadmkv.eduquest.core.DebugHooks.loadDelayMs = 60_000
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        // Wait until the start destination has resolved and Home is showing its own loading shape.
+        composeRule.waitUntil(15_000) {
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("skeleton"))
+                .fetchSemanticsNodes().isNotEmpty()
+        }
+        composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
+    }
+
+    @Test
+    fun homeColdStartSkeleton() = captureHomeColdStart("54-home-cold-start")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun homeColdStartSkeletonArabic() = captureHomeColdStart("55-home-cold-start-ar")
+
+    /** A failed load on the real screen, then a Retry that recovers once the fault is gone. */
+    private fun captureHomeError(name: String) {
+        com.eyadmkv.eduquest.core.DebugHooks.failLoads = true
+        composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.error_load_title))
+        assertEveryActionIsLabelled()
+        assertEveryActionIsReachable()
+        composeRule.onRoot().captureRoboImage("build/screenshots/$name.png")
+        // The fault clears; Retry must bring the real Home back.
+        com.eyadmkv.eduquest.core.DebugHooks.failLoads = false
+        composeRule.onNodeWithText(app.getString(com.eyadmkv.eduquest.R.string.common_retry)).performClick()
+        waitForText(app.getString(com.eyadmkv.eduquest.R.string.home_subjects))
+    }
+
+    @Test
+    fun homeLoadErrorAndRetry() = captureHomeError("56-home-error")
+
+    @Test
+    @Config(sdk = [34], qualifiers = "ar-rEG-w411dp-h891dp-xxhdpi")
+    fun homeLoadErrorAndRetryArabic() = captureHomeError("57-home-error-ar")
+
     /** The pop: the destination leaves towards the end edge and the list returns from the start. */
     private fun capturePopMid(name: String) {
         composeRule.setContent { EduQuestTheme(dynamicColor = false) { EduQuestApp(container) } }

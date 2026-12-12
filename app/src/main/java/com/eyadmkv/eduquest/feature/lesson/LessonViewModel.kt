@@ -20,6 +20,7 @@ data class LessonState(
     val completed: Boolean = false,
     val contentLocale: String = "en",
     val notFound: Boolean = false,
+    val hasError: Boolean = false,
 )
 
 class LessonViewModel(private val container: AppContainer) : ViewModel() {
@@ -32,7 +33,22 @@ class LessonViewModel(private val container: AppContainer) : ViewModel() {
     fun load(lessonId: String) {
         if (loadedLessonId == lessonId) return
         loadedLessonId = lessonId
-        viewModelScope.launch {
+        start(lessonId)
+    }
+
+    fun retry() {
+        val id = loadedLessonId ?: return
+        _state.value = LessonState(isLoading = true)
+        start(id)
+    }
+
+    private var job: kotlinx.coroutines.Job? = null
+
+    private fun start(lessonId: String) {
+        job?.cancel()
+        job = viewModelScope.launch {
+            try {
+            com.eyadmkv.eduquest.core.DebugHooks.beforeLoad()
             container.contentRepository.lessonDetail(lessonId).collect { detail ->
                 if (detail == null) {
                     _state.value = LessonState(isLoading = false, notFound = true)
@@ -47,6 +63,11 @@ class LessonViewModel(private val container: AppContainer) : ViewModel() {
                         contentLocale = AppLanguage.current().contentLocale,
                     )
                 }
+            }
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _state.value = LessonState(isLoading = false, hasError = true)
             }
         }
     }

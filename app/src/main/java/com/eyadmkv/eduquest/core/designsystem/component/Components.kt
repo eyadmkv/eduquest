@@ -11,6 +11,7 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.ui.platform.testTag
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -413,6 +414,11 @@ fun EmptyState(
     }
 }
 
+/**
+ * Something failed. Deliberately unlike [EmptyState]: empty means "nothing here yet" and is a
+ * calm centred tile; this is a left-aligned, bordered banner in the error colours with the
+ * failure named and a Retry beside it. The two never share a layout.
+ */
 @Composable
 fun ErrorState(
     title: String,
@@ -424,26 +430,40 @@ fun ErrorState(
     Column(
         modifier
             .fillMaxWidth()
-            .padding(Space.xxl),
-        horizontalAlignment = Alignment.CenterHorizontally,
+            .padding(horizontal = Space.screenInset, vertical = Space.xxl),
     ) {
-        Icon(
-            AppIcons.Warning,
-            contentDescription = null,
-            tint = MaterialTheme.colorScheme.error,
-            modifier = Modifier.size(32.dp),
-        )
-        Spacer(Modifier.height(Space.md))
-        Text(title, style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Center)
-        Spacer(Modifier.height(Space.xs))
-        Text(
-            body,
-            style = MaterialTheme.typography.bodyMedium,
-            textAlign = TextAlign.Center,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
-        Spacer(Modifier.height(Space.lg))
-        EduSecondaryButton(retryLabel, onRetry)
+        Column(
+            Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(Radius.card))
+                .background(MaterialTheme.colorScheme.errorContainer)
+                .border(1.dp, MaterialTheme.colorScheme.error, RoundedCornerShape(Radius.card))
+                .padding(Space.lg)
+                .semantics { liveRegion = androidx.compose.ui.semantics.LiveRegionMode.Polite },
+        ) {
+            androidx.compose.foundation.layout.Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(
+                    AppIcons.Warning,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.error,
+                    modifier = Modifier.size(24.dp),
+                )
+                Spacer(Modifier.width(Space.sm))
+                Text(
+                    title,
+                    style = MaterialTheme.typography.titleMedium,
+                    color = MaterialTheme.colorScheme.onErrorContainer,
+                )
+            }
+            Spacer(Modifier.height(Space.sm))
+            Text(
+                body,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onErrorContainer,
+            )
+            Spacer(Modifier.height(Space.lg))
+            EduSecondaryButton(retryLabel, onRetry)
+        }
     }
 }
 
@@ -666,7 +686,8 @@ fun ListSkeleton(
     Column(
         modifier
             .fillMaxWidth()
-            .padding(horizontal = Space.screenInset),
+            .padding(horizontal = Space.screenInset)
+            .testTag("skeleton"),
         verticalArrangement = Arrangement.spacedBy(Space.md),
     ) {
         heights.forEach { rowHeight ->

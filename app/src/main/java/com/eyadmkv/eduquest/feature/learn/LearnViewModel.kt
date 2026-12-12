@@ -32,6 +32,7 @@ data class LearnState(
     val grade: Grade? = null,
     val subjects: List<LearnSubject> = emptyList(),
     val contentLocale: String = "en",
+    val hasError: Boolean = false,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -40,8 +41,20 @@ class LearnViewModel(private val container: AppContainer) : ViewModel() {
     private val _state = MutableStateFlow(LearnState())
     val state: StateFlow<LearnState> = _state.asStateFlow()
 
-    init {
-        viewModelScope.launch {
+    private var job: kotlinx.coroutines.Job? = null
+
+    init { start() }
+
+    fun retry() {
+        _state.value = LearnState(isLoading = true)
+        start()
+    }
+
+    private fun start() {
+        job?.cancel()
+        job = viewModelScope.launch {
+            try {
+            com.eyadmkv.eduquest.core.DebugHooks.beforeLoad()
             container.preferencesRepository.preferences
                 .map { it.gradeId }
                 .flatMapLatest { gradeId ->
@@ -73,6 +86,11 @@ class LearnViewModel(private val container: AppContainer) : ViewModel() {
                     }
                 }
                 .collect { _state.value = it }
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _state.value = LearnState(isLoading = false, hasError = true)
+            }
         }
     }
 }
@@ -88,6 +106,7 @@ data class SubjectDetailState(
     val units: List<UnitWithLessons> = emptyList(),
     val progress: Map<String, LessonProgress> = emptyMap(),
     val contentLocale: String = "en",
+    val hasError: Boolean = false,
 ) {
     val firstLesson: Lesson? = units.flatMap { it.lessons }.firstOrNull()
     val completed: Int = units.flatMap { it.lessons }.count { progress[it.id]?.status == LessonStatus.COMPLETED }
@@ -105,7 +124,23 @@ class SubjectDetailViewModel(private val container: AppContainer) : ViewModel() 
     fun load(subjectId: String) {
         if (loadedSubjectId == subjectId) return
         loadedSubjectId = subjectId
-        viewModelScope.launch {
+        start(subjectId)
+    }
+
+    fun retry() {
+        val id = loadedSubjectId ?: return
+        _state.value = SubjectDetailState(isLoading = true)
+        start(id)
+    }
+
+    private var job: kotlinx.coroutines.Job? = null
+
+    @OptIn(ExperimentalCoroutinesApi::class)
+    private fun start(subjectId: String) {
+        job?.cancel()
+        job = viewModelScope.launch {
+            try {
+            com.eyadmkv.eduquest.core.DebugHooks.beforeLoad()
             combine(
                 container.contentRepository.subject(subjectId),
                 container.contentRepository.units(subjectId),
@@ -122,6 +157,11 @@ class SubjectDetailViewModel(private val container: AppContainer) : ViewModel() 
                     contentLocale = AppLanguage.current().contentLocale,
                 )
             }.collect { _state.value = it }
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _state.value = SubjectDetailState(isLoading = false, hasError = true)
+            }
         }
     }
 }

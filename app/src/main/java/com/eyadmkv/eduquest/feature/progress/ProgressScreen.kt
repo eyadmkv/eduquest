@@ -36,6 +36,7 @@ import com.eyadmkv.eduquest.AppContainer
 import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
+import com.eyadmkv.eduquest.core.designsystem.component.ErrorState
 import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
 import com.eyadmkv.eduquest.core.designsystem.component.LoadingState
 import com.eyadmkv.eduquest.core.designsystem.component.MetaLabel
@@ -64,6 +65,7 @@ data class ProgressScreenState(
     val isLoading: Boolean = true,
     val summary: ProgressSummary? = null,
     val contentLocale: String = "en",
+    val hasError: Boolean = false,
 )
 
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -72,8 +74,20 @@ class ProgressViewModel(private val container: AppContainer) : ViewModel() {
     private val _state = MutableStateFlow(ProgressScreenState())
     val state: StateFlow<ProgressScreenState> = _state.asStateFlow()
 
-    init {
-        viewModelScope.launch {
+    private var job: kotlinx.coroutines.Job? = null
+
+    init { start() }
+
+    fun retry() {
+        _state.value = ProgressScreenState(isLoading = true)
+        start()
+    }
+
+    private fun start() {
+        job?.cancel()
+        job = viewModelScope.launch {
+            try {
+            com.eyadmkv.eduquest.core.DebugHooks.beforeLoad()
             container.preferencesRepository.preferences
                 .map { it.gradeId }
                 .flatMapLatest { gradeId ->
@@ -90,6 +104,11 @@ class ProgressViewModel(private val container: AppContainer) : ViewModel() {
                     }
                 }
                 .collect { _state.value = it }
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _state.value = ProgressScreenState(isLoading = false, hasError = true)
+            }
         }
     }
 }
@@ -103,6 +122,16 @@ fun ProgressScreen(
     val state by viewModel.state.collectAsStateWithLifecycle()
     val summary = state.summary
 
+    if (state.hasError) {
+        ErrorState(
+            title = stringResource(R.string.error_load_title),
+            body = stringResource(R.string.error_load_body),
+            retryLabel = stringResource(R.string.common_retry),
+            onRetry = viewModel::retry,
+            modifier = Modifier.padding(contentPadding),
+        )
+        return
+    }
     if (state.isLoading) {
         ListSkeleton(
             heights = listOf(120.dp, 160.dp, 96.dp),

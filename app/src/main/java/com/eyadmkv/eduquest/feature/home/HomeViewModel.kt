@@ -37,6 +37,7 @@ data class HomeState(
     val summary: ProgressSummary? = null,
     val reviewSuggestion: ReviewSuggestion? = null,
     val greeting: GreetingSlot = GreetingSlot.MORNING,
+    val hasError: Boolean = false,
 )
 
 enum class GreetingSlot { MORNING, AFTERNOON, EVENING, NIGHT }
@@ -54,8 +55,20 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
 
     private val refreshTrigger = MutableStateFlow(0)
 
-    init {
-        viewModelScope.launch {
+    private var job: kotlinx.coroutines.Job? = null
+
+    init { start() }
+
+    fun retry() {
+        _state.value = HomeState(isLoading = true, greeting = greetingSlot())
+        start()
+    }
+
+    private fun start() {
+        job?.cancel()
+        job = viewModelScope.launch {
+            try {
+            com.eyadmkv.eduquest.core.DebugHooks.beforeLoad()
             container.preferencesRepository.preferences.collect { preferences ->
                 val gradeId = preferences.gradeId
                 val grade = GradeCatalogue.grade(gradeId)
@@ -74,6 +87,11 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
                 }.collect { data ->
                     _state.value = buildState(data)
                 }
+            }
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _state.value = HomeState(isLoading = false, greeting = greetingSlot(), hasError = true)
             }
         }
     }
