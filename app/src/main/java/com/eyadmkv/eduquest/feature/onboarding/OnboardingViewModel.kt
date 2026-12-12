@@ -88,6 +88,13 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
     }
 
     fun selectLanguage(language: AppLanguage) {
+        // A change between a right-to-left and a left-to-right language recreates the activity, so
+        // the next composition has to arrive rather than appear mirrored (see DirectionFlip).
+        val wasRtl = AppLanguage.current() != AppLanguage.ENGLISH
+        val becomesRtl = language != AppLanguage.ENGLISH
+        if (wasRtl != becomesRtl) {
+            com.eyadmkv.eduquest.core.localization.DirectionFlip.request()
+        }
         LocaleController.apply(language)
         _state.update { it.copy(language = language) }
         viewModelScope.launch { container.preferencesRepository.setLocaleTag(language.tag) }

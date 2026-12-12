@@ -33,6 +33,10 @@ import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import com.eyadmkv.eduquest.core.designsystem.theme.LocalMotionEnabled
 import com.eyadmkv.eduquest.core.designsystem.theme.Motion
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -65,9 +69,29 @@ fun OnboardingFlow(
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
 
+    // Coming back from a language change, the screen arrives instead of appearing mirrored: one
+    // fade over 220ms with a 12dp slide from the new leading edge. It runs once, on the first
+    // frame after the recreation, and only when the direction actually changed.
+    val motionOn = LocalMotionEnabled.current
+    val rtl = LocalLayoutDirection.current == androidx.compose.ui.unit.LayoutDirection.Rtl
+    val arriving = remember {
+        androidx.compose.animation.core.Animatable(
+            if (!motionOn || !com.eyadmkv.eduquest.core.localization.DirectionFlip.consume()) 1f else 0f,
+        )
+    }
+    LaunchedEffect(Unit) {
+        if (arriving.value < 1f) {
+            arriving.animateTo(1f, tween(ARRIVAL_MILLIS, easing = Motion.Emphasis))
+        }
+    }
+
     Column(
         Modifier
             .fillMaxSize()
+            .graphicsLayer {
+                alpha = arriving.value
+                translationX = (1f - arriving.value) * ARRIVAL_SLIDE_DP.dp.toPx() * if (rtl) 1f else -1f
+            }
             .background(MaterialTheme.colorScheme.background)
             .padding(horizontal = Space.screenInset),
     ) {
@@ -712,3 +736,7 @@ private fun SelectableRow(
         }
     }
 }
+
+/** How long the screen takes to arrive after a direction change, and how far it travels. */
+private const val ARRIVAL_MILLIS = 220
+private const val ARRIVAL_SLIDE_DP = 12f
