@@ -1,0 +1,87 @@
+package com.eyadmkv.eduquest.domain.rules
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+/**
+ * The challenge gates, the draw and the clock. These are the rules the mockups promise the
+ * learner, so they are asserted here rather than inferred from a screen.
+ */
+class ChallengeRulesTest {
+
+    @Test
+    fun aTimedChallengeCannotOpenBelowItsDrawSize() {
+        assertFalse(ChallengeRules.timedChallengeUnlocked(0))
+        assertFalse(ChallengeRules.timedChallengeUnlocked(9))
+        assertTrue(ChallengeRules.timedChallengeUnlocked(10))
+        assertTrue(ChallengeRules.timedChallengeUnlocked(11))
+        assertEquals(
+            "the unlock count and the draw size are the same decision (D-020)",
+            ChallengeRules.DRAW_SIZE,
+            ChallengeRules.UNLOCK_REVIEWED_QUESTIONS,
+        )
+    }
+
+    @Test
+    fun masteryWaitsForEveryLesson() {
+        assertFalse(ChallengeRules.masteryUnlocked(finishedLessons = 3, totalLessons = 4))
+        assertTrue(ChallengeRules.masteryUnlocked(finishedLessons = 4, totalLessons = 4))
+        assertFalse(
+            "a topic with no lessons cannot be mastered",
+            ChallengeRules.masteryUnlocked(finishedLessons = 0, totalLessons = 0),
+        )
+    }
+
+    @Test
+    fun extraTimeAppliesAtLargeTextAndNowhereElse() {
+        assertEquals(300, ChallengeRules.limitSeconds(1.0f))
+        assertEquals(300, ChallengeRules.limitSeconds(1.45f))
+        assertEquals(450, ChallengeRules.limitSeconds(1.5f))
+        assertEquals(450, ChallengeRules.limitSeconds(2.0f))
+        assertFalse(ChallengeRules.isExtendedTime(1.0f))
+        assertTrue(ChallengeRules.isExtendedTime(1.5f))
+        assertTrue(ChallengeRules.isExtendedTime(2.0f))
+    }
+
+    @Test
+    fun aSmallPoolIsUsedWhole() {
+        val pool = listOf("q1", "q2", "q3")
+        assertEquals(pool, ChallengeRules.draw(pool, attemptIndex = 0))
+        assertEquals(pool, ChallengeRules.draw(pool, attemptIndex = 7))
+    }
+
+    @Test
+    fun aLargePoolDrawsTenThatVaryBetweenAttempts() {
+        val pool = (1..14).map { "q$it" }
+        val first = ChallengeRules.draw(pool, attemptIndex = 0)
+        val second = ChallengeRules.draw(pool, attemptIndex = 1)
+        assertEquals(ChallengeRules.DRAW_SIZE, first.size)
+        assertEquals(ChallengeRules.DRAW_SIZE, second.size)
+        assertEquals("a draw holds no duplicates", first.size, first.distinct().size)
+        assertTrue("two attempts must not draw the same ten", first != second)
+        assertEquals(
+            "the draw is deterministic for the same pool and attempt",
+            first,
+            ChallengeRules.draw(pool, attemptIndex = 0),
+        )
+        assertTrue("every drawn id comes from the pool", pool.containsAll(first))
+    }
+
+    @Test
+    fun duplicateIdsInThePoolDoNotFillADraw() {
+        val pool = listOf("q1", "q1", "q2", "q3")
+        assertEquals(listOf("q1", "q2", "q3"), ChallengeRules.draw(pool, attemptIndex = 0))
+    }
+
+    @Test
+    fun theClockStopsAtZero() {
+        assertEquals(300, ChallengeRules.remainingSeconds(300, 0))
+        assertEquals(0, ChallengeRules.remainingSeconds(300, 300))
+        assertEquals(0, ChallengeRules.remainingSeconds(300, 301))
+        assertFalse(ChallengeRules.isExpired(300, 299))
+        assertTrue(ChallengeRules.isExpired(300, 300))
+        assertTrue(ChallengeRules.isExpired(300, 900))
+    }
+}
