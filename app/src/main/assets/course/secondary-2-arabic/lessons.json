@@ -741,5 +741,549 @@
       "reviewerIds": [],
       "reviewedAt": null
     }
+  },
+  {
+    "id": "arabic.sec2.u4.l1",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u4",
+    "sortOrder": 1,
+    "title": {
+      "en": "Women and the building of the modern state",
+      "ar": "المرأة وبناء الدولة الحديثة",
+      "arz": "الستات وبناء الدولة الحديثة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify the claim of an informational text about social change and the evidence behind it.",
+        "Distinguish a generalisation from a supported statement.",
+        "Write one paragraph that uses a specific case as evidence."
+      ],
+      "ar": [
+        "تحديد دعوى نص معلوماتي عن التغير الاجتماعي والأدلة التي تسندها.",
+        "التمييز بين التعميم والقول المسند.",
+        "كتابة فقرة تستخدم حالة محددة دليلًا."
+      ],
+      "arz": [
+        "تحدد دعوى نص معلوماتي عن التغيير الاجتماعي والأدلة اللي بتسندها.",
+        "تفرّق بين التعميم والكلام المسند.",
+        "تكتب فقرة بتستخدم حالة محددة دليل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A text about social change has one job that examiners test first: does it claim, or does it describe? 'Women took part in building the modern state' is a claim and needs evidence. 'In 1929 a small number of women entered university' is a statement that can be checked. The strong answer separates the two and then asks whether the evidence is enough for the claim as written.",
+          "ar": "لنص يتحدث عن التغير الاجتماعي مهمة واحدة يختبرها المصحح أولًا: هل يدّعي أم يصف؟ فقول «شاركت المرأة في بناء الدولة الحديثة» دعوى تحتاج دليلًا، وقول «دخل عدد قليل من النساء الجامعة سنة 1929» قول قابل للتحقق. والإجابة القوية تفصل بين الاثنين ثم تسأل: هل يكفي الدليل للدعوى كما كُتبت؟",
+          "arz": "النص اللي بيتكلم عن التغيير الاجتماعي ليه مهمة واحدة المصحح بيختبرها الأول: بيدّعي ولا بيوصف؟ «الستات شاركت في بناء الدولة الحديثة» دعوى محتاجة دليل، و«عدد قليل من الستات دخلوا الجامعة سنة 1929» كلام ممكن نتحقق منه. والإجابة القوية بتفصل بين الاتنين وبعدين تسأل: الدليل كفاية للدعوى زي ما اتكتبت؟"
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Two habits make this kind of writing strong. First, replace the general with the specific: instead of 'women played a great role', name a field and a mechanism, such as teaching, nursing or the civil service, and say what changed there. Second, avoid the reversed generalisation: one pioneering case does not prove a general change, and a general claim does not describe one person's life. The exam sentence is 'this shows that it was possible, not that it was common'.",
+          "ar": "عادتان تجعلان هذا النوع من الكتابة قويًّا. الأولى استبدال العام بالخاص: فبدلًا من «أدت المرأة دورًا عظيمًا» سمِّ مجالًا وآلية، كالتعليم أو التمريض أو الخدمة المدنية، وقل ما الذي تغيّر فيه. والثانية تجنّب التعميم المعكوس: فحالة رائدة واحدة لا تثبت تغيرًا عامًّا، والدعوى العامة لا تصف حياة شخص واحد. والجملة الامتحانية هي «هذا يبيّن أنه كان ممكنًا، لا أنه كان شائعًا».",
+          "arz": "عادتين بيخلّوا الكتابة دي قوية. الأولى تبديل العام بالخاص: بدل «الست أدت دور عظيم» سمّي مجال وآلية، زي التعليم أو التمريض أو الخدمة المدنية، وقول اتغيّر فيه إيه. والتانية تتجنّب التعميم المعكوس: حالة رائدة واحدة مابتثبتش تغيير عام، والدعوى العامة مابتوصفش حياة شخص واحد. والجملة الامتحانية «ده بيوضّح إنه كان ممكن، مش إنه كان شايع»."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A model paragraph shape: name the field, give one verifiable fact, then state what it does and does not prove. 'Teaching was among the first professions open to women; by the middle of the century a number of schools were staffed by them. That shows an opening, not equality of opportunity, because the same period kept most senior posts closed.'",
+          "ar": "شكل فقرة نموذجي: سمِّ المجال، ثم اذكر واقعة قابلة للتحقق، ثم بيّن ما تثبته وما لا تثبته. «كان التعليم من أوائل المهن التي فُتحت للمرأة؛ وبحلول منتصف القرن كان عدد من المدارس يعمل بها نساء. وهذا يبيّن انفتاحًا لا تكافؤًا في الفرص، لأن الفترة نفسها أبقت معظم المناصب العليا مغلقة».",
+          "arz": "شكل فقرة نموذج: سمّي المجال، وبعدين اذكر واقعة ممكن نتحقق منها، وبعدين وضّح بتثبت إيه ومابتثبتش إيه. «التعليم كان من أوائل المهن اللي اتفتحت للست؛ وبحلول نص القرن كان فيه مدارس بتشتغل فيها ستات. وده بيوضّح انفتاح مش تكافؤ في الفرص، لأن نفس الفترة سابت معظم المناصب العليا مقفولة»."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u4.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u4.l2",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u4",
+    "sortOrder": 2,
+    "title": {
+      "en": "Egypt the reality, and the Egyptian woman",
+      "ar": "مصر الحقيقة والمرأة المصرية",
+      "arz": "مصر الحقيقة والست المصرية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish description from advocacy in a prose text.",
+        "Identify the tone and the word choices that create it.",
+        "Write a judgement that separates what the text shows from what it urges."
+      ],
+      "ar": [
+        "التمييز بين الوصف والتبني في النص النثري.",
+        "تحديد النبرة والخيارات اللفظية التي تنتجها.",
+        "كتابة حكم يفصل ما يعرضه النص عما يدعو إليه."
+      ],
+      "arz": [
+        "تفرّق بين الوصف والتبني في النص النثري.",
+        "تحدد النبرة والخيارات اللفظية اللي بتعملها.",
+        "تكتب حكم بيفصل اللي النص بيعرضه عن اللي بيدعو له."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A prose text can report and recommend at the same time, and the reader's job is to keep them apart. Reporting looks like: 'she worked, raised a family and taught in the village school'. Recommending looks like: 'and that is what the country needs from its women'. The first can be checked; the second is a value judgement the writer is inviting you to share.",
+          "ar": "يمكن للنص النثري أن يخبر ويوصي في الوقت نفسه، ومهمة القارئ أن يفصل بينهما. الإخبار يشبه: «عملت وربّت أسرة وعلّمت في مدرسة القرية». والتوصية تشبه: «وهذا ما تحتاجه البلاد من نسائها». الأول يمكن التحقق منه، والثاني حكم قيمي يدعوك الكاتب إلى مشاركته.",
+          "arz": "النص النثري ممكن يخبر ويوصي في نفس الوقت، ومهمة القارئ إنه يفصل بينهم. الإخبار شبه: «اشتغلت وربّت أسرة وعلّمت في مدرسة القرية». والتوصية شبه: «وده اللي البلد محتاجاه من ستاتها». الأول ممكن نتحقق منه، والتاني حكم قيمي بيدعوك الكاتب تشاركه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Tone is built from small choices: whether the writer says 'worked' or 'struggled', 'the woman' or 'the mother', 'still' or 'finally'. Those words are not decoration; they tell you what the writer wants you to feel about the fact. A useful exercise with any text in this unit is to underline every evaluative word and then read the passage again with those words removed, to see what remains as fact.",
+          "ar": "تُبنى النبرة من خيارات صغيرة: هل يقول الكاتب «عملت» أم «كافحت»، و«المرأة» أم «الأم»، و«ما زالت» أم «أخيرًا». وهذه الكلمات ليست زينة، بل تخبرك بما يريد الكاتب أن تشعر به تجاه الواقعة. وتمرين نافع مع أي نص في هذه الوحدة أن تضع خطًّا تحت كل كلمة تقييمية ثم تعيد قراءة المقطع بعد حذفها لترى ما يبقى من الحقائق.",
+          "arz": "النبرة بتتبني من اختيارات صغيرة: بيقول «اشتغلت» ولا «كافحت»، و«الست» ولا «الأم»، و«لسه» ولا «أخيرًا». والكلمات دي مش زينة، هي بتقولك الكاتب عايزك تحس إيه ناحية الواقعة. وتمرين نافع مع أي نص في الوحدة إنك تحط خط تحت كل كلمة تقييمية وبعدين تقرا المقطع تاني بعد ما تشيلها وتشوف اللي بيفضل من الحقايق."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "In an answer, use two sentences with different verbs: 'the text shows that ...' and 'the text urges that ...'. An examiner can see immediately that you separated evidence from advocacy, and the rest of your paragraph has somewhere to stand.",
+          "ar": "استخدم في إجابتك جملتين بفعلين مختلفين: «يعرض النص أن ...» و«يدعو النص إلى ...». فيرى المصحح فورًا أنك فصلت الدليل عن التبني، ويجد بقية فقرتك ما تقف عليه.",
+          "arz": "استخدم في إجابتك جملتين بفعلين مختلفين: «النص بيعرض إن ...» و«النص بيدعو لـ ...». فالمصحح بيشوف على طول إنك فصلت الدليل عن التبني، وبيقى لباقي فقرتك حاجة تقف عليها."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u4.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u5.l1",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u5",
+    "sortOrder": 1,
+    "title": {
+      "en": "Negotiation: the strategy of aware leadership",
+      "ar": "التفاوض: إستراتيجية القيادة الواعية",
+      "arz": "التفاوض: استراتيجية القيادة الواعية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Separate a position from an interest and show why the difference matters.",
+        "Explain what a best alternative does for a negotiator.",
+        "Prepare three moves for a simple negotiation."
+      ],
+      "ar": [
+        "الفصل بين الموقف والمصلحة وبيان أهمية الفرق.",
+        "تفسير ما يفعله البديل الأفضل للمتفاوض.",
+        "إعداد ثلاث خطوات لمفاوضة بسيطة."
+      ],
+      "arz": [
+        "تفرّق بين الموقف والمصلحة وتقول الفرق مهم ليه.",
+        "تفسّر البديل الأفضل بيعمل إيه للمتفاوض.",
+        "تجهّز تلات خطوات لمفاوضة بسيطة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A position is what someone says they want; an interest is why they want it. 'I want the price cut by twenty percent' is a position, and the interest behind it may be that the buyer's budget is fixed this year. Positions collide by design, interests often do not: the seller can hold the price and offer longer payment terms, which serves the same interest. Most deadlocked negotiations are two positions arguing while both interests could have been met.",
+          "ar": "الموقف ما يقول أحدهم إنه يريده، والمصلحة لماذا يريده. فقول «أريد تخفيض السعر عشرين بالمئة» موقف، وقد تكون المصلحة وراءه أن ميزانية المشتري محددة هذا العام. والمواقف تتصادم بحكم طبيعتها، والمصالح كثيرًا لا: فيمكن للبائع أن يبقي السعر ويمنح أجلًا أطول، فيخدم المصلحة نفسها. ومعظم المفاوضات المتعطلة موقفان يتجادلان بينما كان يمكن تلبية المصلحتين.",
+          "arz": "الموقف اللي واحد بيقول إنه عايزه، والمصلحة ليه عايزه. «عايز السعر ينزل عشرين في المية» موقف، والمصلحة وراه ممكن تكون إن ميزانية المشتري محددة السنة دي. والمواقف بتتصادم بطبيعتها، والمصالح كتير لأ: البايع يقدر يثبّت السعر ويدي أجل أطول، فيخدم نفس المصلحة. وأغلب المفاوضات المتعطلة موقفين بيتخانقوا بينما كان ممكن نلبي المصلحتين."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Your best alternative is what you will do if no agreement is reached, and it sets your limit. A student negotiating a deadline who can accept a lower mark has a real alternative and can refuse a bad offer; one with no alternative accepts anything. Preparation therefore has three moves: work out your interests, work out your alternative, and plan two concessions you can give that cost you little and matter to the other side.",
+          "ar": "بديلك الأفضل ما ستفعله إن لم يتم اتفاق، وهو يحدد حدك. فالطالب الذي يفاوض على موعد ويمكنه قبول درجة أقل يملك بديلًا حقيقيًّا ويستطيع رفض عرض سيئ، ومن لا بديل له يقبل أي شيء. ولهذا للإعداد ثلاث خطوات: حدد مصالحك، وحدد بديلك، وخطّط تنازلين تستطيع منحهما بكلفة قليلة ولهما قيمة عند الطرف الآخر.",
+          "arz": "بديلك الأفضل اللي هتعمله لو مفيش اتفاق، وهو بيحدد حدك. الطالب اللي بيفاوض على موعد ويقدر يقبل درجة أقل عنده بديل حقيقي ويقدر يرفض عرض وحش، واللي معندوش بديل بيقبل أي حاجة. وعشان كده الإعداد تلات خطوات: حدد مصالحك، وحدد بديلك، وخطّط تنازلين تقدر تدهُم بكلفة قليلة ولهم قيمة عند الطرف التاني."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "An exam answer that names positions, interests and the best alternative is worth more than one that says 'be calm and listen'. Calm is a manner; preparation is a method, and only the method can be examined.",
+          "ar": "الإجابة الامتحانية التي تسمّي المواقف والمصالح والبديل الأفضل تستحق أكثر من إجابة تقول «كن هادئًا وأصغ». فالهدوء سلوك، والإعداد طريقة، والطريقة وحدها هي ما يمكن اختباره.",
+          "arz": "الإجابة الامتحانية اللي بتسمّي المواقف والمصالح والبديل الأفضل تستاهل أكتر من إجابة بتقول «خليك هادي واسمعه». الهدوء سلوك، والإعداد طريقة، والطريقة لوحدها هي اللي ممكن نختبرها."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u5.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u5.l2",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u5",
+    "sortOrder": 2,
+    "title": {
+      "en": "Leadership as trust and justice",
+      "ar": "القيادة أمانة وعدل",
+      "arz": "القيادة أمانة وعدل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain leadership as a trust rather than a rank.",
+        "Give two behaviours that build trust and two that destroy it.",
+        "Argue why fairness matters for a leader's effectiveness, not only for morals."
+      ],
+      "ar": [
+        "تفسير القيادة كأمانة لا كرتبة.",
+        "ذكر سلوكين يبنيان الثقة وسلوكين يهدم انها.",
+        "الدفاع عن أن العدل شرط لفاعلية القائد لا للأخلاق فقط."
+      ],
+      "arz": [
+        "تفسّر القيادة كأمانة مش رتبة.",
+        "تذكر سلوكين بيبنوا الثقة واتنين بيهدوها.",
+        "تدافع إن العدل شرط لفاعلية القائد مش للأخلاق بس."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The title gives the argument: leadership is a trust, which means something has been placed in your hands that belongs to others. A rank gives you the authority to decide; it does not give you the right to decide for your own benefit. That is why the standard for judging a leader is not whether they were decisive, but whether the decisions could be defended to the people they affected.",
+          "ar": "يعطي العنوان الحجة: القيادة أمانة، أي أن شيئًا وُضع في يدك وهو ملك لغيرك. فالرتبة تمنحك سلطة القرار، ولا تمنحك حق القرار لمصلحتك. ولهذا فمعيار الحكم على القائد ليس هل كان حاسمًا، بل هل يمكن الدفاع عن قراراته أمام من تأثروا بها.",
+          "arz": "العنوان بيدي الحجة: القيادة أمانة، يعني فيه حاجة اتحطت في إيدك وهي ملك غيرك. الرتبة بتديك سلطة القرار، ومابتديش حق القرار لمصلحتك. وعشان كده معيار الحكم على القائد مش هل كان حاسم، لكن هل ممكن يدافع عن قراراته قدام اللي اتأثروا بيها."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Trust is built by two behaviours and destroyed by two. It grows when a leader does what they said in public and when credit is given where it is due. It collapses when the rules apply to some and not to others, and when a person is blamed for a decision they were not allowed to make. Notice that both collapses are about fairness, not about competence: an unfair leader can be very capable and still lose the room.",
+          "ar": "تُبنى الثقة بسلوكين وتُهدم بسلوكين. تنمو حين يفعل القائد ما قاله علنًا وحين يُنسب الفضل إلى أهله. وتنهار حين تُطبَّق القواعد على بعض الناس دون بعض، وحين يُلام شخص على قرار لم يُسمح له باتخاذه. ولاحظ أن الانهيارين عن العدل لا عن الكفاءة: فالقائد غير العادل قد يكون شديد الكفاءة ويفقد القاعة مع ذلك.",
+          "arz": "الثقة بتتبني بسلوكين وبتتهد باتنين. بتكبر لما القائد يعمل اللي قاله علنًا ولما الفضل يترد لأهله. وبتنهار لما القواعد تتطبق على ناس وناس لأ، ولما حد يتلام على قرار ماسمحولوش ياخده. وخد بالك إن الانهيارين عن العدل مش عن الكفاءة: القائد غير العادل ممكن يبقى كفء جدًا ويخسر القاعة برضه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Fairness is not a soft virtue in this lesson; it is the mechanism that makes a leader's instructions credible. People follow instructions from someone they believe is fair, and slow them down for someone they do not, which is why an unfair leader usually needs more control and gets less done.",
+          "ar": "العدل في هذا الدرس ليس فضيلة لينة، بل هو الآلية التي تجعل تعليمات القائد موثوقة. فالناس تتبع تعليمات من تثق بعدله، وتبطئ لمن لا تثق به، ولهذا يحتاج القائد غير العادل عادةً إلى رقابة أكثر وينجز أقل.",
+          "arz": "العدل في الدرس ده مش فضيلة لينة، هو الآلية اللي بتخلّي تعليمات القائد موثوقة. الناس بتتبع تعليمات اللي بتثق في عدله، وبتباطأ مع اللي مش واثقة فيه، وعشان كده القائد غير العادل عادةً محتاج رقابة أكتر وبينجز أقل."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u5.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u5.l3",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u5",
+    "sortOrder": 3,
+    "title": {
+      "en": "Poetry: a call to peace",
+      "ar": "دعوة إلى السلام (نص شعري)",
+      "arz": "دعوة إلى السلام (نص شعري)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Identify who is addressed in a poem of invitation and why the address matters.",
+        "Explain how a poem argues for peace without stating a political programme.",
+        "Support a reading with two quotations from the text."
+      ],
+      "ar": [
+        "تحديد من يُخاطَب في قصيدة دعوة وسبب أهمية النداء.",
+        "تفسير كيف تحتج قصيدة للسلام دون تقديم برنامج سياسي.",
+        "تدعيم القراءة باقتباسين من النص."
+      ],
+      "arz": [
+        "تحدد مين بيتكلم معاه في قصيدة دعوة وليه النداء مهم.",
+        "تفسّر إزاي قصيدة بتحتج للسلام من غير برنامج سياسي.",
+        "تدعم قراءتك باقتباسين من النص."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A poem of invitation begins by choosing its listener. Addressing a collective, 'O people', makes the call universal; addressing one person makes it intimate and personal; addressing an enemy is the boldest choice, because it grants the opponent the status of someone who can be spoken to. Whichever the poem takes, the first question to answer is who is being asked, and what that choice already assumes.",
+          "ar": "تبدأ قصيدة الدعوة باختيار سامعها. فمناداة جماعة، «يا أيها الناس»، تجعل النداء عالميًّا؛ ومناداة شخص واحد تجعله حميميًّا شخصيًّا؛ ومناداة عدو أجرأ الخيارات، لأنه يمنح الخصم صفة من يمكن مخاطبته. وأيًّا كان اختيار القصيدة فالسؤال الأول: من المُنادى، وماذا يفترضه هذا الاختيار سلفًا.",
+          "arz": "قصيدة الدعوة بتبدأ باختيار اللي بتكلمه. نداء جماعة، «يا أيها الناس»، بيخلّي النداء عالمي؛ ونداء شخص واحد بيخلّيه قريب وشخصي؛ ونداء عدو أجرأ اختيار، لأنه بيدي الخصم صفة إنه حد ممكن تتكلم معاه. وأي كان اختيار القصيدة فالسؤال الأول: مين المُنادى، وده بيفترض إيه من الأول."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The poem argues by contrast rather than by programme. It sets images of destruction beside images of building, or the noise of conflict beside the quiet of ordinary life, and lets the second set carry the persuasion. Your task is to name the two sets, quote one image from each, and then say what the pairing does that a slogan could not: it makes the reader feel the cost before agreeing to the conclusion.",
+          "ar": "تحتج القصيدة بالمقابلة لا بالبرنامج. فتقابل صور الخراب بصور البناء، أو ضجيج الصراع بهدوء الحياة العادية، وتترك المجموعة الثانية تحمل الإقناع. ومهمتك أن تسمّي المجموعتين، وتقتبس صورة من كل منهما، ثم تقول ما يفعله الاقتران ولا يفعله الشعار: يجعل القارئ يحس بالكلفة قبل أن يوافق على النتيجة.",
+          "arz": "القصيدة بتحتج بالمقابلة مش بالبرنامج. بتحط صور الخراب قصاد صور البناء، أو دوشة الصراع قصاد هدوء الحياة العادية، وبتسيب المجموعة التانية تحمل الإقناع. ومهمتك تسمّي المجموعتين، وتقتبس صورة من كل واحدة، وبعدين تقول الاقتران بيعمل إيه والشعار مايعملوش: بيخلّي القارئ يحس بالتكلفة قبل ما يوافق على النتيجة."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "If you are asked about the poet's purpose, do not answer 'to call for peace', which is the title. Answer with the route: 'to make the cost of conflict felt, so that peace appears as a need rather than a slogan'. The route is what the marks are for.",
+          "ar": "إذا سُئلت عن غرض الشاعر فلا تجب «الدعوة إلى السلام»، فهذا هو العنوان. أجب بالطريق: «أن يجعل كلفة الصراع محسوسة، فيظهر السلام حاجة لا شعارًا». والطريق هو ما تُمنح له الدرجات.",
+          "arz": "لو اتسألت عن غرض الشاعر ماتجاوبش «الدعوة للسلام»، ده العنوان. جاوب بالطريق: «إنه يخلّي تكلفة الصراع محسوسة، فيبان السلام حاجة مش شعار». والطريق هو اللي بيتدي له الدرجات."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u5.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u6.l1",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u6",
+    "sortOrder": 1,
+    "title": {
+      "en": "The intellectual in the digital age",
+      "ar": "المثقف في العصر الرقمي",
+      "arz": "المثقف في العصر الرقمي"
+    },
+    "learningObjectives": {
+      "en": [
+        "Define what makes a writer an intellectual rather than an influencer.",
+        "Explain how speed changes the responsibility of a writer.",
+        "Apply a source check to a claim before sharing it."
+      ],
+      "ar": [
+        "تعريف ما يجعل الكاتب مثقفًا لا مؤثرًا.",
+        "تفسير كيف تغيّر السرعة مسؤولية الكاتب.",
+        "تطبيق فحص المصدر على دعوى قبل مشاركتها."
+      ],
+      "arz": [
+        "تعرّف إيه اللي بيخلّي الكاتب مثقف مش مؤثر.",
+        "تفسّر السرعة بتغيّر مسؤولية الكاتب إزاي.",
+        "تطبّق فحص المصدر على أي كلام قبل ما تشاركه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "An influencer is measured by reach; an intellectual is measured by the quality of the argument they can defend. The difference is not the platform, because a serious writer can use a short video and a careless one can write a long article. The difference is whether the claim is offered with its evidence, its limits and its counter-argument, which is exactly what a fast medium discourages.",
+          "ar": "يُقاس المؤثر بالانتشار، ويُقاس المثقف بجودة الحجة التي يستطيع الدفاع عنها. والفرق ليس المنصة، فقد يستخدم كاتب جاد مقطعًا قصيرًا ويكتب مهمل مقالًا طويلًا. والفرق هو هل تُقدَّم الدعوى مع دليلها وحدودها وحجة مخالفها، وهو بالضبط ما تثبطه الوسيلة السريعة.",
+          "arz": "المؤثر بيتقاس بالانتشار، والمثقف بيتقاس بجودة الحجة اللي يقدر يدافع عنها. والفرق مش المنصة، فكاتب جاد ممكن يستخدم فيديو قصير وواحد مهمل يكتب مقال طويل. والفرق إن الدعوى بتتقدّم مع دليلها وحدودها وحجة اللي بيخالفها، وده بالظبط اللي الوسيلة السريعة بتثبطه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "Speed moves the responsibility earlier. When a claim took a week to publish it had time to be checked; when it takes a minute, the check must happen before the post, which means the writer has to carry the editorial function themselves. The practical rule is small: name your source, say what you have not verified, and separate what you know from what you think.",
+          "ar": "تنقل السرعة المسؤولية إلى وقت أبكر. فحين كانت الدعوى تحتاج أسبوعًا للنشر كان لها وقت للفحص، وحين تحتاج دقيقة يجب أن يقع الفحص قبل النشر، أي أن يحمل الكاتب الوظيفة التحريرية بنفسه. والقاعدة العملية صغيرة: سمِّ مصدرك، وقل ما لم تتحقق منه، وافصل ما تعرفه عما تظنه.",
+          "arz": "السرعة بتنقل المسؤولية لوقت أبكر. لما الدعوى كانت بتاخد أسبوع تتنشر كان ليها وقت تتحقق، ولما بتاخد دقيقة لازم التحقق يحصل قبل النشر، يعني الكاتب بيشيل الوظيفة التحريرية بنفسه. والقاعدة العملية صغيرة: سمّي مصدرك، وقول اللي ماتحقتش منه، وافصل اللي تعرفه عن اللي بتظنه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The exam-ready sentence: the digital age did not change what a good argument is; it changed the cost of a bad one. A false claim used to die in a small circle, and now it can travel further than its correction, which is why verification is a duty of the writer and not a courtesy.",
+          "ar": "الجملة الجاهزة للامتحان: لم يغيّر العصر الرقمي ما تكون به الحجة الجيدة، بل غيّر كلفة الحجة السيئة. فالدعوى الكاذبة كانت تموت في دائرة صغيرة، والآن تستطيع أن تنتشر أبعد من تصحيحها، ولهذا فالتثبت واجب على الكاتب لا مجاملة.",
+          "arz": "الجملة الجاهزة للامتحان: العصر الرقمي ماغيّرش إيه اللي بتتبني بيه الحجة الكويسة، غيّر تكلفة الحجة الوحشة. الدعوى الكدابة كانت بتموت في دايرة صغيرة، ودلوقتي تقدر تنتشر أبعد من تصحيحها، وعشان كده التثبت واجب على الكاتب مش مجاملة."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u6.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u6.l2",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u6",
+    "sortOrder": 2,
+    "title": {
+      "en": "Culture as a way of life",
+      "ar": "الثقافة أداة الحياة",
+      "arz": "الثقافة أداة الحياة"
+    },
+    "learningObjectives": {
+      "en": [
+        "Distinguish culture as a set of practices from culture as a set of possessions.",
+        "Argue for the practical value of culture with a concrete example.",
+        "Recognise when a text replaces argument with prestige."
+      ],
+      "ar": [
+        "التمييز بين الثقافة كممارسات والثقافة كمقتنيات.",
+        "الدفاع عن القيمة العملية للثقافة بمثال ملموس.",
+        "كشف النص الذي يستبدل الاستدلال بالهيبة."
+      ],
+      "arz": [
+        "تفرّق بين الثقافة كممارسات والثقافة كمقتنيات.",
+        "تدافع عن القيمة العملية للثقافة بمثال ملموس.",
+        "تكشف النص اللي بيستبدل الاستدلال بالهيبة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The title makes a claim: culture is a tool for living, not a shelf of achievements. On the second reading, culture is what a person can do with what they have read, heard and seen: recognise a manipulative argument, describe a feeling precisely, compare two positions fairly, sit with a difficult question. Those are uses, and they can be shown in behaviour rather than asserted in praise.",
+          "ar": "يقدّم العنوان دعوى: الثقافة أداة للحياة لا رف من الإنجازات. ففي القراءة الثانية، الثقافة ما يستطيع الشخص فعله بما قرأ وسمع ورأى: أن يعرف حجة تلاعبية، ويصف شعورًا بدقة، ويقارن موقفين بإنصاف، ويحتمل سؤالًا صعبًا. وهذه استخدامات، يمكن إظهارها في السلوك لا تأكيدها بالثناء.",
+          "arz": "العنوان بيقدّم دعوى: الثقافة أداة للحياة مش رف إنجازات. في القراية التانية الثقافة هي اللي الشخص يقدر يعمله باللي قراه وسمعه وشافه: يعرف حجة تلاعبية، ويوصف إحساس بدقة، ويقارن موقفين بإنصاف، ويستحمل سؤال صعب. ودي استخدامات، ممكن نوريها في السلوك مش نأكدها بالمدح."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The commonest weak answer in this topic lists names. A page of authors and titles proves reading, not thinking. The strong answer takes one text and shows what it enabled: 'after reading this argument I could see that the advertisement was using a false choice, and I said so in a discussion'. One demonstrated use outweighs ten titles, and it is the only kind of evidence the claim can have.",
+          "ar": "أكثر إجابة ضعيفة شيوعًا في هذا الموضوع سرد الأسماء. فصفحة من المؤلفين والعناوين تثبت القراءة لا التفكير. والإجابة القوية تأخذ نصًّا واحدًا وتبيّن ما أتاحه: «بعد قراءة هذه الحجة أمكنني أن أرى أن الإعلان يستخدم اختيارًا زائفًا، وقلت ذلك في نقاش». فاستخدام واحد مُثبت يتجاوز عشرة عناوين، وهو النوع الوحيد من الدليل الذي يمكن أن تملكه الدعوى.",
+          "arz": "أكتر إجابة ضعيفة شايعة في الموضوع ده سرد الأسماء. صفحة مؤلفين وعناوين بتثبت القراية مش التفكير. والإجابة القوية بتاخد نص واحد وبتوضّح إتاح إيه: «بعد ما قريت الحجة دي قدرت أشوف إن الإعلان بيستخدم اختيار زائف، وقلت كده في نقاش». واستخدام واحد مُثبت بيعدّي عشرة عناوين، وهو النوع الوحيد من الدليل اللي الدعوى تقدر تملكه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Watch for the prestige move: quoting a famous name to end an argument rather than to begin one. 'As the great critic said' is evidence that the critic said it, not that it is true. The exam sentence is that authority can support a claim and cannot replace its proof.",
+          "ar": "احذر حركة الهيبة: الاقتباس من اسم شهير لإنهاء الحجة لا لبدئها. فقول «كما قال الناقد الكبير» دليل على أن الناقد قاله لا على صحته. والجملة الامتحانية أن السلطة قد تسند دعوى ولا تحل محل إثباتها.",
+          "arz": "خد بالك من حركة الهيبة: تقتبس اسم مشهور عشان تقفل الحجة مش تبدأها. «زي ما قال الناقد الكبير» دليل إن الناقد قاله مش إنه صح. والجملة الامتحانية إن السلطة ممكن تسند دعوى وماتحلش محل إثباتها."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u6.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "arabic.sec2.u6.l3",
+    "subjectId": "arabic",
+    "gradeId": "secondary-2",
+    "unitId": "arabic.sec2.u6",
+    "sortOrder": 3,
+    "title": {
+      "en": "Poetry: estrangement and longing",
+      "ar": "غربة وحنين (نص شعري)",
+      "arz": "غربة وحنين (نص شعري)"
+    },
+    "learningObjectives": {
+      "en": [
+        "Explain how a poem builds the feeling of distance through place and memory.",
+        "Identify the elegiac tone and the words that create it.",
+        "Distinguish nostalgia from self-pity in a reading."
+      ],
+      "ar": [
+        "تفسير كيف تبني القصيدة الإحساس بالبعد عبر المكان والذاكرة.",
+        "تحديد النبرة الحانية والكلمات التي تنتجها.",
+        "التمييز بين الحنين والشجن على الذات في القراءة."
+      ],
+      "arz": [
+        "تفسّر القصيدة بتبني الإحساس بالبعد إزاي بالمكان والذاكرة.",
+        "تحدد النبرة الحانية والكلمات اللي بتعملها.",
+        "تفرّق بين الحنين والشجن على الذات في القراءة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A poem of estrangement works by making two places exist at once: the place the speaker stands in and the place they remember. The tension is not described, it is built by moving between them, and often by comparing one small detail in each, such as a window, a street or a voice. The reader feels the distance because the poem keeps measuring it.",
+          "ar": "تعمل قصيدة الغربة بأن تجعل مكانين موجودين معًا: المكان الذي يقف فيه المتكلم والمكان الذي يتذكره. ولا يُوصف التوتر بل يُبنى بالانتقال بينهما، وغالبًا بمقارنة تفصيل صغير في كل منهما، كنافذة أو شارع أو صوت. ويشعر القارئ بالبعد لأن القصيدة تستمر في قياسه.",
+          "arz": "قصيدة الغربة بتشتغل بأنها تخلّي مكانين موجودين مع بعض: المكان اللي المتكلم واقف فيه والمكان اللي فاكره. والتوتر مش موصوف، هو مبني بالانتقال بينهم، وكذا مرة بمقارنة تفصيل صغير في كل واحد، زي شباك أو شارع أو صوت. والقارئ بيحس بالبعد لأن القصيدة بتفضل تقيسه."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "The tone is elegiac: it holds what is lost without pretending it can be recovered. Words such as 'still', 'no longer', 'alone' and 'if only' are the machinery of that tone, and removing them turns the poem into a description of a place. This is why an answer that only says 'the poet misses home' has read the topic and not the text.",
+          "ar": "النبرة حانية: تحمل ما فُقد دون ادعاء إمكان استعادته. وكلمات مثل «ما زال» و«لم يعد» و«وحيدًا» و«ليت» هي آلة تلك النبرة، وحذفها يحوّل القصيدة إلى وصف مكان. ولهذا فالإجابة التي تقول «يشتاق الشاعر إلى وطنه» فقط قد قرأت الموضوع لا النص.",
+          "arz": "النبرة حانية: بتحمل اللي اتضيّع من غير ما تدّعي إنه ممكن يترجع. وكلمات زي «لسه» و«مابقاش» و«لوحده» و«يا ريت» هي آلة النبرة دي، وشيلها بيحوّل القصيدة لوصف مكان. وعشان كده الإجابة اللي بتقول «الشاعر بيشتاق لوطنه» بس تبقى قريت الموضوع مش النص."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Keep nostalgia and self-pity apart. Nostalgia keeps the loved place large and the speaker small before it; self-pity makes the speaker the subject and the place only a backdrop. A reading that confuses the two turns a poem about a country into a poem about a mood, and the exam answer loses its evidence.",
+          "ar": "افصل بين الحنين والشجن على الذات. فالحنين يبقي المكان المحبوب كبيرًا والمتكلم صغيرًا أمامه، والشجن على الذات يجعل المتكلم هو الموضوع والمكان مجرد خلفية. والقراءة التي تخلط بينهما تحوّل قصيدة عن وطن إلى قصيدة عن مزاج، وتفقد الإجابة الامتحانية دليلها.",
+          "arz": "افصل بين الحنين والشجن على الذات. الحنين بيخلّي المكان المحبوب كبير والمتكلم صغير قدامه، والشجن على الذات بيخلّي المتكلم هو الموضوع والمكان مجرد خلفية. والقراية اللي بتخلط بينهم بتحوّل قصيدة عن وطن لقصيدة عن مزاج، والإجابة الامتحانية بتضيّع دليلها."
+        }
+      }
+    ],
+    "quizIds": [
+      "arabic.sec2.u6.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
   }
 ]

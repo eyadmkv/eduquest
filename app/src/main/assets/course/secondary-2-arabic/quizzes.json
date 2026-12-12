@@ -1474,5 +1474,1317 @@
         }
       }
     ]
+  },
+  {
+    "id": "arabic.sec2.u4.l1.quiz",
+    "lessonId": "arabic.sec2.u4.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is a claim that needs evidence?",
+          "ar": "أي الجمل الآتية دعوى تحتاج دليلًا؟",
+          "arz": "أنهي جملة دعوى محتاجة دليل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A school opened in the city in 1930.",
+              "ar": "افتُتحت مدرسة في المدينة سنة 1930.",
+              "arz": "مدرسة اتفتحت في المدينة سنة 1930."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Women were central to building the modern state.",
+              "ar": "كانت المرأة محورية في بناء الدولة الحديثة.",
+              "arz": "الست كانت محورية في بناء الدولة الحديثة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The ministry listed 40 schools in that year.",
+              "ar": "أدرجت الوزارة 40 مدرسة في ذلك العام.",
+              "arz": "الوزارة سجلت 40 مدرسة في السنة دي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The report was published in Cairo.",
+              "ar": "نُشر التقرير في القاهرة.",
+              "arz": "التقرير اتنشر في القاهرة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It asserts a broad role and can be argued for or against; the others are checkable facts.",
+          "ar": "إنها تقرر دورًا واسعًا ويمكن الجدال معه أو ضده، أما غيرها فحقائق قابلة للتحقق.",
+          "arz": "هي بتقرر دور واسع وممكن نتناقش معاه أو ضده، أما غيرها فحقائق ممكن نتحقق منها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "One woman becomes the first doctor in her town. What does this prove?",
+          "ar": "تصبح امرأة أول طبيبة في بلدتها. ماذا يثبت ذلك؟",
+          "arz": "ست بقت أول دكتورة في بلدها. ده بيثبت إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That all women became doctors.",
+              "ar": "أن كل النساء صرن طبيبات.",
+              "arz": "إن كل الستات بقوا دكاترة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That it was possible, not that it was common.",
+              "ar": "أنه كان ممكنًا، لا أنه كان شائعًا.",
+              "arz": "إنه كان ممكن، مش إنه كان شايع."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That the town had no doctors.",
+              "ar": "أن البلدة لم يكن بها أطباء.",
+              "arz": "إن البلد مكنش فيها دكاترة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nothing at all.",
+              "ar": "لا شيء على الإطلاق.",
+              "arz": "ولا حاجة خالص."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A single case establishes possibility. Frequency is a separate claim needing separate evidence.",
+          "ar": "الحالة الواحدة تثبت الإمكان. أما الشيوع فدعوى أخرى تحتاج دليلًا آخر.",
+          "arz": "الحالة الواحدة بتثبت الإمكان. أما الشيوع فدعوى تانية محتاجة دليل تاني."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the best fix for 'women played a great role'?",
+          "ar": "ما أفضل تصحيح لجملة «أدت المرأة دورًا عظيمًا»؟",
+          "arz": "إيه أحسن تصحيح لـ«الست أدت دور عظيم»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Add more adjectives.",
+              "ar": "إضافة صفات أكثر.",
+              "arz": "تزوّد صفات أكتر."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Name the field and the mechanism, and say what changed there.",
+              "ar": "تسمية المجال والآلية وبيان ما تغيّر فيه.",
+              "arz": "تسمّي المجال والآلية وتقول اتغيّر فيه إيه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Make it longer.",
+              "ar": "جعلها أطول.",
+              "arz": "تطوّلها."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Repeat it in the conclusion.",
+              "ar": "تكرارها في الخاتمة.",
+              "arz": "تكررها في الخاتمة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Specificity is what turns praise into evidence. Adjectives add intensity, not information.",
+          "ar": "التحديد هو ما يحوّل الثناء إلى دليل. والصفات تضيف حدة لا معلومة.",
+          "arz": "التحديد هو اللي بيحوّل المدح لدليل. والصفات بتضيف حدة مش معلومة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u4.l2.quiz",
+    "lessonId": "arabic.sec2.u4.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is advocacy rather than reporting?",
+          "ar": "أي الجمل الآتية تبني لا إخبار؟",
+          "arz": "أنهي جملة تبني مش إخبار؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She taught in the village school for ten years.",
+              "ar": "علّمت في مدرسة القرية عشر سنوات.",
+              "arz": "علّمت في مدرسة القرية عشر سنين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "And this is what the country needs from its women.",
+              "ar": "وهذا ما تحتاجه البلاد من نسائها.",
+              "arz": "وده اللي البلد محتاجاه من ستاتها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The school had two classrooms.",
+              "ar": "كان للمدرسة فصلان.",
+              "arz": "المدرسة كان فيها فصلين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "She was born in 1940.",
+              "ar": "وُلدت سنة 1940.",
+              "arz": "اتولدت سنة 1940."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It states a value the writer wants the reader to accept; the others are checkable reports.",
+          "ar": "إنها تقرر قيمة يريد الكاتب أن يقبلها القارئ، أما غيرها فتقارير قابلة للتحقق.",
+          "arz": "هي بتقرر قيمة الكاتب عايز القارئ يقبلها، أما غيرها فتقارير ممكن نتحقق منها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does 'struggled' differ from 'worked'?",
+          "ar": "لماذا تختلف «كافحت» عن «عملت»؟",
+          "arz": "ليه «كافحت» مختلفة عن «اشتغلت»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is longer.",
+              "ar": "إنها أطول.",
+              "arz": "هي أطول."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It adds an evaluation of the experience, not a fact about it.",
+              "ar": "إنها تضيف تقييمًا للتجربة لا واقعة عنها.",
+              "arz": "هي بتضيف تقييم للتجربة مش واقعة عنها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It means the opposite.",
+              "ar": "إنها تعني العكس.",
+              "arz": "هي معناها العكس."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It changes the tense.",
+              "ar": "إنها تغيّر الزمن.",
+              "arz": "هي بتغيّر الزمن."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "'Worked' reports an activity; 'struggled' tells the reader how to feel about it.",
+          "ar": "«عملت» تخبر عن نشاط، و«كافحت» تخبر القارئ كيف يشعر تجاهه.",
+          "arz": "«اشتغلت» بتخبر عن نشاط، و«كافحت» بتقول للقارئ يحس إيه ناحيته."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pair of sentences correctly separates report from advocacy?",
+          "ar": "أي زوج يفصل الإخبار عن التبني فصلًا صحيحًا؟",
+          "arz": "أنهي زوج بيفصل الإخبار عن التبني فصل صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The text shows that X; the text urges that Y.",
+              "ar": "يعرض النص أن س؛ ويدعو النص إلى ص.",
+              "arz": "النص بيعرض إن س؛ والنص بيدعو لـ ص."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The text says X; the text says Y.",
+              "ar": "يقول النص س؛ ويقول النص ص.",
+              "arz": "النص بيقول س؛ والنص بيقول ص."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "I liked X; I disliked Y.",
+              "ar": "أعجبني س؛ ولم يعجبني ص.",
+              "arz": "عجبني س؛ ومعجبنيش ص."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "X is true; Y is false.",
+              "ar": "س صحيح؛ وص خطأ.",
+              "arz": "س صح؛ وص غلط."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Different verbs for different acts is what makes the distinction visible and checkable.",
+          "ar": "اختلاف الفعل باختلاف الفعل الكلامي هو ما يجعل التمييز ظاهرًا وقابلًا للفحص.",
+          "arz": "اختلاف الفعل باختلاف الفعل الكلامي هو اللي بيخلّي التمييز باين وممكن نفحصه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u5.l1.quiz",
+    "lessonId": "arabic.sec2.u5.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "'I want 20 percent off' is what?",
+          "ar": "«أريد خصمًا عشرين بالمئة» ماذا تكون؟",
+          "arz": "«عايز خصم عشرين في المية» دي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An interest",
+              "ar": "مصلحة",
+              "arz": "مصلحة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A position",
+              "ar": "موقف",
+              "arz": "موقف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An alternative",
+              "ar": "بديل",
+              "arz": "بديل"
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A concession",
+              "ar": "تنازل",
+              "arz": "تنازل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It names the demand, not the reason behind it. The reason is the interest and is often negotiable in another currency.",
+          "ar": "إنها تسمّي المطلب لا السبب وراءه. والسبب هو المصلحة وكثيرًا ما يكون قابلًا للتفاوض بعملة أخرى.",
+          "arz": "هي بتسمّي المطلب مش السبب وراه. والسبب هو المصلحة وكذا مرة يكون قابل للتفاوض بعملة تانية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does your best alternative set?",
+          "ar": "ماذا يحدد بديلك الأفضل؟",
+          "arz": "بديلك الأفضل بيحدد إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The other side's price.",
+              "ar": "سعر الطرف الآخر.",
+              "arz": "سعر الطرف التاني."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Your limit, because it is what you do without agreement.",
+              "ar": "حدك، لأنه ما تفعله دون اتفاق.",
+              "arz": "حدك، لأنه اللي هتعمله من غير اتفاق."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The meeting time.",
+              "ar": "وقت الاجتماع.",
+              "arz": "وقت الاجتماع."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Nothing important.",
+              "ar": "لا شيء مهم.",
+              "arz": "ولا حاجة مهمة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A negotiator who knows what happens without a deal can refuse, and that ability is the source of leverage.",
+          "ar": "المتفاوض الذي يعرف ما يحدث دون اتفاق يستطيع الرفض، وهذه القدرة مصدر القوة التفاوضية.",
+          "arz": "المتفاوض اللي عارف بيحصل إيه من غير اتفاق يقدر يرفض، والقدرة دي مصدر القوة التفاوضية."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which preparation step is missing from 'decide your interests and your alternative'?",
+          "ar": "أي خطوة إعداد غائبة عن «حدد مصالحك وبديلك»؟",
+          "arz": "أنهي خطوة إعداد ناقصة من «حدد مصالحك وبديلك»؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Plan concessions that cost little and matter to the other side.",
+              "ar": "تخطيط تنازلات قليلة الكلفة وذات قيمة للطرف الآخر.",
+              "arz": "تخطيط تنازلات كلفتها قليلة وقيمتها للطرف التاني."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Choose a louder voice.",
+              "ar": "اختيار صوت أعلى.",
+              "arz": "اختيار صوت أعلى."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Avoid preparation.",
+              "ar": "تجنب الإعداد.",
+              "arz": "تجنب الإعداد."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Set no limit.",
+              "ar": "عدم تحديد حد.",
+              "arz": "ماتحددش حد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Concessions are the currency of the trade: they are how two interests get met while positions appear unchanged.",
+          "ar": "التنازلات هي عملة التبادل: بها تُلبى مصلحتان ويبدو الموقفان كما هما.",
+          "arz": "التنازلات هي عملة التبادل: بيها بتتلبى مصلحتين وبيبان الموقفين زي ما هما."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u5.l2.quiz",
+    "lessonId": "arabic.sec2.u5.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Leadership as a trust means what?",
+          "ar": "القيادة كأمانة تعني ماذا؟",
+          "arz": "القيادة كأمانة معناها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That the leader owns the resources.",
+              "ar": "أن القائد يملك الموارد.",
+              "arz": "إن القائد بيملك الموارد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That what is in the leader's hands belongs to others.",
+              "ar": "أن ما في يد القائد ملك لغيره.",
+              "arz": "إن اللي في إيد القائد ملك لغيره."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That rank is unnecessary.",
+              "ar": "أن الرتبة غير ضرورية.",
+              "arz": "إن الرتبة مش ضرورية."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "That decisions need no defence.",
+              "ar": "أن القرارات لا تحتاج دفاعًا.",
+              "arz": "إن القرارات مابتحتاجش دفاع."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Trust makes the leader an agent for others, which is why decisions must be defensible to those affected.",
+          "ar": "الأمانة تجعل القائد وكيلًا عن غيره، ولهذا يجب أن تكون القرارات قابلة للدفاع أمام المتأثرين.",
+          "arz": "الأمانة بتخلّي القائد وكيل عن غيره، وعشان كده القرارات لازم تكون قابلة للدفاع قدام المتأثرين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which behaviour destroys trust fastest?",
+          "ar": "أي سلوك يهدم الثقة أسرع؟",
+          "arz": "أنهي سلوك بيهد الثقة أسرع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Applying rules to some people and not others.",
+              "ar": "تطبيق القواعد على بعض الناس دون بعض.",
+              "arz": "تطبيق القواعد على ناس وناس لأ."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Holding a long meeting.",
+              "ar": "عقد اجتماع طويل.",
+              "arz": "عمل اجتماع طويل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Asking for a report.",
+              "ar": "طلب تقرير.",
+              "arz": "طلب تقرير."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Delegating a task.",
+              "ar": "تفويض مهمة.",
+              "arz": "تفويض مهمة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Selective rule application tells everyone that the rules are personal, and after that no instruction is credible.",
+          "ar": "تطبيق القواعد انتقائيًّا يخبر الجميع أن القواعد شخصية، وبعدها لا تعليمات موثوقة.",
+          "arz": "تطبيق القواعد بانتفاء يخبر الكل إن القواعد شخصية، وبعدها مفيش تعليمات موثوقة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is fairness tied to effectiveness?",
+          "ar": "لماذا يرتبط العدل بالفاعلية؟",
+          "arz": "ليه العدل مرتبط بالفاعلية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because fair leaders are nicer.",
+              "ar": "لأن القادة العادلين ألطف.",
+              "arz": "لأن القادة العادلين ألطف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because people follow credible instructions and slow down for those they distrust.",
+              "ar": "لأن الناس تتبع التعليمات الموثوقة وتبطئ مع من لا تثق به.",
+              "arz": "لأن الناس بتتبع التعليمات الموثوقة وبتباطأ مع اللي مش واثقة فيه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because fairness is required by law.",
+              "ar": "لأن القانون يفرض العدل.",
+              "arz": "لأن القانون بيفرض العدل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It is not tied to effectiveness.",
+              "ar": "غير مرتبط بالفاعلية.",
+              "arz": "مش مرتبط بالفاعلية."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Trust is the mechanism through which authority becomes action; without it more control is needed for less output.",
+          "ar": "الثقة هي الآلية التي تصبح بها السلطة فعلًا؛ وبدونها تُطلب رقابة أكثر لإنجاز أقل.",
+          "arz": "الثقة هي الآلية اللي بتبقى بيها السلطة فعل؛ ومن غيرها بنطلب رقابة أكتر لإنجاز أقل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u5.l3.quiz",
+    "lessonId": "arabic.sec2.u5.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Addressing an enemy directly in a poem of peace does what?",
+          "ar": "مخاطبة العدو مباشرة في قصيدة سلام تفعل ماذا؟",
+          "arz": "مخاطبة العدو على طول في قصيدة سلام بتعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It insults the enemy.",
+              "ar": "إنها تهين العدو.",
+              "arz": "هي بتهين العدو."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It grants the opponent the status of someone who can be spoken to.",
+              "ar": "إنها تمنح الخصم صفة من يمكن مخاطبته.",
+              "arz": "هي بتدي الخصم صفة إنه حد ممكن تتكلم معاه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It ends the poem early.",
+              "ar": "إنها تنهي القصيدة مبكرًا.",
+              "arz": "هي بتنتهي القصيدة بدري."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It has no effect.",
+              "ar": "لا أثر لها.",
+              "arz": "مالهاش أثر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The choice of listener carries an assumption about who deserves to be addressed, and that is part of the argument.",
+          "ar": "اختيار السامع يحمل افتراضًا عن من يستحق المخاطبة، وهذا جزء من الحجة.",
+          "arz": "اختيار السامع بيشيل افتراض عن مين يستحق المخاطبة، وده جزء من الحجة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does such a poem usually persuade?",
+          "ar": "كيف تقنع مثل هذه القصيدة عادةً؟",
+          "arz": "قصيدة زي دي بتقنع إزاي عادةً؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By listing statistics.",
+              "ar": "بسرد إحصاءات.",
+              "arz": "بسرد إحصاءات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "By setting images of destruction against images of building.",
+              "ar": "بمقابلة صور الخراب بصور البناء.",
+              "arz": "بمقابلة صور الخراب بصور البناء."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By quoting laws.",
+              "ar": "باقتباس القوانين.",
+              "arz": "باقتباس القوانين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "By avoiding imagery.",
+              "ar": "بتجنب الصور.",
+              "arz": "بتتجنب الصور."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Contrast makes the cost felt. Feeling is the route by which the conclusion becomes acceptable.",
+          "ar": "المقابلة تجعل الكلفة محسوسة، والشعور هو طريق قبول النتيجة.",
+          "arz": "المقابلة بتخلّي التكلفة محسوسة، والإحساس هو طريق قبول النتيجة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the best statement of the poet's purpose?",
+          "ar": "ما أفضل صياغة لغرض الشاعر؟",
+          "arz": "إيه أحسن صياغة لغرض الشاعر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To call for peace.",
+              "ar": "الدعوة إلى السلام.",
+              "arz": "الدعوة للسلام."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To make the cost of conflict felt so that peace appears as a need.",
+              "ar": "جعل كلفة الصراع محسوسة فيظهر السلام حاجة.",
+              "arz": "إنه يخلّي تكلفة الصراع محسوسة فيبان السلام حاجة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To describe a landscape.",
+              "ar": "وصف منظر طبيعي.",
+              "arz": "وصف منظر طبيعي."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "To praise the army.",
+              "ar": "مدح الجيش.",
+              "arz": "مدح الجيش."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The first is the title restated; the second states the route the poem takes and can be checked against its images.",
+          "ar": "الأولى إعادة للعنوان، والثانية تبيّن الطريق الذي تسلكه القصيدة ويمكن فحصها في صورها.",
+          "arz": "الأولى إعادة للعنوان، والتانية بتوضّح الطريق اللي القصيدة بتمشيه وممكن نفحصه في صورها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u6.l1.quiz",
+    "lessonId": "arabic.sec2.u6.l1",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What distinguishes an intellectual from an influencer?",
+          "ar": "ما الذي يميز المثقف عن المؤثر؟",
+          "arz": "إيه اللي بيميّز المثقف عن المؤثر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The platform used.",
+              "ar": "المنصة المستخدمة.",
+              "arz": "المنصة المستخدمة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The quality of the argument they can defend.",
+              "ar": "جودة الحجة التي يستطيع الدفاع عنها.",
+              "arz": "جودة الحجة اللي يقدر يدافع عنها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The length of the text.",
+              "ar": "طول النص.",
+              "arz": "طول النص."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The number of followers.",
+              "ar": "عدد المتابعين.",
+              "arz": "عدد المتابعين."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Platform and length are irrelevant to the distinction; evidence, limits and counter-argument are what count.",
+          "ar": "المنصة والطول لا علاقة لهما بالتمييز، والمعوّل على الدليل والحدود وحجة المخالف.",
+          "arz": "المنصة والطول ملهومش علاقة بالتمييز، والمعوّل على الدليل والحدود وحجة المخالف."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does speed change a writer's responsibility?",
+          "ar": "كيف تغيّر السرعة مسؤولية الكاتب؟",
+          "arz": "السرعة بتغيّر مسؤولية الكاتب إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It removes responsibility.",
+              "ar": "إنها تزيل المسؤولية.",
+              "arz": "هي بتشيل المسؤولية."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Verification must happen before publishing, so the writer carries the editorial function.",
+              "ar": "يجب أن يقع التثبت قبل النشر، فيحمل الكاتب الوظيفة التحريرية.",
+              "arz": "التثبت لازم يحصل قبل النشر، فالكاتب بيشيل الوظيفة التحريرية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It makes checking unnecessary.",
+              "ar": "إنها تجعل الفحص غير ضروري.",
+              "arz": "هي بتخلّي الفحص مش ضروري."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It transfers responsibility to readers.",
+              "ar": "إنها تنقل المسؤولية إلى القراء.",
+              "arz": "هي بتنقل المسؤولية للقراء."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "When there is no time between writing and publishing, the check has to move inside the writing.",
+          "ar": "حين لا يوجد وقت بين الكتابة والنشر يجب أن ينتقل الفحص إلى داخل الكتابة.",
+          "arz": "لما مفيش وقت بين الكتابة والنشر لازم الفحص يتنقل جوه الكتابة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which practice matches the lesson's rule?",
+          "ar": "أي ممارسة تناسب قاعدة الدرس؟",
+          "arz": "أنهي ممارسة تناسب قاعدة الدرس؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Share first, correct later if needed.",
+              "ar": "المشاركة أولًا والتصحيح لاحقًا إن لزم.",
+              "arz": "تشارك الأول وتصحح بعدين لو احتاج."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Name the source and separate what you know from what you think.",
+              "ar": "تسمية المصدر والفصل بين ما تعرفه وما تظنه.",
+              "arz": "تسمّي المصدر وتفصل اللي تعرفه عن اللي بتظنه."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Use a confident tone instead of evidence.",
+              "ar": "استخدام نبرة واثقة بدل الدليل.",
+              "arz": "تستخدم نبرة واثقة بدل الدليل."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Avoid mentioning sources.",
+              "ar": "تجنب ذكر المصادر.",
+              "arz": "تتجنب ذكر المصادر."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Naming the source and marking uncertainty is what makes a claim checkable by the reader.",
+          "ar": "تسمية المصدر وبيان عدم اليقين هما ما يجعل الدعوى قابلة للفحص من القارئ.",
+          "arz": "تسمية المصدر وبيان عدم اليقين هما اللي بيخلّوا الكلام ممكن القارئ يفحصه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u6.l2.quiz",
+    "lessonId": "arabic.sec2.u6.l2",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is culture as a practice rather than a possession?",
+          "ar": "أي مما يأتي ثقافة كممارسة لا كمقتنى؟",
+          "arz": "أنهي واحد ثقافة كممارسة مش كمقتنى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Owning a large library.",
+              "ar": "امتلاك مكتبة كبيرة.",
+              "arz": "امتلاك مكتبة كبيرة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Recognising a false choice in an advertisement.",
+              "ar": "تمييز اختيار زائف في إعلان.",
+              "arz": "تمييز اختيار زائف في إعلان."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Collecting rare editions.",
+              "ar": "جمع الطبعات النادرة.",
+              "arz": "جمع الطبعات النادرة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Displaying certificates.",
+              "ar": "عرض الشهادات.",
+              "arz": "عرض الشهادات."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A practice is something you can do with what you have read, which is what the lesson's claim needs.",
+          "ar": "الممارسة شيء تفعله بما قرأت، وهو ما تحتاجه دعوى الدرس.",
+          "arz": "الممارسة حاجة بتعملها باللي قريته، وهي اللي دعوى الدرس محتاجاها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which answer best supports 'culture is a tool for living'?",
+          "ar": "أي إجابة تدعم «الثقافة أداة للحياة» أفضل؟",
+          "arz": "أنهي إجابة بتدعم «الثقافة أداة للحياة» أحسن؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A list of ten authors.",
+              "ar": "قائمة بعشرة مؤلفين.",
+              "arz": "قايمة بعشرة مؤلفين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One text and what it enabled you to notice and say.",
+              "ar": "نص واحد وما أتاحه لك أن تلاحظه وتقوله.",
+              "arz": "نص واحد واللي أتاحه لك تلاحظه وتقوله."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A claim that culture is important.",
+              "ar": "دعوى أن الثقافة مهمة.",
+              "arz": "دعوى إن الثقافة مهمة."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "A quotation from a critic.",
+              "ar": "اقتباس من ناقد.",
+              "arz": "اقتباس من ناقد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A demonstrated use is evidence; a list and a claim are not, and a quotation only proves the critic spoke.",
+          "ar": "الاستخدام المُثبت دليل، أما القائمة والدعوى فليستا، والاقتباس يثبت أن الناقد قال فقط.",
+          "arz": "الاستخدام المُثبت دليل، أما القايمة والدعوى فمش كده، والاقتباس بيثبت إن الناقد قال بس."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the prestige move?",
+          "ar": "ما حركة الهيبة؟",
+          "arz": "إيه حركة الهيبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Giving evidence for a claim.",
+              "ar": "تقديم دليل على دعوى.",
+              "arz": "تقديم دليل على دعوى."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Using a famous name to end an argument instead of proving the claim.",
+              "ar": "استخدام اسم شهير لإنهاء الحجة بدل إثبات الدعوى.",
+              "arz": "استخدام اسم مشهور تقفل الحجة بدل إثبات الدعوى."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Comparing two positions.",
+              "ar": "مقارنة موقفين.",
+              "arz": "مقارنة موقفين."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Defining a term.",
+              "ar": "تعريف مصطلح.",
+              "arz": "تعريف مصطلح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Authority can support a claim but cannot substitute for the evidence that would make it true.",
+          "ar": "السلطة قد تسند دعوى ولا تحل محل الدليل الذي يجعلها صحيحة.",
+          "arz": "السلطة ممكن تسند دعوى وماتحلش محل الدليل اللي بيخلّيها صح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.sec2.u6.l3.quiz",
+    "lessonId": "arabic.sec2.u6.l3",
+    "title": {
+      "en": "Check your understanding",
+      "ar": "تحقق من فهمك",
+      "arz": "اتأكد إنك فهمت"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does a poem of estrangement create the feeling of distance?",
+          "ar": "كيف تخلق قصيدة الغربة الإحساس بالبعد؟",
+          "arz": "قصيدة الغربة بتعمل الإحساس بالبعد إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By describing one place in detail.",
+              "ar": "بوصف مكان واحد بتفصيل.",
+              "arz": "بوصف مكان واحد بتفصيل."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "By keeping two places present and moving between them.",
+              "ar": "بإبقاء مكانين حاضرين والانتقال بينهما.",
+              "arz": "بإبقاء مكانين حاضرين والانتقال بينهم."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By listing dates.",
+              "ar": "بسرد التواريخ.",
+              "arz": "بسرد التواريخ."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "By avoiding imagery.",
+              "ar": "بتجنب الصور.",
+              "arz": "بتتجنب الصور."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The tension comes from the movement between here and there, and the reader measures the distance with the speaker.",
+          "ar": "التوتر يأتي من الحركة بين هنا وهناك، ويقيس القارئ البعد مع المتكلم.",
+          "arz": "التوتر بييجي من الحركة بين هنا وهناك، والقارئ بيقيس البعد مع المتكلم."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which words carry the elegiac tone?",
+          "ar": "أي الكلمات تحمل النبرة الحانية؟",
+          "arz": "أنهي كلمات بتحمل النبرة الحانية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Street, window, house.",
+              "ar": "شارع، نافذة، بيت.",
+              "arz": "شارع، شباك، بيت."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Still, no longer, alone, if only.",
+              "ar": "ما زال، لم يعد، وحيدًا، ليت.",
+              "arz": "لسه، مابقاش، لوحده، يا ريت."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Bright, wide, open.",
+              "ar": "مشرق، واسع، مفتوح.",
+              "arz": "مضيء، واسع، مفتوح."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Fast, new, modern.",
+              "ar": "سريع، جديد، حديث.",
+              "arz": "سريع، جديد، حديث."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "These words mark loss and irreversibility, which is what makes the tone elegiac rather than descriptive.",
+          "ar": "هذه الكلمات تعلن الفقد واستحالة الرجوع، وهو ما يجعل النبرة حانية لا وصفية.",
+          "arz": "الكلمات دي بتعلن الفقد واستحالة الرجوع، وده اللي بيخلّي النبرة حانية مش وصفية."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What distinguishes nostalgia from self-pity in a reading?",
+          "ar": "ما الذي يميز الحنين عن الشجن على الذات في القراءة؟",
+          "arz": "إيه اللي بيميّز الحنين عن الشجن على الذات في القراية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Nothing; they are the same.",
+              "ar": "لا شيء؛ فهما واحد.",
+              "arz": "مفيش؛ الاتنين واحد."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Nostalgia keeps the place central; self-pity makes the speaker central.",
+              "ar": "الحنين يبقي المكان محوريًّا، والشجن على الذات يجعل المتكلم محوريًّا.",
+              "arz": "الحنين بيخلّي المكان محوري، والشجن على الذات بيخلّي المتكلم محوري."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Nostalgia is sadder.",
+              "ar": "الحنين أكثر حزنًا.",
+              "arz": "الحنين أحزن."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Self-pity is longer.",
+              "ar": "الشجن على الذات أطول.",
+              "arz": "الشجن على الذات أطول."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Which subject stays in the centre is the test, and it decides whether the poem is about a country or about a mood.",
+          "ar": "بقاء أي موضوع في المركز هو الاختبار، وهو ما يحدد هل القصيدة عن وطن أم عن مزاج.",
+          "arz": "بقاء أنهي موضوع في المركز هو الاختبار، وهو اللي بيحدد القصيدة عن وطن ولا عن مزاج."
+        }
+      }
+    ]
   }
 ]
