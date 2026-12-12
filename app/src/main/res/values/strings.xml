@@ -402,4 +402,45 @@
     <string name="progress_topic_practised_arz_two">%1$s of %2$s questions practised</string>
     <string name="progress_topic_practised_arz_few">%1$s of %2$s questions practised</string>
     <string name="progress_topic_practised_arz_other">%1$s of %2$s questions practised</string>
+
+    <!-- Challenges: timed challenge (FR-024) and topic mastery (FR-025). -->
+    <string name="challenge_timed_title">Timed challenge</string>
+    <string name="challenge_mastery_title">Topic mastery</string>
+    <string name="challenge_eyebrow">%1$s · %2$s</string>
+    <string name="challenge_timed_headline">%1$s timed challenge</string>
+    <string name="challenge_mastery_headline">Show the topic is yours</string>
+    <string name="challenge_entry_body_timed">Answer as many questions as you can before the clock runs out. The timer starts when you tap start and does not stop while you think.</string>
+    <string name="challenge_entry_body_mastery">A mastery challenge draws on every lesson in this topic. Pass it and the topic is marked mastered.</string>
+    <string name="challenge_rule_count">%1$s questions in this challenge</string>
+    <string name="challenge_rule_clock">%1$s on the clock</string>
+    <string name="challenge_rule_score">Your score is the answers you get right</string>
+    <string name="challenge_mastery_meter_label">Topic mastery</string>
+    <string name="challenge_mastery_entry_note">A mastery check has no clock. The questions come from every lesson in the topic.</string>
+    <string name="challenge_timing_note">The time left is always written in words and numbers, not only as a bar. With large text on, the clock gives you 1.5 times the time.</string>
+    <string name="challenge_mastery_clock_note">It takes about eight minutes, and there is no clock on this one, so you can think.</string>
+    <string name="challenge_start">Start challenge</string>
+    <string name="challenge_start_mastery">Start mastery challenge</string>
+    <string name="challenge_not_now">Not now</string>
+    <string name="challenge_question_of">Question %1$d of %2$d</string>
+    <string name="challenge_time_left">%1$s left</string>
+    <string name="challenge_next">Next question</string>
+    <string name="challenge_extra_time_on">Extra time on · 1.5× the clock</string>
+    <string name="challenge_result_correct">answers correct</string>
+    <string name="challenge_result_wrong">Wrong</string>
+    <string name="challenge_result_skipped">Skipped</string>
+    <string name="challenge_result_time_used">Time used</string>
+    <string name="challenge_result_time_taken">Time taken</string>
+    <string name="challenge_result_time_of_limit">%1$s of %2$s</string>
+    <string name="challenge_result_review">Review answers</string>
+    <string name="challenge_result_again">Try again</string>
+    <string name="challenge_done">Done</string>
+    <string name="challenge_back_to_topic">Back to the topic</string>
+    <string name="challenge_mastered_headline">%1$s is mastered</string>
+    <string name="challenge_mastered_body">You answered enough of the topic correctly to mark it mastered. It stays mastered, even if a later attempt goes worse.</string>
+    <string name="challenge_locked_headline">This challenge is locked</string>
+    <string name="challenge_locked_body">A timed challenge opens once %1$s has %2$d reviewed questions. It has %3$d so far.</string>
+    <string name="challenge_locked_reviewed">Reviewed questions</string>
+    <string name="challenge_locked_go">Go to the unit</string>
+    <string name="challenge_mastery_locked_headline">Mastery opens after the lessons</string>
+    <string name="challenge_mastery_locked_body">A topic is only checked once you have finished its lessons, so the challenge can draw on all of them.</string>
 </resources>
