@@ -1,49 +1,50 @@
-# Skills in this repository
+# EDUQUEST agent skill library
 
-What is installed, where it came from, and what was deliberately left out. `AGENTS.md` at the
-repository root is the instruction: read every skill here in full before working.
+This directory contains the curated specialist skill collection imported from three of Eyad's projects:
 
-## Installed (23 skills)
+- [Iqra](https://github.com/eyadmkv/quran) (repository description: `iqraa`)
+- [Masroofy](https://github.com/eyadmkv/masroofy)
+- [Tessera](https://github.com/eyadmkv/tessera)
 
-| Skill | Source | Licence | Why it is here |
-| --- | --- | --- | --- |
-| `mobile-design/` | davila7/claude-code-templates | MIT | Platform-neutral mobile design thinking: touch targets, thumb zones, gestures, performance habits. The principles. |
-| `mobile-android-design/` | wshobson/agents | MIT | The Material 3 and Compose expression of those principles. |
-| `android-development/` | dpconde/claude-android-skill | MIT | Architecture and project shape: MVVM, Room, modularization, version catalogues. Target shape, not the current tree. |
-| `motion-design/` | LottieFiles/motion-design-skill | MIT | Timing and easing tables, choreography, quality checklist. Read before any motion change. |
-| `interaction-design/` | wshobson/agents | MIT | Microinteraction patterns and the rules for press, toggle and scroll feedback. |
-| `visual-design-foundations/` | wshobson/agents | MIT | Colour systems, spacing, iconography, typography systems. |
-| `design-system-patterns/` | wshobson/agents | MIT | Tokens, theming architecture, component architecture. |
-| `accessibility-compliance/` | wshobson/agents | MIT | WCAG and mobile accessibility: what an icon-only bar owes TalkBack. |
-| `kotlin-coroutines-expert/` | sickn33/agentic-awesome-skills | MIT | Structured concurrency, Flow, error handling: how every screen gets its state. |
-| `android/` (13 skills) | android/skills (Google) | Apache-2.0 | See below. |
-| `app-store-screenshots/` | ParthJadhav/app-store-screenshots | MIT | Builds store screenshot decks: scaffolds a Next.js editor that sets captions, device frames and layered elements and exports at every required Play and App Store size. A tool, not a design opinion. |
+## Included skills
 
-Inside `skills/android/`, kept: `build-system/agp/agp-9-upgrade`, `devtools/android-cli`,
-`jetpack-compose/adaptive`, `jetpack-compose/jetpack-compose-performance`,
-`navigation/navigation-3`, `navigation/navigation-event`, `performance/anr-audit-and-fix`,
-`performance/r8-analyzer`, `profilers/android-profiler`, `security/android-intent-security`,
-`security/android-permissions-security`, `system/edge-to-edge`, `testing/testing-setup`.
+The merged collection contains **333 files across 23 skills**, including 13 selected Google Android skills.
 
-Each skill carries its own `SOURCE.md` with origin, URL, commit and licence, except the Google
-ones, which share `skills/android/SOURCE.md`.
+| Directory | Purpose |
+| --- | --- |
+| `accessibility-compliance/` | WCAG, TalkBack, touch targets, and mobile accessibility |
+| `android-development/` | Android project structure, Compose, Gradle, Room, and testing |
+| `android/` | Selected Google Android skills: Compose, navigation, performance, security, edge-to-edge, and testing |
+| `app-store-screenshots/` | Optional store screenshot editor/tooling and its isolated template |
+| `design-system-patterns/` | Design tokens, theming, and component architecture |
+| `interaction-design/` | Microinteractions, gesture feedback, and interface behavior |
+| `kotlin-coroutines-expert/` | Structured concurrency, Flow, and asynchronous error handling |
+| `mobile-android-design/` | Material 3 and Jetpack Compose design patterns |
+| `mobile-design/` | Platform-neutral mobile design principles |
+| `motion-design/` | Timing, easing, choreography, and motion quality |
+| `visual-design-foundations/` | Colour, spacing, iconography, and typography |
 
-## Left out, and why
+The shared files are identical across all three source repositories. The merged union also retains the two Android reference files present in Iqra and Masroofy but absent from Tessera. Original `SOURCE.md`, `LICENSE`, and attribution files are preserved.
 
-- **`mobile-ios-design`** (wshobson) was installed on request, then removed: this app is
-  Android-only, and HIG and SwiftUI guidance describes a platform this repository does not ship.
-- **Google's `skills/android/`, 31 of 44 removed**: camera, cars, tv, wear, xr, device-ai, the six
-  identity and credential skills, the three Play billing and policy skills, Glance widgets, the
-  XML-to-Compose migration, Ink, Cast, `security/android-jni-security` (no JNI here), and
-  `migration/ios-to-android`. None of them describes anything this app does, and a skill nobody
-  reads is noise that makes the ones that matter harder to find.
-- **`sickn33/agentic-awesome-skills`, all but one**: a catalogue of over ten thousand skills.
-  `android-dev` and `android-jetpack-compose-expert` duplicate the Google set and the
-  architecture skill less well; `android-ui-journey-testing` is a device-driven ADB harness,
-  flagged `risk: critical`, and there is no device in this workflow; the APK split-signing and
-  split-install audits assume split APKs, and this app ships one; `expo-ui-jetpack-compose`,
-  `docker-compose` and the rest are other platforms entirely.
-- **`wshobson/agents`, the other 179 skills**: backend, databases, kubernetes, web, React Native,
-  SEO and the rest are not this app.
-- **`davila7/claude-code-templates`' `scripts/mobile_audit.py`** is kept but not usable here: it
-  analyses React Native and Flutter sources.
+## How EDUQUEST agents should use this library
+
+1. Read EDUQUEST's root `AGENTS.md` and product documentation first.
+2. Select only skills relevant to the current task. Read the selected skill's `SKILL.md` and its relevant referenced material before applying it.
+3. Inspect scripts before executing them. Treat scripts and templates as tooling, not commands to run automatically.
+4. Verify version-sensitive guidance against EDUQUEST's actual Gradle, Kotlin, Android Gradle Plugin, Compose, and Android API versions before changing dependencies or adopting APIs.
+5. EDUQUEST's approved product requirements and root instructions take precedence. Never import another project's package IDs, release process, monetization, permissions, storage policy, or product assumptions.
+6. Do not add dependencies or copy templates solely because a skill mentions them. Use only what the current task needs.
+
+## EDUQUEST compatibility rules
+
+- Android 11 / API 30 remains the minimum supported platform.
+- Native Kotlin and Jetpack Compose remain the app stack; Material 3 / Material You expressive is the design direction.
+- Room and offline-first learning remain required.
+- English, Modern Standard Arabic, and Egyptian Arabic remain distinct supported language variants; Arabic layouts must be RTL-correct.
+- Privacy, child safety, content rights, and decisions in `DECISIONS.md` remain authoritative.
+- Some Google Android references describe newer Android Gradle Plugin or platform versions. Never upgrade the build system or minSdk just to match an example.
+- `app-store-screenshots/` is not part of the Android app. Use it only for a requested store-art task, in a scratch copy of its template.
+
+## Attribution
+
+Consult each skill's `SOURCE.md` and included licence file for its original source, pinned revision, and licence terms. Keep attribution and licence files intact when modifying or redistributing skill material.
