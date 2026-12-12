@@ -2238,5 +2238,1125 @@
         }
       }
     ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u7.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For the function x squared minus four x, where is it decreasing?",
+          "ar": "للدالة x تربيع ناقص 4x، أين تتناقص؟",
+          "arz": "للدالة x تربيع ناقص 4x، بتتناقص فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "For values of x greater than two",
+              "ar": "لقيم x أكبر من اثنين",
+              "arz": "لقيم x أكبر من اتنين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Everywhere",
+              "ar": "في كل مكان",
+              "arz": "في كل مكان"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "For values of x less than two",
+              "ar": "لقيم x أقل من اثنين",
+              "arz": "لقيم x أقل من اتنين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The derivative is two x minus four, negative below two.",
+          "ar": "المشتقة 2x ناقص 4 وسالبة تحت اثنين.",
+          "arz": "المشتقة 2x ناقص 4 وسالبة تحت اتنين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where can the rise of a function change into a fall?",
+          "ar": "أين يمكن أن يتحول صعود الدالة إلى هبوط؟",
+          "arz": "فين ممكن طلوع الدالة يتحول لنزول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "At the ends of the domain only",
+              "ar": "عند طرفي المجال فقط",
+              "arz": "عند طرفي المجال بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "At a critical point where the derivative is zero or absent",
+              "ar": "عند نقطة حرجة تنعدم فيها المشتقة أو تغيب",
+              "arz": "عند نقطة حرجة المشتقة فيها بتنعدم ولا بتغيب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "At the point where the function is largest",
+              "ar": "عند النقطة التي تكون فيها الدالة أكبر",
+              "arz": "عند النقطة اللي الدالة فيها أكبر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A change of direction needs a place where the derivative gives no sign.",
+          "ar": "تغير الاتجاه يحتاج موضعًا لا تعطي فيه المشتقة إشارة.",
+          "arz": "تغير الاتجاه محتاج موضع المشتقة مابتديش فيه إشارة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a sign table of the first derivative show?",
+          "ar": "ماذا يبين جدول إشارة المشتقة الأولى؟",
+          "arz": "جدول إشارة المشتقة الأولى بيبين إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Where the function rises and where it falls",
+              "ar": "أين تصعد الدالة وأين تهبط",
+              "arz": "فين الدالة بتطلع وفين بتنزل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The exact height of the curve",
+              "ar": "الارتفاع الدقيق للمنحنى",
+              "arz": "ارتفاع المنحنى بالظبط"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The area under the curve",
+              "ar": "المساحة تحت المنحنى",
+              "arz": "المساحة تحت المنحنى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The sign of the derivative is the direction of the curve.",
+          "ar": "إشارة المشتقة هي اتجاه المنحنى.",
+          "arz": "إشارة المشتقة هي اتجاه المنحنى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u7.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For x cubed minus three x, where are the critical points?",
+          "ar": "للدالة x تكعيب ناقص 3x، أين النقاط الحرجة؟",
+          "arz": "للدالة x تكعيب ناقص 3x، النقاط الحرجة فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "There are none",
+              "ar": "لا توجد",
+              "arz": "مافيش"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "At x equal to one and x equal to minus one",
+              "ar": "عند x يساوي واحد وx يساوي سالب واحد",
+              "arz": "عند x يساوي واحد وx يساوي سالب واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "At x equal to zero only",
+              "ar": "عند x يساوي صفر فقط",
+              "arz": "عند x يساوي صفر بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The derivative is three x squared minus three, which vanishes at both.",
+          "ar": "المشتقة 3x تربيع ناقص 3 وتنعدم عند الاثنين.",
+          "arz": "المشتقة 3x تربيع ناقص 3 وبتنعدم عند الاتنين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a positive second derivative at a critical point mean?",
+          "ar": "ماذا تعني مشتقة ثانية موجبة عند نقطة حرجة؟",
+          "arz": "مشتقة تانية موجبة عند نقطة حرجة معناها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The point is a local minimum",
+              "ar": "النقطة قيمة صغرى محلية",
+              "arz": "النقطة قيمة صغرى محلية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The point is a local maximum",
+              "ar": "النقطة قيمة عظمى محلية",
+              "arz": "النقطة قيمة عظمى محلية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The point is not critical",
+              "ar": "النقطة ليست حرجة",
+              "arz": "النقطة مش حرجة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A positive second derivative means the curve bends upward there.",
+          "ar": "المشتقة الثانية الموجبة تعني أن المنحنى يتقعر لأعلى هناك.",
+          "arz": "المشتقة التانية الموجبة معناها المنحنى بيتقعر لفوق هناك."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When the first derivative keeps its sign through a critical point, what follows?",
+          "ar": "عندما تحفظ المشتقة الأولى إشارتها عبر نقطة حرجة، ماذا يتبع؟",
+          "arz": "لما المشتقة الأولى تحافظ على إشارتها عبر نقطة حرجة، بيتبع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The point is a maximum",
+              "ar": "النقطة عظمى",
+              "arz": "النقطة عظمى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The point is a minimum",
+              "ar": "النقطة صغرى",
+              "arz": "النقطة صغرى"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The point is neither maximum nor minimum",
+              "ar": "النقطة ليست عظمى ولا صغرى",
+              "arz": "النقطة مش عظمى ولا صغرى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Without a change of sign the direction of the curve does not change.",
+          "ar": "بلا تغير في الإشارة لا يتغير اتجاه المنحنى.",
+          "arz": "من غير تغير في الإشارة اتجاه المنحنى مابيتغيرش."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u7.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where does a vertical asymptote occur?",
+          "ar": "أين يوجد مقارب رأسي؟",
+          "arz": "المقارب الرأسي بيوجد فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Where the denominator vanishes",
+              "ar": "حيث ينعدم المقام",
+              "arz": "حيث المقام بينعدم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Where the numerator vanishes",
+              "ar": "حيث ينعدم البسط",
+              "arz": "حيث البسط بينعدم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Where the curve crosses the y axis",
+              "ar": "حيث يقطع المنحنى محور y",
+              "arz": "حيث المنحنى بيقطع محور y"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A vanishing denominator sends the values away.",
+          "ar": "انعدام المقام يذهب بالقيم بعيدًا.",
+          "arz": "انعدام المقام بيوّدي القيم بعيد."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the second derivative add to the sketch?",
+          "ar": "ماذا تضيف المشتقة الثانية إلى الرسم؟",
+          "arz": "المشتقة التانية بتضيف إيه للرسم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The points where it crosses the axes",
+              "ar": "نقاط تقاطعه مع المحورين",
+              "arz": "نقاط تقاطعه مع المحورين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its symmetry only",
+              "ar": "تماثله فقط",
+              "arz": "تماثله بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The way the curve bends",
+              "ar": "طريقة تقعر المنحنى",
+              "arz": "طريقة تقعر المنحنى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Concavity is the information carried by the second derivative.",
+          "ar": "التقعر هو المعلومة التي تحملها المشتقة الثانية.",
+          "arz": "التقعر هو المعلومة اللي شايلاها المشتقة التانية."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is a sketch built from several separate facts?",
+          "ar": "لماذا يُبنى الرسم من حقائق منفصلة عدة؟",
+          "arz": "ليه الرسم بيتبنى من كذا حقيقة منفصلة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because the axes must be labelled twice",
+              "ar": "لأن المحورين يجب تعليمهما مرتين",
+              "arz": "لأن المحورين لازم يتعلموا مرتين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Each fact narrows the shape until only one curve fits",
+              "ar": "كل حقيقة تضيق الشكل حتى لا يبقى إلا منحنى واحد",
+              "arz": "كل حقيقة بتضيّق الشكل لحد ما يفضل منحنى واحد بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because drawing needs many colours",
+              "ar": "لأن الرسم يحتاج ألوانًا كثيرة",
+              "arz": "لأن الرسم محتاج ألوان كتير"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Intercepts, asymptotes, direction and bending together fix the curve.",
+          "ar": "التقاطعات والمقاربات والاتجاه والتقعر معًا تحدد المنحنى.",
+          "arz": "التقاطعات والمقاربات والاتجاه والتقعر مع بعض بيحددوا المنحنى."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l4.quiz",
+    "lessonId": "pure_mathematics.prep3.u7.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A rectangle has perimeter twenty. Which rectangle has the largest area?",
+          "ar": "مستطيل محيطه عشرون. أي مستطيل له أكبر مساحة؟",
+          "arz": "مستطيل محيطه عشرين. أنهي مستطيل ليه أكبر مساحة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The rectangle five by three",
+              "ar": "المستطيل خمسة في ثلاثة",
+              "arz": "المستطيل خمسة في تلاتة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The rectangle nine by one",
+              "ar": "المستطيل تسعة في واحد",
+              "arz": "المستطيل تسعة في واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The square with side five",
+              "ar": "المربع الذي ضلعه خمسة",
+              "arz": "المربع اللي ضلعه خمسة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The area is ten x minus x squared, largest at five.",
+          "ar": "المساحة 10x ناقص x تربيع وأكبرها عند خمسة.",
+          "arz": "المساحة 10x ناقص x تربيع وأكبرها عند خمسة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the first step in an optimisation problem?",
+          "ar": "ما الخطوة الأولى في مسألة تحسين؟",
+          "arz": "الخطوة الأولى في مسألة تحسين إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Guessing the answer",
+              "ar": "تخمين الجواب",
+              "arz": "تخمين الجواب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Writing the wanted quantity as a function of one variable",
+              "ar": "كتابة الكمية المطلوبة دالة في متغير واحد",
+              "arz": "كتابة الكمية المطلوبة دالة في متغير واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Drawing the curve at once",
+              "ar": "رسم المنحنى فورًا",
+              "arz": "رسم المنحنى على طول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The condition removes one variable and leaves one function.",
+          "ar": "الشرط يحذف متغيرًا ويترك دالة واحدة.",
+          "arz": "الشرط بيحذف متغير ويسيب دالة واحدة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why check the second derivative in an optimisation problem?",
+          "ar": "لماذا نتحقق من المشتقة الثانية في مسألة تحسين؟",
+          "arz": "ليه بنتحقق من المشتقة التانية في مسألة تحسين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To confirm the answer is the kind wanted, largest or smallest",
+              "ar": "لتأكيد أن الجواب من النوع المطلوب أكبر أو أصغر",
+              "arz": "لتأكيد إن الجواب من النوع المطلوب أكبر ولا أصغر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To find the intercepts",
+              "ar": "لإيجاد التقاطعات",
+              "arz": "عشان نلاقي التقاطعات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To remove the constant of integration",
+              "ar": "لحذف ثابت التكامل",
+              "arz": "عشان نشيل ثابت التكامل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A critical point may be either, and the second derivative decides.",
+          "ar": "النقطة الحرجة قد تكون أيهما، والمشتقة الثانية تحدد.",
+          "arz": "النقطة الحرجة ممكن تكون أيهم، والمشتقة التانية بتحدد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u8.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the integral of e raised to 2x with respect to x?",
+          "ar": "ما تكامل e أس 2x بالنسبة إلى x؟",
+          "arz": "تكامل e أس 2x بالنسبة لـx كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "e raised to 2x plus a constant",
+              "ar": "e أس 2x زائد ثابت",
+              "arz": "e أس 2x زائد ثابت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "e raised to 2x over two plus a constant",
+              "ar": "e أس 2x على اثنين زائد ثابت",
+              "arz": "e أس 2x على اتنين زائد ثابت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Two e raised to 2x plus a constant",
+              "ar": "اثنان e أس 2x زائد ثابت",
+              "arz": "اتنين e أس 2x زائد ثابت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Dividing by the derivative of the exponent is the rule.",
+          "ar": "القاعدة هي القسمة على مشتقة الأس.",
+          "arz": "القاعدة هي القسمة على مشتقة الأس."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the integral of one over x?",
+          "ar": "ما تكامل واحد على x؟",
+          "arz": "تكامل واحد على x كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The natural logarithm of the absolute value of x plus a constant",
+              "ar": "اللوغاريتم الطبيعي للقيمة المطلقة لـ x زائد ثابت",
+              "arz": "اللوغاريتم الطبيعي للقيمة المطلقة لـx زائد ثابت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x squared over two",
+              "ar": " x تربيع على اثنين",
+              "arz": " x تربيع على اتنين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Minus one over x squared",
+              "ar": "سالب واحد على x تربيع",
+              "arz": "سالب واحد على x تربيع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The reciprocal integrates to the logarithm.",
+          "ar": "مقلوب المتغير يكامل إلى اللوغاريتم.",
+          "arz": "مقلوب المتغير بيكامل للوغاريتم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does the constant of integration appear?",
+          "ar": "لماذا يظهر ثابت التكامل؟",
+          "arz": "ليه ثابت التكامل بيظهر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because integration is approximate",
+              "ar": "لأن التكامل تقريبي",
+              "arz": "علشان التكامل تقريبي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the function is not continuous",
+              "ar": "لأن الدالة غير متصلة",
+              "arz": "لأن الدالة مش متصلة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because many functions share the same derivative",
+              "ar": "لأن دوال كثيرة تشترك في المشتقة نفسها",
+              "arz": "لأن دوال كتير بتشترك في نفس المشتقة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "A constant vanishes on differentiation, so any constant fits.",
+          "ar": "الثابت يزول بالاشتقاق فأي ثابت يصلح.",
+          "arz": "الثابت بيزول بالاشتقاق فأي ثابت ينفع."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u8.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which method suits an integrand that contains a function and its derivative?",
+          "ar": "أي طريقة تلائم مقدارًا يشتمل على دالة ومشتقتها؟",
+          "arz": "أنهي طريقة تناسب مقدار فيه دالة ومشتقتها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Substitution",
+              "ar": "التعويض",
+              "arz": "التعويض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Integration by parts",
+              "ar": "التكامل بالأجزاء",
+              "arz": "التكامل بالأجزاء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Partial fractions",
+              "ar": "الكسور الجزئية",
+              "arz": "الكسور الجزئية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Substitution collapses the integrand into one variable.",
+          "ar": "التعويض يطوي المقدار في متغير واحد.",
+          "arz": "التعويض بيطوي المقدار في متغير واحد."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the integral of x times e raised to x by parts?",
+          "ar": "ما تكامل x في e أس x بالأجزاء؟",
+          "arz": "تكامل x في e أس x بالأجزاء كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "x squared e raised to x plus a constant",
+              "ar": " x تربيع e أس x زائد ثابت",
+              "arz": " x تربيع e أس x زائد ثابت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "e raised to x over x plus a constant",
+              "ar": "e أس x على x زائد ثابت",
+              "arz": "e أس x على x زائد ثابت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "e raised to x times x minus one plus a constant",
+              "ar": "e أس x في x ناقص واحد زائد ثابت",
+              "arz": "e أس x في x ناقص واحد زائد ثابت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Parts moves the derivative onto x, which then disappears.",
+          "ar": "الأجزاء تنقل الاشتقاق إلى x فيزول.",
+          "arz": "الأجزاء بتنقل الاشتقاق لـx فبيزول."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is done first with a fraction of polynomials?",
+          "ar": "ما الذي يُفعل أولًا بالكسر من كثيرات الحدود؟",
+          "arz": "بيعملوا إيه الأول بالكسر من كثيرات الحدود؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is multiplied by x",
+              "ar": "يُضرب في x",
+              "arz": "بيتضرب في x"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is broken into partial fractions",
+              "ar": "يُحلل إلى كسور جزئية",
+              "arz": "بيتحلل لكسور جزئية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is differentiated",
+              "ar": "يُشتق",
+              "arz": "بيتشتق"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Partial fractions turn one hard fraction into simple ones.",
+          "ar": "الكسور الجزئية تحول كسرًا صعبًا إلى كسور سهلة.",
+          "arz": "الكسور الجزئية بتحول كسر صعب لكسور سهلة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u8.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the definite integral of x squared from zero to one?",
+          "ar": "ما التكامل المحدد لـ x تربيع من صفر إلى واحد؟",
+          "arz": "التكامل المحدد لـx تربيع من صفر لواحد كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One",
+              "ar": "واحد",
+              "arz": "واحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Three",
+              "ar": "ثلاثة",
+              "arz": "تلاتة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One third",
+              "ar": "الثلث",
+              "arz": "التلث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The primitive is x cubed over three, which gives a third.",
+          "ar": "الدالة الأصلية x تكعيب على ثلاثة فتعطي الثلث.",
+          "arz": "الدالة الأصلية x تكعيب على تلاتة فبتدي التلث."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a definite integral give?",
+          "ar": "ماذا يعطي التكامل المحدد؟",
+          "arz": "التكامل المحدد بيدي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A derivative",
+              "ar": "مشتقة",
+              "arz": "مشتقة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A number, because the constant cancels",
+              "ar": "عددًا، لأن الثابت يزول",
+              "arz": "عدد، لأن الثابت بيزول"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A family of functions",
+              "ar": "عائلة من الدوال",
+              "arz": "عيلة من الدوال"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Two limits make the constant cancel out.",
+          "ar": "الحدان يجعلان الثابت يزول.",
+          "arz": "الحدين بيخلوا الثابت يزول."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens when the limits of a definite integral are exchanged?",
+          "ar": "ماذا يحدث عند تبادل حدي التكامل المحدد؟",
+          "arz": "بيحصل إيه لما حدي التكامل المحدد يتبادلوا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The value changes sign",
+              "ar": "تتغير الإشارة",
+              "arz": "الإشارة بتتغير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The value doubles",
+              "ar": "تتضاعف القيمة",
+              "arz": "القيمة بتتضاعف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Nothing changes",
+              "ar": "لا شيء يتغير",
+              "arz": "مفيش حاجة بتتغير"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Reversing the direction reverses the sign.",
+          "ar": "عكس الاتجاه يعكس الإشارة.",
+          "arz": "عكس الاتجاه بيعكس الإشارة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l4.quiz",
+    "lessonId": "pure_mathematics.prep3.u8.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the area under the line y equals x from zero to two?",
+          "ar": "ما المساحة تحت المستقيم y يساوي x من صفر إلى اثنين؟",
+          "arz": "المساحة تحت المستقيم y يساوي x من صفر لاتنين كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One",
+              "ar": "واحد",
+              "arz": "واحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Two",
+              "ar": "اثنان",
+              "arz": "اتنين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Four",
+              "ar": "أربعة",
+              "arz": "أربعة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "The integral of x gives x squared over two, which is two.",
+          "ar": "تكامل x يعطي x تربيع على اثنين أي اثنين.",
+          "arz": "تكامل x بيدي x تربيع على اتنين يعني اتنين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the area between y equals x and y equals x squared from zero to one?",
+          "ar": "ما المساحة بين y يساوي x وy يساوي x تربيع من صفر إلى واحد؟",
+          "arz": "المساحة بين y يساوي x وy يساوي x تربيع من صفر لواحد كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One sixth",
+              "ar": "السدس",
+              "arz": "السدس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One half",
+              "ar": "النصف",
+              "arz": "النص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One third",
+              "ar": "الثلث",
+              "arz": "التلث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The upper curve minus the lower integrates to a sixth.",
+          "ar": "المنحنى الأعلى ناقص الأدنى يكامل إلى السدس.",
+          "arz": "المنحنى الأعلى ناقص الأدنى بيكامل للسدس."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How are the limits found when two curves bound a region?",
+          "ar": "كيف توجد الحدود عندما يحد منحنيان منطقة؟",
+          "arz": "الحدود بتتوجد إزاي لما منحنيين يحدوا منطقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "By reading the y axis",
+              "ar": "بقراءة محور y",
+              "arz": "بقراءة محور y"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "By taking zero and one always",
+              "ar": "بأخذ صفر وواحد دائمًا",
+              "arz": "بأخذ صفر وواحد دايمًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "By solving their two equations together",
+              "ar": "بحل معادلتيهما معًا",
+              "arz": "بحل معادلتيهم مع بعض"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The meeting points of the curves are the limits.",
+          "ar": "نقطتا تقاطع المنحنيين هما الحدان.",
+          "arz": "نقطتي تقاطع المنحنيين هما الحدين."
+        }
+      }
+    ]
   }
 ]

@@ -990,5 +990,501 @@
       "reviewerIds": [],
       "reviewedAt": null
     }
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l1",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u7",
+    "sortOrder": 1,
+    "title": {
+      "en": "Increasing and decreasing functions",
+      "ar": "تزايد وتناقص الدوال",
+      "arz": "تزايد وتناقص الدوال"
+    },
+    "learningObjectives": {
+      "en": [
+        "Read the sign of the derivative as a direction."
+      ],
+      "ar": [
+        "يقرأ إشارة المشتقة كاتجاه."
+      ],
+      "arz": [
+        "بيقرا إشارة المشتقة كاتجاه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A function increases on an interval when its first derivative is positive there and decreases when it is negative, and the points where the derivative is zero or absent are the critical points that may separate the two. A sign table of the first derivative therefore tells the whole story of rise and fall without drawing the curve.",
+          "ar": "تتزايد الدالة على فترة إذا كانت مشتقتها الأولى موجبة فيها وتتناقص إذا كانت سالبة، والنقاط التي تنعدم فيها المشتقة أو تغيب هي النقاط الحرجة التي قد تفصل بين الحالتين. فجدول إشارة المشتقة الأولى يحكي قصة الصعود والهبوط كلها دون رسم المنحنى.",
+          "arz": "الدالة بتتزايد على فترة لو مشتقتها الأولى موجبة فيها وبتتناقص لو سالبة، والنقاط اللي المشتقة فيها بتنعدم ولا بتغيب هي النقاط الحرجة اللي ممكن تفصل بين الحالتين. فجدول إشارة المشتقة الأولى بيحكي قصة الطلوع والنزول كلها من غير رسم المنحنى."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A curve rises then falls. Explain what the sign of its first derivative must have done and where.",
+          "ar": "منحنى يصعد ثم يهبط. فسر ماذا فعلت إشارة مشتقته الأولى وأين.",
+          "arz": "منحنى بيطلع وبعدين بينزل. فسّر إشارة مشتقته الأولى عملت إيه وفين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The derivative is two x minus four, negative below two.",
+          "ar": "المشتقة 2x ناقص 4 وسالبة تحت اثنين.",
+          "arz": "المشتقة 2x ناقص 4 وسالبة تحت اتنين."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u7.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l2",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u7",
+    "sortOrder": 2,
+    "title": {
+      "en": "Maximum and minimum values",
+      "ar": "القيم العظمى والصغرى",
+      "arz": "القيم العظمى والصغرى"
+    },
+    "learningObjectives": {
+      "en": [
+        "Test a critical point and name it."
+      ],
+      "ar": [
+        "يختبر نقطة حرجة ويسميها."
+      ],
+      "arz": [
+        "بيختبر نقطة حرجة وبيسميها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "At a critical point the derivative is zero, and the first derivative test reads the sign before and after it: a change from positive to negative gives a local maximum, from negative to positive a local minimum, and no change gives neither. The second derivative test is quicker when it works: a negative second derivative at the point gives a maximum and a positive one gives a minimum.",
+          "ar": "عند النقطة الحرجة تنعدم المشتقة، ويقرأ اختبار المشتقة الأولى الإشارة قبلها وبعدها: فتغيرها من موجب إلى سالب يعطي قيمة عظمى محلية، ومن سالب إلى موجب قيمة صغرى، وعدم التغير لا يعطي شيئًا. واختبار المشتقة الثانية أسرع إذا صح: فسالبها عند النقطة يعطي عظمى وموجبها يعطي صغرى.",
+          "arz": "عند النقطة الحرجة المشتقة بتنعدم، واختبار المشتقة الأولى بيقرا الإشارة قبلها وبعدها: التغير من موجب لسالب بيدي قيمة عظمى محلية، ومن سالب لموجب صغرى، وعدم التغير مابيدي حاجة. واختبار المشتقة الثانية أسرع لو صح: سالبها عند النقطة بيدي عظمى وموجبها بيدي صغرى."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A function has a zero derivative at a point but no maximum or minimum there. Explain how that is possible.",
+          "ar": "لدالة مشتقة صفرية عند نقطة لكن لا عظمى ولا صغرى هناك. فسر كيف يكون ذلك.",
+          "arz": "دالة مشتقتها صفر عند نقطة بس مافيش عظمى ولا صغرى هناك. فسّر ده إزاي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The derivative is three x squared minus three, which vanishes at both.",
+          "ar": "المشتقة 3x تربيع ناقص 3 وتنعدم عند الاثنين.",
+          "arz": "المشتقة 3x تربيع ناقص 3 وبتنعدم عند الاتنين."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u7.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l3",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u7",
+    "sortOrder": 3,
+    "title": {
+      "en": "Studying a curve",
+      "ar": "دراسة المنحنيات",
+      "arz": "دراسة المنحنيات"
+    },
+    "learningObjectives": {
+      "en": [
+        "Collect the facts that let you draw a curve."
+      ],
+      "ar": [
+        "يجمع الحقائق التي تتيح رسم منحنى."
+      ],
+      "arz": [
+        "بيجمع الحقائق اللي بتخليك ترسم منحنى."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Studying a curve means collecting its intercepts with the axes, its symmetry, its asymptotes where the denominator vanishes or the values run away, the intervals of rise and fall from the first derivative, and the bending from the second, then joining these into one sketch. Each fact narrows the drawing, and the sketch should show every one of them.",
+          "ar": "دراسة المنحنى تعني جمع تقاطعاته مع المحورين وتماثله ومقارباته حيث ينعدم المقام أو تذهب القيم إلى ما لا نهاية، وفترات صعوده وهبوطه من المشتقة الأولى، وتقعرّه من الثانية، ثم جمع ذلك في رسم واحد. وكل حقيقة تضيق الرسم، وينبغي أن يظهر الرسم كل واحدة منها.",
+          "arz": "دراسة المنحنى معناها تجميع تقاطعاته مع المحورين وتماثله ومقارباته حيث المقام بينعدم ولا القيم بتروح لما لا نهاية، وفترات طلوعه ونزوله من المشتقة الأولى، وتقعرّه من التانية، وبعدين تجميع ده في رسم واحد. وكل حقيقة بتضيّق الرسم، والرسم لازم يبين كل واحدة منهم."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A curve is to be sketched and its equation has a denominator. Explain what you look for first and why.",
+          "ar": "منحنى يراد رسمه ومعادلته بها مقام. فسر ما تبحث عنه أولًا ولماذا.",
+          "arz": "منحنى عايزين نرسمه ومعادلته فيها مقام. فسّر بتدور على إيه الأول وليه."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "A vanishing denominator sends the values away.",
+          "ar": "انعدام المقام يذهب بالقيم بعيدًا.",
+          "arz": "انعدام المقام بيوّدي القيم بعيد."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u7.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l4",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u7",
+    "sortOrder": 4,
+    "title": {
+      "en": "Applications of maximum and minimum values",
+      "ar": "تطبيقات على القيم العظمى والصغرى",
+      "arz": "تطبيقات على القيم العظمى والصغرى"
+    },
+    "learningObjectives": {
+      "en": [
+        "Turn a word problem into one function and optimise it."
+      ],
+      "ar": [
+        "يحول مسألة كلامية إلى دالة واحدة ويحسنها."
+      ],
+      "arz": [
+        "بيحوّل مسألة كلامية لدالة واحدة وبيحسنها."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "Most optimisation problems ask for the largest area, the smallest cost or the shortest distance under a fixed condition. The method is to write the quantity wanted as a function of one variable by using the condition to remove the other, differentiate, solve for the critical point, and check with the second derivative that the answer is the kind asked for. The answer must then be read back in the units of the question.",
+          "ar": "أكثر مسائل التحسين تطلب أكبر مساحة أو أقل تكلفة أو أقصر مسافة تحت شرط ثابت. والطريقة أن تُكتب الكمية المطلوبة دالة في متغير واحد باستخدام الشرط لحذف الآخر، ثم تُشتق ويُحل لإيجاد النقطة الحرجة، ويُتحقق بالمشتقة الثانية أن الجواب من النوع المطلوب. ثم يُقرأ الجواب بوحدات المسألة.",
+          "arz": "أكتر مسائل التحسين بتطلب أكبر مساحة ولا أقل تكلفة ولا أقصر مسافة تحت شرط ثابت. والطريقة إن الكمية المطلوبة تتكتب دالة في متغير واحد باستخدام الشرط لحذف التاني، وبعدين تتشتق ويتحل عشان نلاقي النقطة الحرجة، ونتحقق بالمشتقة التانية إن الجواب من النوع المطلوب. وبعدين الجواب يتقرا بوحدات المسألة."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A rectangle has a perimeter of twenty and the area is to be largest. Explain the steps that lead to the answer.",
+          "ar": "مستطيل محيطه عشرون والمساحة مطلوبة أكبر ما يمكن. فسر الخطوات المؤدية إلى الجواب.",
+          "arz": "مستطيل محيطه عشرين والمساحة مطلوبة أكبر ما يمكن. فسّر الخطوات اللي بتوصل للجواب."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The area is ten x minus x squared, largest at five.",
+          "ar": "المساحة 10x ناقص x تربيع وأكبرها عند خمسة.",
+          "arz": "المساحة 10x ناقص x تربيع وأكبرها عند خمسة."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u7.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l1",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u8",
+    "sortOrder": 1,
+    "title": {
+      "en": "Integrating exponential and logarithmic functions",
+      "ar": "تكامل الدوال الأسية واللوغاريتمية",
+      "arz": "تكامل الدوال الأسية واللوغاريتمية"
+    },
+    "learningObjectives": {
+      "en": [
+        "Integrate the exponential and the reciprocal."
+      ],
+      "ar": [
+        "يكامل الأسية ومقلوب المتغير."
+      ],
+      "arz": [
+        "بيكامل الأسية ومقلوب المتغير."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The integral of e raised to a function is the same exponential divided by the derivative of the exponent, and the integral of one over x is the natural logarithm of the absolute value of x. Every such result carries a constant, and the constant disappears only when the integral is definite.",
+          "ar": "تكامل e أس دالة هو الأسية نفسها مقسومة على مشتقة الأس، وتكامل واحد على x هو اللوغاريتم الطبيعي للقيمة المطلقة لـ x. وكل نتيجة كهذه تحمل ثابتًا، والثابت يزول فقط إذا كان التكامل محددًا.",
+          "arz": "تكامل e أس دالة هو الأسية نفسها مقسومة على مشتقة الأس، وتكامل واحد على x هو اللوغاريتم الطبيعي للقيمة المطلقة لـx. وكل نتيجة زي دي بتشيل ثابت، والثابت بيزول بس لو التكامل محدد."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A quantity that loses a fixed fraction of itself every year is written as an exponential, and the total lost over a period is an integral of that exponential.",
+          "ar": "كمية تفقد نسبة ثابتة من نفسها كل عام تُكتب أسية، والمجموع المفقود على فترة تكامل لتلك الأسية.",
+          "arz": "كمية بتفقد نسبة ثابتة منها كل سنة بتتكتب أسية، والمجموع اللي بيروح على فترة تكامل للأسية دي."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Dividing by the derivative of the exponent is the rule.",
+          "ar": "القاعدة هي القسمة على مشتقة الأس.",
+          "arz": "القاعدة هي القسمة على مشتقة الأس."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u8.l1.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l2",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u8",
+    "sortOrder": 2,
+    "title": {
+      "en": "Methods of integration",
+      "ar": "طرق التكامل",
+      "arz": "طرق التكامل"
+    },
+    "learningObjectives": {
+      "en": [
+        "Choose a method that fits the integrand."
+      ],
+      "ar": [
+        "يختار طريقة تلائم المقدار المكامَل."
+      ],
+      "arz": [
+        "بيختار طريقة تناسب المقدار المكامَل."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "When the integrand contains a function and its derivative, substitute a new variable for the inner function and the integral simplifies. When it is a product of two different kinds, integrate by parts with the formula that moves the derivative from one factor to the other. When it is a fraction of polynomials, break it into partial fractions first.",
+          "ar": "حين يشتمل المقدار على دالة ومشتقتها نعوض بمتغير جديد عن الدالة الداخلية فيبسط التكامل. وحين يكون حاصل ضرب نوعين مختلفين نكامل بالأجزاء بالقاعدة التي تنقل الاشتقاق من عامل إلى الآخر. وحين يكون كسرًا من كثيرات حدود نحلله إلى كسور جزئية أولًا.",
+          "arz": "لما المقدار فيه دالة ومشتقتها بنعوض بمتغير جديد عن الدالة الداخلية فالتكامل يتبسط. ولما يكون حاصل ضرب نوعين مختلفين بنكامل بالأجزاء بالقاعدة اللي بتنقل الاشتقاق من عامل للتاني. ولما يكون كسر من كثيرات حدود بنحلله لكسور جزئية الأول."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A student meets the integral of two x times the cube of x squared plus one and notices that the first factor is the derivative of what is inside the bracket.",
+          "ar": "طالب يقابل تكامل 2x في تكعيب (x تربيع زائد واحد) ويلاحظ أن العامل الأول مشتقة ما داخل القوس.",
+          "arz": "طالب بيقابل تكامل 2x في تكعيب (x تربيع زائد واحد) وبياخد باله إن العامل الأول مشتقة اللي جوه القوس."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "Substitution collapses the integrand into one variable.",
+          "ar": "التعويض يطوي المقدار في متغير واحد.",
+          "arz": "التعويض بيطوي المقدار في متغير واحد."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u8.l2.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l3",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u8",
+    "sortOrder": 3,
+    "title": {
+      "en": "The definite integral",
+      "ar": "التكامل المحدد",
+      "arz": "التكامل المحدد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Evaluate a definite integral and know its properties."
+      ],
+      "ar": [
+        "يحسب تكاملًا محددًا ويعرف خواصه."
+      ],
+      "arz": [
+        "بيحسب تكامل محدد وبيعرف خواصه."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "A definite integral has two limits and gives a number, not a function, so the constant of integration cancels. It is evaluated by finding any primitive and subtracting its value at the lower limit from its value at the upper, and it equals zero when the two limits are equal and changes sign when they are exchanged.",
+          "ar": "للتكامل المحدد حدان ويعطي عددًا لا دالة، فيزول ثابت التكامل. ويُحسب بإيجاد أي دالة أصلية وطرح قيمتها عند الحد الأدنى من قيمتها عند الأعلى، ويساوي صفرًا إذا تساوى الحدان ويغير إشارته إذا تبادلا.",
+          "arz": "للتكامل المحدد حدين وبيدي عدد مش دالة، فثابت التكامل بيزول. وبيتحسب بإيجاد أي دالة أصلية وطرح قيمتها عند الحد الأدنى من قيمتها عند الأعلى، وبيساوي صفر لو الحدين اتساووا وبيغير إشارته لو اتبادلوا."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A swimming pool is filled at a rate that changes with time, and the water inside after two hours is the definite integral of that rate over those two hours.",
+          "ar": "حوض يُملأ بمعدل يتغير بالزمن، والماء داخله بعد ساعتين هو التكامل المحدد لهذا المعدل على الساعتين.",
+          "arz": "حوض بيتملي بمعدل بيتغير بالزمن، والماية اللي جواه بعد ساعتين هي التكامل المحدد للمعدل ده على الساعتين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The primitive is x cubed over three, which gives a third.",
+          "ar": "الدالة الأصلية x تكعيب على ثلاثة فتعطي الثلث.",
+          "arz": "الدالة الأصلية x تكعيب على تلاتة فبتدي التلث."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u8.l3.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l4",
+    "subjectId": "pure_mathematics",
+    "gradeId": "secondary-3",
+    "unitId": "pure_mathematics.prep3.u8",
+    "sortOrder": 4,
+    "title": {
+      "en": "Applications of the definite integral",
+      "ar": "تطبيقات على التكامل المحدد",
+      "arz": "تطبيقات على التكامل المحدد"
+    },
+    "learningObjectives": {
+      "en": [
+        "Use the integral to measure an area."
+      ],
+      "ar": [
+        "يستخدم التكامل لقياس مساحة."
+      ],
+      "arz": [
+        "بيستخدم التكامل لقياس مساحة."
+      ]
+    },
+    "estimatedDurationSeconds": 420,
+    "blocks": [
+      {
+        "id": "b1",
+        "type": "text",
+        "body": {
+          "en": "The definite integral of a positive function over an interval is the area between its curve and the axis over that interval. When two curves bound a region, the area is the integral of the upper curve minus the lower one between the two points where they meet, and the limits must be found by solving their equations together.",
+          "ar": "التكامل المحدد لدالة موجبة على فترة هو المساحة بين منحناها والمحور على تلك الفترة. وحين يحد منحنيان منطقة، تكون المساحة تكامل المنحنى الأعلى ناقص الأدنى بين نقطتي تقاطعهما، وتُوجد الحدود بحل معادلتيهما معًا.",
+          "arz": "التكامل المحدد لدالة موجبة على فترة هو المساحة بين منحناها والمحور على الفترة دي. ولما منحنيين يحدوا منطقة، المساحة تكامل المنحنى الأعلى ناقص الأدنى بين نقطتي تقاطعهم، والحدود بتتوجد بحل معادلتيهم مع بعض."
+        }
+      },
+      {
+        "id": "b2",
+        "type": "text",
+        "body": {
+          "en": "A plot of land is bounded by a straight path, the x axis and a wall at two, and its area is the definite integral of the line from zero to two.",
+          "ar": "قطعة أرض يحدها ممر مستقيم ومحور x وجدار عند اثنين، ومساحتها هي التكامل المحدد للمستقيم من صفر إلى اثنين.",
+          "arz": "قطعة أرض بيحدها ممر مستقيم ومحور x وحيطة عند اتنين، ومساحتها هي التكامل المحدد للمستقيم من صفر لاتنين."
+        }
+      },
+      {
+        "id": "b3",
+        "type": "callout",
+        "tone": "tip",
+        "body": {
+          "en": "The integral of x gives x squared over two, which is two.",
+          "ar": "تكامل x يعطي x تربيع على اثنين أي اثنين.",
+          "arz": "تكامل x بيدي x تربيع على اتنين يعني اتنين."
+        }
+      }
+    ],
+    "quizIds": [
+      "pure_mathematics.prep3.u8.l4.quiz"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewerIds": [],
+      "reviewedAt": null
+    }
   }
 ]
