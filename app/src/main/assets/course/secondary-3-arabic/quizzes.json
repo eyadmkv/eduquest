@@ -1,0 +1,974 @@
+[
+  {
+    "id": "arabic.prep3.u1.l1.quiz",
+    "lessonId": "arabic.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does an argumentative text support?",
+          "ar": "ماذا يدعم النص الحجاجي؟",
+          "arz": "النص الحجاجي بيدعم إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A claim, with reasons and evidence",
+              "ar": "رأيًا بأسباب وأدلة",
+              "arz": "رأي بأسباب وأدلة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A story, with characters",
+              "ar": "قصة بشخصيات",
+              "arz": "حكاية بشخصيات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A description, with images only",
+              "ar": "وصفًا بصور فقط",
+              "arz": "وصف بصور بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The whole text serves a claim that reasons and evidence must carry.",
+          "ar": "النص كله في خدمة رأي تحمله الأسباب والأدلة.",
+          "arz": "النص كله في خدمة رأي بيحملوه الأسباب والأدلة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u1.l2.quiz",
+    "lessonId": "arabic.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does a biographical text best show a figure qualities?",
+          "ar": "كيف يُظهر نص الترجمة صفات الشخصية بأفضل صورة؟",
+          "arz": "نص الترجمة بيوضح صفات الشخصية أحسن إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Through praise words only",
+              "ar": "بالكلمات المادحة فقط",
+              "arz": "بكلمات المدح بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Through the writer opinion of the reader",
+              "ar": "برأي الكاتب في القارئ",
+              "arz": "بكلام الكاتب عن القارئ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Through what the person did and how",
+              "ar": "من خلال ما فعله الشخص وكيف",
+              "arz": "من خلال اللي عمله الشخص وإزاي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Deeds and method carry the qualities; praise alone proves nothing.",
+          "ar": "الأفعال والمنهج تحمل الصفات، والمدح وحده لا يثبت شيئًا.",
+          "arz": "الأفعال والمنهج بيحملوا الصفات، والمدح لوحده مايثبتش حاجة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u1.l3.quiz",
+    "lessonId": "arabic.prep3.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is evidence rather than evaluation?",
+          "ar": "أي هذه دليل لا تقويم؟",
+          "arz": "أنهي واحد فيهم دليل مش تقويم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "No city can compare with it",
+              "ar": "لا مدينة تقارن بها",
+              "arz": "مفيش مدينة تتقارن بيها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A dated inscription found in the city",
+              "ar": "نقش مؤرخ وُجد في المدينة",
+              "arz": "نقش متأرّخ اتلقى في المدينة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The city is the most beautiful in the world",
+              "ar": "المدينة أجمل مدينة في العالم",
+              "arz": "المدينة أجمل مدينة في الدنيا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A dated inscription can be checked; praise cannot.",
+          "ar": "النقش المؤرخ يمكن التحقق منه، والمدح لا.",
+          "arz": "النقش المتأرّخ ينفع نتأكد منه، والمدح لأ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u1.l4.quiz",
+    "lessonId": "arabic.prep3.u1.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What holds the paragraphs of an expository text together?",
+          "ar": "ما الذي يربط فقرات النص التفسيري؟",
+          "arz": "إيه اللي بيربط فقرات النص التفسيري؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Links of cause and effect",
+              "ar": "روابط السبب والنتيجة",
+              "arz": "الروابط اللي بين السبب والنتيجة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Repeated adjectives",
+              "ar": "الصفات المكررة",
+              "arz": "الصفات اللي بتتكرر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Rhyming endings",
+              "ar": "النهايات المسجوعة",
+              "arz": "النهايات اللي على سجع واحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Explanation advances by stated causal links.",
+          "ar": "التفسير يتقدم بروابط سببية معلنة.",
+          "arz": "التفسير بيمشي بروابط سببية معلنة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u1.l5.quiz",
+    "lessonId": "arabic.prep3.u1.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should a reader ask of a text that states a value absolutely?",
+          "ar": "ماذا ينبغي أن يسأل القارئ نصًا يقرر قيمة مطلقة؟",
+          "arz": "القارئ لازم يسأل إيه نص بيقرر قيمة مطلقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Only whether it is beautifully written",
+              "ar": "فقط هل هو مكتوب بجمال",
+              "arz": "بس هل هو مكتوب بجمال"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Only the writer name",
+              "ar": "اسم الكاتب فقط",
+              "arz": "اسم الكاتب بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "What conditions it needs and what it leaves out",
+              "ar": "ما الشروط التي يحتاجها وما يسكت عنه",
+              "arz": "أنهي شروط محتاجها وإيه اللي بيسكت عنه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Absolute values need stated conditions and named exceptions.",
+          "ar": "القيم المطلقة تحتاج شروطًا معلنة واستثناءات مسماة.",
+          "arz": "القيم المطلقة محتاجة شروط معلنة واستثناءات مسمّاة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u2.l1.quiz",
+    "lessonId": "arabic.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did the revival school keep from the classical poem?",
+          "ar": "ماذا حافظت عليه مدرسة الإحياء من القصيدة القديمة؟",
+          "arz": "مدرسة الإحياء حافظت على إيه من القصيدة القديمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The absence of rhyme",
+              "ar": "غياب القافية",
+              "arz": "مفيش قافية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The single rhyme and the traditional structure",
+              "ar": "وحدة القافية والبناء التقليدي",
+              "arz": "قافية واحدة وبناء تقليدي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The free verse line",
+              "ar": "السطر الشعري الحر",
+              "arz": "السطر الحر في الشعر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "It restored the classical form and kept the single rhyme.",
+          "ar": "أعادت الشكل القديم وحافظت على القافية الواحدة.",
+          "arz": "رجّعت الشكل القديم وحافظت على القافية الواحدة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u2.l2.quiz",
+    "lessonId": "arabic.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which school insisted that a poem be one lived experience with unity of subject?",
+          "ar": "أي مدرسة أصرت على أن القصيدة تجربة معيشة واحدة ذات وحدة موضوع؟",
+          "arz": "أنهي مدرسة أصرّت إن القصيدة تجربة معيشة واحدة بوحدة موضوع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The Diwan school",
+              "ar": "مدرسة الديوان",
+              "arz": "جماعة الديوان"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The revival school",
+              "ar": "مدرسة الإحياء",
+              "arz": "جماعة الإحياء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The Mahjar school only",
+              "ar": "مدرسة المهاجر وحدها",
+              "arz": "مدرسة المهاجر لوحدها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The Diwan school made unity of experience its mark.",
+          "ar": "مدرسة الديوان جعلت وحدة التجربة علامتها.",
+          "arz": "مدرسة الديوان خلّت وحدة التجربة علامتها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u2.l3.quiz",
+    "lessonId": "arabic.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What replaced the single rhyme in the new poetry?",
+          "ar": "ما الذي حل محل القافية الواحدة في الشعر الجديد؟",
+          "arz": "إيه اللي حل محل القافية الواحدة في الشعر الجديد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A stricter rhyme",
+              "ar": "قافية أكثر صرامة",
+              "arz": "قافية أصعب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Prose paragraphs only",
+              "ar": "فقرات نثرية فقط",
+              "arz": "فقرات نثرية بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The free line",
+              "ar": "السطر الحر",
+              "arz": "الشكل الحر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The new poetry freed the line from a single rhyme.",
+          "ar": "الشعر الجديد حرر السطر من القافية الواحدة.",
+          "arz": "الشعر الجديد حرّر السطر من القافية الواحدة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u3.l1.quiz",
+    "lessonId": "arabic.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does a novel carry its meaning?",
+          "ar": "كيف تحمل الرواية معناها؟",
+          "arz": "الرواية بتحمل معناها إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Through the writer biography",
+              "ar": "بسيرة الكاتب",
+              "arz": "بحياة الكاتب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Through events, characters and their consequences",
+              "ar": "من خلال الأحداث والشخصيات ونتائجها",
+              "arz": "من خلال الأحداث والشخصيات ونتايجها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Through a stated thesis at the start",
+              "ar": "بأطروحة معلنة في البداية",
+              "arz": "بأطروحة معلنة في الأول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Meaning emerges from the built world, not from a stated lesson.",
+          "ar": "المعنى يظهر من العالم المبني لا من عبرة معلنة.",
+          "arz": "المعنى بيظهر من العالم المبني مش من عبرة معلنة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u3.l2.quiz",
+    "lessonId": "arabic.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a short story begin near the moment of change?",
+          "ar": "لماذا تبدأ القصة القصيرة قريبًا من لحظة التغير؟",
+          "arz": "ليه القصة القصيرة بتبدأ قريب من لحظة التغير؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To spend its short space on the incident that matters",
+              "ar": "لتنفق مساحتها القصيرة على الحادثة المهمة",
+              "arz": "عشان تنفق مساحتها القصيرة على الحادثة المهمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To hide the ending from the reader",
+              "ar": "لإخفاء النهاية عن القارئ",
+              "arz": "عشان تخبي النهاية عن القارئ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because background is forbidden",
+              "ar": "لأن الخلفية ممنوعة",
+              "arz": "عشان الخلفية ممنوعة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Compression puts the limited space where the change happens.",
+          "ar": "التكثيف يضع المساحة المحدودة حيث يحدث التغير.",
+          "arz": "التكثيف بيحط المساحة المحدودة حيث بيحصل التغير."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u4.l1.quiz",
+    "lessonId": "arabic.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does artistic unity require of every element?",
+          "ar": "ماذا تشترط الوحدة الفنية في كل عنصر؟",
+          "arz": "الوحدة الفنية بتشترط إيه في كل عنصر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That it is long enough",
+              "ar": "أن يكون طويلًا بما يكفي",
+              "arz": "إنه يبقى طويل كفاية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That it repeats the title",
+              "ar": "أن يكرر العنوان",
+              "arz": "إنه يكرر العنوان"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That it works towards the one effect of the work",
+              "ar": "أن يعمل نحو الأثر الواحد للعمل",
+              "arz": "إنه يشتغل نحو الأثر الواحد للعمل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Unity is served when every part works to one effect.",
+          "ar": "تتحقق الوحدة عندما يعمل كل جزء نحو أثر واحد.",
+          "arz": "الوحدة بتتحقق لما كل جزء يشتغل نحو أثر واحد."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u5.l1.quiz",
+    "lessonId": "arabic.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which hamza is dropped when it falls inside speech?",
+          "ar": "أي همزة تسقط إذا وقعت في وسط الكلام؟",
+          "arz": "أنهي همزة بتسقط لو وقعت في وسط الكلام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Both of them",
+              "ar": "كلتاهما",
+              "arz": "الاتنين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Hamzat al wasl",
+              "ar": "همزة الوصل",
+              "arz": "همزة الوصل، عشان بتسقط في النص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Hamzat al qat",
+              "ar": "همزة القطع",
+              "arz": "همزة القطع، عشان بتفضل في النص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Hamzat al wasl is pronounced only at the start.",
+          "ar": "همزة الوصل تُنطق في البداية فقط.",
+          "arz": "همزة الوصل بتتنطق في الأول بس."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u5.l2.quiz",
+    "lessonId": "arabic.prep3.u5.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the pattern of the active participle add to a root?",
+          "ar": "ماذا يضيف وزن اسم الفاعل إلى الجذر؟",
+          "arz": "وزن اسم الفاعل بيضيف إيه للجذر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The meaning of the doer",
+              "ar": "معنى الفاعل",
+              "arz": "معنى اللي بيعمل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The meaning of the place",
+              "ar": "معنى المكان",
+              "arz": "معنى المكان اللي بيحصل فيه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The meaning of intensity",
+              "ar": "معنى المبالغة",
+              "arz": "معنى التكثير"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Patterns carry fixed meanings on top of the root.",
+          "ar": "الأوزان تحمل معاني ثابتة فوق الجذر.",
+          "arz": "الأوزان بتحمل معاني ثابتة فوق الجذر."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u5.l3.quiz",
+    "lessonId": "arabic.prep3.u5.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does إن do to the parts of a nominal sentence?",
+          "ar": "ماذا تفعل إن بأجزاء الجملة الاسمية؟",
+          "arz": "إن بتعمل إيه في أجزاء الجملة الاسمية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It makes both parts accusative",
+              "ar": "تنصب الجزأين",
+              "arz": "بتنصب الجزأين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It changes nothing",
+              "ar": "لا تغير شيئًا",
+              "arz": "مابتغيرش حاجة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It makes the subject accusative and leaves the predicate nominative",
+              "ar": "تنصب المبتدأ وتبقي الخبر مرفوعًا",
+              "arz": "بتنصب المبتدأ وتبقي الخبر مرفوع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "إن is a verb like particle that works on the subject.",
+          "ar": "إن عامل يعمل عمل الفعل في المبتدأ.",
+          "arz": "إن عامل بيعمل عمل الفعل في المبتدأ."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u5.l4.quiz",
+    "lessonId": "arabic.prep3.u5.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What decides the marker of a case?",
+          "ar": "ما الذي يحدد علامة الإعراب؟",
+          "arz": "إيه اللي بيحدد علامة الإعراب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The tense of the verb",
+              "ar": "زمن الفعل",
+              "arz": "الزمن اللي فيه الفعل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The kind of noun, such as singular, dual or sound plural",
+              "ar": "نوع الاسم مفردًا أو مثنى أو جمعًا سالمًا",
+              "arz": "نوع الاسم مفرد ولا مثنى ولا جمع سالم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The length of the sentence",
+              "ar": "طول الجملة",
+              "arz": "عدد الكلمات اللي في الجملة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "Place decides the case, the kind of noun decides the marker.",
+          "ar": "الموقع يحدد الحالة والنوع يحدد العلامة.",
+          "arz": "الموقع بيحدد الحالة والنوع بيحدد العلامة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u5.l5.quiz",
+    "lessonId": "arabic.prep3.u5.l5",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which particle puts the present verb in the jussive?",
+          "ar": "أي أداة تجزم الفعل المضارع؟",
+          "arz": "أنهي أداة بتجزم الفعل المضارع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "لم",
+              "ar": "لم",
+              "arz": "لم، عشان بتجزم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "لن",
+              "ar": "لن",
+              "arz": "لن، عشان بتنصب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "أن",
+              "ar": "أن",
+              "arz": "أن، عشان بتنصب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The jussive follows لم and the prohibitive la.",
+          "ar": "الجزم بعد لم ولا الناهية.",
+          "arz": "الجزم بيجي بعد لم ولا الناهية."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u5.l6.quiz",
+    "lessonId": "arabic.prep3.u5.l6",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should a reader name first about a particle?",
+          "ar": "ما الذي ينبغي أن يسميه القارئ أولًا في الأداة؟",
+          "arz": "القارئ لازم يسمي إيه الأول في الأداة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its length",
+              "ar": "طولها",
+              "arz": "طولها كام"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The sentence meaning only",
+              "ar": "معنى الجملة فقط",
+              "arz": "معنى الجملة بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its group and then its effect",
+              "ar": "مجموعتها ثم عملها",
+              "arz": "مجموعتها وبعدين عملها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "Group first, effect second, is the order that prevents error.",
+          "ar": "المجموعة أولًا ثم العمل هو الترتيب الذي يمنع الخطأ.",
+          "arz": "المجموعة الأول وبعدين العمل هو الترتيب اللي بيمنع الغلط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "arabic.prep3.u5.l7.quiz",
+    "lessonId": "arabic.prep3.u5.l7",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How is the genitive of a diptote marked?",
+          "ar": "كيف تُعلم جر الممنوع من الصرف؟",
+          "arz": "إزاي بيتعرف جر الممنوع من الصرف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "With a damma",
+              "ar": "بالضمة",
+              "arz": "بضمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "With a fatha instead of a kasra",
+              "ar": "بالفتحة بدل الكسرة",
+              "arz": "بالفتحة مش بالكسرة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "With a kasra as usual",
+              "ar": "بالكسرة كالمعتاد",
+              "arz": "بالكسرة زي المعتاد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "b"
+        ],
+        "explanation": {
+          "en": "A diptote takes a fatha in the genitive and no tanwin.",
+          "ar": "الممنوع من الصرف يأخذ الفتحة في الجر ولا ينون.",
+          "arz": "الممنوع من الصرف بياخد الفتحة في الجر ومابيتنوّنش."
+        }
+      }
+    ]
+  }
+]
