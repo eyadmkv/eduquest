@@ -231,7 +231,7 @@ fun QuestsScreen(
                 Spacer(Modifier.height(Space.md))
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(
-                        AppIcons.Insights,
+                        AppIcons.Calendar,
                         contentDescription = null,
                         tint = MaterialTheme.colorScheme.secondary,
                         modifier = Modifier.size(16.dp),
@@ -320,23 +320,8 @@ fun QuestsScreen(
                         ),
                     ),
                 )
-                Spacer(Modifier.height(Space.md))
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(
-                        AppIcons.CheckCircle,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.size(16.dp),
-                    )
-                    Spacer(Modifier.width(Space.sm))
-                    Text(
-                        // Points are live now, so this line states where they live rather than
-                        // claiming none exist.
-                        stringResource(R.string.quests_points_recorded, state.recordedPoints),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
+                // The XP total lives on the level bar above. Repeating it here made one number
+                // look like two different facts.
             }
         }
     }

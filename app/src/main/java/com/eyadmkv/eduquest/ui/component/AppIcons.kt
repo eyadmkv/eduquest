@@ -90,6 +90,29 @@ object AppIcons {
     }
 
     /** Trophy: the Quests destination. */
+    /**
+     * A calendar page with a check: a run of consecutive days.
+     *
+     * A streak is days, not analytics, so it does not borrow the Progress bars. At 16dp a flame
+     * silhouette reads as a droplet, which is why this is a calendar with its two rings.
+     */
+    val Calendar: ImageVector = strokeIcon("Calendar") {
+        moveTo(4.5f, 6.5f)
+        lineTo(19.5f, 6.5f)
+        lineTo(19.5f, 20f)
+        lineTo(4.5f, 20f)
+        close()
+        moveTo(4.5f, 10.5f)
+        lineTo(19.5f, 10.5f)
+        moveTo(8.5f, 3.8f)
+        lineTo(8.5f, 7.6f)
+        moveTo(15.5f, 3.8f)
+        lineTo(15.5f, 7.6f)
+        moveTo(8.2f, 14.6f)
+        lineTo(10.6f, 17f)
+        lineTo(15.6f, 12f)
+    }
+
     val Trophy: ImageVector = strokeIcon("Trophy") {
         moveTo(7f, 4f)
         lineTo(17f, 4f)
