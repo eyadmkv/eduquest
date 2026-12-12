@@ -144,10 +144,10 @@ fun LessonScreen(
                         MetaLabel(
                             stringResource(
                                 R.string.lesson_read_time,
-                                pluralStringResource(
-                                    R.plurals.plurals_minutes,
+                                com.eyadmkv.eduquest.core.localization.MinuteText.of(
                                     minutes,
-                                    com.eyadmkv.eduquest.core.localization.Digits.of(minutes, state.contentLocale),
+                                    state.contentLocale,
+                                    androidx.compose.ui.platform.LocalContext.current.resources,
                                 ),
                             ),
                             icon = AppIcons.Info,

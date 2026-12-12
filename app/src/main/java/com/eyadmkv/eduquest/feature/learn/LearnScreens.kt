@@ -159,7 +159,12 @@ private fun SubjectCard(item: LearnSubject, contentLocale: String, onClick: () -
                 )
                 Spacer(Modifier.height(4.dp))
                 Text(
-                    pluralStringResource(R.plurals.subjects_progress, item.lessonCount, item.completed, item.lessonCount),
+                    pluralStringResource(
+                        R.plurals.subjects_progress,
+                        item.lessonCount,
+                        com.eyadmkv.eduquest.core.localization.Digits.of(item.completed, contentLocale),
+                        com.eyadmkv.eduquest.core.localization.Digits.of(item.lessonCount, contentLocale),
+                    ),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -262,7 +267,12 @@ fun SubjectDetailScreen(
                     )
                     Spacer(Modifier.height(2.dp))
                     Text(
-                        pluralStringResource(R.plurals.subjects_progress, state.total, state.completed, state.total),
+                        pluralStringResource(
+                            R.plurals.subjects_progress,
+                            state.total,
+                            com.eyadmkv.eduquest.core.localization.Digits.of(state.completed, state.contentLocale),
+                            com.eyadmkv.eduquest.core.localization.Digits.of(state.total, state.contentLocale),
+                        ),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
