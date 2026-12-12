@@ -1,0 +1,58 @@
+name: Android
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Assemble debug
+        run: ./gradlew :app:assembleDebug --stacktrace
+
+      # The unit tests also render every screen and fail on a plural mistake or an unlabelled
+      # clickable control, so this step is the design and accessibility gate as well as the logic
+      # gate.
+      - name: Unit tests and render captures
+        run: ./gradlew :app:testDebugUnitTest --stacktrace
+
+      - name: Lint
+        run: ./gradlew :app:lintDebug --stacktrace
+
+      - name: Release build with R8
+        run: ./gradlew :app:assembleRelease --stacktrace
+
+      - name: Upload render captures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-captures
+          path: app/build/screenshots/*.png
+          if-no-files-found: error
+
+      - name: Upload reports and release APK
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: |
+            app/build/reports/tests/testDebugUnitTest
+            app/build/reports/lint-results-debug.html
+            app/build/outputs/apk/release/*.apk
