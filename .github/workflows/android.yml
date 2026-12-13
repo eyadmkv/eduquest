@@ -196,18 +196,18 @@ jobs:
             # from outside it. Each shot takes a few hundred milliseconds, so the run covers the
             # splash and the first screen behind it.
             # The package is the debug one: the release id is what the signed APK uses, and
-            # starting that one from here starts nothing at all.
+            # starting that one from here starts nothing at all. It is written out on every line
+            # rather than held in a variable, because each line runs in its own shell.
             mkdir -p device-screens
-            pkg=com.eyadmkv.eduquest.debug
-            adb shell am force-stop $pkg
+            adb shell am force-stop com.eyadmkv.eduquest.debug
             adb shell rm -f /sdcard/launch.mp4 || true
             adb shell "screenrecord --time-limit 8 --bit-rate 12000000 /sdcard/launch.mp4" &
             sleep 1
-            adb shell monkey -p $pkg -c android.intent.category.LAUNCHER 1 || true
+            adb shell monkey -p com.eyadmkv.eduquest.debug -c android.intent.category.LAUNCHER 1 || true
             for i in $(seq -w 1 12); do adb exec-out screencap -p > "device-screens/splash-$i.png" || true; done
             sleep 4
             adb pull /sdcard/launch.mp4 device-screens/launch.mp4 || true
-            adb shell am force-stop $pkg
+            adb shell am force-stop com.eyadmkv.eduquest.debug || true
             ls -l device-screens || true
             # And the launcher itself, with the icon on it: home, then the app drawer, then a shot.
             adb shell input keyevent KEYCODE_HOME || true
