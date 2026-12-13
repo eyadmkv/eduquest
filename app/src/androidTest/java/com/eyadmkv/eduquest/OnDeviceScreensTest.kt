@@ -257,8 +257,8 @@ class OnDeviceScreensTest {
     fun everyScreenCanBeOpenedAndCaptured() {
         awaitContent()
         writeContentCounts()
-        ActivityScenario.launch(MainActivity::class.java).use {
-            waitForText("Home")
+        ActivityScenario.launch(MainActivity::class.java).use { scenario ->
+            ensureShell(scenario)
             // The home composes after the content is installed. With thirty packs that install
             // takes a while on an emulator, and the first picture was taken during the skeleton
             // twice; the wait is generous and it is not swallowed, because a skeleton filed as the
@@ -338,15 +338,34 @@ class OnDeviceScreensTest {
     }
 
     /** Scrolls the screen's list until the label is composed, so a lazy row can be tapped. */
-    private fun scrollUntilText(text: String, maxSwipes: Int = 10) {
+    private fun scrollUntilText(text: String, maxSwipes: Int = 10, fromEnd: Boolean = false) {
         repeat(maxSwipes) {
             if (compose.onAllNodes(hasText(text, substring = true)).fetchSemanticsNodes().isNotEmpty()) return
             runCatching {
-                compose.onAllNodes(hasScrollAction())[0].performTouchInput { swipeUp() }
+                val lists = compose.onAllNodes(hasScrollAction()).fetchSemanticsNodes()
+                val index = if (fromEnd) lists.size - 1 else 0
+                compose.onAllNodes(hasScrollAction())[index].performTouchInput { swipeUp() }
             }
             compose.waitForIdle()
             Thread.sleep(150)
         }
+    }
+
+
+    /**
+     * Gets back to the shell before a walk starts.
+     *
+     * These walks share one app: a test that leaves the app inside a lesson or a practice leaves
+     * a full-screen route with no bottom bar, and the next walk then waits for a nav label that
+     * is not on screen. Backing out of it is what a learner would do.
+     */
+    private fun ensureShell(scenario: ActivityScenario<MainActivity>) {
+        repeat(3) {
+            if (compose.onAllNodesWithText("Home").fetchSemanticsNodes().isNotEmpty()) return
+            runCatching { waitForText("Home", timeoutMs = 6_000) }
+            if (compose.onAllNodesWithText("Home").fetchSemanticsNodes().isEmpty()) pressBack(scenario)
+        }
+        waitForText("Home")
     }
 
     /** The system back gesture, which is how a learner leaves a full-screen lesson. */
@@ -381,7 +400,7 @@ class OnDeviceScreensTest {
         // that never arrives. This is the order the other walks in this class already use.
         awaitContent()
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
-            waitForText("Home")
+            ensureShell(scenario)
 
             // The interface, in Arabic, through the language rows. The screen keeps its scroll
             // position between visits, so it is taken to the top before its first row is waited on.
@@ -404,9 +423,13 @@ class OnDeviceScreensTest {
             tapText("المرحلة", exact = true)
             waitForText("المرحلة الثانوية")
             tapText("المرحلة الثانوية", last = true)
-            waitForText("الصف الثالث الثانوي")
-            tapText("الصف الثالث الثانوي", last = true)
-            Thread.sleep(800)
+            // The sheet's grade rows carry the short title ("الصف الثالث"), not the full one, and
+            // the stage's three grades are listed below the stages, so the sheet is scrolled to
+            // reach them.
+            scrollUntilText("الصف الثالث", fromEnd = true)
+            waitForText("الصف الثالث")
+            tapText("الصف الثالث", exact = true, last = true)
+            Thread.sleep(1200)
 
             // The lesson the pictures are about, and its own practice.
             val lesson = runBlocking {
