@@ -1,6 +1,7 @@
 package com.eyadmkv.eduquest.feature.settings
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.ui.semantics.Role
@@ -73,6 +74,7 @@ fun SettingsScreen(
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     var showReset by remember { mutableStateOf(false) }
+    var showStageSheet by remember { mutableStateOf(false) }
 
     if (state.hasError) {
         com.eyadmkv.eduquest.core.designsystem.component.ErrorState(
@@ -104,275 +106,151 @@ fun SettingsScreen(
         item {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 IconButton(onClick = onBack, modifier = Modifier.size(48.dp)) {
+                    // An arrow, not a chevron: the owner's correction to the drawn direction.
                     Icon(AppIcons.ArrowBack, contentDescription = stringResource(R.string.cd_back))
                 }
             }
             ScreenHeader(title = stringResource(R.string.settings_title))
         }
 
-        item { SectionHeader(stringResource(R.string.settings_language)) }
-        items(AppLanguage.ALL, key = { it.tag }) { language ->
-            SettingRow(
-                title = stringResource(language.labelResId),
-                subtitle = stringResource(language.descriptionResId),
-                selected = state.language == language,
-                onClick = {
-                    viewModel.setLanguage(language)
-                    onPreferencesChanged()
-                },
-            )
-        }
-
-        item { SectionHeader(stringResource(R.string.settings_learning)) }
+        // Language stays on the page as rows. The chosen one is marked with the tick and a quiet
+        // tint, never a filled slab: the row is a choice, not a banner.
+        item { SettingsSectionHeader(stringResource(R.string.settings_language), AppIcons.Book) }
         item {
-            EduCard {
-                Text(
-                    stringResource(R.string.settings_stage),
-                    style = MaterialTheme.typography.labelMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                Spacer(Modifier.height(Space.sm))
-                state.stages.forEach { stage ->
-                    val selected = stage.id == state.stageId
-                    Row(
-                        Modifier
-                            .fillMaxWidth()
-                            .clip(RoundedCornerShape(Radius.button))
-                            .clickable { viewModel.setStage(stage.id); onPreferencesChanged() }
-                            .padding(vertical = Space.sm),
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Text(
-                            stage.title.resolve(state.contentLocale),
-                            style = MaterialTheme.typography.bodyLarge,
-                            color = MaterialTheme.colorScheme.onSurface,
-                            modifier = Modifier.weight(1f),
-                        )
-                        if (selected) {
-                            Icon(
-                                AppIcons.Check,
-                                contentDescription = null,
-                                tint = MaterialTheme.colorScheme.primary,
-                                modifier = Modifier.size(18.dp),
-                            )
-                        }
-                    }
+            SettingsCard {
+                AppLanguage.ALL.forEachIndexed { index, language ->
+                    if (index > 0) Hairline()
+                    SettingsRow(
+                        icon = AppIcons.Book,
+                        title = stringResource(language.labelResId),
+                        supporting = stringResource(language.descriptionResId),
+                        selected = state.language == language,
+                        tick = state.language == language,
+                        onClick = {
+                            viewModel.setLanguage(language)
+                            onPreferencesChanged()
+                        },
+                    )
                 }
-                Spacer(Modifier.height(Space.sm))
-                Hairline()
-                Spacer(Modifier.height(Space.sm))
-                Text(
-                    stringResource(R.string.settings_grade),
-                    style = MaterialTheme.typography.labelMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-                Spacer(Modifier.height(Space.sm))
-                state.grades.chunked(3).forEach { row ->
-                    Row(horizontalArrangement = Arrangement.spacedBy(Space.sm)) {
-                        row.forEach { grade ->
-                            val selected = grade.id == state.gradeId
-                            Box(
-                                Modifier
-                                    .clip(RoundedCornerShape(Radius.button))
-                                    .background(
-                                        if (selected) MaterialTheme.colorScheme.primaryContainer
-                                        else MaterialTheme.colorScheme.surfaceContainerLow,
-                                    )
-                                    .semantics(mergeDescendants = true) {}
-                                    .selectable(
-                                        selected = selected,
-                                        role = Role.RadioButton,
-                                    ) {
-                                        viewModel.setStageAndGrade(grade.stageId, grade.id)
-                                        onPreferencesChanged()
-                                    }
-                                    .padding(horizontal = Space.md, vertical = Space.sm),
-                            ) {
-                                Text(
-                                    grade.shortTitle.resolve(state.contentLocale),
-                                    style = MaterialTheme.typography.labelLarge,
-                                    color = if (selected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurface,
-                                )
-                            }
-                        }
-                    }
-                    Spacer(Modifier.height(Space.sm))
-                }
-                Spacer(Modifier.height(Space.xs))
-                Text(
-                    stringResource(R.string.settings_change_grade_note),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
             }
         }
 
-        if (state.availableSubjects.isNotEmpty()) {
-            item {
-                EduCard {
-                    Text(
-                        stringResource(R.string.settings_subjects),
-                        style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                    Spacer(Modifier.height(Space.sm))
+        item { SettingsSectionHeader(stringResource(R.string.settings_learning), AppIcons.Insights) }
+        item {
+            SettingsCard {
+                // Stage and grade are one choice with two parts, so they open one sheet.
+                SettingsRow(
+                    icon = AppIcons.Calendar,
+                    title = stringResource(R.string.settings_stage),
+                    supporting = stageAndGrade(state),
+                    chevron = true,
+                    onClick = { showStageSheet = true },
+                )
+                if (state.availableSubjects.isNotEmpty()) {
+                    Hairline()
                     state.availableSubjects.forEach { subject ->
                         val checked = subject.id in state.selectedSubjects
-                        Row(
-                            // The whole row is the switch. A bare Switch node has no name, so a
-                            // screen reader would read "switch, off" without saying which subject.
-                            Modifier
-                                .fillMaxWidth()
-                                .semantics(mergeDescendants = true) {}
-                                .toggleable(
-                                    value = checked,
-                                    role = Role.Switch,
-                                    onValueChange = { value ->
-                                        viewModel.toggleSubject(subject.id, value)
-                                        onPreferencesChanged()
-                                    },
-                                )
-                                .padding(vertical = Space.sm),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            Text(
-                                subject.title.resolve(state.contentLocale),
-                                style = MaterialTheme.typography.bodyLarge,
-                                color = MaterialTheme.colorScheme.onSurface,
-                                modifier = Modifier.weight(1f),
-                            )
-                            Switch(checked = checked, onCheckedChange = null)
-                        }
+                        SettingsRow(
+                            icon = AppIcons.CheckCircle,
+                            title = subject.title.resolve(state.contentLocale),
+                            supporting = null,
+                            selected = checked,
+                            tick = checked,
+                            onClick = {
+                                viewModel.toggleSubject(subject.id, !checked)
+                                onPreferencesChanged()
+                            },
+                        )
                     }
                 }
             }
         }
 
-        item { SectionHeader(stringResource(R.string.settings_content)) }
+        item { SettingsSectionHeader(stringResource(R.string.settings_content), AppIcons.Inventory) }
         item {
-            EduCard(onClick = onOpenPacks) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(
-                        AppIcons.Inventory,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.size(20.dp),
-                    )
-                    Spacer(Modifier.width(Space.md))
-                    Column(Modifier.weight(1f)) {
-                        Text(
-                            stringResource(R.string.settings_content_packs),
-                            style = MaterialTheme.typography.titleSmall,
-                            color = MaterialTheme.colorScheme.onSurface,
-                        )
-                        Text(
-                            "${state.packs.size}",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
-                    }
-                    Icon(
-                        AppIcons.ArrowForward,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.size(18.dp),
-                    )
-                }
+            SettingsCard {
+                SettingsRow(
+                    icon = AppIcons.Inventory,
+                    title = stringResource(R.string.settings_content_packs),
+                    supporting = state.packs.size.toString(),
+                    chevron = true,
+                    onClick = onOpenPacks,
+                )
                 if (state.hasSampleContent) {
-                    Spacer(Modifier.height(Space.sm))
+                    Hairline()
                     Text(
                         stringResource(R.string.settings_sample_notice),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(horizontal = Space.lg, vertical = Space.md),
                     )
                 }
             }
         }
 
-        item { SectionHeader(stringResource(R.string.settings_about)) }
+        item { SettingsSectionHeader(stringResource(R.string.settings_privacy), AppIcons.Lock) }
         item {
-            EduCard(onClick = onOpenAbout) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(
-                        AppIcons.Info,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.size(20.dp),
-                    )
-                    Spacer(Modifier.width(Space.md))
-                    Column(Modifier.weight(1f)) {
-                        Text(
-                            stringResource(R.string.about_title),
-                            style = MaterialTheme.typography.titleSmall,
-                            color = MaterialTheme.colorScheme.onSurface,
-                        )
-                        Text(
-                            stringResource(R.string.about_settings_subtitle),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
-                    }
-                    Icon(
-                        AppIcons.ArrowForward,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.size(18.dp),
-                    )
-                }
-            }
-        }
-
-        item { SectionHeader(stringResource(R.string.settings_privacy)) }
-        item {
-            EduCard {
+            SettingsCard {
                 Text(
                     stringResource(R.string.settings_privacy_note),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.padding(horizontal = Space.lg, vertical = Space.md),
                 )
-                Spacer(Modifier.height(Space.md))
-                Row(
-                    Modifier
-                        .fillMaxWidth()
-                        .clip(RoundedCornerShape(Radius.button))
-                        .clickable { showReset = true }
-                        .padding(vertical = Space.sm),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Icon(
-                        AppIcons.Delete,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.error,
-                        modifier = Modifier.size(18.dp),
-                    )
-                    Spacer(Modifier.width(Space.sm))
-                    Text(
-                        stringResource(R.string.settings_reset),
-                        style = MaterialTheme.typography.bodyLarge,
-                        color = MaterialTheme.colorScheme.error,
-                    )
-                }
+                Hairline()
+                SettingsRow(
+                    icon = AppIcons.Delete,
+                    title = stringResource(R.string.settings_reset),
+                    supporting = null,
+                    tint = MaterialTheme.colorScheme.error,
+                    chevron = true,
+                    onClick = { showReset = true },
+                )
             }
         }
 
+        item { SettingsSectionHeader(stringResource(R.string.settings_about), AppIcons.Info) }
         item {
-            EduCard {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(
-                        AppIcons.Info,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                        modifier = Modifier.size(18.dp),
-                    )
-                    Spacer(Modifier.width(Space.sm))
-                    Text(
-                        stringResource(R.string.settings_about),
-                        style = MaterialTheme.typography.titleSmall,
-                        color = MaterialTheme.colorScheme.onSurface,
-                    )
-                }
-                Spacer(Modifier.height(Space.xs))
-                MetaLabel(stringResource(R.string.settings_version, state.versionName))
+            SettingsCard {
+                SettingsRow(
+                    icon = AppIcons.Info,
+                    title = stringResource(R.string.about_title),
+                    supporting = stringResource(R.string.settings_version, state.versionName),
+                    chevron = true,
+                    onClick = onOpenAbout,
+                )
+            }
+        }
+    }
+
+    if (showStageSheet) {
+        @OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+        com.eyadmkv.eduquest.core.designsystem.component.EduPickerSheet(
+            title = stringResource(R.string.settings_stage),
+            onDismiss = { showStageSheet = false },
+        ) {
+            state.stages.forEach { stage ->
+                val stageSelected = stage.id == state.stageId
+                com.eyadmkv.eduquest.core.designsystem.component.EduPickerRow(
+                    label = stage.title.resolve(state.contentLocale),
+                    selected = stageSelected,
+                    onClick = {
+                        viewModel.setStage(stage.id)
+                        onPreferencesChanged()
+                    },
+                )
+            }
+            Hairline()
+            state.grades.forEach { grade ->
+                com.eyadmkv.eduquest.core.designsystem.component.EduPickerRow(
+                    label = grade.shortTitle.resolve(state.contentLocale),
+                    selected = grade.id == state.gradeId,
+                    onClick = {
+                        viewModel.setStageAndGrade(grade.stageId, grade.id)
+                        onPreferencesChanged()
+                        showStageSheet = false
+                    },
+                )
             }
         }
     }
@@ -746,5 +624,122 @@ private fun Badge(text: String, container: androidx.compose.ui.graphics.Color, c
             .padding(horizontal = Space.md, vertical = 3.dp),
     ) {
         Text(text, style = MaterialTheme.typography.labelSmall, color = content)
+    }
+}
+
+/** The stage and the grade as one supporting line, because they are one choice. */
+@Composable
+private fun stageAndGrade(state: SettingsState): String {
+    val stage = state.stages.firstOrNull { it.id == state.stageId }
+        ?.title?.resolve(state.contentLocale).orEmpty()
+    val grade = state.grades.firstOrNull { it.id == state.gradeId }
+        ?.shortTitle?.resolve(state.contentLocale).orEmpty()
+    return listOf(stage, grade).filter { it.isNotEmpty() }.joinToString(" · ")
+}
+
+/** A section label with the small mark that says what the group is about. */
+@Composable
+private fun SettingsSectionHeader(title: String, icon: androidx.compose.ui.graphics.vector.ImageVector) {
+    Row(
+        Modifier.fillMaxWidth().padding(top = Space.sm),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(
+            icon,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.secondary,
+            modifier = Modifier.size(16.dp),
+        )
+        Spacer(Modifier.width(Space.sm))
+        Text(
+            title,
+            style = MaterialTheme.typography.labelMedium,
+            color = MaterialTheme.colorScheme.secondary,
+        )
+    }
+}
+
+/** One group of rows, divided by hairlines rather than by separate cards per row. */
+@Composable
+private fun SettingsCard(content: @Composable androidx.compose.foundation.layout.ColumnScope.() -> Unit) {
+    androidx.compose.foundation.layout.Column(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(Radius.card))
+            .background(MaterialTheme.colorScheme.surface)
+            .then(
+                Modifier.border(
+                    1.dp,
+                    MaterialTheme.colorScheme.outlineVariant.copy(alpha = 0.5f),
+                    RoundedCornerShape(Radius.card),
+                ),
+            ),
+        content = content,
+    )
+}
+
+/**
+ * A settings row: a tinted round icon, a bold label, an optional quiet supporting line, and at most
+ * one trailing mark. A selected row is marked with a tick and the label in the accent colour; it is
+ * never filled, because a filled row outweighs every other row on the screen.
+ */
+@Composable
+private fun SettingsRow(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    title: String,
+    supporting: String?,
+    onClick: () -> Unit,
+    selected: Boolean = false,
+    tick: Boolean = false,
+    chevron: Boolean = false,
+    tint: androidx.compose.ui.graphics.Color = MaterialTheme.colorScheme.onSurface,
+) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .semantics(mergeDescendants = true) {}
+            .padding(horizontal = Space.lg, vertical = Space.md),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Box(
+            Modifier
+                .size(38.dp)
+                .clip(androidx.compose.foundation.shape.CircleShape)
+                .background(tint.copy(alpha = 0.10f)),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(18.dp))
+        }
+        Spacer(Modifier.width(Space.md))
+        androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
+            Text(
+                title,
+                style = MaterialTheme.typography.titleSmall,
+                color = if (selected) MaterialTheme.colorScheme.primary else tint,
+            )
+            if (!supporting.isNullOrBlank()) {
+                Text(
+                    supporting,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+        if (tick) {
+            Icon(
+                AppIcons.Check,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.size(18.dp),
+            )
+        } else if (chevron) {
+            Icon(
+                AppIcons.ChevronEnd,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.outline,
+                modifier = Modifier.size(18.dp),
+            )
+        }
     }
 }
