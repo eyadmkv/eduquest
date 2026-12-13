@@ -1,244 +1,256 @@
 {
-  "schemaVersion": 1,
-  "packId": "eduquest.eg.secondary3.english.2026",
-  "packVersion": "1.0.0",
-  "subject": "english",
-  "gradeId": "secondary-3",
-  "academicYear": "2026/2027",
-  "packTitle": {
-    "en": "English (first foreign language) - Secondary 3",
-    "ar": "اللغة الإنجليزية (لغة أجنبية أولى) - الصف الثالث الثانوي",
-    "arz": "الإنجليزي كلغة أجنبية أولى - تالتة ثانوي"
-  },
-  "scopeSummary": "English for Secondary 3, covering the six units of the volume: care work, machines, climate and nature, marine life, the changing workplace and socialising, two lessons per unit, each following the grammar and skills focus the book scope table prints (present perfect and continuous, reported statements and commands, modals of deduction, regret and blame, compound adjectives, causative have and get, reported questions). All texts, tasks and questions are ours; the unit body pages have not been opened.",
-  "coverageLevel": "six units, two lessons per unit, following the grammar and skills focus the scope table prints for each",
-  "sourceBook": {
-    "file": "English_language_Sec3_tr1.pdf",
-    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
-    "textLayer": "none (scanned images)",
-    "pagesRead": "the contents page and the scope table (PDF 4 to 6)",
-    "pagesNotRead": "the unit body pages",
-    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
-  },
-  "covered": {
-    "units": 6,
-    "lessons": 12,
-    "questions": 36,
-    "questionDepth": "three questions per lesson: a comprehension check, an applied item that asks the student to use the language, and a third that targets the slip the lesson warns about",
-    "unitList": [
-      {
-        "id": "english.prep3.u1",
-        "title": {
-          "en": "Inside the world of care",
-          "ar": "داخل عالم الرعاية",
-          "arz": "جوّه عالم الرعاية"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "english.prep3.u1.l1",
-            "title": {
-              "en": "Care work and the vocabulary of a hospital day",
-              "ar": "عمل الرعاية ومفردات يوم في المستشفى",
-              "arz": "عمل الرعاية ومفردات يوم في المستشفى"
-            },
-            "questions": 1
-          },
-          {
-            "id": "english.prep3.u1.l2",
-            "title": {
-              "en": "Present perfect and present perfect continuous",
-              "ar": "المضارع التام والمضارع التام المستمر",
-              "arz": "المضارع التام والمضارع التام المستمر"
-            },
-            "questions": 1
-          }
-        ]
+ "schemaVersion": 1,
+ "packId": "eduquest.eg.secondary3.english.2026",
+ "packVersion": "1.0.0",
+ "subject": "english",
+ "gradeId": "secondary-3",
+ "academicYear": "2026/2027",
+ "packTitle": {
+  "en": "English (first foreign language) - Secondary 3",
+  "ar": "اللغة الإنجليزية (لغة أجنبية أولى) - الصف الثالث الثانوي",
+  "arz": "الإنجليزي كلغة أجنبية أولى - تالتة ثانوي"
+ },
+ "scopeSummary": "English for Secondary 3. The volume bound here holds two terms: Term 1 (units 1 to 6) and Term 2 (units 7 to 12), 60 lessons in all, four reviews, and the novel The Count of Monte Cristo in twelve chapters. This pack holds 12 topic-level lessons drawn from Term 1 grammar and skills topics. Every text, task and question is ours; no textbook prose is reproduced.",
+ "coverageLevel": "12 units and 12 topic-level lessons, all inside Term 1; the volume itself holds 12 units and 60 lessons across two terms plus a 12-chapter novel, so this pack is a small part of the book",
+ "sourceBook": {
+  "file": "English_language_Sec3_tr1.pdf",
+  "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+  "textLayer": "real text layer on every page; cover art, full-page illustrations, blanks and the Notes pages carry no text and were read as images",
+  "pdfPages": 286,
+  "pagesRead": "all 286 PDF pages",
+  "pagesNotRead": "none",
+  "method": "every page read as its own text from the page, page heads included; the pages with no text layer were read as images; four printed offsets recorded; notes kept in sec3/notes/english-pages.md",
+  "offset": "Term 1 course body printed = PDF; Term 1 novel printed = PDF - 106; Term 2 course body printed = PDF - 154; Term 2 novel printed = PDF - 252"
+ },
+ "covered": {
+  "units": 6,
+  "lessons": 12,
+  "questions": 36,
+  "questionDepth": "three questions per lesson: a check on what the lesson teaches, an item that asks the student to apply or calculate with it, and a third that targets a mistake students actually make",
+  "unitList": [
+   {
+    "id": "english.prep3.u1",
+    "title": {
+     "en": "Inside the world of care",
+     "ar": "داخل عالم الرعاية",
+     "arz": "جوّه عالم الرعاية"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "english.prep3.u1.l1",
+      "title": {
+       "en": "Care work and the vocabulary of a hospital day",
+       "ar": "عمل الرعاية ومفردات يوم في المستشفى",
+       "arz": "عمل الرعاية ومفردات يوم في المستشفى"
       },
-      {
-        "id": "english.prep3.u2",
-        "title": {
-          "en": "The power of machines",
-          "ar": "قوة الآلات",
-          "arz": "قوة الآلات"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "english.prep3.u2.l1",
-            "title": {
-              "en": "Machines at work and reported statements",
-              "ar": "الآلات في العمل والكلام المنقول",
-              "arz": "الآلات في العمل والكلام المنقول"
-            },
-            "questions": 1
-          },
-          {
-            "id": "english.prep3.u2.l2",
-            "title": {
-              "en": "Machine vocabulary and description",
-              "ar": "مفردات الآلات والوصف",
-              "arz": "مفردات الآلات والوصف"
-            },
-            "questions": 1
-          }
-        ]
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u1.l2",
+      "title": {
+       "en": "Present perfect and present perfect continuous",
+       "ar": "المضارع التام والمضارع التام المستمر",
+       "arz": "المضارع التام والمضارع التام المستمر"
       },
-      {
-        "id": "english.prep3.u3",
-        "title": {
-          "en": "Protect nature, protect future",
-          "ar": "احمِ الطبيعة واحمِ المستقبل",
-          "arz": "احمي الطبيعة واحمي المستقبل"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "english.prep3.u3.l1",
-            "title": {
-              "en": "Climate change and the people it hits hardest",
-              "ar": "تغير المناخ وأشد المتأثرين به",
-              "arz": "تغير المناخ وأشد اللي بيتأثروا بيه"
-            },
-            "questions": 1
-          },
-          {
-            "id": "english.prep3.u3.l2",
-            "title": {
-              "en": "Modals of deduction, regret and blame",
-              "ar": "أفعال ناقصة للاستنتاج والتحسر واللوم",
-              "arz": "أفعال ناقصة للاستنتاج والتحسر واللوم"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "english.prep3.u4",
-        "title": {
-          "en": "Marine life",
-          "ar": "الحياة البحرية",
-          "arz": "الحياة البحرية"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "english.prep3.u4.l1",
-            "title": {
-              "en": "Coral reefs and whales",
-              "ar": "الشعاب المرجانية والحيتان",
-              "arz": "الشعاب المرجانية والحيتان"
-            },
-            "questions": 1
-          },
-          {
-            "id": "english.prep3.u4.l2",
-            "title": {
-              "en": "Adjectives and compound adjectives",
-              "ar": "الصفات والصفات المركبة",
-              "arz": "الصفات والصفات المركبة"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "english.prep3.u5",
-        "title": {
-          "en": "From muscles to mindset",
-          "ar": "من العضلات إلى طريقة التفكير",
-          "arz": "من العضلات لطريقة التفكير"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "english.prep3.u5.l1",
-            "title": {
-              "en": "The changing workplace and causative verbs",
-              "ar": "مكان العمل المتغير والأفعال السببية",
-              "arz": "مكان العمل المتغير والأفعال السببية"
-            },
-            "questions": 1
-          },
-          {
-            "id": "english.prep3.u5.l2",
-            "title": {
-              "en": "Skills for a changing workforce",
-              "ar": "مهارات لقوة عمل متغيرة",
-              "arz": "مهارات لقوة عمل متغيرة"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "english.prep3.u6",
-        "title": {
-          "en": "Let us hang out",
-          "ar": "لنتقابل ونخرج معًا",
-          "arz": "خلّينا نتقابل ونخرج"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "english.prep3.u6.l1",
-            "title": {
-              "en": "Making and answering invitations",
-              "ar": "تقديم الدعوات والرد عليها",
-              "arz": "تقديم الدعوات والرد عليها"
-            },
-            "questions": 1
-          },
-          {
-            "id": "english.prep3.u6.l2",
-            "title": {
-              "en": "Reported questions",
-              "ar": "الأسئلة المنقولة",
-              "arz": "الأسئلة المنقولة"
-            },
-            "questions": 1
-          }
-        ]
-      }
+      "questions": 3
+     }
     ]
+   },
+   {
+    "id": "english.prep3.u2",
+    "title": {
+     "en": "The power of machines",
+     "ar": "قوة الآلات",
+     "arz": "قوة الآلات"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "english.prep3.u2.l1",
+      "title": {
+       "en": "Machines at work and reported statements",
+       "ar": "الآلات في العمل والكلام المنقول",
+       "arz": "الآلات في العمل والكلام المنقول"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u2.l2",
+      "title": {
+       "en": "Machine vocabulary and description",
+       "ar": "مفردات الآلات والوصف",
+       "arz": "مفردات الآلات والوصف"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "english.prep3.u3",
+    "title": {
+     "en": "Protect nature, protect future",
+     "ar": "احمِ الطبيعة واحمِ المستقبل",
+     "arz": "احمي الطبيعة واحمي المستقبل"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "english.prep3.u3.l1",
+      "title": {
+       "en": "Climate change and the people it hits hardest",
+       "ar": "تغير المناخ وأشد المتأثرين به",
+       "arz": "تغير المناخ وأشد اللي بيتأثروا بيه"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u3.l2",
+      "title": {
+       "en": "Modals of deduction, regret and blame",
+       "ar": "أفعال ناقصة للاستنتاج والتحسر واللوم",
+       "arz": "أفعال ناقصة للاستنتاج والتحسر واللوم"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "english.prep3.u4",
+    "title": {
+     "en": "Marine life",
+     "ar": "الحياة البحرية",
+     "arz": "الحياة البحرية"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "english.prep3.u4.l1",
+      "title": {
+       "en": "Coral reefs and whales",
+       "ar": "الشعاب المرجانية والحيتان",
+       "arz": "الشعاب المرجانية والحيتان"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u4.l2",
+      "title": {
+       "en": "Adjectives and compound adjectives",
+       "ar": "الصفات والصفات المركبة",
+       "arz": "الصفات والصفات المركبة"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "english.prep3.u5",
+    "title": {
+     "en": "From muscles to mindset",
+     "ar": "من العضلات إلى طريقة التفكير",
+     "arz": "من العضلات لطريقة التفكير"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "english.prep3.u5.l1",
+      "title": {
+       "en": "The changing workplace and causative verbs",
+       "ar": "مكان العمل المتغير والأفعال السببية",
+       "arz": "مكان العمل المتغير والأفعال السببية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u5.l2",
+      "title": {
+       "en": "Skills for a changing workforce",
+       "ar": "مهارات لقوة عمل متغيرة",
+       "arz": "مهارات لقوة عمل متغيرة"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "english.prep3.u6",
+    "title": {
+     "en": "Let us hang out",
+     "ar": "لنتقابل ونخرج معًا",
+     "arz": "خلّينا نتقابل ونخرج"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "english.prep3.u6.l1",
+      "title": {
+       "en": "Making and answering invitations",
+       "ar": "تقديم الدعوات والرد عليها",
+       "arz": "تقديم الدعوات والرد عليها"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u6.l2",
+      "title": {
+       "en": "Reported questions",
+       "ar": "الأسئلة المنقولة",
+       "arz": "الأسئلة المنقولة"
+      },
+      "questions": 3
+     }
+    ]
+   }
+  ]
+ },
+ "missing": [
+  {
+   "item": "Term 1, lessons 3, 4 and 5 of each of the six units (18 lessons)",
+   "why": "read on the pages and not yet authored",
+   "status": "named gap; not covered by this pack"
   },
-  "missing": [
-    {
-      "item": "the lesson body pages are not read yet",
-      "why": "the pack was built from the contents and heading pages, so the detail is ours",
-      "status": "named gap; the pack stays draft until the pages are read"
-    },
-    {
-      "item": "the reviews, the recordings and the workbook are omitted",
-      "why": "printed matter that is not a lesson list",
-      "status": "read or known and deliberately not reproduced"
-    },
-    {
-      "item": "the printed texts are not reproduced",
-      "why": "printed matter that is not a lesson list",
-      "status": "read or known and deliberately not reproduced"
-    }
-  ],
-  "sourcesConsulted": [
-    "the book PDF named above, at the pages listed",
-    "the pack own page or heading notes kept while reading"
-  ],
-  "needsVerification": [
-    "figures, dates and values should be checked against the current print run before classroom use",
-    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
-    "the lesson body pages must be read before this pack leaves draft",
-    "the added language questions should be re-checked by a teacher of English before classroom use"
-  ],
-  "licence": "UNCONFIRMED",
-  "contentReviewStatus": "draft",
-  "teacherReviewed": false,
-  "teacherReviewNote": "no qualified teacher has reviewed this pack",
-  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
-  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
-  "scopeSummaryAr": "اللغة الإنجليزية للصف الثالث الثانوي، تغطي وحدات الكتاب الست: رعاية العمل، والآلات، والمناخ والطبيعة، والحياة البحرية، وبيئة العمل المتغيرة، والتواصل الاجتماعي، بدرسين لكل وحدة، وكل درس يتبع محور القواعد والمهارات المطبوع في جدول نطاق الكتاب. النصوص والمهام والأسئلة كلها من إعدادنا؛ ولم تُفتح صفحات الوحدات.",
-  "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
-  "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
-  "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
-  "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
-  "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
+  {
+   "item": "Term 2 in full: units 7 to 12, 30 lessons",
+   "why": "read on the pages and not yet authored",
+   "status": "named gap; not covered by this pack"
+  },
+  {
+   "item": "the novel, chapters 1 to 12 with the chapter questions printed for each",
+   "why": "read on the pages and not yet authored",
+   "status": "named gap; not covered by this pack"
+  },
+  {
+   "item": "Reviews 1 to 4",
+   "why": "printed revision matter that is not a lesson list",
+   "status": "read and deliberately not reproduced"
+  },
+  {
+   "item": "the listening recordings",
+   "why": "the audio is not inside the PDF",
+   "status": "cannot be reproduced; the listening lessons are noted as audio-dependent"
+  }
+ ],
+ "sourcesConsulted": [
+  "the book PDF named above, at the pages listed",
+  "the per-page read record kept while reading, under sec3/notes/"
+ ],
+ "needsVerification": [
+  "the mapping of the 12 topic-level lessons onto the book 60 lessons has not been verified lesson by lesson",
+  "the listening lessons depend on recordings that are not in the PDF",
+  "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
+  "a qualified teacher has not reviewed the pack"
+ ],
+ "licence": "UNCONFIRMED",
+ "contentReviewStatus": "draft",
+ "teacherReviewed": false,
+ "teacherReviewNote": "no qualified teacher has reviewed this pack",
+ "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+ "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
+ "scopeSummaryAr": "الإنجليزي للصف الثالث الثانوي. الكتاب يجمع الترمين: الترم الأول (الوحدات ١-٦) والترم الثاني (الوحدات ٧-١٢)، ٦٠ درسًا، وأربعة مراجعات، ورواية «الكونت دي مونت كريستو» في اثني عشر فصلًا. هذه الحزمة تضم ١٢ درسًا موضوعيًا من موضوعات الترم الأول فقط.",
+ "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
+ "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
+ "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
+ "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
+ "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
 }
