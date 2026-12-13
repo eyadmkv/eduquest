@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "packId": "eduquest.eg.secondary3.psychology-sociology.2026",
- "packVersion": "1.0.0",
+ "packVersion": "2.0.0",
  "subject": "psychology",
  "gradeId": "secondary-3",
  "academicYear": "2026/2027",
@@ -10,8 +10,8 @@
   "ar": "علم النفس والاجتماع - الصف الثالث الثانوي",
   "arz": "علم النفس والاجتماع - تالتة ثانوي"
  },
- "scopeSummary": "Psychology and sociology for Secondary 3, one volume holding علم النفس (3 units) and علم الاجتماع (3 units). This pack holds 12 topic-level lessons across the same six units. Every text, task and question is ours; no textbook prose is reproduced.",
- "coverageLevel": "6 units and 12 topic-level lessons; the book itself holds 2 subjects, 6 units and 22 chapters (فصول), so this pack covers part of the chapter list",
+ "scopeSummary": "Psychology and sociology for Secondary 3, the whole volume. Part one is علم النفس: الذكاء والتعلم, النمو الإنساني, الشخصية وأساليب التوافق, 10 chapters. Part two is علم الاجتماع: النظرية والعمليات الاجتماعية, قضايا التنمية, قضايا مجتمعية, 11 chapters. Every printed chapter has its own lesson, in the book order, with the unit aims pages and the unit question sections read and recorded as not reproduced. The pack follows the page heads: part two unit one carries four chapters, including الظاهرة الاجتماعية, although the printed contents page lists only three. The two lessons the earlier version carried on unemployment and migration and on population and the environment were not chapters in the printed book and are gone; the closest printed chapters (التطرف, العولمة, قضايا التنمية) are covered in their place.",
+ "coverageLevel": "2 parts, 6 printed units, 21 chapter lessons, one for one with the printed chapters, three questions per lesson",
  "sourceBook": {
   "file": "Psychology_Sociology_Sec3.pdf",
   "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
@@ -24,248 +24,97 @@
  },
  "covered": {
   "units": 6,
-  "lessons": 12,
-  "questions": 36,
-  "questionDepth": "three questions per lesson: a check on what the lesson teaches, an item that asks the student to apply or calculate with it, and a third that targets a mistake students actually make",
+  "lessons": 21,
+  "questions": 63,
+  "questionDepth": "three questions per lesson: one on the idea the chapter teaches, one that applies or calculates with it, and one aimed at a mistake students actually make",
   "unitList": [
    {
-    "id": "psychology.prep3.u1",
-    "title": {
-     "en": "Intelligence and learning",
-     "ar": "الذكاء والتعلم",
-     "arz": "الذكاء والتعلم"
-    },
-    "lessonCount": 2,
+    "unit": "الوحدة الأولى: الذكاء والتعلم",
     "lessons": [
-     {
-      "id": "psychology.prep3.u1.l1",
-      "title": {
-       "en": "Multiple intelligences",
-       "ar": "الذكاءات المتعددة",
-       "arz": "الذكاءات المتعددة"
-      },
-      "questions": 3
-     },
-     {
-      "id": "psychology.prep3.u1.l2",
-      "title": {
-       "en": "Learning and classical conditioning",
-       "ar": "التعلم والاشتراط الكلاسيكي",
-       "arz": "التعلم والاشتراط الكلاسيكي"
-      },
-      "questions": 3
-     }
+     "الذكاء الواحد والذكاءات المتعددة",
+     "نظريات التعلم وتطبيقاتها التربوية",
+     "مبادئ التعلم الجيد وأسس الاستذكار الفعال"
     ]
    },
    {
-    "id": "psychology.prep3.u2",
-    "title": {
-     "en": "Human growth",
-     "ar": "النمو الإنساني",
-     "arz": "النمو الإنساني"
-    },
-    "lessonCount": 2,
+    "unit": "الوحدة الثانية: النمو الإنساني",
     "lessons": [
-     {
-      "id": "psychology.prep3.u2.l1",
-      "title": {
-       "en": "The concept and principles of growth",
-       "ar": "مفهوم النمو ومبادئه",
-       "arz": "مفهوم النمو ومبادئه"
-      },
-      "questions": 3
-     },
-     {
-      "id": "psychology.prep3.u2.l2",
-      "title": {
-       "en": "Stages of growth and the factors that shape it",
-       "ar": "مراحل النمو والعوامل المؤثرة فيه",
-       "arz": "مراحل النمو والعوامل المؤثرة فيه"
-      },
-      "questions": 3
-     }
+     "النمو: تعريفه ومبادئه والعوامل المؤثرة فيه",
+     "النمو في مرحلة الطفولة",
+     "النمو في مرحلة المراهقة"
     ]
    },
    {
-    "id": "psychology.prep3.u3",
-    "title": {
-     "en": "Personality and ways of psychological and social adjustment",
-     "ar": "الشخصية وأساليب التوافق النفسي والاجتماعي",
-     "arz": "الشخصية وأساليب التوافق النفسي والاجتماعي"
-    },
-    "lessonCount": 2,
+    "unit": "الوحدة الثالثة: الشخصية وأساليب التوافق",
     "lessons": [
-     {
-      "id": "psychology.prep3.u3.l1",
-      "title": {
-       "en": "Definitions of personality",
-       "ar": "مفهوم الشخصية",
-       "arz": "مفهوم الشخصية"
-      },
-      "questions": 3
-     },
-     {
-      "id": "psychology.prep3.u3.l2",
-      "title": {
-       "en": "Adjustment and its methods",
-       "ar": "التوافق وأساليبه",
-       "arz": "التوافق وأساليبه"
-      },
-      "questions": 3
-     }
+     "الشخصية",
+     "الاتجاهات والقيم",
+     "أساليب التوافق",
+     "أساليب حل الصراعات ومواجهة الإحباطات"
     ]
    },
    {
-    "id": "psychology.prep3.u4",
-    "title": {
-     "en": "Sociological theory and social processes",
-     "ar": "نظرية علم الاجتماع والعمليات الاجتماعية",
-     "arz": "نظرية علم الاجتماع والعمليات الاجتماعية"
-    },
-    "lessonCount": 2,
+    "unit": "الوحدة الأولى: النظرية والعمليات الاجتماعية",
     "lessons": [
-     {
-      "id": "psychology.prep3.u4.l1",
-      "title": {
-       "en": "Sociological theory and the social phenomenon",
-       "ar": "النظرية في علم الاجتماع والظاهرة الاجتماعية",
-       "arz": "النظرية في علم الاجتماع والظاهرة الاجتماعية"
-      },
-      "questions": 3
-     },
-     {
-      "id": "psychology.prep3.u4.l2",
-      "title": {
-       "en": "Social processes",
-       "ar": "العمليات الاجتماعية",
-       "arz": "العمليات الاجتماعية"
-      },
-      "questions": 3
-     }
+     "النظرية الاجتماعية: بناؤها ووظائفها",
+     "التفاعل الاجتماعي والعلاقات الاجتماعية",
+     "العمليات الاجتماعية",
+     "الظاهرة الاجتماعية"
     ]
    },
    {
-    "id": "psychology.prep3.u5",
-    "title": {
-     "en": "Sociology and development issues",
-     "ar": "علم الاجتماع وقضايا التنمية",
-     "arz": "علم الاجتماع وقضايا التنمية"
-    },
-    "lessonCount": 2,
+    "unit": "الوحدة الثانية: قضايا التنمية",
     "lessons": [
-     {
-      "id": "psychology.prep3.u5.l1",
-      "title": {
-       "en": "Development and its social conditions",
-       "ar": "التنمية وشروطها الاجتماعية",
-       "arz": "التنمية وشروطها الاجتماعية"
-      },
-      "questions": 3
-     },
-     {
-      "id": "psychology.prep3.u5.l2",
-      "title": {
-       "en": "Free work and its requirements",
-       "ar": "العمل الحر ومتطلباته",
-       "arz": "العمل الحر ومتطلباته"
-      },
-      "questions": 3
-     }
+     "علاقة علم الاجتماع بالعلوم الأخرى",
+     "الثقافة من منظور علم الاجتماع",
+     "ثقافة العمل التطوعي",
+     "ثقافة العمل الحر"
     ]
    },
    {
-    "id": "psychology.prep3.u6",
-    "title": {
-     "en": "Sociology and community issues",
-     "ar": "علم الاجتماع والقضايا المجتمعية",
-     "arz": "علم الاجتماع والقضايا المجتمعية"
-    },
-    "lessonCount": 2,
+    "unit": "الوحدة الثالثة: قضايا مجتمعية",
     "lessons": [
-     {
-      "id": "psychology.prep3.u6.l1",
-      "title": {
-       "en": "Community issues: unemployment and migration",
-       "ar": "القضايا المجتمعية: البطالة والهجرة",
-       "arz": "القضايا المجتمعية: البطالة والهجرة"
-      },
-      "questions": 3
-     },
-     {
-      "id": "psychology.prep3.u6.l2",
-      "title": {
-       "en": "Community issues: population and the environment",
-       "ar": "القضايا المجتمعية: السكان والبيئة",
-       "arz": "القضايا المجتمعية: السكان والبيئة"
-      },
-      "questions": 3
-     }
+     "توظيف البحوث الاجتماعية في خدمة قضايا التنمية",
+     "العولمة",
+     "التطرف"
     ]
    }
   ]
  },
  "missing": [
   {
-   "item": "الفصل الثالث من الوحدة الأولى: مبادىء التعلم الجيد وأسس الاستذكار الفعال",
-   "why": "read on the pages and not yet authored",
-   "status": "named gap; not covered by this pack"
+   "item": "the unit aims pages and the unit question sections",
+   "why": "they are aims and revision questions, not chapters with their own lesson list",
+   "status": "read on the pages and not reproduced"
   },
   {
-   "item": "الفصل الثالث من الوحدة الثانية: النمو في المراهقة",
-   "why": "read on the pages and not yet authored",
-   "status": "named gap; not covered by this pack"
+   "item": "the reference list at the end of the volume",
+   "why": "a bibliography",
+   "status": "read and not reproduced"
   },
   {
-   "item": "الفصل الثاني (الاتجاهات والقيم) والفصل الرابع (أساليب حل الصراعات ومواجهة الاحباطات) من الوحدة الثالثة",
-   "why": "read on the pages and not yet authored",
-   "status": "named gap; not covered by this pack"
-  },
-  {
-   "item": "الفصل الثاني (التفاعل الاجتماعي والعلاقات الاجتماعية) والفصل الرابع (الظاهرة الاجتماعية) من الوحدة الأولى لعلم الاجتماع",
-   "why": "read on the pages and not yet authored",
-   "status": "named gap; not covered by this pack"
-  },
-  {
-   "item": "الفصل الأول (علاقة علم الاجتماع بالعلوم الأخرى) والفصل الثاني (الثقافة من منظور علم الاجتماع) والفصل الثالث (ثقافة العمل التطوعي) من الوحدة الثانية لعلم الاجتماع",
-   "why": "read on the pages and not yet authored",
-   "status": "named gap; not covered by this pack"
-  },
-  {
-   "item": "وحدات علم الاجتماع الثالثة بفصولها الثلاثة: توظيف البحوث الاجتماعية، العولمة، التطرف",
-   "why": "read on the pages and not yet authored",
-   "status": "named gap; not covered by this pack"
-  },
-  {
-   "item": "the six الأسئلة التقويمية unit question sections",
-   "why": "printed assessment matter",
-   "status": "read and deliberately not reproduced"
-  },
-  {
-   "item": "the last two lessons of the pack (unemployment and migration, population and the environment)",
-   "why": "these topics are not chapters in the printed book",
-   "status": "named gap: the pack carries topics the book does not print as chapters; they are not presented as book chapters"
+   "item": "the earlier lessons on unemployment and migration and on population and the environment",
+   "why": "neither is a chapter in the printed book",
+   "status": "removed in this rebuild; the printed chapters التطرف, العولمة and قضايا التنمية carry those concerns instead"
   }
  ],
  "sourcesConsulted": [
-  "the book PDF named above, at the pages listed",
-  "the per-page read record kept while reading, under sec3/notes/"
+  "Psychology_Sociology_Sec3.pdf, 121 pages, Ministry library 2026/2027 Secondary 3 Term 1 student book collection, read page by page with its text layer, printed page = PDF page minus 5"
  ],
  "needsVerification": [
-  "the pack 12 topic-level lessons have not been mapped chapter by chapter onto the book 22 chapters",
-  "two pack lessons cover topics that do not appear as chapters in the printed book and should be re-based on the printed chapters",
-  "the Arabic and Egyptian Arabic renderings of the terminology are ours and need a language review",
+  "the Arabic and Egyptian Arabic renderings of the psychological and sociological terminology are ours and need a language review",
   "a qualified teacher has not reviewed the pack"
  ],
  "licence": "UNCONFIRMED",
  "contentReviewStatus": "draft",
  "teacherReviewed": false,
- "teacherReviewNote": "no qualified teacher has reviewed this pack",
- "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
- "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
- "scopeSummaryAr": "علم النفس وعلم الاجتماع للصف الثالث الثانوي في مجلد واحد: ثلاثة وحدات في علم النفس وثلاث في علم الاجتماع. الحزمة تضم ١٢ درسًا موضوعيًا داخل الوحدات الست، والكتاب نفسه ٢٢ فصلًا.",
- "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
- "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
- "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
- "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
- "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
+ "teacherReviewNote": "Draft. Not reviewed by a teacher.",
+ "officialAlignment": false,
+ "notOfficialTextbook": "This pack is original practice material. It is not approved by the Ministry of Education and is not officially aligned to the textbook.",
+ "scopeSummaryAr": "علم النفس وعلم الاجتماع للصف الثالث الثانوي، الكتاب كامل. فالقسم الأول علم النفس: الذكاء والتعلم، والنمو الإنساني، والشخصية وأساليب التوافق، عشرة فصول. والقسم الثاني علم الاجتماع: النظرية والعمليات الاجتماعية، وقضايا التنمية، وقضايا مجتمعية، أحد عشر فصلًا. ولكل فصل مطبوع درس مستقل بترتيب الكتاب، وقد قرئت صفحات أهداف الوحدات وأسئلة التقويم ويُذكر أنها لم تُعَد. وتتبع الباقة رؤوس الصفحات: فالوحدة الأولى من القسم الثاني تحمل أربعة فصول منها الظاهرة الاجتماعية، وإن كانت صفحة المحتويات تذكر ثلاثة فقط. والدرسان اللذان كانا في النسخة السابقة عن البطالة والهجرة وعن السكان والبيئة لم يكونا فصلين في الكتاب المطبوع وقد حُذفا، وتغطي مكانهما أقرب الفصول المطبوعة: التطرف، والعولمة، وقضايا التنمية.",
+ "coverageGapAr": "لم يُعد نقل صفحات الأهداف وأسئلة التقويم، وقد حُذف الدرسان اللذان لم يكونا فصلين مطبوعين، وتغطي مكانهما الفصول المطبوعة القريبة.",
+ "teacherReviewNoteAr": "مسودة. لم يراجعها معلم.",
+ "officialAlignmentAr": "لا ادعاء باعتماد الوزارة أو بمطابقة رسمية.",
+ "notOfficialTextbookAr": "هذه الباقة مادة تدريبية من إعدادنا، وليست معتمدة من وزارة التربية والتعليم وليست مطابقة رسمية للكتاب.",
+ "licenceNoteAr": "الترخيص غير مؤكد."
 }
