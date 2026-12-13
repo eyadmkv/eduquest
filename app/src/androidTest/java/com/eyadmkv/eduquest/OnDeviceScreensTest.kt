@@ -500,7 +500,10 @@ class OnDeviceScreensTest {
             Thread.sleep(700)
             waitForText(lessonTitle)
             capture("pf-03-subject")
-            pressBack(scenario)
+            // The subject screen is a shell destination with the bar on it, so the way out is the
+            // bar. Back from it pops the whole task and finishes the activity, which is what the
+            // walk did once and then found no compose hierarchy at all.
+            tapText("تعلّم", exact = true)
             waitForText("الفيزياء")
             capture("pf-02-learn")
             tapText("الرئيسية", exact = true)
