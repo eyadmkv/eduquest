@@ -64,7 +64,20 @@ jobs:
       # resolver error that says nothing about why.
       - name: Prepare Robolectric runtime jars
         run: |
-          ./gradlew :app:prepareRobolectricRuntime
+          # Maven Central answers a busy shared runner with 429 Too Many Requests, and Gradle
+          # does not retry a download. The jars are the only thing this job fetches, so it tries
+          # again with a growing pause instead of failing a release on one throttled response.
+          for attempt in 1 2 3 4 5; do
+            if ./gradlew :app:prepareRobolectricRuntime; then
+              break
+            fi
+            if [ "$attempt" = "5" ]; then
+              echo "the Robolectric jars could not be fetched after five attempts"
+              exit 1
+            fi
+            echo "attempt $attempt did not get the jars; waiting before trying again"
+            sleep $((attempt * 20))
+          done
           ls -l app/build/robolectric-deps
 
       - name: Unit tests and render captures
