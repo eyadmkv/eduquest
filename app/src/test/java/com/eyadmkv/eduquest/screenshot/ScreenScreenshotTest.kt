@@ -1101,6 +1101,16 @@ class ScreenScreenshotTest {
                 ContentPacksScreen(viewModel = vm, onBack = {})
             }
         }
+        // With twenty-nine packs installed the first card is no longer the first thing on screen,
+        // so the list is scrolled to the toggle instead of assuming it is composed.
+        composeRule.waitUntil(45_000) {
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("packs-list"))
+                .fetchSemanticsNodes().isNotEmpty()
+        }
+        runCatching {
+            composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
+                .performScrollToNode(hasText("Details", substring = true))
+        }
         waitForText("Details")
         composeRule.onAllNodesWithText("Details")[0].performClick()
         waitForText("Hide details")
