@@ -1,1118 +1,1366 @@
 [
-  {
-    "id": "arabic.prep3.u1.l1",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u1",
-    "sortOrder": 1,
-    "title": {
-      "en": "The will to change",
-      "ar": "إرادة التغيير",
-      "arz": "إرادة التغيير"
-    },
-    "learningObjectives": {
-      "en": [
-        "Read an argumentative text for its main idea and its evidence."
-      ],
-      "ar": [
-        "يقرأ نصًا حجاجيًا لاستخراج فكرته الرئيسة وأدلته."
-      ],
-      "arz": [
-        "بيقرا نص حجاجي عشان يستخرج فكرته الرئيسة وأدلته."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "An argumentative text builds a claim and supports it, so the reader first states the writer claim in one sentence, then separates the supporting reasons from the examples and from the emotional appeal. The structure usually moves from a problem to its causes, then to a proposed change and its conditions, and the strongest evidence sits where the writer wants the reader to agree.",
-          "ar": "النص الحجاجي يبني رأيًا ويدعمه، فيذكر القارئ أولًا رأي الكاتب في جملة واحدة، ثم يفصل الأسباب المؤيدة عن الأمثلة وعن الإقناع العاطفي. ويسير البناء عادة من مشكلة إلى أسبابها ثم إلى تغيير مقترح وشروطه، ويوضع أقوى دليل حيث يريد الكاتب أن يوافق القارئ.",
-          "arz": "النص الحجاجي بيبني رأي ويدعمه، فالقارئ بيقول رأي الكاتب في جملة واحدة الأول، وبعدين بيفصل الأسباب المؤيدة عن الأمثلة وعن الإقناع العاطفي. والبناء بيمشي عادة من مشكلة لأسبابها وبعدين لتغيير مقترح وشروطه، وأقوى دليل بييجي في المكان اللي الكاتب عايز القارئ يوافق فيه."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A paragraph states a claim, gives two reasons and closes with a call to act. Identify the claim, one reason and one example, and say which sentence carries the appeal to feeling rather than to proof.",
-          "ar": "فقرة تعرض رأيًا وتعطي سببين وتختم بدعوة إلى العمل. حدد الرأي وسببًا واحدًا ومثالًا واحدًا، وبيّن الجملة التي تحمل إقناعًا عاطفيًا لا برهانًا.",
-          "arz": "فقرة بتعرض رأي وبتدّي سببين وبتختم بدعوة للعمل. حدد الرأي وسبب واحد ومثال واحد، وبيّن الجملة اللي فيها إقناع عاطفي مش برهان."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The whole text serves a claim that reasons and evidence must carry.",
-          "ar": "النص كله في خدمة رأي تحمله الأسباب والأدلة.",
-          "arz": "النص كله في خدمة رأي بيحملوه الأسباب والأدلة."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u1.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
+ {
+  "id": "arabic.prep3.u1.l1",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 1,
+  "title": {
+   "en": "Will and change",
+   "ar": "إرادة التغيير",
+   "arz": "إرادة التغيير"
   },
-  {
-    "id": "arabic.prep3.u1.l2",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u1",
-    "sortOrder": 2,
-    "title": {
-      "en": "Abu al Rayhan al Biruni",
-      "ar": "أبو الريحان البيروني",
-      "arz": "أبو الريحان البيروني"
-    },
-    "learningObjectives": {
-      "en": [
-        "Extract the qualities of a scientific figure from a biographical text."
-      ],
-      "ar": [
-        "يستخرج صفات شخصية علمية من نص ترجمة."
-      ],
-      "arz": [
-        "بيستخرج صفات شخصية علمية من نص ترجمة."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "A biographical text presents a figure through achievements, method and attitude, and the reader gathers the qualities from what the person did rather than from adjectives alone. Al Biruni is presented through measurement, travel, mastery of more than one science and fairness to those he disagreed with, which is what makes his work a model of the experimental spirit.",
-          "ar": "نص الترجمة يعرض الشخصية بإنجازاتها ومنهجها وموقفها، ويجمع القارئ الصفات من أعمال الشخص لا من الصفات وحدها. ويُعرض البيروني بالقياس والترحال وإتقان أكثر من علم والإنصاف لمن خالفه، وهو ما يجعل عمله نموذجًا للروح التجريبية.",
-          "arz": "نص الترجمة بيعرض الشخصية بإنجازاتها ومنهجها وموقفها، والقارئ بيجمع الصفات من أعمال الشخص مش من الصفات لوحدها. والبيروني بيتعرض بالقياس والترحال وإتقان أكتر من علم والإنصاف لمن خالفه، وده اللي بيخلّي عمله نموذج للروح التجريبية."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A biographical passage describes a scientist who repeated a measurement in several places. Explain what quality this shows and how the text supports it without using adjectives.",
-          "ar": "فقرة ترجمة تصف عالمًا أعاد القياس في عدة أماكن. بيّن أي صفة يدل عليها ذلك وكيف يدعمها النص دون صفات مباشرة.",
-          "arz": "فقرة ترجمة بتوصف عالم أعاد القياس في كذا مكان. بيّن دي بتدل على أنهي صفة وإزاي النص بيدعمها من غير صفات مباشرة."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Deeds and method carry the qualities; praise alone proves nothing.",
-          "ar": "الأفعال والمنهج تحمل الصفات، والمدح وحده لا يثبت شيئًا.",
-          "arz": "الأفعال والمنهج بيحملوا الصفات، والمدح لوحده مايثبتش حاجة."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u1.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
+  "learningObjectives": {
+   "en": [
+    "Explain how the essay links will, goal and action, and separate a real will from a wish."
+   ],
+   "ar": [
+    "يوضح كيف يربط المقال بين الإرادة والهدف والعمل، ويفرق بين الإرادة الحقيقية والأمنية."
+   ],
+   "arz": [
+    "يوضح إزاي المقال بيربط الإرادة بالهدف والعمل، ويفرق بين الإرادة الحقيقية والأمنية."
+   ]
   },
-  {
-    "id": "arabic.prep3.u1.l3",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u1",
-    "sortOrder": 3,
-    "title": {
-      "en": "Jerusalem, an Arab Islamic city",
-      "ar": "القدس مدينة عربية إسلامية",
-      "arz": "القدس مدينة عربية إسلامية"
-    },
-    "learningObjectives": {
-      "en": [
-        "Separate historical evidence from opinion in a text about a place."
-      ],
-      "ar": [
-        "يفصل الدليل التاريخي عن الرأي في نص عن مكان."
-      ],
-      "arz": [
-        "بيفصل الدليل التاريخي عن الرأي في نص عن مكان."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "A text about a city argues from evidence: dates, buildings, documents and the continuous life of its people. The reader marks each factual statement that can be checked and separates it from the writer evaluation, because a claim about identity stands on documented history rather than on rhetoric, however strong the feeling behind it.",
-          "ar": "نص عن مدينة يحتج بالدليل: التواريخ والعمارة والوثائق وحياة أهلها المتصلة. ويحدد القارئ كل عبارة واقعة يمكن التحقق منها ويفصلها عن تقويم الكاتب، لأن الحكم على الهوية يقوم على تاريخ موثق لا على البلاغة، مهما كانت المشاعر قوية.",
-          "arz": "نص عن مدينة بيحتج بالدليل: التواريخ والعمارة والوثائق وحياة أهلها المتصلة. والقارئ بيحدد كل عبارة واقعة ينفع يتأكد منها ويفصلها عن تقويم الكاتب، لأن الحكم على الهوية بيقوم على تاريخ موثق مش على البلاغة، مهما كانت المشاعر قوية."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A passage gives a date, a building and a general statement that the city is eternal. Classify each as evidence or evaluation and say why the distinction matters.",
-          "ar": "فقرة تذكر تاريخًا ومبنى وعبارة عامة بأن المدينة خالدة. صنف كلًا منها دليلًا أو تقويمًا وبيّن لماذا يهم الفرق.",
-          "arz": "فقرة بتذكر تاريخ ومبنى وعبارة عامة إن المدينة خالدة. صنّف كل واحد دليل ولا تقويم وبيّن ليه الفرق مهم."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "A dated inscription can be checked; praise cannot.",
-          "ar": "النقش المؤرخ يمكن التحقق منه، والمدح لا.",
-          "arz": "النقش المتأرّخ ينفع نتأكد منه، والمدح لأ."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u1.l3.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The essay starts from a hard claim: will is not a feeling that comes before work, it is the work itself once it is aimed at a goal. A goal that belongs to someone else turns the person into a tool in that person hand, so the first condition for change is that the goal be yours. The writer refuses words without effect: speech that does not end in an act is not will, however loud it is.",
+     "ar": "يبدأ المقال بحكم صارم: الإرادة ليست شعورًا يسبق العمل، بل هي العمل نفسه متى اتجه إلى هدف. والهدف الذي يملكه غيرك يجعل صاحبه آلة في يد ذلك الغير، فأول شرط للتغيير أن يكون الهدف هدفك أنت. ويرفض الكاتب الكلام بلا أثر: فالكلام الذي لا ينتهي إلى فعل ليس إرادة، مهما علا صوته.",
+     "arz": "المقال بيبدأ بحكم صارم: الإرادة مش إحساس بيجي قبل الشغل، هي الشغل نفسه لما يتجه لهدف. والهدف اللي بيملكه غيرك بيخلي صاحبه أداة في إيد الغير، فأول شرط للتغيير إن الهدف يكون هدفك انت. والكاتب بيرفض الكلام اللي من غير أثر: الكلام اللي مش بينتهي بفعل مش إرادة، مهما على صوته."
     }
-  },
-  {
-    "id": "arabic.prep3.u1.l4",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u1",
-    "sortOrder": 4,
-    "title": {
-      "en": "Science in Islam",
-      "ar": "العلم في الإسلام",
-      "arz": "العلم في الإسلام"
-    },
-    "learningObjectives": {
-      "en": [
-        "Follow the reasoning of an expository text."
-      ],
-      "ar": [
-        "يتتبع حجاج نص تفسيري."
-      ],
-      "arz": [
-        "بيتتبع حجاج نص تفسيري."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "An expository text explains a relation of cause and effect, and its paragraphs are held together by links such as because, therefore and as a result. The reader states the relation the text establishes, checks that each step follows, and notices where the writer moves from explanation to exhortation, because the two do different work.",
-          "ar": "النص التفسيري يشرح علاقة سبب ونتيجة، وتربط فقراته روابط مثل لأن ولذلك ونتيجةً لذلك. ويذكر القارئ العلاقة التي يثبتها النص ويتحقق من تتابع كل خطوة ويلاحظ انتقال الكاتب من التفسير إلى الحث، لأن لكل منهما عملًا مختلفًا.",
-          "arz": "النص التفسيري بيشرح علاقة سبب ونتيجة، وفقراته بتربطها روابط زي لأن وعشان كده ونتيجة لكده. والقارئ بيقول العلاقة اللي النص بيثبتها ويتأكد إن كل خطوة بتتبع التانية ويلاحظ انتقال الكاتب من التفسير للحث، لأن كل واحد ليه شغل مختلف."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A text states that early Muslim scholars translated and then added to what they translated. Name the causal relation it draws and the evidence it would need.",
-          "ar": "نص يذكر أن العلماء المسلمين الأوائل ترجموا ثم أضافوا إلى ما ترجموا. سمِّ العلاقة السببية التي يرسمها والدليل الذي يحتاجه.",
-          "arz": "نص بيقول إن العلماء المسلمين الأوائل ترجموا وبعدين زادوا على اللي ترجموه. سمّي العلاقة السببية اللي بيرسمها والدليل اللي محتاجه."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Explanation advances by stated causal links.",
-          "ar": "التفسير يتقدم بروابط سببية معلنة.",
-          "arz": "التفسير بيمشي بروابط سببية معلنة."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u1.l4.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A student says he wants to raise his mark but keeps waiting for the right mood. Using the essay argument, say what is missing and name the first thing he should do this week.",
+     "ar": "يقول طالب إنه يريد تحسين درجاته لكنه ينتظر المزاج المناسب. استخدم حجة المقال في بيان ما ينقصه وسمِّ أول ما ينبغي أن يفعله هذا الأسبوع.",
+     "arz": "طالب بيقول عايز يحسن درجاته بس مستني المود المناسب. استخدم حجة المقال وقول إيه الناقص وسمّي أول حاجة يعملها الأسبوع ده."
     }
-  },
-  {
-    "id": "arabic.prep3.u1.l5",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u1",
-    "sortOrder": 5,
-    "title": {
-      "en": "Human values",
-      "ar": "قيم إنسانية",
-      "arz": "قيم إنسانية"
-    },
-    "learningObjectives": {
-      "en": [
-        "Read a text of values for its argument and its limits."
-      ],
-      "ar": [
-        "يقرأ نصًا في القيم لحجته وحدوده."
-      ],
-      "arz": [
-        "بيقرا نص في القيم لحجته وحدوده."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "A text on values usually argues from a principle to its consequences in behaviour, and the reader tests whether the examples really follow from the principle. Strong reading also asks what the text leaves out: a value stated absolutely may need conditions, and the writer may assume a situation the reader should name.",
-          "ar": "نص القيم يحتج عادة من مبدأ إلى نتائجه في السلوك، ويختبر القارئ هل تتبع الأمثلة المبدأ فعلًا. والقراءة القوية تسأل أيضًا عما يسكت عنه النص: فالقيمة المطلقة قد تحتاج شروطًا، وقد يفترض الكاتب وضعًا ينبغي للقارئ أن يسميه.",
-          "arz": "نص القيم بيحتج عادة من مبدأ لنتائجه في السلوك، والقارئ بيختبر هل الأمثلة فعلًا بتتبع المبدأ. والقراءة القوية بتسأل كمان عن اللي النص بيسكت عنه: القيمة المطلقة ممكن تحتاج شروط، والكاتب ممكن يفترض وضع القارئ لازم يسميه."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A text says that generosity is always right. State the principle, one consequence it would have, and one case that would need a condition.",
-          "ar": "نص يقول إن الكرم صواب دائمًا. اذكر المبدأ ونتيجة واحدة تترتب عليه وحالة تحتاج شرطًا.",
-          "arz": "نص بيقول إن الكرم صح دايمًا. اذكر المبدأ ونتيجة واحدة بتترتب عليه وحالة محتاجة شرط."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Absolute values need stated conditions and named exceptions.",
-          "ar": "القيم المطلقة تحتاج شروطًا معلنة واستثناءات مسماة.",
-          "arz": "القيم المطلقة محتاجة شروط معلنة واستثناءات مسمّاة."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u1.l5.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Test any intention with one question: what act does it produce, and when? If there is no date and no act, it is a wish.",
+     "ar": "اختبر أي نية بسؤال واحد: أي فعل تنتجه، ومتى؟ فإن لم يكن هناك فعل ولا موعد فهي أمنية.",
+     "arz": "اختبر أي نية بسؤال واحد: بتعمل أنهي فعل، وامتى؟ لو مفيش فعل ولا ميعاد يبقى أمنية."
     }
-  },
-  {
-    "id": "arabic.prep3.u2.l1",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u2",
-    "sortOrder": 1,
-    "title": {
-      "en": "The revival school and the generation of development",
-      "ar": "مدرسة الإحياء والبعث وجيل التطوير",
-      "arz": "مدرسة الإحياء والبعث وجيل التطوير"
-    },
-    "learningObjectives": {
-      "en": [
-        "Identify the features of the revival school."
-      ],
-      "ar": [
-        "يميز سمات مدرسة الإحياء."
-      ],
-      "arz": [
-        "بيميّز سمات مدرسة الإحياء."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The revival school returned to the classical model in form and language, kept the single rhyme and the traditional purpose of the poem, and made poetry serve the nation. Its poets restored the strength of the old ode while writing about their own age, and the generation that followed kept the classical frame but loosened the language and brought the poem closer to the concerns of ordinary people.",
-          "ar": "عادت مدرسة الإحياء إلى النموذج القديم في الشكل واللغة، وحافظت على وحدة الوزن والقافية والغرض التقليدي، وجعلت الشعر في خدمة الأمة. وأعاد شعراؤها قوة القصيدة القديمة وهم يكتبون عن عصرهم، وحافظ الجيل التالي على الإطار القديم لكنه خفف اللغة وقرب القصيدة من هموم الناس العاديين.",
-          "arz": "مدرسة الإحياء رجعت للنموذج القديم في الشكل واللغة، وحافظت على وحدة الوزن والقافية والغرض التقليدي، وخلّت الشعر في خدمة الأمة. وشعراؤها رجّعوا قوة القصيدة القديمة وهم بيكتبوا عن عصرهم، والجيل اللي بعدهم حافظ على الإطار القديم بس خفف اللغة وقرّب القصيدة من هموم الناس العاديين."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A poem keeps one rhyme, uses elevated classical language and addresses the nation. Explain which school it belongs to and which feature would change first in the poetry that followed.",
-          "ar": "قصيدة تحافظ على قافية واحدة وتستخدم لغة فصحى جزلة وتخاطب الأمة. بيّن إلى أي مدرسة تنتمي وأي سمة ستتغير أولًا في الشعر الذي تلاها.",
-          "arz": "قصيدة بتحافظ على قافية واحدة وبتستخدم فصحى جزلة وبتخاطب الأمة. بيّن بتنتمي لأنهي مدرسة وأنهي سمة هتتغير الأول في الشعر اللي بعدها."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "It restored the classical form and kept the single rhyme.",
-          "ar": "أعادت الشكل القديم وحافظت على القافية الواحدة.",
-          "arz": "رجّعت الشكل القديم وحافظت على القافية الواحدة."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u2.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u2.l2",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u2",
-    "sortOrder": 2,
-    "title": {
-      "en": "The romantic schools: emotional, Diwan, Apollo and Mahjar",
-      "ar": "المدارس الرومانتيكية: الوجداني والديوان وأبولو والمهاجر",
-      "arz": "المدارس الرومانتيكية: الوجداني والديوان وأبولو والمهاجر"
-    },
-    "learningObjectives": {
-      "en": [
-        "Compare the four romantic currents."
-      ],
-      "ar": [
-        "يقارن بين التيارات الرومانتيكية الأربعة."
-      ],
-      "arz": [
-        "بيقارن بين التيارات الرومانتيكية الأربعة."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The emotional current made the poem an expression of inner feeling and looked at nature as a companion. The Diwan school went further in rejecting imitation and in making the poem a single lived experience with a unity of subject. Apollo school turned to human pain and to hope, and the Mahjar poets, writing away from home, brought longing and a spiritual view of nature, with a freer use of language in all four.",
-          "ar": "جعل الاتجاه الوجداني القصيدة تعبيرًا عن الشعور الداخلي ونظر إلى الطبيعة رفيقة. وزادت مدرسة الديوان في رفض المحاكاة وجعلت القصيدة تجربة واحدة معيشة ذات وحدة موضوع. واتجهت أبولو إلى الألم الإنساني والأمل، وجاء شعراء المهاجر بعيدًا عن أوطانهم بالحنين ونظرة روحية إلى الطبيعة، مع تحرر أكبر في اللغة عند الأربعة.",
-          "arz": "الاتجاه الوجداني خلّى القصيدة تعبير عن الشعور الداخلي وبصّ للطبيعة كرفيقة. ومدرسة الديوان زادت في رفض المحاكاة وخلّت القصيدة تجربة واحدة معيشة بوحدة موضوع. وأبولو اتجهت للألم الإنساني والأمل، وشعراء المهاجر برّه أوطانهم جمّعوا الحنين ونظرة روحية للطبيعة، مع تحرر أكبر في اللغة عند الأربعة."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Two poems both express personal feeling, but one is built as a single experience and the other as separate descriptive pieces. Explain which romantic school each suggests and why.",
-          "ar": "قصيدتان تعبران عن شعور شخصي، لكن إحداهما مبنية كتجربة واحدة والأخرى كقطع وصفية منفصلة. بيّن أي مدرسة رومانتيكية توحي بها كل منهما ولماذا.",
-          "arz": "قصيدتين بيعبروا عن شعور شخصي، بس واحدة مبنية كتجربة واحدة والتانية كقطع وصفية منفصلة. بيّن كل واحدة بتوحي بأنهي مدرسة رومانتيكية وليه."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The Diwan school made unity of experience its mark.",
-          "ar": "مدرسة الديوان جعلت وحدة التجربة علامتها.",
-          "arz": "مدرسة الديوان خلّت وحدة التجربة علامتها."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u2.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u2.l3",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u2",
-    "sortOrder": 3,
-    "title": {
-      "en": "Realism and the new poetry",
-      "ar": "الواقعية والشعر الجديد",
-      "arz": "الواقعية والشعر الجديد"
-    },
-    "learningObjectives": {
-      "en": [
-        "Explain the move to free verse."
-      ],
-      "ar": [
-        "يشرح الانتقال إلى الشعر الحر."
-      ],
-      "arz": [
-        "بيشرح الانتقال للشعر الحر."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The new poetry turned from the single metre and rhyme to the free line, from the general emotion to the concrete detail of daily life, and from the elevated diction to the language people use. Its subject became the city, work and the ordinary person, and its images became symbols rather than decoration. This is a change of both form and view of what a poem is for.",
-          "ar": "تحول الشعر الجديد من الوزن الواحد والقافية إلى السطر الحر، ومن الشعور العام إلى التفصيل الملموس في الحياة اليومية، ومن اللغة الجزلة إلى لغة الناس. وصار موضوعه المدينة والعمل والإنسان العادي، وصارت صوره رموزًا لا زينة. وهذا تغير في الشكل وفي النظرة إلى وظيفة القصيدة معًا.",
-          "arz": "الشعر الجديد اتحول من الوزن الواحد والقافية للسطر الحر، ومن الشعور العام للتفصيل الملموس في الحياة اليومية، ومن اللغة الجزلة للغة الناس. وموضوعه بقى المدينة والعمل والإنسان العادي، وصوره بقت رموز مش زينة. وده تغير في الشكل وفي النظرة لوظيفة القصيدة مع بعض."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A poem about a factory worker is written in short free lines with a symbol of a machine. Name three changes from the classical ode it shows and say what each one gains.",
-          "ar": "قصيدة عن عامل في مصنع مكتوبة في سطور حرة قصيرة مع رمز الآلة. اذكر ثلاثة تغيرات عن القصيدة القديمة يظهرها ذلك وبيّن ماذا يكسب كل تغير.",
-          "arz": "قصيدة عن عامل في مصنع مكتوبة في سطور حرة قصيرة مع رمز الآلة. اذكر تلات تغيرات عن القصيدة القديمة بيظهرها ده وبيّن كل تغير بيكسب إيه."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The new poetry freed the line from a single rhyme.",
-          "ar": "الشعر الجديد حرر السطر من القافية الواحدة.",
-          "arz": "الشعر الجديد حرّر السطر من القافية الواحدة."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u2.l3.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u3.l1",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u3",
-    "sortOrder": 1,
-    "title": {
-      "en": "The article and the novel",
-      "ar": "المقال والرواية",
-      "arz": "المقال والرواية"
-    },
-    "learningObjectives": {
-      "en": [
-        "Distinguish the two prose arts."
-      ],
-      "ar": [
-        "يفرق بين فني النثر."
-      ],
-      "arz": [
-        "بيفرّق بين فني النثر."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The article treats one idea in a direct voice, and its parts are an opening that raises the subject, a body that argues it and a close that settles it. The novel builds a world through characters, place and time, and its meaning emerges from events rather than from statement, so the reader follows motives and consequences instead of a thesis.",
-          "ar": "المقال يعالج فكرة واحدة بصوت مباشر، وأجزاؤه افتتاح يطرح الموضوع وجسم يحتج له وخاتمة تحسمه. والرواية تبني عالمًا بالشخصيات والمكان والزمان، ويظهر معناها من الأحداث لا من التقرير، فيتابع القارئ الدوافع والنتائج بدل أطروحة جاهزة.",
-          "arz": "المقال بيعالج فكرة واحدة بصوت مباشر، وأجزاؤه افتتاح بيطرح الموضوع وجسم بيحتج له وخاتمة بتحسمه. والرواية بتبني عالم بالشخصيات والمكان والزمان، ومعناها بيظهر من الأحداث مش من التقرير، فالقارئ بيتابع الدوافع والنتائج بدل أطروحة جاهزة."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A text follows one family over twenty years and never states its lesson. Say which art it belongs to, how its meaning is carried, and what an article on the same subject would do differently.",
-          "ar": "نص يتابع أسرة على مدى عشرين عامًا ولا يصرح بعبرته. بيّن إلى أي فن ينتمي وكيف يحمل معناه وما الذي يفعله مقال في الموضوع نفسه على نحو مختلف.",
-          "arz": "نص بيتابع أسرة على مدى عشرين سنة ومابيصرّحش بعبرته. بيّن بينتمي لأنهي فن وإزاي بيحمل معناه وإيه اللي بيعمله مقال في نفس الموضوع بشكل مختلف."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Meaning emerges from the built world, not from a stated lesson.",
-          "ar": "المعنى يظهر من العالم المبني لا من عبرة معلنة.",
-          "arz": "المعنى بيظهر من العالم المبني مش من عبرة معلنة."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u3.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u3.l2",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u3",
-    "sortOrder": 2,
-    "title": {
-      "en": "The short story and the play",
-      "ar": "القصة القصيرة والمسرحية",
-      "arz": "القصة القصيرة والمسرحية"
-    },
-    "learningObjectives": {
-      "en": [
-        "Explain compression and dramatic conflict."
-      ],
-      "ar": [
-        "يشرح التكثيف والصراع الدرامي."
-      ],
-      "arz": [
-        "بيشرح التكثيف والصراع الدرامي."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The short story concentrates on a single incident that changes something in a character, and it begins near the moment of change so that little space is spent on background. The play works through conflict shown in speech and action on the stage, and its meaning reaches the audience through what characters say to each other and through the situation the scene sets up.",
-          "ar": "تتركز القصة القصيرة على حادثة واحدة تغير شيئًا في شخصية، وتبدأ قريبًا من لحظة التغير فلا ينفق النص مساحة كبيرة على الخلفية. والمسرحية تعمل بالصراع الظاهر في الكلام والحركة على المسرح، ويصل معناها إلى الجمهور بما يقوله الشخص لبعضهم وبالموقف الذي يبنيه المشهد.",
-          "arz": "القصة القصيرة بتركز على حادثة واحدة بتغير حاجة في شخصية، وبت starts قريب من لحظة التغير فمش بتنفق مساحة كبيرة على الخلفية. والمسرحية بتشتغل بالصراع الظاهر في الكلام والحركة على المسرح، ومعناها بيوصل للجمهور باللي الشخص بيقوله لبعضهم وبالموقف اللي بيبنيه المشهد."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A one page story opens in the middle of an argument and ends with a decision. Explain why the opening is late and how the play would show the same decision differently.",
-          "ar": "قصة من صفحة تبدأ في وسط جدال وتنتهي بقرار. بيّن لماذا جاءت البداية متأخرة وكيف تعرض المسرحية القرار نفسه على نحو مختلف.",
-          "arz": "قصة من صفحة بتبدأ في نص جدال وبتنتهي بقرار. بيّن ليه البداية جت متأخرة وإزاي المسرحية هتعرض نفس القرار بشكل مختلف."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Compression puts the limited space where the change happens.",
-          "ar": "التكثيف يضع المساحة المحدودة حيث يحدث التغير.",
-          "arz": "التكثيف بيحط المساحة المحدودة حيث بيحصل التغير."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u3.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u4.l1",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u4",
-    "sortOrder": 1,
-    "title": {
-      "en": "The poetic experience and artistic unity",
-      "ar": "التجربة الشعرية والوحدة الفنية",
-      "arz": "التجربة الشعرية والوحدة الفنية"
-    },
-    "learningObjectives": {
-      "en": [
-        "Judge unity of a literary work."
-      ],
-      "ar": [
-        "يحكم على وحدة عمل أدبي."
-      ],
-      "arz": [
-        "بيحكم على وحدة عمل أدبي."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The poetic experience is the lived state the poem carries, made of feeling, thought and image together, and it is judged by whether the parts serve that state. Artistic unity means every element, image and sound works towards one effect, so a line that is beautiful but unrelated weakens the whole. Unity is therefore a test of construction, not of length or subject.",
-          "ar": "التجربة الشعرية هي الحالة المعيشة التي تحملها القصيدة، وتتكون من الشعور والفكر والصورة معًا، ويُحكم عليها بأن تخدم أجزاؤها هذه الحالة. والوحدة الفنية تعني أن كل عنصر وصورة وصوت يعمل نحو أثر واحد، فالسطر الجميل غير المرتبط يضعف العمل كله. والوحدة إذن اختبار للبناء لا للطول أو الموضوع.",
-          "arz": "التجربة الشعرية هي الحالة المعيشة اللي القصيدة بتحملها، ومتكوّنة من الشعور والفكر والصورة مع بعض، والحكم عليها إن أجزاؤها تخدم الحالة دي. والوحدة الفنية معناها إن كل عنصر وصورة وصوت بيشتغل نحو أثر واحد، فالسطر الجميل اللي مش مرتبط بيضعّف العمل كله. والوحدة كده اختبار للبناء مش للطول ولا الموضوع."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A poem about loss contains one brilliant description of a market that has no link to the loss. Explain what artistic unity says about that line and how you would judge the poem.",
-          "ar": "قصيدة عن الفقد فيها وصف بديع لسوق لا صلة له بالفقد. بيّن ما تقوله الوحدة الفنية في هذا السطر وكيف تحكم على القصيدة.",
-          "arz": "قصيدة عن الفقد فيها وصف بديع لسوق مالهوش علاقة بالفقد. بيّن الوحدة الفنية بتقول إيه في السطر ده وإزاي تحكم على القصيدة."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Unity is served when every part works to one effect.",
-          "ar": "تتحقق الوحدة عندما يعمل كل جزء نحو أثر واحد.",
-          "arz": "الوحدة بتتحقق لما كل جزء يشتغل نحو أثر واحد."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u4.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u5.l1",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u5",
-    "sortOrder": 1,
-    "title": {
-      "en": "Pronunciation and spelling",
-      "ar": "النطق والإملاء",
-      "arz": "النطق والإملاء"
-    },
-    "learningObjectives": {
-      "en": [
-        "Apply the rules of hamza and of the written alif."
-      ],
-      "ar": [
-        "يطبق قواعد الهمزة والألف اللينة."
-      ],
-      "arz": [
-        "بيطبّق قواعد الهمزة والألف اللينة."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Hamzat al wasl is pronounced at the start of speech and dropped within it, while hamzat al qat is pronounced in both positions, which decides whether it is written. The soft alif at the end of a word is written as alif, as ya or as a plain alif depending on the word and on its origin, and the rules are learned by grouping words rather than one by one.",
-          "ar": "همزة الوصل تُنطق في بدء الكلام وتسقط في وسطه، وهمزة القطع تُنطق في الحالين، وهذا يحدد طريقة كتابتها. والألف اللينة في آخر الكلمة تُكتب ألفًا أو ياءً أو ألفًا قائمة بحسب الكلمة وأصلها، وتُتعلم القواعد بجمع الكلمات في مجموعات لا كلمة كلمة.",
-          "arz": "همزة الوصل بتتنطق في أول الكلام وبتسقط في وسطه، وهمزة القطع بتتنطق في الحالتين، وده بيحدد كتابتها. والألف اللينة في آخر الكلمة بتتكتب ألف أو ياء أو ألف قايمة حسب الكلمة وأصلها، والقواعد بتتعلم بجمع الكلمات في مجموعات مش كلمة كلمة."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Classify these by the hamza they carry and say which are written with hamzat al wasl: ابن، أحمد، استخرج، إبراهيم، انطلق.",
-          "ar": "صنف ما يلي بحسب همزته وبيّن أيها يُكتب بهمزة وصل: ابن، أحمد، استخرج، إبراهيم، انطلق.",
-          "arz": "صنّف اللي جاي حسب همزته وبيّن أنهي واحد بيتكتب بهمزة وصل: ابن، أحمد، استخرج، إبراهيم، انطلق."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Hamzat al wasl is pronounced only at the start.",
-          "ar": "همزة الوصل تُنطق في البداية فقط.",
-          "arz": "همزة الوصل بتتنطق في الأول بس."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u5.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u5.l2",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u5",
-    "sortOrder": 2,
-    "title": {
-      "en": "Word structures",
-      "ar": "الأبنية",
-      "arz": "الأبنية"
-    },
-    "learningObjectives": {
-      "en": [
-        "Identify a word pattern and its meaning."
-      ],
-      "ar": [
-        "يحدد وزن الكلمة ومعناها."
-      ],
-      "arz": [
-        "بيحدد وزن الكلمة ومعناها."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "An Arabic word is described by its pattern, which is the arrangement of its letters on the root, and the pattern carries meaning: the active participle pattern names the doer, the passive participle names the one acted upon, and patterns of intensity and of place each add a fixed sense. Recognising the pattern lets a reader work out an unfamiliar word from its root.",
-          "ar": "تُوصف الكلمة العربية بوزنها، وهو ترتيب حروفها على الجذر، وللوزن معنى: فوزن اسم الفاعل يدل على من يفعل، ووزن اسم المفعول على من وقع عليه الفعل، وأوزان المبالغة والمكان تضيف كل منها معنى ثابتًا. وتمكن معرفة الوزن القارئ من استنتاج كلمة جديدة من جذرها.",
-          "arz": "الكلمة العربية بتتوصف بوزنها، وهو ترتيب حروفها على الجذر، والوزن ليه معنى: وزن اسم الفاعل بيدل على اللي بيعمل، ووزن اسم المفعول على اللي وقع عليه الفعل، وأوزان المبالغة والمكان كل واحد بيضيف معنى ثابت. ومعرفة الوزن بتخلي القارئ يستنتج كلمة جديدة من جذرها."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "The word مكتبة shares a root with كتاب. Name the pattern, the meaning the pattern adds, and what the pattern of مفعول would give from the same root.",
-          "ar": "كلمة مكتبة تشترك في الجذر مع كتاب. سمِّ الوزن والمعنى الذي يضيفه، وما يعطيه وزن مفعول من الجذر نفسه.",
-          "arz": "كلمة مكتبة بتشترك في الجذر مع كتاب. سمّي الوزن والمعنى اللي بيضيفه، وإيه اللي بيديه وزن مفعول من نفس الجذر."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Patterns carry fixed meanings on top of the root.",
-          "ar": "الأوزان تحمل معاني ثابتة فوق الجذر.",
-          "arz": "الأوزان بتحمل معاني ثابتة فوق الجذر."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u5.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u5.l3",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u5",
-    "sortOrder": 3,
-    "title": {
-      "en": "Abrogating particles",
-      "ar": "النواسخ",
-      "arz": "النواسخ"
-    },
-    "learningObjectives": {
-      "en": [
-        "Explain how a particle changes case."
-      ],
-      "ar": [
-        "يشرح كيف يغير الحرف الإعراب."
-      ],
-      "arz": [
-        "بيشرح إزاي الحرف بيغير الإعراب."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Abrogating words enter a nominal sentence and change the case of its parts: إن وأخواتها make the subject accusative and keep the predicate nominative, كان وأخواتها keep the subject nominative and make the predicate accusative, and ظن وأخواتها take two objects. The change is not decoration; it marks which part now carries the statement.",
-          "ar": "تدخل النواسخ على الجملة الاسمية فتغير إعراب أجزائها: فـ إن وأخواتها تنصب المبتدأ وتبقي الخبر مرفوعًا، وكان وأخواتها تبقي المبتدأ مرفوعًا وتنصب الخبر، وظن وأخواتها تنصب مفعولين. والتغير ليس زينة، بل يحدد أي جزء يحمل الخبر الآن.",
-          "arz": "النواسخ بتدخل على الجملة الاسمية فبتغير إعراب أجزائها: إن وأخواتها بتنصب المبتدأ وتبقي الخبر مرفوع، وكان وأخواتها بتبقي المبتدأ مرفوع وبتنصب الخبر، وظن وأخواتها بتنصب مفعولين. والتغير مش زينة، بل بيحدد أنهي جزء شايل الخبر دلوقتي."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "In the sentence إن العلم نور, name the abrogating particle, the case of each part and what the sentence would be without it.",
-          "ar": "في جملة إن العلم نور، سمِّ الناسخ وإعراب كل جزء وما تكون عليه الجملة بدونه.",
-          "arz": "في جملة إن العلم نور، سمّي الناسخ وإعراب كل جزء وإيه اللي الجملة تبقى عليه من غيره."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "إن is a verb like particle that works on the subject.",
-          "ar": "إن عامل يعمل عمل الفعل في المبتدأ.",
-          "arz": "إن عامل بيعمل عمل الفعل في المبتدأ."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u5.l3.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u5.l4",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u5",
-    "sortOrder": 4,
-    "title": {
-      "en": "Case of the noun",
-      "ar": "إعراب الاسم",
-      "arz": "إعراب الاسم"
-    },
-    "learningObjectives": {
-      "en": [
-        "Assign the right case and marker."
-      ],
-      "ar": [
-        "يعين الإعراب والعلامة."
-      ],
-      "arz": [
-        "بيعيّن الإعراب والعلامة."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "A noun takes the nominative, accusative or genitive according to its place in the sentence, and the marker of that case differs with the kind of noun: a single noun takes a damma, fatha or kasra, a dual takes alif, ya or ya, a sound plural masculine takes waw or ya, and a broken plural or a noun that cannot take tanwin may take a fatha in the genitive. The place decides the case, and the kind of noun decides the marker.",
-          "ar": "يأخذ الاسم الرفع أو النصب أو الجر بحسب موقعه في الجملة، وتختلف علامة الإعراب بحسب نوع الاسم: فالمفرد يأخذ الضمة أو الفتحة أو الكسرة، والمثنى يأخذ الألف أو الياء أو الياء، وجمع المذكر السالم يأخذ الواو أو الياء، وجمع التكسير أو الممنوع من الصرف قد يأخذ الفتحة في الجر. والموقع يحدد الحالة والنوع يحدد العلامة.",
-          "arz": "الاسم بياخد الرفع أو النصب أو الجر حسب موقعه في الجملة، وعلامة الإعراب بتختلف حسب نوع الاسم: المفرد بياخد الضمة أو الفتحة أو الكسرة، والمثنى بياخد الألف أو الياء أو الياء، وجمع المذكر السالم بياخد الواو أو الياء، وجمع التكسير أو الممنوع من الصرف ممكن ياخد الفتحة في الجر. والموقع بيحدد الحالة والنوع بيحدد العلامة."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "In the sentence سلّمت على المعلمين, state the case of المعلمين and its marker, then explain why the same word would take a different marker as a subject.",
-          "ar": "في جملة سلّمت على المعلمين، بيّن إعراب المعلمين وعلامته، ثم بيّن لماذا تأخذ الكلمة علامة مختلفة وهي فاعل.",
-          "arz": "في جملة سلّمت على المعلمين، بيّن إعراب المعلمين وعلامته، وبعدين بيّن ليه الكلمة بتاخد علامة مختلفة وهي فاعل."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Place decides the case, the kind of noun decides the marker.",
-          "ar": "الموقع يحدد الحالة والنوع يحدد العلامة.",
-          "arz": "الموقع بيحدد الحالة والنوع بيحدد العلامة."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u5.l4.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u5.l5",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u5",
-    "sortOrder": 5,
-    "title": {
-      "en": "Case of the verb",
-      "ar": "إعراب الفعل",
-      "arz": "إعراب الفعل"
-    },
-    "learningObjectives": {
-      "en": [
-        "Explain the moods of the present verb."
-      ],
-      "ar": [
-        "يشرح حالات الفعل المضارع."
-      ],
-      "arz": [
-        "بيشرح حالات الفعل المضارع."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The present verb is in the indicative when nothing governs it, in the subjunctive after particles such as أن and لن, and in the jussive after particles such as لم and لا الناهية, and the marker shows which: a damma in the indicative, a fatha in the subjunctive and a sukun in the jussive for a sound verb, with the weak and the five verbs taking other markers. The particle, not the meaning alone, decides the mood.",
-          "ar": "يكون الفعل المضارع مرفوعًا إذا لم يسبقه ناصب أو جازم، ومنصوبًا بعد أدوات مثل أن ولن، ومجزومًا بعد أدوات مثل لم ولا الناهية، وتدل العلامة على ذلك: فالضمة في الرفع والفتحة في النصب والسكون في الجزم للفعل الصحيح، وتأخذ الأفعال المعتلة والأفعال الخمسة علامات أخرى. والأداة لا المعنى وحده تحدد الحالة.",
-          "arz": "الفعل المضارع بيبقى مرفوع لو مسبقهوش ناصب ولا جازم، ومنصوب بعد أدوات زي أن ولن، ومجزوم بعد أدوات زي لم ولا الناهية، والعلامة بتدل على كده: الضمة في الرفع والفتحة في النصب والسكون في الجزم للفعل الصحيح، والأفعال المعتلة والأفعال الخمسة بتاخد علامات تانية. والأداة مش المعنى لوحده هي اللي بتحدد الحالة."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "In the sentence لم يكتبْ ولن يكتبَ, explain the mood and marker of each verb and what would change if the particle were removed.",
-          "ar": "في جملة لم يكتبْ ولن يكتبَ، بيّن حالة كل فعل وعلامته وما يتغير إذا حُذفت الأداة.",
-          "arz": "في جملة لم يكتبْ ولن يكتبَ، بيّن حالة كل فعل وعلامته وإيه اللي يتغير لو الأداة اتشالت."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The jussive follows لم and the prohibitive la.",
-          "ar": "الجزم بعد لم ولا الناهية.",
-          "arz": "الجزم بعد لم ولا الناهية."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u5.l5.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u5.l6",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u5",
-    "sortOrder": 6,
-    "title": {
-      "en": "Particles and their effect",
-      "ar": "الأدوات",
-      "arz": "الأدوات"
-    },
-    "learningObjectives": {
-      "en": [
-        "Sort particles by the work they do."
-      ],
-      "ar": [
-        "يصنف الأدوات بحسب عملها."
-      ],
-      "arz": [
-        "بيصنّف الأدوات حسب عملها."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Arabic particles are grouped by function: those that govern a noun, those that govern a verb, those that join two elements, and those that change meaning without changing case. Reading a particle means naming its group first, then its effect, and a particle used outside its group is a common source of error in parsing.",
-          "ar": "تتجمع الأدوات العربية بحسب وظيفتها: أدوات تعمل في الاسم، وأدوات تعمل في الفعل، وأدوات تربط بين عنصرين، وأدوات تغير المعنى دون أن تغير الإعراب. وقراءة الأداة تعني تسمية مجموعتها أولًا ثم عملها، واستخدام الأداة خارج مجموعتها مصدر شائع للخطأ في الإعراب.",
-          "arz": "الأدوات العربية بتتجمع حسب وظيفتها: أدوات بتعمل في الاسم، وأدوات بتعمل في الفعل، وأدوات بتربط بين عنصرين، وأدوات بتغير المعنى من غير ما تغير الإعراب. وقراءة الأداة معناها تسمية مجموعتها الأول وبعدين عملها، واستخدام الأداة برّه مجموعتها مصدر شايع للغلط في الإعراب."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Sort these particles by what they govern: إن، لم، في، هل. Then explain which of them changes case and which changes meaning only.",
-          "ar": "صنف هذه الأدوات بحسب ما تعمل فيه: إن، لم، في، هل. ثم بيّن أيها يغير الإعراب وأيها يغير المعنى وحده.",
-          "arz": "صنّف الأدوات دي حسب اللي بتعمل فيه: إن، لم، في، هل. وبعدين بيّن أنهي واحد بيغير الإعراب وأنهي بيغير المعنى بس."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Group first, effect second, is the order that prevents error.",
-          "ar": "المجموعة أولًا ثم العمل هو الترتيب الذي يمنع الخطأ.",
-          "arz": "المجموعة الأول وبعدين العمل هو الترتيب اللي بيمنع الغلط."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u5.l6.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "arabic.prep3.u5.l7",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "unitId": "arabic.prep3.u5",
-    "sortOrder": 7,
-    "title": {
-      "en": "The diptote noun",
-      "ar": "الممنوع من الصرف",
-      "arz": "الممنوع من الصرف"
-    },
-    "learningObjectives": {
-      "en": [
-        "Recognise why a noun is diptote."
-      ],
-      "ar": [
-        "يتعرف سبب منع الاسم من الصرف."
-      ],
-      "arz": [
-        "بيتعرف سبب منع الاسم من الصرف."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "A diptote noun takes the genitive marker as a fatha and does not take tanwin, and it becomes fully inflected when it takes the definite article or is in construct state. The reasons are nine, among them being a proper name with a feminine ending, an adjective on the pattern of أفعَل, and a noun on the pattern of مفاعل, and some nouns carry two reasons at once.",
-          "ar": "الاسم الممنوع من الصرف يأخذ علامة الجر فتحة ولا ينون، ويعود إلى الإعراب الكامل إذا دخلته أداة التعريف أو أُضيف. وأسبابه تسعة، منها العلم المؤنث ووزن أفعَل في الصفة ووزن مفاعل في الاسم، وبعض الأسماء تجمع سببين معًا.",
-          "arz": "الاسم الممنوع من الصرف بياخد علامة الجر فتحة ومابيتنوّنش، وبيرجع للإعراب الكامل لو دخلته أداة التعريف أو اتضاف. وأسبابه تسعة، منها العلم المؤنث ووزن أفعَل في الصفة ووزن مفاعل في الاسم، وبعض الأسماء بتجمع سببين مع بعض."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "In the phrase سلّمت على فاطمةَ, explain why فاطمة is diptote, how its genitive is marked, and what happens if you say على الفاطمة.",
-          "ar": "في عبارة سلّمت على فاطمةَ، بيّن لماذا مُنعت فاطمة من الصرف وكيف عُلم جرها وما يحدث إذا قلت على الفاطمة.",
-          "arz": "في عبارة سلّمت على فاطمةَ، بيّن ليه فاطمة ممنوعة من الصرف وإزاي اتعرف جرها وإيه اللي يحصل لو قلت على الفاطمة."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "A diptote takes a fatha in the genitive and no tanwin.",
-          "ar": "الممنوع من الصرف يأخذ الفتحة في الجر ولا ينون.",
-          "arz": "الممنوع من الصرف بياخد الفتحة في الجر ومابيتنوّنش."
-        }
-      }
-    ],
-    "quizIds": [
-      "arabic.prep3.u5.l7.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
   }
+ },
+ {
+  "id": "arabic.prep3.u1.l2",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 2,
+  "title": {
+   "en": "Arab and Islamic cultural exchange",
+   "ar": "التبادل الثقافي العربي والإسلامي",
+   "arz": "التبادل الثقافي العربي والإسلامي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Describe how Arab-Islamic culture took from older cultures and added to them, and give one example of each direction."
+   ],
+   "ar": [
+    "يصف كيف أخذت الثقافة العربية الإسلامية من ثقافات أقدم وأضافت إليها، ويعطي مثالًا على كل اتجاه."
+   ],
+   "arz": [
+    "يوصف إزاي الثقافة العربية الإسلامية خدت من ثقافات أقدم وزوّدت عليها، ويدي مثال على كل اتجاه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The topic treats culture as a two-way movement rather than a one-way inheritance. Translation from Greek, Persian and Indian sources was a deliberate project, and the work did not stop at carrying texts across: scholars corrected, tested and reorganized what they read. Al-Biruni is the example the book dwells on, because his stay in India produced a description of Indian learning that later European scholars relied on.",
+     "ar": "يعالج الموضوع الثقافة بوصفها حركة في اتجاهين لا ميراثًا في اتجاه واحد. فكانت الترجمة عن اليونانية والفارسية والهندية مشروعًا مقصودًا، ولم يقف العمل عند نقل النصوص: بل صحح العلماء ما قرءوا واختبروه وأعادوا تنظيمه. والبیروني هو المثال الذي يطيل الكتاب الوقوف عنده، لأن إقامته في الهند أثمرت وصفًا للعلم الهندي اعتمد عليه علماء أوروبيون بعد ذلك.",
+     "arz": "الموضوع بيتعامل مع الثقافة كحركة في اتجاهين مش ميراث في اتجاه واحد. فالترجمة عن اليوناني والفارسي والهندي كانت مشروع مقصود، والشغل ما وقفش عند نقل النصوص: العلماء صححوا اللي قرءوه واختبروه ورتبوه من جديد. والبیروني هو المثال اللي الكتاب بيقف عنده كتير، لأن إقامته في الهند طلّعت وصف للعلم الهندي اعتمد عليه علماء أوروبا بعد كده."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Pick one field the topic names and write two lines: what the Arabs took from an older culture in it, and what they added.",
+     "ar": "اختر مجالًا يذكره الموضوع واكتب سطرين: ما أخذه العرب في هذا المجال من ثقافة أقدم، وما أضافوه.",
+     "arz": "اختار مجال الموضوع بيذكره واكتب سطرين: العرب خدوا إيه في المجال ده من ثقافة أقدم، وزوّدوا إيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Exchange means both directions. A paragraph that only lists what was taken misses half the topic.",
+     "ar": "التبادل يعني الاتجاهين معًا. والفقرة التي تسرد ما أُخذ فقط تغفل نصف الموضوع.",
+     "arz": "التبادل يعني الاتجاهين مع بعض. والفقرة اللي بتسرد اللي اتاخد بس بتسيب نص الموضوع."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l3",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 3,
+  "title": {
+   "en": "Jerusalem, an Arab Islamic city",
+   "ar": "القدس مدينة عربية إسلامية",
+   "arz": "القدس مدينة عربية إسلامية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Give the historical markers the topic uses for Jerusalem and explain why the covenant with its people mattered."
+   ],
+   "ar": [
+    "يذكر العلامات التاريخية التي يستند إليها الموضوع في القدس، ويوضح أثر العهد مع أهلها."
+   ],
+   "arz": [
+    "يذكر العلامات التاريخية اللي الموضوع بيعتمد عليها في القدس، ويوضح أثر العهد مع أهلها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The topic builds its case on documents and dates rather than on sentiment alone. It names the covenant written for the people of the city in the time of Umar ibn al-Khattab, which set terms for their worship and their property, and it follows the city through later states, including the Fatimid period. The point of that sequence is that the city has an Arab and Islamic record that predates any later claim on it.",
+     "ar": "يبني الموضوع حجته على الوثائق والتواريخ لا على العاطفة وحدها. فيذكر العهد الذي كُتب لأهل المدينة في زمن عمر بن الخطاب، وقد حدد شروطًا لعبادتهم وأموالهم، ويتابع المدينة في الدول التي تلتها ومنها العصر الفاطمي. والغرض من هذا التسلسل أن للمدينة سجلًا عربيًا إسلاميًا سابقًا لأي دعوى متأخرة عليها.",
+     "arz": "الموضوع بيبني حجته على الوثايق والتواريخ مش على العاطفة لوحدها. فبيذكر العهد اللي اتكتب لأهل المدينة في زمن عمر بن الخطاب، وحدد شروط لعبادتهم وأموالهم، وبيتابع المدينة في الدول اللي بعدها ومنها العصر الفاطمي. والغرض من التسلسل ده إن للمدينة سجل عربي إسلامي سابق لأي دعوى متأخرة عليها."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write three dated sentences about the city in the order the topic gives them, then one sentence saying what the sequence proves.",
+     "ar": "اكتب ثلاث جمل مؤرخة عن المدينة بالترتيب الذي يعطيه الموضوع، ثم جملة واحدة تبين ما يثبته هذا التسلسل.",
+     "arz": "اكتب تلات جمل متأرخة عن المدينة بالترتيب اللي الموضوع بيديه، وبعدين جملة واحدة توضح التسلسل ده بيثبت إيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Keep the covenant and the conquest separate in your answer: one is a document, the other is an event.",
+     "ar": "افصل في إجابتك بين العهد والفتح: فالأول وثيقة والثاني حدث.",
+     "arz": "افصل في إجابتك بين العهد والفتح: الأول وثيقة والتاني حدث."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l4",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 4,
+  "title": {
+   "en": "The fourth topic: communal obligations",
+   "ar": "الموضوع الرابع: فروض الكفايات",
+   "arz": "الموضوع الرابع: فروض الكفايات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain the difference between an obligation on every person and one on the community, using the examples the topic gives."
+   ],
+   "ar": [
+    "يوضح الفرق بين الفرض الذي يلزم كل فرد والفرض الذي يلزم الجماعة، بأمثلة الموضوع."
+   ],
+   "arz": [
+    "يوضح الفرق بين الفرض اللي بيلزم كل فرد والفرض اللي بيلزم الجماعة، بأمثلة الموضوع."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The printed book gives this topic a number and no title, so the pack keeps the number and names the subject from its pages. The subject is the division of obligations: some fall on every able person, and some fall on the community as a whole, so that if enough people carry them the rest are released. The topic places medicine and arithmetic among the second kind, because a community without them cannot stand, and it quotes al-Razi in support.",
+     "ar": "يعطي الكتاب المطبوع هذا الموضوع رقمًا ولا يعطيه عنوانًا، فيحفظ هذا الباقة الرقم ويسمي الموضوع من صفحاته. والموضوع هو تقسيم الفروض: فمنها ما يقع على كل قادر، ومنها ما يقع على الجماعة كلها، فإذا قام به من يكفي سقط عن الباقين. ويجعل الموضوع الطب والحساب من القسم الثاني، لأن جماعة بلا طب ولا حساب لا تقوم، وينقل في ذلك عن الرازي.",
+     "arz": "الكتاب المطبوع بيدي الموضوع ده رقم ومبيديهوش عنوان، فالباقة بتحفظ الرقم وتسمي الموضوع من صفحاته. والموضوع هو تقسيم الفروض: فيه فروض بتقع على كل قادر، وفيه فروض بتقع على الجماعة كلها، فلو قام بيها اللي يكفي بتسقط عن الباقيين. والموضوع بيحط الطب والحساب في القسم التاني، لأن جماعة من غير طب ولا حساب مش بتقوم، وبنقل في ده عن الرازي."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Sort these into the two kinds of obligation and justify one placement: learning to read, a town appointing a doctor, praying, a village appointing a schoolteacher.",
+     "ar": "صنف ما يلي في نوعي الفرض وعلل موضعًا واحدًا: تعلم القراءة، تعيين مدينة طبيبًا، الصلاة، تعيين قرية معلمًا.",
+     "arz": "صنّف دول في نوعي الفرض وعلّل موضع واحد: تعلم القراءة، تعيين مدينة دكتور، الصلاة، تعيين قرية مدرّس."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The test is who is blamed when the duty is left undone: everyone, or the community that failed to arrange it.",
+     "ar": "الاختبار هو من يُلام إذا تُرك الفرض: كل فرد، أم الجماعة التي لم ترتبه.",
+     "arz": "الاختبار هو مين اللي بيتلام لو الفرض اتساب: كل فرد، ولا الجماعة اللي مرتبّتهوش."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l5",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 5,
+  "title": {
+   "en": "The fifth topic: freedom and dignity",
+   "ar": "الموضوع الخامس: الحرية والكرامة",
+   "arz": "الموضوع الخامس: الحرية والكرامة"
+  },
+  "learningObjectives": {
+   "en": [
+    "State the topic view of human freedom and dignity, and use it to judge a case."
+   ],
+   "ar": [
+    "يذكر نظرة الموضوع إلى حرية الإنسان وكرامته، ويستخدمها في الحكم على حالة."
+   ],
+   "arz": [
+    "يذكر نظرة الموضوع لحرية الإنسان وكرامته، ويستخدمها في الحكم على حالة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "This topic also carries a printed number without a title, and the pack names it from its pages. Its claim is that Islam treats freedom, dignity and rights as belonging to the person as a person, not as a grant that can be withdrawn, and that the doors it opened for people to enter are many. The writer argues by contrast: a view that honours some people and humiliates others contradicts a teaching that begins from a shared origin.",
+     "ar": "هذا الموضوع أيضًا يحمل رقمًا مطبوعًا بلا عنوان، وتسميه الباقة من صفحاته. ودعواه أن الإسلام يجعل الحرية والكرامة والحقوق للإنسان بوصفه إنسانًا، لا منحة تُسحب، وأن الأبواب التي فتحها للناس كثيرة. ويحتج الكاتب بالمقابلة: فنظرة تُكرم بعض الناس وتذل آخرين تناقض تعليمًا يبدأ من أصل مشترك.",
+     "arz": "الموضوع ده كمان عليه رقم مطبوع من غير عنوان، والباقة بتسميه من صفحاته. ودعواه إن الإسلام بيخلي الحرية والكرامة والحقوق للإنسان لأنه إنسان، مش منحة بتتسحب، وإن الأبواب اللي فتحها للناس كتير. والكاتب بيحتج بالمقابلة: نظرة بتكرم ناس وتذل ناس تانية بتناقض تعليم بيبدأ من أصل مشترك."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A workplace lets one group speak in meetings and tells another group to stay silent. Judge the case with this topic argument in two sentences.",
+     "ar": "مكان عمل يسمح لفريق بالكلام في الاجتماعات ويطلب من فريق آخر الصمت. احكم على الحالة بحجة هذا الموضوع في جملتين.",
+     "arz": "مكان شغل بيسمح لفريق يتكلم في الاجتماعات وبيطلب من فريق تاني يسكت. احكم على الحالة بحجة الموضوع ده في جملتين."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Quote the principle first, then apply it. An answer that only expresses anger is not an analysis.",
+     "ar": "اذكر المبدأ أولًا ثم طبقه. والجواب الذي يعبر عن الغضب فقط ليس تحليلًا.",
+     "arz": "اذكر المبدأ الأول وبعدين طبقه. والجواب اللي بيعبر عن الغضب بس مش تحليل."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l6",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 6,
+  "title": {
+   "en": "The revival and renaissance school and the generation of development",
+   "ar": "مدرسة الإحياء والبعث وجيل التطوير",
+   "arz": "مدرسة الإحياء والبعث وجيل التطوير"
+  },
+  "learningObjectives": {
+   "en": [
+    "Name the aims of the revival school, the poets who led it, and how the next generation changed it."
+   ],
+   "ar": [
+    "يذكر أهداف مدرسة الإحياء ورجالها وكيف غيّرها الجيل التالي."
+   ],
+   "arz": [
+    "يذكر أهداف مدرسة الإحياء ورجالها وإزاي الجيل اللي بعدها غيرها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The revival school took the old Arabic poem as its model and set out to restore it after a period of weakness, keeping the single rhyme and the old purposes such as praise, elegy and national feeling. Al-Barudi is placed at its head, with Shawqi and Hafiz carrying it further, and Shawqi work for the theatre is counted among its extensions. The generation after them kept the classical frame but widened the subjects towards public and political life, which is why the book calls it the generation of development rather than a separate school.",
+     "ar": "اتخذت مدرسة الإحياء القصيدة العربية القديمة نموذجًا لها، وقامت لإحيائها بعد فترة ضعف، محافظة على وحدة الوزن والقافية وعلى الأغراض القديمة كالمدح والرثاء والشعور الوطني. ويوضع البارودي على رأسها، ويحملها شوقي وحافظ إلى مدى أبعد، ويُعد عمل شوقي للمسرح من امتداداتها. أما الجيل الذي جاء بعدهم فقد أبقى الإطار القديم ووسّع الموضوعات نحو الحياة العامة والسياسية، ولذلك يسميه الكتاب جيل التطوير لا مدرسة مستقلة.",
+     "arz": "مدرسة الإحياء خدت القصيدة العربية القديمة نموذج ليها، وقامت تحييها بعد فترة ضعف، ومحافظة على وحدة الوزن والقافية وعلى الأغراض القديمة زي المدح والرثاء والشعور الوطني. والبارودي على رأسها، وشوقي وحافظ ودوها أبعد، وشغل شوقي للمسرح بيتحسب من امتداداتها. والجيل اللي بعدهم ساب الإطار القديم ووسّع الموضوعات ناحية الحياة العامة والسياسية، وعشان كده الكتاب بيسميه جيل التطوير مش مدرسة مستقلة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take one line of praise poetry and one line about a national event. Say which belongs to the old purpose and which shows the widened subject of the next generation.",
+     "ar": "خذ بيتًا من شعر المدح وبيتًا عن حدث وطني. وبيّن أيهما ينتمي إلى الغرض القديم وأيهما يظهر الموضوع الموسع عند الجيل التالي.",
+     "arz": "خد بيت من شعر المدح وبيت عن حدث وطني. وبيّن أنهي واحد للغرض القديم وأنهي بيوضح الموضوع الموسع عند الجيل اللي بعده."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Judge a school by its model, its purposes and its language together, not by one of them alone.",
+     "ar": "احكم على المدرسة بنموذجها وأغراضها ولغتها معًا لا بواحد منها وحده.",
+     "arz": "احكم على المدرسة بنموذجها وأغراضها ولغتها مع بعض مش بواحد منهم لوحده."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l6.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l7",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 7,
+  "title": {
+   "en": "The romantic schools: the emotional direction",
+   "ar": "المدارس الرومانتيكية: الاتجاه الوجداني",
+   "arz": "المدارس الرومانتيكية: الاتجاه الوجداني"
+  },
+  "learningObjectives": {
+   "en": [
+    "List the features of the emotional direction and show how it changes what a poem is about."
+   ],
+   "ar": [
+    "يعدد سمات الاتجاه الوجداني ويبين كيف يغير موضوع القصيدة."
+   ],
+   "arz": [
+    "يعدّد سمات الاتجاه الوجداني ويبين إزاي بيغير موضوع القصيدة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The emotional direction turns the poem from a public address into a record of inner experience, so the poet speaks about himself, his pain and his longing, and nature becomes a partner rather than a backdrop. Al-Mutanabbi and the classical poets are read differently here: the poem is judged by the truth of the feeling it carries and by the unity of that feeling, not by the ornament on its surface. Mutran is named as its pioneer in Arabic, and the book follows his text with a study and a commentary for that reason.",
+     "ar": "يحوّل الاتجاه الوجداني القصيدة من خطاب عام إلى تسجيل لتجربة داخلية، فيتكلم الشاعر عن نفسه وألمه وشوقه، وتصير الطبيعة شريكًا لا خلفية. ويُقرأ المتنبي والشعراء القدامى هنا قراءة مختلفة: فالحكم على القصيدة بصدق الشعور الذي تحمله وبوحدته، لا بزخرف سطحها. ويُذكر مطران رائدًا له في العربية، ولذلك يعقب الكتاب نصه بدراسة وتعليق.",
+     "arz": "الاتجاه الوجداني بيحوّل القصيدة من خطاب عام لتسجيل تجربة داخلية، فالشاعر بيتكلم عن نفسه وألمه وشوقه، والطبيعة بتبقى شريك مش خلفية. والمتنبي والشعراء القدامى بيتقروا هنا قراءة مختلفة: الحكم على القصيدة بصدق الشعور اللي بتحمله وبوحدته، مش بزخرف سطحها. ومطران مذكور رائد ليه في العربية، وعشان كده الكتاب بيعقب نصه بدراسة وتعليق."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Read a short love or exile poem and mark two lines where nature carries the poet feeling. Then say what the classical poet would have done with the same scene.",
+     "ar": "اقرأ قصيدة قصيرة في الحب أو الغربة وحدد بيتين تحمل فيهما الطبيعة شعور الشاعر. ثم قل ما كان الشاعر القديم يصنع بالمشهد نفسه.",
+     "arz": "اقرا قصيدة قصيرة في الحب أو الغربة وحدد بيتين الطبيعة فيها بتحمل شعور الشاعر. وبعدين قول الشاعر القديم كان بيعمل إيه في نفس المشهد."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Emotion is not enough on its own: the direction asks for one feeling carried through the whole poem.",
+     "ar": "العاطفة وحدها لا تكفي: فالاتجاه يشترط شعورًا واحدًا يسري في القصيدة كلها.",
+     "arz": "العاطفة لوحدها مش كفاية: الاتجاه بيشترط شعور واحد ماشي في القصيدة كلها."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l7.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l8",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 8,
+  "title": {
+   "en": "The Diwan school",
+   "ar": "مدرسة الديوان",
+   "arz": "مدرسة الديوان"
+  },
+  "learningObjectives": {
+   "en": [
+    "State what the Diwan critics demanded of poetry and how that differs from the revival school."
+   ],
+   "ar": [
+    "يذكر ما اشترطه نقاد الديوان في الشعر وكيف يختلف ذلك عن مدرسة الإحياء."
+   ],
+   "arz": [
+    "يذكر اشترط نقاد الديوان إيه في الشعر وإزاي ده بيختلف عن مدرسة الإحياء."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The Diwan group came at poetry as critics as much as poets, and their demand was that a poem be a living whole, each part doing a job in it, with thought and feeling fused rather than pasted together. They attacked imitation of the old models and the trade in ornament, and they read a poem for the idea it carries. Their model text in the book is an elegy, which suits them: the poem follows one loss through several sections instead of listing the dead man virtues.",
+     "ar": "جاء أصحاب الديوان إلى الشعر نقادًا كما كانوا شعراء، وكان مطلبهم أن تكون القصيدة كائنًا حيًا يؤدي كل جزء فيه وظيفته، يمتزج فيه الفكر بالشعور بدل أن يُلصق أحدهما بالآخر. وهاجموا محاكاة النماذج القديمة والاتجار بالزخرف، وقرءوا القصيدة من أجل الفكرة التي تحملها. ونصهم في الكتاب رثاء، وهو مناسب لهم: إذ تتبع القصيدة فقدًا واحدًا في مقاطع متعددة بدل تعداد مناقب الميت.",
+     "arz": "أصحاب الديوان جم الشعر نقاد زي ما كانوا شعراء، ومطلبهم إن القصيدة تكون كائن حي كل جزء فيه بيأدي وظيفته، والفكر بيمتزج بالشعور بدل ما يتلزق واحد في التاني. وهاجموا محاكاة النماذج القديمة والاتجار بالزخرف، وقرءوا القصيدة عشان الفكرة اللي بتحملها. ونصهم في الكتاب رثاء، وده مناسب ليهم: القصيدة بتتبع فقد واحد في مقاطع متعددة بدل تعداد مناقب الميت."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take an elegy of four lines and show where it moves from loss to reflection. Then say whether the shift serves one feeling or breaks it.",
+     "ar": "خذ رثاء من أربعة أبيات وبيّن أين ينتقل من الفقد إلى التأمل. ثم قل هل يخدم الانتقال شعورًا واحدًا أم يقطعه.",
+     "arz": "خد رثاء من أربع أبيات وبيّن فين بينتقل من الفقد للتأمل. وبعدين قول الانتقال ده بيخدم شعور واحد ولا بيقطعه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The Diwan test is structural: ask what each section adds, not whether it sounds fine.",
+     "ar": "اختبار الديوان بنيوي: اسأل ماذا يضيف كل مقطع، لا هل وقعه حسن.",
+     "arz": "اختبار الديوان بنيوي: اسأل كل مقطع بيضيف إيه، مش هل وقعه حلو."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l8.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l9",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 9,
+  "title": {
+   "en": "The Apollo school",
+   "ar": "مدرسة أبولو",
+   "arz": "مدرسة أبولو"
+  },
+  "learningObjectives": {
+   "en": [
+    "Name what the Apollo poets took from the emotional direction and what they added."
+   ],
+   "ar": [
+    "يذكر ما أخذه شعراء أبولو من الاتجاه الوجداني وما أضافوه."
+   ],
+   "arz": [
+    "يذكر شعراء أبولو خدوا إيه من الاتجاه الوجداني وزوّدوا إيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The Apollo group kept the romantic faith in feeling but organized it as a society with a journal, which made it a movement rather than a circle of friends. Its poets wrote about love, doubt, pain and the ordinary life of the city, and they used a softer music and a wider range of images drawn from daily things. The book names the sense of a separate personality and the claim to freedom among their motives, and it links that to the political atmosphere after the 1919 revolution.",
+     "ar": "احتفظ جماعة أبولو بالإيمان الرومانتي بالشعور لكنهم نظموه في جماعة لها مجلة، فصار حركة لا حلقة أصدقاء. وكتب شعراؤها عن الحب والشك والألم والحياة اليومية في المدينة، واستخدموا موسيقى أرقى وصورًا أوسع مستمدة من الأشياء اليومية. ويذكر الكتاب الإحساس بالشخصية المستقلة والمطالبة بالحرية من دوافعهم، ويربط ذلك بالجو السياسي بعد ثورة 1919.",
+     "arz": "جماعة أبولو حافظوا على الإيمان الرومانتي بالشعور بس نظموه في جماعة ليها مجلة، فبقى حركة مش حلقة أصحاب. وشعراؤها كتبوا عن الحب والشك والألم والحياة اليومية في المدينة، واستخدموا موسيقى أرقى وصور أوسع من الحاجات اليومية. والكتاب بيذكر الإحساس بالشخصية المستقلة والمطالبة بالحرية من دوافعهم، وبيربط ده بالجو السياسي بعد ثورة 1919."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Compare two images, one from a classical poem about a garden and one from an Apollo poem about a street at night. Say which is wider in range and why.",
+     "ar": "قارن صورتين: واحدة من قصيدة قديمة عن حديقة، وأخرى من قصيدة أبولوية عن شارع ليلًا. وقل أيهما أوسع مدى ولماذا.",
+     "arz": "قارن صورتين: واحدة من قصيدة قديمة عن جنينة، وتانية من قصيدة أبولوية عن شارع بالليل. وقول أنهي أوسع مدى وليه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A movement needs an organ and a public. That is the practical difference between Apollo and an informal group.",
+     "ar": "الحركة تحتاج منبرًا وجمهورًا، وهذا هو الفرق العملي بين أبولو وجماعة غير منظمة.",
+     "arz": "الحركة محتاجة منبر وجمهور، وده الفرق العملي بين أبولو وجماعة مش منظمة."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l9.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l10",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 10,
+  "title": {
+   "en": "The Pen League and the literature of the emigrants",
+   "ar": "الرابطة القلمية وأدب المهاجر",
+   "arz": "الرابطة القلمية وأدب المهاجر"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain what emigration added to Arabic poetry in subject and form, and what the Pen League was."
+   ],
+   "ar": [
+    "يوضح ما أضافه أدب المهاجر إلى الشعر العربي موضوعًا وشكلًا، وما الرابطة القلمية."
+   ],
+   "arz": [
+    "يوضح أدب المهاجر زوّد إيه للشعر العربي موضوع وشكل، وإيه الرابطة القلمية."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The Pen League was formed by Arab writers who had emigrated, and their distance from home shaped both what they wrote and how. They renewed the subject by writing about the stranger, the search and the large questions of existence, and they renewed the form by loosening the single rhyme and letting the poem follow its feeling. The book adds that they kept a care for the shape of the whole, so their freedom was not carelessness.",
+     "ar": "تكوّنت الرابطة القلمية من أدباء عرب هاجروا، وصاغت المسافة عن الوطن ما كتبوه وكيف كتبوه. فجددوا في الموضوع بالكتابة عن الغريب والبحث والأسئلة الكبرى في الوجود، وجددوا في الشكل بإرخاء القافية الواحدة وبترك القصيدة تتبع شعورها. ويضيف الكتاب أنهم حرصوا على ترابط العمل الفني، فلم تكن حريتهم إهمالًا.",
+     "arz": "الرابطة القلمية اتكونت من أدباء عرب هاجروا، والمسافة عن الوطن صاغت اللي كتبوه وإزاي كتبوه. فجددوا في الموضوع بالكتابة عن الغريب والبحث والأسئلة الكبيرة في الوجود، وجددوا في الشكل بإرخاء القافية الواحدة وسابوا القصيدة تتبع شعورها. والكتاب بيضيف إنهم حرصوا على ترابط العمل الفني، فحريتهم مكانتش إهمال."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write one sentence on the subject matter of emigrant poetry and one on its form, using a poem you know from the school.",
+     "ar": "اكتب جملة عن موضوعات شعر المهاجر وجملة عن شكله، مستعينًا بقصيدة تعرفها من هذا الاتجاه.",
+     "arz": "اكتب جملة عن موضوعات شعر المهاجر وجملة عن شكله، بقصيدة تعرفها من الاتجاه ده."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Renewal in form without renewal in subject is only a change of shape. The book counts both.",
+     "ar": "التجديد في الشكل بلا تجديد في الموضوع تغيير هيئة فقط، والكتاب يعتد بالاثنين.",
+     "arz": "التجديد في الشكل من غير تجديد في الموضوع تغيير هيئة بس، والكتاب بيعد الاتنين."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l10.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l11",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 11,
+  "title": {
+   "en": "Realism and the new poetry",
+   "ar": "الواقعية والشعر الجديد",
+   "arz": "الواقعية والشعر الجديد"
+  },
+  "learningObjectives": {
+   "en": [
+    "Say what the new poetry took from realism and how free verse changes the way a poem is built."
+   ],
+   "ar": [
+    "يبين ما أخذه الشعر الجديد من الواقعية وكيف يغير شعر التفعيلة بناء القصيدة."
+   ],
+   "arz": [
+    "يبين الشعر الجديد خد إيه من الواقعية وإزاي شعر التفعيلة بيغير بناء القصيدة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Realism brought the poem back to the street, the worker and the daily injustice, and it asked the poet to look at what is there rather than at what is admired. From that base the new poetry built the poem on the foot instead of the fixed line, so the number of feet changes with the movement of the feeling and the poem can hold a scene, a voice and a comment at once. The book stresses that the unit of the new poem is a single emotional surge carried by that repeated foot, not a set of lines filled to a pattern.",
+     "ar": "أعادت الواقعية القصيدة إلى الشارع والعامل والظلم اليومي، وطلبت من الشاعر أن ينظر إلى ما هو كائن لا إلى ما هو محبوب. ومن هذا الأساس بنى الشعر الجديد القصيدة على التفعيلة بدل البيت التام، فيتغير عدد التفعيلات بحركة الشعور، وتستطيع القصيدة أن تحمل مشهدًا وصوتًا وتعليقًا في وقت واحد. ويشدد الكتاب على أن وحدة القصيدة الجديدة دفقة شعورية تحملها تلك التفعيلة المكررة، لا أبيات تُملأ على قالب.",
+     "arz": "الواقعية رجّعت القصيدة للشارع والعامل والظلم اليومي، وطلبت من الشاعر يبص على اللي موجود مش على اللي محبوب. ومن الأساس ده الشعر الجديد بنى القصيدة على التفعيلة بدل البيت التام، فعدد التفعيلات بيتغير بحركة الشعور، والقصيدة تقدر تحمل مشهد وصوت وتعليق في نفس الوقت. والكتاب بيشدد إن وحدة القصيدة الجديدة دفقة شعورية بتحملها التفعيلة المكررة، مش أبيات بتتملى على قالب."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take a short scene you saw today, describe it in four lines of free verse with one repeated foot, then say what the repetition holds together.",
+     "ar": "خذ مشهدًا قصيرًا رأيته اليوم، وصفه في أربعة أسطر من الشعر الحر بتفعيلة واحدة مكررة، ثم قل ما الذي يجمعه التكرار.",
+     "arz": "خد مشهد قصير شفته النهاردة، وصفه في أربع أسطر شعر حر بتفعيلة واحدة مكررة، وبعدين قول التكرار بيجمع إيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Free verse is not prose cut into lines. If the foot disappears, the poem loses the thing that made it a poem.",
+     "ar": "الشعر الحر ليس نثرًا مقطعًا أسطرًا. فإن غابت التفعيلة فقدت القصيدة ما جعلها شعرًا.",
+     "arz": "الشعر الحر مش نثر متقطع أسطر. لو التفعيلة غابت القصيدة بتفقد اللي خلاها شعر."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l11.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l12",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 12,
+  "title": {
+   "en": "The article",
+   "ar": "المقال",
+   "arz": "المقال"
+  },
+  "learningObjectives": {
+   "en": [
+    "Classify an article by kind and show how its style serves its purpose."
+   ],
+   "ar": [
+    "يصنف المقال بحسب نوعه ويبين كيف يخدم أسلوبه غرضه."
+   ],
+   "arz": [
+    "يصنف المقال حسب نوعه ويبين إزاي أسلوبه بيخدم غرضه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The article is prose written to convince, and the book sorts it by subject and by tone: social, political or literary in subject, and literary or scientific in style. Its tools are the opening that fixes the idea, the sequence of proofs, and the closing that returns to the claim. The model text is a social article written in a literary style, so the reader is moved and convinced at once, and the commentary follows how the writer builds that with repetition, imagery and balance.",
+     "ar": "المقال نثر يُكتب للإقناع، ويصنفه الكتاب بحسب الموضوع والأسلوب: اجتماعي أو سياسي أو أدبي في موضوعه، وأدبي أو علمي في أسلوبه. وأدواته افتتاح يثبت الفكرة، وتسلسل في الأدلة، وخاتمة تعود إلى الدعوى. ونصه في الكتاب مقال اجتماعي كُتب بأسلوب أدبي، فيتأثر القارئ ويقتنع في وقت واحد، ويتابع التعليق كيف يبني الكاتب ذلك بالتكرار والتصوير والتوازن.",
+     "arz": "المقال نثر بيتكتب للإقناع، والكتاب بيصنفه حسب الموضوع والأسلوب: اجتماعي أو سياسي أو أدبي في موضوعه، وأدبي أو علمي في أسلوبه. وأدواته افتتاح بيثبت الفكرة، وتسلسل في الأدلة، وخاتمة بترجع للدعوى. ونصه في الكتاب مقال اجتماعي مكتوب بأسلوب أدبي، فالقارئ بيتأثر ويقتنع في نفس الوقت، والتعليق بيتابع الكاتب بيبني ده إزاي بالتكرار والتصوير والتوازن."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take a short newspaper opinion piece and label three parts: the claim, one proof, the closing return. Then name its kind by subject and by style.",
+     "ar": "خذ مقال رأي قصيرًا من صحيفة وحدد ثلاثة أجزاء: الدعوى، ودليلًا واحدًا، وعودة الخاتمة. ثم سمِّ نوعه موضوعًا وأسلوبًا.",
+     "arz": "خد مقال رأي قصير من جريدة وحدد تلات أجزاء: الدعوى، ودليل واحد، ورجوع الخاتمة. وبعدين سمّي نوعه موضوع وأسلوب."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Subject and style are two separate questions. A social article may be written in a literary style, and that pairing is common.",
+     "ar": "الموضوع والأسلوب سؤالان منفصلان. فالمقال الاجتماعي قد يُكتب بأسلوب أدبي، وهذا الجمع شائع.",
+     "arz": "الموضوع والأسلوب سؤالين منفصلين. المقال الاجتماعي ممكن يتكتب بأسلوب أدبي، والجمع ده شايع."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l12.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l13",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 13,
+  "title": {
+   "en": "The short story",
+   "ar": "القصة القصيرة",
+   "arz": "القصة القصيرة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Name the elements of the short story and show how a single scene can carry the whole meaning."
+   ],
+   "ar": [
+    "يذكر عناصر القصة القصيرة ويبين كيف يحمل مشهد واحد المعنى كله."
+   ],
+   "arz": [
+    "يذكر عناصر القصة القصيرة ويبين إزاي مشهد واحد بيحمل المعنى كله."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The short story concentrates: it takes one situation, a small number of characters and a single incident, and it must reach its point without waste, which is why the book repeats that no sentence can be dropped at random. Its elements are the characters, the incident, the conflict, the setting and the point of view, with a closing that either resolves the tension or leaves it open for effect. The model story works through a child memory and a place, and the commentary shows how the place carries the meaning rather than stating it.",
+     "ar": "تتكثف القصة القصيرة: فهي تأخذ موقفًا واحدًا وعددًا قليلًا من الشخصيات وحادثًا واحدًا، وعليها أن تبلغ غايتها بلا هدر، ولهذا يكرر الكتاب أنه لا يمكن حذف جملة منها عشوائيًا. وعناصرها الشخصيات والحادث والصراع والزمان والمكان ووجهة النظر، مع نهاية تحل التوتر أو تتركه مفتوحًا لأثر مقصود. وتعمل القصة النموذجية عبر ذكرى طفل ومكان، ويبين التعليق كيف يحمل المكان المعنى بدل التصريح به.",
+     "arz": "القصة القصيرة بتتكثف: بتاخد موقف واحد وعدد قليل من الشخصيات وحادث واحد، ولازم توصل لغايتها من غير هدر، وعشان كده الكتاب بيكرر إنه مفيش جملة فيها تتشال عشوائي. وعناصرها الشخصيات والحادث والصراع والزمان والمكان ووجهة النظر، مع نهاية بتحل التوتر أو بتسيبه مفتوح لأثر مقصود. والقصة النموذجية بتشتغل على ذكرى طفل ومكان، والتعليق بيبين المكان بيحمل المعنى إزاي بدل ما يتقال صريح."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write the outline of a short story in five lines: the incident, the conflict, the place, the point of view, and the closing. Keep one character only.",
+     "ar": "اكتب مخطط قصة قصيرة في خمسة أسطر: الحادث، والصراع، والمكان، ووجهة النظر، والنهاية. واجعل الشخصية واحدة.",
+     "arz": "اكتب مخطط قصة قصيرة في خمس أسطر: الحادث، والصراع، والمكان، ووجهة النظر، والنهاية. وخلي الشخصية واحدة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "If the story can lose a sentence and still work, the sentence was not doing a job. Cut it or make it work.",
+     "ar": "إذا استطاعت القصة أن تفقد جملة وتظل تعمل فالجملة لم تكن تؤدي وظيفة. فاحذفها أو اجعلها تعمل.",
+     "arz": "لو القصة تقدر تفقد جملة وتفضل شغالة يبقى الجملة مكانتش بتأدي وظيفة. شيلها أو خليها تشتغل."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l13.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l14",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 14,
+  "title": {
+   "en": "The theatre",
+   "ar": "المسرح",
+   "arz": "المسرح"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain what makes a play different from a story and how conflict and dialogue do its work."
+   ],
+   "ar": [
+    "يوضح ما يجعل المسرحية مختلفة عن القصة وكيف يؤدي الصراع والحوار عملها."
+   ],
+   "arz": [
+    "يوضح إيه اللي بيخلي المسرحية مختلفة عن القصة وإزاي الصراع والحوار بيأدوا شغلهم."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A play is written to be performed, so everything in it must be sayable and doable on a stage in front of people. That removes the narrator: the audience learns the past from dialogue, and the character is known by what he does under pressure rather than by description. The book names the building of the knot and its resolution as the spine of the play, and it notes that modern Arabic theatre used symbol and history to speak about present problems.",
+     "ar": "المسرحية تُكتب لتُمثل، فكل ما فيها يجب أن يكون قابلًا للقول والفعل على خشبة أمام الناس. وهذا يزيل الراوي: فالجمهور يعرف الماضي من الحوار، وتُعرف الشخصية بما تفعله تحت الضغط لا بالوصف. ويذكر الكتاب بناء العقدة وحلها عمود المسرحية، ويلاحظ أن المسرح العربي الحديث استخدم الرمز والتاريخ للكلام عن مشكلات الحاضر.",
+     "arz": "المسرحية بتتكتب عشان تتمثل، فكل حاجة فيها لازم تكون قابلة للقول والفعل على خشبة قدام الناس. وده بيشيل الراوي: الجمهور بيعرف الماضي من الحوار، والشخصية بتتعرف باللي بتعمله تحت الضغط مش بالوصف. والكتاب بيذكر بناء العقدة وحلها عمود المسرحية، وبياحظ إن المسرح العربي الحديث استخدم الرمز والتاريخ للكلام عن مشاكل الحاضر."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Turn this into a playable scene: a father learns his son failed and says nothing for a minute. Write the dialogue only, with one stage direction.",
+     "ar": "حوّل هذا إلى مشهد قابل للتمثيل: أب يعلم أن ابنه رسب فيصمت دقيقة. اكتب الحوار فقط مع إشارة إخراجية واحدة.",
+     "arz": "حوّل ده لمشهد قابل للتمثيل: أب بيعرف إن ابنه رسب فيسكت دقيقة. اكتب الحوار بس مع إشارة إخراجية واحدة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "If a line needs a narrator to explain it, rewrite the line. The stage has no room for commentary.",
+     "ar": "إذا احتاج سطر إلى راو يفسره فأعد كتابته. فالخشبة لا تحتمل التعليق.",
+     "arz": "لو سطر محتاج راوي يفسره اكتبه من جديد. الخشبة مش مستحملة التعليق."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l14.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u1.l15",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u1",
+  "sortOrder": 15,
+  "title": {
+   "en": "Elements of the poetic experience",
+   "ar": "عناصر التجربة الشعرية",
+   "arz": "عناصر التجربة الشعرية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Name the elements of the poetic experience and use them to judge a short poem."
+   ],
+   "ar": [
+    "يذكر عناصر التجربة الشعرية ويستخدمها في الحكم على قصيدة قصيرة."
+   ],
+   "arz": [
+    "يذكر عناصر التجربة الشعرية ويستخدمها في الحكم على قصيدة قصيرة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The poetic experience is the whole inner state that produces the poem: a feeling, a thought and an image held together, with the language shaped to carry them. The book separates the elements so they can be examined: the experience itself, the emotion that fills it, the image that expresses it, and the language and music that deliver it. Its test is truth and coherence, which is why a poem of fine words and no experience reads as empty however correct its metre.",
+     "ar": "التجربة الشعرية هي الحالة الداخلية الكاملة التي تنتج القصيدة: شعور وفكر وصورة متماسكة، ولغة تُشكل لحملها. ويفصل الكتاب العناصر لتُفحص: التجربة نفسها، والعاطفة التي تملؤها، والصورة التي تعبر عنها، واللغة والموسيقى التي تؤديها. ومعيارها الصدق والتماسك، ولهذا تُقرأ قصيدة الألفاظ الجميلة بلا تجربة فارغة مهما صح وزنها.",
+     "arz": "التجربة الشعرية هي الحالة الداخلية الكاملة اللي بتنتج القصيدة: شعور وفكر وصورة متماسكة، ولغة بتتشكل لحملها. والكتاب بيفصل العناصر عشان تتفحص: التجربة نفسها، والعاطفة اللي بتملاها، والصورة اللي بتعبر عنها، واللغة والموسيقى اللي بتأديها. ومعيارها الصدق والتماسك، وعشان كده قصيدة الألفاظ الجميلة من غير تجربة بتتقرا فاضية مهما صح وزنها."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take four lines of any poem and label what you find: the experience, the emotion, one image, and one musical feature. Then judge the coherence in one sentence.",
+     "ar": "خذ أربعة أبيات من أي قصيدة وحدد ما تجده: التجربة، والعاطفة، وصورة واحدة، وسمة موسيقية واحدة. ثم احكم على التماسك في جملة.",
+     "arz": "خد أربع أبيات من أي قصيدة وحدد اللي تلاقيه: التجربة، والعاطفة، وصورة واحدة، وسمة موسيقية واحدة. وبعدين احكم على التماسك في جملة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Elements are for analysis, not for a checklist. A poem is judged by how they hold together.",
+     "ar": "العناصر للتحليل لا لقائمة تُملأ. والقصيدة تُحكم بتماسكها لا بوجود العناصر.",
+     "arz": "العناصر للتحليل مش لستة بتتملى. والقصيدة بتتحكم بتماسكها مش بوجود العناصر."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u1.l15.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u2.l1",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u2",
+  "sortOrder": 1,
+  "title": {
+   "en": "Pronunciation and spelling",
+   "ar": "النطق والإملاء",
+   "arz": "النطق والإملاء"
+  },
+  "learningObjectives": {
+   "en": [
+    "Apply the spelling rules the unit trains and correct a passage that breaks them."
+   ],
+   "ar": [
+    "يطبق قواعد الإملاء التي تدربها الوحدة ويصحح قطعة تخالفها."
+   ],
+   "arz": [
+    "بيطبق قواعد الإملاء اللي الوحدة بتدرب عليها ويصحح قطعة بتخالفها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "This unit is training rather than theory: it takes the spelling questions that come back in the exam and works them on real passages, so the rule is learned through correction. The recurring ones are the hamza in its positions, the alif at the end of a word, the ta that is written open or tied, and the letters that are pronounced but not written or written but not pronounced.",
+     "ar": "هذه الوحدة تدريب لا تنظير: فهي تأخذ مسائل الإملاء التي تتكرر في الامتحان وتعملها على قطع حقيقية، فتُتعلم القاعدة بالتصحيح. وأكثرها تكرارًا الهمزة في مواضعها، والألف في آخر الكلمة، والتاء المفتوحة والمربوطة، والحروف التي تُنطق ولا تُكتب أو تُكتب ولا تُنطق.",
+     "arz": "الوحدة دي تدريب مش تنظير: بتاخد مسايل الإملاء اللي بتتكرر في الامتحان وبتعملها على قطع حقيقية، فالقاعدة بتتعلم بالتصحيح. وأكترها تكرار الهمزة في مواضعها، والألف في آخر الكلمة، والتاء المفتوحة والمربوطة، والحروف اللي بتتنطق ومش بتتكتب أو بتتكتب ومش بتتنطق."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write five words from your own writing where you hesitate over the hamza or the final alif, then check each against the rule and correct it.",
+     "ar": "اكتب خمس كلمات من كتابتك نفسك تتردد في همزتها أو ألفها الأخيرة، ثم افحص كل واحدة على القاعدة وصححها.",
+     "arz": "اكتب خمس كلمات من كتابتك انت بتردد في همزتها أو ألفها الأخيرة، وبعدين افحص كل واحدة على القاعدة وصححها."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Correct with the rule named, not by feel. In the exam the reason is often marked as well as the fix.",
+     "ar": "صحح مع تسمية القاعدة لا بالإحساس. ففي الامتحان تُحسب العلة كما تُحسب الصحة.",
+     "arz": "صحح ومعاك اسم القاعدة مش بالإحساس. في الامتحان العلة بتتحسب زي الصحة."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u2.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u2.l2",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u2",
+  "sortOrder": 2,
+  "title": {
+   "en": "Word structures",
+   "ar": "الأبنية",
+   "arz": "الأبنية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Derive the noun of one time, the noun of place and the noun of instance, and handle the defective noun."
+   ],
+   "ar": [
+    "يشتق اسم الزمان واسم المكان واسم المرة، ويتعامل مع الاسم المنقوص."
+   ],
+   "arz": [
+    "بيشتق اسم الزمان واسم المكان واسم المرة، وبيتعامل مع الاسم المنقوص."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "This unit moves from the root to the forms built on it. The noun of time and the noun of place share one pattern, so the sense decides which is meant, and the noun of instance comes from the pattern that marks a single occurrence while the noun of kind marks the manner. The defective noun ends in a binding ya, and its dual and its plural show the ya or drop it by rule, which is where most marks are lost.",
+     "ar": "تنتقل هذه الوحدة من الجذر إلى الصور المبنية عليه. فاسم الزمان واسم المكان يشتركان في وزن واحد، فيحدد المعنى أيهما المقصود، واسم المرة يأتي من الوزن الذي يدل على وقوع واحد، أما اسم الهيئة فيدل على الصفة. والاسم المنقوص آخره ياء لازمة، وتثنيته وجمعه يُظهران الياء أو يحذفانها بحسب القاعدة، وهنا يُفقد أكثر الدرجات.",
+     "arz": "الوحدة دي بتنتقل من الجذر للصور المبنية عليه. فاسم الزمان واسم المكان بيتشاركوا في وزن واحد، فالمعنى بيحدد أنهي واحد المقصود، واسم المرة بييجي من الوزن اللي بيدل على وقوع واحد، أما اسم الهيئة فبيدل على الصفة. والاسم المنقوص آخره ياء لازمة، وتثنيته وجمعه بيظهروا الياء أو بيحذفوها حسب القاعدة، وهنا بتضيع أكتر الدرجات."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "From the root of a verb you choose, make a noun of place, a noun of time, a noun of instance and a noun of manner, then put each in a short sentence.",
+     "ar": "من جذر فعل تختاره، اشتق اسم مكان واسم زمان واسم مرة واسم هيئة، ثم ضع كل واحد في جملة قصيرة.",
+     "arz": "من جذر فعل تختاره، اشتق اسم مكان واسم زمان واسم مرة واسم هيئة، وبعدين حط كل واحد في جملة قصيرة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The pattern is shared, so read the meaning before naming the type. A word can be a place in one sentence and a time in another.",
+     "ar": "الوزن مشترك، فاقرأ المعنى قبل تسمية النوع. فقد تكون الكلمة مكانًا في جملة وزمانًا في أخرى.",
+     "arz": "الوزن مشترك، فاقرا المعنى قبل ما تسمي النوع. الكلمة ممكن تكون مكان في جملة وزمان في تانية."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u2.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u2.l3",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u2",
+  "sortOrder": 3,
+  "title": {
+   "en": "The third unit: the annulling particles",
+   "ar": "الوحدة الثالثة: الحروف الناسخة",
+   "arz": "الوحدة الثالثة: الحروف الناسخة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Apply the effect of the annulling particles on the subject and the predicate and choose the right one for a meaning."
+   ],
+   "ar": [
+    "يطبق عمل الحروف الناسخة في الاسم والخبر ويختار المناسب للمعنى."
+   ],
+   "arz": [
+    "بيطبق عمل الحروف الناسخة في الاسم والخبر وبيختار المناسب للمعنى."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The book prints this unit with a number and no title, and the pack names it from its pages. Its subject is the particles that enter a nominal sentence and change its case: they make the subject accusative and leave the predicate nominative, and each of them adds a meaning the plain sentence does not carry, such as likening, wishing, hope or emphasis. The unit also shows when the predicate may come before the subject, for instance when the subject is a pronoun that must stay late.",
+     "ar": "يطبع الكتاب هذه الوحدة برقم بلا عنوان، وتسميها الباقة من صفحاتها. وموضوعها الحروف التي تدخل الجملة الاسمية فتغير حكمها: تنصب الاسم وترفع الخبر، ولكل منها معنى لا تحمله الجملة المجردة، من التشبيه والتمني والرجاء والتوكيد. وتبين الوحدة أيضًا متى يتقدم الخبر على الاسم، كما إذا كان الاسم ضميرًا يجب تأخره.",
+     "arz": "الكتاب بيطبع الوحدة دي برقم من غير عنوان، والباقة بتسميها من صفحاتها. وموضوعها الحروف اللي بتدخل الجملة الاسمية فبتغير حكمها: بتنصب الاسم وبترفع الخبر، ولكل واحد منهم معنى مش موجود في الجملة المجردة، زي التشبيه والتمني والرجاء والتوكيد. والوحدة بتوضح كمان امتى الخبر يتقدم على الاسم، زي لما الاسم يكون ضمير لازم يتأخر."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take a plain nominal sentence and enter four different annulling particles on it in turn. Say what each one adds to the meaning.",
+     "ar": "خذ جملة اسمية مجردة وأدخل عليها أربعة حروف ناسخة مختلفة واحدًا بعد آخر. وقل ماذا يضيف كل واحد إلى المعنى.",
+     "arz": "خد جملة اسمية مجردة ودخّل عليها أربع حروف ناسخة مختلفة واحد ورا التاني. وقول كل واحد بيضيف إيه للمعنى."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Check the case first, then the meaning. The case shows the particle is there; the meaning tells you which one belongs.",
+     "ar": "افحص الحكم أولًا ثم المعنى. فالحكم يدل على وجود الحرف، والمعنى يدل على أيهما يليق.",
+     "arz": "افحص الحكم الأول وبعدين المعنى. الحكم بيوضح إن الحرف موجود، والمعنى بيوضح أنهي واحد يليق."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u2.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u2.l4",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u2",
+  "sortOrder": 4,
+  "title": {
+   "en": "The fourth unit: parsing the noun",
+   "ar": "الوحدة الرابعة: في إعراب الاسم",
+   "arz": "الوحدة الرابعة: في إعراب الاسم"
+  },
+  "learningObjectives": {
+   "en": [
+    "Give the position and the mark for nouns in a passage, including the followers and the appositives."
+   ],
+   "ar": [
+    "يعرب الأسماء في قطعة بذكر الموقع والعلامة، ومنها التوابع والملحقات."
+   ],
+   "arz": [
+    "بيعرب الأسماء في قطعة بذكر الموقع والعلامة، ومنها التوابع والملحقات."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "This unit trains full parsing rather than naming a single case: the student states the position of the word and the mark that shows it, and where the mark is estimated rather than written he says so. It gives attention to the followers, the appositive, and the noun joined to the dual or the sound plural, because those are the places where a correct answer is lost by a missing detail.",
+     "ar": "تدرب هذه الوحدة الإعراب الكامل لا تسمية حالة واحدة: فيذكر الطالب موقع الكلمة والعلامة التي تدل عليه، وإذا كانت العلامة مقدرة لا ظاهرة بين ذلك. وتولي عنايتها للتوابع والبدل والملحق بالمثنى وجمع المذكر السالم، لأنها المواضع التي تضيع فيها الإجابة الصحيحة بتفصيل ناقص.",
+     "arz": "الوحدة دي بتدرب الإعراب الكامل مش تسمية حالة واحدة: الطالب بيذكر موقع الكلمة والعلامة اللي بتدل عليه، ولو العلامة مقدرة مش ظاهرة بيقول كده. وبتدي عنايتها للتوابع والبدل والملحق بالمثنى وجمع المذكر السالم، لأنها المواضع اللي بتضيع فيها الإجابة الصح بتفصيل ناقص."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Parse three nouns from a passage you choose: one with a written mark, one with an estimated mark, and one follower. Write position and mark for each.",
+     "ar": "أعرب ثلاثة أسماء من قطعة تختارها: واحدًا بعلامة ظاهرة، وواحدًا بعلامة مقدرة، وواحدًا تابعًا. واذكر الموقع والعلامة لكل منها.",
+     "arz": "أعرب تلات أسماء من قطعة تختارها: واحد بعلامة ظاهرة، وواحد بعلامة مقدرة، وواحد تابع. واذكر الموقع والعلامة لكل واحد."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Two parts, always: position and mark. Half an answer earns half the mark, and examiners stop reading after the position.",
+     "ar": "جزآن دائمًا: الموقع والعلامة. فنصف الجواب بنصف الدرجة، والمصحح يقف عند الموقع.",
+     "arz": "جزئين دايمًا: الموقع والعلامة. نص الجواب بنص الدرجة، والمصحح بيقف عند الموقع."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u2.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u2.l5",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u2",
+  "sortOrder": 5,
+  "title": {
+   "en": "The fifth unit: conditional tools and vocative styles",
+   "ar": "الوحدة الخامسة: أدوات الشرط وأساليب النداء",
+   "arz": "الوحدة الخامسة: أدوات الشرط وأساليب النداء"
+  },
+  "learningObjectives": {
+   "en": [
+    "Parse the conditional sentence and recognize the vocative, the lament and the call for help."
+   ],
+   "ar": [
+    "يعرب جملة الشرط ويميز النداء والندبة والاستغاثة."
+   ],
+   "arz": [
+    "بيعرب جملة الشرط وبيميز النداء والندبة والاستغاثة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The book prints this unit with a number and no title, and the pack names it from its pages. Its first subject is the conditional tools, some of which carry a case and some of which carry no case, with the answer of the condition in the right mood. Its second subject is the vocative and what branches from it: the lament for a dead person and the call for help from someone, each with its own particle and its own parsing.",
+     "ar": "يطبع الكتاب هذه الوحدة برقم بلا عنوان، وتسميها الباقة من صفحاتها. وموضوعها الأول أدوات الشرط، فمنها ما يعمل الرفع والنصب، ومنها ما لا عمل له، مع جواب الشرط في محله الصحيح. وموضوعها الثاني النداء وما يتفرع عنه: الندبة للميت والاستغاثة بمن يُستغاث به، ولكل منهما أداته وإعرابه.",
+     "arz": "الكتاب بيطبع الوحدة دي برقم من غير عنوان، والباقة بتسميها من صفحاتها. وموضوعها الأول أدوات الشرط، منهم اللي بيعمل الرفع والنصب، ومنهم اللي مفيش ليه عمل، مع جواب الشرط في محله الصح. وموضوعها التاني النداء واللي بيتفرع عنه: الندبة للميت والاستغاثة بمن نستغيث بيه، ولكل واحد منهم أداته وإعرابه."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write one conditional sentence with a tool that carries a case and one with a tool that does not, then parse the two answers of the condition.",
+     "ar": "اكتب جملة شرط بأداة عاملة وأخرى بأداة غير عاملة، ثم أعرب جوابي الشرط.",
+     "arz": "اكتب جملة شرط بأداة عاملة وتانية بأداة مش عاملة، وبعدين أعرب جوابي الشرط."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Sort the tool before you parse. Whether it carries a case decides the mood of the answer.",
+     "ar": "صنف الأداة قبل الإعراب. فهل تعمل أم لا يحدد حال الجواب.",
+     "arz": "صنف الأداة قبل الإعراب. هل بتعمل ولا لأ بيحدد حال الجواب."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u2.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u2.l6",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u2",
+  "sortOrder": 6,
+  "title": {
+   "en": "The sixth unit: styles in connected texts",
+   "ar": "الوحدة السادسة: أساليب في نصوص متصلة",
+   "arz": "الوحدة السادسة: أساليب في نصوص متصلة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Find the stylistic and grammatical questions inside a full passage and answer each with its reason."
+   ],
+   "ar": [
+    "يستخرج المسائل الأسلوبية والنحوية من قطعة كاملة ويجيب عن كل منها بعلته."
+   ],
+   "arz": [
+    "بيستخرج المسايل الأسلوبية والنحوية من قطعة كاملة وبيجاوب عن كل منها بعلته."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The book prints this unit with a number and no title, and the pack names it from its pages. It works on whole passages rather than single sentences, so the student has to find the question himself: a redundant particle, a negation repeated for emphasis, an indefinite noun placed in a case that needs explaining, and a comparison built on a particle. The skill being trained is locating the feature, not only naming it.",
+     "ar": "يطبع الكتاب هذه الوحدة برقم بلا عنوان، وتسميها الباقة من صفحاتها. وهي تعمل على قطع كاملة لا على جمل مفردة، فعلى الطالب أن يجد المسألة بنفسه: حرف زائد، ونفي يتكرر للتوكيد، ونكرة منصوبة تحتاج بيانًا، وتشبيه مبني على أداة. والمهارة المدربة هي تحديد الظاهرة لا تسميتها فقط.",
+     "arz": "الكتاب بيطبع الوحدة دي برقم من غير عنوان، والباقة بتسميها من صفحاتها. وهي بتشتغل على قطع كاملة مش جمل مفردة، فالطالب لازم يلاقي المسألة بنفسه: حرف زايد، ونفي بيتكرر للتوكيد، ونكرة منصوبة محتاجة بيان، وتشبيه مبني على أداة. والمهارة المدربة هي تحديد الظاهرة مش تسميتها بس."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take one paragraph of any newspaper article and mark three features this unit trains, naming each and giving the reason for its form.",
+     "ar": "خذ فقرة من أي مقال صحفي وحدد ثلاث ظواهر تدربها هذه الوحدة، مع تسمية كل واحدة وبيان علة صورتها.",
+     "arz": "خد فقرة من أي مقال في جريدة وحدد تلات ظواهر الوحدة دي بتدربها، مع تسمية كل واحدة وبيان علة صورتها."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Locating the feature is half the mark. Underline it before you write anything.",
+     "ar": "تحديد الظاهرة نصف الدرجة. فضع تحتها خطًا قبل أن تكتب.",
+     "arz": "تحديد الظاهرة نص الدرجة. حط تحتها خط قبل ما تكتب."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u2.l6.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "arabic.prep3.u2.l7",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "unitId": "arabic.prep3.u2",
+  "sortOrder": 7,
+  "title": {
+   "en": "The seventh unit: the diptote",
+   "ar": "الوحدة السابعة: الممنوع من الصرف",
+   "arz": "الوحدة السابعة: الممنوع من الصرف"
+  },
+  "learningObjectives": {
+   "en": [
+    "List the reasons a noun is prevented from taking tanwin and show when the prevention stops."
+   ],
+   "ar": [
+    "يعدد أسباب منع الاسم من الصرف ويبين متى يزول المنع."
+   ],
+   "arz": [
+    "بيعدد أسباب منع الاسم من الصرف ويبين امتى المنع بيزول."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A diptote is a noun that takes no tanwin and takes the accusative instead of the genitive in its place, and the book groups the reasons into single causes and pairs of causes. The prevention is not permanent in use: if the noun takes the definite article or is joined to a following noun, the genitive returns, because the cause that stood in the way has been removed. The common mistake is to keep the prevention after adding the article.",
+     "ar": "الممنوع من الصرف اسم لا يقبل التنوين ويجر بالفتحة نيابة عن الكسرة، ويجمع الكتاب أسبابه في علة واحدة أو علتين. والمنع ليس لازمًا في الاستعمال: فإذا دخلت عليه أل أو أضيف إلى ما بعده عاد الجر بالكسرة، لأن العلة المانعة زالت. والخطأ الشائع أن يبقى المنع بعد دخول أل.",
+     "arz": "الممنوع من الصرف اسم مبياخدش تنوين وبيتجر بالفتحة بدل الكسرة، والكتاب بيجمع أسبابه في علة واحدة أو علتين. والمنع مش لازم في الاستعمال: لو دخلت عليه أل أو اتضاف للي بعده بيرجع الجر بالكسرة، لأن العلة المانعة زالت. والغلط الشايع إن المنع يفضل بعد دخول أل."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write four diptotes, two prevented by one cause and two by two causes, then put each once with the article and once without.",
+     "ar": "اكتب أربعة أسماء ممنوعة من الصرف، اثنين بعلة واحدة واثنين بعلتين، ثم ضع كل واحد مرة بأل ومرة بغيرها.",
+     "arz": "اكتب أربع أسماء ممنوعة من الصرف، اتنين بعلة واحدة واتنين بعلتين، وبعدين حط كل واحد مرة بأل ومرة من غيرها."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Two questions decide every case: what is the cause, and is it still standing? Adding the article usually removes it.",
+     "ar": "سؤالان يحسمان كل حالة: ما العلة، وهل هي قائمة؟ ودخول أل يزيلها غالبًا.",
+     "arz": "سؤالين بيحسموا كل حالة: إيه العلة، وهل هي قايمة؟ ودخول أل بيزيلها غالبًا."
+    }
+   }
+  ],
+  "quizIds": [
+   "arabic.prep3.u2.l7.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ }
 ]

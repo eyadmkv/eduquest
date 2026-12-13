@@ -1,57 +1,24 @@
 [
-  {
-    "id": "arabic.prep3.u1",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "sortOrder": 1,
-    "title": {
-      "en": "Reading texts",
-      "ar": "القراءة العربية",
-      "arz": "القراءة العربية"
-    }
-  },
-  {
-    "id": "arabic.prep3.u2",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "sortOrder": 2,
-    "title": {
-      "en": "Literature and poetic schools",
-      "ar": "الأدب والنصوص",
-      "arz": "الأدب والنصوص"
-    }
-  },
-  {
-    "id": "arabic.prep3.u3",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "sortOrder": 3,
-    "title": {
-      "en": "Prose and its arts",
-      "ar": "النثر وفنونه",
-      "arz": "النثر وفنونه"
-    }
-  },
-  {
-    "id": "arabic.prep3.u4",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "sortOrder": 4,
-    "title": {
-      "en": "Rhetoric and criticism",
-      "ar": "البلاغة",
-      "arz": "البلاغة"
-    }
-  },
-  {
-    "id": "arabic.prep3.u5",
-    "subjectId": "arabic",
-    "gradeId": "secondary-3",
-    "sortOrder": 5,
-    "title": {
-      "en": "Language drills",
-      "ar": "التدريبات اللغوية",
-      "arz": "التدريبات اللغوية"
-    }
+ {
+  "id": "arabic.prep3.u1",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "sortOrder": 1,
+  "title": {
+   "en": "Literature and texts",
+   "ar": "الأدب والنصوص",
+   "arz": "الأدب والنصوص"
   }
+ },
+ {
+  "id": "arabic.prep3.u2",
+  "subjectId": "arabic",
+  "gradeId": "secondary-3",
+  "sortOrder": 2,
+  "title": {
+   "en": "Language skills",
+   "ar": "التدريبات اللغوية",
+   "arz": "التدريبات اللغوية"
+  }
+ }
 ]
