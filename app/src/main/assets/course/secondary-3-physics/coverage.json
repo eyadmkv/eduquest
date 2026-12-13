@@ -1,297 +1,303 @@
 {
-  "schemaVersion": 1,
-  "packId": "eduquest.eg.secondary3.physics.2026",
-  "packVersion": "1.0.0",
-  "subject": "physics",
-  "gradeId": "secondary-3",
-  "academicYear": "2026/2027",
-  "packTitle": {
-    "en": "Physics - Secondary 3",
-    "ar": "الفيزياء - الصف الثالث الثانوي",
-    "arz": "الفيزياء - تالتة ثانوي"
-  },
-  "scopeSummary": "Physics for Secondary 3, covering the whole volume: two units and eight chapters, each built on the section headings its own opening page carries, in book order (current, potential difference and Ohm law with series and parallel connection and Kirchhoff laws; the magnetic field of a current with the measuring instruments; and the remaining chapters of the book). The opening pages were read as images; the chapter body pages have not been opened.",
-  "coverageLevel": "the section headings carried by each chapter opening page",
-  "sourceBook": {
-    "file": "Physics_Arabic_Sec3.pdf",
-    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
-    "textLayer": "none (scanned images)",
-    "pagesRead": "the contents page (PDF 3) and the opening page of each of the eight chapters (PDF 7, 31, 60, 96, 114, 127, 141 and 161), read as images",
-    "pagesNotRead": "the chapter body pages",
-    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
-  },
-  "covered": {
-    "units": 8,
-    "lessons": 16,
-    "questions": 48,
-    "questionDepth": "three questions per lesson: a recall check, an applied or calculated item, and a third that targets the slip the lesson warns about",
-    "unitList": [
-      {
-        "id": "physics.prep3.u1",
-        "title": {
-          "en": "Electric current and Ohm law",
-          "ar": "التيار الكهربي وقانون أوم",
-          "arz": "التيار الكهربي وقانون أوم"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "physics.prep3.u1.l1",
-            "title": {
-              "en": "Current, potential difference and resistance",
-              "ar": "شدة التيار وفرق الجهد والمقاومة",
-              "arz": "شدة التيار وفرق الجهد والمقاومة"
-            },
-            "questions": 1
-          },
-          {
-            "id": "physics.prep3.u1.l2",
-            "title": {
-              "en": "Resistors in series and parallel, Kirchhoff laws",
-              "ar": "توصيل المقاومات وقانونا كيرشوف",
-              "arz": "توصيل المقاومات وقانونا كيرشوف"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "physics.prep3.u2",
-        "title": {
-          "en": "Magnetic effect and measuring devices",
-          "ar": "التأثير المغناطيسي للتيار وأجهزة القياس",
-          "arz": "التأثير المغناطيسي للتيار وأجهزة القياس"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "physics.prep3.u2.l1",
-            "title": {
-              "en": "Magnetic field of a current",
-              "ar": "المجال المغناطيسي للتيار الكهربي",
-              "arz": "المجال المغناطيسي للتيار الكهربي"
-            },
-            "questions": 1
-          },
-          {
-            "id": "physics.prep3.u2.l2",
-            "title": {
-              "en": "Galvanometer, ammeter, voltmeter and ohmmeter",
-              "ar": "الجلفانومتر والأميتر والفولتميتر والأوميتر",
-              "arz": "الجلفانومتر والأميتر والفولتميتر والأوميتر"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "physics.prep3.u3",
-        "title": {
-          "en": "Electromagnetic induction",
-          "ar": "الحث الكهرومغناطيسي",
-          "arz": "الحث الكهرومغناطيسي"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "physics.prep3.u3.l1",
-            "title": {
-              "en": "Faraday law and Lenz law",
-              "ar": "قانون فاراداي وقاعدة لنز",
-              "arz": "قانون فاراداي وقاعدة لنز"
-            },
-            "questions": 1
-          },
-          {
-            "id": "physics.prep3.u3.l2",
-            "title": {
-              "en": "Generator, transformer and power transmission",
-              "ar": "المولد والمحول ونقل القدرة",
-              "arz": "المولد والمحول ونقل القدرة"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "physics.prep3.u4",
-        "title": {
-          "en": "Alternating current circuits",
-          "ar": "دوائر التيار المتردد",
-          "arz": "دوائر التيار المتردد"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "physics.prep3.u4.l1",
-            "title": {
-              "en": "Alternating current in a resistor, inductor and capacitor",
-              "ar": "التيار المتردد في مقاومة وملف ومكثف",
-              "arz": "التيار المتردد في مقاومة وملف ومكثف"
-            },
-            "questions": 1
-          },
-          {
-            "id": "physics.prep3.u4.l2",
-            "title": {
-              "en": "Series RLC circuit, resonance and power factor",
-              "ar": "دائرة التوالي والرنين ومعامل القدرة",
-              "arz": "دايرة التوالي والرنين ومعامل القدرة"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "physics.prep3.u5",
-        "title": {
-          "en": "Wave particle duality",
-          "ar": "ازدواجية الموجة والجسيم",
-          "arz": "ازدواجية الموجة والجسيم"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "physics.prep3.u5.l1",
-            "title": {
-              "en": "Black body radiation and the photoelectric effect",
-              "ar": "إشعاع الجسم الأسود والظاهرة الكهروضوئية",
-              "arz": "إشعاع الجسم الأسود والظاهرة الكهروضوئية"
-            },
-            "questions": 1
-          },
-          {
-            "id": "physics.prep3.u5.l2",
-            "title": {
-              "en": "Compton effect and de Broglie waves",
-              "ar": "تأثير كومبتون وموجات دي برولي",
-              "arz": "تأثير كومبتون وموجات دي برولي"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "physics.prep3.u6",
-        "title": {
-          "en": "Atomic spectra",
-          "ar": "الأطياف الذرية",
-          "arz": "الأطياف الذرية"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "physics.prep3.u6.l1",
-            "title": {
-              "en": "Bohr model and the hydrogen spectrum",
-              "ar": "نموذج بور وطيف الهيدروجين",
-              "arz": "نموذج بور وطيف الهيدروجين"
-            },
-            "questions": 1
-          },
-          {
-            "id": "physics.prep3.u6.l2",
-            "title": {
-              "en": "X ray spectra and Moseley law",
-              "ar": "أطياف الأشعة السينية وقانون موزلي",
-              "arz": "أطياف الأشعة السينية وقانون موزلي"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "physics.prep3.u7",
-        "title": {
-          "en": "Laser",
-          "ar": "الليزر",
-          "arz": "الليزر"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "physics.prep3.u7.l1",
-            "title": {
-              "en": "Spontaneous and stimulated emission",
-              "ar": "الانبعاث التلقائي والانبعاث المستحث",
-              "arz": "الانبعاث التلقائي والانبعاث المستحث"
-            },
-            "questions": 1
-          },
-          {
-            "id": "physics.prep3.u7.l2",
-            "title": {
-              "en": "Laser types, properties and uses",
-              "ar": "أنواع الليزر وخواصه واستخداماته",
-              "arz": "أنواع الليزر وخواصه واستخداماته"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "physics.prep3.u8",
-        "title": {
-          "en": "Modern electronics",
-          "ar": "الإلكترونيات الحديثة",
-          "arz": "الإلكترونيات الحديثة"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "physics.prep3.u8.l1",
-            "title": {
-              "en": "Semiconductors and the p n junction",
-              "ar": "أشباه الموصلات والوصلة الثنائية",
-              "arz": "أشباه الموصلات والوصلة الثنائية"
-            },
-            "questions": 1
-          },
-          {
-            "id": "physics.prep3.u8.l2",
-            "title": {
-              "en": "Transistors and modern electronics",
-              "ar": "الترانزستور والإلكترونيات الحديثة",
-              "arz": "الترانزستور والإلكترونيات الحديثة"
-            },
-            "questions": 1
-          }
-        ]
-      }
-    ]
-  },
-  "missing": [
-    {
-      "item": "the lesson body pages are not read yet",
-      "why": "the pack was built from the contents and heading pages, so the detail is ours",
-      "status": "named gap; the pack stays draft until the pages are read"
+ "schemaVersion": 1,
+ "packId": "eduquest.eg.secondary3.physics.2026",
+ "packVersion": "1.0.0",
+ "subject": "physics",
+ "gradeId": "secondary-3",
+ "academicYear": "2026/2027",
+ "packTitle": {
+  "en": "Physics - Secondary 3",
+  "ar": "الفيزياء - الصف الثالث الثانوي",
+  "arz": "الفيزياء - تالتة ثانوي"
+ },
+ "scopeSummary": "Physics for Secondary 3: current electricity and Ohm and Kirchhoff laws, the magnetic effect of a current, electromagnetic induction, AC circuits, then wave-particle duality, atomic spectra, the laser and modern electronics. This pack holds 16 topic-level lessons. Every text, task and question is ours.",
+ "coverageLevel": "8 units and 16 topic-level lessons against the book 2 units and 8 chapters; the chapter-by-chapter mapping is not yet verified",
+ "sourceBook": {
+  "file": "Physics_Arabic_Sec3.pdf",
+  "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+  "textLayer": "none (image-only scan)",
+  "pdfPages": 201,
+  "pagesRead": "all 201 PDF pages",
+  "pagesNotRead": "none",
+  "method": "every page rendered at 150 dpi and OCR of the page itself read page by page; the book contents page (PDF 3) was also read as an image; notes kept in sec3/notes/physics-pages.md",
+  "offset": "printed = PDF - 6 (PDF 8 prints 2, PDF 31 prints 25, PDF 60 prints 54, PDF 96 prints 90)"
+ },
+ "covered": {
+  "units": 8,
+  "lessons": 16,
+  "questions": 48,
+  "questionDepth": "three questions per lesson: a check on what the lesson teaches, an item that asks the student to apply or calculate with it, and a third that targets a mistake students actually make",
+  "unitList": [
+   {
+    "id": "physics.prep3.u1",
+    "title": {
+     "en": "Electric current and Ohm law",
+     "ar": "التيار الكهربي وقانون أوم",
+     "arz": "التيار الكهربي وقانون أوم"
     },
-    {
-      "item": "the printed examples and exercises are not reproduced",
-      "why": "printed matter that is not a lesson list",
-      "status": "read or known and deliberately not reproduced"
-    }
-  ],
-  "sourcesConsulted": [
-    "the book PDF named above, at the pages listed",
-    "the pack own page or heading notes kept while reading"
-  ],
-  "needsVerification": [
-    "figures, dates and values should be checked against the current print run before classroom use",
-    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
-    "the lesson body pages must be read before this pack leaves draft",
-    "the added questions should be re-checked by a teacher of physics before classroom use"
-  ],
-  "licence": "UNCONFIRMED",
-  "contentReviewStatus": "draft",
-  "teacherReviewed": false,
-  "teacherReviewNote": "no qualified teacher has reviewed this pack",
-  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
-  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
-  "scopeSummaryAr": "الفيزياء للصف الثالث الثانوي، تغطي الكتاب كاملًا: وحدتان وثمانية أبواب، وكل باب مبني على عناوين المقاطع التي تحملها صفحة افتتاحه وبترتيب الكتاب. قُرئت صفحات الافتتاح كصور؛ ولم تُفتح صفحات المتن.",
-  "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
-  "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
-  "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
-  "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
-  "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "physics.prep3.u1.l1",
+      "title": {
+       "en": "Current, potential difference and resistance",
+       "ar": "شدة التيار وفرق الجهد والمقاومة",
+       "arz": "شدة التيار وفرق الجهد والمقاومة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "physics.prep3.u1.l2",
+      "title": {
+       "en": "Resistors in series and parallel, Kirchhoff laws",
+       "ar": "توصيل المقاومات وقانونا كيرشوف",
+       "arz": "توصيل المقاومات وقانونا كيرشوف"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "physics.prep3.u2",
+    "title": {
+     "en": "Magnetic effect and measuring devices",
+     "ar": "التأثير المغناطيسي للتيار وأجهزة القياس",
+     "arz": "التأثير المغناطيسي للتيار وأجهزة القياس"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "physics.prep3.u2.l1",
+      "title": {
+       "en": "Magnetic field of a current",
+       "ar": "المجال المغناطيسي للتيار الكهربي",
+       "arz": "المجال المغناطيسي للتيار الكهربي"
+      },
+      "questions": 3
+     },
+     {
+      "id": "physics.prep3.u2.l2",
+      "title": {
+       "en": "Galvanometer, ammeter, voltmeter and ohmmeter",
+       "ar": "الجلفانومتر والأميتر والفولتميتر والأوميتر",
+       "arz": "الجلفانومتر والأميتر والفولتميتر والأوميتر"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "physics.prep3.u3",
+    "title": {
+     "en": "Electromagnetic induction",
+     "ar": "الحث الكهرومغناطيسي",
+     "arz": "الحث الكهرومغناطيسي"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "physics.prep3.u3.l1",
+      "title": {
+       "en": "Faraday law and Lenz law",
+       "ar": "قانون فاراداي وقاعدة لنز",
+       "arz": "قانون فاراداي وقاعدة لنز"
+      },
+      "questions": 3
+     },
+     {
+      "id": "physics.prep3.u3.l2",
+      "title": {
+       "en": "Generator, transformer and power transmission",
+       "ar": "المولد والمحول ونقل القدرة",
+       "arz": "المولد والمحول ونقل القدرة"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "physics.prep3.u4",
+    "title": {
+     "en": "Alternating current circuits",
+     "ar": "دوائر التيار المتردد",
+     "arz": "دوائر التيار المتردد"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "physics.prep3.u4.l1",
+      "title": {
+       "en": "Alternating current in a resistor, inductor and capacitor",
+       "ar": "التيار المتردد في مقاومة وملف ومكثف",
+       "arz": "التيار المتردد في مقاومة وملف ومكثف"
+      },
+      "questions": 3
+     },
+     {
+      "id": "physics.prep3.u4.l2",
+      "title": {
+       "en": "Series RLC circuit, resonance and power factor",
+       "ar": "دائرة التوالي والرنين ومعامل القدرة",
+       "arz": "دايرة التوالي والرنين ومعامل القدرة"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "physics.prep3.u5",
+    "title": {
+     "en": "Wave particle duality",
+     "ar": "ازدواجية الموجة والجسيم",
+     "arz": "ازدواجية الموجة والجسيم"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "physics.prep3.u5.l1",
+      "title": {
+       "en": "Black body radiation and the photoelectric effect",
+       "ar": "إشعاع الجسم الأسود والظاهرة الكهروضوئية",
+       "arz": "إشعاع الجسم الأسود والظاهرة الكهروضوئية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "physics.prep3.u5.l2",
+      "title": {
+       "en": "Compton effect and de Broglie waves",
+       "ar": "تأثير كومبتون وموجات دي برولي",
+       "arz": "تأثير كومبتون وموجات دي برولي"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "physics.prep3.u6",
+    "title": {
+     "en": "Atomic spectra",
+     "ar": "الأطياف الذرية",
+     "arz": "الأطياف الذرية"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "physics.prep3.u6.l1",
+      "title": {
+       "en": "Bohr model and the hydrogen spectrum",
+       "ar": "نموذج بور وطيف الهيدروجين",
+       "arz": "نموذج بور وطيف الهيدروجين"
+      },
+      "questions": 3
+     },
+     {
+      "id": "physics.prep3.u6.l2",
+      "title": {
+       "en": "X ray spectra and Moseley law",
+       "ar": "أطياف الأشعة السينية وقانون موزلي",
+       "arz": "أطياف الأشعة السينية وقانون موزلي"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "physics.prep3.u7",
+    "title": {
+     "en": "Laser",
+     "ar": "الليزر",
+     "arz": "الليزر"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "physics.prep3.u7.l1",
+      "title": {
+       "en": "Spontaneous and stimulated emission",
+       "ar": "الانبعاث التلقائي والانبعاث المستحث",
+       "arz": "الانبعاث التلقائي والانبعاث المستحث"
+      },
+      "questions": 3
+     },
+     {
+      "id": "physics.prep3.u7.l2",
+      "title": {
+       "en": "Laser types, properties and uses",
+       "ar": "أنواع الليزر وخواصه واستخداماته",
+       "arz": "أنواع الليزر وخواصه واستخداماته"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "physics.prep3.u8",
+    "title": {
+     "en": "Modern electronics",
+     "ar": "الإلكترونيات الحديثة",
+     "arz": "الإلكترونيات الحديثة"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "physics.prep3.u8.l1",
+      "title": {
+       "en": "Semiconductors and the p n junction",
+       "ar": "أشباه الموصلات والوصلة الثنائية",
+       "arz": "أشباه الموصلات والوصلة الثنائية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "physics.prep3.u8.l2",
+      "title": {
+       "en": "Transistors and modern electronics",
+       "ar": "الترانزستور والإلكترونيات الحديثة",
+       "arz": "الترانزستور والإلكترونيات الحديثة"
+      },
+      "questions": 3
+     }
+    ]
+   }
+  ]
+ },
+ "missing": [
+  {
+   "item": "the chapter-level mapping of the pack 16 lessons onto the book 8 chapters",
+   "why": "the pack was authored at topic level before the page read",
+   "status": "named gap; to be settled in the rebuild"
+  },
+  {
+   "item": "أسئلة وتدريبات عامة للمراجعة (PDF 181-187)",
+   "why": "printed revision matter",
+   "status": "read and deliberately not reproduced"
+  },
+  {
+   "item": "the five ملاحق: symbols and units, physical constants, prefixes, Greek letters, physics websites",
+   "why": "printed reference matter",
+   "status": "read and deliberately not reproduced"
+  }
+ ],
+ "sourcesConsulted": [
+  "the book PDF named above, at the pages listed",
+  "the per-page read record kept while reading, under sec3/notes/"
+ ],
+ "needsVerification": [
+  "the pack 16 topic-level lessons have not been mapped onto the book 8 chapters",
+  "the chapter head titles read from OCR should be confirmed against the page images where the OCR was unclear",
+  "a qualified teacher has not reviewed the pack"
+ ],
+ "licence": "UNCONFIRMED",
+ "contentReviewStatus": "draft",
+ "teacherReviewed": false,
+ "teacherReviewNote": "no qualified teacher has reviewed this pack",
+ "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+ "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
+ "scopeSummaryAr": "الفيزياء للصف الثالث الثانوي: الكهربية التيارية وقوانين أوم وكيرتشوف، التأثير المغناطيسي، الحث الكهرومغناطيسي، دوائر التيار المتردد، ثم ازدواجية الموجة والجسيم والأطياف الذرية والليزر والإلكترونيات الحديثة. الحزمة تضم ١٦ درسًا موضوعيًا.",
+ "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
+ "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
+ "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
+ "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
+ "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
 }
