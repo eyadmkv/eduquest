@@ -1,0 +1,374 @@
+[
+ {
+  "id": "applied_mathematics.prep3.u1.l1",
+  "subjectId": "applied_mathematics",
+  "gradeId": "secondary-3",
+  "unitId": "applied_mathematics.prep3.u1",
+  "sortOrder": 1,
+  "title": {
+   "en": "Moments",
+   "ar": "العزوم",
+   "arz": "العزوم"
+  },
+  "learningObjectives": {
+   "en": [
+    "Calculate the moment of a force about a point and apply the condition for equilibrium."
+   ],
+   "ar": [
+    "يحسب عزم قوة حول نقطة ويطبق شرط الاتزان."
+   ],
+   "arz": [
+    "بيحسب عزم قوة حول نقطة وبيطبق شرط الاتزان."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The moment of a force about a point is the force times the perpendicular distance from the point to its line of action, not the distance to the point of application. Its sense is clockwise or anticlockwise, and the two senses carry opposite signs. A body with no rotation has the sum of moments about any point equal to zero, which is the second condition of equilibrium.",
+     "ar": "عزم قوة حول نقطة هو القوة في المسافة العمودية من النقطة إلى خط عملها، لا المسافة إلى نقطة تأثيرها. واتجاهه مع عقارب الساعة أو عكسها، والاتجاهان يحملان إشارتين متعاكستين. والجسم الذي لا يدور يكون مجموع العزوم حول أي نقطة صفرًا، وهذا هو الشرط الثاني للاتزان.",
+     "arz": "عزم قوة حول نقطة هو القوة في المسافة العمودية من النقطة لخط عملها، مش المسافة لنقطة تأثيرها. واتجاهه مع عقارب الساعة أو عكسها، والاتجاهين ليهم إشارتين متعاكستين. والجسم اللي مش بيلف يكون مجموع العزوم حول أي نقطة صفر، وده الشرط التاني للاتزان."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A force of 20 newtons acts at 30 degrees to a rod of length 0.5 metre, applied at its end. Find the moment about the other end and say which distance you used.",
+     "ar": "تؤثر قوة 20 نيوتن بزاوية 30 درجة على قضيب طوله 0.5 متر عند طرفه. أوجد العزم حول الطرف الآخر وقل أي مسافة استخدمت.",
+     "arz": "قوة 20 نيوتن بتأثر بزاوية 30 درجة على قضيب طوله 0.5 متر عند طرفه. طلّع العزم حول الطرف التاني وقول استخدمت أنهي مسافة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Drop a perpendicular from the point to the line of action. If the force line passes through the point, its moment is zero.",
+     "ar": "أسقط عمودًا من النقطة على خط العمل. وإذا مر خط القوة بالنقطة فعزمها صفر.",
+     "arz": "نزّل عمودي من النقطة على خط العمل. ولو خط القوة عدّى بالنقطة يبقى عزمها صفر."
+    }
+   }
+  ],
+  "quizIds": [
+   "applied_mathematics.prep3.u1.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "applied_mathematics.prep3.u1.l2",
+  "subjectId": "applied_mathematics",
+  "gradeId": "secondary-3",
+  "unitId": "applied_mathematics.prep3.u1",
+  "sortOrder": 2,
+  "title": {
+   "en": "Coplanar forces",
+   "ar": "القوى المستوية",
+   "arz": "القوى المستوية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Find the resultant of coplanar forces and apply friction at limiting equilibrium."
+   ],
+   "ar": [
+    "يوجد محصلة قوى مستوية ويطبق الاحتكاك عند الاتزان الحدي."
+   ],
+   "arz": [
+    "بيطلع محصلة قوى مستوية وبيطبق الاحتكاك عند الاتزان الحدي."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Coplanar forces are resolved into two perpendicular directions, and the resultant comes from those two sums. Parallel forces add algebraically with their senses. Friction has a limit: it grows to match the applied force until it reaches the coefficient times the normal reaction, and beyond that point the body moves and the friction stays at that value.",
+     "ar": "تُحلل القوى المستوية في اتجاهين متعامدين، وتأتي المحصلة من هذين المجموعين. والقوى المتوازية تُجمع جبريًا مع اتجاهاتها. وللاحتكاك حد: فهو ينمو ليقابل القوة المؤثرة حتى يبلغ معامل الاحتكاك في رد الفعل العمودي، وبعد تلك النقطة يتحرك الجسم ويبقى الاحتكاك عند ذلك المقدار.",
+     "arz": "القوى المستوية بتتحلل في اتجاهين متعامدين، والمحصلة بتيجي من المجموعين دول. والقوى المتوازية بتتجمع جبري مع اتجاهاتها. والاحتكاك ليه حد: بيكبر ليقابل القوة المؤثرة لحد ما يوصل معامل الاحتكاك في رد الفعل العمودي، وبعد النقطة دي الجسم بيتحرك والاحتكاك بيفضل عند المقدار ده."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A block of 50 newtons sits on a horizontal floor with a friction coefficient of 0.3. Find the greatest horizontal force the floor can resist, then say what happens at 20 newtons.",
+     "ar": "يستقر جسم وزنه 50 نيوتن على أرض أفقية بمعامل احتكاك 0.3. أوجد أكبر قوة أفقية تقاومها الأرض، ثم قل ما يحدث عند 20 نيوتن.",
+     "arz": "جسم وزنه 50 نيوتن قاعد على أرض أفقية ومعامل الاحتكاك 0.3. طلّع أكبر قوة أفقية الأرض تقاومها، وبعدين قول بيحصل إيه عند 20 نيوتن."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Limiting friction is the coefficient times the normal reaction. Below it the body stays still whatever the applied force.",
+     "ar": "الاحتكاك الحدي هو المعامل في رد الفعل العمودي. وتحته يبقى الجسم ساكنًا مهما كانت القوة المؤثرة.",
+     "arz": "الاحتكاك الحدي هو المعامل في رد الفعل العمودي. وتحته الجسم بيفضل ساكن مهما كانت القوة."
+    }
+   }
+  ],
+  "quizIds": [
+   "applied_mathematics.prep3.u1.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "applied_mathematics.prep3.u1.l3",
+  "subjectId": "applied_mathematics",
+  "gradeId": "secondary-3",
+  "unitId": "applied_mathematics.prep3.u1",
+  "sortOrder": 3,
+  "title": {
+   "en": "Couples",
+   "ar": "الازدواجات",
+   "arz": "الازدواجات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Find the moment of a couple and replace a system of forces by a couple."
+   ],
+   "ar": [
+    "يوجد عزم الازدواج ويستبدل مجموعة قوى بازدواج."
+   ],
+   "arz": [
+    "بيطلع عزم الازدواج ويستبدل مجموعة قوى بازدواج."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A couple is two equal, opposite and parallel forces whose lines of action do not coincide. Its moment is one force times the perpendicular distance between the two lines, and that moment is the same about every point, which is why a couple turns a body without pushing it anywhere. A general system of forces can be replaced by a single force and a couple.",
+     "ar": "الازدواج قوتان متساويتان متعاكستان متوازيتان لا يتطابق خطا عملهما. وعزمه هو إحدى القوتين في المسافة العمودية بين الخطين، وهذا العزم واحد حول كل نقطة، ولهذا يدير الازدواج الجسم دون أن يدفعه إلى مكان. ويمكن استبدال مجموعة قوى عامة بقوة واحدة وازدواج.",
+     "arz": "الازدواج قوتين متساويتين متعاكستين متوازيتين وخطي عملهم مش متطابقين. وعزمه هو واحدة من القوتين في المسافة العمودية بين الخطين، والعزم ده واحد حول كل نقطة، وعشان كده الازدواج بيلف الجسم من غير ما يدفعه لمكان. ومجموعة قوى عامة ينفع تتبدل بقوة واحدة وازدواج."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Two forces of 30 newtons act in opposite directions along parallel lines 0.4 metre apart. Find the moment of the couple and say whether it depends on the point you take moments about.",
+     "ar": "تؤثر قوتان 30 نيوتن في اتجاهين متعاكسين على خطين متوازيين بينهما 0.4 متر. أوجد عزم الازدواج وقل هل يعتمد على النقطة التي تأخذ حولها العزوم.",
+     "arz": "قوتين 30 نيوتن في اتجاهين متعاكسين على خطين متوازيين بينهم 0.4 متر. طلّع عزم الازدواج وقول هل بيعتمد على النقطة اللي بتاخد حولها العزوم."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A couple has no resultant force, so it cannot move a body. It only turns it.",
+     "ar": "الازدواج لا محصلة له، فلا يستطيع تحريك جسم، بل يديره فقط.",
+     "arz": "الازدواج ملهوش محصلة، فمش بيحرك جسم، لكن بيلفه بس."
+    }
+   }
+  ],
+  "quizIds": [
+   "applied_mathematics.prep3.u1.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "applied_mathematics.prep3.u2.l1",
+  "subjectId": "applied_mathematics",
+  "gradeId": "secondary-3",
+  "unitId": "applied_mathematics.prep3.u2",
+  "sortOrder": 1,
+  "title": {
+   "en": "Motion in a straight line and vector calculus",
+   "ar": "الحركة في خط مستقيم وتفاضل وتكامل الدوال المتجهة",
+   "arz": "الحركة في خط مستقيم وتفاضل وتكامل الدوال المتجهة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Differentiate a position vector to get velocity and integrate acceleration to get displacement."
+   ],
+   "ar": [
+    "يفاضل متجه الموضع للحصول على السرعة ويكامل العجلة للحصول على الإزاحة."
+   ],
+   "arz": [
+    "بيفاضل متجه الموضع عشان يجيب السرعة وبيكامل العجلة عشان يجيب الإزاحة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "In straight-line motion the position vector, the velocity and the acceleration are three views of the same function. Velocity is the derivative of position with respect to time, and acceleration is the derivative of velocity. Going the other way needs a constant of integration, and that constant is fixed by the initial condition, usually the position or velocity at zero time.",
+     "ar": "في الحركة على خط مستقيم يكون متجه الموضع والسرعة والعجلة ثلاث صور للدالة نفسها. فالسرعة مشتقة الموضع بالنسبة للزمن، والعجلة مشتقة السرعة. والسير في الاتجاه المعاكس يحتاج ثابت تكامل، ويُحدد هذا الثابت بالشرط الابتدائي، وهو عادة الموضع أو السرعة عند الزمن صفر.",
+     "arz": "في الحركة على خط مستقيم متجه الموضع والسرعة والعجلة تلات صور لنفس الدالة. السرعة مشتقة الموضع بالنسبة للزمن، والعجلة مشتقة السرعة. والمشي في الاتجاه العكسي محتاج ثابت تكامل، والثابت ده بيتحدد بالشرط الابتدائي، وده عادة الموضع أو السرعة عند الزمن صفر."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A particle has position s equal to t cubed minus six t squared. Find its velocity and acceleration at t equal two, and say when the particle is at rest.",
+     "ar": "لجسيم موضع s يساوي t تكعيب ناقص ستة t تربيع. أوجد سرعته وعجلته عند t تساوي 2، وقل متى يكون الجسيم ساكنًا.",
+     "arz": "جسيم موضعه s بيساوي t تكعيب ناقص ستة t تربيع. طلّع سرعته وعجلته عند t بتساوي 2، وقول إمتى الجسيم ساكن."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Rest means velocity is zero, not acceleration. Set the first derivative to zero and solve for time.",
+     "ar": "السكون يعني أن السرعة صفر لا العجلة. اجعل المشتقة الأولى صفرًا وحل بالنسبة للزمن.",
+     "arz": "السكون معناه السرعة صفر مش العجلة. خلي المشتقة الأولى صفر وحل للزمن."
+    }
+   }
+  ],
+  "quizIds": [
+   "applied_mathematics.prep3.u2.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "applied_mathematics.prep3.u2.l2",
+  "subjectId": "applied_mathematics",
+  "gradeId": "secondary-3",
+  "unitId": "applied_mathematics.prep3.u2",
+  "sortOrder": 2,
+  "title": {
+   "en": "Applications of Newton laws",
+   "ar": "تطبيقات على قوانين نيوتن",
+   "arz": "تطبيقات على قوانين نيوتن"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write the equation of motion for a lift and for two masses on a pulley."
+   ],
+   "ar": [
+    "يكتب معادلة الحركة لمصعد ولكتلتين على بكرة."
+   ],
+   "arz": [
+    "بيكتب معادلة الحركة لمصعد ولكتلتين على بكرة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Newton second law is applied to each body separately, with a direction chosen in advance as positive. In a lift the apparent weight is the normal reaction, not the weight: it exceeds the weight while accelerating upward and falls below it while accelerating downward. In a pulley problem the two bodies share one acceleration, and the tension is found by eliminating it between the two equations.",
+     "ar": "يُطبق قانون نيوتن الثاني على كل جسم على حدة، باتجاه مختار مسبقًا موجبًا. وفي المصعد يكون الوزن الظاهري هو رد الفعل العمودي لا الوزن: فيزيد على الوزن عند التسارع لأعلى ويقل عنه عند التسارع لأسفل. وفي مسألة البكرة يشترك الجسمان في عجلة واحدة، ويُوجد الشد بحذفه بين المعادلتين.",
+     "arz": "قانون نيوتن التاني بيتطبق على كل جسم لوحده، باتجاه متختار قبل كده موجب. في المصعد الوزن الظاهري هو رد الفعل العمودي مش الوزن: بيزيد على الوزن عند التسارع لفوق وبيقل عنه عند التسارع لتحت. وفي مسألة البكرة الجسمين بيتشاركوا عجلة واحدة، والشد بيتطلع بحذفه بين المعادلتين."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A lift of 500 newtons accelerates upward at 2 metres per second squared. Find the normal reaction, then say what the passenger feels if the cable is cut.",
+     "ar": "مصعد وزنه 500 نيوتن يتسارع لأعلى بعجلة 2 متر لكل ثانية تربيع. أوجد رد الفعل العمودي، ثم قل ما يشعر به الراكب إذا انقطع الحبل.",
+     "arz": "مصعد وزنه 500 نيوتن بيتسارع لفوق بعجلة 2 متر في الثانية تربيع. طلّع رد الفعل العمودي، وبعدين قول الراكب بيحس بإيه لو الحبل اتقطع."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Take up as positive and keep it. A change of sign halfway through is the commonest error in these problems.",
+     "ar": "خذ لأعلى موجبًا والتزم به. وتغيير الإشارة في منتصف الحل أشيع خطأ في هذه المسائل.",
+     "arz": "خد لفوق موجب والتزم بيه. وتغيير الإشارة في نص الحل أشهر غلط في المسائل دي."
+    }
+   }
+  ],
+  "quizIds": [
+   "applied_mathematics.prep3.u2.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "applied_mathematics.prep3.u2.l3",
+  "subjectId": "applied_mathematics",
+  "gradeId": "secondary-3",
+  "unitId": "applied_mathematics.prep3.u2",
+  "sortOrder": 3,
+  "title": {
+   "en": "Work, energy and power",
+   "ar": "الشغل والطاقة والقدرة",
+   "arz": "الشغل والطاقة والقدرة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Apply the work-energy principle and calculate average power."
+   ],
+   "ar": [
+    "يطبق مبدأ الشغل والطاقة ويحسب القدرة المتوسطة."
+   ],
+   "arz": [
+    "بيطبق مبدأ الشغل والطاقة ويحسب القدرة المتوسطة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Work is the force times the displacement in the direction of the force, so a force perpendicular to the motion does no work. The work-energy principle says the net work equals the change in kinetic energy, which is why a rough surface slows a body by exactly the work friction takes. Power is the work per unit time, and for a vehicle at steady speed it is the driving force times the speed.",
+     "ar": "الشغل هو القوة في الإزاحة في اتجاه القوة، فالقوة العمودية على الحركة لا تبذل شغلًا. ويقول مبدأ الشغل والطاقة إن الشغل الصافي يساوي تغير طاقة الحركة، ولهذا يبطئ السطح الخشن الجسم بمقدار الشغل الذي يأخذه الاحتكاك بالضبط. والقدرة هي الشغل في وحدة الزمن، وللمركبة بسرعة منتظمة هي قوة الدفع في السرعة.",
+     "arz": "الشغل هو القوة في الإزاحة في اتجاه القوة، فالقوة العمودية على الحركة مبتعملش شغل. ومبدأ الشغل والطاقة بيقول إن الشغل الصافي بيساوي تغير طاقة الحركة، وعشان كده السطح الخشن بيبطّأ الجسم بمقدار الشغل اللي الاحتكاك بياخده بالظبط. والقدرة هي الشغل في وحدة الزمن، وللعربية بسرعة منتظمة هي قوة الدفع في السرعة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A car of 1000 kilograms reaches 20 metres per second from rest on a level road. Find the work done on it, then the average power if it takes 10 seconds.",
+     "ar": "تصل سيارة كتلتها 1000 كيلوجرام إلى 20 مترًا لكل ثانية من السكون على طريق أفقي. أوجد الشغل المبذول عليها، ثم القدرة المتوسطة إذا استغرقت 10 ثوانٍ.",
+     "arz": "عربية كتلتها 1000 كيلوجرام بتوصل 20 متر في الثانية من السكون على طريق أفقي. طلّع الشغل المبذول عليها، وبعدين القدرة المتوسطة لو خدت 10 ثواني."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Work done against friction leaves the system as heat, so it does not appear in the kinetic energy.",
+     "ar": "الشغل المبذول ضد الاحتكاك يخرج من النظام حرارة، فلا يظهر في طاقة الحركة.",
+     "arz": "الشغل المبذول ضد الاحتكاك بيخرج من النظام حرارة، فمش بيظهر في طاقة الحركة."
+    }
+   }
+  ],
+  "quizIds": [
+   "applied_mathematics.prep3.u2.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ }
+]

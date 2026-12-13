@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.history.2026",
+  "packVersion": "1.2.0",
+  "subject": "history",
+  "gradeId": "secondary-3",
+  "academicYear": "2026/2027",
+  "packTitle": {
+    "en": "History - Secondary 3",
+    "ar": "التاريخ - الصف الثالث الثانوي",
+    "arz": "التاريخ - تالتة ثانوي"
+  },
+  "scopeSummary": "History for Secondary 3, covering the whole volume at section level: seventy two lessons across the eight chapters, each one a printed section of the book in printed order, including the sections printed only as reading material and the enrichment boxes beside the text. Every printed body page was read as an image before writing, so dates, names and figures come from the pages.",
+  "coverageLevel": "the book own printed sections, sixty eight of them, built as seventy two lessons across eight chapters",
+  "sourceBook": {
+    "file": "History_Sec3.pdf",
+    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+    "textLayer": "none (scanned images)",
+    "pagesRead": "every printed body page, PDF 5 to 152, read as images chapter by chapter and page by page",
+    "pagesNotRead": "nothing; the forty five model exam questions printed at the end were read but are not lessons",
+    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
+  },
+  "covered": {
+    "units": 8,
+    "lessons": 72,
+    "questions": 216,
+    "questionDepth": "three questions per lesson, one of them applied",
+    "unitList": [
+      {
+        "id": "history.prep3.u1",
+        "title": {
+          "en": "The French campaign in Egypt and Syria",
+          "ar": "الحملة الفرنسية على مصر والشام",
+          "arz": "الحملة الفرنسية على مصر والشام"
+        },
+        "lessonCount": 5,
+        "lessons": [
+          {
+            "id": "history.prep3.u1.l1",
+            "title": {
+              "en": "Why France came to Egypt in 1798",
+              "ar": "أسباب الحملة الفرنسية على مصر وأهدافها",
+              "arz": "ليه فرنسا جت مصر سنة 1798"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u1.l2",
+            "title": {
+              "en": "Egyptian society before the campaign",
+              "ar": "المجتمع المصري قبيل الحملة الفرنسية",
+              "arz": "المجتمع المصري قبل الحملة الفرنسية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u1.l3",
+            "title": {
+              "en": "The landing and the Egyptian resistance",
+              "ar": "نزول الحملة ومقاومة الشعب المصري",
+              "arz": "نزول الحملة ومقاومة المصريين"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u1.l4",
+            "title": {
+              "en": "From al-Arish to the evacuation of 1801",
+              "ar": "من معاهدة العريش إلى جلاء الحملة عام 1801",
+              "arz": "من معاهدة العريش لجلاء الحملة سنة 1801"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u1.l5",
+            "title": {
+              "en": "The effect of the French presence on Egypt",
+              "ar": "أثر الوجود الفرنسي في مصر",
+              "arz": "أثر الفرنسيين في مصر"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "history.prep3.u2",
+        "title": {
+          "en": "Building the modern state in Egypt",
+          "ar": "بناء الدولة الحديثة في مصر",
+          "arz": "بناء الدولة الحديثة في مصر"
+        },
+        "lessonCount": 15,
+        "lessons": [
+          {
+            "id": "history.prep3.u2.l1",
+            "title": {
+              "en": "The struggle in Egypt after the French left, 1801-1805",
+              "ar": "الصراع السياسي في مصر بعد خروج الفرنسيين 1801-1805",
+              "arz": "الصراع السياسي في مصر بعد ما الفرنسيين خرجوا 1801-1805"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l2",
+            "title": {
+              "en": "The rising of 1805 and Muhammad Ali as governor",
+              "ar": "ثورة الشعب المصري وتعيين محمد علي واليًا",
+              "arz": "ثورة المصريين وتعيين محمد علي والي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l3",
+            "title": {
+              "en": "How Muhammad Ali secured his rule",
+              "ar": "توطيد محمد علي لسلطته",
+              "arz": "محمد علي ثبّت حكمه إزاي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l4",
+            "title": {
+              "en": "Building the economy: monopoly, land, industry and trade",
+              "ar": "بناء الدولة: الاحتكار والزراعة والصناعة والتجارة",
+              "arz": "بناء الدولة: الاحتكار والزراعة والصناعة والتجارة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l5",
+            "title": {
+              "en": "Society and education under Muhammad Ali",
+              "ar": "الأحوال الاجتماعية والتعليم في عهد محمد علي",
+              "arz": "الأحوال الاجتماعية والتعليم في عهد محمد علي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l6",
+            "title": {
+              "en": "The two authorities, the administration and the courts",
+              "ar": "السلطتان التنفيذية والتشريعية والتقسيم الإداري والقضاء",
+              "arz": "السلطتين التنفيذية والتشريعية والتقسيم الإداري والقضاء"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l7",
+            "title": {
+              "en": "Building the army and the fleet",
+              "ar": "بناء القوة العسكرية في عهد محمد علي",
+              "arz": "بناء الجيش والأسطول في عهد محمد علي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l8",
+            "title": {
+              "en": "The wars fought for the Ottoman sultan",
+              "ar": "حروب محمد علي التي خاضها بأمر السلطان العثماني",
+              "arz": "حروب محمد علي اللي خاضها بأمر السلطان العثماني"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l9",
+            "title": {
+              "en": "The annexation of the Sudan, 1820-1822",
+              "ar": "ضم السودان 1820-1822",
+              "arz": "ضم السودان 1820-1822"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l10",
+            "title": {
+              "en": "The annexation of Syria and Anatolia, 1831-1840",
+              "ar": "ضم الشام والأناضول 1831-1840",
+              "arz": "ضم الشام والأناضول 1831-1840"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l11",
+            "title": {
+              "en": "The intervention of the European powers and the treaty of Kutahya",
+              "ar": "تدخل الدول الأوروبية ومعاهدة كوتاهية",
+              "arz": "تدخل الدول الأوروبية ومعاهدة كوتاهية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l12",
+            "title": {
+              "en": "The settlement of London 1840 and its results",
+              "ar": "تسوية لندن 1840 ونتائجها",
+              "arz": "تسوية لندن 1840 ونتائجها"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l13",
+            "title": {
+              "en": "The fall of the monopoly and what followed it",
+              "ar": "انهيار سياسة الاحتكار وآثارها",
+              "arz": "انهيار الاحتكار وآثاره"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l14",
+            "title": {
+              "en": "Culture, the councils, the courts and the army under Muhammad Ali's successors",
+              "ar": "الحياة الثقافية والسلطات والقضاء والجيش في عهد خلفاء محمد علي",
+              "arz": "الحياة الثقافية والمجالس والقضاء والجيش في عهد خلفاء محمد علي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u2.l15",
+            "title": {
+              "en": "Ismail, the project of independence and Egypt's role in the African Horn",
+              "ar": "إسماعيل ومشروع استقلال مصر ودورها الحضاري في القرن الأفريقي",
+              "arz": "إسماعيل ومشروع استقلال مصر ودورها في القرن الأفريقي"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "history.prep3.u3",
+        "title": {
+          "en": "Egypt from the Arab movement to the First World War",
+          "ar": "مصر منذ الثورة العربية حتى الحرب العالمية الأولى",
+          "arz": "مصر منذ الثورة العربية حتى الحرب العالمية الأولى"
+        },
+        "lessonCount": 15,
+        "lessons": [
+          {
+            "id": "history.prep3.u3.l1",
+            "title": {
+              "en": "The financial crisis: from borrowing to foreign control, 1875-1878",
+              "ar": "الأزمة المالية: من الاستدانة إلى المراقبة الأجنبية 1875-1878",
+              "arz": "الأزمة المالية: من الاستلاف لحد المراقبة الأجنبية 1875-1878"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l2",
+            "title": {
+              "en": "Tawfiq and the deepening of the crisis, 1879-1880",
+              "ar": "توفيق وازدياد حدة الأزمة 1879-1880",
+              "arz": "توفيق والأزمة اللي زادت 1879-1880"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l3",
+            "title": {
+              "en": "The national movement: the Helwan society and its four demands",
+              "ar": "الحركة الوطنية: جمعية حلوان ومطالبها الأربعة",
+              "arz": "الحركة الوطنية: جمعية حلوان ومطالبها الأربعة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l4",
+            "title": {
+              "en": "Why the Urabi movement broke out: the five causes",
+              "ar": "عوامل قيام الثورة العرابية: الأسباب الخمسة",
+              "arz": "أسباب قيام الثورة العرابية: الخمسة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l5",
+            "title": {
+              "en": "The Qasr al-Nil incident and the first stand at Abdin, 1881",
+              "ar": "حادثة قصر النيل ومظاهرة عابدين الأولى 1881",
+              "arz": "حادثة قصر النيل ومظاهرة عابدين الأولى 1881"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l6",
+            "title": {
+              "en": "The second stand at Abdin, 9 September 1881, and what came of it",
+              "ar": "مظاهرة عابدين الثانية 9 سبتمبر 1881 ونتائجها",
+              "arz": "مظاهرة عابدين التانية 9 سبتمبر 1881 واللي طلع منها"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l7",
+            "title": {
+              "en": "The chamber of 1882, the first joint note, and the fall of Sharif",
+              "ar": "مجلس النواب 1882 والمذكرة المشتركة الأولى وسقوط شريف",
+              "arz": "مجلس النواب 1882 والمذكرة المشتركة الأولى وسقوط شريف"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l8",
+            "title": {
+              "en": "The Circassian plot and the second joint note, 1882",
+              "ar": "مؤامرة الضباط الشراكسة والمذكرة المشتركة الثانية 1882",
+              "arz": "مؤامرة الضباط الشراكسة والمذكرة المشتركة التانية 1882"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l9",
+            "title": {
+              "en": "The Alexandria massacre, the conference of Istanbul and the bombardment",
+              "ar": "مذبحة الإسكندرية ومؤتمر الأستانة وقصف الإسكندرية",
+              "arz": "مذبحة إسكندرية ومؤتمر الأستانة وضرب إسكندرية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l10",
+            "title": {
+              "en": "Tall al-Kabir and the five reasons the Urabi movement failed",
+              "ar": "التل الكبير وأسباب فشل الثورة العرابية الخمسة",
+              "arz": "التل الكبير والخمس أسباب اللي فشلت بيها الثورة العرابية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l11",
+            "title": {
+              "en": "Egypt under the occupation: the political settlement of 1883",
+              "ar": "أحوال مصر تحت الاحتلال: التسوية السياسية 1883",
+              "arz": "أحوال مصر تحت الاحتلال: التسوية السياسية 1883"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l12",
+            "title": {
+              "en": "Egypt under the occupation: economy and society",
+              "ar": "أحوال مصر تحت الاحتلال: الاقتصاد والمجتمع",
+              "arz": "أحوال مصر تحت الاحتلال: الاقتصاد والمجتمع"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l13",
+            "title": {
+              "en": "The national movement in the quiet years, 1882-1892, and Abbas Hilmi II",
+              "ar": "الحركة الوطنية في سنوات القمود 1882-1892 وعباس حلمي الثاني",
+              "arz": "الحركة الوطنية في سنين القمود 1882-1892 وعباس حلمي التاني"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l14",
+            "title": {
+              "en": "The stage of revival: the press, Mustafa Kamil and the Sudan question",
+              "ar": "مرحلة الازدهار: الصحافة ومصطفى كامل ومسألة السودان",
+              "arz": "مرحلة الازدهار: الصحافة ومصطفى كامل ومسألة السودان"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u3.l15",
+            "title": {
+              "en": "The entente of 1904, Dinshaway, the National Party and the last years before the war",
+              "ar": "الوفاق الودي 1904 ودنشواي والحزب الوطني وسنوات ما قبل الحرب",
+              "arz": "الوفاق الودي 1904 ودنشواي والحزب الوطني وسنين ما قبل الحرب"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "history.prep3.u4",
+        "title": {
+          "en": "Egypt after the First World War",
+          "ar": "مصر بعد الحرب العالمية الأولى",
+          "arz": "مصر بعد الحرب العالمية الأولى"
+        },
+        "lessonCount": 12,
+        "lessons": [
+          {
+            "id": "history.prep3.u4.l1",
+            "title": {
+              "en": "Egypt before 1919 and the measures of Britain in the war",
+              "ar": "مصر قبل 1919 وإجراءات إنجلترا في الحرب",
+              "arz": "مصر قبل 1919 وإجراءات إنجلترا في الحرب"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l2",
+            "title": {
+              "en": "The delegation and the exile, 1918-1919",
+              "ar": "الوفد والنفي 1918-1919",
+              "arz": "الوفد والنفي 1918-1919"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l3",
+            "title": {
+              "en": "The events of 1919 and the Milner mission",
+              "ar": "أحداث 1919 ولجنة ملنر",
+              "arz": "أحداث 1919 ولجنة ملنر"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l4",
+            "title": {
+              "en": "The declaration of 28 February 1922 and the constitution of 1923",
+              "ar": "تصريح 28 فبراير 1922 ودستور 1923",
+              "arz": "تصريح 28 فبراير 1922 ودستور 1923"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l5",
+            "title": {
+              "en": "The ministry of 1924, the murder of Lee Stack and the setback",
+              "ar": "وزارة 1924 ومقتل لي ستاك والانتكاس",
+              "arz": "وزارة 1924 ومقتل لي ستاك والانتكاس"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l6",
+            "title": {
+              "en": "The constitution of 1930 and the treaty of 1936",
+              "ar": "دستور 1930 ومعاهدة 1936",
+              "arz": "دستور 1930 ومعاهدة 1936"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l7",
+            "title": {
+              "en": "From the event of 4 February 1942 to the burning of Cairo",
+              "ar": "من حادث 4 فبراير 1942 إلى حريق القاهرة",
+              "arz": "من حادث 4 فبراير 1942 لحريق القاهرة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l8",
+            "title": {
+              "en": "The revolution of 23 July 1952: the causes and the taking of power",
+              "ar": "ثورة 23 يوليو 1952: العوامل والوصول إلى الحكم",
+              "arz": "ثورة 23 يوليو 1952: العوامل والوصول للحكم"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l9",
+            "title": {
+              "en": "The principles of the revolution and the political field",
+              "ar": "مبادئ الثورة والمجال السياسي",
+              "arz": "مبادئ الثورة والمجال السياسي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l10",
+            "title": {
+              "en": "The social and economic achievements of the revolution",
+              "ar": "إنجازات الثورة الاجتماعية والاقتصادية",
+              "arz": "إنجازات الثورة الاجتماعية والاقتصادية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l11",
+            "title": {
+              "en": "The Arab and African fields of Egyptian policy",
+              "ar": "المجال العربي والأفريقي للسياسة المصرية",
+              "arz": "المجال العربي والأفريقي للسياسة المصرية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u4.l12",
+            "title": {
+              "en": "The cultural and international fields, and the road from 1952 to 1973",
+              "ar": "المجال الثقافي والدولي والطريق من 1952 إلى 1973",
+              "arz": "المجال الثقافي والدولي والطريق من 1952 إلى 1973"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "history.prep3.u5",
+        "title": {
+          "en": "Colonial expansion in Arab lands before 1914",
+          "ar": "التوسع الاستعماري في البلاد العربية قبل الحرب العالمية الأولى",
+          "arz": "التوسع الاستعماري في البلاد العربية قبل الحرب العالمية الأولى"
+        },
+        "lessonCount": 5,
+        "lessons": [
+          {
+            "id": "history.prep3.u5.l1",
+            "title": {
+              "en": "The Gulf and southern Arabia, 1798-1899",
+              "ar": "الخليج وجنوب الجزيرة العربية 1798-1899",
+              "arz": "الخليج وجنوب الجزيرة العربية 1798-1899"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u5.l2",
+            "title": {
+              "en": "The French occupation of Algeria and the long struggle to 1962",
+              "ar": "الاحتلال الفرنسي للجزائر والكفاح الطويل حتى 1962",
+              "arz": "الاحتلال الفرنسي للجزائر والكفاح الطويل لحد 1962"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u5.l3",
+            "title": {
+              "en": "The French protectorate in Tunisia, 1881-1956",
+              "ar": "الحماية الفرنسية على تونس 1881-1956",
+              "arz": "الحماية الفرنسية على تونس 1881-1956"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u5.l4",
+            "title": {
+              "en": "The French protectorate in Morocco, 1912-1956",
+              "ar": "الحماية الفرنسية على مراكش 1912-1956",
+              "arz": "الحماية الفرنسية على مراكش 1912-1956"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u5.l5",
+            "title": {
+              "en": "The Italian occupation of Libya and its independence",
+              "ar": "الاحتلال الإيطالي لليبيا واستقلالها",
+              "arz": "الاحتلال الإيطالي لليبيا واستقلالها"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "history.prep3.u6",
+        "title": {
+          "en": "Colonial expansion in Arab lands after 1918",
+          "ar": "التوسع الاستعماري في البلاد العربية بعد الحرب العالمية الأولى",
+          "arz": "التوسع الاستعماري في البلاد العربية بعد الحرب العالمية الأولى"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "history.prep3.u6.l1",
+            "title": {
+              "en": "The First World War, the Ottoman state and the Arab revolt",
+              "ar": "الحرب العالمية الأولى والدولة العثمانية والثورة العربية",
+              "arz": "الحرب العالمية الأولى والدولة العثمانية والثورة العربية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u6.l2",
+            "title": {
+              "en": "Sykes-Picot and the Hijaz under the house of Saud",
+              "ar": "سايكس بيكو والحجاز في حكم آل سعود",
+              "arz": "سايكس بيكو والحجاز في حكم آل سعود"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u6.l3",
+            "title": {
+              "en": "Syria and Lebanon from the mandate to independence",
+              "ar": "سوريا ولبنان من الانتداب إلى الاستقلال",
+              "arz": "سوريا ولبنان من الانتداب للاستقلال"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u6.l4",
+            "title": {
+              "en": "Iraq from the revolt of 1920 to 1958",
+              "ar": "العراق من ثورة 1920 إلى 1958",
+              "arz": "العراق من ثورة 1920 لـ1958"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "history.prep3.u7",
+        "title": {
+          "en": "Egypt and contemporary Arab issues",
+          "ar": "مصر وقضايا العالم العربي المعاصر",
+          "arz": "مصر وقضايا العالم العربي المعاصر"
+        },
+        "lessonCount": 13,
+        "lessons": [
+          {
+            "id": "history.prep3.u7.l1",
+            "title": {
+              "en": "The methods of colonialism and the revival of Arab nationalism",
+              "ar": "وسائل الاستعمار وإحياء القومية العربية",
+              "arz": "وسايل الاستعمار وإحياء القومية العربية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l2",
+            "title": {
+              "en": "The forms of Arab cooperation and the way to the Arab League",
+              "ar": "أشكال التقارب العربي والطريق إلى جامعة الدول العربية",
+              "arz": "أشكال التقارب العربي والطريق لجامعة الدول العربية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l3",
+            "title": {
+              "en": "The pact of 1945 and its weaknesses",
+              "ar": "ميثاق 1945 ومظاهر ضعفه",
+              "arz": "ميثاق 1945 ومظاهر ضعفه"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l4",
+            "title": {
+              "en": "Collective security in 1950 and the role of Egypt in Arab independence",
+              "ar": "الضمان الجماعي 1950 ودور مصر في استقلال البلاد العربية",
+              "arz": "الضمان الجماعي 1950 ودور مصر في استقلال البلاد العربية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l5",
+            "title": {
+              "en": "The Palestinian question from the beginning to 1948",
+              "ar": "القضية الفلسطينية من البداية إلى 1948",
+              "arz": "القضية الفلسطينية من البداية لـ1948"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l6",
+            "title": {
+              "en": "The war of 1948 and the Tripartite Aggression of 1956",
+              "ar": "حرب 1948 والعدوان الثلاثي 1956",
+              "arz": "حرب 1948 والعدوان الثلاثي 1956"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l7",
+            "title": {
+              "en": "The aggression of 1967: causes and results",
+              "ar": "عدوان 1967: الأسباب والنتائج",
+              "arz": "عدوان 1967: الأسباب والنتائج"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l8",
+            "title": {
+              "en": "Egypt after 1967: diplomacy, preparation and the war of attrition",
+              "ar": "مصر بعد 1967: الدبلوماسية والإعداد وحرب الاستنزاف",
+              "arz": "مصر بعد 1967: الدبلوماسية والإعداد وحرب الاستنزاف"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l9",
+            "title": {
+              "en": "The war of October 1973: the decision and the crossing",
+              "ar": "حرب أكتوبر 1973: القرار والعبور",
+              "arz": "حرب أكتوبر 1973: القرار والعبور"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l10",
+            "title": {
+              "en": "The stages of the battle of October 1973",
+              "ar": "مراحل معركة أكتوبر 1973",
+              "arz": "مراحل معركة أكتوبر 1973"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l11",
+            "title": {
+              "en": "The lessons of October and the results of the war",
+              "ar": "دروس أكتوبر ونتائج الحرب",
+              "arz": "دروس أكتوبر ونتائج الحرب"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l12",
+            "title": {
+              "en": "From the change of policy to the initiative of November 1977",
+              "ar": "من تغيير السياسة إلى مبادرة نوفمبر 1977",
+              "arz": "من تغيير السياسة لمبادرة نوفمبر 1977"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u7.l13",
+            "title": {
+              "en": "Camp David and the treaty of March 1979",
+              "ar": "كامب ديفيد ومعاهدة مارس 1979",
+              "arz": "كامب ديفيد ومعاهدة مارس 1979"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "history.prep3.u8",
+        "title": {
+          "en": "The revolutions of 2011 and 2013",
+          "ar": "ثورة 25 يناير 2011 و30 يونيو 2013",
+          "arz": "ثورة 25 يناير 2011 و30 يونيو 2013"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "history.prep3.u8.l1",
+            "title": {
+              "en": "The revolution of 25 January 2011",
+              "ar": "ثورة 25 يناير 2011",
+              "arz": "ثورة 25 يناير 2011"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u8.l2",
+            "title": {
+              "en": "After the departure of Mubarak: the transitional stage and the rule of Morsi",
+              "ar": "بعد تنحي مبارك: المرحلة الانتقالية وحكم مرسي",
+              "arz": "بعد تنحي مبارك: المرحلة الانتقالية وحكم مرسي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "history.prep3.u8.l3",
+            "title": {
+              "en": "The revolution of 30 June 2013 and the constitution of 2014",
+              "ar": "ثورة 30 يونيو 2013 ودستور 2014",
+              "arz": "ثورة 30 يونيو 2013 ودستور 2014"
+            },
+            "questions": 3
+          }
+        ]
+      }
+    ]
+  },
+  "missing": [
+    {
+      "item": "the forty five model exam questions at the end of the book are not lessons, though the facts they test appear inside the lessons",
+      "why": "printed matter that is not a lesson list",
+      "status": "read or known and deliberately not reproduced"
+    }
+  ],
+  "sourcesConsulted": [
+    "the book PDF named above, at the pages listed",
+    "the pack own page or heading notes kept while reading"
+  ],
+  "needsVerification": [
+    "figures, dates and values should be checked against the current print run before classroom use",
+    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review"
+  ],
+  "licence": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "teacherReviewed": false,
+  "teacherReviewNote": "no qualified teacher has reviewed this pack",
+  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
+  "scopeSummaryAr": "التاريخ للصف الثالث الثانوي، تغطي الكتاب كاملًا على مستوى المقاطع: اثنان وسبعون درسًا في ثمانية أبواب، كل درس مقطع مطبوع من الكتاب وبترتيبه، بما في ذلك المقاطع المطبوعة للقراءة فقط وصناديق الإثراء بجانب النص. قُرئت كل صفحة مطبوعة من المتن كصورة قبل الكتابة، فالتواريخ والأسماء والأرقام مأخوذة من الصفحات.",
+  "coverageGapAr": "لا يوجد مقطع مطبوع تبقّى بلا قراءة في المتن.",
+  "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
+  "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
+  "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
+  "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
+}

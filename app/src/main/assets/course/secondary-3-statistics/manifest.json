@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 1,
+ "packId": "eduquest.eg.secondary3.statistics.2026",
+ "packVersion": "2.0.0",
+ "region": "EG",
+ "curriculumId": "eduquest.eg.general-secondary-2026-2027.draft",
+ "academicYear": "2026/2027",
+ "stageId": "secondary",
+ "gradeIds": [
+  "secondary-3"
+ ],
+ "subjectIds": [
+  "statistics"
+ ],
+ "locales": [
+  "en",
+  "ar",
+  "arz"
+ ],
+ "minimumAppVersion": "0.1.0",
+ "publisher": "EDUQUEST",
+ "license": "UNCONFIRMED",
+ "contentReviewStatus": "draft",
+ "isSample": false,
+ "title": {
+  "en": "Statistics - Secondary 3",
+  "ar": "الإحصاء - الصف الثالث الثانوي",
+  "arz": "الإحصاء - تالتة ثانوي"
+ },
+ "notes": "Draft, original supplementary practice for the Secondary 3 statistics book. Source: Statistics_Arabic_Sec3.pdf in the Ministry library 2026/2027 Secondary 3 collection, all 148 pages read page by page. The pack follows the book own five units and fifteen lessons one for one, with the lesson titles aligned to the printed page heads, and three questions per lesson with one of them applying or calculating. All teaching text, tasks and questions are written by us and no textbook prose is reproduced. The standard normal table and the key-terms pages are read and named in coverage.json as not reproduced. Nothing here is Ministry-approved and no official alignment is claimed; the licence is unconfirmed and the content is draft, not reviewed by a teacher."
+}

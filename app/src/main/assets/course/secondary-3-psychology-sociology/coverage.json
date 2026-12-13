@@ -1,0 +1,120 @@
+{
+ "schemaVersion": 1,
+ "packId": "eduquest.eg.secondary3.psychology-sociology.2026",
+ "packVersion": "2.0.0",
+ "subject": "psychology",
+ "gradeId": "secondary-3",
+ "academicYear": "2026/2027",
+ "packTitle": {
+  "en": "Psychology and sociology - Secondary 3",
+  "ar": "علم النفس والاجتماع - الصف الثالث الثانوي",
+  "arz": "علم النفس والاجتماع - تالتة ثانوي"
+ },
+ "scopeSummary": "Psychology and sociology for Secondary 3, the whole volume. Part one is علم النفس: الذكاء والتعلم, النمو الإنساني, الشخصية وأساليب التوافق, 10 chapters. Part two is علم الاجتماع: النظرية والعمليات الاجتماعية, قضايا التنمية, قضايا مجتمعية, 11 chapters. Every printed chapter has its own lesson, in the book order, with the unit aims pages and the unit question sections read and recorded as not reproduced. The pack follows the page heads: part two unit one carries four chapters, including الظاهرة الاجتماعية, although the printed contents page lists only three. The two lessons the earlier version carried on unemployment and migration and on population and the environment were not chapters in the printed book and are gone; the closest printed chapters (التطرف, العولمة, قضايا التنمية) are covered in their place.",
+ "coverageLevel": "2 parts, 6 printed units, 21 chapter lessons, one for one with the printed chapters, three questions per lesson",
+ "sourceBook": {
+  "file": "Psychology_Sociology_Sec3.pdf",
+  "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+  "textLayer": "real text layer on every page; unit divider art and one blank page carry no text and were read as images",
+  "pdfPages": 121,
+  "pagesRead": "all 121 PDF pages",
+  "pagesNotRead": "none",
+  "method": "every page read as its own text from the page, page heads included; printed offset recorded; notes kept in sec3/notes/psych-pages.md",
+  "offset": "printed = PDF - 5 (PDF 30 prints 25, PDF 53 prints 48, PDF 78 prints 73)"
+ },
+ "covered": {
+  "units": 6,
+  "lessons": 21,
+  "questions": 63,
+  "questionDepth": "three questions per lesson: one on the idea the chapter teaches, one that applies or calculates with it, and one aimed at a mistake students actually make",
+  "unitList": [
+   {
+    "unit": "الوحدة الأولى: الذكاء والتعلم",
+    "lessons": [
+     "الذكاء الواحد والذكاءات المتعددة",
+     "نظريات التعلم وتطبيقاتها التربوية",
+     "مبادئ التعلم الجيد وأسس الاستذكار الفعال"
+    ]
+   },
+   {
+    "unit": "الوحدة الثانية: النمو الإنساني",
+    "lessons": [
+     "النمو: تعريفه ومبادئه والعوامل المؤثرة فيه",
+     "النمو في مرحلة الطفولة",
+     "النمو في مرحلة المراهقة"
+    ]
+   },
+   {
+    "unit": "الوحدة الثالثة: الشخصية وأساليب التوافق",
+    "lessons": [
+     "الشخصية",
+     "الاتجاهات والقيم",
+     "أساليب التوافق",
+     "أساليب حل الصراعات ومواجهة الإحباطات"
+    ]
+   },
+   {
+    "unit": "الوحدة الأولى: النظرية والعمليات الاجتماعية",
+    "lessons": [
+     "النظرية الاجتماعية: بناؤها ووظائفها",
+     "التفاعل الاجتماعي والعلاقات الاجتماعية",
+     "العمليات الاجتماعية",
+     "الظاهرة الاجتماعية"
+    ]
+   },
+   {
+    "unit": "الوحدة الثانية: قضايا التنمية",
+    "lessons": [
+     "علاقة علم الاجتماع بالعلوم الأخرى",
+     "الثقافة من منظور علم الاجتماع",
+     "ثقافة العمل التطوعي",
+     "ثقافة العمل الحر"
+    ]
+   },
+   {
+    "unit": "الوحدة الثالثة: قضايا مجتمعية",
+    "lessons": [
+     "توظيف البحوث الاجتماعية في خدمة قضايا التنمية",
+     "العولمة",
+     "التطرف"
+    ]
+   }
+  ]
+ },
+ "missing": [
+  {
+   "item": "the unit aims pages and the unit question sections",
+   "why": "they are aims and revision questions, not chapters with their own lesson list",
+   "status": "read on the pages and not reproduced"
+  },
+  {
+   "item": "the reference list at the end of the volume",
+   "why": "a bibliography",
+   "status": "read and not reproduced"
+  },
+  {
+   "item": "the earlier lessons on unemployment and migration and on population and the environment",
+   "why": "neither is a chapter in the printed book",
+   "status": "removed in this rebuild; the printed chapters التطرف, العولمة and قضايا التنمية carry those concerns instead"
+  }
+ ],
+ "sourcesConsulted": [
+  "Psychology_Sociology_Sec3.pdf, 121 pages, Ministry library 2026/2027 Secondary 3 Term 1 student book collection, read page by page with its text layer, printed page = PDF page minus 5"
+ ],
+ "needsVerification": [
+  "the Arabic and Egyptian Arabic renderings of the psychological and sociological terminology are ours and need a language review",
+  "a qualified teacher has not reviewed the pack"
+ ],
+ "licence": "UNCONFIRMED",
+ "contentReviewStatus": "draft",
+ "teacherReviewed": false,
+ "teacherReviewNote": "Draft. Not reviewed by a teacher.",
+ "officialAlignment": false,
+ "notOfficialTextbook": "This pack is original practice material. It is not approved by the Ministry of Education and is not officially aligned to the textbook.",
+ "scopeSummaryAr": "علم النفس وعلم الاجتماع للصف الثالث الثانوي، الكتاب كامل. فالقسم الأول علم النفس: الذكاء والتعلم، والنمو الإنساني، والشخصية وأساليب التوافق، عشرة فصول. والقسم الثاني علم الاجتماع: النظرية والعمليات الاجتماعية، وقضايا التنمية، وقضايا مجتمعية، أحد عشر فصلًا. ولكل فصل مطبوع درس مستقل بترتيب الكتاب، وقد قرئت صفحات أهداف الوحدات وأسئلة التقويم ويُذكر أنها لم تُعَد. وتتبع الباقة رؤوس الصفحات: فالوحدة الأولى من القسم الثاني تحمل أربعة فصول منها الظاهرة الاجتماعية، وإن كانت صفحة المحتويات تذكر ثلاثة فقط. والدرسان اللذان كانا في النسخة السابقة عن البطالة والهجرة وعن السكان والبيئة لم يكونا فصلين في الكتاب المطبوع وقد حُذفا، وتغطي مكانهما أقرب الفصول المطبوعة: التطرف، والعولمة، وقضايا التنمية.",
+ "coverageGapAr": "لم يُعد نقل صفحات الأهداف وأسئلة التقويم، وقد حُذف الدرسان اللذان لم يكونا فصلين مطبوعين، وتغطي مكانهما الفصول المطبوعة القريبة.",
+ "teacherReviewNoteAr": "مسودة. لم يراجعها معلم.",
+ "officialAlignmentAr": "لا ادعاء باعتماد الوزارة أو بمطابقة رسمية.",
+ "notOfficialTextbookAr": "هذه الباقة مادة تدريبية من إعدادنا، وليست معتمدة من وزارة التربية والتعليم وليست مطابقة رسمية للكتاب.",
+ "licenceNoteAr": "الترخيص غير مؤكد."
+}

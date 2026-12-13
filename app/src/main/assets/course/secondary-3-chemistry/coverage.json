@@ -1,0 +1,338 @@
+{
+ "schemaVersion": 1,
+ "packId": "eduquest.eg.secondary3.chemistry.2026",
+ "packVersion": "2.0.0",
+ "subject": "chemistry",
+ "gradeId": "secondary-3",
+ "academicYear": "2026/2027",
+ "packTitle": {
+  "en": "Chemistry - Secondary 3",
+  "ar": "الكيمياء - الصف الثالث الثانوي",
+  "arz": "الكيمياء - تالتة ثانوي"
+ },
+ "scopeSummary": "Chemistry for Secondary 3, the whole volume: العناصر الانتقالية, التحليل الكيميائي, الاتزان الكيميائي, الكيمياء الكهربية and الكيمياء العضوية. The book prints no numbered lesson scheme, so each lesson here is one of the printed sections of its باب, taken from the section heading on the page: the first transition series and the properties, extraction and alloys of its elements; qualitative and quantitative analysis; equilibrium, rate, the equilibrium constant and ionic equilibrium; galvanic cells, dry cells and accumulators, corrosion and electrolysis; and the organic sections from formulae and isomers through alkanes, alkenes, alkynes, benzene, alcohols and phenols, carboxylic acids and esters. Every text, task and question is ours; no textbook prose is reproduced.",
+ "coverageLevel": "5 units and 24 lessons, following the sections the book prints inside its five أبواب, three questions per lesson",
+ "sourceBook": {
+  "file": "Chemistry_Arabic_Sec3.pdf",
+  "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+  "textLayer": "none (image-only scan)",
+  "pdfPages": 188,
+  "pagesRead": "all 188 PDF pages",
+  "pagesNotRead": "none",
+  "method": "every page rendered at 150 dpi and OCR of the page itself read page by page; the contents page, the five part openers and the third باب opening pages were also read as images; notes kept in sec3/notes/chemistry-pages.md",
+  "offset": "printed = PDF - 2 at PDF 8 (prints 6) and at PDF 25 (prints 23); printed = PDF - 6 from the third باب onward (PDF 50 prints 44, PDF 53 prints 47, PDF 54 prints 48), so the offset shifts by four pages partway through the book"
+ },
+ "covered": {
+  "units": 5,
+  "lessons": 24,
+  "questions": 72,
+  "questionDepth": "three questions per lesson: one checks the idea the section teaches, one asks the student to apply or calculate with it, and one targets a mistake students actually make",
+  "unitList": [
+   {
+    "id": "chemistry.prep3.u1",
+    "title": {
+     "en": "Transition elements",
+     "ar": "العناصر الانتقالية",
+     "arz": "العناصر الانتقالية"
+    },
+    "lessonCount": 5,
+    "lessons": [
+     {
+      "id": "chemistry.prep3.u1.l1",
+      "title": {
+       "en": "The first transition series",
+       "ar": "السلسلة الانتقالية الأولى",
+       "arz": "السلسلة الانتقالية الأولى"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u1.l2",
+      "title": {
+       "en": "General properties of the first transition series",
+       "ar": "الخواص العامة لعناصر السلسلة الانتقالية الأولى",
+       "arz": "الخواص العامة لعناصر السلسلة الانتقالية الأولى"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u1.l3",
+      "title": {
+       "en": "Extraction of iron",
+       "ar": "استخلاص الحديد",
+       "arz": "استخلاص الحديد"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u1.l4",
+      "title": {
+       "en": "Alloys",
+       "ar": "السبائك",
+       "arz": "السبائك"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u1.l5",
+      "title": {
+       "en": "Properties of iron compounds",
+       "ar": "خواص مركبات الحديد",
+       "arz": "خواص مركبات الحديد"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "chemistry.prep3.u2",
+    "title": {
+     "en": "Chemical analysis",
+     "ar": "التحليل الكيميائي",
+     "arz": "التحليل الكيميائي"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "chemistry.prep3.u2.l1",
+      "title": {
+       "en": "Qualitative analysis",
+       "ar": "التحليل النوعي",
+       "arz": "التحليل النوعي"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u2.l2",
+      "title": {
+       "en": "Quantitative analysis",
+       "ar": "التحليل الكمي",
+       "arz": "التحليل الكمي"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "chemistry.prep3.u3",
+    "title": {
+     "en": "Chemical equilibrium",
+     "ar": "الاتزان الكيميائي",
+     "arz": "الاتزان الكيميائي"
+    },
+    "lessonCount": 4,
+    "lessons": [
+     {
+      "id": "chemistry.prep3.u3.l1",
+      "title": {
+       "en": "Chemical equilibrium",
+       "ar": "الاتزان الكيميائي",
+       "arz": "الاتزان الكيميائي"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u3.l2",
+      "title": {
+       "en": "Rate of reaction and the factors that change it",
+       "ar": "معدل التفاعل الكيميائي والعوامل المؤثرة فيه",
+       "arz": "معدل التفاعل والعوامل اللي بتغيّره"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u3.l3",
+      "title": {
+       "en": "The equilibrium constant and the law of mass action",
+       "ar": "ثابت الاتزان وقانون فعل الكتلة",
+       "arz": "ثابت الاتزان وقانون فعل الكتلة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u3.l4",
+      "title": {
+       "en": "Ionic equilibrium",
+       "ar": "الاتزان الأيوني",
+       "arz": "الاتزان الأيوني"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "chemistry.prep3.u4",
+    "title": {
+     "en": "Electrochemistry",
+     "ar": "الكيمياء الكهربية",
+     "arz": "الكيمياء الكهربية"
+    },
+    "lessonCount": 4,
+    "lessons": [
+     {
+      "id": "chemistry.prep3.u4.l1",
+      "title": {
+       "en": "Galvanic cells and the electrochemical series",
+       "ar": "الخلايا الجلفانية وسلسلة الجهود الكهربية",
+       "arz": "الخلايا الجلفانية وسلسلة الجهود الكهربية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u4.l2",
+      "title": {
+       "en": "Dry cells and accumulators",
+       "ar": "الخلايا الجافة والمراكم",
+       "arz": "الخلايا الجافة والمراكم"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u4.l3",
+      "title": {
+       "en": "Corrosion of metals and its protection",
+       "ar": "تآكل المعادن وحمايتها",
+       "arz": "تآكل المعادن وحمايتها"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u4.l4",
+      "title": {
+       "en": "Electrolytic cells and Faraday law",
+       "ar": "الخلايا الإلكتروليتية وقانون فاراداي",
+       "arz": "الخلايا الإلكتروليتية وقانون فاراداي"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "chemistry.prep3.u5",
+    "title": {
+     "en": "Organic chemistry",
+     "ar": "الكيمياء العضوية",
+     "arz": "الكيمياء العضوية"
+    },
+    "lessonCount": 9,
+    "lessons": [
+     {
+      "id": "chemistry.prep3.u5.l1",
+      "title": {
+       "en": "Introduction to organic chemistry",
+       "ar": "مدخل إلى الكيمياء العضوية",
+       "arz": "مدخل للكيمياء العضوية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u5.l2",
+      "title": {
+       "en": "Formulae and isomers",
+       "ar": "الصيغ والمتشكلات",
+       "arz": "الصيغ والمتشكلات"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u5.l3",
+      "title": {
+       "en": "Hydrocarbons and alkanes",
+       "ar": "الهيدروكربونات والألكانات",
+       "arz": "الهيدروكربونات والألكانات"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u5.l4",
+      "title": {
+       "en": "Alkenes",
+       "ar": "الألكينات",
+       "arz": "الألكينات"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u5.l5",
+      "title": {
+       "en": "Alkynes",
+       "ar": "الألكاينات",
+       "arz": "الألكاينات"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u5.l6",
+      "title": {
+       "en": "Aromatic hydrocarbons and benzene",
+       "ar": "الهيدروكربونات العطرية والبنزين",
+       "arz": "الهيدروكربونات العطرية والبنزين"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u5.l7",
+      "title": {
+       "en": "Alcohols and phenols",
+       "ar": "الكحولات والفينولات",
+       "arz": "الكحولات والفينولات"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u5.l8",
+      "title": {
+       "en": "Carboxylic acids",
+       "ar": "الأحماض الكربوكسيلية",
+       "arz": "الأحماض الكربوكسيلية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "chemistry.prep3.u5.l9",
+      "title": {
+       "en": "Esters",
+       "ar": "الأسترات",
+       "arz": "الأسترات"
+      },
+      "questions": 3
+     }
+    ]
+   }
+  ]
+ },
+ "missing": [
+  {
+   "item": "the تقويم assessment sections at the end of every باب",
+   "why": "printed assessment matter",
+   "status": "read and deliberately not reproduced"
+  },
+  {
+   "item": "the practical experiments and the figures",
+   "why": "printed practical matter",
+   "status": "read and deliberately not reproduced"
+  }
+ ],
+ "sourcesConsulted": [
+  "the book PDF named above, at the pages listed",
+  "the per-page read record kept while reading, under sec3/notes/"
+ ],
+ "needsVerification": [
+  "the section headings were read from the page own text (OCR) with the part openers and the third باب confirmed as images; a teacher should confirm each section title against the printed page",
+  "the printed offset shifts partway through the volume and is recorded per range",
+  "the Arabic and Egyptian Arabic renderings of the terminology are ours and need a language review",
+  "a qualified teacher has not reviewed the pack"
+ ],
+ "licence": "UNCONFIRMED",
+ "contentReviewStatus": "draft",
+ "teacherReviewed": false,
+ "teacherReviewNote": "no qualified teacher has reviewed this pack",
+ "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+ "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
+ "scopeSummaryAr": "الكيمياء للصف الثالث الثانوي، الكتاب كامل: العناصر الانتقالية، والتحليل الكيميائي، والاتزان الكيميائي، والكيمياء الكهربية، والكيمياء العضوية. والكتاب لا يطبع ترقيمًا للدروس، فكل درس هنا هو أحد أقسام الباب المطبوعة، مأخوذ من عنوان القسم على الصفحة: السلسلة الانتقالية الأولى وخواصها واستخلاصها وسبائكها، والتحليل النوعي والكمي، والاتزان ومعدل التفاعل وثابت الاتزان والاتزان الأيوني، والخلايا الجلفانية والجافة والمراكم والتآكل والتحليل الكهربي، وأقسام العضوية من الصيغ والمتشكلات إلى الألكانات والألكينات والألكاينات والبنزين والكحولات والفينولات والأحماض الكربوكسيلية والأسترات. وكل النصوص والأسئلة من عندنا، ولا ننقل نصًا من الكتاب.",
+ "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
+ "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
+ "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
+ "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
+ "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
+}

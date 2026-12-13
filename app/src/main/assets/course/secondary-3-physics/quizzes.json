@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "physics.prep3.u1.l1.quiz",
+  "lessonId": "physics.prep3.u1.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Two 6 ohm resistors in parallel give what equivalent resistance?",
+     "ar": "مقاومتان 6 أوم على التوازي تعطيان أي مقاومة مكافئة؟",
+     "arz": "مقاومتين 6 أوم على التوازي بيدّوا مقاومة مكافئة كام؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "3 ohm",
+       "ar": "3 أوم",
+       "arz": "3 أوم"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "12 ohm",
+       "ar": "12 أوم",
+       "arz": "12 أوم"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "6 ohm",
+       "ar": "6 أوم",
+       "arz": "6 أوم"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Two equal resistors in parallel give half of one, so 3 ohm.",
+     "ar": "مقاومتان متساويتان على التوازي تعطيان نصف إحداهما، أي 3 أوم.",
+     "arz": "مقاومتين متساويتين على التوازي بيدّوا نص واحدة، يعني 3 أوم."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A 4 ohm resistor carries 2 amperes. What is the potential difference across it?",
+     "ar": "مقاومة 4 أوم يمر بها تيار 2 أمبير. كم فرق الجهد عليها؟",
+     "arz": "مقاومة 4 أوم بيمر فيها تيار 2 أمبير. فرق الجهد عليها كام؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "8 volts",
+       "ar": "8 فولت",
+       "arz": "8 فولت"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "2 volts",
+       "ar": "2 فولت",
+       "arz": "2 فولت"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "0.5 volt",
+       "ar": "0.5 فولت",
+       "arz": "0.5 فولت"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Potential difference is current times resistance, so 2 times 4.",
+     "ar": "فرق الجهد هو التيار في المقاومة، أي 2 في 4.",
+     "arz": "فرق الجهد هو التيار في المقاومة، يعني 2 في 4."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student adds the parallel resistors as if they were in series. What is the slip?",
+     "ar": "يجمع طالب مقاومات التوازي كأنها على التوالي. أين الخطأ؟",
+     "arz": "طالب بيجمع مقاومات التوازي كأنها على التوالي. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Parallel resistances give a smaller equivalent, not a sum",
+       "ar": "مقاومات التوازي تعطي مكافئًا أصغر لا مجموعًا",
+       "arz": "مقاومات التوازي بتدي مكافئ أصغر مش مجموع"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Parallel resistances cannot be added at all",
+       "ar": "مقاومات التوازي لا تجمع أصلًا",
+       "arz": "مقاومات التوازي مش بتتجمع أصلاً"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Current is the same in every branch",
+       "ar": "التيار واحد في كل فرع",
+       "arz": "التيار واحد في كل فرع"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A parallel path adds routes, so the equivalent is below the smallest branch.",
+     "ar": "المسار المتوازي يضيف طرقًا، فالمكافئ أقل من أصغر فرع.",
+     "arz": "المسار المتوازي بيضيف طرق، فالمكافئ أقل من أصغر فرع."
+    }
+   }
+  ]
+ },
+ {
+  "id": "physics.prep3.u1.l2.quiz",
+  "lessonId": "physics.prep3.u1.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "When is the force on a current-carrying wire greatest?",
+     "ar": "متى تكون القوة على سلك يمر به تيار أعظم ما تكون؟",
+     "arz": "القوة على سلك فيه تيار بتكون أكبر ما تكون إمتى؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "When the wire is perpendicular to the field",
+       "ar": "حين يكون السلك عموديًا على المجال",
+       "arz": "لما السلك يكون عمودي على المجال"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "When the wire is parallel to the field",
+       "ar": "حين يكون السلك موازيًا للمجال",
+       "arz": "لما السلك يكون موازي للمجال"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "When the current is switched off",
+       "ar": "حين يُقطع التيار",
+       "arz": "لما التيار يتقطع"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The sine of the angle is one at right angles and zero when parallel.",
+     "ar": "جيب الزاوية واحد عند التعامد وصفر عند التوازي.",
+     "arz": "جيب الزاوية واحد عند التعامد وصفر عند التوازي."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A 0.2 metre wire carries 5 amperes across a 0.4 tesla field at right angles. What is the force?",
+     "ar": "سلك 0.2 متر يمر به 5 أمبير عموديًا على مجال 0.4 تسلا. كم القوة؟",
+     "arz": "سلك 0.2 متر فيه 5 أمبير عمودي على مجال 0.4 تسلا. القوة كام؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "0.4 newton",
+       "ar": "0.4 نيوتن",
+       "arz": "0.4 نيوتن"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "4 newton",
+       "ar": "4 نيوتن",
+       "arz": "4 نيوتن"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "0.04 newton",
+       "ar": "0.04 نيوتن",
+       "arz": "0.04 نيوتن"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Force is flux density times current times length, so 0.4 times 5 times 0.2.",
+     "ar": "القوة هي كثافة الفيض في التيار في الطول، أي 0.4 في 5 في 0.2.",
+     "arz": "القوة هي كثافة الفيض في التيار في الطول، يعني 0.4 في 5 في 0.2."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student reverses the current and expects a double force. What is the slip?",
+     "ar": "يعكس طالب التيار ويتوقع قوة مضاعفة. أين الخطأ؟",
+     "arz": "طالب بيعكس التيار وبيتوقع قوة مضاعفة. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Reversing the current reverses the direction, not the size",
+       "ar": "عكس التيار يعكس الاتجاه لا المقدار",
+       "arz": "عكس التيار بيعكس الاتجاه مش المقدار"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The force disappears",
+       "ar": "القوة تختفي",
+       "arz": "القوة بتختفي"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The field doubles",
+       "ar": "المجال يتضاعف",
+       "arz": "المجال بيتضاعف"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Direction is set by the sense of the current; magnitude is set by the three quantities.",
+     "ar": "الاتجاه يحدده اتجاه التيار، والمقدار تحدده الكميات الثلاث.",
+     "arz": "الاتجاه بيحدده اتجاه التيار، والمقدار بتحدده الكميات التلاتة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "physics.prep3.u1.l3.quiz",
+  "lessonId": "physics.prep3.u1.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does the induced electromotive force depend on?",
+     "ar": "على أي شيء تتوقف القوة الدافعة المستحثة؟",
+     "arz": "القوة الدافعة المستحثة بتتوقف على إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The rate of change of flux",
+       "ar": "معدل تغير الفيض",
+       "arz": "معدل تغير الفيض"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The total flux only",
+       "ar": "الفيض الكلي فقط",
+       "arz": "الفيض الكلي بس"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The resistance of the coil only",
+       "ar": "مقاومة الملف فقط",
+       "arz": "مقاومة الملف بس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Faraday law ties the induced force to the rate, not the amount.",
+     "ar": "قانون فاراداي يربط القوة المستحثة بالمعدل لا بالمقدار.",
+     "arz": "قانون فاراداي بيربط القوة المستحثة بالمعدل مش بالمقدار."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A magnet approaches a coil. Which way does the induced current act?",
+     "ar": "يقترب مغناطيس من ملف. في أي اتجاه يعمل التيار المستحث؟",
+     "arz": "مغناطيس بيقرب من ملف. التيار المستحث بيعمل في أنهي اتجاه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It opposes the approach",
+       "ar": "يعارض الاقتراب",
+       "arz": "بيعارض الاقتراب"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It helps the approach",
+       "ar": "يساعد الاقتراب",
+       "arz": "بيساعد الاقتراب"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It has no direction",
+       "ar": "ليس له اتجاه",
+       "arz": "ملوش اتجاه"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Lenz law makes the induced field oppose the change that caused it.",
+     "ar": "قانون لنز يجعل المجال المستحث يعارض التغير الذي أنتجه.",
+     "arz": "قانون لنز بيخلي المجال المستحث يعارض التغير اللي عمله."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: pushing the magnet faster gives the same force for longer. What is the slip?",
+     "ar": "يكتب طالب: دفع المغناطيس أسرع يعطي القوة نفسها لمدة أطول. أين الخطأ؟",
+     "arz": "طالب كتب: دفع المغناطيس أسرع بيدي نفس القوة لمدة أطول. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Faster change gives a larger force for a shorter time",
+       "ar": "التغير الأسرع يعطي قوة أكبر لزمن أقصر",
+       "arz": "التغير الأسرع بيدي قوة أكبر لوقت أقصر"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The force does not depend on speed",
+       "ar": "القوة لا تعتمد على السرعة",
+       "arz": "القوة مش بتعتمد على السرعة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The force falls to zero",
+       "ar": "القوة تصير صفرًا",
+       "arz": "القوة بتبقى صفر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The induced force tracks the rate, so a quicker push raises it and shortens it.",
+     "ar": "القوة المستحثة تتبع المعدل، فالدفع الأسرع يرفعها ويقصرها.",
+     "arz": "القوة المستحثة بتتبع المعدل، فالدفع الأسرع بيرفعها وبيقصرها."
+    }
+   }
+  ]
+ },
+ {
+  "id": "physics.prep3.u1.l4.quiz",
+  "lessonId": "physics.prep3.u1.l4",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What happens to capacitive reactance as frequency rises?",
+     "ar": "ماذا يحدث للمفاعلة السعوية بارتفاع التردد؟",
+     "arz": "المفاعلة السعوية بيحصل لها إيه لما التردد يعلى؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It falls",
+       "ar": "تنخفض",
+       "arz": "بتقل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It rises",
+       "ar": "ترتفع",
+       "arz": "بتزيد"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It stays constant",
+       "ar": "تبقى ثابتة",
+       "arz": "بتفضل ثابتة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Capacitive reactance is inversely proportional to frequency.",
+     "ar": "المفاعلة السعوية تتناسب عكسيًا مع التردد.",
+     "arz": "المفاعلة السعوية بتتناسب عكسي مع التردد."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "At resonance, what is the impedance of a series circuit?",
+     "ar": "عند الرنين، ما معاوقة الدائرة على التوالي؟",
+     "arz": "عند الرنين، معاوقة الدايرة على التوالي كام؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The resistance alone",
+       "ar": "المقاومة وحدها",
+       "arz": "المقاومة بس"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Zero always",
+       "ar": "صفر دائمًا",
+       "arz": "صفر دايمًا"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The sum of both reactances",
+       "ar": "مجموع المفاعلتين",
+       "arz": "مجموع المفاعلتين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The reactances cancel, so only resistance remains.",
+     "ar": "تتلاشى المفاعلتان فتبقى المقاومة وحدها.",
+     "arz": "المفاعلتين بيتلاشوا فبتفضل المقاومة بس."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: current is largest when impedance is largest. What is the slip?",
+     "ar": "يكتب طالب: التيار أكبر عندما تكون المعاوقة أكبر. أين الخطأ؟",
+     "arz": "طالب كتب: التيار أكبر لما المعاوقة أكبر. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Current and impedance are inversely related",
+       "ar": "التيار والمعاوقة علاقة عكسية",
+       "arz": "التيار والمعاوقة علاقة عكسية"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Current does not depend on impedance",
+       "ar": "التيار لا يعتمد على المعاوقة",
+       "arz": "التيار مش بيعتمد على المعاوقة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Impedance is always zero",
+       "ar": "المعاوقة دائمًا صفر",
+       "arz": "المعاوقة دايمًا صفر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "For a fixed source, current is the voltage divided by impedance.",
+     "ar": "لمصدر ثابت، التيار هو الجهد مقسومًا على المعاوقة.",
+     "arz": "لمصدر ثابت، التيار هو الجهد على المعاوقة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "physics.prep3.u2.l1.quiz",
+  "lessonId": "physics.prep3.u2.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What decides whether electrons are emitted from a metal surface?",
+     "ar": "ما الذي يحدد انبعاث الإلكترونات من سطح معدني؟",
+     "arz": "إيه اللي بيحدد انبعاث الإلكترونات من سطح معدن؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The frequency of the light against the threshold",
+       "ar": "تردد الضوء مقابل التردد الحدي",
+       "arz": "تردد النور مقابل التردد الحدي"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The intensity of the light",
+       "ar": "شدة الضوء",
+       "arz": "شدة النور"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The area of the surface",
+       "ar": "مساحة السطح",
+       "arz": "مساحة السطح"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A single photon must carry enough energy, and that depends on frequency.",
+     "ar": "يجب أن يحمل الفوتون الواحد طاقة كافية، وهذا يعتمد على التردد.",
+     "arz": "الفوتون الواحد لازم يشيل طاقة كفاية، وده بيعتمد على التردد."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A photon has twice the frequency of another. How does its energy compare?",
+     "ar": "فوتون تردده ضعف تردد آخر. كيف تقارن طاقته بطاقته؟",
+     "arz": "فوتون تردده ضعف التاني. طاقته مقارنة بيه إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Twice as much",
+       "ar": "ضعفها",
+       "arz": "ضعفها"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The same",
+       "ar": "مثلها",
+       "arz": "زيها"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Four times as much",
+       "ar": "أربعة أضعافها",
+       "arz": "أربع أضعافها"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Photon energy is proportional to frequency through the Planck constant.",
+     "ar": "طاقة الفوتون تتناسب طرديًا مع التردد عبر ثابت بلانك.",
+     "arz": "طاقة الفوتون بتتناسب طردي مع التردد عن طريق ثابت بلانك."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: brighter light gives faster electrons at any frequency. What is the slip?",
+     "ar": "يكتب طالب: الضوء الأشد يعطي إلكترونات أسرع عند أي تردد. أين الخطأ؟",
+     "arz": "طالب كتب: النور الأشد بيدي إلكترونات أسرع عند أي تردد. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Below the threshold no electrons leave, however bright the light",
+       "ar": "تحت التردد الحدي لا تخرج إلكترونات مهما كان الضوء ساطعًا",
+       "arz": "تحت التردد الحدي مفيش إلكترونات بتخرج مهما النور كان ساطع"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Bright light has no photons",
+       "ar": "الضوء الساطع بلا فوتونات",
+       "arz": "النور الساطع مفيش فيه فوتونات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Electrons always leave",
+       "ar": "الإلكترونات تخرج دائمًا",
+       "arz": "الإلكترونات بتخرج دايمًا"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Each photon below the threshold is too weak, and brightness only adds weak photons.",
+     "ar": "كل فوتون تحت الحد ضعيف، والسطوع يضيف فوتونات ضعيفة فقط.",
+     "arz": "كل فوتون تحت الحد ضعيف، والسطوع بيضيف فوتونات ضعيفة بس."
+    }
+   }
+  ]
+ },
+ {
+  "id": "physics.prep3.u2.l2.quiz",
+  "lessonId": "physics.prep3.u2.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does one line in an atomic spectrum measure?",
+     "ar": "ما الذي يقيسه خط واحد في الطيف الذري؟",
+     "arz": "الخط الواحد في الطيف الذري بيقيس إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The energy difference between two levels",
+       "ar": "فرق الطاقة بين مستويين",
+       "arz": "فرق الطاقة بين مستويين"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The energy of one level only",
+       "ar": "طاقة مستوى واحد فقط",
+       "arz": "طاقة مستوى واحد بس"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The mass of the atom",
+       "ar": "كتلة الذرة",
+       "arz": "كتلة الذرة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A transition connects two levels, so the photon carries their difference.",
+     "ar": "الانتقال يربط مستويين، فالفوتون يحمل فرقهما.",
+     "arz": "الانتقال بيربط مستويين، فالفوتون شايل فرقهم."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which hydrogen series carries the visible lines?",
+     "ar": "أي سلسلة هيدروجين تحمل الخطوط المرئية؟",
+     "arz": "أنهي سلسلة هيدروجين شايلة الخطوط المرئية؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Balmer",
+       "ar": "بالمر",
+       "arz": "بالمر"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Lyman",
+       "ar": "ليمان",
+       "arz": "ليمان"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Paschen",
+       "ar": "باشن",
+       "arz": "باشن"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Balmer lines end at the second level and fall in the visible range.",
+     "ar": "خطوط بالمر تنتهي عند المستوى الثاني وتقع في المدى المرئي.",
+     "arz": "خطوط بالمر بتنتهي عند المستوى التاني وبتقع في المدى المرئي."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: the lines show the levels a gas contains. What is the slip?",
+     "ar": "يكتب طالب: الخطوط تبين المستويات التي يحتويها الغاز. أين الخطأ؟",
+     "arz": "طالب كتب: الخطوط بتبيّن المستويات اللي الغاز فيه. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The lines show differences between levels, not the levels themselves",
+       "ar": "الخطوط تبين فروقًا بين المستويات لا المستويات نفسها",
+       "arz": "الخطوط بتبيّن فروق بين المستويات مش المستويات نفسها"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The lines show nothing",
+       "ar": "الخطوط لا تبين شيئًا",
+       "arz": "الخطوط مبتوضّحش حاجة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The lines come from the container",
+       "ar": "الخطوط تأتي من الوعاء",
+       "arz": "الخطوط بتيجي من الوعاء"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Only differences appear as photons; the levels have to be inferred from them.",
+     "ar": "لا تظهر الفروق فقط كفوتونات، والمستويات تُستنتج منها.",
+     "arz": "الفروق بس بتظهر كفوتونات، والمستويات بتتستنتج منها."
+    }
+   }
+  ]
+ },
+ {
+  "id": "physics.prep3.u2.l3.quiz",
+  "lessonId": "physics.prep3.u2.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is population inversion?",
+     "ar": "ما الانقلاب السكاني؟",
+     "arz": "الانقلاب السكاني إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "More atoms in the upper level than the lower",
+       "ar": "ذرات أكثر في المستوى الأعلى من الأسفل",
+       "arz": "ذرات أكتر في المستوى الأعلى من الأسفل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Equal numbers in both levels",
+       "ar": "أعداد متساوية في المستويين",
+       "arz": "أعداد متساوية في المستويين"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "No atoms in the upper level",
+       "ar": "لا ذرات في المستوى الأعلى",
+       "arz": "مفيش ذرات في المستوى الأعلى"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Inversion is the crowding of the upper level that makes emission outrun absorption.",
+     "ar": "الانقلاب هو ازدحام المستوى الأعلى الذي يجعل الانبعاث يسبق الامتصاص.",
+     "arz": "الانقلاب هو ازدحام المستوى الأعلى اللي بيخلي الانبعاث يسبق الامتصاص."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Laser light is described as coherent. What does that mean?",
+     "ar": "يوصف ضوء الليزر بأنه مترابط. ماذا يعني ذلك؟",
+     "arz": "نور الليزر بيتوصف إنه مترابط. ده معناه إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Its waves keep one phase and one wavelength",
+       "ar": "أمواجه تحفظ طورًا واحدًا وطولًا موجيًا واحدًا",
+       "arz": "أمواجه بتحفظ طور واحد وطول موجي واحد"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It carries no energy",
+       "ar": "لا يحمل طاقة",
+       "arz": "مش بيشيل طاقة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It spreads in all directions",
+       "ar": "ينتشر في كل الاتجاهات",
+       "arz": "بينتشر في كل الاتجاهات"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Coherence is phase agreement, which ordinary sources lose.",
+     "ar": "الترابط توافق الأطوار، والأوساط العادية تفقده.",
+     "arz": "الترابط توافق الأطوار، والأوساط العادية بتفقده."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: the mirrors make the light brighter. What is the slip?",
+     "ar": "يكتب طالب: المرايا تجعل الضوء أكثر سطوعًا. أين الخطأ؟",
+     "arz": "طالب كتب: المرايا بتخلي النور أسطع. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The mirrors return the light through the medium so emission builds up",
+       "ar": "المرايا تعيد الضوء عبر الوسط فيتراكم الانبعاث",
+       "arz": "المرايا بترجّع النور في الوسط فبيتراكم الانبعاث"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Mirrors block the light",
+       "ar": "المرايا تحجب الضوء",
+       "arz": "المرايا بتحجب النور"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Mirrors change the wavelength",
+       "ar": "المرايا تغير الطول الموجي",
+       "arz": "المرايا بتغيّر الطول الموجي"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The cavity keeps photons inside to trigger more emission, which is gain, not mere brightness.",
+     "ar": "يحفظ التجويف الفوتونات داخله لتحفيز انبعاث أكثر، وهذا تكبير لا سطوع مجرد.",
+     "arz": "التجويف بيحفظ الفوتونات جواه لتحفيز انبعاث أكتر، وده تكبير مش سطوع مجرد."
+    }
+   }
+  ]
+ },
+ {
+  "id": "physics.prep3.u2.l4.quiz",
+  "lessonId": "physics.prep3.u2.l4",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does a five-valent dopant provide?",
+     "ar": "ماذا يوفر عنصر التشويب الخماسي التكافؤ؟",
+     "arz": "عنصر التشويب الخماسي التكافؤ بيوفر إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Free electrons",
+       "ar": "إلكترونات حرة",
+       "arz": "إلكترونات حرة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Holes",
+       "ar": "فجوات",
+       "arz": "فجوات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Neutrons",
+       "ar": "نيوترونات",
+       "arz": "نيوترونات"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Five valence electrons leave one unpaired and free to move.",
+     "ar": "خمسة إلكترونات تكافؤ تترك واحدًا غير مرتبط حر الحركة.",
+     "arz": "خمسة إلكترونات تكافؤ بتسيب واحد مش مرتبط وبيتحرك حر."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A diode conducts in one direction. Why?",
+     "ar": "تمرر الوصلة الثنائية التيار في اتجاه واحد. لماذا؟",
+     "arz": "الوصلة الثنائية بتمرر التيار في اتجاه واحد. ليه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The junction barrier widens in one polarity and narrows in the other",
+       "ar": "حاجز الوصلة يتسع في قطبية ويضيق في الأخرى",
+       "arz": "حاجز الوصلة بيتوسع في قطبية وبيضيق في التانية"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It has no electrons",
+       "ar": "ليس فيها إلكترونات",
+       "arz": "مفيش فيها إلكترونات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It melts in reverse",
+       "ar": "تنصهر عند العكس",
+       "arz": "بتسيح عند العكس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Forward bias narrows the barrier and reverse bias widens it.",
+     "ar": "الانحياز الأمامي يضيق الحاجز والعكسي يوسعه.",
+     "arz": "الانحياز الأمامي بيضيّق الحاجز والعكسي بيوسعه."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: doped silicon becomes charged. What is the slip?",
+     "ar": "يكتب طالب: يصير السيليكون المشوب مشحونًا. أين الخطأ؟",
+     "arz": "طالب كتب: السيليكون المشوب بيبقى مشحون. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Doping adds carriers while the material stays neutral",
+       "ar": "التشويب يضيف حاملات ويبقى المادة متعادلًا",
+       "arz": "التشويب بيضيف حاملات والمادة بتفضل متعادلة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Silicon cannot be doped",
+       "ar": "السيليكون لا يشوب",
+       "arz": "السيليكون مش بيتشوب"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Charges do not exist in solids",
+       "ar": "الشحنات لا توجد في الأجسام الصلبة",
+       "arz": "الشحنات مش موجودة في الأجسام الصلبة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Each added atom brings its own nucleus, so the net charge stays zero.",
+     "ar": "كل ذرة مضافة تجلب نواتها، فتبقى الشحنة الكلية صفرًا.",
+     "arz": "كل ذرة مضافة بتجيب نواتها، فالشحنة الكلية بتفضل صفر."
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,932 @@
+[
+ {
+  "id": "statistics.prep3.u1.l1",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u1",
+  "sortOrder": 1,
+  "title": {
+   "en": "Correlation",
+   "ar": "الارتباط",
+   "arz": "الارتباط"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read a scatter diagram and interpret a correlation coefficient."
+   ],
+   "ar": [
+    "يقرأ شكل الانتشار ويفسر معامل الارتباط."
+   ],
+   "arz": [
+    "يقرأ شكل الانتشار ويفسّر معامل الارتباط."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Correlation describes the strength and direction of a linear relation between two variables. The scatter diagram shows the direction first: points rising to the right mean positive correlation, falling means negative, and a cloud with no trend means none. The Pearson coefficient r measures it on a scale from -1 to 1, where the sign gives the direction and the size gives the strength; r near zero means no linear relation, not no relation at all.",
+     "ar": "يصف الارتباط قوة العلاقة الخطية بين متغيرين واتجاهها. ويبين شكل الانتشار الاتجاه أولًا: صعود النقاط إلى اليمين ارتباط طردي، وانحدارها ارتباط عكسي، وتشتت بلا اتجاه يعني انعدام الارتباط. ويقيس معامل بيرسون r ذلك على مقياس من -1 إلى 1، حيث تدل الإشارة على الاتجاه والقيمة المطلقة على القوة؛ و r القريب من الصفر يعني انعدام العلاقة الخطية لا انعدام العلاقة كلها.",
+     "arz": "الارتباط بيوصف قوة العلاقة الخطية بين متغيرين واتجاهها. وشكل الانتشار بيوضّح الاتجاه الأول: النقط طالعة لليمين ارتباط طردي، ونازلة ارتباط عكسي، ومتشتتة من غير اتجاه يعني مفيش ارتباط. ومعامل بيرسون r بيقيس ده على مقياس من -1 لـ 1، والإشارة بتدل على الاتجاه والقيمة بتدل على القوة؛ و r القريب من الصفر معناه مفيش علاقة خطية مش مفيش علاقة خالص."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take the scatter diagram of height and mass for ten students, state the direction, then estimate whether r is closer to 0.9, 0.3 or -0.8 and say why.",
+     "ar": "خُذ شكل انتشار للطول والكتلة لعشرة طلاب، واذكر الاتجاه، ثم قدّر هل r أقرب إلى 0.9 أم 0.3 أم -0.8 ولماذا.",
+     "arz": "خُد شكل انتشار للطول والوزن لعشرة طلاب، واذكر الاتجاه، وبعدين قدّر r أقرب لـ 0.9 ولا 0.3 ولا -0.8 وليه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The sign gives the direction and the size near one gives the strength.",
+     "ar": "الإشارة تحدد الاتجاه والقيمة القريبة من الواحد تحدد القوة.",
+     "arz": "الإشارة بتحدد الاتجاه والقيمة القريبة من الواحد بتحدد القوة."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u1.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u1.l2",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u1",
+  "sortOrder": 2,
+  "title": {
+   "en": "Regression",
+   "ar": "الانحدار",
+   "arz": "الانحدار"
+  },
+  "learningObjectives": {
+   "en": [
+    "Use the regression line to predict and to judge the prediction."
+   ],
+   "ar": [
+    "يستخدم خط الانحدار للتنبؤ ويحكم على التنبؤ."
+   ],
+   "arz": [
+    "بيستخدم خط الانحدار في التنبؤ ويحكم على التنبؤ."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The regression line of y on x is written y = a + b x, where b is the slope, the change in y for one unit of x, and a is the intercept. The line is fitted by least squares, so it passes through the point of the two means. A prediction inside the observed range of x is reasonable; a prediction far outside it is extrapolation and may be wrong even when r is strong.",
+     "ar": "يُكتب خط انحدار y على x على الصورة y = a + b x، حيث b الميل أي مقدار تغير y لوحدة واحدة في x، و a الجزء المقطوع. ويُقدَّر الخط بطريقة المربعات الصغرى، فيمر بنقطة المتوسطين. والتنبؤ داخل مدى قيم x المشاهدة معقول، أما التنبؤ بعيدًا خارجها فاستقراء قد يخطئ ولو كان r قويًا.",
+     "arz": "خط انحدار y على x بيتكتب على الصورة y = a + b x، و b هو الميل يعني تغير y لوحدة في x، و a الجزء المقطوع. والخط بيتقدّر بالمربعات الصغرى، فبيمر بنقطة المتوسطين. والتنبؤ جوه مدى قيم x اللي اتشوفت معقول، أما التنبؤ برّه بمسافة فاستقراء وممكن يغلط حتى لو r قوي."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A line gives y = 12 + 3x for a study of hours and marks. Predict the mark for 4 hours, then say why a prediction for 40 hours should not be trusted.",
+     "ar": "خط يعطي y = 12 + 3x في دراسة بين ساعات المراجعة والدرجة. تنبأ بدرجة من يراجع أربع ساعات، ثم بيّن لماذا لا يُوثق بالتنبؤ عند أربعين ساعة.",
+     "arz": "خط بيدّي y = 12 + 3x في دراسة بين ساعات المراجعة والدرجة. تنبأ بدرجة اللي بيراجع أربع ساعات، وبعدين بيّن ليه مش نثق في التنبؤ عند أربعين ساعة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The slope is the rate of change of y with x.",
+     "ar": "الميل هو معدل تغيّر y بتغيّر x.",
+     "arz": "الميل هو معدل تغير y مع x."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u1.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u2.l1",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u2",
+  "sortOrder": 1,
+  "title": {
+   "en": "Displaying data with the stem and leaf method",
+   "ar": "عرض وتمثيل البيانات باستخدام طريقة الساق والأوراق",
+   "arz": "عرض وتمثيل البيانات بطريقة الساق والأوراق"
+  },
+  "learningObjectives": {
+   "en": [
+    "Build a stem and leaf display and read its shape."
+   ],
+   "ar": [
+    "ينشئ عرض الساق والأوراق ويقرأ شكله."
+   ],
+   "arz": [
+    "يعمل عرض الساق والأوراق ويقرأ شكله."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A stem and leaf display keeps every value while showing the shape: the stem is the leading digit and the leaf is the last digit, so the display is ordered leaves after a sorted stem. Unlike a histogram it keeps the original numbers, so the median can be read by counting to the middle leaf. Back to back displays compare two groups on one set of stems.",
+     "ar": "يحفظ عرض الساق والأوراق كل قيمة مع إظهار الشكل: الساق هو الرقم أو الأرقام الأولى والورقة الرقم الأخير، فترتب الأوراق بعد ترتيب السيقان. وهو بخلاف المدرج التكراري يحفظ الأعداد الأصلية، فيُقرأ الوسيط بالعد إلى الورقة الوسطى. ويقارن العرض المتقابل مجموعتين على سيقان واحدة.",
+     "arz": "عرض الساق والأوراق بيحفظ كل قيمة وبيوضّح الشكل: الساق هو الرقم أو الأرقام الأولى والورقة الرقم الأخير، فبترتب الورق بعد ترتيب السيقان. وهو غير المدرج التكراري بيحفظ الأعداد الأصلية، فالوسيط بيتقرأ بالعد لحد الورقة الوسطى. والعرض المتقابل بيقارن مجموعتين على نفس السيقان."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Build a stem and leaf display for these marks: 42, 45, 51, 53, 58, 61, 64, 67, 72. Then find the median from the display.",
+     "ar": "أنشئ عرض ساق وأوراق لهذه الدرجات: 42، 45، 51، 53، 58، 61، 64، 67، 72. ثم أوجد الوسيط من العرض.",
+     "arz": "اعمل عرض ساق وأوراق للدرجات دي: 42، 45، 51، 53، 58، 61، 64، 67، 72. وبعدين لاقي الوسيط من العرض."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Each original value appears as a leaf, so exact values survive.",
+     "ar": "كل قيمة أصلية تظهر ورقة، فتبقى القيم الدقيقة محفوظة.",
+     "arz": "كل قيمة أصلية بتظهر ورقة، فالقيم الدقيقة بتفضل محفوظة."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u2.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u2.l2",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u2",
+  "sortOrder": 2,
+  "title": {
+   "en": "Quartiles and their graphs",
+   "ar": "الرباعيات وتمثيلها بيانيًا",
+   "arz": "الرباعيات وتمثيلها بيانيًا"
+  },
+  "learningObjectives": {
+   "en": [
+    "Find the quartiles and draw a box plot."
+   ],
+   "ar": [
+    "يوجد الرباعيات ويرسم صندوقًا بيانيًا."
+   ],
+   "arz": [
+    "يلاقي الرباعيات ويرسم صندوق بياني."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The quartiles divide ordered data into four parts: the first quartile leaves a quarter below it, the second is the median, and the third leaves three quarters below it. A box plot draws the box from the first to the third quartile with a line at the median, and whiskers reaching the smallest and largest values that are not outliers. It shows spread and skewness at a glance.",
+     "ar": "تقسم الرباعيات البيانات المرتبة إلى أربعة أجزاء: الربيع الأول يترك ربعه تحته، والثاني هو الوسيط، والثالث يترك ثلاثة أرباع تحته. ويرسم الصندوق البياني من الربيع الأول إلى الثالث مع خط عند الوسيط، وطرفان يصلان إلى أصغر وأكبر قيمة غير شاذة. ويظهر الانتشار والالتواء بنظرة واحدة.",
+     "arz": "الرباعيات بتقسم البيانات المرتبة لأربع أجزاء: الربيع الأول بيسيب ربع تحته، والتاني هو الوسيط، والتالت بيسيب تلات أرباع تحته. والصندوق البياني بيترسم من الربيع الأول للتالت ومعاه خط عند الوسيط، وطرفين بيوصلوا لأصغر وأكبر قيمة مش شاذة. وبيوضّح الانتشار والالتواء بنظرة واحدة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "For the data 3, 5, 7, 8, 10, 12, 15, 18, find the three quartiles and draw the box plot, then describe the shape.",
+     "ar": "للبيانات 3، 5، 7، 8، 10، 12، 15، 18، أوجد الرباعيات الثلاث وارسم الصندوق البياني، ثم صف الشكل.",
+     "arz": "للبيانات 3، 5، 7، 8، 10، 12، 15، 18، لاقي التلات رباعيات وارسم الصندوق البياني، وبعدين اوصف الشكل."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The box spans the interquartile range, which holds the middle half.",
+     "ar": "الصندوق يمتد على المدى الربيعي الذي يحوي النصف الأوسط.",
+     "arz": "الصندوق بيمتد على المدى الربيعي اللي فيه النص الأوسط."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u2.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u2.l3",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u2",
+  "sortOrder": 3,
+  "title": {
+   "en": "The semi-interquartile range",
+   "ar": "نصف المدى الربيعي",
+   "arz": "نصف المدى الربيعي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Compute it and use it to compare spread."
+   ],
+   "ar": [
+    "يحسبه ويستخدمه لمقارنة التشتت."
+   ],
+   "arz": [
+    "بيحسبه وبيستخدمه لمقارنة التشتت."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The semi-interquartile range is half the distance between the third and first quartiles, so it measures the spread of the middle half of the data and ignores extreme values. A small value means the middle half is close together; a large one means it is spread out. Because it ignores the extremes it is useful when the data contain outliers, where the ordinary range is misleading.",
+     "ar": "نصف المدى الربيعي هو نصف المسافة بين الربيع الثالث والأول، فيقيس تشتت النصف الأوسط من البيانات ويتجاهل القيم المتطرفة. والقيمة الصغيرة تعني تقارب النصف الأوسط، والكبيرة تعني انتشاره. ولأنه يتجاهل الأطراف فهو مفيد حين تشتمل البيانات على قيم شاذة يضللها فيها المدى العادي.",
+     "arz": "نصف المدى الربيعي هو نص المسافة بين الربيع التالت والأول، فبيقيس تشتت النص الأوسط من البيانات وبيتجاهل القيم المتطرفة. والقيمة الصغيرة معناها النص الأوسط قريب، والكبيرة معناها منتشر. ولأنه بيتجاهل الأطراف فهو مفيد لما البيانات فيها قيم شاذة المدى العادي بيضللها فيها."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Two classes have the same range but different semi-interquartile ranges. Write one sentence on what that tells you about the two classes.",
+     "ar": "فصلان لهما المدى نفسه لكن نصف المدى الربيعي مختلف. اكتب جملة عمّا يخبرك به ذلك عن الفصلين.",
+     "arz": "فصلين المدى بتاعهم واحد بس نص المدى الربيعي مختلف. اكتب جملة عن اللي ده بيقولك عن الفصلين."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "It is built from quartiles, so the extremes do not affect it.",
+     "ar": "يُبنى من الرباعيات فلا تؤثر فيه الأطراف.",
+     "arz": "بيتبني من الرباعيات فالأطراف مش بتأثر فيه."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u2.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u3.l1",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u3",
+  "sortOrder": 1,
+  "title": {
+   "en": "Calculating probability",
+   "ar": "حساب الاحتمال",
+   "arz": "حساب الاحتمال"
+  },
+  "learningObjectives": {
+   "en": [
+    "Compute probabilities from a sample space."
+   ],
+   "ar": [
+    "يحسب الاحتمالات من فضاء العينة."
+   ],
+   "arz": [
+    "بيحسب الاحتمالات من فضاء العينة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Probability is the number of favourable outcomes divided by the number of equally likely outcomes in the sample space. Every probability lies between 0 and 1, the sum over all outcomes is 1, and the probability of the complement is 1 minus the probability of the event. For two events, P of A union B equals P of A plus P of B minus P of A intersection B.",
+     "ar": "الاحتمال هو عدد النواتج الملائمة مقسومًا على عدد النواتج المتساوية الاحتمال في فضاء العينة. وكل احتمال بين 0 و1، ومجموع احتمالات النواتج كلها 1، واحتمال المتممة يساوي 1 ناقص احتمال الحدث. ولحدثين: احتمال اتحاد A و B يساوي احتمال A زائد احتمال B ناقص احتمال تقاطعهما.",
+     "arz": "الاحتمال هو عدد النواتج الملائمة على عدد النواتج المتساوية في فضاء العينة. وكل احتمال بين 0 و1، ومجموع احتمالات النواتج كلها 1، واحتمال المتممة = 1 ناقص احتمال الحدث. ولحدثين: احتمال اتحاد A و B = احتمال A + احتمال B ناقص احتمال تقاطعهما."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A bag holds 4 red, 3 blue and 5 green balls. Find the probability of red, of not red, and of red or blue.",
+     "ar": "كيس فيه 4 كرات حمراء و3 زرقاء و5 خضراء. أوجد احتمال الأحمر، واحتمال ليس الأحمر، واحتمال الأحمر أو الأزرق.",
+     "arz": "كيس فيه 4 كور حمرا و3 زرقا و5 خضرا. لاقي احتمال الأحمر، واحتمال مش الأحمر، واحتمال الأحمر أو الأزرق."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The even outcomes are 2, 4 and 6, so three of six equally likely outcomes.",
+     "ar": "النواتج الزوجية 2 و4 و6، أي ثلاثة من ستة نواتج متساوية الاحتمال.",
+     "arz": "النواتج الزوجية 2 و4 و6، يعني تلاتة من ستة نواتج متساوية الاحتمال."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u3.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u3.l2",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u3",
+  "sortOrder": 2,
+  "title": {
+   "en": "Conditional probability",
+   "ar": "الاحتمال الشرطي",
+   "arz": "الاحتمال الشرطي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Apply the conditional probability formula."
+   ],
+   "ar": [
+    "يطبق قانون الاحتمال الشرطي."
+   ],
+   "arz": [
+    "بيطبّق قانون الاحتمال الشرطي."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Conditional probability asks for the chance of one event given that another has happened, written P of A given B and equal to P of A intersection B divided by P of B, provided P of B is not zero. The condition shrinks the sample space to B, so the denominator is the probability of the condition, not the whole space. From it comes the multiplication rule for the two events together.",
+     "ar": "الاحتمال الشرطي هو احتمال حدث بشرط وقوع حدث آخر، ويُكتب احتمال A بشرط B ويساوي احتمال تقاطعهما مقسومًا على احتمال B بشرط ألا يكون صفرًا. والشرط يصغر فضاء العينة إلى B، فالمقام هو احتمال الشرط لا الفضاء كله. ومنه يأتي قانون الضرب لاحتمال الحدثين معًا.",
+     "arz": "الاحتمال الشرطي هو احتمال حدث بشرط حصول حدث تاني، وبيتكتب احتمال A بشرط B ويساوي احتمال تقاطعهما على احتمال B بشرط إنه مش صفر. والشرط بيصغّر فضاء العينة لـ B، فالمقام هو احتمال الشرط مش الفضاء كله. ومنه بييجي قانون الضرب لاحتمال الحدثين مع بعض."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "In a class, 60 percent study mathematics and 40 percent study both mathematics and physics. Find the probability that a student studies physics given that the student studies mathematics.",
+     "ar": "في فصل، 60 بالمئة يدرسون الرياضيات و40 بالمئة يدرسون الرياضيات والفيزياء معًا. أوجد احتمال أن يدرس الطالب الفيزياء بشرط أنه يدرس الرياضيات.",
+     "arz": "في فصل، 60 في المية بيدرسوا رياضة و40 في المية بيدرسوا رياضة وفيزيا مع بعض. لاقي احتمال إن الطالب يدرس فيزيا بشرط إنه بيدرس رياضة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The condition restricts the space to B, so P of B is the denominator.",
+     "ar": "الشرط يحصر الفضاء في B، فاحتمال B هو المقام.",
+     "arz": "الشرط بيحصر الفضاء في B، فاحتمال B هو المقام."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u3.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u3.l3",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u3",
+  "sortOrder": 3,
+  "title": {
+   "en": "Independent events",
+   "ar": "الأحداث المستقلة",
+   "arz": "الأحداث المستقلة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Distinguish independence from mutual exclusion."
+   ],
+   "ar": [
+    "يفرق بين الاستقلال والتنافي."
+   ],
+   "arz": [
+    "بيفرّق بين الاستقلال والتنافي."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Two events are independent when the occurrence of one does not change the probability of the other, and then P of A intersection B equals P of A times P of B. They are mutually exclusive when they cannot occur together, and then their intersection is empty and P of A union B equals the sum of the two. The two ideas are different: mutually exclusive events with positive probabilities are never independent.",
+     "ar": "يكون الحدثان مستقلين إذا لم يغيّر وقوع أحدهما احتمال الآخر، وعندئذٍ يساوي احتمال تقاطعهما حاصل ضرب الاحتمالين. ويكونان متنافيين إذا تعذر وقوعهما معًا، وعندئذٍ تقاطعهما خالٍ ويساوي احتمال اتحادهما مجموع الاحتمالين. والفكرتان مختلفتان: الحدثان المتنافيان ذوا احتمالين موجبين لا يكونان مستقلين أبدًا.",
+     "arz": "الحدثين مستقلين لو حصول واحد مبيغيّرش احتمال التاني، وساعتها احتمال تقاطعهما = حاصل ضرب الاحتمالين. ومتنافيين لو مش ممكن يحصلوا مع بعض، وساعتها تقاطعهما فاضي واحتمال اتحادهم = مجموع الاحتمالين. والفكرتين مختلفتين: الحدثين المتنافيين اللي احتمالهم موجب عمرهم ما يكونوا مستقلين."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A coin is tossed twice. Test whether the two tosses are independent, then say whether they are mutually exclusive.",
+     "ar": "تُلقى قطعة نقود مرتين. اختبر هل الرميتان مستقلتان، ثم بيّن هل هما متنافيتان.",
+     "arz": "قطعة نقود اتلقت مرتين. اختبر إذا كانت الرمتين مستقلتين، وبعدين قول هما متنافيتين ولا لأ."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The product rule is the test of independence.",
+     "ar": "قانون الضرب هو أداة اختبار الاستقلال.",
+     "arz": "قانون الضرب هو اختبار الاستقلال."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u3.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u4.l1",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u4",
+  "sortOrder": 1,
+  "title": {
+   "en": "The discrete random variable",
+   "ar": "المتغير العشوائي المتقطع",
+   "arz": "المتغير العشوائي المتقطع"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read a probability distribution and check it."
+   ],
+   "ar": [
+    "يقرأ التوزيع الاحتمالي ويتحقق منه."
+   ],
+   "arz": [
+    "بيقرأ التوزيع الاحتمالي ويتأكد منه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A discrete random variable takes separate values, each with a probability, and the table of values with their probabilities is its distribution. Two conditions must hold: every probability is between 0 and 1, and the probabilities add to exactly 1. Any table that fails either condition is not a distribution.",
+     "ar": "المتغير العشوائي المتقطع يأخذ قيمًا منفصلة لكل منها احتمال، وجدول القيم مع احتمالاتها هو توزيعه. ويجب تحقق شرطين: أن يكون كل احتمال بين 0 و1، وأن يكون مجموع الاحتمالات 1 بالضبط. وأي جدول يخل بأحد الشرطين ليس توزيعًا.",
+     "arz": "المتغير العشوائي المتقطع بياخد قيم منفصلة ولكل قيمة احتمال، وجدول القيم مع احتمالاتها هو توزيعه. ولازم يتحقق شرطين: كل احتمال بين 0 و1، ومجموع الاحتمالات 1 بالظبط. وأي جدول بيخل بواحد منهم مش توزيع."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A distribution gives P(1)=0.2, P(2)=0.3, P(3)=0.4, P(4)=0.1. Check the two conditions, then find P of a value greater than 2.",
+     "ar": "توزيع يعطي ح(1)=0.2، ح(2)=0.3، ح(3)=0.4، ح(4)=0.1. تحقق من الشرطين، ثم أوجد احتمال قيمة أكبر من 2.",
+     "arz": "توزيع بيدّي ح(1)=0.2، ح(2)=0.3، ح(3)=0.4، ح(4)=0.1. اتأكد من الشرطين، وبعدين لاقي احتمال قيمة أكبر من 2."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The total probability of all outcomes is one.",
+     "ar": "مجموع احتمالات النواتج جميعها واحد.",
+     "arz": "مجموع احتمالات كل النواتج واحد."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u4.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u4.l2",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u4",
+  "sortOrder": 2,
+  "title": {
+   "en": "Expectation and variance of a discrete random variable",
+   "ar": "التوقع (المتوسط) والتباين للمتغير العشوائي المتقطع",
+   "arz": "التوقع (المتوسط) والتباين للمتغير العشوائي المتقطع"
+  },
+  "learningObjectives": {
+   "en": [
+    "Compute the mean and variance from a distribution."
+   ],
+   "ar": [
+    "يحسب المتوسط والتباين من التوزيع."
+   ],
+   "arz": [
+    "بيحسب المتوسط والتباين من التوزيع."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The expectation is the weighted mean, the sum of each value multiplied by its probability, and it is what you expect on average over many trials, not the most likely value. The variance is the sum of each value squared times its probability minus the square of the expectation, and its square root is the standard deviation, which returns to the units of the variable.",
+     "ar": "التوقع هو المتوسط الموزون، أي مجموع كل قيمة مضروبة في احتمالها، وهو ما يُتوقع في المتوسط على مدى تجارب كثيرة لا القيمة الأكثر احتمالًا. والتباين هو مجموع مربع كل قيمة في احتمالها ناقص مربع التوقع، وجذره التربيعي هو الانحراف المعياري الذي يعود إلى وحدة المتغير.",
+     "arz": "التوقع هو المتوسط الموزون، يعني مجموع كل قيمة في احتمالها، وهو اللي بتتوقعه في المتوسط على تجارب كتير مش القيمة الأكثر احتمال. والتباين هو مجموع مربع كل قيمة في احتمالها ناقص مربع التوقع، وجذره التربيعي هو الانحراف المعياري اللي بيرجع لوحدة المتغير."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "For the distribution P(0)=0.5, P(1)=0.3, P(2)=0.2, compute the expectation and the variance.",
+     "ar": "للتوزيع المعطى ح(0)=0.5، ح(1)=0.3، ح(2)=0.2، احسب التوقع والتباين.",
+     "arz": "للتوزيع ح(0)=0.5، ح(1)=0.3، ح(2)=0.2، احسب التوقع والتباين."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "It is a probability-weighted mean, so it describes the long run.",
+     "ar": "إنه متوسط موزون بالاحتمالات يصف المدى الطويل.",
+     "arz": "إنه متوسط موزون بالاحتمالات بيوصف المدى الطويل."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u4.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u4.l3",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u4",
+  "sortOrder": 3,
+  "title": {
+   "en": "Geometric and binomial distributions",
+   "ar": "التوزيع الهندسي وتوزيع ذي الحدين",
+   "arz": "التوزيع الهندسي وتوزيع ذي الحدين"
+  },
+  "learningObjectives": {
+   "en": [
+    "Choose the right model and compute."
+   ],
+   "ar": [
+    "يختار النموذج المناسب ويحسب."
+   ],
+   "arz": [
+    "بيختار النموذج المناسب ويحسب."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The geometric distribution counts trials up to and including the first success, with probability q to the power k minus 1 times p. The binomial distribution counts successes in a fixed number of independent trials, with probability equal to the combinations of n and k times p to the power k times q to the power n minus k, mean n p and variance n p q. The choice depends on whether the number of trials is fixed in advance.",
+     "ar": "يعد التوزيع الهندسي المحاولات حتى أول نجاح شاملًا له، باحتمال q أس k ناقص 1 مضروبًا في p. ويعد التوزيع ذو الحدين النجاحات في عدد ثابت من المحاولات المستقلة، باحتمال يساوي توافيق n و k مضروبة في p أس k و q أس n ناقص k، ومتوسطه n p وتباينه n p q. والاختيار يتوقف على أكان عدد المحاولات ثابتًا مسبقًا.",
+     "arz": "التوزيع الهندسي بيعد المحاولات لحد أول نجاح ومعاها، باحتمال q أس k ناقص 1 في p. والتوزيع ذو الحدين بيعد النجاحات في عدد ثابت من المحاولات المستقلة، باحتمال = توافيق n و k في p أس k و q أس n ناقص k، ومتوسطه n p وتباينه n p q. والاختيار بيتوقف على إن عدد المحاولات ثابت من الأول ولا لأ."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A free throw succeeds with probability 0.7. Which model gives the chance that the first success is on the third attempt, and what is the value?",
+     "ar": "رمية حرة تنجح باحتمال 0.7. أي نموذج يعطي احتمال أن يكون أول نجاح في المحاولة الثالثة، وما قيمته؟",
+     "arz": "رمية حرة بتنجح باحتمال 0.7. أنهي نموذج بيدّي احتمال إن أول نجاح في المحاولة التالتة، وقيمته كام؟"
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The binomial has mean n p and variance n p q.",
+     "ar": "توزيع ذي الحدين متوسطه n p وتباينه n p q.",
+     "arz": "ذو الحدين متوسطه n p وتباينه n p q."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u4.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u4.l4",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u4",
+  "sortOrder": 4,
+  "title": {
+   "en": "Density function of a continuous variable",
+   "ar": "دالة كثافة الاحتمال للمتغير المتصل",
+   "arz": "دالة كثافة الاحتمال للمتغير المتصل"
+  },
+  "learningObjectives": {
+   "en": [
+    "Use area under the curve to find probability."
+   ],
+   "ar": [
+    "يستخدم المساحة تحت المنحنى لإيجاد الاحتمال."
+   ],
+   "arz": [
+    "بيستخدم المساحة تحت المنحنى لإيجاد الاحتمال."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "For a continuous random variable the probability is an area under the density curve, so the probability of one exact value is zero and only intervals have probabilities. The density is never negative and the whole area under it is 1, and the probability between two values is the integral of the density between them.",
+     "ar": "في المتغير العشوائي المتصل يكون الاحتمال مساحة تحت منحنى الكثافة، فاحتمال قيمة واحدة بالضبط صفر ولا احتمال إلا لفترة. والكثافة لا تكون سالبة أبدًا ومساحتها الكلية 1، والاحتمال بين قيمتين هو تكامل الكثافة بينهما.",
+     "arz": "في المتغير المتصل الاحتمال مساحة تحت منحنى الكثافة، فاحتمال قيمة واحدة بالظبط صفر ومفيش احتمال غير لفترة. والكثافة عمرها ما تبقى سالبة ومساحتها الكلية 1، والاحتمال بين قيمتين هو تكامل الكثافة بينهم."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A density is constant at 1 over the interval from 0 to 1. Find the probability that the value lies between 0.2 and 0.6, and explain why one exact value has probability zero.",
+     "ar": "كثافة ثابتة تساوي 1 على الفترة من 0 إلى 1. أوجد احتمال أن تقع القيمة بين 0.2 و0.6، وبيّن لماذا احتمال قيمة واحدة بالضبط صفر.",
+     "arz": "كثافة ثابتة = 1 على الفترة من 0 لـ 1. لاقي احتمال إن القيمة بين 0.2 و0.6، وبيّن ليه احتمال قيمة واحدة بالظبط صفر."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A point has no area, so its probability vanishes while intervals keep area.",
+     "ar": "النقطة بلا مساحة فيتلاشى احتمالها وتبقى المساحة للفترات.",
+     "arz": "النقطة مالهاش مساحة فاحتمالها بيتلاشى والمساحة بتفضل للفترات."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u4.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u5.l1",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u5",
+  "sortOrder": 1,
+  "title": {
+   "en": "The normal distribution",
+   "ar": "التوزيع الطبيعي",
+   "arz": "التوزيع الطبيعي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Describe the normal curve and standardise a value."
+   ],
+   "ar": [
+    "يصف المنحنى الطبيعي ويعيّر القيمة."
+   ],
+   "arz": [
+    "بيوصف المنحنى الطبيعي ويعيّر القيمة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The normal distribution is symmetric about its mean, which is also the median and the mode, and its spread is set by the standard deviation. About 68 percent of values lie within one standard deviation of the mean, about 95 percent within two, and about 99.7 percent within three. Standardising by z equals x minus the mean over the standard deviation turns any normal variable into the standard normal, so one table serves all.",
+     "ar": "التوزيع الطبيعي متماثل حول متوسطه الذي هو الوسيط والمنوال أيضًا، ويحدد الانحراف المعياري انتشاره. ونحو 68 بالمئة من القيم تقع في حدود انحراف معياري واحد من المتوسط، و95 بالمئة في حدود اثنين، و99.7 بالمئة في حدود ثلاثة. والتعيير بـ z يساوي x ناقص المتوسط مقسومًا على الانحراف المعياري يحول أي متغير طبيعي إلى الطبيعي المعياري، فيخدم جدول واحد الجميع.",
+     "arz": "التوزيع الطبيعي متماثل حول متوسطه اللي هو الوسيط والمنوال كمان، والانحراف المعياري بيحدد انتشاره. وحوالي 68 في المية من القيم في حدود انحراف معياري واحد من المتوسط، و95 في المية في حدود اتنين، و99.7 في المية في حدود تلاتة. والتعيير بـ z = x ناقص المتوسط على الانحراف المعياري بيحوّل أي متغير طبيعي للمعياري، فجدول واحد بيخدم الكل."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A variable is normal with mean 70 and standard deviation 10. Find z for a value of 85, then say what share of values lies between 60 and 80.",
+     "ar": "متغير طبيعي متوسطه 70 وانحرافه المعياري 10. أوجد z للقيمة 85، ثم بيّن نسبة القيم بين 60 و80.",
+     "arz": "متغير طبيعي متوسطه 70 وانحرافه 10. لاقي z للقيمة 85، وبعدين بيّن نسبة القيم بين 60 و80."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Symmetry puts the three averages at one point and splits the area in half.",
+     "ar": "التماثل يجعل المتوسطات الثلاثة في نقطة واحدة ويقسم المساحة نصفين.",
+     "arz": "التماثل بيخلّي المتوسطات التلاتة في نقطة واحدة ويقسم المساحة نصين."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u5.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u5.l2",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u5",
+  "sortOrder": 2,
+  "title": {
+   "en": "Some practical applications of the normal distribution",
+   "ar": "بعض التطبيقات العملية للتوزيع الطبيعي",
+   "arz": "بعض التطبيقات العملية للتوزيع الطبيعي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Find probabilities and cut-off values in applied problems."
+   ],
+   "ar": [
+    "يوجد الاحتمالات والقيم الحدية في المسائل التطبيقية."
+   ],
+   "arz": [
+    "بيلاقي الاحتمالات والقيم الحدية في المسائل التطبيقية."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "In an applied problem, standardise the value, read the area from the table, and use symmetry for values above the mean and for intervals. When the question gives a probability and asks for a value, work backwards: find z from the area, then solve x equals the mean plus z times the standard deviation. Always state the area as a probability between 0 and 1 and keep the units.",
+     "ar": "في المسألة التطبيقية عيّر القيمة، واقرأ المساحة من الجدول، واستخدم التماثل للقيم الأعلى من المتوسط وللفترات. وإذا أعطت المسألة احتمالًا وطلبت قيمة فاعمل بالعكس: أوجد z من المساحة، ثم حل x يساوي المتوسط زائد z في الانحراف المعياري. واذكر المساحة احتمالًا بين 0 و1 والتزم بالوحدات.",
+     "arz": "في المسألة التطبيقية عيّر القيمة، واقرا المساحة من الجدول، واستخدم التماثل للقيم الأعلى من المتوسط وللفترات. ولو المسألة أدتك احتمال وطلبت قيمة اشتغل بالعكس: لاقي z من المساحة، وبعدين حل x = المتوسط + z في الانحراف المعياري. واذكر المساحة احتمال بين 0 و1 والتزم بالوحدات."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Packs of rice are normal with mean 1000 grams and standard deviation 20. Find the probability that a pack is under 980 grams, and the mass exceeded by only 10 percent of packs.",
+     "ar": "أكياس أرز طبيعية بمتوسط 1000 جرام وانحراف معياري 20. أوجد احتمال أن يكون الكيس أقل من 980 جرامًا، والكتلة التي يتجاوزها 10 بالمئة فقط من الأكياس.",
+     "arz": "أكياس رز طبيعية بمتوسط 1000 جرام وانحراف 20. لاقي احتمال إن الكيس أقل من 980 جرام، والكتلة اللي بيتجاوزها 10 في المية بس من الأكياس."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The table holds areas and z values, so the area gives z and z gives x.",
+     "ar": "الجدول يحوي المساحات وقيم z، فالمساحة تعطي z و z تعطي x.",
+     "arz": "الجدول فيه المساحات وقيم z، فالمساحة بتدّي z و z بتدّي x."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u5.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "statistics.prep3.u5.l3",
+  "subjectId": "statistics",
+  "gradeId": "secondary-3",
+  "unitId": "statistics.prep3.u5",
+  "sortOrder": 3,
+  "title": {
+   "en": "Statistical estimation and confidence intervals",
+   "ar": "التقدير الإحصائي وفترات الثقة",
+   "arz": "التقدير الإحصائي وفترات الثقة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Build and interpret a confidence interval for a mean."
+   ],
+   "ar": [
+    "ينشئ فترة ثقة للمتوسط ويفسرها."
+   ],
+   "arz": [
+    "بيعمل فترة ثقة للمتوسط ويفسّرها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An estimate from a sample is a point estimate, and it is almost never exactly the population value, so it is reported with a margin. A confidence interval for the mean is the sample mean plus or minus z times the standard deviation divided by the square root of the sample size, where z comes from the confidence level. A 95 percent interval means that if sampling were repeated many times, about 95 percent of such intervals would contain the true mean; it does not mean a 95 percent chance that this particular interval does.",
+     "ar": "التقدير من العينة تقدير نقطي، ولا يكاد يساوي قيمة المجتمع تمامًا، فيُذكر مع هامش. وفترة الثقة للمتوسط هي متوسط العينة زائد أو ناقص z في الانحراف المعياري مقسومًا على جذر حجم العينة، حيث يؤخذ z من مستوى الثقة. وفترة 95 بالمئة تعني أن تكرار المعاينة مرات كثيرة يجعل نحو 95 بالمئة من هذه الفترات تحتوي المتوسط الحقيقي؛ ولا تعني أن لهذه الفترة بعينها احتمال 95 بالمئة.",
+     "arz": "التقدير من العينة تقدير نقطي، ومش بيساوي قيمة المجتمع بالظبط، فبيتذكر مع هامش. وفترة الثقة للمتوسط هي متوسط العينة ± z في الانحراف المعياري على جذر حجم العينة، و z بييجي من مستوى الثقة. وفترة 95 في المية معناها إن لو كررنا المعاينة مرات كتيرة حوالي 95 في المية من الفترات دي هتحتوي المتوسط الحقيقي؛ ومش معناها إن للفترة دي بالذات احتمال 95 في المية."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A sample of 100 students has mean 72 and standard deviation 10. Build the 95 percent confidence interval using z equal to 1.96, then state what the interval means in one sentence.",
+     "ar": "عينة من 100 طالب متوسطها 72 وانحرافها المعياري 10. أنشئ فترة ثقة 95 بالمئة باستخدام z تساوي 1.96، ثم بيّن معنى الفترة في جملة واحدة.",
+     "arz": "عينة من 100 طالب متوسطها 72 وانحرافها 10. اعمل فترة ثقة 95 في المية باستخدام z = 1.96، وبعدين بيّن معنى الفترة في جملة واحدة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Wider comes from a smaller sample or larger spread, so the estimate is less precise.",
+     "ar": "الاتساع يأتي من عينة أصغر أو تشتت أكبر، فالتقدير أقل دقة.",
+     "arz": "الاتساع بييجي من عينة أصغر أو تشتت أكبر، فالتقدير أقل دقة."
+    }
+   }
+  ],
+  "quizIds": [
+   "statistics.prep3.u5.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ }
+]

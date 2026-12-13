@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.pure-mathematics.2026",
+  "packVersion": "2.0.0",
+  "subject": "pure_mathematics",
+  "gradeId": "secondary-3",
+  "academicYear": "2026/2027",
+  "packTitle": {
+    "en": "Pure mathematics - Secondary 3",
+    "ar": "الرياضيات البحتة - الصف الثالث الثانوي",
+    "arz": "الرياضيات البحتة - تالتة ثانوي"
+  },
+  "scopeSummary": "Pure mathematics for Secondary 3, covering both parts of the volume: part one, algebra and solid geometry, four units and eleven sections, and part two, differentiation and integration, a two-page prerequisite spread plus twelve sections in three units, twenty four lessons in all, each carrying the printed section title in printed order. Every printed page 1-197 was read as an image before any lesson was written, and each lesson states the rule the pages teach, the caution the pages print beside it, and three questions whose wrong options are the slips the printed examples warn about. The pack is still draft: no qualified teacher has reviewed it and it claims no approval.",
+  "scopeSummaryAr": "الرياضيات البحتة للصف الثالث الثانوي، تغطي جزأي الكتاب: الجزء الأول الجبر والهندسة الفراغية بأربع وحدات وأحد عشر درسًا، والجزء الثاني التفاضل والتكامل بمتطلبات قبلية من صفحتين واثني عشر درسًا في ثلاث وحدات، أي أربعة وعشرين درسًا، كل درس بعنوانه المطبوع وبالترتيب المطبوع. قرئت كل صفحة مطبوعة من ١ إلى ١٩٧ كصورة قبل كتابة أي درس، وكل درس يذكر القاعدة التي تعلمها الصفحات والتنبيه المطبوع بجوارها وثلاثة أسئلة مبنية على الأخطاء التي تحذر منها الأمثلة المحلولة. الباقة ما زالت مسودة: لم يراجعها معلم مؤهل ولا تدعي أي اعتماد.",
+  "coverageLevel": "every printed section of both parts, one lesson per section",
+  "sourceBook": {
+    "file": "pure_Mathematics_ARABIC_Sec3.pdf",
+    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+    "pdfPages": 203,
+    "printedPages": "1-197",
+    "textLayer": "none (scanned images)",
+    "method": "every page opened as an image, five pages per pass, and written into page notes before any lesson text was written",
+    "pagesRead": "all 203 PDF pages: front matter PDF 1-7 and body PDF 8-203 = printed 2-197",
+    "pagesNotRead": "none",
+    "offset": "printed = PDF - 6, held across the whole book and confirmed at the last page"
+  },
+  "covered": {
+    "units": 8,
+    "lessons": 24,
+    "questions": 72,
+    "questionDepth": "three questions per lesson, the second one applied or calculated, wrong options drawn from the mistakes the printed examples warn about",
+    "unitList": [
+      {
+        "id": "pure_mathematics.prep3.u1",
+        "title": {
+          "en": "The binomial theorem",
+          "ar": "نظرية ذات الحدين",
+          "arz": "نظرية ذات الحدين"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u1.l1",
+            "title": {
+              "en": "The binomial theorem for a positive integer exponent",
+              "ar": "نظرية ذات الحدين بأُس صحيح موجب",
+              "arz": "نظرية ذات الحدين بأُس صحيح موجب"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u1.l2",
+            "title": {
+              "en": "The term containing a given power of x",
+              "ar": "إيجاد الحد المشتمل على س^ك من مفكوك ذي الحدين",
+              "arz": "إيجاد الحد المشتمل على س^ك من مفكوك ذي الحدين"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u1.l3",
+            "title": {
+              "en": "The ratio between two consecutive terms of a binomial expansion",
+              "ar": "النسبة بين حدين متتاليين من مفكوك ذي الحدين",
+              "arz": "النسبة بين حدين متتاليين من مفكوك ذي حدين"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u2",
+        "title": {
+          "en": "Complex numbers",
+          "ar": "الأعداد المركبة",
+          "arz": "الأعداد المركبة"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u2.l1",
+            "title": {
+              "en": "The trigonometric form of a complex number",
+              "ar": "الصورة المثلثية للعدد المركب",
+              "arz": "الصورة المثلثية للعدد المركب"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u2.l2",
+            "title": {
+              "en": "The theorem of de Moivre",
+              "ar": "نظرية ديموافر",
+              "arz": "نظرية ديموافر"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u2.l3",
+            "title": {
+              "en": "The cube roots of unity",
+              "ar": "الجذور التكعيبية للواحد الصحيح",
+              "arz": "الجذور التكعيبية للواحد الصحيح"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u3",
+        "title": {
+          "en": "Geometry and measurement in two and three dimensions",
+          "ar": "الهندسة والقياس في بعدين وثلاثة أبعاد",
+          "arz": "الهندسة والقياس في بعدين وثلاثة أبعاد"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u3.l1",
+            "title": {
+              "en": "The rectangular coordinate system in three dimensions",
+              "ar": "النظام الإحداثي المتعامد في ثلاثة أبعاد",
+              "arz": "النظام الإحداثي المتعامد في ثلاثة أبعاد"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u3.l2",
+            "title": {
+              "en": "Vectors in space",
+              "ar": "المتجهات في الفراغ",
+              "arz": "المتجهات في الفراغ"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u3.l3",
+            "title": {
+              "en": "Multiplying vectors",
+              "ar": "ضرب المتجهات",
+              "arz": "ضرب المتجهات"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u4",
+        "title": {
+          "en": "Lines and planes in space",
+          "ar": "الخطوط المستقيمة والمستويات في الفراغ",
+          "arz": "الخطوط المستقيمة والمستويات في الفراغ"
+        },
+        "lessonCount": 2,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u4.l1",
+            "title": {
+              "en": "The equation of a straight line in space",
+              "ar": "معادلة المستقيم في الفراغ",
+              "arz": "معادلة المستقيم في الفراغ"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u4.l2",
+            "title": {
+              "en": "The equation of a plane in space",
+              "ar": "معادلة المستوى في الفراغ",
+              "arz": "معادلة المستوى في الفراغ"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u5",
+        "title": {
+          "en": "Prior requirements in differentiation and integration",
+          "ar": "متطلبات قبلية في التفاضل والتكامل",
+          "arz": "متطلبات قبلية في التفاضل والتكامل"
+        },
+        "lessonCount": 1,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u5.l1",
+            "title": {
+              "en": "Prior requirements: derivatives and integrals of the trigonometric functions",
+              "ar": "متطلبات قبلية: مشتقات وتكاملات الدوال المثلثية",
+              "arz": "متطلبات قبلية: مشتقات وتكاملات الدوال المثلثية"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u6",
+        "title": {
+          "en": "Differentiation and its applications",
+          "ar": "الاشتقاق وتطبيقاته",
+          "arz": "الاشتقاق وتطبيقاته"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u6.l1",
+            "title": {
+              "en": "Implicit and parametric differentiation",
+              "ar": "الاشتقاق الضمني والبارامتري",
+              "arz": "الاشتقاق الضمني والبارامتري"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u6.l2",
+            "title": {
+              "en": "Higher derivatives",
+              "ar": "المشتقات العليا",
+              "arz": "المشتقات العليا"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u6.l3",
+            "title": {
+              "en": "Derivatives of the exponential and logarithmic functions",
+              "ar": "مشتقات الدوال الأسية واللوغاريتمية",
+              "arz": "مشتقات الدوال الأسية واللوغاريتمية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u6.l4",
+            "title": {
+              "en": "Related rates of change",
+              "ar": "المعدلات الزمنية المرتبطة",
+              "arz": "المعدلات الزمنية المرتبطة"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u7",
+        "title": {
+          "en": "The behaviour of a function and curve sketching",
+          "ar": "سلوك الدالة ورسم المنحنيات",
+          "arz": "سلوك الدالة ورسم المنحنيات"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u7.l1",
+            "title": {
+              "en": "Increasing and decreasing functions",
+              "ar": "تزايد وتناقص الدوال",
+              "arz": "تزايد وتناقص الدوال"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u7.l2",
+            "title": {
+              "en": "Maxima and minima",
+              "ar": "القيم العظمى والصغرى (القيم القصوى)",
+              "arz": "القيم العظمى والصغرى (القيم القصوى)"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u7.l3",
+            "title": {
+              "en": "Investigating and sketching curves",
+              "ar": "دراسة المنحنيات",
+              "arz": "دراسة المنحنيات"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u7.l4",
+            "title": {
+              "en": "Applications of maxima and minima",
+              "ar": "تطبيقات على القيم العظمى والصغرى",
+              "arz": "تطبيقات على القيم العظمى والصغرى"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "pure_mathematics.prep3.u8",
+        "title": {
+          "en": "The definite integral and its applications",
+          "ar": "التكامل المحدد وتطبيقاته",
+          "arz": "التكامل المحدد وتطبيقاته"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "pure_mathematics.prep3.u8.l1",
+            "title": {
+              "en": "Integrating the exponential and logarithmic functions",
+              "ar": "تكامل الدوال الأسية واللوغاريتمية",
+              "arz": "تكامل الدوال الأسية واللوغاريتمية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u8.l2",
+            "title": {
+              "en": "Methods of integration",
+              "ar": "طرق التكامل",
+              "arz": "طرق التكامل"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u8.l3",
+            "title": {
+              "en": "The definite integral",
+              "ar": "التكامل المحدد",
+              "arz": "التكامل المحدد"
+            },
+            "questions": 3
+          },
+          {
+            "id": "pure_mathematics.prep3.u8.l4",
+            "title": {
+              "en": "Applications of the definite integral",
+              "ar": "تطبيقات على التكامل المحدد",
+              "arz": "تطبيقات على التكامل المحدد"
+            },
+            "questions": 3
+          }
+        ]
+      }
+    ]
+  },
+  "missing": [
+    {
+      "item": "the exercise sets printed after every section (تمارين ١-١, ١-٢, ١-٣, ٢-١ ... ٣-٤)",
+      "why": "they are practice and model questions, not a lesson list",
+      "status": "deliberately not covered as lessons; the slips they warn about are used as the wrong options of the questions"
+    },
+    {
+      "item": "the two-page prerequisite spread at printed 104-105",
+      "why": "it is a recap of the reciprocal trigonometric derivatives and the six basic trigonometric integrals printed before part two begins",
+      "status": "covered as a single lesson (unit 5), which is how the pages print it, not as a unit of its own"
+    },
+    {
+      "item": "the unit opening pages, the biographical boxes and the technology boxes",
+      "why": "they introduce a unit rather than teach a section",
+      "status": "read and folded into the unit they open; not counted as lessons"
+    },
+    {
+      "item": "the geometry figures and the printed graphs",
+      "why": "they are evidence for the text and cannot be reproduced as they stand",
+      "status": "described in words inside the lesson that uses them; not copied"
+    },
+    {
+      "item": "a closing revision chapter",
+      "why": "the book does not print one",
+      "status": "recorded as absent rather than invented"
+    }
+  ],
+  "sourcesConsulted": [
+    "pure_Mathematics_ARABIC_Sec3.pdf, all 203 PDF pages, read as page images",
+    "the pack's own page notes kept while reading (one line per printed page, in the authoring notes)"
+  ],
+  "needsVerification": [
+    "the arithmetic in the worked questions was done from the printed rules and should be re-checked by a teacher before classroom use",
+    "two printed results in the middle term examples are ambiguous in the scan and are not used in this pack",
+    "the English and Egyptian Arabic renderings of the mathematical terminology are ours and need a language review",
+    "the split of the two-page prerequisite spread into one lesson is our reading of its layout and should be confirmed"
+  ],
+  "licence": "UNCONFIRMED",
+  "licenceNote": "no licence for reuse of the printed book has been confirmed; the book was used as a source of facts and no printed text, figure or exercise is reproduced here",
+  "licenceNoteAr": "لم يتأكد أي ترخيص لإعادة استخدام الكتاب المطبوع؛ استخدم الكتاب مصدرًا للحقائق ولم يُنقل عنه أي نص أو شكل أو تمرين",
+  "contentReviewStatus": "draft",
+  "teacherReviewed": false,
+  "teacherReviewNote": "no qualified teacher has reviewed this pack",
+  "teacherReviewNoteAr": "لم يراجع هذه الباقة أي معلم مؤهل",
+  "officialAlignment": "none claimed; the book was used as the source of facts only, and no approval, endorsement or alignment with the ministry or any other body is claimed or implied",
+  "officialAlignmentAr": "لا يُدَّعى أي مواءمة رسمية؛ استخدم الكتاب مصدرًا للحقائق فقط، ولا يُدَّعى أو يُفهم أي اعتماد أو تأييد أو مواءمة من الوزارة أو أي جهة أخرى",
+  "notOfficialTextbook": "this pack is not an official textbook and has not been approved, endorsed or reviewed by the ministry or by any teacher",
+  "notOfficialTextbookAr": "هذه الباقة ليست كتابًا مدرسيًا رسميًا ولم تعتمدها أو تصادق عليها أو تراجعها الوزارة أو أي معلم",
+  "coverageGap": "the exercise sets and the printed figures are not reproduced; no teacher has reviewed the pack",
+  "coverageGapAr": "مجموعات التمارين والأشكال المطبوعة غير منقولة؛ ولم يراجع الباقة أي معلم"
+}

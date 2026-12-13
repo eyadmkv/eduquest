@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.biology.2026",
+  "packVersion": "1.1.0",
+  "subject": "biology",
+  "gradeId": "secondary-3",
+  "academicYear": "2026/2027",
+  "packTitle": {
+    "en": "Biology - Secondary 3",
+    "ar": "الأحياء - الصف الثالث الثانوي",
+    "arz": "الأحياء - تالتة ثانوي"
+  },
+  "scopeSummary": "Biology for Secondary 3, covering the whole volume at section level: forty four lessons across the seven chapters, each one a coloured section heading read off the chapter pages in printed order. The body pages were read page by page as images, so the detail is taken from the book rather than recalled; the exercise pages at the end of each chapter carry no new headings and are not reproduced.",
+  "coverageLevel": "the coloured section headings read off the body pages, forty four lessons across seven chapters (nine, seven, nine, five, four, four and six)",
+  "sourceBook": {
+    "file": "Biology_ARABIC_Sec3.pdf",
+    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+    "textLayer": "none (scanned images)",
+    "pagesRead": "the contents page (PDF 4), the seven chapter openers (PDF 5, 23, 39, 77, 103, 121, 143) and the body pages PDF 6 to 167, read as images",
+    "pagesNotRead": "nothing in the body; the exercise pages at the end of each chapter were read and carry no new headings",
+    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
+  },
+  "covered": {
+    "units": 7,
+    "lessons": 44,
+    "questions": 132,
+    "questionDepth": "three questions per lesson, one of them applied",
+    "unitList": [
+      {
+        "id": "biology.prep3.u1",
+        "title": {
+          "en": "Support and movement",
+          "ar": "الدعامة والحركة",
+          "arz": "الدعامة والحركة"
+        },
+        "lessonCount": 9,
+        "lessons": [
+          {
+            "id": "biology.prep3.u1.l1",
+            "title": {
+              "en": "Support in plants",
+              "ar": "الدعامة في النبات",
+              "arz": "الدعامة في النبات"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u1.l2",
+            "title": {
+              "en": "The human skeleton: axial and appendicular",
+              "ar": "الهيكل العظمي في الإنسان: المحوري والطرفي",
+              "arz": "الهيكل العظمي عند الإنسان: المحوري والطرفي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u1.l3",
+            "title": {
+              "en": "Cartilage",
+              "ar": "الغضاريف",
+              "arz": "الغضاريف"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u1.l4",
+            "title": {
+              "en": "Joints",
+              "ar": "المفاصل",
+              "arz": "المفاصل"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u1.l5",
+            "title": {
+              "en": "Ligaments and tendons",
+              "ar": "الأربطة والأوتار",
+              "arz": "الأربطة والأوتار"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u1.l6",
+            "title": {
+              "en": "Movement in plants",
+              "ar": "الحركة في النبات",
+              "arz": "الحركة في النبات"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u1.l7",
+            "title": {
+              "en": "Movement in man and the muscular system",
+              "ar": "الحركة في الإنسان والجهاز العضلي",
+              "arz": "الحركة في الإنسان والجهاز العضلي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u1.l8",
+            "title": {
+              "en": "The mechanism of muscle contraction",
+              "ar": "آلية الانقباض العضلي",
+              "arz": "آلية الانقباض العضلي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u1.l9",
+            "title": {
+              "en": "Muscle fatigue",
+              "ar": "إجهاد العضلة",
+              "arz": "إجهاد العضلة"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "biology.prep3.u2",
+        "title": {
+          "en": "Hormonal coordination",
+          "ar": "التنسیق الهرموني",
+          "arz": "التنسیق الهرموني"
+        },
+        "lessonCount": 7,
+        "lessons": [
+          {
+            "id": "biology.prep3.u2.l1",
+            "title": {
+              "en": "Hormones and their discovery",
+              "ar": "الهرمونات واكتشافها",
+              "arz": "الهرمونات واكتشافها"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u2.l2",
+            "title": {
+              "en": "Glands and how hormonal control differs from nervous control",
+              "ar": "الغدد والفرق بين التنظيم الهرموني والعصبي",
+              "arz": "الغدد والفرق بين التنظيم الهرموني والعصبي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u2.l3",
+            "title": {
+              "en": "The pituitary gland",
+              "ar": "الغدة النخامية",
+              "arz": "الغدة النخامية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u2.l4",
+            "title": {
+              "en": "The thyroid gland",
+              "ar": "الغدة الدرقية",
+              "arz": "الغدة الدرقية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u2.l5",
+            "title": {
+              "en": "The parathyroid and adrenal glands",
+              "ar": "الغدد جارات الدرقية والغدة الكظرية",
+              "arz": "الغدد جارات الدرقية والغدة الكظرية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u2.l6",
+            "title": {
+              "en": "The pancreas and diabetes",
+              "ar": "البنكرياس والبول السكري",
+              "arz": "البنكرياس والبول السكري"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u2.l7",
+            "title": {
+              "en": "The gonads and the gut hormones",
+              "ar": "الغدد التناسلية وهرمونات القناة الهضمية",
+              "arz": "الغدد التناسلية وهرمونات القناة الهضمية"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "biology.prep3.u3",
+        "title": {
+          "en": "Reproduction",
+          "ar": "التكاثر",
+          "arz": "التكاثر"
+        },
+        "lessonCount": 9,
+        "lessons": [
+          {
+            "id": "biology.prep3.u3.l1",
+            "title": {
+              "en": "Why living things reproduce",
+              "ar": "أهمية التكاثر وطرقه",
+              "arz": "أهمية التكاثر وطرقه"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u3.l2",
+            "title": {
+              "en": "Asexual reproduction",
+              "ar": "التكاثر اللاجنسي",
+              "arz": "التكاثر اللاجنسي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u3.l3",
+            "title": {
+              "en": "Sexual reproduction and alternation of generations",
+              "ar": "التكاثر الجنسي وتعاقب الأجيال",
+              "arz": "التكاثر الجنسي وتعاقب الأجيال"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u3.l4",
+            "title": {
+              "en": "The flower and the making of the sex cells",
+              "ar": "تركيب الزهرة وتكوين الأمشاج",
+              "arz": "تركيب الزهرة وتكوين الأمشاج"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u3.l5",
+            "title": {
+              "en": "Pollination, fertilisation and the making of the fruit",
+              "ar": "التلقيح والإخصاب وتكوين البذرة والثمرة",
+              "arz": "التلقيح والإخصاب وتكوين البذرة والثمرة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u3.l6",
+            "title": {
+              "en": "The male reproductive system",
+              "ar": "الجهاز التناسلي الذكري",
+              "arz": "الجهاز التناسلي الذكري"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u3.l7",
+            "title": {
+              "en": "The female reproductive system and the menstrual cycle",
+              "ar": "الجهاز التناسلي الأنثوي ودورة الطمث",
+              "arz": "الجهاز التناسلي الأنثوي ودورة الطمث"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u3.l8",
+            "title": {
+              "en": "Fertilisation, pregnancy and birth",
+              "ar": "الإخصاب والحمل والولادة",
+              "arz": "الإخصاب والحمل والولادة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u3.l9",
+            "title": {
+              "en": "Contraception, multiple births and assisted reproduction",
+              "ar": "وسائل منع الحمل وتعدد المواليد وأطفال الأنابيب",
+              "arz": "وسائل منع الحمل وتعدد المواليد وأطفال الأنابيب"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "biology.prep3.u4",
+        "title": {
+          "en": "Immunity",
+          "ar": "المناعة",
+          "arz": "المناعة"
+        },
+        "lessonCount": 5,
+        "lessons": [
+          {
+            "id": "biology.prep3.u4.l1",
+            "title": {
+              "en": "Immunity in plants",
+              "ar": "المناعة في النبات",
+              "arz": "المناعة في النبات"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u4.l2",
+            "title": {
+              "en": "Lymph organs and white blood cells",
+              "ar": "الأعضاء الليمفاوية وخلايا الدم البيضاء",
+              "arz": "الأعضاء الليمفاوية وخلايا الدم البيضاء"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u4.l3",
+            "title": {
+              "en": "Macrophages, helper chemicals and antibodies",
+              "ar": "البلعميات والمواد المساعدة والأجسام المضادة",
+              "arz": "البلعميات والمواد المساعدة والأجسام المضادة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u4.l4",
+            "title": {
+              "en": "Natural immunity",
+              "ar": "المناعة الطبيعية",
+              "arz": "المناعة الطبيعية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u4.l5",
+            "title": {
+              "en": "Acquired immunity and its stages",
+              "ar": "المناعة المكتسبة ومراحلها",
+              "arz": "المناعة المكتسبة ومراحلها"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "biology.prep3.u5",
+        "title": {
+          "en": "Nuclear DNA",
+          "ar": "الحمض النووي DNA",
+          "arz": "الحمض النووي DNA"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "biology.prep3.u5.l1",
+            "title": {
+              "en": "The evidence that DNA carries the genes",
+              "ar": "الأدلة على أن DNA هو المادة الوراثية",
+              "arz": "الأدلة على أن DNA هو المادة الوراثية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u5.l2",
+            "title": {
+              "en": "The structure of DNA, its replication and its repair",
+              "ar": "تركيب DNA وتضاعفه وإصلاح عيوبه",
+              "arz": "تركيب DNA وتضاعفه وإصلاح عيوبه"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u5.l3",
+            "title": {
+              "en": "How DNA is packed, and what the genome is",
+              "ar": "تكاثف DNA والمحتوى الجيني",
+              "arz": "تكاثف DNA والمحتوى الجيني"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u5.l4",
+            "title": {
+              "en": "Mutations",
+              "ar": "الطفرات",
+              "arz": "الطفرات"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "biology.prep3.u6",
+        "title": {
+          "en": "Nucleic acids and protein synthesis",
+          "ar": "الأحماض النووية وتخليق البروتين",
+          "arz": "الأحماض النووية وتخليق البروتين"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "biology.prep3.u6.l1",
+            "title": {
+              "en": "Proteins and the three kinds of RNA",
+              "ar": "البروتينات وأنواع RNA",
+              "arz": "البروتينات وأنواع RNA"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u6.l2",
+            "title": {
+              "en": "The genetic code and protein synthesis",
+              "ar": "الشفرة الوراثية وتخليق البروتين",
+              "arz": "الشفرة الوراثية وتخليق البروتين"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u6.l3",
+            "title": {
+              "en": "Molecular technology: hybridisation",
+              "ar": "التكنولوجيا الجزيئية وتهجين DNA",
+              "arz": "التكنولوجيا الجزيئية وتهجين DNA"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u6.l4",
+            "title": {
+              "en": "Restriction enzymes, cloning and recombinant DNA",
+              "ar": "إنزيمات القصر والاستنساخ وDNA معاد الاتحاد",
+              "arz": "إنزيمات القصر والاستنساخ وDNA معاد الاتحاد"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "biology.prep3.u7",
+        "title": {
+          "en": "The Earth and the biology of rocks",
+          "ar": "الأحياء وعلوم الأرض",
+          "arz": "الأحياء وعلوم الأرض"
+        },
+        "lessonCount": 6,
+        "lessons": [
+          {
+            "id": "biology.prep3.u7.l1",
+            "title": {
+              "en": "The matter of the Earth and the branches of geology",
+              "ar": "مادة الأرض وفروع الجيولوجيا ومكونات الكوكب",
+              "arz": "مادة الأرض وفروع الجيولوجيا ومكونات الكوكب"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u7.l2",
+            "title": {
+              "en": "Geological structures",
+              "ar": "التراكيب الجيولوجية",
+              "arz": "التراكيب الجيولوجية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u7.l3",
+            "title": {
+              "en": "Minerals, crystals and their properties",
+              "ar": "المعادن والبلورات وخواصها",
+              "arz": "المعادن والبلورات وخواصها"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u7.l4",
+            "title": {
+              "en": "Igneous rocks",
+              "ar": "الصخور النارية",
+              "arz": "الصخور النارية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u7.l5",
+            "title": {
+              "en": "Sedimentary rocks and the energy they hold",
+              "ar": "الصخور الرسوبية ومصادر الطاقة",
+              "arz": "الصخور الرسوبية ومصادر الطاقة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "biology.prep3.u7.l6",
+            "title": {
+              "en": "Metamorphic rocks and the rock cycle",
+              "ar": "الصخور المتحولة ودورة الصخور",
+              "arz": "الصخور المتحولة ودورة الصخور"
+            },
+            "questions": 3
+          }
+        ]
+      }
+    ]
+  },
+  "missing": [
+    {
+      "item": "the chapter exercise pages are read but not reproduced",
+      "why": "printed matter that is not a lesson list",
+      "status": "read or known and deliberately not reproduced"
+    }
+  ],
+  "sourcesConsulted": [
+    "the book PDF named above, at the pages listed",
+    "the pack own page or heading notes kept while reading"
+  ],
+  "needsVerification": [
+    "figures, dates and values should be checked against the current print run before classroom use",
+    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review"
+  ],
+  "licence": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "teacherReviewed": false,
+  "teacherReviewNote": "no qualified teacher has reviewed this pack",
+  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
+  "scopeSummaryAr": "الأحياء للصف الثالث الثانوي، تغطي الكتاب كاملًا على مستوى المقاطع: أربعة وأربعون درسًا في سبعة أبواب، كل درس عنوان ملوّن قُرئ من صفحات الباب وبترتيبه (تسعة، سبعة، تسعة، خمسة، أربعة، أربعة، ستة). قُرئت صفحات المتن صفحة صفحة كصور، فالتفصيل مأخوذ من الكتاب لا من الذاكرة، وصفحات التدريبات في نهاية كل باب قُرئت ولا تحمل عناوين جديدة ولم تُنقل.",
+  "coverageGapAr": "لا يوجد مقطع مطبوع تبقّى بلا قراءة في المتن.",
+  "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
+  "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
+  "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
+  "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
+}
