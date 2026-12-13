@@ -50,6 +50,92 @@
           "ar": "الإشارة تحدد الاتجاه والقيمة القريبة من الواحد تحدد القوة.",
           "arz": "الإشارة بتحدد الاتجاه والقيمة القريبة من الواحد بتحدد القوة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "One pair of variables gives a coefficient of minus 0.9 and another gives 0.4. Which relation is stronger?",
+          "ar": "يعطي زوج من المتغيرات معامل ارتباط −٠٫٩ ويعطي زوج آخر ٠٫٤. أي العلاقتين أقوى؟",
+          "arz": "زوج متغيرات بيدي معامل −٠٫٩ وزوج تاني بيدي ٠٫٤. أنهي علاقة أقوى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The one with minus 0.9, because its size is nearer one",
+              "ar": "العلاقة ذات −٠٫٩، لأن مقدارها أقرب إلى الواحد",
+              "arz": "العلاقة اللي فيها −٠٫٩، لأن مقدارها أقرب للواحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The one with 0.4, because it is positive",
+              "ar": "العلاقة ذات ٠٫٤، لأنها موجبة",
+              "arz": "العلاقة اللي فيها ٠٫٤، لأنها موجبة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They are equally strong because the signs differ",
+              "ar": "متساويتان في القوة لاختلاف الإشارتين",
+              "arz": "متساويتين في القوة لاختلاف الإشارتين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The sign gives the direction and the size gives the strength, so a value near minus one is a strong negative relation. The positive sign of 0.4 says direction only, not strength.",
+          "ar": "الإشارة تعطي الاتجاه والمقدار يعطي القوة، فالقيمة القريبة من سالب واحد علاقة سالبة قوية. وإشارة ٠٫٤ الموجبة تدل على الاتجاه فقط لا القوة.",
+          "arz": "الإشارة بتدي الاتجاه والمقدار بيدي القوة، فالقيمة القريبة من سالب واحد علاقة سالبة قوية. وإشارة ٠٫٤ الموجبة بتدل على الاتجاه بس مش القوة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A coefficient of correlation comes out exactly zero. What does this say?",
+          "ar": "خرج معامل ارتباط مساوٍ للصفر تمامًا. ماذا يعني ذلك؟",
+          "arz": "معامل ارتباط طلع صفر بالظبط. ده معناه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "There is no linear relation, though another kind of relation may exist",
+              "ar": "لا توجد علاقة خطية، مع احتمال وجود علاقة من نوع آخر",
+              "arz": "مفيش علاقة خطية، مع احتمال وجود علاقة من نوع تاني"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The two variables are completely unrelated in every way",
+              "ar": "المتغيران غير مرتبطين تمامًا بأي وجه",
+              "arz": "المتغيرين مش مرتبطين خالص بأي شكل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The calculation must be wrong, because zero is impossible",
+              "ar": "الحساب خطأ بالضرورة، لأن الصفر مستحيل",
+              "arz": "الحساب غلط بالضرورة، لأن الصفر مستحيل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The coefficient measures a linear relation only, so zero rules out a straight-line pattern and nothing more. A curved relation can be strong while the coefficient is zero.",
+          "ar": "المعامل يقيس العلاقة الخطية وحدها، فالصفر ينفي النمط المستقيم ولا شيء أكثر. وقد تكون العلاقة المنحنية قوية والمعامل صفرًا.",
+          "arz": "المعامل بيقيس العلاقة الخطية بس، فالصفر بينفي النمط المستقيم ومش أكتر. وممكن العلاقة المنحنية تبقى قوية والمعامل صفر."
+        }
       }
     ]
   },
@@ -103,6 +189,92 @@
           "en": "The slope is the rate of change of y with x.",
           "ar": "الميل هو معدل تغيّر y بتغيّر x.",
           "arz": "الميل هو معدل تغير y مع x."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The regression line of y on x is y = 3 + 2x. What happens to the predicted y when x rises by one unit?",
+          "ar": "خط انحدار ص على س هو ص = ٣ + ٢س. ماذا يحدث للقيمة المتنبأ بها لـ ص إذا زادت س وحدة واحدة؟",
+          "arz": "خط انحدار ص على س هو ص = ٣ + ٢س. القيمة المتوقعة لـ ص بتحصل لها إيه لو س زادت وحدة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It rises by 2",
+              "ar": "تزيد بمقدار ٢",
+              "arz": "بتزيد بمقدار ٢"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It rises by 3",
+              "ar": "تزيد بمقدار ٣",
+              "arz": "بتزيد بمقدار ٣"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It rises by 5",
+              "ar": "تزيد بمقدار ٥",
+              "arz": "بتزيد بمقدار ٥"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The slope is the change in y for one unit of x, so the answer is 2. The 3 is the intercept, the value when x is zero, and 5 adds the two numbers in the equation.",
+          "ar": "الميل هو تغير ص مقابل وحدة في س، فالإجابة ٢. والـ ٣ هي الجزء المقطوع، أي القيمة عند س = ٠، و٥ تجمع العددين في المعادلة.",
+          "arz": "الميل هو تغير ص مقابل وحدة في س، فالإجابة ٢. والـ ٣ هي الجزء المقطوع، يعني القيمة عند س = ٠، و٥ بتجمع العددين في المعادلة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A fitted line is used to predict y at a value of x far outside the observed data. What should be said about the prediction?",
+          "ar": "يُستخدم خط ملائم للتنبؤ بـ ص عند قيمة س بعيدة خارج البيانات المرصودة. ماذا يقال عن هذا التنبؤ؟",
+          "arz": "خط ملائم بيتستخدم للتنبؤ بـ ص عند قيمة س بعيدة بره البيانات المرصودة. نقول إيه عن التنبؤ ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is unreliable, because the line was fitted only inside the observed range",
+              "ar": "غير موثوق، لأن الخط لُوِّم داخل المدى المرصود فقط",
+              "arz": "مش موثوق، لأن الخط اتلوم جوه المدى المرصود بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is exact, because the line is a mathematical equation",
+              "ar": "دقيق، لأن الخط معادلة رياضية",
+              "arz": "دقيق، لأن الخط معادلة رياضية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is reliable if the slope is positive",
+              "ar": "موثوق إذا كان الميل موجبًا",
+              "arz": "موثوق لو الميل موجب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A prediction inside the observed range is supported by the data, while one far outside it assumes the straight pattern continues where nothing was measured. That is why the pages limit prediction to the observed range.",
+          "ar": "التنبؤ داخل المدى المرصود تدعمه البيانات، أما التنبؤ البعيد خارجه فيفترض استمرار النمط المستقيم حيث لم يُقس شيء. ولهذا تحصر الصفحات التنبؤ في المدى المرصود.",
+          "arz": "التنبؤ جوه المدى المرصود بتدعمه البيانات، أما البعيد بره بيفترض إن النمط المستقيم بيكمل في مكان ما اتقاسش فيه. وعشان كده الصفحات بتحصر التنبؤ في المدى المرصود."
         }
       }
     ]
@@ -158,6 +330,92 @@
           "ar": "كل قيمة أصلية تظهر ورقة، فتبقى القيم الدقيقة محفوظة.",
           "arz": "كل قيمة أصلية بتظهر ورقة، فالقيم الدقيقة بتفضل محفوظة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The values 12, 15, 17 and 21 are shown on a stem and leaf display. What is the median?",
+          "ar": "القيم ١٢ و١٥ و١٧ و٢١ معروضة على ساق وورقة. ما الوسيط؟",
+          "arz": "القيم ١٢ و١٥ و١٧ و٢١ معروضة على ساق وورقة. الوسيط كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "16",
+              "ar": "١٦",
+              "arz": "١٦"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "17",
+              "ar": "١٧",
+              "arz": "١٧"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "15",
+              "ar": "١٥",
+              "arz": "١٥"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "With four values ordered, the median is the mean of the second and third, which is 16. Reading the display keeps every original value, so no rounding stands between the data and the median.",
+          "ar": "بالقيم الأربع مرتبة يكون الوسيط متوسط القيمتين الثانية والثالثة، أي ١٦. وقراءة العرض تحفظ كل قيمة أصلية، فلا يوجد تقريب بين البيانات والوسيط.",
+          "arz": "بالقيم الأربعة مرتبة الوسيط متوسط القيمتين التانية والتالتة، يعني ١٦. وقراءة العرض بتحفظ كل قيمة أصلية، فمفيش تقريب بين البيانات والوسيط."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a stem and leaf display keep that a histogram loses?",
+          "ar": "ما الذي يحفظه عرض الساق والورقة ويفقده المدرج التكراري؟",
+          "arz": "إيه اللي عرض الساق والورقة بيحفظه والمدرج التكراري بيضيعه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The exact original values",
+              "ar": "القيم الأصلية الدقيقة",
+              "arz": "القيم الأصلية الدقيقة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The overall shape of the data",
+              "ar": "الشكل العام للبيانات",
+              "arz": "الشكل العام للبيانات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The order of the values",
+              "ar": "ترتيب القيم",
+              "arz": "ترتيب القيم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Each original value appears as a leaf, so the exact numbers survive and the median can be read directly. A histogram keeps the shape but groups the values into classes.",
+          "ar": "كل قيمة أصلية تظهر ورقةً، فتبقى الأعداد الدقيقة ويمكن قراءة الوسيط مباشرة. والمدرج التكراري يحفظ الشكل لكنه يجمع القيم في فئات.",
+          "arz": "كل قيمة أصلية بتظهر ورقة، فالأعداد الدقيقة بتفضل والوسيط بيتقرأ على طول. والمدرج التكراري بيحفظ الشكل بس بيجمع القيم في فئات."
+        }
       }
     ]
   },
@@ -211,6 +469,92 @@
           "en": "The box spans the interquartile range, which holds the middle half.",
           "ar": "الصندوق يمتد على المدى الربيعي الذي يحوي النصف الأوسط.",
           "arz": "الصندوق بيمتد على المدى الربيعي اللي فيه النص الأوسط."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The first quartile of a set of data is 12 and the third is 20. What is the interquartile range?",
+          "ar": "الربيع الأول لمجموعة بيانات ١٢ والثالث ٢٠. ما المدى الربيعي؟",
+          "arz": "الربيع الأول لمجموعة بيانات ١٢ والتالت ٢٠. المدى الربيعي كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "8",
+              "ar": "٨",
+              "arz": "٨"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "16",
+              "ar": "١٦",
+              "arz": "١٦"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4",
+              "ar": "٤",
+              "arz": "٤"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The interquartile range is the third quartile minus the first, so 20 minus 12 is 8. Sixteen doubles it and 4 is the semi-interquartile range, which is half of it.",
+          "ar": "المدى الربيعي هو الربيع الثالث ناقص الأول، أي ٢٠ − ١٢ = ٨. و١٦ يضاعفه، و٤ هو المدى الربيعي النصفي أي نصفه.",
+          "arz": "المدى الربيعي هو الربيع التالت ناقص الأول، يعني ٢٠ − ١٢ = ٨. و١٦ بيضاعفه، و٤ هو المدى الربيعي النصفي يعني نصه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the box in a box plot span?",
+          "ar": "ما الذي يمتد عليه الصندوق في مخطط الصندوق؟",
+          "arz": "الصندوق في مخطط الصندوق بيمتد على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "From the first to the third quartile",
+              "ar": "من الربيع الأول إلى الربيع الثالث",
+              "arz": "من الربيع الأول للربيع التالت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "From the smallest to the largest value",
+              "ar": "من أصغر قيمة إلى أكبر قيمة",
+              "arz": "من أصغر قيمة لأكبر قيمة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "From the mean to the median",
+              "ar": "من المتوسط إلى الوسيط",
+              "arz": "من المتوسط للوسيط"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The box spans the interquartile range, which holds the middle half of the data, and the line inside it marks the median. The smallest and largest values sit at the ends of the whiskers.",
+          "ar": "الصندوق يمتد على المدى الربيعي الذي يحتوي النصف الأوسط من البيانات، والخط داخله يمثل الوسيط. وأصغر قيمة وأكبرها عند طرفي الشعبتين.",
+          "arz": "الصندوق بيمتد على المدى الربيعي اللي فيه النص الأوسط من البيانات، والخط جوّاه بيمثل الوسيط. وأصغر قيمة وأكبرها عند طرفي الشعبتين."
         }
       }
     ]
@@ -266,6 +610,92 @@
           "ar": "يُبنى من الرباعيات فلا تؤثر فيه الأطراف.",
           "arz": "بيتبني من الرباعيات فالأطراف مش بتأثر فيه."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The quartiles of a set of data are 12 and 20. What is the semi-interquartile range?",
+          "ar": "ربيعا مجموعة بيانات هما ١٢ و٢٠. ما المدى الربيعي النصفي؟",
+          "arz": "ربيعي مجموعة بيانات هما ١٢ و٢٠. المدى الربيعي النصفي كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4",
+              "ar": "٤",
+              "arz": "٤"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "8",
+              "ar": "٨",
+              "arz": "٨"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "16",
+              "ar": "١٦",
+              "arz": "١٦"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The semi-interquartile range is half the interquartile range, and the interquartile range here is 8, so the answer is 4. Answering 8 gives the full interquartile range.",
+          "ar": "المدى الربيعي النصفي هو نصف المدى الربيعي، والمدى الربيعي هنا ٨، فالإجابة ٤. والإجابة ٨ تعطي المدى الربيعي الكامل.",
+          "arz": "المدى الربيعي النصفي هو نص المدى الربيعي، والمدى الربيعي هنا ٨، فالإجابة ٤. والإجابة ٨ بتدي المدى الربيعي الكامل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is the semi-interquartile range useful when the data contain outliers?",
+          "ar": "لماذا يفيد المدى الربيعي النصفي عندما تحتوي البيانات قيمًا شاذة؟",
+          "arz": "ليه المدى الربيعي النصفي مفيد لما البيانات فيها قيم شاذة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it is built from the quartiles, so extreme values do not affect it",
+              "ar": "لأنه مبني من الأرباع، فلا تؤثر فيه القيم المتطرفة",
+              "arz": "لأنه مبني من الأرباع، فالقيم المتطرفة ما بتأثرش فيه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it removes the outliers from the data",
+              "ar": "لأنه يحذف القيم الشاذة من البيانات",
+              "arz": "لأنه بيشيل القيم الشاذة من البيانات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it is always larger than the range",
+              "ar": "لأنه دائمًا أكبر من المدى",
+              "arz": "لأنه دايمًا أكبر من المدى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "It measures the spread of the middle half only, so a very large or very small value changes nothing in it. It does not delete any value, it simply does not depend on the extremes.",
+          "ar": "إنه يقيس تشتت النصف الأوسط وحده، فالقيمة الكبيرة جدًا أو الصغيرة جدًا لا تغير فيه شيئًا. وهو لا يحذف أي قيمة، بل لا يعتمد على الطرفين.",
+          "arz": "هو بيقيس تشتت النص الأوسط بس، فالقيمة الكبيرة خالص أو الصغيرة خالص ما بتغيرش فيه حاجة. وهو ما بيشيلش أي قيمة، بس ما بيعتمدش على الطرفين."
+        }
       }
     ]
   },
@@ -319,6 +749,92 @@
           "en": "The even outcomes are 2, 4 and 6, so three of six equally likely outcomes.",
           "ar": "النواتج الزوجية 2 و4 و6، أي ثلاثة من ستة نواتج متساوية الاحتمال.",
           "arz": "النواتج الزوجية 2 و4 و6، يعني تلاتة من ستة نواتج متساوية الاحتمال."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A fair die is thrown once. What is the probability of a number greater than four?",
+          "ar": "يُلقى حجر نرد منتظم مرة واحدة. ما احتمال الحصول على عدد أكبر من أربعة؟",
+          "arz": "حجر نرد منتظم بيتلقي مرة. احتمال عدد أكبر من أربعة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One third",
+              "ar": "الثلث",
+              "arz": "التلت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One half",
+              "ar": "النصف",
+              "arz": "النص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Two thirds",
+              "ar": "الثلثان",
+              "arz": "التلتين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The outcomes greater than four are five and six, so two of six equally likely outcomes, which is one third. Answering one half counts three outcomes and answering two thirds inverts the fraction.",
+          "ar": "النتائج الأكبر من أربعة هي ٥ و٦، أي نتيجتان من ست نتائج متساوية الاحتمال، أي الثلث. والإجابة بالنصف تعد ثلاث نتائج، والثلثان تقلب الكسر.",
+          "arz": "النتايج الأكبر من أربعة هي ٥ و٦، يعني نتيجتين من ست نتايج متساوية الاحتمال، يعني التلت. والإجابة بالنص بتعد تلات نتايج، والتلتين بتقلب الكسر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If the probability of rain tomorrow is 0.3, what is the probability that it does not rain?",
+          "ar": "إذا كان احتمال المطر غدًا ٠٫٣، فما احتمال ألا تمطر؟",
+          "arz": "لو احتمال المطر بكرة ٠٫٣، احتمال إنها ما تمطرش كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.7",
+              "ar": "٠٫٧",
+              "arz": "٠٫٧"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.3",
+              "ar": "٠٫٣",
+              "arz": "٠٫٣"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1.3",
+              "ar": "١٫٣",
+              "arz": "١٫٣"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The probability of the complement is one minus the probability of the event, so 1 minus 0.3 is 0.7. A probability above one cannot exist, which rules out the last answer.",
+          "ar": "احتمال المتمم هو واحد ناقص احتمال الحدث، أي ١ − ٠٫٣ = ٠٫٧. والاحتمال الأكبر من واحد لا وجود له، وهذا ينفي الإجابة الأخيرة.",
+          "arz": "احتمال المتمم هو واحد ناقص احتمال الحدث، يعني ١ − ٠٫٣ = ٠٫٧. والاحتمال الأكبر من واحد مش موجود، وده بينفي الإجابة الأخيرة."
         }
       }
     ]
@@ -374,6 +890,92 @@
           "ar": "الشرط يحصر الفضاء في B، فاحتمال B هو المقام.",
           "arz": "الشرط بيحصر الفضاء في B، فاحتمال B هو المقام."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The probability of both A and B is 0.2 and the probability of B is 0.5. What is the probability of A given B?",
+          "ar": "احتمال حدوث أ وب معًا ٠٫٢ واحتمال ب ٠٫٥. ما احتمال أ بشرط ب؟",
+          "arz": "احتمال أ و ب مع بعض ٠٫٢ واحتمال ب ٠٫٥. احتمال أ بشرط ب كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.4",
+              "ar": "٠٫٤",
+              "arz": "٠٫٤"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.1",
+              "ar": "٠٫١",
+              "arz": "٠٫١"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.7",
+              "ar": "٠٫٧",
+              "arz": "٠٫٧"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The conditional probability divides the probability of both by the probability of the condition, so 0.2 over 0.5 is 0.4. Multiplying gives 0.1 and adding gives 0.7.",
+          "ar": "الاحتمال الشرطي يقسم احتمال الاثنين معًا على احتمال الشرط، أي ٠٫٢ ÷ ٠٫٥ = ٠٫٤. والضرب يعطي ٠٫١ والجمع يعطي ٠٫٧.",
+          "arz": "الاحتمال الشرطي بيقسم احتمال الاتنين مع بعض على احتمال الشرط، يعني ٠٫٢ ÷ ٠٫٥ = ٠٫٤. والضرب بيدي ٠٫١ والجمع بيدي ٠٫٧."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the formula for the probability of A given B, why is the probability of B the denominator?",
+          "ar": "في صيغة احتمال أ بشرط ب، لماذا يكون احتمال ب هو المقام؟",
+          "arz": "في صيغة احتمال أ بشرط ب، ليه احتمال ب هو المقام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because the condition shrinks the sample space to B",
+              "ar": "لأن الشرط يقلص فضاء العينة إلى ب",
+              "arz": "لأن الشرط بيقلص فضاء العينة لـ ب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because B is always more likely than A",
+              "ar": "لأن ب دائمًا أكثر احتمالًا من أ",
+              "arz": "لأن ب دايمًا أكتر احتمال من أ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because the two events are independent",
+              "ar": "لأن الحدثين مستقلان",
+              "arz": "لأن الحدثين مستقلين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Knowing that B happened leaves only the outcomes inside B, so the total to divide by is the probability of B. Dividing by the probability of A would answer the reverse question.",
+          "ar": "معرفة أن ب وقعت تترك فقط النتائج داخل ب، فالمجموع الذي نقسم عليه هو احتمال ب. والقسمة على احتمال أ تجيب عن السؤال المعاكس.",
+          "arz": "معرفة إن ب حصلت بتسيب النتايج اللي جوه ب بس، فالمجموع اللي بنقسم عليه هو احتمال ب. والقسمة على احتمال أ بتجاوب عن السؤال العكسي."
+        }
       }
     ]
   },
@@ -427,6 +1029,92 @@
           "en": "The product rule is the test of independence.",
           "ar": "قانون الضرب هو أداة اختبار الاستقلال.",
           "arz": "قانون الضرب هو اختبار الاستقلال."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two independent events have probabilities 0.5 and 0.4. What is the probability that both happen?",
+          "ar": "حدثان مستقلان احتمالاهما ٠٫٥ و٠٫٤. ما احتمال حدوثهما معًا؟",
+          "arz": "حدثين مستقلين احتمالهم ٠٫٥ و٠٫٤. احتمال إن الاتنين يحصلوا مع بعض كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.2",
+              "ar": "٠٫٢",
+              "arz": "٠٫٢"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.9",
+              "ar": "٠٫٩",
+              "arz": "٠٫٩"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.45",
+              "ar": "٠٫٤٥",
+              "arz": "٠٫٤٥"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "For independent events the probability of both is the product, so 0.5 times 0.4 is 0.2. Adding gives 0.9, which is the rule for mutually exclusive events, not for independent ones.",
+          "ar": "للأحداث المستقلة احتمال الاثنين هو حاصل الضرب، أي ٠٫٥ × ٠٫٤ = ٠٫٢. والجمع يعطي ٠٫٩، وهو حكم الأحداث المتنافية لا المستقلة.",
+          "arz": "للأحداث المستقلة احتمال الاتنين هو حاصل الضرب، يعني ٠٫٥ × ٠٫٤ = ٠٫٢. والجمع بيدي ٠٫٩، وده حكم الأحداث المتنافية مش المستقلة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Are two mutually exclusive events with non-zero probabilities independent?",
+          "ar": "هل يكون حدثان متنافيان احتمالهما غير صفري مستقلين؟",
+          "arz": "حدثين متنافيين احتمالهم مش صفر بيكونوا مستقلين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "No, because one happening rules the other out, so the probability of both is zero while the product is not",
+              "ar": "لا، لأن وقوع أحدهما ينفي الآخر، فاحتمال الاثنين صفر بينما حاصل الضرب ليس صفرًا",
+              "arz": "لأ، لأن وقوع واحد منهم بينفي التاني، فاحتمال الاتنين صفر وحاصل الضرب مش صفر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Yes, because they cannot happen together",
+              "ar": "نعم، لأنهما لا يحدثان معًا",
+              "arz": "أيوه، لأنهم ما بيحصلوش مع بعض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Yes, because their probabilities are both between zero and one",
+              "ar": "نعم، لأن كلا احتماليهما بين الصفر والواحد",
+              "arz": "أيوه، لأن احتمال كل واحد منهم بين الصفر والواحد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Mutual exclusion makes the intersection impossible, so its probability is zero, while the product of two non-zero probabilities is not zero, and the independence test fails. The two ideas describe different things.",
+          "ar": "التنافي يجعل التقاطع مستحيلًا فاحتماله صفر، بينما حاصل ضرب احتمالين غير صفريين ليس صفرًا، فيفشل اختبار الاستقلال. والفكرتان تصفان أمرين مختلفين.",
+          "arz": "التنافي بيخلي التقاطع مستحيل فاحتماله صفر، بينما حاصل ضرب احتمالين مش صفر مش صفر، فاختبار الاستقلال بيفشل. والفكرتين بيوصفوا حاجتين مختلفتين."
         }
       }
     ]
@@ -482,6 +1170,92 @@
           "ar": "مجموع احتمالات النواتج جميعها واحد.",
           "arz": "مجموع احتمالات كل النواتج واحد."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A discrete random variable takes the values 1, 2 and 3 with probabilities 0.2, 0.3 and x. What is x?",
+          "ar": "متغير عشوائي متقطع يأخذ القيم ١ و٢ و٣ باحتمالات ٠٫٢ و٠٫٣ و س. ما قيمة س؟",
+          "arz": "متغير عشوائي متقطع بياخد القيم ١ و٢ و٣ باحتمالات ٠٫٢ و٠٫٣ و س. س كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.5",
+              "ar": "٠٫٥",
+              "arz": "٠٫٥"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.3",
+              "ar": "٠٫٣",
+              "arz": "٠٫٣"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1",
+              "ar": "١",
+              "arz": "١"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The probabilities of a distribution add to one, so x is 1 minus 0.5, which is 0.5. Answering one ignores the two given probabilities.",
+          "ar": "احتمالات التوزيع مجموعها واحد، فـ س = ١ − ٠٫٥ = ٠٫٥. والإجابة بواحد تتجاهل الاحتمالين المعطيين.",
+          "arz": "احتمالات التوزيع مجموعها واحد، فـ س = ١ − ٠٫٥ = ٠٫٥. والإجابة بواحد بتتجاهل الاحتمالين المعطيين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A table of a discrete distribution lists probabilities 0.4, 0.4 and 0.3. What is wrong with it?",
+          "ar": "جدول توزيع متقطع يعرض احتمالات ٠٫٤ و٠٫٤ و٠٫٣. ما الخطأ فيه؟",
+          "arz": "جدول توزيع متقطع بيعرض احتمالات ٠٫٤ و٠٫٤ و٠٫٣. الغلط فيه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The probabilities add to 1.1, and a distribution must add to exactly 1",
+              "ar": "مجموع الاحتمالات ١٫١، والتوزيع يجب أن يكون مجموعه واحدًا تمامًا",
+              "arz": "مجموع الاحتمالات ١٫١، والتوزيع لازم مجموعه واحد بالظبط"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One probability is larger than the others",
+              "ar": "أحد الاحتمالات أكبر من الباقي",
+              "arz": "احتمال منهم أكبر من الباقي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Three values are too few for a distribution",
+              "ar": "ثلاث قيم قليلة جدًا لتوزيع",
+              "arz": "تلات قيم قليلين أوي لتوزيع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Every probability is between zero and one here, but the total is 1.1 and the second condition of a distribution fails. A distribution must add to exactly one, whatever the number of values.",
+          "ar": "كل احتمال هنا بين الصفر والواحد، لكن المجموع ١٫١ فيفشل الشرط الثاني للتوزيع. والتوزيع يجب أن يكون مجموعه واحدًا تمامًا مهما كان عدد القيم.",
+          "arz": "كل احتمال هنا بين الصفر والواحد، بس المجموع ١٫١ فشرط التوزيع التاني بيفشل. والتوزيع لازم مجموعه واحد بالظبط مهما كان عدد القيم."
+        }
       }
     ]
   },
@@ -535,6 +1309,92 @@
           "en": "It is a probability-weighted mean, so it describes the long run.",
           "ar": "إنه متوسط موزون بالاحتمالات يصف المدى الطويل.",
           "arz": "إنه متوسط موزون بالاحتمالات بيوصف المدى الطويل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A random variable takes the values 0, 1 and 2 with probabilities 0.5, 0.3 and 0.2. What is its expectation?",
+          "ar": "متغير عشوائي يأخذ القيم ٠ و١ و٢ باحتمالات ٠٫٥ و٠٫٣ و٠٫٢. ما توقعه؟",
+          "arz": "متغير عشوائي بياخد القيم ٠ و١ و٢ باحتمالات ٠٫٥ و٠٫٣ و٠٫٢. توقعه كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "0.7",
+              "ar": "٠٫٧",
+              "arz": "٠٫٧"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1",
+              "ar": "١",
+              "arz": "١"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1.5",
+              "ar": "١٫٥",
+              "arz": "١٫٥"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The expectation is each value times its probability added up: zero plus 0.3 plus 0.4, which is 0.7. Answering 1 takes the middle value as if the probabilities were equal.",
+          "ar": "التوقع هو مجموع كل قيمة في احتمالها: صفر + ٠٫٣ + ٠٫٤ = ٠٫٧. والإجابة بواحد تأخذ القيمة الوسطى كأن الاحتمالات متساوية.",
+          "arz": "التوقع هو مجموع كل قيمة في احتمالها: صفر + ٠٫٣ + ٠٫٤ = ٠٫٧. والإجابة بواحد بتاخد القيمة الوسطى كأن الاحتمالات متساوية."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is the expectation not the same as the most likely value?",
+          "ar": "لماذا لا يكون التوقع هو نفسه القيمة الأكثر احتمالًا؟",
+          "arz": "ليه التوقع مش هو نفسه القيمة الأكثر احتمال؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it is a probability-weighted mean over many trials",
+              "ar": "لأنه متوسط مرجح بالاحتمالات على مدى تجارب كثيرة",
+              "arz": "لأنه متوسط مرجح بالاحتمالات على مدى تجارب كتير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it is always the largest value",
+              "ar": "لأنه دائمًا أكبر قيمة",
+              "arz": "لأنه دايمًا أكبر قيمة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it ignores the probabilities",
+              "ar": "لأنه يتجاهل الاحتمالات",
+              "arz": "لأنه بيتجاهل الاحتمالات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The expectation weights every value by its probability, so it describes the average over many trials and can differ from the single most likely value. It is not defined by the probabilities being ignored.",
+          "ar": "التوقع يرجح كل قيمة باحتمالها، فيصف المتوسط على مدى تجارب كثيرة وقد يختلف عن القيمة الأكثر احتمالًا وحدها. وهو لا يقوم على تجاهل الاحتمالات.",
+          "arz": "التوقع بيرجح كل قيمة باحتمالها، فبيوصف المتوسط على مدى تجارب كتير وممكن يختلف عن القيمة الأكثر احتمال لوحدها. وهو مش قايم على تجاهل الاحتمالات."
         }
       }
     ]
@@ -590,6 +1450,92 @@
           "ar": "توزيع ذي الحدين متوسطه n p وتباينه n p q.",
           "arz": "ذو الحدين متوسطه n p وتباينه n p q."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A binomial distribution has 10 independent trials with probability of success 0.5. What is its mean?",
+          "ar": "لتوزيع ذي حدين ١٠ تجارب مستقلة واحتمال نجاح ٠٫٥. ما متوسطه؟",
+          "arz": "لتوزيع ذي حدين ١٠ تجارب مستقلة واحتمال نجاح ٠٫٥. متوسطه كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5",
+              "ar": "٥",
+              "arz": "٥"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "0.5",
+              "ar": "٠٫٥",
+              "arz": "٠٫٥"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2.5",
+              "ar": "٢٫٥",
+              "arz": "٢٫٥"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The mean of a binomial is the number of trials times the probability of success, so 10 times 0.5 is 5. The value 2.5 is the variance, which multiplies also by the probability of failure.",
+          "ar": "متوسط ذي الحدين هو عدد التجارب في احتمال النجاح، أي ١٠ × ٠٫٥ = ٥. والقيمة ٢٫٥ هي التباين، لأنه يضرب أيضًا في احتمال الفشل.",
+          "arz": "متوسط ذي الحدين هو عدد التجارب في احتمال النجاح، يعني ١٠ × ٠٫٥ = ٥. والقيمة ٢٫٥ هي التباين، لأنه بيضرب كمان في احتمال الفشل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which distribution counts the trials up to and including the first success?",
+          "ar": "أي توزيع يعد التجارب حتى أول نجاح شاملًا إياه؟",
+          "arz": "أنهي توزيع بيعد التجارب لحد أول نجاح وشاملة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The geometric distribution",
+              "ar": "التوزيع الهندسي",
+              "arz": "التوزيع الهندسي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The binomial distribution",
+              "ar": "التوزيع ذو الحدين",
+              "arz": "التوزيع ذو الحدين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The normal distribution",
+              "ar": "التوزيع الطبيعي",
+              "arz": "التوزيع الطبيعي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The geometric distribution counts trials to the first success, with probability q to the power k minus one times p. The binomial counts successes in a fixed number of trials, which is a different question.",
+          "ar": "التوزيع الهندسي يعد التجارب حتى أول نجاح، واحتماله احتمال الفشل مرفوعًا إلى (عدد التجارب ناقص واحد) مضروبًا في احتمال النجاح. وذو الحدين يعد النجاحات في عدد ثابت من التجارب، وهو سؤال مختلف.",
+          "arz": "التوزيع الهندسي بيعد التجارب لحد أول نجاح، واحتماله احتمال الفشل مرفوع لـ (عدد التجارب ناقص واحد) مضروب في احتمال النجاح. وذو الحدين بيعد النجاحات في عدد ثابت من التجارب، وده سؤال مختلف."
+        }
       }
     ]
   },
@@ -643,6 +1589,92 @@
           "en": "A point has no area, so its probability vanishes while intervals keep area.",
           "ar": "النقطة بلا مساحة فيتلاشى احتمالها وتبقى المساحة للفترات.",
           "arz": "النقطة مالهاش مساحة فاحتمالها بيتلاشى والمساحة بتفضل للفترات."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For a continuous random variable with a density curve, how is the probability of an interval found?",
+          "ar": "لمتغير عشوائي متصل له منحنى كثافة، كيف يُوجد احتمال فترة؟",
+          "arz": "لمتغير عشوائي متصل ليه منحنى كثافة، احتمال فترة بيتجاب إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "As the area under the curve over that interval",
+              "ar": "كمساحة تحت المنحنى على تلك الفترة",
+              "arz": "كمساحة تحت المنحنى على الفترة دي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "As the height of the curve at the middle of the interval",
+              "ar": "كارتفاع المنحنى عند منتصف الفترة",
+              "arz": "كارتفاع المنحنى عند نص الفترة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "As the value of the density at the end of the interval",
+              "ar": "كقيمة الكثافة عند نهاية الفترة",
+              "arz": "كقيمة الكثافة عند نهاية الفترة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Probability is area under the density curve, and the whole area is one. A single height is a density, not a probability, which is why a point has probability zero.",
+          "ar": "الاحتمال هو المساحة تحت منحنى الكثافة، والمساحة الكلية واحد. والارتفاع وحده كثافة لا احتمال، ولهذا يكون احتمال النقطة صفرًا.",
+          "arz": "الاحتمال هو المساحة تحت منحنى الكثافة، والمساحة الكلية واحد. والارتفاع لوحده كثافة مش احتمال، وعشان كده احتمال النقطة صفر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the probability that a continuous random variable takes one exact value?",
+          "ar": "ما احتمال أن يأخذ متغير عشوائي متصل قيمة دقيقة واحدة؟",
+          "arz": "احتمال إن متغير عشوائي متصل ياخد قيمة واحدة بالظبط كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Zero, because a point has no area",
+              "ar": "صفر، لأن النقطة ليس لها مساحة",
+              "arz": "صفر، لأن النقطة ملوهاش مساحة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One, because the value is in the range",
+              "ar": "واحد، لأن القيمة داخل المدى",
+              "arz": "واحد، لأن القيمة جوه المدى"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The height of the density at that value",
+              "ar": "ارتفاع الكثافة عند تلك القيمة",
+              "arz": "ارتفاع الكثافة عند القيمة دي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Probabilities of a continuous variable are areas, and a single point carries no area, so its probability is zero while intervals keep theirs. The height of the curve is the density, not the probability.",
+          "ar": "احتمالات المتغير المتصل مساحات، والنقطة الواحدة لا مساحة لها، فاحتمالها صفر بينما تحتفظ الفترات باحتمالاتها. وارتفاع المنحنى كثافة لا احتمال.",
+          "arz": "احتمالات المتغير المتصل مساحات، والنقطة الواحدة ملوهاش مساحة، فاحتمالها صفر بينما الفترات بتحتفظ باحتمالاتها. وارتفاع المنحنى كثافة مش احتمال."
         }
       }
     ]
@@ -698,6 +1730,92 @@
           "ar": "التماثل يجعل المتوسطات الثلاثة في نقطة واحدة ويقسم المساحة نصفين.",
           "arz": "التماثل بيخلّي المتوسطات التلاتة في نقطة واحدة ويقسم المساحة نصين."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In a normal distribution, about what percentage of values lies within two standard deviations of the mean?",
+          "ar": "في توزيع طبيعي، ما النسبة التقريبية للقيم التي تقع داخل انحرافين معياريين من المتوسط؟",
+          "arz": "في توزيع طبيعي، نسبة القيم اللي بتقع جوه انحرافين معياريين من المتوسط حوالي كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "About 95 per cent",
+              "ar": "نحو ٩٥٪",
+              "arz": "حوالي ٩٥٪"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "About 68 per cent",
+              "ar": "نحو ٦٨٪",
+              "arz": "حوالي ٦٨٪"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "About 99.7 per cent",
+              "ar": "نحو ٩٩٫٧٪",
+              "arz": "حوالي ٩٩٫٧٪"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The rule of the curve gives about 68 per cent within one standard deviation, about 95 within two and about 99.7 within three. Each answer belongs to a different number of deviations.",
+          "ar": "قاعدة المنحنى تعطي نحو ٦٨٪ داخل انحراف واحد، ونحو ٩٥ داخل انحرافين، ونحو ٩٩٫٧ داخل ثلاثة. وكل إجابة تخص عددًا مختلفًا من الانحرافات.",
+          "arz": "قاعدة المنحنى بتدي حوالي ٦٨٪ جوه انحراف واحد، وحوالي ٩٥ جوه انحرافين، وحوالي ٩٩٫٧ جوه تلاتة. وكل إجابة بتخص عدد مختلف من الانحرافات."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the symmetry of the normal curve about its mean imply?",
+          "ar": "ماذا يستلزم تماثل المنحنى الطبيعي حول متوسطه؟",
+          "arz": "تماثل المنحنى الطبيعي حول متوسطه بيستلزم إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That the mean, the median and the mode coincide",
+              "ar": "أن المتوسط والوسيط والمنوال تتطابق",
+              "arz": "إن المتوسط والوسيط والمنوال بيتطابقوا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That all the values are equal",
+              "ar": "أن كل القيم متساوية",
+              "arz": "إن كل القيم متساوية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That the curve has no spread",
+              "ar": "أن المنحنى بلا تشتت",
+              "arz": "إن المنحنى من غير تشتت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Symmetry puts the middle value, the balancing point and the peak at one place, so the three averages coincide. It says nothing about the values being equal or the spread being zero.",
+          "ar": "التماثل يضع القيمة الوسطى ونقطة التوازن والقمة في موضع واحد، فتتطابق المتوسطات الثلاثة. ولا يقول شيئًا عن تساوي القيم أو انعدام التشتت.",
+          "arz": "التماثل بيحط القيمة الوسطى ونقطة التوازن والقمة في مكان واحد، فالمتوسطات التلاتة بتتطابق. وما بيقولش حاجة عن تساوي القيم أو انعدام التشتت."
+        }
       }
     ]
   },
@@ -752,6 +1870,92 @@
           "ar": "الجدول يحوي المساحات وقيم z، فالمساحة تعطي z و z تعطي x.",
           "arz": "الجدول فيه المساحات وقيم z، فالمساحة بتدّي z و z بتدّي x."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A value is 70, the mean is 60 and the standard deviation is 5. What is the standardised value?",
+          "ar": "قيمة تساوي ٧٠ والمتوسط ٦٠ والانحراف المعياري ٥. ما القيمة المعيارية؟",
+          "arz": "قيمة بتساوي ٧٠ والمتوسط ٦٠ والانحراف المعياري ٥. القيمة المعيارية كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2",
+              "ar": "٢",
+              "arz": "٢"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "10",
+              "ar": "١٠",
+              "arz": "١٠"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.5",
+              "ar": "٠٫٥",
+              "arz": "٠٫٥"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Standardising subtracts the mean and divides by the standard deviation, so 10 over 5 is 2. Answering 10 stops before dividing, and 0.5 divides the wrong way round.",
+          "ar": "التعيين القياسي يطرح المتوسط ويقسم على الانحراف المعياري، أي ١٠ ÷ ٥ = ٢. والإجابة ١٠ تتوقف قبل القسمة، و٠٫٥ تقسم بالعكس.",
+          "arz": "التعيين القياسي بيطرح المتوسط ويقسم على الانحراف المعياري، يعني ١٠ ÷ ٥ = ٢. والإجابة ١٠ بتوقف قبل القسمة، و٠٫٥ بتقسم بالعكس."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A problem gives a probability and asks for the value of x. What is the first step?",
+          "ar": "مسألة تعطي احتمالًا وتطلب قيمة س. ما الخطوة الأولى؟",
+          "arz": "مسألة بتدي احتمال وبتطلب قيمة س. الخطوة الأولى إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Find the standardised value from the area, then solve for x",
+              "ar": "إيجاد القيمة المعيارية من المساحة ثم حل المعادلة في س",
+              "arz": "تجيب القيمة المعيارية من المساحة وبعدين تحل على س"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Read x directly from the table",
+              "ar": "قراءة س مباشرة من الجدول",
+              "arz": "تقرا س على طول من الجدول"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Divide the probability by the mean",
+              "ar": "قسمة الاحتمال على المتوسط",
+              "arz": "تقسم الاحتمال على المتوسط"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The table holds areas and standardised values, so the area gives the standardised value and the equation x equals the mean plus that value times the standard deviation gives x. The table never holds the raw value.",
+          "ar": "الجدول يحتوي المساحات والقيم المعيارية، فالمساحة تعطي القيمة المعيارية، ثم تعطي معادلة س = المتوسط + القيمة المعيارية × الانحراف المعياري قيمة س. والجدول لا يحتوي القيمة الخام أبدًا.",
+          "arz": "الجدول فيه المساحات والقيم المعيارية، فالمساحة بتدي القيمة المعيارية، وبعدين معادلة س = المتوسط + القيمة المعيارية × الانحراف المعياري بتدي س. والجدول ما فيهوش القيمة الخام خالص."
+        }
       }
     ]
   },
@@ -805,6 +2009,92 @@
           "en": "Wider comes from a smaller sample or larger spread, so the estimate is less precise.",
           "ar": "الاتساع يأتي من عينة أصغر أو تشتت أكبر، فالتقدير أقل دقة.",
           "arz": "الاتساع بييجي من عينة أصغر أو تشتت أكبر، فالتقدير أقل دقة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a wider confidence interval indicate?",
+          "ar": "إلى ماذا يشير فاصل الثقة الأوسع؟",
+          "arz": "فاصل الثقة الأوسع بيشير لإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A less precise estimate, coming from a smaller sample or a larger spread",
+              "ar": "تقدير أقل دقة، ناتج من عينة أصغر أو تشتت أكبر",
+              "arz": "تقدير أقل دقة، ناتج من عينة أصغر أو تشتت أكبر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A more precise estimate, because more is covered",
+              "ar": "تقدير أدق، لأنه يغطي أكثر",
+              "arz": "تقدير أدق، لأنه بيغطي أكتر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An error in the calculation",
+              "ar": "خطأ في الحساب",
+              "arz": "غلط في الحساب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The width grows with the standard deviation and shrinks with the sample size, so a wider interval means a less precise estimate. Covering more values is not the same as being more precise.",
+          "ar": "العرض يزيد بزيادة الانحراف المعياري ويقل بزيادة حجم العينة، فالفاصل الأوسع يعني تقديرًا أقل دقة. وتغطية قيم أكثر ليست دقة أعلى.",
+          "arz": "العرض بيزيد بزيادة الانحراف المعياري وبيقل بزيادة حجم العينة، فالفاصل الأوسع معناه تقدير أقل دقة. وتغطية قيم أكتر مش دقة أعلى."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is a point estimate almost never the exact population value?",
+          "ar": "لماذا لا يكون التقدير بنقطة هو قيمة المجتمع الدقيقة إلا نادرًا؟",
+          "arz": "ليه التقدير بنقطة مش بيبقى قيمة المجتمع بالظبط إلا نادرًا؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it comes from one sample, and samples vary",
+              "ar": "لأنه مأخوذ من عينة واحدة، والعينات تتفاوت",
+              "arz": "لأنه مأخوذ من عينة واحدة، والعينات بتتفاوت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the population value is unknown and so cannot be estimated",
+              "ar": "لأن قيمة المجتمع مجهولة فلا يمكن تقديرها",
+              "arz": "لأن قيمة المجتمع مجهولة فمش ممكن تتقدّر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because the calculation of the mean is always wrong",
+              "ar": "لأن حساب المتوسط خطأ دائمًا",
+              "arz": "لأن حساب المتوسط غلط دايمًا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A single sample gives one of many possible values, so the estimate carries a margin and is reported with one. The population value is unknown but that is exactly why it is estimated from samples.",
+          "ar": "العينة الواحدة تعطي قيمة من قيم كثيرة ممكنة، فالتقدير يحمل هامشًا ويُبلَّغ به. وقيمة المجتمع مجهولة، ولهذا بالضبط تُقدَّر من العينات.",
+          "arz": "العينة الواحدة بتدي قيمة من قيم كتير ممكنة، فالتقدير شايل هامش وبيتبلغ بيه. وقيمة المجتمع مجهولة، وعشان كده بالظبط بتتقدّر من العينات."
         }
       }
     ]
