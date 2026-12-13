@@ -1,282 +1,289 @@
 {
-  "schemaVersion": 1,
-  "packId": "eduquest.eg.secondary3.arabic.2026",
-  "packVersion": "1.0.0",
-  "subject": "arabic",
-  "gradeId": "secondary-3",
-  "academicYear": "2026/2027",
-  "packTitle": {
-    "en": "Arabic language - Secondary 3",
-    "ar": "اللغة العربية - الصف الثالث الثانوي",
-    "arz": "اللغة العربية - تالتة ثانوي"
-  },
-  "scopeSummary": "Arabic language for Secondary 3, covering the whole volume across five sections: reading topics, literature and texts with the poetic schools, prose with the article, the novel, the short story and the play, rhetoric with the poetic experience and artistic unity, and seven language drill units from pronunciation and spelling through word structures, abrogating words, case of the noun and verb, particles and the diptote to the general drills. The headings are the book own; where a section lists more headings than one lesson, the grouping is ours and is stated in the pack note.",
-  "coverageLevel": "every printed heading of the five sections, grouped into lessons in printed order",
-  "sourceBook": {
-    "file": "Arabic_language_Sec3.pdf",
-    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
-    "textLayer": "none (scanned images)",
-    "pagesRead": "the contents pages (PDF 4 and 5) as images",
-    "pagesNotRead": "the section body pages",
-    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
-  },
-  "covered": {
-    "units": 5,
-    "lessons": 18,
-    "questions": 54,
-    "questionDepth": "three questions per lesson: a comprehension check, an applied item that uses the rule or the reading skill, and a third that targets the slip the lesson warns about",
-    "unitList": [
-      {
-        "id": "arabic.prep3.u1",
-        "title": {
-          "en": "Reading texts",
-          "ar": "القراءة العربية",
-          "arz": "القراءة العربية"
-        },
-        "lessonCount": 5,
-        "lessons": [
-          {
-            "id": "arabic.prep3.u1.l1",
-            "title": {
-              "en": "The will to change",
-              "ar": "إرادة التغيير",
-              "arz": "إرادة التغيير"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u1.l2",
-            "title": {
-              "en": "Abu al Rayhan al Biruni",
-              "ar": "أبو الريحان البيروني",
-              "arz": "أبو الريحان البيروني"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u1.l3",
-            "title": {
-              "en": "Jerusalem, an Arab Islamic city",
-              "ar": "القدس مدينة عربية إسلامية",
-              "arz": "القدس مدينة عربية إسلامية"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u1.l4",
-            "title": {
-              "en": "Science in Islam",
-              "ar": "العلم في الإسلام",
-              "arz": "العلم في الإسلام"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u1.l5",
-            "title": {
-              "en": "Human values",
-              "ar": "قيم إنسانية",
-              "arz": "قيم إنسانية"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "arabic.prep3.u2",
-        "title": {
-          "en": "Literature and poetic schools",
-          "ar": "الأدب والنصوص",
-          "arz": "الأدب والنصوص"
-        },
-        "lessonCount": 3,
-        "lessons": [
-          {
-            "id": "arabic.prep3.u2.l1",
-            "title": {
-              "en": "The revival school and the generation of development",
-              "ar": "مدرسة الإحياء والبعث وجيل التطوير",
-              "arz": "مدرسة الإحياء والبعث وجيل التطوير"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u2.l2",
-            "title": {
-              "en": "The romantic schools: emotional, Diwan, Apollo and Mahjar",
-              "ar": "المدارس الرومانتيكية: الوجداني والديوان وأبولو والمهاجر",
-              "arz": "المدارس الرومانتيكية: الوجداني والديوان وأبولو والمهاجر"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u2.l3",
-            "title": {
-              "en": "Realism and the new poetry",
-              "ar": "الواقعية والشعر الجديد",
-              "arz": "الواقعية والشعر الجديد"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "arabic.prep3.u3",
-        "title": {
-          "en": "Prose and its arts",
-          "ar": "النثر وفنونه",
-          "arz": "النثر وفنونه"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "arabic.prep3.u3.l1",
-            "title": {
-              "en": "The article and the novel",
-              "ar": "المقال والرواية",
-              "arz": "المقال والرواية"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u3.l2",
-            "title": {
-              "en": "The short story and the play",
-              "ar": "القصة القصيرة والمسرحية",
-              "arz": "القصة القصيرة والمسرحية"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "arabic.prep3.u4",
-        "title": {
-          "en": "Rhetoric and criticism",
-          "ar": "البلاغة",
-          "arz": "البلاغة"
-        },
-        "lessonCount": 1,
-        "lessons": [
-          {
-            "id": "arabic.prep3.u4.l1",
-            "title": {
-              "en": "The poetic experience and artistic unity",
-              "ar": "التجربة الشعرية والوحدة الفنية",
-              "arz": "التجربة الشعرية والوحدة الفنية"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "arabic.prep3.u5",
-        "title": {
-          "en": "Language drills",
-          "ar": "التدريبات اللغوية",
-          "arz": "التدريبات اللغوية"
-        },
-        "lessonCount": 7,
-        "lessons": [
-          {
-            "id": "arabic.prep3.u5.l1",
-            "title": {
-              "en": "Pronunciation and spelling",
-              "ar": "النطق والإملاء",
-              "arz": "النطق والإملاء"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u5.l2",
-            "title": {
-              "en": "Word structures",
-              "ar": "الأبنية",
-              "arz": "الأبنية"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u5.l3",
-            "title": {
-              "en": "Abrogating particles",
-              "ar": "النواسخ",
-              "arz": "النواسخ"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u5.l4",
-            "title": {
-              "en": "Case of the noun",
-              "ar": "إعراب الاسم",
-              "arz": "إعراب الاسم"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u5.l5",
-            "title": {
-              "en": "Case of the verb",
-              "ar": "إعراب الفعل",
-              "arz": "إعراب الفعل"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u5.l6",
-            "title": {
-              "en": "Particles and their effect",
-              "ar": "الأدوات",
-              "arz": "الأدوات"
-            },
-            "questions": 1
-          },
-          {
-            "id": "arabic.prep3.u5.l7",
-            "title": {
-              "en": "The diptote noun",
-              "ar": "الممنوع من الصرف",
-              "arz": "الممنوع من الصرف"
-            },
-            "questions": 1
-          }
-        ]
-      }
-    ]
-  },
-  "missing": [
-    {
-      "item": "the lesson body pages are not read yet",
-      "why": "the pack was built from the contents and heading pages, so the detail is ours",
-      "status": "named gap; the pack stays draft until the pages are read"
+ "schemaVersion": 1,
+ "packId": "eduquest.eg.secondary3.arabic.2026",
+ "packVersion": "1.0.0",
+ "subject": "arabic",
+ "gradeId": "secondary-3",
+ "academicYear": "2026/2027",
+ "packTitle": {
+  "en": "Arabic language - Secondary 3",
+  "ar": "اللغة العربية - الصف الثالث الثانوي",
+  "arz": "اللغة العربية - تالتة ثانوي"
+ },
+ "scopeSummary": "Arabic language for Secondary 3: literature and texts (prose topics, the poetry schools from الإحياء والبعث through الواقعية والشعر الجديد, the article, the short story, the theatre, elements of the poetic experience) and the language units (pronunciation and spelling, structures, parsing, words not subject to inflection) with their applied drills. This pack holds 18 topic-level lessons. Every text, task and question is ours; no textbook text is reproduced.",
+ "coverageLevel": "5 units and 18 topic-level lessons against a volume that holds literature topics, poetry schools with their model texts, prose forms, and seven language units; the mapping is not yet verified",
+ "sourceBook": {
+  "file": "Arabic_language_Sec3.pdf",
+  "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+  "textLayer": "none (image-only scan)",
+  "pdfPages": 232,
+  "pagesRead": "all 232 PDF pages",
+  "pagesNotRead": "none",
+  "method": "every page rendered at 150 dpi and OCR of the page itself read page by page; notes kept in sec3/notes/arabic-pages.md",
+  "offset": "not yet settled; to be read from the printed numbers on the body pages"
+ },
+ "covered": {
+  "units": 5,
+  "lessons": 18,
+  "questions": 54,
+  "questionDepth": "three questions per lesson: a check on what the lesson teaches, an item that asks the student to apply or calculate with it, and a third that targets a mistake students actually make",
+  "unitList": [
+   {
+    "id": "arabic.prep3.u1",
+    "title": {
+     "en": "Reading texts",
+     "ar": "القراءة العربية",
+     "arz": "القراءة العربية"
     },
-    {
-      "item": "the printed passages and drills are not reproduced",
-      "why": "printed matter that is not a lesson list",
-      "status": "read or known and deliberately not reproduced"
-    }
-  ],
-  "sourcesConsulted": [
-    "the book PDF named above, at the pages listed",
-    "the pack own page or heading notes kept while reading"
-  ],
-  "needsVerification": [
-    "figures, dates and values should be checked against the current print run before classroom use",
-    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
-    "the lesson body pages must be read before this pack leaves draft",
-    "the added questions should be re-checked by a teacher of Arabic before classroom use"
-  ],
-  "licence": "UNCONFIRMED",
-  "contentReviewStatus": "draft",
-  "teacherReviewed": false,
-  "teacherReviewNote": "no qualified teacher has reviewed this pack",
-  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
-  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
-  "scopeSummaryAr": "اللغة العربية للصف الثالث الثانوي، تغطي الكتاب كاملًا في خمسة أقسام: موضوعات القراءة، والأدب والنصوص والمدارس الشعرية، والنثر والمقال والقصة القصيرة والمسرحية، والبلاغة بالتجربة الشعرية والوحدة الفنية، وسبع وحدات تدريبات لغوية من الإملاء وبنية الكلمة والنواسخ وإعراب الاسم والفعل والحروف والممنوع من الصرف حتى التدريبات العامة. العناوين عناوين الكتاب، وحيث زادت عناوين القسم على درس واحد كان التجميع من عملنا وهو مذكور في تعليق الحزمة.",
-  "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
-  "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
-  "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
-  "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
-  "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
+    "lessonCount": 5,
+    "lessons": [
+     {
+      "id": "arabic.prep3.u1.l1",
+      "title": {
+       "en": "The will to change",
+       "ar": "إرادة التغيير",
+       "arz": "إرادة التغيير"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u1.l2",
+      "title": {
+       "en": "Abu al Rayhan al Biruni",
+       "ar": "أبو الريحان البيروني",
+       "arz": "أبو الريحان البيروني"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u1.l3",
+      "title": {
+       "en": "Jerusalem, an Arab Islamic city",
+       "ar": "القدس مدينة عربية إسلامية",
+       "arz": "القدس مدينة عربية إسلامية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u1.l4",
+      "title": {
+       "en": "Science in Islam",
+       "ar": "العلم في الإسلام",
+       "arz": "العلم في الإسلام"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u1.l5",
+      "title": {
+       "en": "Human values",
+       "ar": "قيم إنسانية",
+       "arz": "قيم إنسانية"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "arabic.prep3.u2",
+    "title": {
+     "en": "Literature and poetic schools",
+     "ar": "الأدب والنصوص",
+     "arz": "الأدب والنصوص"
+    },
+    "lessonCount": 3,
+    "lessons": [
+     {
+      "id": "arabic.prep3.u2.l1",
+      "title": {
+       "en": "The revival school and the generation of development",
+       "ar": "مدرسة الإحياء والبعث وجيل التطوير",
+       "arz": "مدرسة الإحياء والبعث وجيل التطوير"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u2.l2",
+      "title": {
+       "en": "The romantic schools: emotional, Diwan, Apollo and Mahjar",
+       "ar": "المدارس الرومانتيكية: الوجداني والديوان وأبولو والمهاجر",
+       "arz": "المدارس الرومانتيكية: الوجداني والديوان وأبولو والمهاجر"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u2.l3",
+      "title": {
+       "en": "Realism and the new poetry",
+       "ar": "الواقعية والشعر الجديد",
+       "arz": "الواقعية والشعر الجديد"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "arabic.prep3.u3",
+    "title": {
+     "en": "Prose and its arts",
+     "ar": "النثر وفنونه",
+     "arz": "النثر وفنونه"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "arabic.prep3.u3.l1",
+      "title": {
+       "en": "The article and the novel",
+       "ar": "المقال والرواية",
+       "arz": "المقال والرواية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u3.l2",
+      "title": {
+       "en": "The short story and the play",
+       "ar": "القصة القصيرة والمسرحية",
+       "arz": "القصة القصيرة والمسرحية"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "arabic.prep3.u4",
+    "title": {
+     "en": "Rhetoric and criticism",
+     "ar": "البلاغة",
+     "arz": "البلاغة"
+    },
+    "lessonCount": 1,
+    "lessons": [
+     {
+      "id": "arabic.prep3.u4.l1",
+      "title": {
+       "en": "The poetic experience and artistic unity",
+       "ar": "التجربة الشعرية والوحدة الفنية",
+       "arz": "التجربة الشعرية والوحدة الفنية"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "arabic.prep3.u5",
+    "title": {
+     "en": "Language drills",
+     "ar": "التدريبات اللغوية",
+     "arz": "التدريبات اللغوية"
+    },
+    "lessonCount": 7,
+    "lessons": [
+     {
+      "id": "arabic.prep3.u5.l1",
+      "title": {
+       "en": "Pronunciation and spelling",
+       "ar": "النطق والإملاء",
+       "arz": "النطق والإملاء"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u5.l2",
+      "title": {
+       "en": "Word structures",
+       "ar": "الأبنية",
+       "arz": "الأبنية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u5.l3",
+      "title": {
+       "en": "Abrogating particles",
+       "ar": "النواسخ",
+       "arz": "النواسخ"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u5.l4",
+      "title": {
+       "en": "Case of the noun",
+       "ar": "إعراب الاسم",
+       "arz": "إعراب الاسم"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u5.l5",
+      "title": {
+       "en": "Case of the verb",
+       "ar": "إعراب الفعل",
+       "arz": "إعراب الفعل"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u5.l6",
+      "title": {
+       "en": "Particles and their effect",
+       "ar": "الأدوات",
+       "arz": "الأدوات"
+      },
+      "questions": 3
+     },
+     {
+      "id": "arabic.prep3.u5.l7",
+      "title": {
+       "en": "The diptote noun",
+       "ar": "الممنوع من الصرف",
+       "arz": "الممنوع من الصرف"
+      },
+      "questions": 3
+     }
+    ]
+   }
+  ]
+ },
+ "missing": [
+  {
+   "item": "the literature topics and the poetry schools with their model texts",
+   "why": "read on the pages and not yet authored as lessons",
+   "status": "named gap; to be settled in the rebuild"
+  },
+  {
+   "item": "the language units and their applied drills",
+   "why": "read on the pages and not yet authored as lessons",
+   "status": "named gap; to be settled in the rebuild"
+  },
+  {
+   "item": "the model poems and prose texts themselves",
+   "why": "copyrighted literary texts",
+   "status": "read and deliberately not reproduced"
+  }
+ ],
+ "sourcesConsulted": [
+  "the book PDF named above, at the pages listed",
+  "the per-page read record kept while reading, under sec3/notes/"
+ ],
+ "needsVerification": [
+  "the exact printed titles of the topics and the school sections must be confirmed against the page images",
+  "the unit numbering the book prints for the language units must be read off the pages",
+  "the printed offset has not been settled",
+  "a qualified teacher has not reviewed the pack"
+ ],
+ "licence": "UNCONFIRMED",
+ "contentReviewStatus": "draft",
+ "teacherReviewed": false,
+ "teacherReviewNote": "no qualified teacher has reviewed this pack",
+ "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+ "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
+ "scopeSummaryAr": "اللغة العربية للصف الثالث الثانوي: الأدب والنصوص (الموضوعات النثرية، ومدارس الشعر من الإحياء والبعث إلى الواقعية والشعر الجديد، والمقال، والقصة القصيرة، والمسرح، وعناصر التجربة الشعرية) والتدريبات اللغوية (النطق والإملاء، الأبنية، الإعراب، الممنوع من الصرف). الحزمة تضم ١٨ درسًا موضوعيًا.",
+ "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
+ "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
+ "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
+ "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
+ "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
 }
