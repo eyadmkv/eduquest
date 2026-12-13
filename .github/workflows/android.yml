@@ -148,12 +148,16 @@ jobs:
             adb install -r -t app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
             # One line per command: the emulator runner executes each line with its own sh -c, so a
             # trailing backslash leaves an incomplete command behind.
-            adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.test/androidx.test.runner.AndroidJUnitRunner || echo "screenshot walk reported a failure; pulling whatever it captured"
-            adb shell ls -l /sdcard/Android/data/com.eyadmkv.eduquest/files/screens || true
+            adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || echo "screenshot walk reported a failure; pulling whatever it captured"
+            adb shell ls -l /sdcard/Android/data/com.eyadmkv.eduquest.debug/files/screens || true
             mkdir -p device-screens
-            adb pull /sdcard/Android/data/com.eyadmkv.eduquest/files/screens device-screens || true
+            adb pull /sdcard/Android/data/com.eyadmkv.eduquest.debug/files/screens device-screens || true
             ls -l device-screens
-            adb shell am instrument -w -e class com.eyadmkv.eduquest.AppOnDeviceTest com.eyadmkv.eduquest.test/androidx.test.runner.AndroidJUnitRunner || true
+            # The debug build carries an applicationId suffix, so the app's files live under
+            # com.eyadmkv.eduquest.debug. Nothing above this line may pass silently: a run with no
+            # screenshots is a failure, not a green tick.
+            test -n "$(ls -A device-screens)" || { echo "no screenshots were pulled"; exit 1; }
+            adb shell am instrument -w -e class com.eyadmkv.eduquest.AppOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || true
 
       - name: Upload device screenshots
         if: always()
