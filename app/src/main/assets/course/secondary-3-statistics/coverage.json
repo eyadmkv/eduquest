@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "packId": "eduquest.eg.secondary3.statistics.2026",
- "packVersion": "1.0.0",
+ "packVersion": "2.0.0",
  "subject": "statistics",
  "gradeId": "secondary-3",
  "academicYear": "2026/2027",
@@ -10,8 +10,8 @@
   "ar": "الإحصاء - الصف الثالث الثانوي",
   "arz": "الإحصاء - تالتة ثانوي"
  },
- "scopeSummary": "Statistics for Secondary 3: correlation and regression, advanced measures, probability, random variables and probability distributions, the normal distribution. All 5 units and all 15 printed lessons are represented; every text, task and question is ours.",
- "coverageLevel": "5 units and 15 lessons, one for one with the book 5 units and 15 lessons",
+ "scopeSummary": "Statistics for Secondary 3, the whole volume: الارتباط والانحدار, مقاييس متقدمة في الإحصاء, الاحتمال, المتغيرات العشوائية والتوزيعات الاحتمالية and التوزيع الطبيعي. All five units and all fifteen printed lessons are represented, in the book order, with the lesson titles aligned to the printed page heads. Every text, task and question is ours; no textbook prose is reproduced. The standard normal table and the unit key-terms pages are read and recorded as not reproduced.",
+ "coverageLevel": "5 units and 15 lessons, one for one with the book printed units and lessons, three questions per lesson",
  "sourceBook": {
   "file": "Statistics_Arabic_Sec3.pdf",
   "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
@@ -26,7 +26,7 @@
   "units": 5,
   "lessons": 15,
   "questions": 45,
-  "questionDepth": "three questions per lesson: a check on what the lesson teaches, an item that asks the student to apply or calculate with it, and a third that targets a mistake students actually make",
+  "questionDepth": "three questions per lesson: one checks the idea the lesson teaches, one asks the student to apply or calculate with it, and one targets a mistake students actually make",
   "unitList": [
    {
     "id": "statistics.prep3.u1",
@@ -237,8 +237,8 @@
   "the per-page read record kept while reading, under sec3/notes/"
  ],
  "needsVerification": [
-  "three pack lesson titles differ in wording from the printed heads (الانحدار, نصف المدى الربيعي, التقدير الإحصائي وفترات الثقة) and should be aligned",
   "the printed offset was not recorded from a printed page number and should be settled",
+  "the Arabic and Egyptian Arabic renderings of the terminology are ours and need a language review",
   "a qualified teacher has not reviewed the pack"
  ],
  "licence": "UNCONFIRMED",
@@ -247,7 +247,7 @@
  "teacherReviewNote": "no qualified teacher has reviewed this pack",
  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
- "scopeSummaryAr": "الإحصاء للصف الثالث الثانوي: الارتباط والانحدار، مقاييس متقدمة، الاحتمال، المتغيرات العشوائية وتوزيعاتها، التوزيع الطبيعي. الوحدات الخمس والدروس الخمسة عشر كلها ممثلة، وكل النصوص والأسئلة من عندنا.",
+ "scopeSummaryAr": "الإحصاء للصف الثالث الثانوي، الكتاب كامل: الارتباط والانحدار، ومقاييس متقدمة في الإحصاء، والاحتمال، والمتغيرات العشوائية والتوزيعات الاحتمالية، والتوزيع الطبيعي. الوحدات الخمس والدروس الخمسة عشر كلها ممثلة بترتيب الكتاب، وعناوين الدروس موافقة لرؤوس الصفحات المطبوعة. وكل النصوص والأسئلة من عندنا. أما جدول المساحات وصفحات المصطلحات فقد قرئت ويُذكر أنها لم تُعَد.",
  "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
  "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
  "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
