@@ -59,6 +59,14 @@ jobs:
       # The unit tests also render every screen and fail on a plural mistake or an unlabelled
       # clickable control, so this step is the design and accessibility gate as well as the logic
       # gate.
+      # The test JVM runs Robolectric offline against this directory, so it has to exist and be
+      # listed before the suite starts: an empty directory fails every Robolectric test with a
+      # resolver error that says nothing about why.
+      - name: Prepare Robolectric runtime jars
+        run: |
+          ./gradlew :app:prepareRobolectricRuntime
+          ls -l app/build/robolectric-deps
+
       - name: Unit tests and render captures
         run: ./gradlew :app:testDebugUnitTest --stacktrace
 

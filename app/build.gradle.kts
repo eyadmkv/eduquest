@@ -42,6 +42,10 @@ val prepareRobolectricRuntime by tasks.registering(Copy::class) {
     into(robolectricRuntimeDir)
 }
 
+tasks.withType<Test>().configureEach {
+    dependsOn(prepareRobolectricRuntime)
+}
+
 android {
     namespace = "com.eyadmkv.eduquest"
     compileSdk = 35
