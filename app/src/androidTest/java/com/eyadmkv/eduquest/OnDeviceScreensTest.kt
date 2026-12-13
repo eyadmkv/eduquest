@@ -548,6 +548,9 @@ class OnDeviceScreensTest {
             Thread.sleep(400)
             capture("pf-04-quests")
             tapText("الإعدادات", exact = true)
+            // Settings keeps the scroll position from the reset row earlier in the walk, and the
+            // picture that matters is the top of the screen, where the language rows are.
+            scrollToTop()
             waitForText("اللغة")
             capture("pf-05-settings")
 
