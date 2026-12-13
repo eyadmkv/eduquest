@@ -277,7 +277,7 @@
     </plurals>
     <plurals name="noun_lessons_completed">
         <item quantity="zero">مفيش دروس خلصت</item>
-        <item quantity="one">درس خلص</item>
+        <item quantity="one">درس واحد خلص</item>
         <item quantity="two">درسين خلصوا</item>
         <item quantity="few">دروس خلصت</item>
         <item quantity="many">درس خلص</item>
@@ -285,7 +285,7 @@
     </plurals>
     <plurals name="noun_questions_answered">
         <item quantity="zero">مفيش أسئلة اتجاوبت</item>
-        <item quantity="one">سؤال اتجاوب</item>
+        <item quantity="one">سؤال واحد اتجاوب</item>
         <item quantity="two">سؤالين اتجاوبوا</item>
         <item quantity="few">أسئلة اتجاوبت</item>
         <item quantity="many">سؤال اتجاوب</item>
@@ -293,7 +293,7 @@
     </plurals>
     <plurals name="noun_days_active">
         <item quantity="zero">مفيش أيام نشاط</item>
-        <item quantity="one">يوم نشاط</item>
+        <item quantity="one">يوم واحد نشاط</item>
         <item quantity="two">يومين نشاط</item>
         <item quantity="few">أيام نشاط</item>
         <item quantity="many">يوم نشاط</item>
@@ -391,15 +391,15 @@
     <string name="badge_perfect_quiz_body">جاوب على كل أسئلة تدريب واحد صح.</string>
     <string name="badge_seven_day_streak_title">سبع أيام ورا بعض</string>
     <string name="badge_seven_day_streak_body">خلّص درس في سبع أيام ورا بعض.</string>
-    <string name="noun_lessons_completed_arz_one">درس خلص</string>
+    <string name="noun_lessons_completed_arz_one">درس واحد خلص</string>
     <string name="noun_lessons_completed_arz_two">درسين خلصوا</string>
     <string name="noun_lessons_completed_arz_few">دروس خلصت</string>
     <string name="noun_lessons_completed_arz_other">درس خلص</string>
-    <string name="noun_questions_answered_arz_one">سؤال اتجاوب</string>
+    <string name="noun_questions_answered_arz_one">سؤال واحد اتجاوب</string>
     <string name="noun_questions_answered_arz_two">سؤالين اتجاوبوا</string>
     <string name="noun_questions_answered_arz_few">أسئلة اتجاوبت</string>
     <string name="noun_questions_answered_arz_other">سؤال اتجاوب</string>
-    <string name="noun_days_active_arz_one">يوم نشاط</string>
+    <string name="noun_days_active_arz_one">يوم واحد نشاط</string>
     <string name="noun_days_active_arz_two">يومين نشاط</string>
     <string name="noun_days_active_arz_few">أيام نشاط</string>
     <string name="noun_days_active_arz_other">يوم نشاط</string>
