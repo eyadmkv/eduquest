@@ -31,6 +31,21 @@ queue is continuous with no pause for approval between batches, and it ends in a
 - `pack-badge-reimport` is red in the unit suite and a red suite blocks the release APK.
 - `masteryChallengeStartsAndAsksAQuestion` times out on the device; he said leave it for tomorrow.
 
+
+## Release, approved by the owner (1.0.1 / versionCode 4 / tag v1.0.1)
+
+- `main` is at 80afcd7: everything from tonight except the version bump and the two CI commits.
+  Run 49048525296 on main: device job green, build job (full unit suite, lint, R8) still running.
+- The bump commit is 48a2a54 on `feat/mascot-instrumented`; after it come 2e67cc3 (pixel_6
+  profile) and c295f88 (challenge capture waits for its start button).
+- **Do not push the bump to main until main's build job is green end to end.** The release
+  workflow fires on any push to main that touches app/build.gradle.kts, and it publishes the
+  GitHub Release and the tag itself. That is how a red release happened before.
+- The tag is now `v$versionName` (v1.0.1), changed from `v$versionName-$code` because the owner
+  names the release 1.0.1. v0.1.0-1 and v0.2.0-2 stay exactly as they are.
+- Device screens are good at 1080x2400 in run 49049111656: all seven show the screen their name
+  says. 07-timed-challenge is the locked state, because the walk has not reviewed ten questions.
+
 ## Standing constraints
 
 - Nothing to `main` without his explicit go-ahead; `main` means shippable to him.
