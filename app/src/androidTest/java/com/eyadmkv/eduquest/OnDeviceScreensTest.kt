@@ -156,6 +156,10 @@ class OnDeviceScreensTest {
                 if (compose.onAllNodesWithText("Timed challenge", substring = true).fetchSemanticsNodes().isNotEmpty()) {
                     compose.onAllNodesWithText("Timed challenge", substring = true)[0].performClick()
                     compose.waitForIdle()
+                    // The entry screen reads its question pool before it draws, so the picture has
+                    // to wait for the screen's own start button. Without it the capture was a
+                    // white frame, which is the one screen that would not shoot.
+                    runCatching { waitForText("Start challenge") }
                     capture("07-timed-challenge")
                 }
             }
