@@ -14,6 +14,7 @@ import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeUp
@@ -1150,7 +1151,13 @@ class ScreenScreenshotTest {
                 val toggles = composeRule.onAllNodesWithText("Details", substring = true)
                     .fetchSemanticsNodes().size
                 for (index in 0 until toggles) {
-                    runCatching { toggles.let { composeRule.onAllNodesWithText("Details", substring = true)[index].performClick() } }
+                    // performScrollTo first: a toggle that is composed but off screen takes the
+                    // tap and does nothing, which is why the retry alone did not help.
+                    runCatching {
+                        composeRule.onAllNodesWithText("Details", substring = true)[index]
+                            .performScrollTo()
+                            .performClick()
+                    }
                     opened = runCatching {
                         composeRule.waitUntil(10_000) {
                             composeRule.onAllNodesWithText("Hide details", substring = true)

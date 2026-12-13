@@ -551,7 +551,10 @@ class OnDeviceScreensTest {
             waitForText("اللغة")
             capture("pf-05-settings")
 
-            // Back to English, so the demo-pack walk after this one still finds its labels.
+            // Back to English, so the demo-pack walk after this one still finds its labels. The
+            // screen keeps the scroll position from the reset row earlier in the walk, so it is
+            // taken to the top before the language row is looked for.
+            scrollToTop()
             tapText("English", exact = true)
             waitForText("Language")
         }
