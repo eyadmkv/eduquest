@@ -1,248 +1,255 @@
 {
-  "schemaVersion": 1,
-  "packId": "eduquest.eg.secondary3.applied-mathematics.2026",
-  "packVersion": "1.0.0",
-  "subject": "applied_mathematics",
-  "gradeId": "secondary-3",
-  "academicYear": "2026/2027",
-  "packTitle": {
-    "en": "Applied Mathematics - Secondary 3",
-    "ar": "الرياضيات التطبيقية - الصف الثالث الثانوي",
-    "arz": "الرياضيات التطبيقية - تالتة ثانوي"
-  },
-  "scopeSummary": "Applied mathematics for Secondary 3, covering the whole volume: statics (moments, coplanar forces, couples) and dynamics (motion in a straight line, applications of Newton laws, work, energy and power). The lesson list is the twelve lesson headings printed on the book contents page, in printed order; the lesson pages themselves have not been opened, so the teaching text is ours and the detail is not yet checked against the body pages.",
-  "coverageLevel": "the twelve printed lesson headings inside two parts and six units",
-  "sourceBook": {
-    "file": "applied_Mathematics_ARABIC_Sec3.pdf",
-    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
-    "textLayer": "none (scanned images)",
-    "pagesRead": "the contents page (PDF 4) as an image",
-    "pagesNotRead": "the individual lesson pages",
-    "method": "pages opened as images and read before writing; the contents page alone is not treated as coverage of a chapter"
-  },
-  "covered": {
-    "units": 6,
-    "lessons": 13,
-    "questions": 39,
-    "questionDepth": "three questions per lesson: a recall or understanding check, an applied or calculated item, and a third that targets a slip the printed pages warn about",
-    "unitList": [
-      {
-        "id": "applied_mathematics.prep3.u1",
-        "title": {
-          "en": "Moments",
-          "ar": "العزوم",
-          "arz": "العزوم"
-        },
-        "lessonCount": 1,
-        "lessons": [
-          {
-            "id": "applied_mathematics.prep3.u1.l1",
-            "title": {
-              "en": "Moment of a force about a point",
-              "ar": "عزم قوة بالنسبة لنقطة",
-              "arz": "عزم قوة بالنسبة لنقطة"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "applied_mathematics.prep3.u2",
-        "title": {
-          "en": "Coplanar forces",
-          "ar": "القوى المستوية",
-          "arz": "القوى المستوية"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "applied_mathematics.prep3.u2.l1",
-            "title": {
-              "en": "Resultant of coplanar parallel forces",
-              "ar": "محصلة القوى المتوازية المستوية",
-              "arz": "محصلة القوى المتوازية المستوية"
-            },
-            "questions": 1
-          },
-          {
-            "id": "applied_mathematics.prep3.u2.l2",
-            "title": {
-              "en": "Equilibrium of a system of coplanar forces",
-              "ar": "اتزان مجموعة من القوى المستوية",
-              "arz": "اتزان مجموعة من القوى المستوية"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "applied_mathematics.prep3.u3",
-        "title": {
-          "en": "Couples",
-          "ar": "الازدواجات",
-          "arz": "الازدواجات"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "applied_mathematics.prep3.u3.l1",
-            "title": {
-              "en": "Couples",
-              "ar": "الازدواجات",
-              "arz": "الازدواجات"
-            },
-            "questions": 1
-          },
-          {
-            "id": "applied_mathematics.prep3.u3.l2",
-            "title": {
-              "en": "Resultant couple",
-              "ar": "الازدواج المحصل",
-              "arz": "الازدواج المحصل"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "applied_mathematics.prep3.u4",
-        "title": {
-          "en": "Motion in a straight line",
-          "ar": "الحركة في خط مستقيم",
-          "arz": "الحركة في خط مستقيم"
-        },
-        "lessonCount": 2,
-        "lessons": [
-          {
-            "id": "applied_mathematics.prep3.u4.l1",
-            "title": {
-              "en": "Differentiation of vector functions",
-              "ar": "تفاضل الدوال المتجهة",
-              "arz": "تفاضل الدوال المتجهة"
-            },
-            "questions": 1
-          },
-          {
-            "id": "applied_mathematics.prep3.u4.l2",
-            "title": {
-              "en": "Integration of vector functions",
-              "ar": "تكامل الدوال المتجهة",
-              "arz": "تكامل الدوال المتجهة"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "applied_mathematics.prep3.u5",
-        "title": {
-          "en": "Applications of Newton laws",
-          "ar": "تطبيقات على قوانين نيوتن للحركة",
-          "arz": "تطبيقات على قوانين نيوتن للحركة"
-        },
-        "lessonCount": 3,
-        "lessons": [
-          {
-            "id": "applied_mathematics.prep3.u5.l1",
-            "title": {
-              "en": "Motion with variable mass or acceleration",
-              "ar": "حركة الأجسام متغيرة الكتلة أو العجلة",
-              "arz": "حركة الأجسام متغيرة الكتلة أو العجلة"
-            },
-            "questions": 1
-          },
-          {
-            "id": "applied_mathematics.prep3.u5.l2",
-            "title": {
-              "en": "Motion of connected bodies",
-              "ar": "حركة الأجسام المتصلة",
-              "arz": "حركة الأجسام المتصلة"
-            },
-            "questions": 1
-          },
-          {
-            "id": "applied_mathematics.prep3.u5.l3",
-            "title": {
-              "en": "Impulse and momentum",
-              "ar": "الدفع وكمية الحركة",
-              "arz": "الدفع وكمية الحركة"
-            },
-            "questions": 1
-          }
-        ]
-      },
-      {
-        "id": "applied_mathematics.prep3.u6",
-        "title": {
-          "en": "Work, energy and power",
-          "ar": "الشغل والطاقة والقدرة",
-          "arz": "الشغل والطاقة والقدرة"
-        },
-        "lessonCount": 3,
-        "lessons": [
-          {
-            "id": "applied_mathematics.prep3.u6.l1",
-            "title": {
-              "en": "Work",
-              "ar": "الشغل",
-              "arz": "الشغل"
-            },
-            "questions": 1
-          },
-          {
-            "id": "applied_mathematics.prep3.u6.l2",
-            "title": {
-              "en": "Energy",
-              "ar": "الطاقة",
-              "arz": "الطاقة"
-            },
-            "questions": 1
-          },
-          {
-            "id": "applied_mathematics.prep3.u6.l3",
-            "title": {
-              "en": "Power",
-              "ar": "القدرة",
-              "arz": "القدرة"
-            },
-            "questions": 1
-          }
-        ]
-      }
-    ]
-  },
-  "missing": [
-    {
-      "item": "the lesson body pages are not read yet",
-      "why": "the pack was built from the contents and heading pages, so the detail is ours",
-      "status": "named gap; the pack stays draft until the pages are read"
+ "schemaVersion": 1,
+ "packId": "eduquest.eg.secondary3.applied-mathematics.2026",
+ "packVersion": "1.0.0",
+ "subject": "applied_mathematics",
+ "gradeId": "secondary-3",
+ "academicYear": "2026/2027",
+ "packTitle": {
+  "en": "Applied Mathematics - Secondary 3",
+  "ar": "الرياضيات التطبيقية - الصف الثالث الثانوي",
+  "arz": "الرياضيات التطبيقية - تالتة ثانوي"
+ },
+ "scopeSummary": "Applied mathematics for Secondary 3: statics (moments, coplanar forces, couples) and dynamics (motion in a straight line, applications of Newton laws, work energy and power), each half opening with a prerequisite review. This pack holds 13 topic-level lessons. Every text, task and question is ours.",
+ "coverageLevel": "6 units and 13 topic-level lessons against the book statics and dynamics sections; the mapping is not yet verified",
+ "sourceBook": {
+  "file": "applied_Mathematics_ARABIC_Sec3.pdf",
+  "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+  "textLayer": "none (image-only scan)",
+  "pdfPages": 162,
+  "pagesRead": "all 162 PDF pages",
+  "pagesNotRead": "none",
+  "method": "every page rendered at 150 dpi and OCR of the page itself read page by page; notes kept in sec3/notes/applied-maths-pages.md",
+  "offset": "not yet settled; to be read from the printed numbers on the body pages"
+ },
+ "covered": {
+  "units": 6,
+  "lessons": 13,
+  "questions": 39,
+  "questionDepth": "three questions per lesson: a check on what the lesson teaches, an item that asks the student to apply or calculate with it, and a third that targets a mistake students actually make",
+  "unitList": [
+   {
+    "id": "applied_mathematics.prep3.u1",
+    "title": {
+     "en": "Moments",
+     "ar": "العزوم",
+     "arz": "العزوم"
     },
-    {
-      "item": "the printed worked examples and exercises are not reproduced",
-      "why": "printed matter that is not a lesson list",
-      "status": "read or known and deliberately not reproduced"
-    }
-  ],
-  "sourcesConsulted": [
-    "the book PDF named above, at the pages listed",
-    "the pack own page or heading notes kept while reading"
-  ],
-  "needsVerification": [
-    "figures, dates and values should be checked against the current print run before classroom use",
-    "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
-    "the lesson body pages must be read before this pack leaves draft",
-    "the arithmetic in the added applied questions should be re-checked by a teacher before classroom use"
-  ],
-  "licence": "UNCONFIRMED",
-  "contentReviewStatus": "draft",
-  "teacherReviewed": false,
-  "teacherReviewNote": "no qualified teacher has reviewed this pack",
-  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
-  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
-  "scopeSummaryAr": "الرياضيات التطبيقية للصف الثالث الثانوي، تغطي الكتاب كاملًا: الاستاتيكا بعزوم القوى والقوى المستوية والإزدواج، والديناميكا بالحركة في خط مستقيم وتطبيقات قوانين نيوتن والشغل والطاقة والقدرة. قائمة الدروس هي عناوين الدروس الاثني عشر المطبوعة في صفحة المحتويات وبنفس ترتيبها، ولم تُفتح صفحات الدروس نفسها، فالمادة التعليمية من إعدادنا وتفصيلها لم يُقابل بعد بصفحات الكتاب.",
-  "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
-  "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
-  "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
-  "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
-  "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
+    "lessonCount": 1,
+    "lessons": [
+     {
+      "id": "applied_mathematics.prep3.u1.l1",
+      "title": {
+       "en": "Moment of a force about a point",
+       "ar": "عزم قوة بالنسبة لنقطة",
+       "arz": "عزم قوة بالنسبة لنقطة"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "applied_mathematics.prep3.u2",
+    "title": {
+     "en": "Coplanar forces",
+     "ar": "القوى المستوية",
+     "arz": "القوى المستوية"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "applied_mathematics.prep3.u2.l1",
+      "title": {
+       "en": "Resultant of coplanar parallel forces",
+       "ar": "محصلة القوى المتوازية المستوية",
+       "arz": "محصلة القوى المتوازية المستوية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "applied_mathematics.prep3.u2.l2",
+      "title": {
+       "en": "Equilibrium of a system of coplanar forces",
+       "ar": "اتزان مجموعة من القوى المستوية",
+       "arz": "اتزان مجموعة من القوى المستوية"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "applied_mathematics.prep3.u3",
+    "title": {
+     "en": "Couples",
+     "ar": "الازدواجات",
+     "arz": "الازدواجات"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "applied_mathematics.prep3.u3.l1",
+      "title": {
+       "en": "Couples",
+       "ar": "الازدواجات",
+       "arz": "الازدواجات"
+      },
+      "questions": 3
+     },
+     {
+      "id": "applied_mathematics.prep3.u3.l2",
+      "title": {
+       "en": "Resultant couple",
+       "ar": "الازدواج المحصل",
+       "arz": "الازدواج المحصل"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "applied_mathematics.prep3.u4",
+    "title": {
+     "en": "Motion in a straight line",
+     "ar": "الحركة في خط مستقيم",
+     "arz": "الحركة في خط مستقيم"
+    },
+    "lessonCount": 2,
+    "lessons": [
+     {
+      "id": "applied_mathematics.prep3.u4.l1",
+      "title": {
+       "en": "Differentiation of vector functions",
+       "ar": "تفاضل الدوال المتجهة",
+       "arz": "تفاضل الدوال المتجهة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "applied_mathematics.prep3.u4.l2",
+      "title": {
+       "en": "Integration of vector functions",
+       "ar": "تكامل الدوال المتجهة",
+       "arz": "تكامل الدوال المتجهة"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "applied_mathematics.prep3.u5",
+    "title": {
+     "en": "Applications of Newton laws",
+     "ar": "تطبيقات على قوانين نيوتن للحركة",
+     "arz": "تطبيقات على قوانين نيوتن للحركة"
+    },
+    "lessonCount": 3,
+    "lessons": [
+     {
+      "id": "applied_mathematics.prep3.u5.l1",
+      "title": {
+       "en": "Motion with variable mass or acceleration",
+       "ar": "حركة الأجسام متغيرة الكتلة أو العجلة",
+       "arz": "حركة الأجسام متغيرة الكتلة أو العجلة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "applied_mathematics.prep3.u5.l2",
+      "title": {
+       "en": "Motion of connected bodies",
+       "ar": "حركة الأجسام المتصلة",
+       "arz": "حركة الأجسام المتصلة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "applied_mathematics.prep3.u5.l3",
+      "title": {
+       "en": "Impulse and momentum",
+       "ar": "الدفع وكمية الحركة",
+       "arz": "الدفع وكمية الحركة"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "applied_mathematics.prep3.u6",
+    "title": {
+     "en": "Work, energy and power",
+     "ar": "الشغل والطاقة والقدرة",
+     "arz": "الشغل والطاقة والقدرة"
+    },
+    "lessonCount": 3,
+    "lessons": [
+     {
+      "id": "applied_mathematics.prep3.u6.l1",
+      "title": {
+       "en": "Work",
+       "ar": "الشغل",
+       "arz": "الشغل"
+      },
+      "questions": 3
+     },
+     {
+      "id": "applied_mathematics.prep3.u6.l2",
+      "title": {
+       "en": "Energy",
+       "ar": "الطاقة",
+       "arz": "الطاقة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "applied_mathematics.prep3.u6.l3",
+      "title": {
+       "en": "Power",
+       "ar": "القدرة",
+       "arz": "القدرة"
+      },
+      "questions": 3
+     }
+    ]
+   }
+  ]
+ },
+ "missing": [
+  {
+   "item": "the two prerequisite review sections (متطلبات قبلية فى الاستاتيكا and فى الديناميكا)",
+   "why": "printed review matter that precedes the units",
+   "status": "read and deliberately not reproduced"
+  },
+  {
+   "item": "the section-level mapping of the pack 13 lessons onto the book sections",
+   "why": "the pack was authored at topic level before the page read",
+   "status": "named gap; to be settled in the rebuild"
+  },
+  {
+   "item": "the printed page marked لا يمتحن فيها الطالب (PDF 63)",
+   "why": "printed matter excluded from the examination",
+   "status": "read and noted, not reproduced"
+  }
+ ],
+ "sourcesConsulted": [
+  "the book PDF named above, at the pages listed",
+  "the per-page read record kept while reading, under sec3/notes/"
+ ],
+ "needsVerification": [
+  "the exact printed unit and lesson titles must be confirmed against the page images; the OCR of the Arabic heads is unreliable",
+  "the unit numbering across the statics and dynamics halves must be read off the pages",
+  "the printed offset has not been settled",
+  "a qualified teacher has not reviewed the pack"
+ ],
+ "licence": "UNCONFIRMED",
+ "contentReviewStatus": "draft",
+ "teacherReviewed": false,
+ "teacherReviewNote": "no qualified teacher has reviewed this pack",
+ "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+ "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
+ "scopeSummaryAr": "الرياضيات التطبيقية للصف الثالث الثانوي: الاستاتيكا (العزوم، القوى المستوية، الازدواجات) والديناميكا (الحركة في خط مستقيم، تطبيقات قوانين نيوتن، الشغل والطاقة والقدرة)، وكل نصف يبدأ بمراجعة متطلبات قبلية. الحزمة تضم ١٣ درسًا موضوعيًا.",
+ "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
+ "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
+ "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
+ "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
+ "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة"
 }
