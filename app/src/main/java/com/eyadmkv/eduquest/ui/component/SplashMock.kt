@@ -4,6 +4,7 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
@@ -23,14 +24,20 @@ import com.eyadmkv.eduquest.R
  */
 @Composable
 fun SplashMock() {
+    // Direction C: a cream field in both modes, the mark with no plate, the wordmark at the bottom.
     Box(
-        Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background),
+        Modifier.fillMaxSize().background(androidx.compose.ui.graphics.Color(0xFFFBFAF6)),
         contentAlignment = Alignment.Center,
     ) {
         Image(
-            painter = painterResource(R.drawable.ic_splash_icon),
+            painter = painterResource(R.drawable.ic_splash_mark),
             contentDescription = null,
             modifier = Modifier.size(160.dp),
+        )
+        Image(
+            painter = painterResource(R.drawable.splash_branding),
+            contentDescription = null,
+            modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 56.dp),
         )
     }
 }

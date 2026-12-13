@@ -14,8 +14,8 @@
       system plays its own exit animation on the icon rather than a delay in an activity.
     -->
     <style name="Theme.EduQuest.Starting" parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">@color/window_background</item>
-        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_icon</item>
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_mark</item>
         <item name="postSplashScreenTheme">@style/Theme.EduQuest</item>
     </style>
 </resources>
