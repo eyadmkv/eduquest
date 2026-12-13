@@ -503,11 +503,21 @@ class OnDeviceScreensTest {
             // lesson: the lesson was the way in, and the practice is where the work was done.
             waitForText("رجوع إلى المادة", timeoutMs = 60_000)
 
+            // Answering the practice records the answers and the XP; the lesson itself is marked
+            // read on its own screen, which is what puts the tick on the Today list. That is the
+            // state the pictures are meant to show, so the walk does it the way a learner does.
+            tapText("رجوع إلى المادة")
+            Thread.sleep(900)
+            waitForText(lessonTitle)
+            tapText(lessonTitle)
+            scrollUntilText("تمييز كمقروء")
+            tapText("تمييز كمقروء")
+            runCatching { waitForText("اكتمل الدرس", timeoutMs = 20_000) }
+            tapContentDescription("رجوع")
+
             // The five pictures, each from the bar, in the order the page will show them. The
             // result screen's way out lands on the home, so the walk starts the set there rather
             // than assuming which screen it came back to.
-            tapText("رجوع إلى المادة")
-            Thread.sleep(900)
             tapText("الرئيسية", exact = true)
             waitForText("اليوم")
             capture("pf-01-home")
