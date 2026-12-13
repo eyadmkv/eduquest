@@ -22,23 +22,29 @@ plugins {
  * The version is pinned to the one Robolectric 4.14.1 maps SDK 34 to. Bumping Robolectric means
  * bumping this line, and the test run says so immediately if the two disagree.
  */
-val robolectricRuntime: Configuration by configurations.creating {
+val robolectricRuntimeSdk34: Configuration by configurations.creating {
+    isCanBeConsumed = false
+    isCanBeResolved = true
+}
+
+val robolectricRuntimeSdk35: Configuration by configurations.creating {
     isCanBeConsumed = false
     isCanBeResolved = true
 }
 
 dependencies {
-    // One jar per SDK the suite runs on: the default is the app's targetSdk, and the tests that
-    // pin a version with @Config(sdk = [34]) need that one too. Both are pinned here rather than
-    // fetched by the test JVM.
-    robolectricRuntime("org.robolectric:android-all-instrumented:15-robolectric-12650502-i7")
-    robolectricRuntime("org.robolectric:android-all-instrumented:14-robolectric-10818077-i7")
+    // Two configurations, not two dependencies in one: they are versions of the same module, and
+    // Gradle resolves a module to a single version, so the SDK 34 jar was quietly dropped and
+    // every test that pinned 34 failed on a missing file. One configuration per jar keeps both.
+    robolectricRuntimeSdk34("org.robolectric:android-all-instrumented:14-robolectric-10818077-i7")
+    robolectricRuntimeSdk35("org.robolectric:android-all-instrumented:15-robolectric-12650502-i7")
 }
 
 val robolectricRuntimeDir = layout.buildDirectory.dir("robolectric-deps")
 
 val prepareRobolectricRuntime by tasks.registering(Copy::class) {
-    from(robolectricRuntime)
+    from(robolectricRuntimeSdk34)
+    from(robolectricRuntimeSdk35)
     into(robolectricRuntimeDir)
 }
 
