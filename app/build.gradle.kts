@@ -9,6 +9,39 @@ plugins {
     alias(libs.plugins.roborazzi)
 }
 
+/**
+ * Robolectric's Android runtime jar, resolved by Gradle instead of downloaded by the test JVM.
+ *
+ * Robolectric fetches `android-all-instrumented` from Maven the first time a test needs an SDK.
+ * That fetch is a plain HTTP request inside the test process with no retry, and on a busy CI
+ * runner it fails often enough to turn a release run red on a download: three runs tonight went
+ * red that way, one of them after the tag was already cut. Gradle resolves the same artifact with
+ * its own cache and retries, so the jar is a build input now, and the tests run offline against
+ * the copy this configuration puts in build/robolectric-deps.
+ *
+ * The version is pinned to the one Robolectric 4.14.1 maps SDK 34 to. Bumping Robolectric means
+ * bumping this line, and the test run says so immediately if the two disagree.
+ */
+val robolectricRuntime: Configuration by configurations.creating {
+    isCanBeConsumed = false
+    isCanBeResolved = true
+}
+
+dependencies {
+    // One jar per SDK the suite runs on: the default is the app's targetSdk, and the tests that
+    // pin a version with @Config(sdk = [34]) need that one too. Both are pinned here rather than
+    // fetched by the test JVM.
+    robolectricRuntime("org.robolectric:android-all-instrumented:15-robolectric-12650502-i7")
+    robolectricRuntime("org.robolectric:android-all-instrumented:14-robolectric-10818077-i7")
+}
+
+val robolectricRuntimeDir = layout.buildDirectory.dir("robolectric-deps")
+
+val prepareRobolectricRuntime by tasks.registering(Copy::class) {
+    from(robolectricRuntime)
+    into(robolectricRuntimeDir)
+}
+
 android {
     namespace = "com.eyadmkv.eduquest"
     compileSdk = 35
@@ -105,6 +138,14 @@ android {
                     providers.gradleProperty("roborazzi.record").getOrElse("true"),
                 )
                 test.maxHeapSize = "1g"
+                // Offline, against the jar Gradle already resolved: a test can no longer fail
+                // because a download did.
+                test.systemProperty("robolectric.offline", "true")
+                test.systemProperty(
+                    "robolectric.dependency.dir",
+                    robolectricRuntimeDir.get().asFile.absolutePath,
+                )
+                test.dependsOn(prepareRobolectricRuntime)
             }
         }
     }

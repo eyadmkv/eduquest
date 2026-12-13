@@ -29,6 +29,14 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
+      # Robolectric's Android runtime jars are about 300 MB together. Gradle resolves them, the
+      # tests read the copy in build/robolectric-deps, and this keeps them between runs so no
+      # test run depends on a download succeeding.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.gradle/caches/modules-2/files-2.1/org.robolectric
+          key: robolectric-runtime-4.14.1-sdk34-35-v1
+
       - name: Read version
         id: version
         run: |
