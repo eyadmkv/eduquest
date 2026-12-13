@@ -1,746 +1,3722 @@
 [
-  {
-    "id": "english.prep3.u1.l1",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u1",
-    "sortOrder": 1,
-    "title": {
-      "en": "Care work and the vocabulary of a hospital day",
-      "ar": "عمل الرعاية ومفردات يوم في المستشفى",
-      "arz": "عمل الرعاية ومفردات يوم في المستشفى"
-    },
-    "learningObjectives": {
-      "en": [
-        "Use the unit vocabulary to describe a care worker day."
-      ],
-      "ar": [
-        "يستخدم مفردات الوحدة لوصف يوم عامل رعاية."
-      ],
-      "arz": [
-        "بيستخدم مفردات الوحدة لوصف يوم عامل رعاية."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The unit follows a nurse through a shift: charts are checked, updates from the night shift are read, patients are reassured and families are briefed. The vocabulary of care is built from verbs of action and nouns of duty, and the reading shows that the work is mostly communication under pressure. Describing the day well means ordering the events and choosing the verb that shows who did what.",
-          "ar": "تتابع الوحدة ممرضة خلال نوبة عمل: تُفحص الملفات، وتُقرأ تحديثات النوبة الليلية، ويُطمأن المرضى، وتُبلَّغ الأسر. وتُبنى مفردات الرعاية من أفعال الحركة وأسماء الواجب، ويظهر النص أن العمل في أكثره تواصل تحت الضغط. ووصف اليوم جيدًا يعني ترتيب الأحداث واختيار الفعل الذي يبين من فعل ماذا.",
-          "arz": "الوحدة بتتابع ممرضة في نوبة شغل: بتتفحص الملفات، وبتتقرأ تحديثات النوبة الليلية، ويطمّنوا المرضى، ويبلّغوا الأهل. ومفردات الرعاية بتبني من أفعال الحركة وأسماء الواجب، والنص بيوضّح إن الشغل أكتره تواصل تحت الضغط. ووصف اليوم كويس معناه ترتيب الأحداث واختيار الفعل اللي يبيّن مين عمل إيه."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Write a short shift handover of four sentences using at least four words from the unit, and mark who performed each action.",
-          "ar": "اكتب تسليم نوبة قصيرًا من أربع جمل باستخدام أربع كلمات على الأقل من الوحدة، وبيّن من قام بكل إجراء.",
-          "arz": "اكتب تسليم نوبة قصير من أربع جمل باستخدام أربع كلمات على الأقل من الوحدة، وبيّن مين عمل كل إجراء."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The shift is described through updates, briefings and reassurance.",
-          "ar": "تُوصف النوبة من خلال التحديثات والإبلاغ والطمأنة.",
-          "arz": "النوبة بتتوصف من خلال التحديثات والتبليغ والتطمين."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u1.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
+ {
+  "id": "english.prep3.u1.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u1",
+  "sortOrder": 1,
+  "title": {
+   "en": "My day in the hospital",
+   "ar": "يومي في المستشفى",
+   "arz": "يومي في المستشفى"
   },
-  {
-    "id": "english.prep3.u1.l2",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u1",
-    "sortOrder": 2,
-    "title": {
-      "en": "Present perfect and present perfect continuous",
-      "ar": "المضارع التام والمضارع التام المستمر",
-      "arz": "المضارع التام والمضارع التام المستمر"
-    },
-    "learningObjectives": {
-      "en": [
-        "Choose between the two perfect forms."
-      ],
-      "ar": [
-        "يختار بين صيغتي التام."
-      ],
-      "arz": [
-        "بيختار بين صيغتي التام."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The present perfect links a finished action to now and says what has been done, as in she has updated the chart. The present perfect continuous stresses the activity and its duration up to now, as in she has been updating charts all morning. With since and for both are used, but the continuous form suggests the action may still be going on.",
-          "ar": "يربط المضارع التام فعلًا منتهيًا بالحاضر ويبين ما تم، مثل: حدّثت الملف. ويؤكد المضارع التام المستمر النشاط ومدته حتى الآن، مثل: كانت تحدّث الملفات طوال الصباح. ومع since و for يُستخدم الاثنان، لكن الصيغة المستمرة تفيد احتمال استمرار الفعل.",
-          "arz": "المضارع التام بيربط فعل خلص بالحاضر وبيقول إيه اللي اتعمل، زي: حدّثت الملف. والمضارع التام المستمر بيأكد النشاط ومدته لحد دلوقتي، زي: كانت بتحدّث الملفات طول الصبح. ومع since و for الاتنين بيتستخدموا، بس الصيغة المستمرة بتفيد إن الفعل ممكن يكون لسه مكمل."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A nurse has been on her feet since six and has seen twelve patients. Explain why each verb form fits, then rewrite the second sentence to stress the duration.",
-          "ar": "ممرضة واقفة على قدميها منذ السادسة وقد فحصت اثني عشر مريضًا. بيّن لماذا تناسب كل صيغة موضعها، ثم أعد كتابة الجملة الثانية لتؤكد المدة.",
-          "arz": "ممرضة واقفة على رجليها من السادسة وفحصت اتناشر مريض. بيّن ليه كل صيغة مناسبة لمكانها، وبعدين أعد كتابة الجملة التانية لتأكد المدة."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The continuous form marks duration up to now.",
-          "ar": "الصيغة المستمرة تدل على المدة حتى الآن.",
-          "arz": "الصيغة المستمرة بتدل على المدة لحد دلوقتي."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u1.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
+  "learningObjectives": {
+   "en": [
+    "Describe a hospital shift with the vocabulary of care work."
+   ],
+   "ar": [
+    "يصف نوبة عمل في المستشفى بمفردات عمل الرعاية."
+   ],
+   "arz": [
+    "يوصف نوبة شغل في المستشفى بمفردات شغل الرعاية."
+   ]
   },
-  {
-    "id": "english.prep3.u2.l1",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u2",
-    "sortOrder": 1,
-    "title": {
-      "en": "Machines at work and reported statements",
-      "ar": "الآلات في العمل والكلام المنقول",
-      "arz": "الآلات في العمل والكلام المنقول"
-    },
-    "learningObjectives": {
-      "en": [
-        "Report what someone said, shifting tense and pronouns."
-      ],
-      "ar": [
-        "تنقل ما قاله شخص مع تغيير الزمن والضمائر."
-      ],
-      "arz": [
-        "بتنقل اللي قاله شخص مع تغيير الزمن والضمائر."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Reported statements move the tense one step back and change pronouns and time words: I will check the machine today becomes he said he would check the machine that day. Reported commands use told plus an infinitive, as in she told me to switch it off. The reporting verb carries the attitude, so said, explained and warned are not interchangeable.",
-          "ar": "ينقل الكلام المنقول الزمن خطوة إلى الوراء ويغير الضمائر وألفاظ الزمن: سأفحص الآلة اليوم تصبح: قال إنه سيفحص الآلة ذلك اليوم. وتستخدم الأوامر المنقولة told مع مصدر الفعل، مثل: طلبت مني إيقافها. وفعل النقل يحمل الموقف، فلا تتبادل said و explained و warned.",
-          "arz": "الكلام المنقول بيحرّك الزمن خطوة لورا وبيغيّر الضمائر وكلمات الزمن: هفحص الآلة النهاردة بتبقى: قال إنه هيفحص الآلة اليوم ده. والأوامر المنقولة بتستخدم told مع مصدر الفعل، زي: قالت لي أطفيها. وفعل النقل بيحمل الموقف، فمش بنبدّل said و explained و warned."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Report these three lines, then say which reporting verb you chose and why: I have finished the repair, said the engineer; do not touch the panel, said the supervisor; the line stops at noon, she explained.",
-          "ar": "انقل هذه الأسطر الثلاثة، ثم بيّن فعل النقل الذي اخترته ولماذا: قال المهندس إني أنهيت الإصلاح، وقال المشرف لا تلمس اللوحة، وشرحت أنها ستتوقف عند الظهر.",
-          "arz": "انقل التلات سطور دول، وبعدين بيّن فعل النقل اللي اخترته وليه: المهندس قال إني خلّصت الإصلاح، والمشرف قال ماتلمسش اللوحة، وهي شرحت إن الخط بيقف عند الظهر."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Reported commands take told plus to and the base verb.",
-          "ar": "الأوامر المنقولة تأخذ told ثم to والفعل المجرد.",
-          "arz": "الأوامر المنقولة بتاخد told وبعدها to والفعل الأساسي."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u2.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A shift is the block of hours a nurse works, and a hospital day is built from shifts that hand over to each other. The words that carry the day are shift, chart, administer, attention, victim, chaos, heartbreaking and rewarding. Two of them, heartbreaking and rewarding, name how the work feels rather than what it does.",
+     "ar": "النوبة هي فترة الساعات التي يعملها الممرض، ويوم المستشفى مبني من نوبات يتسلمها بعضها من بعض. والكلمات التي تحمل اليوم هي: نوبة، وملف، ويعطي دواء، وانتباه، ومصاب، وفوضى، ومفجع، ومجزٍ. واثنتان منها، مفجع ومجزٍ، تصفان شعور العامل لا عمله.",
+     "arz": "النوبة هي الفترة اللي الممرض بيشتغل فيها، ويوم المستشفى متكوّن من نوبات بيتسلّمها بعضها من بعض. والكلمات اللي شايلة اليوم هي: نوبة، وملف، ويدّي دوا، واهتمام، ومصاب، ولفة وشوش، وحاجة تكسّر القلب، وحاجة تفرّح. واتنين منهم بيوصفوا إحساس الشغل مش الشغل نفسه."
     }
-  },
-  {
-    "id": "english.prep3.u2.l2",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u2",
-    "sortOrder": 2,
-    "title": {
-      "en": "Machine vocabulary and description",
-      "ar": "مفردات الآلات والوصف",
-      "arz": "مفردات الآلات والوصف"
-    },
-    "learningObjectives": {
-      "en": [
-        "Describe a machine using precise nouns and verbs."
-      ],
-      "ar": [
-        "يصف آلة بأسماء وأفعال دقيقة."
-      ],
-      "arz": [
-        "بيوصف آلة بأسماء وأفعال دقيقة."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Describing a machine needs the parts named exactly, the action it performs, and the effect on the material it works on. Precision comes from verbs such as feed, press, weld and calibrate, and from nouns for the parts, and the description is ordered by what happens first. A general verb like do or fix hides the process, so the reader cannot follow it.",
-          "ar": "يحتاج وصف الآلة إلى تسمية أجزائها بدقة، والفعل الذي تؤديه، وأثره في المادة التي تعمل عليها. وتأتي الدقة من أفعال مثل يغذي ويضغط ويلحم ويعاير، ومن أسماء الأجزاء، ويُرتَّب الوصف بحسب ما يحدث أولًا. والفعل العام مثل يفعل أو يصلح يخفي العملية فلا يتابعها القارئ.",
-          "arz": "وصف الآلة محتاج تسمية أجزائها بدقة، والفعل اللي بتعمله، وأثرها في المادة اللي بتشتغل عليها. والدقة بتيجي من أفعال زي بيغذي وبيضغط وبيلحم وبيعاير، ومن أسماء الأجزاء، والوصف بيترتب حسب اللي بيحصل الأول. والفعل العام زي بيعمل أو بيصلح بيخفي العملية فالقارئ مايلحقهاش."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Describe a machine you have seen in four sentences, naming two parts and three precise verbs, then say what a reader gains from the precision.",
-          "ar": "صف آلة رأيتها في أربع جمل، مع تسمية جزأين وثلاثة أفعال دقيقة، ثم بيّن ما يكسبه القارئ من هذه الدقة.",
-          "arz": "اوصف آلة شفتها في أربع جمل، وسمّي جزئين وتلات أفعال دقيقة، وبعدين بيّن القارئ بيكسب إيه من الدقة دي."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Precision lets the reader follow the process step by step.",
-          "ar": "الدقة تعين القارئ على تتبع العملية خطوة بخطوة.",
-          "arz": "الدقة بتساعد القارئ يتابع العملية خطوة بخطوة."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u2.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write a five sentence handover note for the next shift: what you did, who needed extra attention, and what the next nurse must follow up.",
+     "ar": "اكتب تسليم نوبة من خمس جمل للنوبة التالية: ما فعلته، ومن احتاج انتباهًا زائدًا، وما يجب أن تتابعه الممرضة التالية.",
+     "arz": "اكتب تسليم نوبة من خمس جمل للنوبة اللي جاية: عملت إيه، ومين كان محتاج اهتمام زيادة، وإيه اللي الممرضة اللي بعدك لازم تتابعه."
     }
-  },
-  {
-    "id": "english.prep3.u3.l1",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u3",
-    "sortOrder": 1,
-    "title": {
-      "en": "Climate change and the people it hits hardest",
-      "ar": "تغير المناخ وأشد المتأثرين به",
-      "arz": "تغير المناخ وأشد اللي بيتأثروا بيه"
-    },
-    "learningObjectives": {
-      "en": [
-        "Explain climate justice in your own words."
-      ],
-      "ar": [
-        "يشرح عدالة المناخ بأسلوبه."
-      ],
-      "arz": [
-        "بيشرح عدالة المناخ بكلامه."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The unit shows that climate change does not fall equally: communities that emit least often lose most, through drought, flood and lost harvests. That imbalance is what climate justice names, and it explains why the argument moves from saving nature to protecting people. Persuasive writing on the topic needs one claim, evidence, and an answer to the opposite view.",
-          "ar": "تبين الوحدة أن تغير المناخ لا يقع بالتساوي: فالمجتمعات الأقل انبعاثًا هي الأكثر خسارة بالجفاف والفيضان وفقد المحاصيل. وهذا الاختلال هو ما تسميه عدالة المناخ، ويفسر لماذا ينتقل الجدل من حماية الطبيعة إلى حماية الناس. ويحتاج الكتابة الإقناعية في الموضوع إلى دعوى ودليل ورد على الرأي المقابل.",
-          "arz": "الوحدة بتوضّح إن تغير المناخ مش بيقع بالتساوي: المجتمعات اللي بتنتج انبعاثات أقل هي الأكتر خسارة بالجفاف والفيضان وفقد المحاصيل. والاختلال ده هو اللي اسمه عدالة المناخ، وبیفسّر ليه الكلام بيتنقل من حماية الطبيعة لحماية الناس. والكتابة المقنعة محتاجة دعوى ودليل ورد على الرأي التاني."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Write the claim, one piece of evidence and one counter-argument for a persuasive paragraph on climate justice.",
-          "ar": "اكتب الدعوى ودليلًا واحدًا ورأيًا مقابلًا لفقرة إقناعية عن عدالة المناخ.",
-          "arz": "اكتب الدعوى ودليل واحد ورأي مقابل لفقرة مقنعة عن عدالة المناخ."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The unit contrasts responsibility with the burden of harm.",
-          "ar": "الوحدة تقابل بين المسؤولية عن الانبعاثات وعبء الضرر.",
-          "arz": "الوحدة بتقابل بين المسؤولية عن الانبعاثات وعبء الضرر."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u3.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Heartbreaking and rewarding describe the effect on the worker; administer and check describe the action. Keep the two kinds of word apart when you write.",
+     "ar": "«مفجع» و«مجزٍ» تصفان الأثر في العامل، أما «يعطي دواء» و«يفحص» فتصفان الفعل. افصل بين النوعين عند الكتابة.",
+     "arz": "«تكسّر القلب» و«تفرّح» بيوصفوا الأثر في اللي بيشتغل، لكن «يدّي دوا» و«يفحص» بيوصفوا الفعل نفسه. افصل بين النوعين وانت بتكتب."
     }
-  },
-  {
-    "id": "english.prep3.u3.l2",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u3",
-    "sortOrder": 2,
-    "title": {
-      "en": "Modals of deduction, regret and blame",
-      "ar": "أفعال ناقصة للاستنتاج والتحسر واللوم",
-      "arz": "أفعال ناقصة للاستنتاج والتحسر واللوم"
-    },
-    "learningObjectives": {
-      "en": [
-        "Use the three groups of modals correctly."
-      ],
-      "ar": [
-        "يستخدم مجموعات الأفعال الناقصة الثلاث استخدامًا صحيحًا."
-      ],
-      "arz": [
-        "بيستخدم التلات مجموعات من الأفعال الناقصة صح."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Deduction uses must have, may have and cannot have about the past: the ground is wet, so it must have rained. Regret uses should have and ought to have for what was not done: we should have planted earlier. Blame uses could have with a reproach and should not have for a wrong action. Each form looks back at the past from the present.",
-          "ar": "يستخدم الاستنتاج must have و may have و cannot have عن الماضي: الأرض مبتلة فلا بد أن المطر نزل. ويستخدم التحسر should have و ought to have لما لم يُفعل: كان ينبغي أن نزرع أبكر. ويستخدم اللوم could have مع العتاب و should not have للفعل الخاطئ. وكل صيغة تنظر إلى الماضي من الحاضر.",
-          "arz": "الاستنتاج بيستخدم must have و may have و cannot have عن الماضي: الأرض مبلولة فلازم المطر نزل. والتحسر بيستخدم should have و ought to have لللي ماتعملش: كان المفروض نزرع بدري. واللوم بيستخدم could have مع العتاب و should not have للفعل الغلط. وكل صيغة بتبص للماضي من الحاضر."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Match each sentence to deduction, regret or blame: the river must have risen; we should have warned the village; you should not have cut the trees.",
-          "ar": "طابق كل جملة مع الاستنتاج أو التحسر أو اللوم: لا بد أن النهر ارتفع؛ كان ينبغي أن نحذر القرية؛ ما كان ينبغي أن تقطع الأشجار.",
-          "arz": "طابق كل جملة مع الاستنتاج أو التحسر أو اللوم: لازم النهر يكون ارتفع؛ كان المفروض نحذّر القرية؛ مكانش المفروض تقطع الشجر."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Should have with a past participle marks a missed obligation.",
-          "ar": "Should have مع التصريف الثالث تدل على واجب فائت.",
-          "arz": "Should have مع التصريف التالت بتدل على واجب فايت."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u3.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "english.prep3.u4.l1",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u4",
-    "sortOrder": 1,
-    "title": {
-      "en": "Coral reefs and whales",
-      "ar": "الشعاب المرجانية والحيتان",
-      "arz": "الشعاب المرجانية والحيتان"
-    },
-    "learningObjectives": {
-      "en": [
-        "Describe a marine habitat and its threats."
-      ],
-      "ar": [
-        "يصف موطنًا بحريًا وتهديداته."
-      ],
-      "arz": [
-        "بيوصف موطن بحري وتهديداته."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Coral reefs are built by tiny animals that leave a limestone skeleton, and the reef becomes a nursery for a quarter of marine species. Whales move nutrients across oceans and their songs carry for many kilometres. Both are threatened by warming water, plastic and noise, and the unit asks the reader to weigh tourism income against the damage it can do.",
-          "ar": "تُبنى الشعاب المرجانية بأحياء دقيقة تترك هياكل جيرية، فتصير الحيدة مهدًا لربع الأنواع البحرية. وتنقل الحيتان المغذيات عبر المحيطات، ويسير غناؤها كيلومترات كثيرة. وكلاهما مهدد بسخونة المياه والبلاستيك والضوضاء، وتطلب الوحدة من القارئ الموازنة بين دخل السياحة وضررها.",
-          "arz": "الشعاب المرجانية بتبنيها كائنات دقيقة بتسيب هياكل جيرية، فبتبقى الحيدة مهد لربع الأنواع البحرية. والحيتان بتنقل المغذيات عبر المحيطات، وغناؤها بيمشي كيلومترات كتيرة. والاتنين مهددين بسخونة المية والبلاستيك والضوضاء، والوحدة بتطلب من القارئ يوازن بين دخل السياحة وضررها."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "List two benefits of a reef and two threats to it, then write one sentence weighing tourism against conservation.",
-          "ar": "اذكر فائدتين للشعاب وتهديدين لها، ثم اكتب جملة توازن بين السياحة والحفاظ عليها.",
-          "arz": "اذكر فايدتين للشعاب وتهديدين ليها، وبعدين اكتب جملة بتوازن بين السياحة والحفاظ عليها."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The reef shelters the young of a large share of marine species.",
-          "ar": "تحمي الحيدة صغار نسبة كبيرة من الأنواع البحرية.",
-          "arz": "الحيدة بتحمي صغار نسبة كبيرة من الأنواع البحرية."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u4.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "english.prep3.u4.l2",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u4",
-    "sortOrder": 2,
-    "title": {
-      "en": "Adjectives and compound adjectives",
-      "ar": "الصفات والصفات المركبة",
-      "arz": "الصفات والصفات المركبة"
-    },
-    "learningObjectives": {
-      "en": [
-        "Form and place compound adjectives."
-      ],
-      "ar": [
-        "يصوغ الصفات المركبة ويضعها في موضعها."
-      ],
-      "arz": [
-        "بيصوغ الصفات المركبة ويحطها في مكانها."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "A compound adjective joins two or more words with a hyphen to describe one quality, as in a well-preserved reef or a fast-swimming fish, and it does not take a plural s. Its parts are chosen to be precise, and it usually comes before the noun or after a linking verb. Too many of them weigh a description down, so one or two precise compounds beat five vague adjectives.",
-          "ar": "تضم الصفة المركبة كلمتين أو أكثر بشرطة لوصف صفة واحدة، مثل: حيدة محفوظة جيدًا، وسمكة سريعة السباحة، ولا تأخذ s الجمع. وتُختار أجزاؤها لتكون دقيقة، وتأتي غالبًا قبل الاسم أو بعد فعل رابط. والإكثار منها يثقل الوصف، فصفة مركبة أو اثنتان دقيقتان أفضل من خمس صفات غامضة.",
-          "arz": "الصفة المركبة بتضم كلمتين أو أكتر بشرطة عشان توصف صفة واحدة، زي: حيدة محفوظة كويس، وسمكة سريعة السباحة، ومابتاخدش s الجمع. وأجزاؤها بتتختار دقيقة، وبتيجي غالبًا قبل الاسم أو بعد فعل رابط. والإكتر منها بيتقل الوصف، فصفة مركبة أو اتنين دقيقة أحسن من خمس صفات غامضة."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Turn these into compound adjectives and use two of them in one sentence about the sea: a fish that swims fast, a reef that is well preserved, a coast that is free of plastic.",
-          "ar": "حوّل ما يلي إلى صفات مركبة واستخدم اثنتين في جملة عن البحر: سمكة سريعة السباحة، وحيدة محفوظة جيدًا، وساحل خالٍ من البلاستيك.",
-          "arz": "حوّل اللي جاي لصفات مركبة واستخدم اتنين في جملة عن البحر: سمكة سريعة السباحة، وحيدة محفوظة كويس، وساحل من غير بلاستيك."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The adverb is followed by a hyphen and the past participle, with no plural s.",
-          "ar": "يأتي الظرف ثم شرطة ثم التصريف الثالث دون s الجمع.",
-          "arz": "بييجي الظرف وبعده شرطة وبعده التصريف التالت من غير s الجمع."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u4.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "english.prep3.u5.l1",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u5",
-    "sortOrder": 1,
-    "title": {
-      "en": "The changing workplace and causative verbs",
-      "ar": "مكان العمل المتغير والأفعال السببية",
-      "arz": "مكان العمل المتغير والأفعال السببية"
-    },
-    "learningObjectives": {
-      "en": [
-        "Use have and get causatively in the right tense."
-      ],
-      "ar": [
-        "يستخدم have و get السببيتين في الزمن الصحيح."
-      ],
-      "arz": [
-        "بيستخدم have و get السببيتين في الزمن المظبوط."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The causative have or get plus an object plus a past participle means that someone else did the task: she had the report checked, and he got the machine repaired. The tense sits on have or get, and the past participle stays fixed. This form matters in the unit because it shows how work is delegated between people and machines.",
-          "ar": "تعني have أو get السببية مع مفعول ثم تصريف ثالث أن غيرك أدى المهمة: جعلت التقرير يُفحص، وأصلح الآلة عند غيره. والزمن على have أو get، ويبقى التصريف الثالث ثابتًا. ويهم هذا الشكل في الوحدة لأنه يظهر كيف تُفوَّض الأعمال بين الناس والآلات.",
-          "arz": "have أو get السببية مع مفعول وبعدها تصريف تالت معناها إن حد تاني عمل المهمة: خلّيت التقرير يتفحص، وصلّح الآلة عند غيره. والزمن على have أو get، والتصريف التالت بيفضل ثابت. والشكل ده مهم في الوحدة لأنه بيوضّح إزاي الشغل بيتفوّض بين الناس والآلات."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Rewrite these three sentences with the causative: the technician repaired the machine for us; someone will check the data; they printed the report yesterday.",
-          "ar": "أعد كتابة الجمل الثلاث بالأفعال السببية: أصلح الفني الآلة لنا؛ سيفحص أحد البيانات؛ طبعوا التقرير أمس.",
-          "arz": "أعد كتابة التلات جمل بالأفعال السببية: الفني صلّح الآلة لنا؛ حد هيفحص البيانات؛ طبعوا التقرير امبارح."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The causative moves the action to another doer.",
-          "ar": "الفعل السببي ينقل الفعل إلى فاعل آخر.",
-          "arz": "الفعل السببي بينقل الفعل لفاعل تاني."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u5.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "english.prep3.u5.l2",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u5",
-    "sortOrder": 2,
-    "title": {
-      "en": "Skills for a changing workforce",
-      "ar": "مهارات لقوة عمل متغيرة",
-      "arz": "مهارات لقوة عمل متغيرة"
-    },
-    "learningObjectives": {
-      "en": [
-        "Argue a position on automation with evidence."
-      ],
-      "ar": [
-        "يدافع عن موقف من الأتمتة بدليل."
-      ],
-      "arz": [
-        "بيدافع عن موقف من الأتمتة بدليل."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "The unit sets the loss of routine jobs against the growth of jobs that need judgement, and it argues that adaptability, not a single skill, is what protects a worker. A debate on the topic needs a clear position, one piece of evidence, and an answer to the strongest objection. Saying that machines will take everything is as unsupported as saying they will change nothing.",
-          "ar": "توازن الوحدة بين فقد الوظائف الروتينية ونمو الوظائف التي تحتاج حكمًا، وترى أن القابلية للتكيف لا مهارة واحدة هي ما يحمي العامل. ويحتاج الجدل في الموضوع إلى موقف واضح ودليل واحد ورد على أقوى اعتراض. والقول بأن الآلات ستأخذ كل شيء غير مسند كالقول بأنها لن تغير شيئًا.",
-          "arz": "الوحدة بتوازن بين فقد الوظايف الروتينية ونمو الوظايف اللي محتاجة حكم، وبتشوف إن القدرة على التكيّف مش مهارة واحدة هي اللي بتحمي العامل. والجدل في الموضوع محتاج موقف واضح ودليل واحد ورد على أقوى اعتراض. والقول إن الآلات هتاخد كل حاجة مش مسند زي القول إنها مش هتغير حاجة."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "State your position on automation in one sentence, give one piece of evidence, then answer the objection that machines destroy all work.",
-          "ar": "اذكر موقفك من الأتمتة في جملة، وقدّم دليلًا واحدًا، ثم رد على الاعتراض بأن الآلات تدمر كل عمل.",
-          "arz": "اذكر موقفك من الأتمتة في جملة، وقدّم دليل واحد، وبعدين رد على الاعتراض إن الآلات بتدمر كل شغل."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The unit puts adaptability ahead of a single skill.",
-          "ar": "الوحدة تقدم القابلية للتكيف على المهارة الواحدة.",
-          "arz": "الوحدة بتقدّم القدرة على التكيّف على المهارة الواحدة."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u5.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "english.prep3.u6.l1",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u6",
-    "sortOrder": 1,
-    "title": {
-      "en": "Making and answering invitations",
-      "ar": "تقديم الدعوات والرد عليها",
-      "arz": "تقديم الدعوات والرد عليها"
-    },
-    "learningObjectives": {
-      "en": [
-        "Invite, accept and decline politely."
-      ],
-      "ar": [
-        "يدعو ويقبل ويعتذر بأدب."
-      ],
-      "arz": [
-        "بيدعو ويقبل ويعتذر بأدب."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "An invitation names the activity, the time and the place, and leaves room for the other person to refuse: are you free to come round on Friday? Accepting adds a warm line, and declining gives a reason and offers an alternative, so the relationship is kept. A blunt no ends the conversation; a soft refusal keeps it open.",
-          "ar": "تسمي الدعوة النشاط والوقت والمكان، وتترك مجالًا للآخر كي يعتذر: هل أنت متفرغ لزيارتنا الجمعة؟ ويضيف القبول عبارة ودودة، ويعطي الاعتذار سببًا ويعرض بديلًا، فتبقى العلاقة. والرفض الجاف ينهي الحديث، والرفض اللطيف يبقيه مفتوحًا.",
-          "arz": "الدعوة بتسمّي النشاط والوقت والمكان، وبتسيب مجال للتاني يعتذر: فاضي تيجي عندنا الجمعة؟ والقبول بيضيف كلمة ودودة، والاعتذار بيدّي سبب ويعرض بديل، فالعلاقة بتفضل. والرفض الجاف بينهي الكلام، والرفض اللطيف بيخليه مفتوح."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Write one invitation, one acceptance and one refusal that offers an alternative, using three different expressions from the unit.",
-          "ar": "اكتب دعوة وقبولًا واعتذارًا يعرض بديلًا، باستخدام ثلاثة تعبيرات مختلفة من الوحدة.",
-          "arz": "اكتب دعوة وقبول واعتذار بيعرض بديل، مستخدم تلات تعبيرات مختلفة من الوحدة."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "A reason plus an alternative keeps the invitation open.",
-          "ar": "السبب مع البديل يبقي الدعوة مفتوحة.",
-          "arz": "السبب مع البديل بيخلّي الدعوة مفتوحة."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u6.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "english.prep3.u6.l2",
-    "subjectId": "english",
-    "gradeId": "secondary-3",
-    "unitId": "english.prep3.u6",
-    "sortOrder": 2,
-    "title": {
-      "en": "Reported questions",
-      "ar": "الأسئلة المنقولة",
-      "arz": "الأسئلة المنقولة"
-    },
-    "learningObjectives": {
-      "en": [
-        "Report a question with correct word order."
-      ],
-      "ar": [
-        "ينقل سؤالًا بترتيب كلمات صحيح."
-      ],
-      "arz": [
-        "بينقل سؤال بترتيب كلمات مظبوط."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "A reported question keeps the question word but drops the inversion and the question mark: where are you going becomes she asked where I was going, and a yes or no question takes if or whether. The tense moves back as in reported statements. The word order inside a reported question is the order of a statement, which is the error to watch for.",
-          "ar": "يحتفظ السؤال المنقول بأداة الاستفهام ويحذف التقديم وعلامة الاستفهام: أين تذهب تصبح: سألت إلى أين أذهب، ويأخذ السؤال الذي جوابه نعم أو لا أداة if أو whether. وينتقل الزمن إلى الوراء كما في الكلام المنقول. وترتيب الكلمات داخل السؤال المنقول ترتيب الجملة الخبرية، وهو الخطأ الذي يجب الحذر منه.",
-          "arz": "السؤال المنقول بيحتفظ بأداة الاستفهام وبيشيل التقديم وعلامة الاستفهام: رايح فين بتبقى: سألت أنا رايح فين، والسؤال اللي جوابه أه أو لأ بياخد if أو whether. والزمن بيرجع لورا زي الكلام المنقول. وترتيب الكلمات في السؤال المنقول ترتيب الجملة الخبرية، وده الغلط اللي لازم ناخد بالنا منه."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Report these questions: where is the party; have you invited Sara; what time does it start.",
-          "ar": "انقل هذه الأسئلة: أين الحفلة؛ هل دعوت سارة؛ في أي ساعة تبدأ.",
-          "arz": "انقل الأسئلة دي: الحفلة فين؛ دعوت سارة؛ بتبدأ الساعة كام."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "A reported question uses statement order and no question mark.",
-          "ar": "السؤال المنقول يأخذ ترتيب الخبر ولا علامة استفهام.",
-          "arz": "السؤال المنقول بياخد ترتيب الخبر ومفيش علامة استفهام."
-        }
-      }
-    ],
-    "quizIds": [
-      "english.prep3.u6.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u1.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
   }
+ },
+ {
+  "id": "english.prep3.u1.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u1",
+  "sortOrder": 2,
+  "title": {
+   "en": "Emergency call",
+   "ar": "مكالمة الطوارئ",
+   "arz": "مكالمة الطوارئ"
+  },
+  "learningObjectives": {
+   "en": [
+    "Give an emergency report in the order an operator needs it."
+   ],
+   "ar": [
+    "يقدّم بلاغ طوارئ بالترتيب الذي يحتاجه المتلقي."
+   ],
+   "arz": [
+    "يقدّم بلاغ طوارئ بالترتيب اللي اللي بيستقبل المكالمة محتاجه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An emergency call is judged by what the operator can act on: where the patient is, whether he is conscious, whether he is breathing, and what has already been done. Collapse, pulse, chest, grab, CPR and paramedics are the words that carry the report. Order matters more than detail, because help is sent while the caller is still speaking.",
+     "ar": "تُقاس مكالمة الطوارئ بما يستطيع المتلقي أن يتصرف به: أين المريض، وهل هو واعٍ، وهل يتنفس، وما فُعل بالفعل. وكلمات «يسقط»، و«نبض»، و«صدر»، و«يقبض»، والإنعاش القلبي الرئوي، والمسعفون هي التي تحمل البلاغ. والترتيب أهم من التفصيل، لأن النجدة تُرسل والكالم ما زال يتكلم.",
+     "arz": "مكالمة الطوارئ بتتقاس بالحاجة اللي اللي بيستقبل المكالمة يقدر يتصرف بيها: المريض فين، وواعي ولا لأ، وبيتنفس ولا لأ، وإيه اللي اتعمل خلاص. وكلمات «يقع»، و«نبض»، و«صدر»، و«يمسك»، والإنعاش القلبي الرئوي، والمسعفين هي اللي شايلة البلاغ. والترتيب أهم من التفاصيل، لأن الإسعاف بيتبعت واللي بيتكلم لسه بيتكلم."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write the four lines you would say on the phone if a neighbour collapsed in the stairwell: place, condition, what you have done, and what you need.",
+     "ar": "اكتب الأسطر الأربعة التي ستقولها في الهاتف إذا سقط جار في السلم: المكان، والحالة، وما فعلته، وما تحتاجه.",
+     "arz": "اكتب الأربع سطور اللي هتقولها في التليفون لو جارك وقع على السلم: المكان، والحالة، وعملت إيه، ومحتاج إيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Say the place first. An operator can send help to an address before hearing the rest.",
+     "ar": "قل المكان أولًا. يستطيع المتلقي إرسال النجدة إلى عنوان قبل أن يسمع الباقي.",
+     "arz": "قول المكان الأول. اللي بيستقبل المكالمة يقدر يبعت الإسعاف لعنوان قبل ما يسمع الباقي."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u1.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u1.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u1",
+  "sortOrder": 3,
+  "title": {
+   "en": "Tired hands, caring hearts",
+   "ar": "أيدٍ متعبة وقلوب راعية",
+   "arz": "إيدين تعبانة وقلوب حنينة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Choose between the present perfect simple and the present perfect continuous, and between the active and the passive."
+   ],
+   "ar": [
+    "يختار بين المضارع التام البسيط والمضارع التام المستمر، وبين المبني للمعلوم والمبني للمجهول."
+   ],
+   "arz": [
+    "يختار ما بين المضارع التام البسيط والمضارع التام المستمر، وكمان بين المبني للمعلوم والمبني للمجهول."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The present perfect simple reports a finished action with a result now, or a count: she has visited three wards. The present perfect continuous reports how long something has been going on: she has been visiting wards since six. When the sentence turns the object into the subject, the passive takes has been plus the past participle: the wards have been visited.",
+     "ar": "المضارع التام البسيط يخبر عن فعل انتهى وله نتيجة الآن، أو عن عدد: زارت ثلاث عنابر. والمضارع التام المستمر يخبر عن مدة استمرار الشيء: هي تزور العنابر منذ السادسة. وعندما يصبح المفعول فاعلًا، يأخذ المبني للمجهول الفعل المساعد مع التصريف الثالث: زُوّرت العنابر.",
+     "arz": "المضارع التام البسيط بيقول فعل خلص وله نتيجة دلوقتي، أو عدد: زارت تلات عنابر. والمضارع التام المستمر بيقول الحاجة شغالة من إمتى: هي بتزور العنابر من الساعة ستة. ولما المفعول يبقى هو الفاعل، المبني للمجهول بياخد الفعل المساعد مع التصريف التالت: العنابر اتزارت."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Rewrite these two sentences once in the simple and once in the continuous, and say what changes: the nurses worked here for years; the hospital improved its emergency system.",
+     "ar": "أعد كتابة الجملتين مرة بالمضارع التام البسيط ومرة بالمستمر، وبيّن ما الذي تغير: عملت الممرضات هنا سنوات؛ حسّن المستشفى نظام الطوارئ.",
+     "arz": "عيد كتابة الجملتين مرة بالتام البسيط ومرة بالمستمر، وقول إيه اللي اتغير: الممرضات اشتغلوا هنا سنين؛ المستشفى حسّن نظام الطوارئ."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "If the sentence answers how many or how often, use the simple. If it answers how long, use the continuous.",
+     "ar": "إذا كانت الجملة تجيب عن «كم مرة» أو «كم عددًا» فاستخدم البسيط، وإذا كانت تجيب عن «كم المدة» فاستخدم المستمر.",
+     "arz": "لو الجملة بترد على «كام مرة» أو «كام واحد» استخدم البسيط، ولو بترد على «قد إيه من الوقت» استخدم المستمر."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u1.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u1.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u1",
+  "sortOrder": 4,
+  "title": {
+   "en": "Beyond the white coat",
+   "ar": "أبعد من المعطف الأبيض",
+   "arz": "أبعد من البالطو الأبيض"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read an emergency room narrative for its main idea and its supporting details."
+   ],
+   "ar": [
+    "يقرأ سردًا عن غرفة الطوارئ لاستخراج الفكرة الرئيسة والتفاصيل الداعمة."
+   ],
+   "arz": [
+    "يقرا حكاية عن غرفة الطوارئ ويطلع منها الفكرة الأساسية والتفاصيل اللي بتدعمها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An emergency room narrative moves fast and holds several small stories at once. The main idea is rarely the busiest detail: it is what the writer wants you to conclude about the people working there. Supporting details are the ones you could point to in the text, such as a nurse giving clear orders while others hurry.",
+     "ar": "سرد غرفة الطوارئ سريع ويحمل عدة حكايات صغيرة في وقت واحد. والفكرة الرئيسة ليست غالبًا أكثر التفاصيل ازدحامًا، بل ما يريد الكاتب أن تخلص إليه عن العاملين هناك. أما التفاصيل الداعمة فهي ما تستطيع الإشارة إليه في النص، مثل ممرضة تعطي أوامر واضحة بينما يسرع الآخرون.",
+     "arz": "حكاية غرفة الطوارئ بتمشي بسرعة وبتشيل كذا حكاية صغيرة في نفس الوقت. والفكرة الأساسية مش غالبًا أكتر تفصيلة مزدحمة، لكنها اللي الكاتب عايزك توصل له عن الناس اللي بتشتغل هناك. والتفاصيل اللي بتدعمها هي اللي تقدر تشاور عليها في النص، زي ممرضة بتدي أوامر واضحة والناس حوالينها بتجري."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take one paragraph of a night in an emergency room that you write yourself, then name its main idea in one sentence and underline two details that support it.",
+     "ar": "خذ فقرة تكتبها بنفسك عن ليلة في غرفة طوارئ، ثم سمِّ فكرتها الرئيسة في جملة واحدة وضع خطًا تحت تفصيلين يدعمانها.",
+     "arz": "خد فقرة تكتبها بنفسك عن ليلة في غرفة طوارئ، وبعدين قول فكرتها الأساسية في جملة واحدة وضع خط تحت تفصيلتين بيدعموها."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A detail supports the main idea only if removing it weakens the conclusion. Test each one that way.",
+     "ar": "لا يدعم التفصيل الفكرة الرئيسة إلا إذا كان حذفه يضعف الاستنتاج. اختبر كل تفصيل بهذه الطريقة.",
+     "arz": "التفصيلة بتدعم الفكرة الأساسية بس لو شيلها يضعّف الاستنتاج. جرّب كل تفصيلة بالطريقة دي."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u1.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u1.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u1",
+  "sortOrder": 5,
+  "title": {
+   "en": "My blog post",
+   "ar": "تدوينتي",
+   "arz": "البوست بتاعي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Plan and write a short blog post with a headline, a hook, a body and a closing line."
+   ],
+   "ar": [
+    "يخطط لتدوينة قصيرة ويكتبها بعنوان جاذب ومقدمة تشد القارئ وجسم وخاتمة."
+   ],
+   "arz": [
+    "يخطّط لبوست قصير ويكتبه بعنوان بيشدّ ومقدمة بتجذب القارئ وجسم وخاتمة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A blog post is read on a screen by someone who can leave at any line. It opens with a headline that promises something specific, then a hook of one or two sentences, then a body that keeps one idea per paragraph, and it closes with a line that tells the reader what to do or think next. It is informal but organised, and it stays on one topic.",
+     "ar": "تُقرأ التدوينة على شاشة من يستطيع أن يتركها عند أي سطر. تبدأ بعنوان يَعِد بشيء محدد، ثم مقدمة من جملة أو جملتين تشد القارئ، ثم جسم يحمل فكرة واحدة في كل فقرة، وتنتهي بجملة تخبر القارئ بما يفعله أو يفكر فيه بعدها. وهي غير رسمية لكنها منظمة، وتلتزم موضوعًا واحدًا.",
+     "arz": "البوست بيتقرا على الشاشة من واحد يقدر يسيبها في أي سطر. بيبدأ بعنوان بيوعد بحاجة محددة، وبعدين مقدمة جملة أو اتنين بتشد القارئ، وبعدين جسم فيه فكرة واحدة في كل فقرة، وبيخلص بجملة بتقول للقارئ يعمل إيه أو يفكر في إيه بعدها. وهو غير رسمي بس منظّم، وملتزم موضوع واحد."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write a 120 word blog post about one day you spent helping someone, with a headline, a hook, two body paragraphs and a closing line.",
+     "ar": "اكتب تدوينة من 120 كلمة عن يوم أمضيته في مساعدة شخص، بعنوان ومقدمة وفقرة جسم أولى وثانية وجملة ختامية.",
+     "arz": "اكتب بوست ١٢٠ كلمة عن يوم قضيته بتساعد حد، بعنوان ومقدمة وفقرة جسم أولى وتانية وجملة ختامية."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "One idea per paragraph. A reader scrolling on a phone loses a paragraph that carries three.",
+     "ar": "فكرة واحدة في كل فقرة. القارئ الذي يمر على الشاشة يفقد الفقرة التي تحمل ثلاث أفكار.",
+     "arz": "فكرة واحدة في كل فقرة. اللي بيقرا على الموبايل وبيعدّي بسرعة بيضيع الفقرة اللي شايلة تلات أفكار."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u1.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u2.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u2",
+  "sortOrder": 1,
+  "title": {
+   "en": "Machines in Egypt: past and present",
+   "ar": "الآلات في مصر: الماضي والحاضر",
+   "arz": "الماكينات في مصر: زمان ودلوقتي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Describe how machines changed work in Egypt, using reported statements."
+   ],
+   "ar": [
+    "يصف كيف غيرت الآلات العمل في مصر مستخدمًا الكلام المنقول."
+   ],
+   "arz": [
+    "يوصف إزاي الماكينات غيّرت الشغل في مصر وهو بيستخدم الكلام المنقول."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Reported speech moves the tense back one step when the reporting verb is in the past: she said the mill had opened in 1950. Time words move too: today becomes that day, and here becomes there. A reported statement keeps the meaning of the original and changes only the frame around it.",
+     "ar": "ينتقل الكلام المنقول خطوة إلى الوراء في الزمن إذا كان فعل القول في الماضي: قالت إن المصنع كان قد افتُتح عام 1950. وتتحرك كلمات الزمن أيضًا: فيصبح «اليوم» ذلك اليوم، و«هنا» هناك. ويحفظ الكلام المنقول معنى الأصل ولا يغيّر إلا الإطار المحيط به.",
+     "arz": "الكلام المنقول بيرجّع الزمن خطوة لورا لو فعل القول في الماضي: قالت إن المصنع كان اتفتح سنة 1950. وكلمات الزمن بتتحرك كمان: «النهاردة» تبقى «يومها»، و«هنا» تبقى «هناك». والكلام المنقول بيحفظ معنى الأصل ومش بيغيّر غير الإطار اللي حواليه."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "An older worker tells you: the machines here are faster than the ones we had in 1990. Report the sentence, then report it again starting with he told me.",
+     "ar": "يقول لك عامل أكبر سنًا: الآلات هنا أسرع من التي كانت لدينا في 1990. انقل الجملة، ثم انقلها مرة أخرى بدءًا بفعل القول مع الشخص.",
+     "arz": "عامل أكبر منك بيقول: الماكينات هنا أسرع من اللي كانت عندنا سنة 1990. انقل الجملة، وبعدين انقلها تاني وانت بادئ بفعل القول مع الشخص."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Backshift changes the verb and the time words together. Change one without the other and the report reads as if the speaker is still there.",
+     "ar": "يغيّر النقل الزمني الفعل وكلمات الزمن معًا. وإن غيّرت أحدهما وحده قرأ القارئ الإبلاغ كأن المتحدث ما زال هناك.",
+     "arz": "النقل بيرجّع الفعل وكلمات الزمن مع بعض. لو غيّرت واحد بس، القارئ هيحس إن اللي بيتكلم لسه هناك."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u2.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u2.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u2",
+  "sortOrder": 2,
+  "title": {
+   "en": "Technical support call",
+   "ar": "مكالمة الدعم الفني",
+   "arz": "مكالمة الدعم الفني"
+  },
+  "learningObjectives": {
+   "en": [
+    "Take and give instructions over the phone, and report them afterwards."
+   ],
+   "ar": [
+    "يأخذ التعليمات ويعطيها عبر الهاتف ثم ينقلها بعد ذلك."
+   ],
+   "arz": [
+    "ياخد التعليمات ويديها في التليفون وبعدين ينقلها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A support call is a chain of imperatives: unplug the router, wait ten seconds, plug it back in. When you report those instructions later, the imperative becomes to plus the verb: she told me to unplug the router and to wait ten seconds. A negative instruction takes not to: she told me not to switch it off.",
+     "ar": "مكالمة الدعم سلسلة من صيغ الأمر: افصل الراوتر، وانتظر عشر ثوانٍ، ثم أعد توصيله. وعندما تنقل هذه التعليمات لاحقًا، تصبح صيغة الأمر مصدرًا مع الفعل: قالت لي أن أفصل الراوتر وأنتظر عشر ثوانٍ. والتعليمة المنفية تأخذ أداة النفي قبل المصدر: قالت لي ألا أطفئه.",
+     "arz": "مكالمة الدعم سلسلة أوامر: افصل الراوتر، استنى عشر ثواني، رجّعه تاني. ولما تنقل التعليمات دي بعدين، الأمر بيبقى مصدر مع الفعل: قالت لي أفصل الراوتر واستنى عشر ثواني. والتعليمة المنفية بتبقى بأداة النفي قبل المصدر: قالت لي ما أطفيش الجهاز."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write the three instructions you would give a caller whose screen froze, then report all three in one sentence starting with the technician told me.",
+     "ar": "اكتب التعليمات الثلاث التي ستعطيها لمتصل تجمدت شاشته، ثم انقلها كلها في جملة واحدة تبدأ بفعل القول مع الشخص.",
+     "arz": "اكتب التلات تعليمات اللي هتديها لحد شاشته وقفت، وبعدين انقلهم كلهم في جملة واحدة تبدأ بفعل القول مع الشخص."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Reported commands keep the person: told me to wait, not said me to wait.",
+     "ar": "تعليمات النقل تحفظ الشخص: فعل القول الذي يأخذ مفعولًا، لا الفعل الذي لا يأخذه.",
+     "arz": "تعليمات النقل بتحفظ الشخص: فعل القول اللي بياخد مفعول، مش الفعل اللي مش بياخده."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u2.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u2.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u2",
+  "sortOrder": 3,
+  "title": {
+   "en": "The role of machines",
+   "ar": "دور الآلات",
+   "arz": "دور الماكينات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain what a machine replaces and what it does not."
+   ],
+   "ar": [
+    "يوضح ما تحل الآلة محله وما لا تحله."
+   ],
+   "arz": [
+    "يوضّح الماكينة بتحل محل إيه ومش بتحل محل إيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A machine replaces a repeated motion, not a decision. It can lift, cut, weld and count without rest, and it does those things more evenly than a tired person. What it does not do is decide which of two faults matters more, or tell a worried worker that the line will hold. That is why the machine changes the work instead of ending it.",
+     "ar": "تحل الآلة محل الحركة المتكررة لا محل القرار. فهي ترفع وتقطع وتلحم وتعدّ دون راحة، وتفعل ذلك بانتظام أكثر من إنسان متعب. وما لا تفعله هو أن تحكم أي العطلين أهم، أو أن تطمئن عاملًا قلقًا بأن الخط سيصمد. ولذلك تغيّر الآلة العمل ولا تنهيه.",
+     "arz": "الماكينة بتحل محل الحركة المتكررة مش محل القرار. بترفع وبتقطع وبتلحم وبتعدّ من غير راحة، وبتعمل كده بانتظام أكتر من إنسان تعبان. واللي مش بتعمله إنها تحكم أنهي عطل أهم، ولا تطمّن عامل قلقان إن الخط هيصمد. عشان كده الماكينة بتغيّر الشغل ومش بتموّته."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take one job you know and list three tasks a machine could take over and two it could not, with the reason for each.",
+     "ar": "خذ عملًا تعرفه واسرد ثلاث مهام تستطيع آلة أن تتولاها ومهمتين لا تستطيع، مع سبب لكل منهما.",
+     "arz": "خد شغل تعرفه واكتب تلات مهام ماكينة تقدر تعملها واتنين ما تقدرش، ومع السبب لكل واحدة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Watch the verb: replace means take the place of, not remove. A machine replaces a task, it does not remove the job.",
+     "ar": "راقب الفعل: الذي يعني «تحل محل» لا يعني الحذف. فالآلة تحل محل مهمة ولا تحذف وظيفة.",
+     "arz": "خد بالك من الفعل: «تحل محل» معناها تحل محل، مش تشيل. فالماكينة بتحل محل مهمة ومش بتشيل وظيفة."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u2.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u2.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u2",
+  "sortOrder": 4,
+  "title": {
+   "en": "Our machine-driven world",
+   "ar": "عالمنا الذي تقوده الآلات",
+   "arz": "عالمنا اللي الماكينات ماشياه"
+  },
+  "learningObjectives": {
+   "en": [
+    "Describe a process in order, using the passive where the doer does not matter."
+   ],
+   "ar": [
+    "يصف عملية بالترتيب مستخدمًا المبني للمجهول حين لا يهم الفاعل."
+   ],
+   "arz": [
+    "يوصف عملية بالترتيب وهو بيستخدم المبني للمجهول لما الفاعل مش مهم."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Process description needs two things: sequence and the passive. The ore is crushed, then it is washed, then it is heated. The passive keeps attention on the material, which is the subject of the paragraph, and the sequence words carry the reader from step to step. Naming the worker in every sentence would hide the process behind the people.",
+     "ar": "يحتاج وصف العملية أمرين: التسلسل والمبني للمجهول. يُسحق الخام، ثم يُغسل، ثم يُسخَّن. ويحفظ المبني للمجهول الانتباه على المادة، وهي موضوع الفقرة، وتنقل كلمات التسلسل القارئ من خطوة إلى خطوة. وتسمية العامل في كل جملة تحجب العملية وراء الأشخاص.",
+     "arz": "وصف العملية محتاج حاجتين: الترتيب والمبني للمجهول. الخام بيتكسّر، وبعدين بيتغسل، وبعدين بيتسخّن. والمبني للمجهول بيخلي الانتباه على المادة، وهي موضوع الفقرة، وكلمات الترتيب بتنقل القارئ من خطوة لخطوة. ولو سمّيت العامل في كل جملة هتخبّي العملية ورا الناس."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Describe how a bottle of water reaches a shop in five steps, using the passive and one sequence word per step.",
+     "ar": "صف كيف تصل زجاجة ماء إلى متجر في خمس خطوات، مستخدمًا المبني للمجهول وكلمة تسلسل في كل خطوة.",
+     "arz": "اوصف إزاي إزازة مية توصل لمحل في خمس خطوات، وانت بتستخدم المبني للمجهول وكلمة ترتيب في كل خطوة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Sequence words do the work that the reader cannot see: first, then, after that, finally. Do not leave a step without one.",
+     "ar": "كلمات التسلسل تؤدي عملًا لا يراه القارئ: أولًا، ثم، بعد ذلك، أخيرًا. لا تترك خطوة دون واحدة.",
+     "arz": "كلمات الترتيب بتعمل شغل القارئ مش شايفه: الأول، وبعدين، وبعد كده، وفي الآخر. متسيبش خطوة من غير واحدة."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u2.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u2.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u2",
+  "sortOrder": 5,
+  "title": {
+   "en": "For or against?",
+   "ar": "مع أم ضد؟",
+   "arz": "مع ولا ضد؟"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write an argumentative paragraph with a claim, a reason and a reply to the other side."
+   ],
+   "ar": [
+    "يكتب فقرة حجاجية بدعوى وسبب وردّ على الرأي الآخر."
+   ],
+   "arz": [
+    "يكتب فقرة فيها رأي وسبب ورد على الرأي التاني."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An argumentative paragraph does three jobs in order: it states a claim, gives the reason that carries it, and answers the strongest objection. A paragraph that only lists reasons persuades nobody who already disagrees. Naming the other side and answering it is what turns an opinion into an argument.",
+     "ar": "تؤدي الفقرة الحجاجية ثلاثة أعمال بالترتيب: تعلن دعوى، وتعطي السبب الذي يحملها، وتردّ على أقوى اعتراض. والفقرة التي تسرد أسبابًا فقط لا تقنع من يخالف أصلًا. وتسمية الرأي الآخر والرد عليه هما ما يحول الرأي إلى حجة.",
+     "arz": "الفقرة اللي فيها حجة بتعمل تلات حاجات بالترتيب: بتقول رأي، وبتدي السبب اللي شايله، وبترد على أقوى اعتراض. والفقرة اللي بتسرد أسباب بس مش بتقنع اللي مخالف من الأول. وتسمية الرأي التاني والرد عليه هما اللي بيحولوا الرأي لحجة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write one argumentative paragraph on whether phones should be banned in classrooms: a claim, one reason, and one reply to the other side.",
+     "ar": "اكتب فقرة حجاجية واحدة عن حظر الهواتف في الفصول: دعوى وسبب واحد وردّ واحد على الرأي الآخر.",
+     "arz": "اكتب فقرة واحدة عن منع الموبايلات في الفصول: رأي وسبب واحد ورد واحد على الرأي التاني."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Answer the objection the other side would actually make, not the weakest one you can invent.",
+     "ar": "ردّ على الاعتراض الذي يطرحه الطرف الآخر فعلًا، لا على أضعف اعتراض تختلقه.",
+     "arz": "رد على الاعتراض اللي الطرف التاني بيقوله فعلًا، مش على أضعف اعتراض تختلقه."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u2.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u3.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u3",
+  "sortOrder": 1,
+  "title": {
+   "en": "Global climate justice and activism",
+   "ar": "العدالة المناخية العالمية والنشاط البيئي",
+   "arz": "العدالة المناخية والنشاط البيئي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain why the people least responsible for emissions often carry the heaviest cost."
+   ],
+   "ar": [
+    "يوضح لماذا يحمل أقل الناس مسؤولية عن الانبعاثات أثقل كلفة غالبًا."
+   ],
+   "arz": [
+    "يوضّح ليه الناس الأقل مسؤولية عن الانبعاثات بيشيلوا أكبر خسارة غالبًا."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Climate justice starts from an uneven ledger. The countries that emitted most of the carbon did so while building industry, and the countries that emitted least face the floods, the salt in the soil and the failed harvest. Activism takes three common shapes: pressure on governments, legal cases against polluters, and local projects that protect a shoreline or a water source.",
+     "ar": "تبدأ العدالة المناخية من حساب غير متكافئ. فالدول التي أطلقت معظم الكربون فعلت ذلك وهي تبني صناعتها، والدول التي أطلقت أقل تواجه الفيضان وملح التربة وفشل الحصاد. ويتخذ النشاط ثلاث صور شائعة: الضغط على الحكومات، والتقاضي على الملوثين، والمشروعات المحلية التي تحمي شاطئًا أو مصدر ماء.",
+     "arz": "العدالة المناخية بتبدأ من حساب مش متساوي. الدول اللي طلّعت أكتر كربون عملت كده وهي بتبني صناعتها، والدول اللي طلّعت أقل هي اللي بتقابل الفيضان وملح الأرض والحصاد اللي بيضيع. والنشاط البيئي ليه تلات أشكال: الضغط على الحكومات، والقضايا ضد الملوثين، ومشروعات محلية بتحمي شط أو مصدر مية."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write four lines that state the uneven ledger and then name one form of activism and what it can achieve.",
+     "ar": "اكتب أربعة أسطر تعلن الحساب غير المتكافئ ثم تسمي صورة من صور النشاط وما تستطيع تحقيقه.",
+     "arz": "اكتب أربع سطور بتقول الحساب المش متساوي وبعدين تسمّي شكل من أشكال النشاط وهو بيوصل لإيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Justice arguments separate who caused the emissions from who pays for them. Keep the two lists apart.",
+     "ar": "تفصل حجج العدالة بين من تسبب في الانبعاثات ومن يدفع ثمنها. أبقِ القائمتين منفصلتين.",
+     "arz": "حجج العدالة بتفصل بين مين عمل الانبعاثات ومين بيدفع تمنها. سيب القائمتين منفصلتين."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u3.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u3.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u3",
+  "sortOrder": 2,
+  "title": {
+   "en": "An interview with a meteorologist",
+   "ar": "حوار مع خبير أرصاد",
+   "arz": "حوار مع خبير أرصاد"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read an interview and separate a forecast from a projection."
+   ],
+   "ar": [
+    "يقرأ حوارًا ويفرق بين التنبؤ والتوقع المناخي البعيد."
+   ],
+   "arz": [
+    "يقرا حوار ويفرّق بين توقّع الجو وتوقّع المناخ البعيد."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A meteorologist answers two different questions with two different words. A forecast covers days and rests on measurements of the air now: rain tomorrow afternoon. A projection covers decades and rests on scenarios: if emissions keep rising, this coast faces more days above forty degrees. Mixing the two is the commonest reading mistake in climate texts.",
+     "ar": "يجيب خبير الأرصاد عن سؤالين مختلفين بكلمتين مختلفتين. فالتنبؤ يغطي أيامًا ويقوم على قياسات الهواء الآن: مطر غدًا بعد الظهر. والتوقع يغطي عقودًا ويقوم على سيناريوهات: إذا استمرت الانبعاثات في الارتفاع، فسيتعرض هذا الساحل لأيام أكثر تتجاوز الأربعين درجة. وخلط الاثنين أشيع خطأ في قراءة نصوص المناخ.",
+     "arz": "خبير الأرصاد بيرد على سؤالين مختلفين بكلمتين مختلفتين. توقّع الجو بيغطي أيام وبيمشي على قياسات الهوا دلوقتي: مطر بكرة بعد الضهر. وتوقّع المناخ بيغطي عقود وبيمشي على سيناريوهات: لو الانبعاثات فضلت تزيد، الساحل ده هيقابل أيام أكتر فوق الأربعين درجة. وخلط الاتنين أشهر غلط في قراية نصوص المناخ."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write one forecast sentence and one projection sentence about the same city, and mark which word tells the reader which is which.",
+     "ar": "اكتب جملة تنبؤ وأخرى توقع عن المدينة نفسها، وبيّن أي كلمة تدل القارئ على كل منهما.",
+     "arz": "اكتب جملة توقّع جو وجملة توقّع مناخ عن نفس المدينة، وبيّن أنهي كلمة بتقول للقارئ مين فيهم مين."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A forecast can be checked tomorrow. A projection cannot, which is why it has to name its scenario.",
+     "ar": "يمكن التحقق من التنبؤ غدًا، أما التوقع فلا، ولهذا يجب أن يسمي سيناريوهه.",
+     "arz": "توقّع الجو ينفع نتأكد منه بكرة، أما توقّع المناخ لأ، عشان كده لازم يسمّي السيناريو بتاعه."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u3.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u3.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u3",
+  "sortOrder": 3,
+  "title": {
+   "en": "Coastal climate change and cities",
+   "ar": "تغير المناخ في المدن الساحلية",
+   "arz": "تغير المناخ في المدن الساحلية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Use modals of deduction to reason from evidence about a coastal city."
+   ],
+   "ar": [
+    "يستخدم أفعال الاستنتاج للاستدلال من الأدلة على مدينة ساحلية."
+   ],
+   "arz": [
+    "بيستخدم أفعال الاستنتاج عشان يستنتج من الدلايل على مدينة ساحلية."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Deduction works from evidence to likelihood. If the pavement floods at high tide with no rain, the drainage must be below the sea level. If a district floods only in winter storms, the drains might simply be too narrow. Cannot means the evidence rules it out. The strength of the modal must match the strength of the evidence, no more.",
+     "ar": "يعمل الاستنتاج من الدليل إلى الاحتمال. فإذا غمر الماء الرصيف عند المد دون مطر، فلا بد أن الصرف تحت مستوى البحر. وإذا غمر حي في عواصف الشتاء فقط، فربما كانت المصارف أضيق من اللازم. أما «لا يمكن» فتعني أن الدليل ينفي الاحتمال. وقوة الفعل يجب أن تطابق قوة الدليل، لا أكثر.",
+     "arz": "الاستنتاج بيمشي من الدليل للاحتمال. لو الرصيف بيغرق وقت المد من غير مطر، يبقى الصرف أكيد تحت مستوى البحر. ولو حي بيغرق في عواصف الشتا بس، يبقى المصارف يمكن تكون ضيقة. و«مستحيل» معناها إن الدليل شايل الاحتمال ده. وقوة الفعل لازم تساوي قوة الدليل، مش أكتر."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write three deductions about a city you know, one with must, one with might and one with cannot, and name the evidence behind each.",
+     "ar": "اكتب ثلاثة استنتاجات عن مدينة تعرفها، واحدًا بفعل الوجوب وآخر بفعل الاحتمال وثالثًا بفعل النفي القاطع، وسم الدليل وراء كل منها.",
+     "arz": "اكتب تلات استنتاجات عن مدينة تعرفها، واحد بفعل الوجوب وواحد بفعل الاحتمال وواحد بفعل النفي القاطع، وسمّي الدليل ورا كل واحد."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Must have plus the past participle is for a past deduction: the drains must have been built before the sea rose.",
+     "ar": "فعل الوجوب مع التصريف الثالث للاستنتاج عن الماضي: لا بد أن المصارف بنيت قبل ارتفاع البحر.",
+     "arz": "فعل الوجوب مع التصريف التالت للاستنتاج عن الماضي: أكيد المصارف اتبنت قبل ما البحر يعلى."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u3.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u3.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u3",
+  "sortOrder": 4,
+  "title": {
+   "en": "Global climate",
+   "ar": "المناخ العالمي",
+   "arz": "المناخ العالمي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Distinguish adaptation from mitigation and read a rate of change correctly."
+   ],
+   "ar": [
+    "يفرق بين التكيف والتخفيف ويقرأ معدل التغير قراءة صحيحة."
+   ],
+   "arz": [
+    "بيفرق بين التكيف والتخفيف ويقرا معدل التغير صح."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Two responses run side by side. Mitigation cuts the cause: fewer emissions, cleaner power. Adaptation lives with the effect: higher sea walls, salt-tolerant crops, early warning. A city can do both at once and still be behind, because the sea rises by a rate, not by an amount: a rise of three millimetres a year becomes thirty centimetres in a century.",
+     "ar": "يجري استجابتان جنبا إلى جنب. فالتخفيف يقطع السبب: انبعاثات أقل وطاقة أنظف. والتكيف يتعايش مع الأثر: حواجز بحرية أعلى ومحاصيل تتحمل الملح وإنذار مبكر. ويمكن للمدينة أن تفعل الاثنين معا وتظل متأخرة، لأن البحر يرتفع بمعدل لا بمقدار: ارتفاع ثلاثة ملليمترات في السنة يصبح ثلاثين سنتيمترا في قرن.",
+     "arz": "في استجابتين ماشيين مع بعض. التخفيف بيقطع السبب: انبعاثات أقل وطاقة أنضف. والتكيّف بيتعايش مع الأثر: حواجز بحرية أعلى ومحاصيل تستحمل الملح وإنذار بدري. والمدينة ممكن تعمل الاتنين مع بعض وتبقى متأخرة برضه، لأن البحر بيعلى بمعدل مش بمقدار: تلات ملليمتر في السنة بيبقوا تلاتين سنتيمتر في قرن."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A city spends its whole budget on higher walls. Write three sentences saying what it has done, what it has not done, and what the rate of rise means for the wall in forty years.",
+     "ar": "تنفق مدينة ميزانيتها كلها على حواجز أعلى. اكتب ثلاث جمل: ما فعلته، وما لم تفعله، وماذا يعني معدل الارتفاع للجدار بعد أربعين سنة.",
+     "arz": "مدينة صرفت ميزانيتها كلها على حواجز أعلى. اكتب تلات جمل: عملت إيه، وما عملتوش، ومعدل الارتفاع معناه إيه للجدار بعد أربعين سنة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Adaptation answers what to do about the water. Mitigation answers where the water comes from. A sentence that confuses them explains nothing.",
+     "ar": "التكيف يجيب عن ماذا نفعل بالماء، والتخفيف يجيب عن من أين يأتي الماء. والجملة التي تخلط بينهما لا تفسر شيئا.",
+     "arz": "التكيّف بيرد على نعمل إيه في المية، والتخفيف بيرد على المية جاية منين. والجملة اللي بتلخبط بينهم مش بتفسر حاجة."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u3.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u3.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u3",
+  "sortOrder": 5,
+  "title": {
+   "en": "How to help our environment",
+   "ar": "كيف نساعد بيئتنا",
+   "arz": "إزاي نساعد بيئتنا"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write a persuasive paragraph that answers a reader who says one person cannot matter."
+   ],
+   "ar": [
+    "يكتب فقرة إقناعية ترد على قارئ يقول إن فردا واحدا لا يصنع فرقا."
+   ],
+   "arz": [
+    "يكتب فقرة إقناعية بترد على قارئ بيقول إن شخص واحد مش بيفرق."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Persuasion fails when it shouts. It works when it concedes a point, then shows the size of the group: one household saves little, and four million households on the same street change what a city buys. Concrete numbers and a single clear ask persuade better than a list of everything wrong. The paragraph ends by naming the one action the reader can take this week.",
+     "ar": "يفشل الإقناع حين يصيح. وينجح حين يسلم بنقطة ثم يبين حجم الجماعة: أسرة واحدة توفر قليلا، وأربعة ملايين أسرة في الشارع نفسه تغير ما تشتريه مدينة. والأرقام الملموسة والطلب الواحد الواضح يقنعان أكثر من قائمة بكل ما هو خطأ. وتنتهي الفقرة بتسمية الفعل الواحد الذي يستطيعه القارئ هذا الأسبوع.",
+     "arz": "الإقناع بيفشل لما بيعلى صوته. وبينجح لما يسلّم بنقطة وبعدين يوضّح حجم الجماعة: بيت واحد بيوفّر شوية، وأربع مليون بيت في نفس الشارع بيغيّروا اللي المدينة بتشتريه. والأرقام الملموسة والطلب الواحد الواضح بيقنعوا أكتر من لستة بكل اللي غلط. والفقرة بتخلص بتسمية الفعل الواحد اللي القارئ يقدر يعمله الأسبوع ده."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write a persuasive paragraph of six sentences with one concession, one number, and one action for this week.",
+     "ar": "اكتب فقرة إقناعية من ست جمل فيها تسليم واحد ورقم واحد وفعل واحد لهذا الأسبوع.",
+     "arz": "اكتب فقرة إقناعية من ست جمل فيها تسليم واحد ورقم واحد وفعل واحد للأسبوع ده."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A concession makes the reader trust the rest. Start with what is true in the objection.",
+     "ar": "التسليم يجعل القارئ يثق بالباقي. ابدأ بما هو صحيح في الاعتراض.",
+     "arz": "التسليم بيخلي القارئ يثق في الباقي. ابدأ باللي صح في الاعتراض."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u3.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u4.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u4",
+  "sortOrder": 1,
+  "title": {
+   "en": "A colorful underwater city",
+   "ar": "مدينة ملوّنة تحت الماء",
+   "arz": "مدينة ملوّنة تحت المية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain what a coral reef is and why its loss matters beyond the sea."
+   ],
+   "ar": [
+    "يوضح ما الشعاب المرجانية ولماذا يهم فقدها خارج البحر."
+   ],
+   "arz": [
+    "يوضّح إيه الشعاب المرجانية وليه ضياعها مهم برّه البحر."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A reef looks like a garden and works like a city. The coral animal builds a limestone frame, the algae inside it feed it, and the frame becomes shelter, nursery and food for fish that a coast then lives on. Bleaching is the frame losing its colour when the water stays too warm for too long. The structure survives a while after the animal dies, which is why a dead reef can look alive for a season.",
+     "ar": "تشبه الشعبة الحديقة وتعمل كالمدينة. فحيوان المرجان يبني هيكلًا جيريًا، والطحالب داخله تغذيه، ويصبح الهيكل مأوى وحضانة وغذاء لأسماك يعيش عليها الساحل بعد ذلك. والابيضاض هو فقدان الهيكل لونه حين يبقى الماء دافئًا أكثر من اللازم مدة طويلة. ويبقى البناء قائمًا بعد موت الحيوان حينًا، ولهذا قد تبدو الشعبة الميتة حية لفصل.",
+     "arz": "الشعبة بتبان جنينة وبتشتغل زي مدينة. حيوان المرجان بيبني هيكل جيري، والطحالب اللي جواه بتغذيه، والهيكل بيبقى بيت وحضانة وأكل لسمك الساحل بيعيش عليه بعد كده. والابيضاض معناه إن الهيكل يفقد لونه لما المية تفضل دافية أكتر من اللازم مدة طويلة. والبناء بيفضل واقف شوية بعد موت الحيوان، عشان كده شعبة ميتة ممكن تبان حية فصل كامل."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write five sentences on a reef: what builds it, what lives in it, what feeds it, what bleaches it, and what a coast loses when it dies.",
+     "ar": "اكتب خمس جمل عن شعبة مرجانية: ما يبنيها، وما يعيش فيها، وما يغذيها، وما يبيضها، وما يخسره الساحل حين تموت.",
+     "arz": "اكتب خمس جمل عن شعبة: مين بيبنيها، ومين عايش فيها، وإيه بيغذيها، وإيه بيبيّضها، والساحل بيخسر إيه لما تموت."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Keep the builder and the resident apart: the coral builds the frame, the fish live in it.",
+     "ar": "افصل بين الباني والساكن: المرجان يبني الهيكل، والسمك يسكن فيه.",
+     "arz": "افصل بين اللي بيبني واللي ساكن: المرجان بيبني الهيكل، والسمك ساكن جواه."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u4.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u4.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u4",
+  "sortOrder": 2,
+  "title": {
+   "en": "The ocean's gentle giants",
+   "ar": "عمالقة المحيط الهادئ",
+   "arz": "عمالقة المحيط الهاديين"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read a whale text and tell a fact from an inference."
+   ],
+   "ar": [
+    "يقرأ نصًا عن الحيتان ويفرق بين الحقيقة والاستنتاج."
+   ],
+   "arz": [
+    "يقرا نص عن الحيتان ويفرّق بين الحقيقة والاستنتاج."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A whale text mixes two kinds of sentence. A fact can be checked against a measurement: the blue whale reaches thirty metres. An inference is what the writer concludes from facts: shipping lanes near feeding grounds are probably why collisions rose. The inference is only as good as the facts under it, and a reader who cannot separate them cannot judge the claim.",
+     "ar": "يخلط نص الحيتان نوعين من الجمل. فالحقيقة يمكن التحقق منها بقياس: يبلغ الحوت الأزرق ثلاثين مترًا. والاستنتاج هو ما يستخلصه الكاتب من الحقائق: الأرجح أن ممرات السفن قرب مراعي التغذية هي سبب ارتفاع الاصطدامات. والاستنتاج بقدر ما تحته من حقائق، والقارئ الذي لا يفصل بينهما لا يستطيع الحكم على الدعوى.",
+     "arz": "نص الحيتان بيخلط نوعين من الجمل. الحقيقة ينفع نتأكد منها بقياس: الحوت الأزرق بيوصل تلاتين متر. والاستنتاج هو اللي الكاتب بيستنتجه من الحقايق: غالبًا ممرات المراكب جنب أماكن الأكل هي سبب زيادة الخبطات. والاستنتاج بقدر الحقايق اللي تحته، واللي ميفصلش بينهم ميقدرش يحكم على الرأي."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take three sentences from a whale article and label each one fact or inference, then say what evidence would settle the inferences.",
+     "ar": "خذ ثلاث جمل من مقال عن الحيتان وصنّف كل واحدة حقيقة أو استنتاجًا، ثم قل أي دليل يحسم الاستنتاجات.",
+     "arz": "خد تلات جمل من مقال عن الحيتان وصنّف كل واحدة حقيقة ولا استنتاج، وبعدين قول أنهي دليل يحسم الاستنتاجات."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Words such as probably, suggests and may mark an inference. Do not report them as facts.",
+     "ar": "كلمات مثل «الأرجح» و«يشير» و«قد» تدل على الاستنتاج. لا تنقلها كحقائق.",
+     "arz": "كلمات زي «غالبًا» و«بيشاور» و«ممكن» بتدل على الاستنتاج. متقولهمش كحقايق."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u4.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u4.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u4",
+  "sortOrder": 3,
+  "title": {
+   "en": "The underwater world",
+   "ar": "العالم تحت الماء",
+   "arz": "العالم تحت المية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Build and use compound adjectives accurately."
+   ],
+   "ar": [
+    "يبني الصفات المركبة ويستخدمها بدقة."
+   ],
+   "arz": [
+    "يبني الصفات المركبة ويستخدمها بدقة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A compound adjective joins two or more words with a hyphen to describe one thing: a fast-swimming fish, a well-behaved diver, a two-metre coral. The hyphen is not decoration. A fast swimming fish means a fish that swims fast; a fast-swimming fish means a fish built for speed. The form stays singular in the compound: a ten-metre whale, never a ten-metres whale.",
+     "ar": "تضم الصفة المركبة كلمتين أو أكثر بشرطة لوصف شيء واحد: سمكة سريعة السباحة، وغطاس حسن السلوك، ومرجان بطول مترين. والشرطة ليست زينة: «سريع السباحة» صفة واحدة لسمكة، أما «سريع يسبح» فجملة. وتبقى الصيغة مفردة داخل المركب: حوت بعشر أمتار، لا حوت بعشرات الأمتار.",
+     "arz": "الصفة المركبة بتضم كلمتين أو أكتر بشرطة لوصف حاجة واحدة: سمكة سريعة العوم، وغطّاس مؤدب، ومرجان بطول مترين. والشرطة مش زينة: «سريع العوم» صفة واحدة لسمكة، لكن «سريع بيعوم» جملة. والصيغة بتفضل مفردة جوه المركب: حوت بعشر متر، مش حوت بعشرات الأمتار."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Describe a reef animal in four sentences using four different compound adjectives, and say why each hyphen is needed.",
+     "ar": "صف حيوانًا من الشعبة في أربع جمل بأربع صفات مركبة مختلفة، وبيّن لماذا تلزم الشرطة في كل منها.",
+     "arz": "اوصف حيوان من الشعبة في أربع جمل بأربع صفات مركبة مختلفة، وقول ليه الشرطة لازمة في كل واحدة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Number plus unit stays singular inside the compound: a six-metre shark, a three-year study.",
+     "ar": "العدد مع الوحدة يبقى مفردًا داخل المركب: قرش بطول ستة أمتار، ودراسة لثلاث سنوات.",
+     "arz": "العدد مع الوحدة بيفضل مفرد جوه المركب: قرش بست متر، ودراسة تلات سنين."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u4.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u4.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u4",
+  "sortOrder": 4,
+  "title": {
+   "en": "Into the depth of the ocean",
+   "ar": "إلى أعماق المحيط",
+   "arz": "لجوه أعماق المحيط"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain how depth changes light, pressure and food, and how animals meet it."
+   ],
+   "ar": [
+    "يوضح كيف يغيّر العمق الضوء والضغط والغذاء، وكيف تواجهه الحيوانات."
+   ],
+   "arz": [
+    "يوضّح إزاي العمق بيغيّر النور والضغط والأكل، وإزاي الحيوانات بتتعامل معاه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Depth removes three things in order: light, then colour, then easy food. Red is gone within thirty metres, so a red animal reads as black and hides. Pressure rises by about one atmosphere for every ten metres, so a body that lives at a thousand metres is built without air spaces. Food arrives as sinking material, which is why deep animals are patient and why many of them glow.",
+     "ar": "ينزع العمق ثلاثة أشياء بالترتيب: الضوء، ثم اللون، ثم الغذاء السهل. فيختفي الأحمر في حدود ثلاثين مترًا، فيُقرأ الحيوان الأحمر أسود ويختفي. ويرتفع الضغط بنحو جو واحد كل عشرة أمتار، فالجسم الذي يعيش في ألف متر يُبنى بلا فراغات هوائية. ويصل الغذاء مادة غارقة، ولهذا تصبر حيوانات الأعماق، ولهذا يضيء كثير منها.",
+     "arz": "العمق بيشيل تلات حاجات بالترتيب: النور، وبعدين اللون، وبعدين الأكل السهل. الأحمر بيختفي في حدود تلاتين متر، فالحيوان الأحمر بيتقري أسود ويختفي. والضغط بيعلى حوالي جو كل عشرة متر، فالجسم اللي عايش في ألف متر بيتبني من غير فراغات هوا. والأكل بيوصل مادة غرقانة، عشان كده حيوانات الأعماق بتصبر، وعشان كده كتير منها بينوّر."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write four sentences on how a fish at one thousand metres differs from one at ten metres, covering light, colour, pressure and food.",
+     "ar": "اكتب أربع جمل عن اختلاف سمكة في ألف متر عن سمكة في عشرة أمتار، في الضوء واللون والضغط والغذاء.",
+     "arz": "اكتب أربع جمل عن الفرق بين سمكة في ألف متر وسمكة في عشرة متر، في النور واللون والضغط والأكل."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Pressure rises with depth, so a body built for the surface cannot simply be moved down.",
+     "ar": "يرتفع الضغط مع العمق، فالجسم المهيأ للسطح لا يمكن إنزاله ببساطة.",
+     "arz": "الضغط بيعلى مع العمق، فالجسم المتظبط للسطح مش ينفع ننزّله ببساطة."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u4.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u4.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u4",
+  "sortOrder": 5,
+  "title": {
+   "en": "Ocean legends and storytelling",
+   "ar": "أساطير البحر والحكي",
+   "arz": "حكايات البحر والحكي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write a short sea story with a beginning, a turn and a resolution."
+   ],
+   "ar": [
+    "يكتب قصة بحرية قصيرة لها بداية وتحوّل ونهاية."
+   ],
+   "arz": [
+    "يكتب حكاية بحرية قصيرة ليها بداية وتحوّل ونهاية."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A sea legend works with three moves. The beginning places a person and a rule: a fisherman never sails on the night of the full moon. The turn breaks the rule and shows the cost. The resolution answers the question the turn opened, and it usually leaves one thing unexplained, which is what makes a legend last.",
+     "ar": "تعمل أسطورة البحر بثلاث حركات. فالبداية تضع شخصًا وقاعدة: صياد لا يبحر ليلة البدر. والتحول يخرق القاعدة ويبين الثمن. والنهاية تجيب عن السؤال الذي فتحه التحول، وتترك عادة شيئًا واحدًا بلا تفسير، وهو ما يجعل الأسطورة تبقى.",
+     "arz": "حكاية البحر بتشتغل بتلات حركات. البداية بتحط شخص وقاعدة: صياد عمره ما يبحر ليلة القمر كامل. والتحوّل بيخرق القاعدة وبيوضّح التمن. والنهاية بترد على السؤال اللي التحوّل فتحه، وبتسيب عادة حاجة واحدة من غير تفسير، وده اللي بيخلي الحكاية تفضل."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write a 150 word sea legend with one rule, one broken promise, and one detail you deliberately leave unexplained.",
+     "ar": "اكتب أسطورة بحرية من 150 كلمة فيها قاعدة واحدة ووعد مكسور وتفصيل واحد تتركه بلا تفسير عن قصد.",
+     "arz": "اكتب حكاية بحرية ١٥٠ كلمة فيها قاعدة واحدة ووعد اتكسر وتفصيلة واحدة تسيبها من غير تفسير بالقصد."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The unexplained detail must be small and concrete, not vague. One lamp, one name, one sound.",
+     "ar": "يجب أن يكون التفصيل غير المفسر صغيرًا وملموسًا لا غامضًا: مصباح واحد، أو اسم واحد، أو صوت واحد.",
+     "arz": "التفصيلة اللي من غير تفسير لازم تكون صغيرة وملموسة مش غامضة: لمبة واحدة، أو اسم واحد، أو صوت واحد."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u4.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u5.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u5",
+  "sortOrder": 1,
+  "title": {
+   "en": "Discover your future!",
+   "ar": "اكتشف مستقبلك!",
+   "arz": "اكتشف مستقبلك!"
+  },
+  "learningObjectives": {
+   "en": [
+    "Match a personal strength to a kind of work and say why the match holds."
+   ],
+   "ar": [
+    "يوفق بين قوة شخصية ونوع من العمل ويبين لماذا يصح التوفيق."
+   ],
+   "arz": [
+    "يوفّق بين قوة عنده ونوع شغل ويقول ليه التوفيق صح."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Career choice is a comparison, not a guess. Take three things: what you do well, what you can stand doing for hours, and what the market pays for. A strength that bores you is not a career, and a job you love that nobody pays for needs a second plan. The honest sentence names all three and shows where they overlap.",
+     "ar": "اختيار المهنة مقارنة لا تخمين. خذ ثلاثة أشياء: ما تجيده، وما تطيق فعله ساعات، وما يدفع السوق مقابله. فالقوة التي تسئمها ليست مهنة، والعمل الذي تحبه ولا يدفع أحد مقابله يحتاج خطة ثانية. والجملة الصادقة تسمي الثلاثة وتبين موضع تقاطعها.",
+     "arz": "اختيار الشغل مقارنة مش تخمين. خد تلات حاجات: اللي بتعمله كويس، واللي تقدر تعمله ساعات، واللي السوق بيدفع فيه. فالقوة اللي بتزهّقك مش شغل، والشغل اللي بتحبه ومحدش بيدفع فيه محتاج خطة تانية. والجملة الصادقة بتسمّي التلاتة وبتوضّح فين بيتقاطعوا."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write five sentences: two strengths, one thing you could not do for a full day, and the kind of work where your strengths are paid for.",
+     "ar": "اكتب خمس جمل: قوتان، وأمر لا تستطيع فعله يومًا كاملًا، ونوع العمل الذي تُدفع فيه قوتك.",
+     "arz": "اكتب خمس جمل: قوتين، وحاجة مش تقدر تعملها يوم كامل، ونوع الشغل اللي قوتك بتتدفع فيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Say what you can do, not what you want to be. A wish is not evidence; a repeated action is.",
+     "ar": "قل ما تستطيعه لا ما تريد أن تكون. الأمنية ليست دليلًا، والفعل المتكرر دليل.",
+     "arz": "قول بتعرف تعمل إيه مش عايز تبقى إيه. الأمنية مش دليل، والفعل اللي بتكرره دليل."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u5.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u5.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u5",
+  "sortOrder": 2,
+  "title": {
+   "en": "Skills for the future",
+   "ar": "مهارات المستقبل",
+   "arz": "مهارات المستقبل"
+  },
+  "learningObjectives": {
+   "en": [
+    "Tell a durable skill from one tied to a single tool, and plan how to keep it current."
+   ],
+   "ar": [
+    "يفرق بين مهارة باقية ومهارة مرتبطة بأداة واحدة، ويخطط لإبقائها حديثة."
+   ],
+   "arz": [
+    "يفرّق بين مهارة بتفضل ومهارة مربوطة بأداة واحدة، ويخطط يخليها محدثة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A skill tied to one tool expires when the tool changes; a skill that sits under many tools keeps its value. Learning one program teaches buttons, while learning to read a table of figures, to ask a clear question and to explain a decision teaches something that survives the next program. Keeping a skill current takes a habit, not a course: a small task done every month beats a certificate taken once.",
+     "ar": "المهارة المرتبطة بأداة واحدة تنتهي حين تتغير الأداة، والمهارة التي تقع تحت أدوات كثيرة تحفظ قيمتها. فتعلّم برنامج واحد يعلّم أزرارًا، أما تعلّم قراءة جدول أرقام وطرح سؤال واضح وشرح قرار فيعلّم شيئًا يبقى بعد البرنامج التالي. وإبقاء المهارة حديثة يحتاج عادة لا دورة: مهمة صغيرة كل شهر أفضل من شهادة تُؤخذ مرة.",
+     "arz": "المهارة المربوطة بأداة واحدة بتخلص لما الأداة تتغير، والمهارة اللي تحت أدوات كتير بتحفظ قيمتها. فتعلّم برنامج واحد بيعلّم أزرار، لكن تعلّم تقرا جدول أرقام وتسأل سؤال واضح وتشرح قرار بيعلّم حاجة بتفضل بعد البرنامج اللي بعده. وإبقاء المهارة محدثة محتاج عادة مش دورة: مهمة صغيرة كل شهر أحسن من شهادة تتاخد مرة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "List three skills you have, mark each as tool-bound or durable, and write the monthly habit that would keep one of them current.",
+     "ar": "اسرد ثلاث مهارات لديك، وصنّف كل واحدة مرتبطة بأداة أو باقية، واكتب العادة الشهرية التي تُبقي إحداها حديثة.",
+     "arz": "اكتب تلات مهارات عندك، وحدد كل واحدة مربوطة بأداة ولا بتفضل، واكتب العادة الشهرية اللي بتخلي واحدة فيهم محدثة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Ask what the skill would still be worth if the software disappeared tomorrow.",
+     "ar": "اسأل ما الذي ستبقى المهارة تساويه لو اختفى البرنامج غدًا.",
+     "arz": "اسأل المهارة هتفضل تساوي إيه لو البرنامج اختفى بكرة."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u5.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u5.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u5",
+  "sortOrder": 3,
+  "title": {
+   "en": "The rapid change in technology",
+   "ar": "التغير السريع في التكنولوجيا",
+   "arz": "التغيير السريع في التكنولوجيا"
+  },
+  "learningObjectives": {
+   "en": [
+    "Use the causative with have and get to say that someone else did the work."
+   ],
+   "ar": [
+    "يستخدم صيغة التسبيب ليقول إن غيره أدى العمل."
+   ],
+   "arz": [
+    "بيستخدم صيغة التسبيب عشان يقول إن حد تاني عمل الشغل."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The causative moves the doer out of the subject position. I repaired the phone says I did it; I had the phone repaired says someone else did it for me. Have plus person plus the base verb is the active form: I had a technician repair it. Have plus object plus the past participle is the passive form: I had it repaired. Get works the same way and is more common in speech.",
+     "ar": "تنقل صيغة التسبيب الفاعل خارج موضع المبتدأ. فجملة «أصلحت الهاتف» تقول إني فعلت ذلك، وجملة «أصلحت الهاتف عند غيري» تقول إن غيري فعله لي. والصيغة المعلومة تجعل الشخص ثم الفعل المجرد: جعلت فنيًا يصلحه. والصيغة المجهولة تجعل المفعول ثم التصريف الثالث: جعلته يُصلح. وصيغة أخرى شائعة في الكلام تعمل بالطريقة نفسها.",
+     "arz": "صيغة التسبيب بتنقل اللي بيعمل الشغل بره موضع الفاعل. جملة «صلّحت الموبايل» معناها أنا عملته، وجملة «صلّحت الموبايل عند حد» معناها حد تاني عمله ليا. والصيغة المعلومة بتخلي الشخص وبعدها الفعل المجرد: خليت فني يصلحه. والصيغة المجهولة بتخلي المفعول وبعدها التصريف التالت: خليته يتصلح. وصيغة تانية شائعة في الكلام شغالة بنفس الطريقة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write four sentences about work you arranged for someone else, two with have plus person and two with get plus object.",
+     "ar": "اكتب أربع جمل عن عمل رتبته لغيرك: اثنتين بصيغة الشخص المعلومة واثنتين بصيغة المفعول المجهولة.",
+     "arz": "اكتب أربع جمل عن شغل رتبته لحد تاني: اتنين بصيغة الشخص المعلومة واتنين بصيغة المفعول المجهولة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "If the sentence names the doer, use the base verb after the person. If it does not, use the past participle.",
+     "ar": "إذا سمّت الجملة من أدى العمل فاستخدم الفعل المجرد بعد الشخص، وإذا لم تسمه فاستخدم التصريف الثالث.",
+     "arz": "لو الجملة سمّت اللي عمل الشغل استخدم الفعل المجرد بعد الشخص، ولو مسمّتهوش استخدم التصريف التالت."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u5.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u5.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u5",
+  "sortOrder": 4,
+  "title": {
+   "en": "The power of human connection",
+   "ar": "قوة التواصل الإنساني",
+   "arz": "قوة التواصل بين الناس"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain what a machine cannot supply in a working relationship."
+   ],
+   "ar": [
+    "يوضح ما لا تستطيع الآلة تقديمه في علاقة عمل."
+   ],
+   "arz": [
+    "يوضّح إيه اللي الماكينة مش بتقدر تقدمه في علاقة شغل."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A machine can answer a question and cannot notice that the question was not the real one. Connection at work rests on three things a system does not supply: being recognised by name, being believed when you say you are stuck, and being told plainly that a mistake is survivable. Teams that lose those three keep their output for a while and lose their people quietly.",
+     "ar": "تستطيع الآلة أن تجيب عن سؤال ولا تستطيع أن تلاحظ أن السؤال لم يكن السؤال الحقيقي. والتواصل في العمل يقوم على ثلاثة أشياء لا يوفرها النظام: أن يُعرف المرء باسمه، وأن يُصدَّق حين يقول إنه متعثر، وأن يُقال له بصراحة إن الخطأ يمكن تجاوزه. والفرق التي تفقد هذه الثلاثة تحفظ إنتاجها حينًا وتفقد أهلها بهدوء.",
+     "arz": "الماكينة بتقدر ترد على سؤال ومش بتقدر تلاحظ إن السؤال مش السؤال الحقيقي. والتواصل في الشغل قايم على تلات حاجات النظام مش بيوفرها: إن حد يعرفك باسمك، وإن حد يصدقك لما تقول إنك واقف، وإن حد يقولك بصراحة إن الغلط ينفع يتعدى. والفرق اللي بتخسر التلاتة دول بتحفظ إنتاجها شوية وبتخسر ناسها في الهدو."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write four sentences on a team you have seen: which of the three things was present, which was missing, and what changed.",
+     "ar": "اكتب أربع جمل عن فريق رأيته: أي الثلاثة كان حاضرًا، وأيها كان غائبًا، وما الذي تغير.",
+     "arz": "اكتب أربع جمل عن فريق شفته: أنهي حاجة من التلاتة كانت موجودة، وأنهي كانت غايبة، وإيه اللي اتغير."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Connection is shown by what a person does after a mistake, not by what a poster says.",
+     "ar": "يظهر التواصل في ما يفعله المرء بعد الخطأ لا في ما يقوله ملصق على الحائط.",
+     "arz": "التواصل بيبان في اللي الشخص بيعمله بعد الغلط مش في اللي مكتوب على بوستر."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u5.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u5.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u5",
+  "sortOrder": 5,
+  "title": {
+   "en": "Life in the year 2050: my AI assistant",
+   "ar": "الحياة في عام 2050: مساعدي الذكي",
+   "arz": "الحياة سنة 2050: المساعد الذكي بتاعي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write a short narrative set in the future that keeps its technology consistent."
+   ],
+   "ar": [
+    "يكتب سردًا قصيرًا في المستقبل يحفظ اتساق تقنياته."
+   ],
+   "arz": [
+    "يكتب حكاية قصيرة في المستقبل بتخلي التكنولوجيا فيها متسقة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A future narrative is judged on consistency, not on invention. Decide three rules before you write: what the assistant can do, what it cannot do, and who can switch it off. Then let one ordinary day test those rules. A story where the assistant solves everything has no plot, and a story where it fails for no stated reason breaks the rules you set.",
+     "ar": "يُحكم على السرد المستقبلي بالاتساق لا بالاختراع. فحدد ثلاث قواعد قبل الكتابة: ما يستطيعه المساعد، وما لا يستطيعه، ومن يستطيع إطفاءه. ثم دع يومًا عاديًا يختبر هذه القواعد. فالقصة التي يحل فيها المساعد كل شيء بلا حبكة، والقصة التي يفشل فيها بلا سبب معلن تخالف القواعد التي وضعتها.",
+     "arz": "الحكاية المستقبلية بتتحكم بالاتساق مش بالاختراع. حدد تلات قواعد قبل ما تكتب: المساعد يقدر يعمل إيه، ومش يقدر يعمل إيه، ومين يقدر يطفيه. وبعدين سيب يوم عادي يختبر القواعد دي. الحكاية اللي المساعد بيحل فيها كل حاجة ملهاش حبكة، واللي بيفشل فيها من غير سبب معلن بتكسر القواعد اللي انت حطتها."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write a 200 word story set in 2050 in which an assistant obeys its three rules and still cannot solve the problem.",
+     "ar": "اكتب قصة من 200 كلمة في عام 2050 يطيع فيها مساعد قواعده الثلاث ولا يستطيع حل المشكلة.",
+     "arz": "اكتب حكاية ٢٠٠ كلمة سنة 2050 المساعد فيها بيطيع قواعده التلاتة وبرضه مش بيقدر يحل المشكلة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "State the rules early and let the reader watch them work. Rules revealed at the end read as an excuse.",
+     "ar": "أعلن القواعد مبكرًا ودع القارئ يراها تعمل. فالقواعد التي تُكشف في النهاية تُقرأ عذرًا.",
+     "arz": "قول القواعد بدري وسيب القارئ يشوفها شغالة. القواعد اللي تظهر في الآخر بتتقري عذر."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u5.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u6.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u6",
+  "sortOrder": 1,
+  "title": {
+   "en": "An embarrassing moment",
+   "ar": "موقف محرج",
+   "arz": "موقف محرج"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read a personal anecdote and use idioms without flattening their meaning."
+   ],
+   "ar": [
+    "يقرأ حكاية شخصية ويستخدم التعبيرات الاصطلاحية دون تسطيح معناها."
+   ],
+   "arz": [
+    "يقرا حكاية شخصية ويستخدم التعبيرات الاصطلاحية من غير ما يسيّح معناها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An anecdote earns its place by one detail that a reader can see, and idioms earn theirs by fitting the feeling exactly. To lose face, to laugh it off and to turn red are fixed phrases: you cannot change their words without changing what they mean. Laugh it off means the person chose to treat the moment as small, which is not the same as not caring.",
+     "ar": "تكسب الحكاية مكانها بتفصيل واحد يراه القارئ، وتكسب التعبيرات الاصطلاحية مكانها بمطابقتها للشعور بدقة. فـ«يفقد ماء وجهه» و«يتجاوزها بضحكة» و«يحمر وجهه» عبارات ثابتة: لا تغير كلماتها دون أن يتغير معناها. و«يتجاوزها بضحكة» تعني أن الشخص اختار أن يعدّ الموقف صغيرًا، وهذا ليس كونه لا يبالي.",
+     "arz": "الحكاية بتكسب مكانها بتفصيلة واحدة القارئ يشوفها، والتعبيرات الاصطلاحية بتكسب مكانها لما تطابق الإحساس بالظبط. «يفقد كرامته» و«يعديها بضحكة» و«وشه احمرّ» عبارات ثابتة: مش تغيّر كلامها من غير ما معناها يتغير. و«يعديها بضحكة» معناها إن الشخص اختار يعدّ الموقف صغير، وده مش زي إنه مش مهتم."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write a six sentence anecdote about an embarrassing moment using two idioms, and mark the one visible detail that carries it.",
+     "ar": "اكتب حكاية من ست جمل عن موقف محرج باستخدام تعبيرين اصطلاحيين، وحدد التفصيل المرئي الواحد الذي يحملها.",
+     "arz": "اكتب حكاية من ست جمل عن موقف محرج بتستخدم تعبيرين اصطلاحيين، وحدد التفصيلة الواحدة اللي بتشيلها."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "An idiom is fixed. Say laugh it off, not laugh it away, and never translate it word for word into another language.",
+     "ar": "التعبير الاصطلاحي ثابت. قل «يتجاوزها بضحكة» لا «يضحكها بعيدًا»، ولا تترجمه كلمة بكلمة إلى لغة أخرى.",
+     "arz": "التعبير الاصطلاحي ثابت. قول «يتجاوزها بضحكة» مش «يضحكها بعيدًا»، ومتترجمهوش كلمة بكلمة للغة تانية."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u6.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u6.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u6",
+  "sortOrder": 2,
+  "title": {
+   "en": "The power of socializing",
+   "ar": "قوة التواصل الاجتماعي",
+   "arz": "قوة الاختلاط بالناس"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain what social contact does for health, and what the evidence does not show."
+   ],
+   "ar": [
+    "يوضح ما يفعله التواصل الاجتماعي بالصحة، وما لا يثبته الدليل."
+   ],
+   "arz": [
+    "يوضّح الاختلاط بالناس بيعمل إيه في الصحة، والدليل مش بيثبته إيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Regular contact with people is associated with lower stress and better sleep, and the word associated is doing real work in that sentence. It does not say that one evening out cures a bad month, nor that a lonely person is ill. What the evidence supports is a direction: fewer contacts, worse outcomes on average. Averages describe groups, and a single life can run against them.",
+     "ar": "يرتبط التواصل المنتظم بالناس بانخفاض التوتر وتحسن النوم، وكلمة «يرتبط» تؤدي عملًا حقيقيًا في تلك الجملة. فهي لا تقول إن أمسية واحدة تشفي شهرًا سيئًا، ولا إن الشخص الوحيد مريض. وما يدعمه الدليل اتجاه: تواصل أقل، ونتائج أسوأ في المتوسط. والمتوسطات تصف الجماعات، والحياة الواحدة قد تجري عكسها.",
+     "arz": "الاختلاط المنتظم بالناس مرتبط بتوتر أقل ونوم أحسن، وكلمة «مرتبط» شايلة شغل حقيقي في الجملة دي. مش معناها إن خروجة واحدة تشفي شهر وحش، ولا إن اللي قاعد لوحده عيان. اللي الدليل بيدعمه اتجاه: تواصل أقل، نتايج أوحش في المتوسط. والمتوسطات بتوصف مجموعات، والحياة الواحدة ممكن تمشي عكسها."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write four sentences: one association the text supports, one claim it does not support, and what you would need to test the second.",
+     "ar": "اكتب أربع جمل: ارتباطًا يدعمه النص، ودعوى لا يدعمها، وما تحتاجه لاختبار الثانية.",
+     "arz": "اكتب أربع جمل: ارتباط النص بيدعمه، ورأي النص مش بيدعمه، ومحتاج إيه عشان تختبر التاني."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Keep association and cause apart. The first says two things move together; the second says one moves the other.",
+     "ar": "افصل بين الارتباط والسببية. الأول يقول إن أمرين يتحركان معًا، والثاني يقول إن أحدهما يحرك الآخر.",
+     "arz": "افصل بين الارتباط والسببية. الأول بيقول حاجتين بيتحركوا مع بعض، والتاني بيقول واحدة بتحرّك التانية."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u6.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u6.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u6",
+  "sortOrder": 3,
+  "title": {
+   "en": "A beautiful day with friends",
+   "ar": "يوم جميل مع الأصدقاء",
+   "arz": "يوم حلو مع أصحابي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Report questions accurately, keeping the question word and the statement order."
+   ],
+   "ar": [
+    "ينقل الأسئلة بدقة محافظًا على أداة الاستفهام وترتيب الجملة الخبرية."
+   ],
+   "arz": [
+    "ينقل الأسئلة بدقة وهو بيحافظ على أداة الاستفهام وترتيب الجملة الخبرية."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A reported question loses its question order. Direct: where did you go? Reported: she asked me where I had gone. The question word stays, the auxiliary disappears, and the verb moves back one tense. A yes or no question has no question word, so it takes if or whether: she asked me whether I had enjoyed the evening.",
+     "ar": "يفقد السؤال المنقول ترتيب السؤال. مباشر: أين ذهبت؟ منقول: سألتني أين كنت قد ذهبت. فتبقى أداة الاستفهام، ويختفي الفعل المساعد، ويرجع الفعل زمنًا واحدًا. والسؤال الذي جوابه نعم أو لا بلا أداة استفهام، فيأخذ أداة الشرط: سألتني هل استمتعت بالأمسية.",
+     "arz": "السؤال المنقول بيفقد ترتيب السؤال. مباشر: رحت فين؟ منقول: سألتني رحت فين. فأداة الاستفهام بتفضل، والفعل المساعد بيختفي، والفعل بيرجع زمن واحد. والسؤال اللي جوابه أيوه أو لأ ملهوش أداة استفهام، فبياخد أداة الشرط: سألتني إذا كنت استمتعت بالأمسية."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Report four questions a friend asked you about a day out: two with question words and two yes or no questions.",
+     "ar": "انقل أربعة أسئلة سألك إياها صديق عن يوم خارج البيت: اثنان بأداة استفهام واثنان جوابهما نعم أو لا.",
+     "arz": "انقل أربع أسئلة صاحبك سألك عن يوم برّه البيت: اتنين بأداة استفهام واتنين جوابهم أيوه أو لأ."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Reported questions use statement order. If the auxiliary stays in front, the sentence is still a question.",
+     "ar": "الأسئلة المنقولة تستخدم ترتيب الجملة الخبرية. وإن بقي الفعل المساعد في المقدمة فالجملة ما زالت سؤالًا.",
+     "arz": "الأسئلة المنقولة بتستخدم ترتيب الجملة الخبرية. ولو الفعل المساعد فضل في الأول، الجملة لسه سؤال."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u6.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u6.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u6",
+  "sortOrder": 4,
+  "title": {
+   "en": "Why hanging out matters",
+   "ar": "لماذا يهم الخروج مع الأصدقاء",
+   "arz": "ليه الخروجة مع الأصحاب مهمة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Argue for unstructured time with evidence and answer the objection that it wastes time."
+   ],
+   "ar": [
+    "يحاج عن الوقت غير المنظم بدليل ويرد على الاعتراض بأنه مضيعة وقت."
+   ],
+   "arz": [
+    "يحاج عن الوقت غير المنظّم بدليل وبيرد على إنه مضيعة وقت."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Unstructured time with friends looks like nothing and does three things: it tests whether a friendship holds without an occasion, it lets people talk about what they would not raise in a group chat, and it gives a shared memory that later carries the relationship. The objection is real: time is finite and exams do not move. The answer is not to deny the cost but to name what the hours buy.",
+     "ar": "يبدو الوقت غير المنظم مع الأصدقاء كلا شيء، وهو يفعل ثلاثة أشياء: يختبر هل تصمد الصداقة بلا مناسبة، ويتيح الحديث عما لا يُطرح في محادثة جماعية، ويصنع ذكرى مشتركة تحمل العلاقة لاحقًا. والاعتراض حقيقي: الوقت محدود والامتحانات لا تتزحزح. والجواب ليس إنكار الكلفة بل تسمية ما تشتريه الساعات.",
+     "arz": "الوقت غير المنظّم مع الأصحاب بيبان كأنه ولا حاجة، وهو بيعمل تلات حاجات: بيختبر إذا كانت الصحبة بتصمد من غير مناسبة، وبيخلي الناس تتكلم في اللي مش هيتكلموا فيه في جروب، وبيعمل ذكرى مشتركة بتشيل العلاقة بعدين. والاعتراض حقيقي: الوقت محدود والامتحانات مش بتستنى. والرد مش إننا ننكر التمن، لكن نسمّي الساعات دي بتشتري إيه."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write five sentences that grant the cost of the hours and then name what they buy, using one concrete example.",
+     "ar": "اكتب خمس جمل تسلم بكلفة الساعات ثم تسمي ما تشتريه، بمثال ملموس واحد.",
+     "arz": "اكتب خمس جمل بتسلّم بتمن الساعات وبعدين تسمّي هي بتشتري إيه، بمثال ملموس واحد."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Grant the objection in its strongest form. A weak version of the other side persuades nobody.",
+     "ar": "سلّم بالاعتراض في أقوى صوره. فالنسخة الضعيفة من الرأي الآخر لا تقنع أحدًا.",
+     "arz": "سلّم بالاعتراض في أقوى صورة. والنسخة الضعيفة من الرأي التاني مش بتقنع حد."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u6.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u6.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u6",
+  "sortOrder": 5,
+  "title": {
+   "en": "Tell the world what you saw!",
+   "ar": "أخبر العالم بما رأيت!",
+   "arz": "قول للعالم شفت إيه!"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write an online review that a stranger could use to decide."
+   ],
+   "ar": [
+    "يكتب تقييمًا على الإنترنت يستطيع غريب أن يستخدمه ليقرر."
+   ],
+   "arz": [
+    "يكتب تقييم أونلاين حد غريب يقدر يستخدمه عشان يقرر."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A useful review answers three questions a stranger is actually asking: what was the place like on the day, what did it cost, and who is it not for. Praise without a detail helps nobody, and a complaint without a fact reads as temper. Two concrete sentences carry more weight than ten adjectives, and naming the person the place suits is what turns an opinion into advice.",
+     "ar": "يجيب التقييم المفيد عن ثلاثة أسئلة يسألها الغريب فعلًا: كيف كان المكان في ذلك اليوم، وكم كلف، ولمن لا يصلح. فالمديح بلا تفصيل لا ينفع أحدًا، والشكوى بلا واقعة تُقرأ كسوء طبع. وجملتان ملموستان أثقل من عشر صفات، وتسمية الشخص الذي يصلح له المكان هي ما يحول الرأي إلى نصيحة.",
+     "arz": "التقييم المفيد بيرد على تلات أسئلة الغريب بيسألها فعلًا: المكان كان عامل إيه يومها، وكلف كام، ومين مش مناسب له. فالمديح من غير تفصيلة مش بينفع حد، والشكوى من غير واقعة بتتقري كسوء طبع. وجملتين ملموستين أتقل من عشر صفات، وتسمية الشخص اللي المكان يناسبه هي اللي بتحول الرأي لنصيحة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write a 120 word review of a place you have visited: one thing it did well, one cost, and who should not go.",
+     "ar": "اكتب تقييمًا من 120 كلمة لمكان زرته: أمرًا أحسنه، وكلفة واحدة، ومن لا ينبغي أن يذهب.",
+     "arz": "اكتب تقييم ١٢٠ كلمة لمكان زرته: حاجة عملها كويس، وتمن واحد، ومين مش لازم يروح."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A review is advice, not a diary. Every line should help someone who was not there.",
+     "ar": "التقييم نصيحة لا مذكرات. كل سطر يجب أن ينفع من لم يكن هناك.",
+     "arz": "التقييم نصيحة مش مذكرات. كل سطر لازم ينفع اللي مكانش هناك."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u6.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u7.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u7",
+  "sortOrder": 1,
+  "title": {
+   "en": "Airport adventures",
+   "ar": "مغامرات المطار",
+   "arz": "مغامرات في المطار"
+  },
+  "learningObjectives": {
+   "en": [
+    "Describe an airport sequence in the passive where the process, not the traveller, is the subject."
+   ],
+   "ar": [
+    "يصف تسلسلًا في المطار بالمبني للمجهول حيث يكون الموضوع هو العملية لا المسافر."
+   ],
+   "arz": [
+    "يوصف خطوات في المطار بالمبني للمجهول والموضوع هو العملية مش المسافر."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Airport English hides the doer because the traveller rarely knows who acts. The bag is weighed, the label is printed, the passport is stamped, the gate is announced. Each step is done by someone, and the passive keeps attention on the bag or the document. The traveller appears only where the choice is his: the seat is chosen, not assigned.",
+     "ar": "تخفي إنجليزية المطار من يؤدي الفعل لأن المسافر قلّما يعرف من يتصرف. فالشنطة تُوزن، والملصق يُطبع، وجواز السفر يُختم، والبوابة تُعلن. كل خطوة يؤديها أحد، ويحفظ المبني للمجهول الانتباه على الشنطة أو المستند. ولا يظهر المسافر إلا حيث يكون الاختيار له: المقعد يُختار لا يُعيَّن.",
+     "arz": "إنجليزي المطار بيخبّي اللي بيعمل الفعل لأن المسافر نادرًا ما يعرف مين بيتصرف. الشنطة بتتوزن، والاستيكر بيتطبع، والباسبور بيتختم، والبوابة بتتعلن. كل خطوة بيعملها حد، والمبني للمجهول بيخلي الانتباه على الشنطة أو الورقة. والمسافر بيظهر بس لما الاختيار بتاعه: الكرسي بيتختار مش بيتحدد."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Describe five steps of a check-in in the passive, then rewrite one step in the active and say what the sentence gains.",
+     "ar": "صف خمس خطوات من إجراءات السفر بالمبني للمجهول، ثم أعد كتابة خطوة واحدة بالمعلوم وبيّن ما تكسبه الجملة.",
+     "arz": "اوصف خمس خطوات من إجراءات السفر بالمبني للمجهول، وبعدين عيد كتابة خطوة بالمعلوم وقول الجملة بتكسب إيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Use the passive when the doer is unknown, obvious or irrelevant. Use the active when the doer is the point.",
+     "ar": "استخدم المبني للمجهول حين يكون الفاعل مجهولًا أو ظاهرًا أو غير مهم، والمعلوم حين يكون الفاعل هو المقصود.",
+     "arz": "استخدم المبني للمجهول لما الفاعل مجهول أو واضح أو مش مهم، والمعلوم لما الفاعل هو المقصود."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u7.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u7.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u7",
+  "sortOrder": 2,
+  "title": {
+   "en": "Airport announcements",
+   "ar": "إعلانات المطار",
+   "arz": "إعلانات المطار"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read an announcement for the three facts it carries and act on them."
+   ],
+   "ar": [
+    "يقرأ إعلانًا لاستخراج الحقائق الثلاث التي يحملها ويتصرف بناء عليها."
+   ],
+   "arz": [
+    "يقرا إعلان ويطلع منه التلات حقايق اللي شايلها ويتصرف على أساسها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An announcement carries three facts and one instruction: which flight, what changed, when it changes, and what the passenger must do. Everything else is noise. A delay announcement that does not say from which gate or at what time has told the passenger nothing he can act on, and a gate change without a boarding time is half a message.",
+     "ar": "يحمل الإعلان ثلاث حقائق وتعليمة واحدة: أي رحلة، وما الذي تغير، ومتى يتغير، وما يجب أن يفعله المسافر. وما عدا ذلك ضجيج. فإعلان التأخير الذي لا يقول من أي بوابة ولا في أي وقت لم يقل للمسافر شيئًا يمكنه التصرف به، وتغيير البوابة بلا وقت صعود نصف رسالة.",
+     "arz": "الإعلان بيشيل تلات حقايق وتعليمة واحدة: أنهي رحلة، وإيه اللي اتغير، وإمتى بيتغير، والمسافر لازم يعمل إيه. وأي حاجة تانية ضجة. إعلان التأخير اللي مش بيقول من أنهي بوابة ولا الساعة كام مقالش للمسافر حاجة يتصرف بيها، وتغيير البوابة من غير وقت صعود نص رسالة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write the announcement you would make for a flight delayed forty minutes and moved to gate twelve, then list the three facts it carries.",
+     "ar": "اكتب الإعلان الذي ستصدره لرحلة تأخرت أربعين دقيقة ونقلت إلى البوابة الثانية عشرة، ثم اسرد الحقائق الثلاث التي يحملها.",
+     "arz": "اكتب الإعلان اللي هتقوله لرحلة اتأخرت أربعين دقيقة واتنقلت للبوابة اتناشر، وبعدين اسرد التلات حقايق اللي شايلها."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A passenger in a hurry hears the flight number and the instruction. Put them first and last.",
+     "ar": "المسافر المستعجل يسمع رقم الرحلة والتعليمة. ضعهما أولًا وآخرًا.",
+     "arz": "المسافر المستعجل بيسمع رقم الرحلة والتعليمة. حطهم في الأول وفي الآخر."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u7.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u7.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u7",
+  "sortOrder": 3,
+  "title": {
+   "en": "Paris or Berlin?",
+   "ar": "باريس أم برلين؟",
+   "arz": "باريس ولا برلين؟"
+  },
+  "learningObjectives": {
+   "en": [
+    "Compare two destinations on stated criteria and defend a choice."
+   ],
+   "ar": [
+    "يقارن وجهتين وفق معايير معلنة ويدافع عن اختيار."
+   ],
+   "arz": [
+    "يقارن مكانين على معايير معلنة ويدافع عن اختيار."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A comparison is only as good as its criteria. Cost, travel time, what you want to see, and how much walking you can take decide the answer before either city does. Name the criteria first, weigh them, then choose. A choice defended with criteria can be argued with; a choice defended with enthusiasm cannot.",
+     "ar": "المقارنة بقدر معاييرها. فالكلفة وزمن السفر وما تريد رؤيته ومقدار المشي الذي تطيقه تحسم الجواب قبل أن تحسمه المدينتان. سمِّ المعايير أولًا، ووازن بينها، ثم اختر. والاختيار المدافع عنه بمعايير يمكن مجادلته، أما المدافع عنه بحماس فلا.",
+     "arz": "المقارنة بقدر معاييرها. التمن ووقت السفر واللي عايز تشوفه وقد إيه تقدر تمشي بيحسموا الجواب قبل ما المدينتين يحسموه. سمّي المعايير الأول، ووازن بينهم، وبعدين اختار. والاختيار اللي بتدافع عنه بمعايير ينفع نجادلك فيه، واللي بتدافع عنه بحماس لأ."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Choose between two places you have not visited, state three criteria, score both out of five, and defend the result.",
+     "ar": "اختر بين مكانين لم تزرهما، واذكر ثلاثة معايير، وقيم كليهما من خمسة، ودافع عن النتيجة.",
+     "arz": "اختار بين مكانين ما زرتهمش، وقول تلات معايير، وقيّم الاتنين من خمسة، ودافع عن النتيجة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "If a criterion cannot change the answer, it is decoration. Keep only the ones that could.",
+     "ar": "إذا كان المعيار لا يستطيع تغيير الجواب فهو زينة. أبقِ فقط ما يستطيع.",
+     "arz": "لو المعيار مش يقدر يغيّر الجواب يبقى زينة. سيب بس اللي يقدر."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u7.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u7.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u7",
+  "sortOrder": 4,
+  "title": {
+   "en": "A new experience",
+   "ar": "تجربة جديدة",
+   "arz": "تجربة جديدة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Narrate a first-time experience with the passive where the experience happened to you."
+   ],
+   "ar": [
+    "يسرد تجربة أولى بالمبني للمجهول حيث وقعت التجربة عليك."
+   ],
+   "arz": [
+    "يحكي تجربة أول مرة بالمبني للمجهول والتجربة حصلت له."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A first-time narrative moves between what was done to you and what you chose. I was given the wrong gate, then I chose to walk instead of waiting. The passive carries the parts where you had no control, and the active carries the choice. A paragraph that uses only one of them either sounds helpless or takes credit for everything.",
+     "ar": "يتنقل سرد التجربة الأولى بين ما فُعل بك وما اخترته. فقد أُعطيت البوابة الخطأ، ثم اخترت المشي بدل الانتظار. ويحمل المبني للمجهول الأجزاء التي لم تكن تملكها، ويحمل المعلوم الاختيار. والفقرة التي تستخدم أحدهما فقط تبدو عاجزة أو تنسب كل شيء إليك.",
+     "arz": "حكاية أول مرة بتتنقل بين اللي اتعمل فيك واللي انت اخترته. اتديت البوابة الغلط، وبعدين اخترت أمشي بدل ما أستنى. المبني للمجهول بيشيل الأجزاء اللي مكنش ليك فيها يد، والمعلوم بيشيل الاختيار. والفقرة اللي بتستخدم واحد بس بتطلع ضعيفة أو بتنسب كل حاجة ليك."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write eight sentences about a first flight: four in the passive for what was done to you and four in the active for what you chose.",
+     "ar": "اكتب ثماني جمل عن أول رحلة طيران: أربعًا بالمبني للمجهول لما فُعل بك وأربعًا بالمعلوم لما اخترته.",
+     "arz": "اكتب تماني جمل عن أول مرة طارت: أربع بالمبني للمجهول للحاجات اللي اتعملت فيك وأربع بالمعلوم للحاجات اللي انت اخترتها."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The passive is not weaker writing. It is the right form when the sentence is about what happened to the subject.",
+     "ar": "المبني للمجهول ليس كتابة أضعف، بل الصيغة الصحيحة حين تكون الجملة عن ما وقع بالمبتدأ.",
+     "arz": "المبني للمجهول مش كتابة أضعف، لكنه الصيغة الصح لما الجملة تكون عن اللي حصل للمبتدأ."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u7.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u7.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u7",
+  "sortOrder": 5,
+  "title": {
+   "en": "An expository essay",
+   "ar": "مقال تفسيري",
+   "arz": "مقال تفسيري"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write an expository essay that explains a process without arguing for it."
+   ],
+   "ar": [
+    "يكتب مقالًا تفسيريًا يشرح عملية دون أن يحاج لها."
+   ],
+   "arz": [
+    "يكتب مقال تفسيري بيشرح عملية من غير ما يحاج لها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An expository essay explains and does not advocate. Its parts are a definition, a sequence of stages, and one example that a reader could check. The sentence that gives it away as argument, not explanation, is one that tells the reader what to think: this shows how dangerous the process is. Explanation ends where the reader can restate the stages without help.",
+     "ar": "المقال التفسيري يشرح ولا يناصر. وأجزاؤه تعريف وتسلسل مراحل ومثال واحد يستطيع القارئ التحقق منه. والجملة التي تكشفه حجةً لا شرحًا هي التي تقول للقارئ ماذا يفكر: وهذا يبين خطورة العملية. وينتهي الشرح حيث يستطيع القارئ إعادة المراحل بلا عون.",
+     "arz": "المقال التفسيري بيشرح ومش بيناصر. وأجزاؤه تعريف وتسلسل مراحل ومثال واحد القارئ يقدر يتأكد منه. والجملة اللي بتكشفه حجة مش شرح هي اللي بتقول للقارئ يفكر إيه: وده بيوضّح خطورة العملية. والشرح بيخلص لما القارئ يقدر يعيد المراحل لوحده."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write a five paragraph expository essay on how an application is reviewed, with a definition, three stages and one checkable example.",
+     "ar": "اكتب مقالًا تفسيريًا من خمس فقرات عن كيفية مراجعة طلب، بتعريف وثلاث مراحل ومثال واحد قابل للتحقق.",
+     "arz": "اكتب مقال تفسيري من خمس فقرات عن إزاي الطلب بيتراجع، بتعريف وتلات مراحل ومثال واحد ينفع نتأكد منه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "If a paragraph tells the reader what to feel, cut the instruction and keep the fact.",
+     "ar": "إذا قالت فقرة للقارئ ماذا يشعر فاحذف التعليمات وأبقِ الواقعة.",
+     "arz": "لو فقرة بتقول للقارئ يحس إيه، شيل التعليمات وسيب الواقعة."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u7.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u8.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u8",
+  "sortOrder": 1,
+  "title": {
+   "en": "The crossroads of civilizations",
+   "ar": "ملتقى الحضارات",
+   "arz": "ملتقى الحضارات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain what a crossroads city gains and what it risks."
+   ],
+   "ar": [
+    "يوضح ما تكسبه مدينة ملتقى الطرق وما تخسره."
+   ],
+   "arz": [
+    "يوضّح مدينة ملتقى الطرق بتكسب إيه وبتخسر إيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A city on a trade route gains three things: goods it does not make, languages it did not invent, and ideas that arrive with the goods. It also pays three prices: its own crafts are compared with cheaper imports, its records are written in more than one script, and whoever controls the route controls the city. A crossroads is rich and never fully its own.",
+     "ar": "تكسب مدينة على طريق تجاري ثلاثة أشياء: سلعًا لا تصنعها، وألسنة لم تخترعها، وأفكارًا تصل مع السلع. وتدفع ثلاثة أثمان: تُقارن صنائعها بالواردات الأرخص، وتُكتب سجلاتها بأكثر من خط، ومن يسيطر على الطريق يسيطر على المدينة. فملتقى الطرق غني ولا يملك نفسه تمامًا.",
+     "arz": "مدينة على طريق تجاري بتكسب تلات حاجات: بضايع مش بتصنعها، ولغات مخترعتهاش، وأفكار بتوصل مع البضايع. وبتدفع تلات تمّن: صنعتها بتتقارن بالوارد الأرخص، وسجلاتها بتتكتب بأكتر من خط، واللي يسيطر على الطريق بيسيطر على المدينة. فملتقى الطرق غني وعمره ما بيملك نفسه بالكامل."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write five sentences on a crossroads city: two gains, two prices, and one piece of evidence you would look for in its buildings.",
+     "ar": "اكتب خمس جمل عن مدينة ملتقى طرق: مكسبين وثمنين ودليلًا واحدًا تبحث عنه في مبانيها.",
+     "arz": "اكتب خمس جمل عن مدينة ملتقى طرق: مكسبين وتمنين ودليل واحد تدوّر عليه في مبانيها."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Gains are usually named in goods and prices in institutions. Look for the second when a source only lists the first.",
+     "ar": "تسمى المكاسب عادة في السلع والأثمان في المؤسسات. ابحث عن الثاني حين يسرد المصدر الأول فقط.",
+     "arz": "المكاسب عادة بتتسمى في البضايع والأتمان في المؤسسات. دوّر على التاني لما المصدر يسرد الأول بس."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u8.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u8.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u8",
+  "sortOrder": 2,
+  "title": {
+   "en": "I am Hammurabi, king of Babylon",
+   "ar": "أنا حمورابي ملك بابل",
+   "arz": "أنا حمورابي ملك بابل"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read a law code as a source: what it claims, what it shows, what it leaves out."
+   ],
+   "ar": [
+    "يقرأ شريعة قانونية كمصدر: ما تدعيه وما تظهره وما تغفله."
+   ],
+   "arz": [
+    "يقرا شريعة قانون كمصدر: بتقول إيه وبتوضّح إيه وبتسيب إيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A law code is a claim by an authority as much as a record of practice. It shows what a ruler wanted to be seen doing, and it can show what people actually did when the cases it names are specific. It leaves out the disputes that never reached a court, and it says nothing about how often a rule was applied.",
+     "ar": "الشريعة القانونية دعوى من سلطة بقدر ما هي سجل للممارسة. فهي تظهر ما أراد الحاكم أن يُرى فاعلًا، وقد تظهر ما فعله الناس فعلًا حين تكون القضايا التي تسميها محددة. وتغفل الخصومات التي لم تصل إلى محكمة، ولا تقول شيئًا عن عدد مرات تطبيق قاعدة.",
+     "arz": "الشريعة القانون دعوى من سلطة زي ما هي سجل للممارسة. بتبيّن الحاكم كان عايز الناس تشوفه بيعمل إيه، وممكن تبيّن الناس عملت إيه فعلًا لما القضايا اللي بتسميها تكون محددة. وبتسيب الخلافات اللي عمرها ما وصلت محكمة، ومبتقولش حاجة عن عدد مرات تطبيق قاعدة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take three rules from any code you can find, and for each say what it shows and what it cannot show.",
+     "ar": "خذ ثلاث قواعد من أي شريعة تجدها، وقل لكل واحدة ما تُظهره وما لا تستطيع إظهاره.",
+     "arz": "خد تلات قواعد من أي شريعة تلاقيها، وقول لكل واحدة بتبيّن إيه ومش بتقدر تبيّن إيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Ask who wrote it and for whom. A code carved in stone is addressed to readers, not only to judges.",
+     "ar": "اسأل من كتبها ولمن. فالشريعة المنقوشة على الحجر موجهة إلى القراء لا إلى القضاة وحدهم.",
+     "arz": "اسأل مين كتبها ولمين. الشريعة المنقوشة على الحجر موجهة للقراء مش للقضاة بس."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u8.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u8.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u8",
+  "sortOrder": 3,
+  "title": {
+   "en": "A tourist diary",
+   "ar": "يوميات سائح",
+   "arz": "يوميات سايح"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write a diary entry that records observation rather than verdict."
+   ],
+   "ar": [
+    "يكتب تدوينة يوميات تسجل الملاحظة لا الحكم."
+   ],
+   "arz": [
+    "يكتب يوميات بتسجل اللي شافه مش الحكم."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A diary entry earns trust by recording what was seen before what was concluded. The useful line is the one a reader could check: the gate closed at four, the guide spoke three languages, the bread was sold by weight. A verdict written on the first day usually says more about the traveller than about the place.",
+     "ar": "تكسب تدوينة اليوميات الثقة بتسجيل ما رُئي قبل ما استُنتج. والسطر المفيد هو ما يستطيع القارئ التحقق منه: أُغلق الباب في الرابعة، وتحدث المرشد ثلاث لغات، وبيع الخبز بالوزن. والحكم المكتوب في اليوم الأول يقول عن المسافر أكثر مما يقول عن المكان.",
+     "arz": "يوميات بتكسب الثقة لما تسجل اللي اتشاف قبل اللي اتستنتج. والسطر المفيد هو اللي القارئ يقدر يتأكد منه: البوابة قفلت الساعة أربعة، والمرشد اتكلم تلات لغات، والعيش بيتباع بالوزن. والحكم المكتوب في أول يوم بيقول عن المسافر أكتر ما بيقول عن المكان."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write one diary entry of eight sentences with five observations and no more than one conclusion.",
+     "ar": "اكتب تدوينة يوميات من ثماني جمل فيها خمس ملاحظات ولا يزيد الحكم على واحد.",
+     "arz": "اكتب يوميات من تماني جمل فيها خمس حاجات اتشافت ومش أكتر من حكم واحد."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Numbers, times and names make an observation checkable. Adjectives do not.",
+     "ar": "الأرقام والأوقات والأسماء تجعل الملاحظة قابلة للتحقق، أما الصفات فلا.",
+     "arz": "الأرقام والأوقات والأسماء بتخلي الملاحظة ينفع نتأكد منها، أما الصفات لأ."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u8.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u8.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u8",
+  "sortOrder": 4,
+  "title": {
+   "en": "Ancient China: the middle kingdom",
+   "ar": "الصين القديمة: المملكة الوسطى",
+   "arz": "الصين القديمة: المملكة الوسطى"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain how a state can run a large territory with a trained officials corps."
+   ],
+   "ar": [
+    "يوضح كيف تدير دولة إقليمًا واسعًا بجهاز موظفين مدرب."
+   ],
+   "arz": [
+    "يوضّح إزاي دولة تدير أرض واسعة بجهاز موظفين متدربين."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A large state faces one problem everywhere: how to make a distant official do what the centre wants. Ancient China answered with three instruments: an examination that chose officials by tested knowledge, a written standard for weights and script, and rotation that moved officials before they grew local roots. Each instrument trades something: examinations reward memory, standards slow local adaptation, and rotation costs knowledge of place.",
+     "ar": "تواجه الدولة الكبيرة مشكلة واحدة في كل مكان: كيف تجعل موظفًا بعيدًا يفعل ما يريده المركز. وقد أجابت الصين القديمة بثلاث أدوات: امتحان يختار الموظفين بمعرفة مُختبرة، ومعيار مكتوب للأوزان والخط، وتدوير ينقل الموظفين قبل أن تتجذر جذورهم المحلية. وكل أداة تقايض شيئًا: فالامتحانات تكافئ الحفظ، والمعايير تبطئ التكيف المحلي، والتدوير يفقد معرفة المكان.",
+     "arz": "الدولة الكبيرة عندها مشكلة واحدة في كل مكان: إزاي تخلي موظف بعيد يعمل اللي المركز عايزه. الصين القديمة ردّت بتلات أدوات: امتحان بيختار الموظفين بمعرفة متختبرة، ومعيار مكتوب للأوزان والخط، وتدوير بينقل الموظفين قبل ما يتجذروا محليًا. وكل أداة بتقايض حاجة: الامتحانات بتكافئ الحفظ، والمعايير بتبطّأ التكيّف المحلي، والتدوير بيفقد معرفة المكان."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write five sentences: the problem, the three instruments, and one cost of each instrument.",
+     "ar": "اكتب خمس جمل: المشكلة، والأدوات الثلاث، وكلفة واحدة لكل أداة.",
+     "arz": "اكتب خمس جمل: المشكلة، والتلات أدوات، وتمن واحد لكل أداة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Every instrument of control has a cost. A description that lists only benefits is describing an intention, not a system.",
+     "ar": "لكل أداة تحكم كلفة. والوصف الذي يسرد الفوائد فقط يصف نية لا نظامًا.",
+     "arz": "كل أداة تحكم ليها تمن. والوصف اللي بيسرد الفوايد بس بيوصف نية مش نظام."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u8.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u8.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u8",
+  "sortOrder": 5,
+  "title": {
+   "en": "A descriptive essay",
+   "ar": "مقال وصفي",
+   "arz": "مقال وصفي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write a description that moves through space in a fixed order and uses the senses precisely."
+   ],
+   "ar": [
+    "يكتب وصفًا ينتقل في المكان بترتيب ثابت ويستخدم الحواس بدقة."
+   ],
+   "arz": [
+    "يكتب وصف بيتنقل في المكان بترتيب ثابت ويستخدم الحواس بدقة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A description needs a route. Choose one and keep it: from the gate to the yard, then up the stairs. Each stop carries one precise sense detail, and the precise word is the one only this place would earn: not a big door but a door with iron studs worn smooth at hand height. A description that lists every sense at every stop reads as an inventory.",
+     "ar": "يحتاج الوصف مسارًا. اختر واحدًا والتزمه: من البوابة إلى الفناء ثم صعود الدرج. وتحمل كل وقفة تفصيلًا حسيًا دقيقًا، والكلمة الدقيقة هي التي لا يستحقها إلا هذا المكان: لا بابًا كبيرًا بل بابًا بنقاط حديد امّلست عند ارتفاع اليد. والوصف الذي يسرد كل حاسة عند كل وقفة يُقرأ جردًا.",
+     "arz": "الوصف محتاج طريق. اختار واحد والتزم بيه: من البوابة للفناء وبعدين طلعة السلم. وكل وقفة بتشيل تفصيلة حسية دقيقة، والكلمة الدقيقة هي اللي مفيش مكان تاني يستحقها: مش باب كبير، لكن باب فيه مسامير حديد املست عند ارتفاع الإيد. والوصف اللي بيسرد كل حاسة عند كل وقفة بيتقري جرد."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Describe a building you know in six sentences, moving in one fixed direction, with one sense detail per stop.",
+     "ar": "صف مبنى تعرفه في ست جمل، متنقلًا في اتجاه ثابت واحد، بتفصيل حسي واحد لكل وقفة.",
+     "arz": "اوصف مبنى تعرفه في ست جمل، وانت ماشي في اتجاه واحد ثابت، بتفصيلة حسية واحدة لكل وقفة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Choose the detail only this place would earn. A detail that fits any building describes none.",
+     "ar": "اختر التفصيل الذي لا يستحقه إلا هذا المكان. فالتفصيل الذي يصلح لأي مبنى لا يصف أيًا منها.",
+     "arz": "اختار التفصيلة اللي مفيش مكان تاني يستحقها. التفصيلة اللي تمشي على أي مبنى مش بتوصف ولا واحد."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u8.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u9.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u9",
+  "sortOrder": 1,
+  "title": {
+   "en": "A journey to a black hole",
+   "ar": "رحلة إلى ثقب أسود",
+   "arz": "رحلة لثقب أسود"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain what a black hole is and what a reader should not conclude from the name."
+   ],
+   "ar": [
+    "يوضح ما الثقب الأسود وما لا ينبغي أن يستنتجه القارئ من الاسم."
+   ],
+   "arz": [
+    "يوضّح إيه الثقب الأسود وإيه اللي القارئ مش لازم يستنتجه من الاسم."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A black hole is not a hole and not a vacuum cleaner. It is a mass packed so tightly that light cannot leave a boundary called the event horizon. Far from that boundary its gravity works like any other mass: a planet could orbit one. The name misleads because it suggests something that pulls everything in from any distance, and the physics says otherwise.",
+     "ar": "الثقب الأسود ليس ثقبًا ولا مكنسة شفط. إنه كتلة مكدسة بإحكام بحيث لا يستطيع الضوء مغادرة حد يسمى أفق الحدث. وبعيدًا عن ذلك الحد يعمل جاذبيته كأي كتلة أخرى: فيمكن لكوكب أن يدور حوله. والاسم يضلل لأنه يوحي بشيء يجذب كل شيء من أي مسافة، والفيزياء تقول غير ذلك.",
+     "arz": "الثقب الأسود مش ثقب ولا مكنسة شفط. هو كتلة متكدسة بإحكام لدرجة إن النور مش يقدر يخرج من حد اسمه أفق الحدث. وبعيد عن الحد ده جاذبيته بتشتغل زي أي كتلة تانية: كوكب ممكن يلف حواليه. والاسم بيضلّل لأنه بيوحي بحاجة بتشفط كل حاجة من أي مسافة، والفيزياء بتقول غير كده."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write five sentences that correct three wrong ideas people hold about black holes, and give the correct statement for each.",
+     "ar": "اكتب خمس جمل تصحح ثلاث أفكار خاطئة شائعة عن الثقوب السوداء، وتعطي العبارة الصحيحة لكل منها.",
+     "arz": "اكتب خمس جمل بتصحح تلات أفكار غلط شائعة عن الثقوب السوداء، وبتدي العبارة الصح لكل واحدة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Distinguish the name from the object. A metaphor that helps you remember can also teach you something false.",
+     "ar": "افصل الاسم عن الشيء. فالمجاز الذي يعينك على التذكر قد يلقنك شيئًا خطأ.",
+     "arz": "افصل الاسم عن الحاجة. المجاز اللي بيساعدك تفتكر ممكن كمان يعلّمك حاجة غلط."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u9.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u9.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u9",
+  "sortOrder": 2,
+  "title": {
+   "en": "Misconception",
+   "ar": "فهم خاطئ شائع",
+   "arz": "فهم غلط شائع"
+  },
+  "learningObjectives": {
+   "en": [
+    "Identify a misconception, say what produces it, and replace it with the accepted account."
+   ],
+   "ar": [
+    "يحدد الفهم الخاطئ ويبين سببه ويستبدله بالتفسير المقبول."
+   ],
+   "arz": [
+    "يحدد الفهم الغلط ويقول سببه ويستبدله بالتفسير المقبول."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A misconception is not a blank. It is a wrong model that works well enough to survive, which is why telling a student the right answer rarely removes it. Seasons are the standard case: the distance model explains warmth in summer, so it holds until a student checks that the southern hemisphere is in summer at the same time. Replacing it takes a question the old model cannot answer.",
+     "ar": "الفهم الخاطئ ليس فراغًا بل نموذجًا خطأ يعمل بما يكفي لينجو، ولهذا قلّما يزيله إخبار الطالب بالجواب الصحيح. والفصول هي الحالة المعتادة: فنموذج المسافة يفسر الدفء في الصيف، فيصمد حتى يتحقق الطالب من أن نصف الكرة الجنوبي في الصيف في الوقت نفسه. واستبداله يحتاج سؤالًا لا يستطيع النموذج القديم الإجابة عنه.",
+     "arz": "الفهم الغلط مش فراغ، لكن نموذج غلط بيشتغل كفاية عشان يعيش، وعشان كده نادرًا ما يشيله إنك تقول للطالب الجواب الصح. الفصول هي الحالة المعتادة: نموذج المسافة بيفسّر الدفا في الصيف، فبيصمد لحد ما الطالب يتأكد إن نص الكورة الجنوبي في الصيف في نفس الوقت. واستبداله محتاج سؤال النموذج القديم مش يقدر يجاوب عليه."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take one misconception you have held, state the model behind it, the question that defeated it, and the account you hold now.",
+     "ar": "خذ فهمًا خاطئًا تمسكت به، واذكر النموذج وراءه، والسؤال الذي هزمه، والتفسير الذي تتبناه الآن.",
+     "arz": "خد فهم غلط متمسك بيه، وقول النموذج اللي وراه، والسؤال اللي هزمه، والتفسير اللي بتقوله دلوقتي."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A misconception survives because it predicts something correctly. Find what it predicts wrongly.",
+     "ar": "ينجو الفهم الخاطئ لأنه يتنبأ بشيء صحيح. فابحث عما يتنبأ به خطأً.",
+     "arz": "الفهم الغلط بيعيش لأنه بيتوقع حاجة صح. دوّر على اللي بيتوقعه غلط."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u9.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u9.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u9",
+  "sortOrder": 3,
+  "title": {
+   "en": "The universe's mysteries",
+   "ar": "أسرار الكون",
+   "arz": "أسرار الكون"
+  },
+  "learningObjectives": {
+   "en": [
+    "Use gerunds and infinitives after common verbs correctly."
+   ],
+   "ar": [
+    "يستخدم المصدر المؤول والاسم المشتق بعد الأفعال الشائعة استخدامًا صحيحًا."
+   ],
+   "arz": [
+    "بيستخدم المصدر والاسم المشتق بعد الأفعال الشائعة صح."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Some verbs take an infinitive and some take a gerund, and the difference is not decoration. Remember to lock the door means remember and then lock; remember locking the door means recall the act. Stop to check the reading is a pause in order to check; stop checking is to end the habit. Mind takes a gerund in questions: do you mind explaining again?",
+     "ar": "بعض الأفعال تأخذ مصدرًا مؤولًا وبعضها يأخذ اسمًا مشتقًا، والفرق ليس زينة. فـ«تذكر أن تغلق الباب» تعني تذكر ثم أغلق، و«تذكر إغلاق الباب» تعني استرجاع الفعل. و«توقف ليتحقق من القراءة» وقفة من أجل التحقق، و«توقف عن التحقق» إنهاء العادة. و«ماند» يأخذ الاسم المشتق في الأسئلة: هل تمانع أن تشرح مرة أخرى؟",
+     "arz": "فيه أفعال بتاخد مصدر وفيه أفعال بتاخد اسم مشتق، والفرق مش زينة. «افتكر تقفل الباب» معناها افتكر وبعدين اقفل، و«افتكر إنك قفلت الباب» معناها استرجاع الفعل. و«وقف يتأكد من القراية» وقفة عشان يتأكد، و«بطّل يتأكد» إنهاء العادة. و«ماند» بياخد الاسم المشتق في الأسئلة: تمانع تشرح تاني؟"
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write six sentences: three where the choice of gerund or infinitive changes the meaning, and three where it does not.",
+     "ar": "اكتب ست جمل: ثلاثًا يتغير فيها المعنى باختيار المصدر أو الاسم المشتق، وثلاثًا لا يتغير فيها.",
+     "arz": "اكتب ست جمل: تلات بيتغير فيهم المعنى باختيار المصدر ولا الاسم المشتق، وتلات مبيتغيرش فيهم."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Check the verb first, then the form. Ask whether the sentence is about the act or about the whole event.",
+     "ar": "تحقق من الفعل أولًا ثم من الصيغة. واسأل هل الجملة عن الفعل أم عن الحدث كله.",
+     "arz": "اتأكد من الفعل الأول وبعدين من الصيغة. واسأل الجملة عن الفعل ولا عن الحدث كله."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u9.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u9.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u9",
+  "sortOrder": 4,
+  "title": {
+   "en": "The mystery of black holes",
+   "ar": "لغز الثقوب السوداء",
+   "arz": "لغز الثقوب السوداء"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read a science passage and tell what is measured from what is inferred."
+   ],
+   "ar": [
+    "يقرأ نصًا علميًا ويفرق بين ما يُقاس وما يُستنتج."
+   ],
+   "arz": [
+    "يقرا نص علمي ويفرّق بين اللي بيتقاس واللي بيتستنتج."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A black hole is not photographed directly. What is measured is the motion of stars near it, the gas heated as it falls, and the shadow cast by the horizon against that glow. From those measurements the mass and the position are inferred. The word observed in a science text usually covers both steps, and a careful reader keeps them apart.",
+     "ar": "لا يُصوَّر الثقب الأسود مباشرة. فالمقاس هو حركة النجوم قربه، والغاز المسخَّن وهو يسقط، والظل الذي يلقيه الأفق على ذلك التوهج. ومن هذه القياسات تُستنتج الكتلة والموضع. وكلمة «رُصد» في النص العلمي تغطي عادة الخطوتين، والقارئ الدقيق يفصل بينهما.",
+     "arz": "الثقب الأسود مش بيتصوّر على طول. اللي بيتقاس هو حركة النجوم جنبه، والغاز اللي بيتسخّن وهو واقع، والظل اللي الأفق بيرميه على التوهج ده. ومن القياسات دي بتتستنتج الكتلة والمكان. وكلمة «اترصد» في النص العلمي بتغطي الخطوتين عادة، والقارئ الدقيق بيفصل بينهم."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take one science report and mark three measured quantities and one inferred property, then say what would falsify the inference.",
+     "ar": "خذ تقريرًا علميًا وحدد ثلاث كميات مقاسة وخاصية مستنتجة، ثم قل ما الذي يدحض الاستنتاج.",
+     "arz": "خد تقرير علمي وحدد تلات كميات بتتقاس وخاصية بتتستنتج، وبعدين قول إيه اللي يدحض الاستنتاج."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Ask what the instrument returned, then ask what the writer concluded from it. Two different sentences.",
+     "ar": "اسأل ما الذي أعاده الجهاز، ثم اسأل ما الذي استنتجه الكاتب منه. جملتان مختلفتان.",
+     "arz": "اسأل الجهاز رجّع إيه، وبعدين اسأل الكاتب استنتج منه إيه. جملتين مختلفتين."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u9.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u9.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u9",
+  "sortOrder": 5,
+  "title": {
+   "en": "A mystery story: how to write",
+   "ar": "قصة غموض: كيف نكتبها",
+   "arz": "حكاية غموض: نكتبها إزاي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write a mystery whose clue is planted before the solution needs it."
+   ],
+   "ar": [
+    "يكتب قصة غموض يُزرع دليلها قبل أن يحتاجها الحل."
+   ],
+   "arz": [
+    "يكتب حكاية غموض دليلها بيتزرع قبل ما الحل يحتاجه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A mystery is fair when the reader had every fact the detective used. That means planting the clue early, in a place where it reads as ordinary: the wet umbrella by a door in July, mentioned and forgotten. The solution then returns to it, and the reader feels cheated only when the clue was withheld. Suspicion is a different pleasure from surprise, and the second is cheap.",
+     "ar": "الغموض عادل حين يكون القارئ قد حصل على كل واقعة استخدمها المحقق. وهذا يعني زرع الدليل مبكرًا في موضع يُقرأ عاديًا: مظلة مبللة بجانب باب في يوليو، تُذكر وتُنسى. ثم يعود الحل إليها، ولا يشعر القارئ بالغش إلا إذا كُتم الدليل. والشك لذة مختلفة عن المفاجأة، والثانية رخيصة.",
+     "arz": "الغموض عادل لما القارئ يكون خد كل واقعة استخدمها المحقق. وده معناه إن الدليل يتزرع بدري في مكان بيتقري عادي: شمسية مبلولة جنب الباب في يوليو، تتقال وتتنسي. وبعدين الحل يرجع لها، والقارئ مش بيحس بالغش غير لو الدليل اتخبّى. والشك متعة مختلفة عن المفاجأة، والتانية رخيصة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write a 200 word mystery in which one ordinary object is the clue, planted in the first fifty words and used at the end.",
+     "ar": "اكتب قصة غموض من 200 كلمة يكون فيها شيء عادي هو الدليل، مزروعًا في الخمسين كلمة الأولى ومستخدمًا في النهاية.",
+     "arz": "اكتب حكاية غموض ٢٠٠ كلمة يكون فيها حاجة عادية هي الدليل، متزرعة في أول خمسين كلمة ومستخدمة في الآخر."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Plant the clue where the reader is busy with something else. A clue in a list of clues is no clue.",
+     "ar": "ازرع الدليل حيث ينشغل القارئ بشيء آخر. فالدليل في قائمة أدلة ليس دليلًا.",
+     "arz": "ازرع الدليل في مكان القارئ مشغول فيه بحاجة تانية. الدليل في لستة أدلة مش دليل."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u9.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u10.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u10",
+  "sortOrder": 1,
+  "title": {
+   "en": "Expressions of kindness around the world",
+   "ar": "صور اللطف حول العالم",
+   "arz": "صور الطيبة حول العالم"
+  },
+  "learningObjectives": {
+   "en": [
+    "Describe a custom accurately without turning it into a rule about a whole people."
+   ],
+   "ar": [
+    "يصف عادة بدقة دون أن يحولها قاعدة عن شعب بأكمله."
+   ],
+   "arz": [
+    "يوصف عادة بدقة من غير ما يحولها قاعدة عن شعب كامل."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A custom is a practice in a place and a time, not a property of a people. The careful sentence names who does it, where, and on what occasion: in many Egyptian homes a guest is offered tea before any question is asked. The careless sentence says Egyptians offer tea, which claims more than any description can support and turns an observation into a national trait.",
+     "ar": "العادة ممارسة في مكان وزمان لا صفة لشعب. والجملة الدقيقة تسمي من يفعلها وأين وفي أي مناسبة: في كثير من البيوت المصرية يُقدَّم للضيف الشاي قبل أي سؤال. والجملة المتعجلة تقول «المصريون يقدمون الشاي»، فتزعم أكثر مما يدعم أي وصف وتحول الملاحظة إلى سمة قومية.",
+     "arz": "العادة ممارسة في مكان ووقت مش صفة لشعب. والجملة الدقيقة بتسمّي مين بيعملها وفين وفي أنهي مناسبة: في كتير من البيوت المصرية بيتقدم للضيف الشاي قبل أي سؤال. والجملة المتعجلة بتقول «المصريين بيقدموا الشاي»، فبتدّعي أكتر من اللي أي وصف بيدعمه وبتخلي الملاحظة سمة قومية."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Describe two customs you have seen, each with who does it, where and when, and one generalisation you deliberately avoided.",
+     "ar": "صف عادتين رأيتهما، بذكر من يفعلها وأين ومتى، وتعيميمًا واحدًا تجنّبته عن قصد.",
+     "arz": "اوصف عادتين شفتهم، وتقول مين بيعملها وفين وإمتى، وتعيميم واحد تجنّبته بالقصد."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Words such as always, all and never turn a description into a claim about everyone.",
+     "ar": "كلمات مثل «دائمًا» و«كل» و«أبدًا» تحول الوصف إلى دعوى عن الجميع.",
+     "arz": "كلمات زي «دايمًا» و«كل» و«عمره» بتحوّل الوصف لدعوى عن الكل."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u10.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u10.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u10",
+  "sortOrder": 2,
+  "title": {
+   "en": "Hospitality stories",
+   "ar": "حكايات الضيافة",
+   "arz": "حكايات الضيافة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Use relative clauses to identify a person the story turns on."
+   ],
+   "ar": [
+    "يستخدم جمل الوصل لتعريف الشخص الذي تدور عليه القصة."
+   ],
+   "arz": [
+    "بيستخدم جمل الوصل عشان يعرّف الشخص اللي الحكاية بتدور عليه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A story about hospitality usually turns on one person, and a relative clause is how you identify him without a new sentence: the stranger who arrived at midnight, the neighbour whose door was always open. Use who for people and which for things. A defining clause carries no commas, because the clause is what tells the reader which person you mean.",
+     "ar": "تدور حكاية الضيافة عادة على شخص واحد، وجملة الوصل هي وسيلة تعريفه دون جملة جديدة: الغريب الذي وصل في منتصف الليل، والجار الذي كان بابه مفتوحًا دائمًا. استخدم ضمير الوصل للعاقل ولغير العاقل. والجملة المحددة لا تحمل فواصل، لأنها هي التي تخبر القارئ أي شخص تعني.",
+     "arz": "حكاية الضيافة عادة بتدور على شخص واحد، وجملة الوصل هي طريقة تعريفه من غير جملة جديدة: الغريب اللي وصل نص الليل، والجار اللي بابه كان مفتوح على طول. استخدم ضمير الوصل للعاقل ولغير العاقل. والجملة المحددة مش بتحمل فواصل، لأنها هي اللي بتقول للقارئ أنهي شخص تقصد."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write four sentences about people in a hospitality story, each with a relative clause that identifies which person you mean.",
+     "ar": "اكتب أربع جمل عن أشخاص في حكاية ضيافة، في كل واحدة جملة وصل تحدد أي شخص تعني.",
+     "arz": "اكتب أربع جمل عن ناس في حكاية ضيافة، في كل واحدة جملة وصل بتحدد أنهي شخص تقصد."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A clause between commas adds information; a clause without commas identifies. Only the second one tells the reader which person.",
+     "ar": "الجملة بين فاصلتين تضيف معلومة، والجملة بلا فواصل تحدد. والثانية وحدها تخبر القارئ أي شخص.",
+     "arz": "الجملة بين فاصلتين بتضيف معلومة، واللي من غير فواصل بتحدد. والتانية لوحدها بتقول للقارئ أنهي شخص."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u10.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u10.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u10",
+  "sortOrder": 3,
+  "title": {
+   "en": "A kind stranger",
+   "ar": "غريب طيب",
+   "arz": "غريب طيب"
+  },
+  "learningObjectives": {
+   "en": [
+    "Listen for what a story does not say, and ask a question that the text leaves open."
+   ],
+   "ar": [
+    "يستمع إلى ما لا تقوله القصة ويطرح سؤالًا يتركه النص مفتوحًا."
+   ],
+   "arz": [
+    "بيسمع للي الحكاية مش بتقوله ويسأل سؤال النص سايبه مفتوح."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A story told aloud leaves things out on purpose. The listener hears what the stranger did and not why, and the gap is where the interest lives. A good listener names the gap: the man paid for a stranger meal and left before anyone could ask his name. Then the question is not invented but found in the text: why did he leave?",
+     "ar": "تترك الحكاية المحكية أشياء عن قصد. يسمع المستمع ما فعله الغريب لا لماذا، والفراغ هو موضع الاهتمام. والمستمع الجيد يسمي الفراغ: دفع الرجل ثمن طعام غريب ورحل قبل أن يسأله أحد اسمه. ثم لا يكون السؤال مخترعًا بل موجودًا في النص: لماذا رحل؟",
+     "arz": "الحكاية اللي بتتحكي بتسيب حاجات بالقصد. المستمع بيسمع الغريب عمل إيه مش ليه، والفراغ هو مكان الاهتمام. والمستمع الشاطر بيسمّي الفراغ: الراجل دفع تمن أكل غريب ومشي قبل ما حد يسأله عن اسمه. وبعدين السؤال مش مخترع، لكنه موجود في النص: ليه مشي؟"
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Listen to or read one short story, then write the question the story leaves open and the detail that made you ask it.",
+     "ar": "استمع إلى قصة قصيرة أو اقرأها، ثم اكتب السؤال الذي تتركه مفتوحًا والتفصيل الذي جعلك تسأله.",
+     "arz": "اسمع حكاية قصيرة أو اقراها، وبعدين اكتب السؤال اللي الحكاية سايباه مفتوح والتفصيلة اللي خلتك تسأله."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A question found in the text can be answered from the text. A question invented outside it cannot.",
+     "ar": "السؤال الموجود في النص يمكن الإجابة عنه من النص، والمخترع خارجه لا.",
+     "arz": "السؤال الموجود في النص ينفع نجاوب عليه من النص، والمخترع بره لأ."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u10.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u10.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u10",
+  "sortOrder": 4,
+  "title": {
+   "en": "Welcoming strangers",
+   "ar": "استقبال الغرباء",
+   "arz": "استقبال الغرباء"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read two accounts of the same welcome and explain the difference between them."
+   ],
+   "ar": [
+    "يقرأ روايتين عن الترحيب نفسه ويوضح الفرق بينهما."
+   ],
+   "arz": [
+    "يقرا روايتين عن نفس الترحيب ويوضّح الفرق بينهم."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Two accounts of one welcome differ in what each counts as the event. A host remembers the food and the trouble taken; a guest remembers being asked nothing about himself. Neither is lying, and the difference is the point: an account answers the question its writer was holding. Reading two together is how a description of a custom gets past one person memory.",
+     "ar": "تختلف روايتان عن ترحيب واحد في ما يعدّه كل منهما الحدث. فالمضيف يتذكر الطعام والمشقة، والضيف يتذكر أنه لم يُسأل عن نفسه. ولا أحد منهما يكذب، والفرق هو المقصود: فكل رواية تجيب عن السؤال الذي كان صاحبها يحمله. وقراءة اثنتين معًا هي طريقة الوصف بالعادة أن يتجاوز ذاكرة شخص واحد.",
+     "arz": "روايتين عن ترحيب واحد بيختلفوا في اللي كل واحد بيعدّه الحدث. المضيف بيفتكر الأكل والمشقة، والضيف بيفتكر إن محدش سأله عن نفسه. ومحدش فيهم بيكدب، والفرق هو المقصود: كل رواية بترد على السؤال اللي صاحبها كان شايله. وقراية اتنين مع بعض هي طريقة وصف العادة إنه يعدي ذاكرة شخص واحد."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take one event you shared with someone and write two short accounts of it, one as each person, then say what each account left out.",
+     "ar": "خذ حدثًا شاركك فيه غيرك واكتب روايتين قصيرتين عنه، واحدة بلسان كل منهما، ثم قل ما أغفلته كل رواية.",
+     "arz": "خد حدث شاركت فيه حد واكتب روايتين قصيرتين عنه، واحدة بلسان كل واحد، وبعدين قول كل رواية سابت إيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Ask what question the writer was answering. That tells you what the account will not report.",
+     "ar": "اسأل ما السؤال الذي كان الكاتب يجيب عنه. فذلك يخبرك بما لن تبلغه الرواية.",
+     "arz": "اسأل الكاتب كان بيرد على أنهي سؤال. ده بيقولك الرواية مش هتبلّغ إيه."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u10.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u10.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u10",
+  "sortOrder": 5,
+  "title": {
+   "en": "A diary",
+   "ar": "يوميات",
+   "arz": "يوميات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write a diary entry with a date, an event and one change in the writer."
+   ],
+   "ar": [
+    "يكتب تدوينة يوميات بتاريخ وحدث وتغير واحد في الكاتب."
+   ],
+   "arz": [
+    "يكتب يوميات بتاريخ وحدث وتغيّر واحد في الكاتب."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A diary entry differs from a report in one thing: it can record a change in the writer. The date places it, the event gives it a spine, and the last two lines say what the writer now thinks that he did not think that morning. Without that change a diary is a log, and with too much of it a diary is a performance.",
+     "ar": "تختلف تدوينة اليوميات عن التقرير في أمر واحد: أنها تسجل تغيرًا في الكاتب. فالتاريخ يضعها، والحدث يعطيها عمودًا فقريًا، والسطران الأخيران يقولان ما يراه الكاتب الآن ولم يكن يراه ذلك الصباح. وبلا ذلك التغير تكون اليوميات سجلًا، وبالكثير منه تكون عرضًا.",
+     "arz": "يوميات بتختلف عن التقرير في حاجة واحدة: إنها بتسجل تغيّر في الكاتب. التاريخ بيحطها، والحدث بيديها عمود فقري، والسطرين الآخرين بيقولوا الكاتب شايف إيه دلوقتي ومكانش شايفه الصبح. ومن غير التغيّر ده اليوميات سجل، وبكتير منه اليوميات عرض."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write one diary entry of ten sentences with a date, one event, and the one opinion that changed during the day.",
+     "ar": "اكتب تدوينة يوميات من عشر جمل بتاريخ وحدث واحد والرأي الواحد الذي تغير خلال اليوم.",
+     "arz": "اكتب يوميات من عشر جمل بتاريخ وحدث واحد والرأي الواحد اللي اتغير في اليوم."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The change must be small enough to happen in a day and specific enough to name.",
+     "ar": "يجب أن يكون التغير صغيرًا بما يحدث في يوم ومحددًا بما يمكن تسميته.",
+     "arz": "التغيّر لازم يكون صغير يحصل في يوم ومحدد ينفع يتسمى."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u10.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u11.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u11",
+  "sortOrder": 1,
+  "title": {
+   "en": "The many kinds of literature",
+   "ar": "أنواع الأدب",
+   "arz": "أنواع الأدب"
+  },
+  "learningObjectives": {
+   "en": [
+    "Classify a text by its form and say what the form lets a writer do."
+   ],
+   "ar": [
+    "يصنف نصًا بحسب شكله ويبين ما يتيحه الشكل للكاتب."
+   ],
+   "arz": [
+    "يصنّف نص على أساس شكله ويقول الشكل بيدي الكاتب إيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Literature is sorted by form, and each form buys something. A novel has room to show a person changing over years; a short story has room for one turn; a poem compresses and makes the reader do the linking; a play has to work through what people say and do in front of an audience. Choosing a form is choosing what you can show.",
+     "ar": "يُصنَّف الأدب بحسب الشكل، وكل شكل يشتري شيئًا. فالرواية تملك مساحة إظهار شخص يتغير عبر سنوات، والقصة القصيرة تملك مساحة تحول واحد، والقصيدة تضغط وتترك الربط للقارئ، والمسرحية مضطرة للعمل بما يقوله الناس ويفعلونه أمام جمهور. فاختيار الشكل اختيار لما تستطيع إظهاره.",
+     "arz": "الأدب بيتصنّف على أساس الشكل، وكل شكل بيشتري حاجة. الرواية عندها مساحة تبيّن شخص بيتغير على سنين، والقصة القصيرة عندها مساحة تحوّل واحد، والقصيدة بتضغط وبتسيب الربط للقارئ، والمسرحية مضطرة تشتغل باللي الناس بتقوله وبتعمله قدام جمهور. فاختيار الشكل اختيار اللي تقدر تبيّنه."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take one story you know and say which form would lose the most if it were told in another, and why.",
+     "ar": "خذ قصة تعرفها وقل أي شكل سيفقد أكثر لو رُويت في شكل آخر، ولماذا.",
+     "arz": "خد حكاية تعرفها وقول أنهي شكل هيفقد أكتر لو اتحكت في شكل تاني، وليه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Form is not decoration. A story moved to another form loses what that form could do.",
+     "ar": "الشكل ليس زينة. فالقصة المنقولة إلى شكل آخر تفقد ما كان ذلك الشكل يستطيعه.",
+     "arz": "الشكل مش زينة. الحكاية اللي بتتنقل لشكل تاني بتفقد اللي الشكل ده كان يقدر يعمله."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u11.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u11.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u11",
+  "sortOrder": 2,
+  "title": {
+   "en": "Voices in literature",
+   "ar": "الأصوات في الأدب",
+   "arz": "الأصوات في الأدب"
+  },
+  "learningObjectives": {
+   "en": [
+    "Tell the narrator from the writer, and the character voice from both."
+   ],
+   "ar": [
+    "يفرق بين الراوي والكاتب وصوت الشخصية عن كليهما."
+   ],
+   "arz": [
+    "يفرّق بين الراوي والكاتب وصوت الشخصية عن الاتنين."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Three voices are easy to merge and must be kept apart. The writer made the text; the narrator tells it; the character speaks inside it. When a first-person narrator says he trusts nobody, the sentence describes him and not the author view. Reading a character statement as the writer opinion is the commonest misreading in literature classes.",
+     "ar": "ثلاثة أصوات يسهل دمجها ويجب فصلها. فالكاتب صنع النص، والراوي يحكيه، والشخصية تتكلم داخله. وعندما يقول راوٍ بضمير المتكلم إنه لا يثق بأحد، فالجملة تصفه لا تصف رأي المؤلف. وقراءة قول شخصية كأنه رأي الكاتب أشيع خطأ في حصص الأدب.",
+     "arz": "تلات أصوات سهل ندمجهم ولازم نفصلهم. الكاتب عمل النص، والراوي بيحكيه، والشخصية بتتكلم جواه. ولما راوي المتكلم يقول إنه مش واثق في حد، الجملة بتوصفه هو مش رأي المؤلف. وقراية كلام شخصية كأنه رأي الكاتب أشهر غلط في حصص الأدب."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take a paragraph of fiction you have read and label the writer, the narrator and the character, then quote one sentence that belongs to the narrator only.",
+     "ar": "خذ فقرة من عمل روائي قرأته وحدد الكاتب والراوي والشخصية، ثم اقتبس جملة واحدة تخص الراوي وحده.",
+     "arz": "خد فقرة من حكاية قريتها وحدد الكاتب والراوي والشخصية، وبعدين اقتبس جملة واحدة تخص الراوي بس."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Ask who is speaking in this sentence, and who would know this fact. The answers are often different people.",
+     "ar": "اسأل من يتكلم في هذه الجملة، ومن يعرف هذه الواقعة. فالجوابان غالبًا شخصان مختلفان.",
+     "arz": "اسأل مين بيتكلم في الجملة دي، ومين يعرف الواقعة دي. الإجابتين غالبًا شخصين مختلفين."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u11.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u11.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u11",
+  "sortOrder": 3,
+  "title": {
+   "en": "Comparing works",
+   "ar": "مقارنة الأعمال",
+   "arz": "مقارنة الأعمال"
+  },
+  "learningObjectives": {
+   "en": [
+    "Compare two texts on one stated point of comparison and use the right comparative form."
+   ],
+   "ar": [
+    "يقارن نصين في نقطة مقارنة معلنة ويستخدم صيغة المقارنة الصحيحة."
+   ],
+   "arz": [
+    "يقارن نصين في نقطة مقارنة معلنة ويستخدم صيغة المقارنة الصح."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A comparison names its point first and then holds everything else still. Comparing two openings on how quickly each creates tension is a comparison; comparing one opening pace with another ending mood is not. Short adjectives take -er, longer ones take more, and a comparison that changes its point halfway has compared nothing.",
+     "ar": "تسمي المقارنة نقطتها أولًا ثم تُبقي كل شيء آخر ثابتًا. فمقارنة افتتاحيتين في سرعة خلق التوتر مقارنة، أما مقارنة سرعة افتتاحية بمزاج نهاية أخرى فليست مقارنة. والصفات القصيرة تأخذ صيغة المقارنة بمقطع، والطويلة تأخذ «أكثر»، والمقارنة التي تغير نقطتها في منتصفها لم تقارن شيئًا.",
+     "arz": "المقارنة بتسمّي نقطتها الأول وبعدين بتخلي كل حاجة تانية ثابتة. مقارنة افتتاحيتين في سرعة خلق التوتر مقارنة، لكن مقارنة سرعة افتتاحية بمزاج نهاية تانية مش مقارنة. الصفات القصيرة بتاخد صيغة المقارنة بمقطع، والطويلة بتاخد «أكثر»، والمقارنة اللي بتغيّر نقطتها في نصها مقارنتش حاجة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Compare two openings you have read on one named point, then say which is stronger and by what measure.",
+     "ar": "قارن افتتاحيتين قرأتهما في نقطة واحدة مسماة، ثم قل أيهما أقوى وبأي مقياس.",
+     "arz": "قارن افتتاحيتين قريتهم في نقطة واحدة متسمية، وبعدين قول أنهي أقوى وبأنهي مقياس."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Longer adjectives take more, not -er: more interesting, never interestinger.",
+     "ar": "الصفات الأطول تأخذ «أكثر» لا المقطع: «أكثر تشويقًا» لا «مشوق أكثر».",
+     "arz": "الصفات الأطول بتاخد «أكثر» مش المقطع: «أكثر تشويقًا» مش «مشوق أكثر»."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u11.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u11.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u11",
+  "sortOrder": 4,
+  "title": {
+   "en": "The joy of poetry",
+   "ar": "متعة الشعر",
+   "arz": "متعة الشعر"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read a poem aloud for its sound and say what the sound does to the sense."
+   ],
+   "ar": [
+    "يقرأ قصيدة بصوت مسموع لصوتها ويبين ما يفعله الصوت بالمعنى."
+   ],
+   "arz": [
+    "يقرا قصيدة بصوت عالي لصوتها ويقول الصوت بيعمل إيه في المعنى."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A poem is heard before it is understood. Repetition slows a reader down, a short line stops him, and a rhyme closes a thought with a sound that says it is finished. Reading aloud is not decoration: it is how the pattern is found. A poem read silently for the message alone loses the half of the poem that lives in its sound.",
+     "ar": "تُسمع القصيدة قبل أن تُفهم. فالتكرار يبطئ القارئ، والسطر القصير يوقفه، والقافية تغلق فكرة بصوت يقول إنها انتهت. والقراءة بصوت مسموع ليست زينة بل هي طريقة إيجاد النمط. والقصيدة المقروءة صامتة لأجل الرسالة وحدها تفقد نصف القصيدة الذي يسكن صوتها.",
+     "arz": "القصيدة بتتسمع قبل ما تتّفهم. التكرار بيبطّأ القارئ، والسطر القصير بيوقفه، والقافية بتقفل فكرة بصوت بيقول إنها خلصت. والقراية بصوت عالي مش زينة، لكنها طريقة إيجاد النمط. والقصيدة اللي بتتقري في السكوت عشان الرسالة بس بتفقد نص القصيدة اللي ساكن في صوتها."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take four lines of any poem, read them aloud twice, and write what changed in your reading of the sense the second time.",
+     "ar": "خذ أربعة أسطر من أي قصيدة، واقرأها بصوت مسموع مرتين، واكتب ما تغير في فهمك للمعنى في المرة الثانية.",
+     "arz": "خد أربع سطور من أي قصيدة، واقراهم بصوت عالي مرتين، واكتب إيه اللي اتغير في فهمك للمعنى المرة التانية."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Read the poem aloud before you decide what it means. The sound often settles the question.",
+     "ar": "اقرأ القصيدة بصوت مسموع قبل أن تحدد معناها. فالصوت يحسم السؤال غالبًا.",
+     "arz": "اقرا القصيدة بصوت عالي قبل ما تحدد معناها. الصوت غالبًا بيحسم السؤال."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u11.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u11.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u11",
+  "sortOrder": 5,
+  "title": {
+   "en": "My first poem",
+   "ar": "قصيدتي الأولى",
+   "arz": "قصيدتي الأولى"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write a short poem with one controlling image and a deliberate line break."
+   ],
+   "ar": [
+    "يكتب قصيدة قصيرة بصورة مسيطرة واحدة وقطع سطر مقصود."
+   ],
+   "arz": [
+    "يكتب قصيدة قصيرة بصورة واحدة مسيطرة وقطع سطر معمول بالقصد."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A first poem survives on one image held steady. Choose a single thing, keep it in view, and let the line breaks do the work of timing: break where you want the reader to pause, not where the margin runs out. Two images competing in eight lines leave the reader with neither, and a poem that explains its own image has stopped trusting it.",
+     "ar": "تنجو القصيدة الأولى بصورة واحدة ثابتة. اختر شيئًا واحدًا وأبقه في المرأى ودع قطوع السطر تؤدي عمل التوقيت: اقطع حيث تريد للقارئ أن يتوقف لا حيث ينتهي الهامش. وصورتان تتنافسان في ثمانية أسطر تتركان القارئ بلا واحدة، والقصيدة التي تشرح صورتها كفت أن تثق بها.",
+     "arz": "القصيدة الأولى بتعيش على صورة واحدة ثابتة. اختار حاجة واحدة وخليها في النور وسيب قطوع السطر تعمل شغل التوقيت: اقطع حيث عايز القارئ يقف مش حيث الهامش يخلص. وصورتين بيتنافسوا في تماني سطور بيسيبوا القارئ من غير واحدة، والقصيدة اللي بتشرح صورتها بطّلت تثق فيها."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write an eight line poem on one object, with at least two line breaks that change how the sentence is read.",
+     "ar": "اكتب قصيدة من ثمانية أسطر عن شيء واحد، فيها قطعان على الأقل يغيران كيفية قراءة الجملة.",
+     "arz": "اكتب قصيدة تماني سطور عن حاجة واحدة، فيها قطعتين على الأقل بيغيّروا إزاي الجملة بتتقري."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Test a line break by reading both ways. If nothing changes, the break is only a margin.",
+     "ar": "اختبر قطع السطر بقراءة الطريقتين. فإن لم يتغير شيء فالقطع هامش فقط.",
+     "arz": "اختبر قطع السطر بقراية الطريقتين. لو مفيش حاجة اتغيرت يبقى القطع هامش بس."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u11.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u12.l1",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u12",
+  "sortOrder": 1,
+  "title": {
+   "en": "How should secondary students choose their universities?",
+   "ar": "كيف يختار طلاب الثانوية جامعاتهم؟",
+   "arz": "طلبة الثانوي يختاروا جامعاتهم إزاي؟"
+  },
+  "learningObjectives": {
+   "en": [
+    "Rank the factors in a university choice and defend the order."
+   ],
+   "ar": [
+    "يرتب عوامل اختيار الجامعة ويدافع عن الترتيب."
+   ],
+   "arz": [
+    "يرتّب عوامل اختيار الجامعة ويدافع عن الترتيب."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A university choice weighs four factors that pull against each other: whether the programme teaches what you want to do, what it costs in money and years, where it is, and how it is taught. Nobody weighs them the same way, and a defensible choice says the order out loud. The weakest sentence in an application is the one that says the university is famous.",
+     "ar": "يزن اختيار الجامعة أربعة عوامل تتجاذب: هل يعلّم البرنامج ما تريد فعله، وكم يكلف مالًا وسنوات، وأين يقع، وكيف يُدرَّس. ولا أحد يزنها بالطريقة نفسها، والاختيار القابل للدفاع يعلن الترتيب. وأضعف جملة في طلب التقديم هي التي تقول إن الجامعة مشهورة.",
+     "arz": "اختيار الجامعة بيوزن أربع عوامل بيتجاذبوا: هل البرنامج بيعلم اللي عايز تعمله، وبيكلف كام فلوس وسنين، وفين مكانه، وبيتدرّس إزاي. ومحدش بيوزنهم بنفس الطريقة، والاختيار اللي ينفع تدافع عنه بيقول الترتيب بصوت عالي. وأضعف جملة في طلب التقديم هي اللي بتقول إن الجامعة مشهورة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Rank the four factors for yourself, give each a weight out of ten, and write two sentences defending the heaviest one.",
+     "ar": "رتب العوامل الأربعة لنفسك، وأعط كل واحد وزنًا من عشرة، واكتب جملتين تدافع بهما عن الأثقل.",
+     "arz": "رتّب العوامل الأربعة لنفسك، وادي كل واحد وزن من عشرة، واكتب جملتين تدافع بيهم عن الأتقل."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Fame is not a factor. It is what other people concluded about a place, and it does not say whether the programme fits you.",
+     "ar": "الشهرة ليست عاملًا. إنها ما استنتجه آخرون عن مكان، ولا تقول هل يناسبك البرنامج.",
+     "arz": "الشهرة مش عامل. هي اللي ناس تانية استنتجوه عن مكان، ومش بتقول هل البرنامج يناسبك."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u12.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u12.l2",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u12",
+  "sortOrder": 2,
+  "title": {
+   "en": "Apprenticeships",
+   "ar": "التدريب المهني",
+   "arz": "التدريب المهني"
+  },
+  "learningObjectives": {
+   "en": [
+    "Compare an apprenticeship with a degree on time, cost and what is learned."
+   ],
+   "ar": [
+    "يقارن التدريب المهني بالشهادة الجامعية في الوقت والكلفة وما يُتعلم."
+   ],
+   "arz": [
+    "يقارن التدريب المهني بالشهادة في الوقت والتمن واللي بيتعلم."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An apprenticeship and a degree answer different questions. An apprenticeship pays while you learn a trade and ends with a skill a workplace already needs, but it narrows early. A degree takes longer, costs more, and keeps doors open that a trade closes. The honest comparison names what each one cannot do, not only what each one gives.",
+     "ar": "يجيب التدريب المهني والشهادة الجامعية عن سؤالين مختلفين. فالتدريب يدفع لك وأنت تتعلم حرفة وينتهي بمهارة يحتاجها مكان عمل بالفعل، لكنه يضيّق مبكرًا. والشهادة تستغرق أطول وتكلف أكثر وتُبقي أبوابًا تغلقها الحرفة. والمقارنة الصادقة تسمي ما لا يستطيعه كل منهما لا ما يمنحه فقط.",
+     "arz": "التدريب المهني والشهادة بيردوا على سؤالين مختلفين. التدريب بيدفعلك وانت بتتعلم حرفة وبيخلص بمهارة مكان شغل محتاجها فعلًا، لكنه بيضيّق بدري. والشهادة بتاخد وقت أطول وبتكلف أكتر وبتسيب أبواب الحرفة بتقفلها. والمقارنة الصادقة بتسمّي اللي كل واحد مش يقدر يعمله مش اللي بيديه بس."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write five sentences comparing a trade and a degree on time, cost, and the doors each keeps open or closes.",
+     "ar": "اكتب خمس جمل تقارن حرفة وشهادة في الوقت والكلفة والأبواب التي يفتحها كل منهما أو يغلقها.",
+     "arz": "اكتب خمس جمل بتقارن حرفة وشهادة في الوقت والتمن والأبواب اللي كل واحد بيفتحها ولا بيقفلها."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A comparison that lists only advantages has described two advertisements, not two paths.",
+     "ar": "المقارنة التي تسرد المزايا فقط وصفت إعلانين لا طريقين.",
+     "arz": "المقارنة اللي بتسرد المزايا بس وصفت إعلانين مش طريقين."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u12.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u12.l3",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u12",
+  "sortOrder": 3,
+  "title": {
+   "en": "University life vs school life",
+   "ar": "الحياة الجامعية مقابل حياة المدرسة",
+   "arz": "حياة الجامعة قصاد حياة المدرسة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Compare two stages and use question tags to invite agreement accurately."
+   ],
+   "ar": [
+    "يقارن مرحلتين ويستخدم أسئلة الذيول لطلب الموافقة بدقة."
+   ],
+   "arz": [
+    "بيقارن مرحلتين ويستخدم أسئلة الذيول عشان يطلب الموافقة بدقة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "University life changes who holds the timetable. At school the day is set for you; at university you set it and answer for it. That single shift explains most of the differences students report: free hours that are not free, attendance that is recorded but not enforced, and a week that can be lost without anyone asking. Question tags invite the listener to agree, and their polarity must match the sentence.",
+     "ar": "تغيّر الحياة الجامعية من يملك الجدول. ففي المدرسة يُضبط اليوم لك، وفي الجامعة تضبطه أنت وتُسأل عنه. وهذا التحول الواحد يفسر معظم الفروق التي يذكرها الطلاب: ساعات حرة ليست حرة، وحضور يُسجل ولا يُلزم، وأسبوع يمكن أن يضيع دون أن يسأل أحد. وأسئلة الذيول تدعو المستمع للموافقة، ويجب أن يطابق الذيل إثبات الجملة أو نفيها.",
+     "arz": "حياة الجامعة بتغيّر مين اللي ماسك الجدول. في المدرسة اليوم بيتظبطلك، وفي الجامعة انت بتظبطه وانت اللي مسؤول عنه. والتحوّل الواحد ده بيفسّر معظم الفروق اللي الطلبة بيقولوها: ساعات فاضية مش فاضية، وحضور بيتسجل ومش بيتلزم، وأسبوع ممكن يضيع ومحدش يسأل. وأسئلة الذيول بتدعي المستمع يوافق، ولازم يطابق الذيل إثبات الجملة أو نفيها."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write six sentences comparing school and university, three of them with question tags, and mark which tags expect a yes.",
+     "ar": "اكتب ست جمل تقارن المدرسة والجامعة، ثلاث منها بأسئلة ذيل، وحدد أيها يتوقع جوابًا بنعم.",
+     "arz": "اكتب ست جمل بتقارن المدرسة والجامعة، تلات فيهم أسئلة ذيل، وحدد أنهي فيهم متوقع جواب أيوه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A positive statement takes a negative tag. Two positives in one sentence leave the listener with nothing to answer.",
+     "ar": "الجملة المثبتة تأخذ ذيلًا منفيًا. وإثباتان في جملة واحدة يتركان المستمع بلا جواب.",
+     "arz": "الجملة المثبتة بتاخد ذيل منفي. وإثباتين في جملة واحدة بيسيبوا المستمع من غير جواب."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u12.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u12.l4",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u12",
+  "sortOrder": 4,
+  "title": {
+   "en": "Real paths, real passions",
+   "ar": "مسارات حقيقية وشغف حقيقي",
+   "arz": "مسارات حقيقية وشغف حقيقي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Match a stated passion to a realistic path and name what the path costs."
+   ],
+   "ar": [
+    "يوفق بين شغف معلن ومسار واقعي ويسمي ما يكلفه المسار."
+   ],
+   "arz": [
+    "يوفّق بين شغف معلن ومسار واقعي ويسمّي المسار بيكلف إيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A passion becomes a path when it is named as an activity and given a first step. Liking animals is not a path; spending two Saturdays a month at a clinic is one. Every real path has a cost that can be stated in advance: hours, money, or a subject you would rather avoid. A plan that names no cost has not been tested against anything.",
+     "ar": "يصبح الشغف مسارًا حين يُسمى نشاطًا ويُعطى خطوة أولى. فحب الحيوانات ليس مسارًا، أما قضاء سبتين شهريًا في عيادة فمسار. ولكل مسار حقيقي كلفة يمكن ذكرها مقدمًا: ساعات أو مال أو مادة تود تجنبها. والخطة التي لا تسمي كلفة لم تُختبر ضد شيء.",
+     "arz": "الشغف بيبقى مسار لما يتسمى نشاط ويتدي خطوة أولى. حب الحيوانات مش مسار، لكن قعدة سبتين في الشهر في عيادة مسار. وكل مسار حقيقي ليه تمن ينفع يتقال مقدمًا: ساعات أو فلوس أو مادة نفسك تتجنبها. والخطة اللي مش بتسمّي تمن ما اتجربتش على حاجة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take one thing you like and turn it into a path: the activity, the first step this month, and the cost you accept.",
+     "ar": "خذ شيئًا تحبه وحوّله إلى مسار: النشاط، والخطوة الأولى هذا الشهر، والكلفة التي تقبلها.",
+     "arz": "خد حاجة بتحبها وحوّلها لمسار: النشاط، والخطوة الأولى الشهر ده، والتمن اللي تقبله."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A path needs a verb. If the sentence has no activity in it, it describes a wish.",
+     "ar": "المسار يحتاج فعلًا. فإن خلت الجملة من نشاط وصفت أمنية.",
+     "arz": "المسار محتاج فعل. لو الجملة مفيهاش نشاط يبقى بتوصف أمنية."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u12.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "english.prep3.u12.l5",
+  "subjectId": "english",
+  "gradeId": "secondary-3",
+  "unitId": "english.prep3.u12",
+  "sortOrder": 5,
+  "title": {
+   "en": "Writing a biography",
+   "ar": "كتابة سيرة",
+   "arz": "كتابة سيرة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write a short biography that orders events and separates achievement from assessment."
+   ],
+   "ar": [
+    "يكتب سيرة قصيرة ترتب الأحداث وتفصل الإنجاز عن التقييم."
+   ],
+   "arz": [
+    "يكتب سيرة قصيرة بترتب الأحداث وبتفصل الإنجاز عن التقييم."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A biography runs on dates, places and one decision at a time. Achievement can be stated and checked: he published the first collection in 1956. Assessment needs a source: he is widely read because his novels were taught for decades. The order is chronological unless a theme earns a jump, and every sentence should say who did what rather than what a life means.",
+     "ar": "تسير السيرة على التواريخ والأماكن وقرار واحد في كل مرة. فالإنجاز يمكن ذكره والتحقق منه: نشر المجموعة الأولى عام 1956. والتقييم يحتاج مصدرًا: يُقرأ على نطاق واسع لأن رواياته دُرست عقودًا. والترتيب زمني إلا إذا استحق محور قفزة، وينبغي أن تقول كل جملة من فعل ماذا لا ما تعنيه حياة.",
+     "arz": "السيرة بتمشي على التواريخ والأماكن وقرار واحد كل مرة. الإنجاز ينفع يتقال ويتأكد منه: نشر المجموعة الأولى سنة 1956. والتقييم محتاج مصدر: بيتقري على نطاق واسع لأن رواياته اتدرست عقود. والترتيب زمني إلا لو محور استحق قفزة، وكل جملة لازم تقول مين عمل إيه مش حياة معناها إيه."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write a 150 word biography of someone you can check facts about, with five dates and one assessment that names its source.",
+     "ar": "اكتب سيرة من 150 كلمة عن شخص تستطيع التحقق من وقائعه، بخمسة تواريخ وتقييم واحد يسمي مصدره.",
+     "arz": "اكتب سيرة ١٥٠ كلمة عن شخص تقدر تتأكد من وقايعه، بخمس تواريخ وتقييم واحد بيسمّي مصدره."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Put the achievement in one sentence and the judgement in another. Mixing them makes both unchecked.",
+     "ar": "ضع الإنجاز في جملة والحكم في أخرى. فخلطهما يترك الاثنين بلا تحقق.",
+     "arz": "حط الإنجاز في جملة والحكم في جملة تانية. خلطهم بيسيب الاتنين من غير تأكد."
+    }
+   }
+  ],
+  "quizIds": [
+   "english.prep3.u12.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ }
 ]

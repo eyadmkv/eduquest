@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "packId": "eduquest.eg.secondary3.english.2026",
- "packVersion": "1.0.0",
+ "packVersion": "2.0.0",
  "subject": "english",
  "gradeId": "secondary-3",
  "academicYear": "2026/2027",
@@ -10,8 +10,8 @@
   "ar": "اللغة الإنجليزية (لغة أجنبية أولى) - الصف الثالث الثانوي",
   "arz": "الإنجليزي كلغة أجنبية أولى - تالتة ثانوي"
  },
- "scopeSummary": "English for Secondary 3. The volume bound here holds two terms: Term 1 (units 1 to 6) and Term 2 (units 7 to 12), 60 lessons in all, four reviews, and the novel The Count of Monte Cristo in twelve chapters. This pack holds 12 topic-level lessons drawn from Term 1 grammar and skills topics. Every text, task and question is ours; no textbook prose is reproduced.",
- "coverageLevel": "12 units and 12 topic-level lessons, all inside Term 1; the volume itself holds 12 units and 60 lessons across two terms plus a 12-chapter novel, so this pack is a small part of the book",
+ "scopeSummary": "English for Secondary 3, the whole volume: Term 1 units 1 to 6 and Term 2 units 7 to 12, sixty lessons in all, five lessons per unit, in the order the book prints them. Each lesson follows the topic and the grammar focus the book prints on its own pages: present perfect simple and continuous, reported statements and commands, modals of deduction and regret, adjectives and compound adjectives, causative have and get, reported questions, active and passive, gerunds and infinitives, relative pronouns, comparison, and question tags. Every text, task and question is ours; no textbook prose is reproduced. The novel section and the four reviews are read and named as not authored.",
+ "coverageLevel": "12 units and 60 lessons, the whole printed lesson list of both terms, three questions per lesson",
  "sourceBook": {
   "file": "English_language_Sec3_tr1.pdf",
   "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
@@ -23,35 +23,62 @@
   "offset": "Term 1 course body printed = PDF; Term 1 novel printed = PDF - 106; Term 2 course body printed = PDF - 154; Term 2 novel printed = PDF - 252"
  },
  "covered": {
-  "units": 6,
-  "lessons": 12,
-  "questions": 36,
-  "questionDepth": "three questions per lesson: a check on what the lesson teaches, an item that asks the student to apply or calculate with it, and a third that targets a mistake students actually make",
+  "units": 12,
+  "lessons": 60,
+  "questions": 180,
+  "questionDepth": "three questions per lesson: one checks what the lesson teaches, one asks the student to apply or calculate with it, and one targets a mistake students actually make",
   "unitList": [
    {
     "id": "english.prep3.u1",
     "title": {
-     "en": "Inside the world of care",
+     "en": "Inside the World of Care",
      "ar": "داخل عالم الرعاية",
      "arz": "جوّه عالم الرعاية"
     },
-    "lessonCount": 2,
+    "lessonCount": 5,
     "lessons": [
      {
       "id": "english.prep3.u1.l1",
       "title": {
-       "en": "Care work and the vocabulary of a hospital day",
-       "ar": "عمل الرعاية ومفردات يوم في المستشفى",
-       "arz": "عمل الرعاية ومفردات يوم في المستشفى"
+       "en": "My day in the hospital",
+       "ar": "يومي في المستشفى",
+       "arz": "يومي في المستشفى"
       },
       "questions": 3
      },
      {
       "id": "english.prep3.u1.l2",
       "title": {
-       "en": "Present perfect and present perfect continuous",
-       "ar": "المضارع التام والمضارع التام المستمر",
-       "arz": "المضارع التام والمضارع التام المستمر"
+       "en": "Emergency call",
+       "ar": "مكالمة الطوارئ",
+       "arz": "مكالمة الطوارئ"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u1.l3",
+      "title": {
+       "en": "Tired hands, caring hearts",
+       "ar": "أيدٍ متعبة وقلوب راعية",
+       "arz": "إيدين تعبانة وقلوب حنينة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u1.l4",
+      "title": {
+       "en": "Beyond the white coat",
+       "ar": "أبعد من المعطف الأبيض",
+       "arz": "أبعد من البالطو الأبيض"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u1.l5",
+      "title": {
+       "en": "My blog post",
+       "ar": "تدوينتي",
+       "arz": "البوست بتاعي"
       },
       "questions": 3
      }
@@ -60,27 +87,54 @@
    {
     "id": "english.prep3.u2",
     "title": {
-     "en": "The power of machines",
+     "en": "The Power of Machines",
      "ar": "قوة الآلات",
      "arz": "قوة الآلات"
     },
-    "lessonCount": 2,
+    "lessonCount": 5,
     "lessons": [
      {
       "id": "english.prep3.u2.l1",
       "title": {
-       "en": "Machines at work and reported statements",
-       "ar": "الآلات في العمل والكلام المنقول",
-       "arz": "الآلات في العمل والكلام المنقول"
+       "en": "Machines in Egypt: past and present",
+       "ar": "الآلات في مصر: الماضي والحاضر",
+       "arz": "الماكينات في مصر: زمان ودلوقتي"
       },
       "questions": 3
      },
      {
       "id": "english.prep3.u2.l2",
       "title": {
-       "en": "Machine vocabulary and description",
-       "ar": "مفردات الآلات والوصف",
-       "arz": "مفردات الآلات والوصف"
+       "en": "Technical support call",
+       "ar": "مكالمة الدعم الفني",
+       "arz": "مكالمة الدعم الفني"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u2.l3",
+      "title": {
+       "en": "The role of machines",
+       "ar": "دور الآلات",
+       "arz": "دور الماكينات"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u2.l4",
+      "title": {
+       "en": "Our machine-driven world",
+       "ar": "عالمنا الذي تقوده الآلات",
+       "arz": "عالمنا اللي الماكينات ماشياه"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u2.l5",
+      "title": {
+       "en": "For or against?",
+       "ar": "مع أم ضد؟",
+       "arz": "مع ولا ضد؟"
       },
       "questions": 3
      }
@@ -89,27 +143,54 @@
    {
     "id": "english.prep3.u3",
     "title": {
-     "en": "Protect nature, protect future",
+     "en": "Protect Nature, Protect Future",
      "ar": "احمِ الطبيعة واحمِ المستقبل",
      "arz": "احمي الطبيعة واحمي المستقبل"
     },
-    "lessonCount": 2,
+    "lessonCount": 5,
     "lessons": [
      {
       "id": "english.prep3.u3.l1",
       "title": {
-       "en": "Climate change and the people it hits hardest",
-       "ar": "تغير المناخ وأشد المتأثرين به",
-       "arz": "تغير المناخ وأشد اللي بيتأثروا بيه"
+       "en": "Global climate justice and activism",
+       "ar": "العدالة المناخية العالمية والنشاط البيئي",
+       "arz": "العدالة المناخية والنشاط البيئي"
       },
       "questions": 3
      },
      {
       "id": "english.prep3.u3.l2",
       "title": {
-       "en": "Modals of deduction, regret and blame",
-       "ar": "أفعال ناقصة للاستنتاج والتحسر واللوم",
-       "arz": "أفعال ناقصة للاستنتاج والتحسر واللوم"
+       "en": "An interview with a meteorologist",
+       "ar": "حوار مع خبير أرصاد",
+       "arz": "حوار مع خبير أرصاد"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u3.l3",
+      "title": {
+       "en": "Coastal climate change and cities",
+       "ar": "تغير المناخ في المدن الساحلية",
+       "arz": "تغير المناخ في المدن الساحلية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u3.l4",
+      "title": {
+       "en": "Global climate",
+       "ar": "المناخ العالمي",
+       "arz": "المناخ العالمي"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u3.l5",
+      "title": {
+       "en": "How to help our environment",
+       "ar": "كيف نساعد بيئتنا",
+       "arz": "إزاي نساعد بيئتنا"
       },
       "questions": 3
      }
@@ -118,27 +199,54 @@
    {
     "id": "english.prep3.u4",
     "title": {
-     "en": "Marine life",
+     "en": "Marine Life",
      "ar": "الحياة البحرية",
      "arz": "الحياة البحرية"
     },
-    "lessonCount": 2,
+    "lessonCount": 5,
     "lessons": [
      {
       "id": "english.prep3.u4.l1",
       "title": {
-       "en": "Coral reefs and whales",
-       "ar": "الشعاب المرجانية والحيتان",
-       "arz": "الشعاب المرجانية والحيتان"
+       "en": "A colorful underwater city",
+       "ar": "مدينة ملوّنة تحت الماء",
+       "arz": "مدينة ملوّنة تحت المية"
       },
       "questions": 3
      },
      {
       "id": "english.prep3.u4.l2",
       "title": {
-       "en": "Adjectives and compound adjectives",
-       "ar": "الصفات والصفات المركبة",
-       "arz": "الصفات والصفات المركبة"
+       "en": "The ocean's gentle giants",
+       "ar": "عمالقة المحيط الهادئ",
+       "arz": "عمالقة المحيط الهاديين"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u4.l3",
+      "title": {
+       "en": "The underwater world",
+       "ar": "العالم تحت الماء",
+       "arz": "العالم تحت المية"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u4.l4",
+      "title": {
+       "en": "Into the depth of the ocean",
+       "ar": "إلى أعماق المحيط",
+       "arz": "لجوه أعماق المحيط"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u4.l5",
+      "title": {
+       "en": "Ocean legends and storytelling",
+       "ar": "أساطير البحر والحكي",
+       "arz": "حكايات البحر والحكي"
       },
       "questions": 3
      }
@@ -147,27 +255,54 @@
    {
     "id": "english.prep3.u5",
     "title": {
-     "en": "From muscles to mindset",
+     "en": "From Muscles to Mindset",
      "ar": "من العضلات إلى طريقة التفكير",
      "arz": "من العضلات لطريقة التفكير"
     },
-    "lessonCount": 2,
+    "lessonCount": 5,
     "lessons": [
      {
       "id": "english.prep3.u5.l1",
       "title": {
-       "en": "The changing workplace and causative verbs",
-       "ar": "مكان العمل المتغير والأفعال السببية",
-       "arz": "مكان العمل المتغير والأفعال السببية"
+       "en": "Discover your future!",
+       "ar": "اكتشف مستقبلك!",
+       "arz": "اكتشف مستقبلك!"
       },
       "questions": 3
      },
      {
       "id": "english.prep3.u5.l2",
       "title": {
-       "en": "Skills for a changing workforce",
-       "ar": "مهارات لقوة عمل متغيرة",
-       "arz": "مهارات لقوة عمل متغيرة"
+       "en": "Skills for the future",
+       "ar": "مهارات المستقبل",
+       "arz": "مهارات المستقبل"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u5.l3",
+      "title": {
+       "en": "The rapid change in technology",
+       "ar": "التغير السريع في التكنولوجيا",
+       "arz": "التغيير السريع في التكنولوجيا"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u5.l4",
+      "title": {
+       "en": "The power of human connection",
+       "ar": "قوة التواصل الإنساني",
+       "arz": "قوة التواصل بين الناس"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u5.l5",
+      "title": {
+       "en": "Life in the year 2050: my AI assistant",
+       "ar": "الحياة في عام 2050: مساعدي الذكي",
+       "arz": "الحياة سنة 2050: المساعد الذكي بتاعي"
       },
       "questions": 3
      }
@@ -176,27 +311,390 @@
    {
     "id": "english.prep3.u6",
     "title": {
-     "en": "Let us hang out",
+     "en": "Let's Hang Out!",
      "ar": "لنتقابل ونخرج معًا",
      "arz": "خلّينا نتقابل ونخرج"
     },
-    "lessonCount": 2,
+    "lessonCount": 5,
     "lessons": [
      {
       "id": "english.prep3.u6.l1",
       "title": {
-       "en": "Making and answering invitations",
-       "ar": "تقديم الدعوات والرد عليها",
-       "arz": "تقديم الدعوات والرد عليها"
+       "en": "An embarrassing moment",
+       "ar": "موقف محرج",
+       "arz": "موقف محرج"
       },
       "questions": 3
      },
      {
       "id": "english.prep3.u6.l2",
       "title": {
-       "en": "Reported questions",
-       "ar": "الأسئلة المنقولة",
-       "arz": "الأسئلة المنقولة"
+       "en": "The power of socializing",
+       "ar": "قوة التواصل الاجتماعي",
+       "arz": "قوة الاختلاط بالناس"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u6.l3",
+      "title": {
+       "en": "A beautiful day with friends",
+       "ar": "يوم جميل مع الأصدقاء",
+       "arz": "يوم حلو مع أصحابي"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u6.l4",
+      "title": {
+       "en": "Why hanging out matters",
+       "ar": "لماذا يهم الخروج مع الأصدقاء",
+       "arz": "ليه الخروجة مع الأصحاب مهمة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u6.l5",
+      "title": {
+       "en": "Tell the world what you saw!",
+       "ar": "أخبر العالم بما رأيت!",
+       "arz": "قول للعالم شفت إيه!"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "english.prep3.u7",
+    "title": {
+     "en": "At the Airport",
+     "ar": "في المطار",
+     "arz": "في المطار"
+    },
+    "lessonCount": 5,
+    "lessons": [
+     {
+      "id": "english.prep3.u7.l1",
+      "title": {
+       "en": "Airport adventures",
+       "ar": "مغامرات المطار",
+       "arz": "مغامرات في المطار"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u7.l2",
+      "title": {
+       "en": "Airport announcements",
+       "ar": "إعلانات المطار",
+       "arz": "إعلانات المطار"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u7.l3",
+      "title": {
+       "en": "Paris or Berlin?",
+       "ar": "باريس أم برلين؟",
+       "arz": "باريس ولا برلين؟"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u7.l4",
+      "title": {
+       "en": "A new experience",
+       "ar": "تجربة جديدة",
+       "arz": "تجربة جديدة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u7.l5",
+      "title": {
+       "en": "An expository essay",
+       "ar": "مقال تفسيري",
+       "arz": "مقال تفسيري"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "english.prep3.u8",
+    "title": {
+     "en": "A Journey Through Time",
+     "ar": "رحلة عبر الزمن",
+     "arz": "رحلة عبر الزمن"
+    },
+    "lessonCount": 5,
+    "lessons": [
+     {
+      "id": "english.prep3.u8.l1",
+      "title": {
+       "en": "The crossroads of civilizations",
+       "ar": "ملتقى الحضارات",
+       "arz": "ملتقى الحضارات"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u8.l2",
+      "title": {
+       "en": "I am Hammurabi, king of Babylon",
+       "ar": "أنا حمورابي ملك بابل",
+       "arz": "أنا حمورابي ملك بابل"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u8.l3",
+      "title": {
+       "en": "A tourist diary",
+       "ar": "يوميات سائح",
+       "arz": "يوميات سايح"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u8.l4",
+      "title": {
+       "en": "Ancient China: the middle kingdom",
+       "ar": "الصين القديمة: المملكة الوسطى",
+       "arz": "الصين القديمة: المملكة الوسطى"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u8.l5",
+      "title": {
+       "en": "A descriptive essay",
+       "ar": "مقال وصفي",
+       "arz": "مقال وصفي"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "english.prep3.u9",
+    "title": {
+     "en": "The Universe's Mysteries",
+     "ar": "أسرار الكون",
+     "arz": "أسرار الكون"
+    },
+    "lessonCount": 5,
+    "lessons": [
+     {
+      "id": "english.prep3.u9.l1",
+      "title": {
+       "en": "A journey to a black hole",
+       "ar": "رحلة إلى ثقب أسود",
+       "arz": "رحلة لثقب أسود"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u9.l2",
+      "title": {
+       "en": "Misconception",
+       "ar": "فهم خاطئ شائع",
+       "arz": "فهم غلط شائع"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u9.l3",
+      "title": {
+       "en": "The universe's mysteries",
+       "ar": "أسرار الكون",
+       "arz": "أسرار الكون"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u9.l4",
+      "title": {
+       "en": "The mystery of black holes",
+       "ar": "لغز الثقوب السوداء",
+       "arz": "لغز الثقوب السوداء"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u9.l5",
+      "title": {
+       "en": "A mystery story: how to write",
+       "ar": "قصة غموض: كيف نكتبها",
+       "arz": "حكاية غموض: نكتبها إزاي"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "english.prep3.u10",
+    "title": {
+     "en": "Peoples' Hospitality and Kindness",
+     "ar": "كرم الناس ولطفهم",
+     "arz": "كرم الناس وطيبتهم"
+    },
+    "lessonCount": 5,
+    "lessons": [
+     {
+      "id": "english.prep3.u10.l1",
+      "title": {
+       "en": "Expressions of kindness around the world",
+       "ar": "صور اللطف حول العالم",
+       "arz": "صور الطيبة حول العالم"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u10.l2",
+      "title": {
+       "en": "Hospitality stories",
+       "ar": "حكايات الضيافة",
+       "arz": "حكايات الضيافة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u10.l3",
+      "title": {
+       "en": "A kind stranger",
+       "ar": "غريب طيب",
+       "arz": "غريب طيب"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u10.l4",
+      "title": {
+       "en": "Welcoming strangers",
+       "ar": "استقبال الغرباء",
+       "arz": "استقبال الغرباء"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u10.l5",
+      "title": {
+       "en": "A diary",
+       "ar": "يوميات",
+       "arz": "يوميات"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "english.prep3.u11",
+    "title": {
+     "en": "Literature",
+     "ar": "الأدب",
+     "arz": "الأدب"
+    },
+    "lessonCount": 5,
+    "lessons": [
+     {
+      "id": "english.prep3.u11.l1",
+      "title": {
+       "en": "The many kinds of literature",
+       "ar": "أنواع الأدب",
+       "arz": "أنواع الأدب"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u11.l2",
+      "title": {
+       "en": "Voices in literature",
+       "ar": "الأصوات في الأدب",
+       "arz": "الأصوات في الأدب"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u11.l3",
+      "title": {
+       "en": "Comparing works",
+       "ar": "مقارنة الأعمال",
+       "arz": "مقارنة الأعمال"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u11.l4",
+      "title": {
+       "en": "The joy of poetry",
+       "ar": "متعة الشعر",
+       "arz": "متعة الشعر"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u11.l5",
+      "title": {
+       "en": "My first poem",
+       "ar": "قصيدتي الأولى",
+       "arz": "قصيدتي الأولى"
+      },
+      "questions": 3
+     }
+    ]
+   },
+   {
+    "id": "english.prep3.u12",
+    "title": {
+     "en": "University Life",
+     "ar": "الحياة الجامعية",
+     "arz": "الحياة الجامعية"
+    },
+    "lessonCount": 5,
+    "lessons": [
+     {
+      "id": "english.prep3.u12.l1",
+      "title": {
+       "en": "How should secondary students choose their universities?",
+       "ar": "كيف يختار طلاب الثانوية جامعاتهم؟",
+       "arz": "طلبة الثانوي يختاروا جامعاتهم إزاي؟"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u12.l2",
+      "title": {
+       "en": "Apprenticeships",
+       "ar": "التدريب المهني",
+       "arz": "التدريب المهني"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u12.l3",
+      "title": {
+       "en": "University life vs school life",
+       "ar": "الحياة الجامعية مقابل حياة المدرسة",
+       "arz": "حياة الجامعة قصاد حياة المدرسة"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u12.l4",
+      "title": {
+       "en": "Real paths, real passions",
+       "ar": "مسارات حقيقية وشغف حقيقي",
+       "arz": "مسارات حقيقية وشغف حقيقي"
+      },
+      "questions": 3
+     },
+     {
+      "id": "english.prep3.u12.l5",
+      "title": {
+       "en": "Writing a biography",
+       "ar": "كتابة سيرة",
+       "arz": "كتابة سيرة"
       },
       "questions": 3
      }
@@ -206,18 +704,8 @@
  },
  "missing": [
   {
-   "item": "Term 1, lessons 3, 4 and 5 of each of the six units (18 lessons)",
-   "why": "read on the pages and not yet authored",
-   "status": "named gap; not covered by this pack"
-  },
-  {
-   "item": "Term 2 in full: units 7 to 12, 30 lessons",
-   "why": "read on the pages and not yet authored",
-   "status": "named gap; not covered by this pack"
-  },
-  {
-   "item": "the novel, chapters 1 to 12 with the chapter questions printed for each",
-   "why": "read on the pages and not yet authored",
+   "item": "the novel, chapters 1 to 12, with the chapter questions printed for each",
+   "why": "read on the pages and not authored",
    "status": "named gap; not covered by this pack"
   },
   {
@@ -236,8 +724,8 @@
   "the per-page read record kept while reading, under sec3/notes/"
  ],
  "needsVerification": [
-  "the mapping of the 12 topic-level lessons onto the book 60 lessons has not been verified lesson by lesson",
   "the listening lessons depend on recordings that are not in the PDF",
+  "the novel section has not been authored",
   "the English and Egyptian Arabic renderings of the terminology are ours and need a language review",
   "a qualified teacher has not reviewed the pack"
  ],
@@ -247,7 +735,7 @@
  "teacherReviewNote": "no qualified teacher has reviewed this pack",
  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
- "scopeSummaryAr": "الإنجليزي للصف الثالث الثانوي. الكتاب يجمع الترمين: الترم الأول (الوحدات ١-٦) والترم الثاني (الوحدات ٧-١٢)، ٦٠ درسًا، وأربعة مراجعات، ورواية «الكونت دي مونت كريستو» في اثني عشر فصلًا. هذه الحزمة تضم ١٢ درسًا موضوعيًا من موضوعات الترم الأول فقط.",
+ "scopeSummaryAr": "الإنجليزي للصف الثالث الثانوي، الكتاب كامل: الترم الأول الوحدات ١-٦ والترم الثاني الوحدات ٧-١٢، ستون درسًا، خمسة دروس في كل وحدة، بالترتيب الذي يطبعه الكتاب. وكل درس يتبع موضوع الدرس وقاعدته كما تطبعها صفحات الكتاب: المضارع التام البسيط والمستمر، والكلام المنقول من عبارات وأوامر، وأفعال الاستنتاج والتحسر، والصفات والصفات المركبة، وصيغة التسبيب، والأسئلة المنقولة، والمعلوم والمجهول، والمصدر والاسم المشتق، وضمائر الوصل، والمقارنة، وأسئلة الذيول. وكل النصوص والأسئلة من عندنا، ولا ننقل نصًا من الكتاب. أما قسم الرواية والمراجعات الأربع فقد قرئ ويُذكر هنا أنه لم يُؤلف.",
  "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
  "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
  "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
