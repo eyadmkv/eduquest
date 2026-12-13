@@ -107,7 +107,7 @@ A pack is a folder with five JSON files: `manifest.json`, `subjects.json`, `unit
 - **CI, `Android` workflow:** on every push to `main` and every pull request, it runs `:app:assembleDebug`, `:app:testDebugUnitTest`, `:app:lintDebug` and `:app:assembleRelease`, then uploads the captures and reports. The workflow file is `.github/workflows/android.yml`.
 - **CI, `Release` workflow:** runs when `app/build.gradle.kts` changes on `main`, builds the release APK, and publishes it as a GitHub release asset.
 - **Published build:** release `v1.0.5`, asset `eduquest-v1.0.5.apk`, 6,822,090 bytes, SHA-256 `6b871fb46c34b3fed674a43f14eb9ad426aaf2712fd51a9b84b4472358f5dcc5`, signed with the release key, built from `82a34f3` and published 13 December 2026. Download: https://github.com/eyadmkv/eduquest/releases/download/v1.0.5/eduquest-v1.0.5.apk. It installs on a device; it is not a Play upload.
-- **What CI does not do:** there is no emulator and no device in the build environment, so instrumented tests, a real TalkBack pass, process-recreation testing and performance profiling have not run. `TEST_RESULTS.md` records this without softening it.
+- **What CI does not do:** the `device` job runs the instrumented tests and the screenshot walk on an API 30 emulator, and it passed on this commit. What CI cannot do is stand in for a handset: no physical device, no spoken TalkBack pass, no process-recreation test and no performance profiling have run. `TEST_RESULTS.md` records this without softening it.
 
 ## 10. Privacy and security
 
@@ -123,6 +123,7 @@ A pack is a folder with five JSON files: `manifest.json`, `subjects.json`, `unit
 1. Content is draft, covers three grades, and has declared gaps. The app surfaces this rather than hiding it.
 2. Rewards are active, but the values are the owner's first policy and have not been playtested with students.
 3. The challenge flow is implemented and covered by tests, but its timing behaviour has never been observed on a real device.
-4. No instrumented or device test has run. Accessibility is verified at the semantics-tree level only.
-5. The release APK is debug-signed. A real upload key is the one thing needed before Google Play.
-6. Two places still read `EDUQUEST`: the `publisher` field in all 18 pack manifests, and the heading of `README.md`. Neither is visible on a phone screen, and both are recorded in `FINAL_SUBMISSION_CHECKLIST.md`.
+4. No physical device has run the app and no spoken TalkBack pass exists. Accessibility is verified at the semantics-tree level, and five instrumented tests run on an API 30 emulator in CI.
+5. The APK is signed with the project's own release certificate (`CN=Eyad Mohammed, O=eyadmkv`, SHA-256 `D76BAEEF…3EF64F4F`), not the Android debug key. It is not a Play upload; Play would take this key or Play App Signing.
+6. Two places still read `EDUQUEST`: the `publisher` field in all 30 pack manifests, and the heading of `README.md`. Neither is visible on a phone screen, and both are recorded in `FINAL_SUBMISSION_CHECKLIST.md`.
+7. No audio, video or maps, and no cloud sync or backup. `PROJECT_OVERVIEW.md` section 8 states those as the next phase rather than leaving them to be discovered.

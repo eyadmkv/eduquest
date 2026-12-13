@@ -19,6 +19,8 @@ Every manifest carries `"contentReviewStatus": "draft"` and `"license": "UNCONFI
 
 ## 2. What is installed
 
+Every pack was written against the 2026/2027 Ministry of Education book named in its own manifest, at the pages its `notes` record as read. The teaching text, tasks and questions are original; no book prose is reproduced. Every lesson is a draft, no qualified teacher has reviewed any of it, and every pack's licence reads `UNCONFIRMED`.
+
 **Grade 11 (`secondary-2`), ten subjects.** Each pack id is `secondary-2-` followed by the id in brackets in the first column.
 
 ::: {.packs}

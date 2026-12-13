@@ -122,15 +122,17 @@ Every pack carries all three languages for its text (`en`, `ar`, `arz`), is mark
 
 Kotlin, Jetpack Compose, Material 3, Room, Kotlin coroutines and Flow, single-activity navigation, Gradle with the Android Gradle Plugin. `applicationId com.eyadmkv.eduquest`, `minSdk 30`, `targetSdk 35`, `compileSdk 35`, version **1.0.5 (versionCode 8)**. The app's own code uses no network permission and core learning needs no connection. `TECHNICAL_OVERVIEW.md` has the detail.
 
-## 8. What the app does not have
+## 8. What the app does not have, and what comes next
 
 Stated here so that no submission document implies otherwise:
 
-- No accounts, no cloud sync, no leaderboards, no social features, no advertising, no analytics.
-- No audio narration, and no illustration set beyond subject glyphs and one fraction image.
-- No teacher, parent or administrator roles.
-- The content is draft, unreviewed by teachers, and has declared gaps in all three grades (see `CONTENT_AND_IP_STATUS.md`). It covers three grades out of the twelve in the Egyptian system.
+- **No accounts and no roles, by design.** The app is built for one learner on one device: no sign-in, no profile to create, and no teacher, parent or administrator role, because the loop it serves (read a lesson, answer, see what went wrong, keep the record) needs none of them. That is also why it works for a student in Minya on a connection that comes and goes: nothing in the loop waits for a server.
+- **No cloud.** The learning record lives in a local Room database on the device, sized to the installed content, and it stays there. There is no sync and no backup path in this build.
+- **No audio, no video, no maps.** Text and questions only. The visual set is subject glyphs drawn in code plus one illustration, the fraction figure inside the demonstration pack.
+- **The content is draft, written against named books.** Every pack declares the 2026/2027 Ministry of Education textbook it was built on, the pages that were read and what could not be read; no qualified teacher has reviewed any of it, and every pack's licence reads `UNCONFIRMED`. It covers three grades of the twelve in the Egyptian system.
 - No physical-device pass and no spoken TalkBack pass have been performed by the project. The instrumented tests do run: 5 of them, on an API 30 emulator, in the CI `device` job, and they save screenshots. Everything else this folder says about behaviour is verified by the JVM suite and by CI, not by a phone in someone's hand.
+
+**The next phase, named rather than left to be discovered.** Two things are deliberately outside this build: illustration and narration inside the packs, and a cloud path that would carry the learning record between devices. Both are the next phase of the work, not omissions found late. Everything above is what the app does today.
 
 ## 9. Competition framing
 

@@ -117,13 +117,13 @@ The form is filled and uploaded in one sitting. The upload limit recorded from t
 
 | # | File name | Contents | State | Size |
 | --- | --- | --- | --- | --- |
-| 1 | `01-ملف-المشروع.pdf` (project file) | Overview, problem and innovation, competitor analysis, technical overview, content and IP status, test results. Carries the version, the SHA-256, the download address and the repository address. | Built | 34 pages, 1,090,448 bytes |
+| 1 | `01-ملف-المشروع.pdf` (project file) | Overview, problem and innovation, competitor analysis, technical overview, content and IP status, test results. Carries the version, the SHA-256, the download address and the repository address. | Built | 34 pages, 1,102,880 bytes |
 | 2 | `02-بيان-المساهمة-والإفصاح.pdf` (contribution and disclosure) | Applicant contribution record and AI disclosure. | Built, with open placeholders | 9 pages, 269,651 bytes |
 | 3 | `03-بيان-حقوق-الملكية-الفكرية.pdf` (IP rights statement) | The IP statement to bring to the interview, with a declaration for the applicant to sign. | Built, awaiting signature | 3 pages, 130,614 bytes |
 | 4 | `04-فيديو-العرض.mp4` (demo video) | The demonstration, three minutes at most. | Not recorded | Estimated 90 MB at 4 Mbps, or 55 MB at 720p |
 | 5 | (optional) `05-لقطات-الشاشة.png` (screenshots) | Screens for visual support, if wanted. | Unused | Small |
 
-**Total:** the three documents are 1,490,713 bytes (about 1.3 MB). With the estimated video the total is about 151 MB, inside the per-file limit.
+**Total:** the three documents are 1,503,145 bytes (about 1.3 MB). With the estimated video the total is about 151 MB, inside the per-file limit.
 
 **Three notes on the package:**
 
