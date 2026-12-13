@@ -492,4 +492,18 @@
     <string name="challenge_locked_go">روح للوحدة</string>
     <string name="challenge_mastery_locked_headline">الإتقان بيفتح بعد الدروس</string>
     <string name="challenge_mastery_locked_body">الموضوع مش بيتفحص غير لما تخلص دروسه، عشان التحدي يعتمد عليها كلها.</string>
+    <!-- البروفايل: الاسم والصورة اللي في كارت «عن التطبيق»، يتغيّروا. -->
+    <string name="profile_edit_title">بروفايلك</string>
+    <string name="profile_edit_subtitle">الاسم والصورة اللي في الكارت ده بتوعك، غيّرهم زي ما تحب.</string>
+    <string name="profile_name_label">الاسم</string>
+    <string name="profile_name_placeholder">اسمك</string>
+    <string name="profile_photo_change">غيّر الصورة</string>
+    <string name="profile_photo_remove">شيل الصورة</string>
+    <string name="profile_save">حفظ</string>
+    <string name="cd_edit_profile">عدّل اسمك وصورتك</string>
+    <string name="profile_photo_failed">الصورة دي مقدرناش نقراها. جرّب صورة تانية.</string>
+
+    <!-- السطر الوحيد فوق الشاشة لما مفيش نت. -->
+    <string name="offline_strip">مفيش نت. كل حاجة هنا شغالة عادي، وتقدّمك محفوظ على الجهاز ده.</string>
+    <string name="settings_reset_done">سجل التعلّم اتمسح.</string>
 </resources>

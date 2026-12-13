@@ -5,6 +5,8 @@ import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.systemBars
 import androidx.compose.foundation.layout.windowInsetsPadding
@@ -28,6 +30,8 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -49,22 +53,17 @@ import com.eyadmkv.eduquest.core.designsystem.theme.numericStyle
 import com.eyadmkv.eduquest.ui.component.AppIcons
 
 /**
- * The portrait on the About card, or null to draw the monogram instead. Kept as one nullable
- * constant so the fallback is a real code path rather than dead weight: clear it and the card
- * shows the initials.
- */
-private val AboutPortrait: Int? = R.drawable.about_portrait
-
-/**
  * Who made this and what it is.
  *
  * The credit and the honesty belong on the same screen: the person who built the app is also the
  * person telling you that the lessons are a sample, not a syllabus.
  */
 @Composable
-fun AboutScreen(onBack: () -> Unit) {
+fun AboutScreen(profileStore: com.eyadmkv.eduquest.data.profile.ProfileStore, onBack: () -> Unit) {
     val context = LocalContext.current
     val portfolioUrl = stringResource(R.string.about_portfolio_url)
+    val profile by profileStore.profile.collectAsStateWithLifecycle()
+    val profileGate = com.eyadmkv.eduquest.core.designsystem.component.rememberSheetGate()
 
     LazyColumn(
         modifier = Modifier
@@ -89,36 +88,22 @@ fun AboutScreen(onBack: () -> Unit) {
 
         item {
             EduCard(elevated = true) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Box(
-                        Modifier
-                            .size(60.dp)
-                            .clip(CircleShape)
-                            .background(MaterialTheme.colorScheme.primaryContainer),
-                        contentAlignment = Alignment.Center,
-                    ) {
-                        val portrait = AboutPortrait
-                        if (portrait != null) {
-                            Image(
-                                painter = painterResource(portrait),
-                                contentDescription = stringResource(R.string.about_portrait_cd),
-                                contentScale = ContentScale.Crop,
-                                modifier = Modifier.fillMaxSize(),
-                            )
-                        } else {
-                            // The fallback, not a placeholder: with no picture set the card still
-                            // says who made the app.
-                            Text(
-                                stringResource(R.string.about_monogram),
-                                style = numericStyle(20, EduQuestTheme.isArabic),
-                                color = MaterialTheme.colorScheme.onPrimaryContainer,
-                            )
-                        }
-                    }
+                // The name and the picture are the learner's, so the row that shows them is the
+                // row that edits them: the card is the profile, not a caption about one.
+                Row(
+                    Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(Radius.card))
+                        .clickable(onClick = { profileGate.show() })
+                        .semantics(mergeDescendants = true) {}
+                        .padding(vertical = Space.xs),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Avatar(photoPath = profile.photoPath, size = 60.dp)
                     Spacer(Modifier.width(Space.md))
-                    Column {
+                    Column(Modifier.weight(1f)) {
                         Text(
-                            stringResource(R.string.about_maker_name),
+                            profile.displayName ?: stringResource(R.string.about_maker_name),
                             style = MaterialTheme.typography.displaySmall,
                             color = MaterialTheme.colorScheme.onSurface,
                         )
@@ -129,6 +114,12 @@ fun AboutScreen(onBack: () -> Unit) {
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                         )
                     }
+                    Icon(
+                        AppIcons.ChevronEnd,
+                        contentDescription = stringResource(R.string.cd_edit_profile),
+                        tint = MaterialTheme.colorScheme.outline,
+                        modifier = Modifier.size(18.dp),
+                    )
                 }
                 Spacer(Modifier.height(Space.md))
                 Text(
@@ -183,6 +174,14 @@ fun AboutScreen(onBack: () -> Unit) {
                 )
             }
         }
+    }
+
+    if (profileGate.visible) {
+        ProfileSheet(
+            store = profileStore,
+            profile = profile,
+            onDismiss = { profileGate.hide() },
+        )
     }
 }
 

@@ -3,7 +3,13 @@ package com.eyadmkv.eduquest.core.designsystem.theme
 import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.Easing
 import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.FiniteAnimationSpec
 import androidx.compose.animation.core.LinearOutSlowInEasing
+import androidx.compose.animation.core.VisibilityThreshold
+import androidx.compose.animation.core.snap
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.ui.unit.IntOffset
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Shapes
 import androidx.compose.ui.unit.Dp
@@ -61,6 +67,36 @@ object Motion {
 
     /** Page-to-page: small horizontal push, no shared-element theatre. */
     const val ScreenSlide = 24
+
+    /**
+     * Springs, for anything that can be interrupted.
+     *
+     * Position and scale run on springs because a spring keeps its velocity: pressing back
+     * mid-push, or catching a sheet while it settles, carries on from where the finger left it
+     * instead of restarting. Opacity stays on the eased durations above, because a spring on
+     * alpha alone reads as a flicker.
+     */
+    val SlideSpring: FiniteAnimationSpec<IntOffset> = spring(
+        dampingRatio = 0.9f,
+        stiffness = 450f,
+        visibilityThreshold = IntOffset.VisibilityThreshold,
+    )
+
+    /** A whole screen changing size. */
+    val ScaleSpring: FiniteAnimationSpec<Float> = spring(dampingRatio = 0.85f, stiffness = 420f)
+
+    /** Something reacting to a finger: snappy, with a touch of bounce on release. */
+    val PressSpring: FiniteAnimationSpec<Float> = spring(dampingRatio = 0.55f, stiffness = 900f)
+
+    /** The same springs, collapsed to a cut when the system asks for no motion. */
+    fun slide(motionEnabled: Boolean): FiniteAnimationSpec<IntOffset> =
+        if (motionEnabled) SlideSpring else snap()
+
+    fun scale(motionEnabled: Boolean): FiniteAnimationSpec<Float> =
+        if (motionEnabled) ScaleSpring else snap()
+
+    /** Where a pressed control settles. Small on purpose: a control that shrinks away is a toy. */
+    const val PressedScale = 0.97f
 }
 
 /**

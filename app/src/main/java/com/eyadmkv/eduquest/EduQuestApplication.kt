@@ -48,6 +48,9 @@ class AppContainer(
         ProgressRepository(database.progressDao(), database.contentDao(), clock)
     }
 
+    /** The name and picture on the About card. Not learning data, so not in the database. */
+    val profileStore by lazy { com.eyadmkv.eduquest.data.profile.ProfileStore(application) }
+
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
     private val _contentReady = MutableStateFlow(false)

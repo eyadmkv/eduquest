@@ -489,4 +489,18 @@
     <string name="challenge_locked_go">انتقل إلى الوحدة</string>
     <string name="challenge_mastery_locked_headline">يُفتح الإتقان بعد الدروس</string>
     <string name="challenge_mastery_locked_body">لا يُفحص الموضوع إلا بعد إنهاء دروسه، حتى يستند التحدي إليها كلها.</string>
+    <!-- الملف: الاسم والصورة في بطاقة «عن التطبيق»، قابلان للتعديل. -->
+    <string name="profile_edit_title">ملفك</string>
+    <string name="profile_edit_subtitle">الاسم والصورة في هذه البطاقة لك، تغيّرهما متى شئت.</string>
+    <string name="profile_name_label">الاسم</string>
+    <string name="profile_name_placeholder">اسمك</string>
+    <string name="profile_photo_change">تغيير الصورة</string>
+    <string name="profile_photo_remove">إزالة الصورة</string>
+    <string name="profile_save">حفظ</string>
+    <string name="cd_edit_profile">تعديل اسمك وصورتك</string>
+    <string name="profile_photo_failed">تعذّرت قراءة هذه الصورة. جرّب صورة أخرى.</string>
+
+    <!-- السطر الوحيد أعلى الشاشة عندما لا يكون هناك اتصال. -->
+    <string name="offline_strip">لا يوجد اتصال بالإنترنت. كل ما هنا يعمل كما هو، وتقدّمك محفوظ على هذا الجهاز.</string>
+    <string name="settings_reset_done">تم حذف سجل التعلّم.</string>
 </resources>

@@ -2,10 +2,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!--
-        EDUQUEST declares no permissions. The core learning experience is fully offline,
-        there is no analytics, advertising, account, or network component, and no learner
-        data leaves the device.
+        One permission, and it is not a network permission: ACCESS_NETWORK_STATE only lets the
+        app read whether the device currently has a connection, so it can say so in one line at
+        the top of the shell. The core learning experience is fully offline, there is no
+        analytics, advertising, account or network component, no request is ever made, and no
+        learner data leaves the device.
     -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
     <application
         android:name=".EduQuestApplication"

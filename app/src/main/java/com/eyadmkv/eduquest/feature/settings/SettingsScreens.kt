@@ -46,6 +46,7 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.launch
 import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EduCard
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
@@ -73,8 +74,12 @@ fun SettingsScreen(
     onPreferencesChanged: () -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
-    var showReset by remember { mutableStateOf(false) }
-    var showStageSheet by remember { mutableStateOf(false) }
+    // A gate, not a bare flag: the tap that dismisses a sheet cannot also open the next one.
+    val stageGate = com.eyadmkv.eduquest.core.designsystem.component.rememberSheetGate()
+    val resetGate = com.eyadmkv.eduquest.core.designsystem.component.rememberSheetGate()
+    val snackbarHostState = remember { androidx.compose.material3.SnackbarHostState() }
+    val resetDoneMessage = stringResource(R.string.settings_reset_done)
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
 
     if (state.hasError) {
         com.eyadmkv.eduquest.core.designsystem.component.ErrorState(
@@ -93,6 +98,7 @@ fun SettingsScreen(
         return
     }
 
+    Box(Modifier.fillMaxSize()) {
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
         contentPadding = PaddingValues(
@@ -144,7 +150,7 @@ fun SettingsScreen(
                     title = stringResource(R.string.settings_stage),
                     supporting = stageAndGrade(state),
                     chevron = true,
-                    onClick = { showStageSheet = true },
+                    onClick = { stageGate.show() },
                 )
                 if (state.availableSubjects.isNotEmpty()) {
                     Hairline()
@@ -204,7 +210,7 @@ fun SettingsScreen(
                     supporting = null,
                     tint = MaterialTheme.colorScheme.error,
                     chevron = true,
-                    onClick = { showReset = true },
+                    onClick = { resetGate.show() },
                 )
             }
         }
@@ -222,12 +228,17 @@ fun SettingsScreen(
             }
         }
     }
+        com.eyadmkv.eduquest.core.designsystem.component.EduSnackbarHost(
+            snackbarHostState,
+            Modifier.align(Alignment.BottomCenter).padding(bottom = Space.lg),
+        )
+    }
 
-    if (showStageSheet) {
+    if (stageGate.visible) {
         @OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
         com.eyadmkv.eduquest.core.designsystem.component.EduPickerSheet(
             title = stringResource(R.string.settings_stage),
-            onDismiss = { showStageSheet = false },
+            onDismiss = { stageGate.hide() },
         ) {
             state.stages.forEach { stage ->
                 val stageSelected = stage.id == state.stageId
@@ -248,32 +259,28 @@ fun SettingsScreen(
                     onClick = {
                         viewModel.setStageAndGrade(grade.stageId, grade.id)
                         onPreferencesChanged()
-                        showStageSheet = false
+                        stageGate.hide()
                     },
                 )
             }
         }
     }
 
-    if (showReset) {
-        AlertDialog(
-            onDismissRequest = { showReset = false },
-            title = { Text(stringResource(R.string.settings_reset_title)) },
-            text = { Text(stringResource(R.string.settings_reset_body)) },
-            confirmButton = {
-                TextButton(onClick = {
-                    viewModel.resetLearningData()
-                    showReset = false
-                    onPreferencesChanged()
-                }) {
-                    Text(stringResource(R.string.settings_reset_confirm), color = MaterialTheme.colorScheme.error)
-                }
+    if (resetGate.visible) {
+        com.eyadmkv.eduquest.core.designsystem.component.EduConfirmSheet(
+            title = stringResource(R.string.settings_reset_title),
+            body = stringResource(R.string.settings_reset_body),
+            confirmLabel = stringResource(R.string.settings_reset_confirm),
+            cancelLabel = stringResource(R.string.common_cancel),
+            onConfirm = {
+                resetGate.hide()
+                viewModel.resetLearningData()
+                onPreferencesChanged()
+                // The record is gone; saying so once is the difference between a delete and a
+                // screen that merely looks emptier than before.
+                scope.launch { snackbarHostState.showSnackbar(resetDoneMessage) }
             },
-            dismissButton = {
-                TextButton(onClick = { showReset = false }) {
-                    Text(stringResource(R.string.common_cancel))
-                }
-            },
+            onDismiss = { resetGate.hide() },
         )
     }
 }
@@ -440,23 +447,18 @@ fun ContentPacksScreen(
         }
 
         pendingRemoval?.let { packId ->
-            AlertDialog(
-                onDismissRequest = { pendingRemoval = null },
-                title = { Text(stringResource(R.string.packs_remove_title)) },
-                text = { Text(stringResource(R.string.packs_remove_body)) },
-                confirmButton = {
-                    TextButton(onClick = {
-                        viewModel.removePack(packId)
-                        pendingRemoval = null
-                    }) {
-                        Text(stringResource(R.string.packs_remove), color = MaterialTheme.colorScheme.error)
-                    }
+            // Removing a pack deletes its lessons from the device, so it asks in the app's own
+            // shape: a sheet, a red action, and a cancel that is just as easy to reach.
+            com.eyadmkv.eduquest.core.designsystem.component.EduConfirmSheet(
+                title = stringResource(R.string.packs_remove_title),
+                body = stringResource(R.string.packs_remove_body),
+                confirmLabel = stringResource(R.string.packs_remove),
+                cancelLabel = stringResource(R.string.common_cancel),
+                onConfirm = {
+                    viewModel.removePack(packId)
+                    pendingRemoval = null
                 },
-                dismissButton = {
-                    TextButton(onClick = { pendingRemoval = null }) {
-                        Text(stringResource(R.string.common_cancel))
-                    }
-                },
+                onDismiss = { pendingRemoval = null },
             )
         }
     }
@@ -490,14 +492,18 @@ private fun PackCard(
             when {
                 // Honest, not silent: these rows were written by an older content layout and only
                 // the original pack file can produce correct ones.
-                needsReimport -> androidx.compose.foundation.layout.Box(
-                    Modifier.testTag("pack-badge-reimport"),
+                needsReimport -> com.eyadmkv.eduquest.core.designsystem.component.EduTooltip(
+                    text = stringResource(R.string.packs_reimport_body),
                 ) {
-                    Badge(
-                        stringResource(R.string.packs_reimport_badge),
-                        MaterialTheme.colorScheme.errorContainer,
-                        MaterialTheme.colorScheme.onErrorContainer,
-                    )
+                    androidx.compose.foundation.layout.Box(
+                        Modifier.testTag("pack-badge-reimport"),
+                    ) {
+                        Badge(
+                            stringResource(R.string.packs_reimport_badge),
+                            MaterialTheme.colorScheme.errorContainer,
+                            MaterialTheme.colorScheme.onErrorContainer,
+                        )
+                    }
                 }
                 pack.isSample -> Badge(
                     stringResource(R.string.packs_sample_badge),

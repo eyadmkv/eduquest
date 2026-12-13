@@ -30,8 +30,14 @@ import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.EnterTransition
 import androidx.compose.animation.ExitTransition
 import androidx.compose.animation.scaleIn
-import com.eyadmkv.eduquest.core.designsystem.theme.NavMotion
 import com.eyadmkv.eduquest.core.designsystem.theme.Motion
+import com.eyadmkv.eduquest.core.designsystem.theme.NavMotion
+import com.eyadmkv.eduquest.core.designsystem.theme.pressScale
+import com.eyadmkv.eduquest.core.net.OfflineStrip
+import com.eyadmkv.eduquest.core.net.rememberOnline
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
@@ -311,7 +317,10 @@ fun EduQuestApp(container: AppContainer) {
             }
 
             composable(Routes.ABOUT) {
-                com.eyadmkv.eduquest.feature.about.AboutScreen(onBack = { navController.popBackStack() })
+                com.eyadmkv.eduquest.feature.about.AboutScreen(
+                    profileStore = container.profileStore,
+                    onBack = { navController.popBackStack() },
+                )
             }
 
             composable(Routes.PACKS) {
@@ -341,7 +350,12 @@ private fun MainShell(
         MainDestination(Routes.SETTINGS, R.string.nav_settings, AppIcons.Settings),
     )
     val backStackEntry by navController.currentBackStackEntryAsState()
+    val online = rememberOnline()
+    val haptic = LocalHapticFeedback.current
     Scaffold(
+        // Only when there is no connection, and only for as long as that lasts: the strip is the
+        // Scaffold's top bar rather than an overlay, so the page below it is never covered.
+        topBar = { OfflineStrip(visible = !online) },
         bottomBar = {
             // The bar takes its own height at the default scale and grows for the wrapped labels
             // at large text, so nothing is clipped and nothing disappears.
@@ -362,10 +376,16 @@ private fun MainShell(
                 destinations.forEach { destination ->
                     val selected = backStackEntry?.destination?.hierarchy?.any { it.route == destination.route } == true ||
                         currentRoute == destination.route
+                    val interaction = androidx.compose.runtime.remember { MutableInteractionSource() }
                     NavigationBarItem(
                         selected = selected,
+                        interactionSource = interaction,
+                        modifier = Modifier.pressScale(interaction, pressedScale = 0.94f),
                         onClick = {
                             if (!selected) {
+                                // The bar is the one control a thumb finds without looking, so a
+                                // tab change is confirmed in the hand as well as on the screen.
+                                haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                                 navController.navigate(destination.route) {
                                     popUpTo(navController.graph.findStartDestination().id) { saveState = true }
                                     launchSingleTop = true
@@ -464,8 +484,9 @@ private fun isTabSwitch(
 private fun sharedAxisIn(motionEnabled: Boolean, forward: Boolean, rtl: Boolean): EnterTransition {
     val sign = if (forward == !rtl) 1f else -1f
     val ms = NavMotion.scaled(NavMotion.SharedAxisMs, motionEnabled)
+    // Position runs on a spring so an interrupted push keeps its velocity; only the fade is timed.
     return fadeIn(tween(ms, easing = NavMotion.EmphasizedDecelerate)) +
-        slideInHorizontally(tween(ms, easing = NavMotion.EmphasizedDecelerate)) { offset -> (offset * sign).toInt() }
+        slideInHorizontally(Motion.slide(motionEnabled)) { offset -> (offset * sign).toInt() }
 }
 
 private fun sharedAxisOut(motionEnabled: Boolean, forward: Boolean, rtl: Boolean): ExitTransition {
@@ -473,7 +494,7 @@ private fun sharedAxisOut(motionEnabled: Boolean, forward: Boolean, rtl: Boolean
     val ms = NavMotion.scaled(NavMotion.SharedAxisMs, motionEnabled)
     val travel = NavMotion.OutgoingTravel
     return fadeOut(tween(ms, easing = NavMotion.EmphasizedAccelerate)) +
-        slideOutHorizontally(tween(ms, easing = NavMotion.EmphasizedAccelerate)) { offset ->
+        slideOutHorizontally(Motion.slide(motionEnabled)) { offset ->
             (-offset * travel * sign).toInt()
         }
 }

@@ -446,4 +446,18 @@
     <string name="challenge_locked_go">Go to the unit</string>
     <string name="challenge_mastery_locked_headline">Mastery opens after the lessons</string>
     <string name="challenge_mastery_locked_body">A topic is only checked once you have finished its lessons, so the challenge can draw on all of them.</string>
+    <!-- Profile: the name and picture on the About card, editable. -->
+    <string name="profile_edit_title">Your profile</string>
+    <string name="profile_edit_subtitle">The name and the picture on this card are yours to change.</string>
+    <string name="profile_name_label">Name</string>
+    <string name="profile_name_placeholder">Your name</string>
+    <string name="profile_photo_change">Change picture</string>
+    <string name="profile_photo_remove">Remove picture</string>
+    <string name="profile_save">Save</string>
+    <string name="cd_edit_profile">Edit your name and picture</string>
+    <string name="profile_photo_failed">That picture could not be read. Try another one.</string>
+
+    <!-- The one line at the top of the shell while the device has no connection. -->
+    <string name="offline_strip">You are offline. Everything here still works, and your progress is saved on this device.</string>
+    <string name="settings_reset_done">Learning record deleted.</string>
 </resources>
