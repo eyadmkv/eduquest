@@ -131,6 +131,24 @@ class OnDeviceScreensTest {
      * of the top of a list cannot answer that, so these are taken at the end of the scroll, where
      * the last row either clears the bar or does not.
      */
+    /**
+     * Swipes back to the top of the list and captures it there.
+     *
+     * The top of the home was captured straight after the content wait and arrived as the loading
+     * skeleton twice, while the bottom of the same screen, taken moments later, was fully drawn.
+     * So the top picture is taken after the list has demonstrably loaded, coming back up to it.
+     */
+    private fun scrollToTopAndCapture(name: String) {
+        repeat(8) {
+            runCatching {
+                compose.onAllNodes(androidx.compose.ui.test.hasScrollAction())[0]
+                    .performTouchInput { swipeDown() }
+            }
+            compose.waitForIdle()
+        }
+        capture(name)
+    }
+
     private fun scrollToEndAndCapture(name: String) {
         // Swipes, not a scroll-to-index: a lazy list's index action needs the item to exist, and
         // the first attempt silently did nothing, so the "bottom" capture was the top of the page.
@@ -240,10 +258,11 @@ class OnDeviceScreensTest {
             // twice; the wait is generous and it is not swallowed, because a skeleton filed as the
             // home screen is worse than a red run.
             waitForText("Today", timeoutMs = 120_000)
-            capture("01-home")
             // The home is one decision and a list under it, so its second picture is the end of
-            // that list rather than another look at the top.
+            // that list rather than another look at the top. The top picture is taken last, from
+            // the loaded list, because capturing it first caught the skeleton.
             scrollToEndAndCapture("12-home-scrolled")
+            scrollToTopAndCapture("01-home")
 
             listOf("Learn" to "02-learn", "Quests" to "03-quests", "Progress" to "04-progress", "Settings" to "05-settings")
                 .forEach { (tab, name) ->
