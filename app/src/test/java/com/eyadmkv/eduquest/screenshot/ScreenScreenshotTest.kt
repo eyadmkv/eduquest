@@ -1021,6 +1021,13 @@ class ScreenScreenshotTest {
     @Test
     fun contentPackNeedingReimport() {
         runBlocking {
+            // The bundled pack is installed in the background when the container starts, and it
+            // writes the current layout version. Updating the rows before that finishes let the
+            // install put them back, so the badge the test waits for never existed.
+            val deadline = System.currentTimeMillis() + 60_000
+            while (!container.contentReady.value && System.currentTimeMillis() < deadline) {
+                kotlinx.coroutines.delay(100)
+            }
             container.database.openHelper.writableDatabase
                 .execSQL("UPDATE content_pack SET layoutVersion = 0")
         }
@@ -1040,13 +1047,17 @@ class ScreenScreenshotTest {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("packs-list"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
+        // The card merges its own semantics, so the badge's tag lives in the unmerged tree and
+        // cannot be a scroll target. The list is scrolled to the pack itself, and the badge is
+        // then looked for in the unmerged tree, which is where a tag inside a merged card lives.
         composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
-            .performScrollToNode(androidx.compose.ui.test.hasTestTag("pack-badge-reimport"))
+            .performScrollToNode(androidx.compose.ui.test.hasText("Egypt", substring = true))
         // Every installed pack was rewritten to the old layout, so several rows carry the badge;
         // the assertion is that the row that needed scrolling shows it, not that it is unique.
         org.junit.Assert.assertTrue(
             "the re-import badge should be on screen",
-            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("pack-badge-reimport")).fetchSemanticsNodes().isNotEmpty(),
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("pack-badge-reimport"), useUnmergedTree = true)
+                .fetchSemanticsNodes().isNotEmpty(),
         )
         // The copy is asserted separately from the tag, and the failure message prints the text
         // that was actually on screen so a red run says what the badge said instead of only that
