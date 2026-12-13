@@ -349,6 +349,15 @@ class OnDeviceScreensTest {
         }
     }
 
+    /** The system back gesture, which is how a learner leaves a full-screen lesson. */
+    private fun pressBack(scenario: ActivityScenario<MainActivity>) {
+        scenario.onActivity { activity ->
+            activity.onBackPressedDispatcher.onBackPressed()
+        }
+        compose.waitForIdle()
+        Thread.sleep(500)
+    }
+
     private fun scrollToTop() {
         repeat(8) {
             runCatching {
@@ -367,7 +376,7 @@ class OnDeviceScreensTest {
      */
     @Test
     fun portfolioWalk() {
-        ActivityScenario.launch(MainActivity::class.java).use {
+        ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             awaitContent()
 
             // The interface, in Arabic, through the language rows.
@@ -420,16 +429,20 @@ class OnDeviceScreensTest {
             }
             waitForText("رجوع إلى الدرس", timeoutMs = 60_000)
 
-            // The five pictures, in the order the page will show them.
+            // The five pictures. The subject and Learn are captured on the way back out of the
+            // lesson, because the lesson and the practice are full-screen routes with no bottom
+            // bar, so the walk leaves them the way a learner does.
+            tapText("رجوع إلى الدرس")
+            Thread.sleep(700)
+            pressBack(scenario)
+            waitForText(lessonTitle)
+            capture("pf-03-subject")
+            pressBack(scenario)
+            waitForText("الفيزياء")
+            capture("pf-02-learn")
             tapText("الرئيسية", exact = true)
             waitForText("اليوم")
             capture("pf-01-home")
-            tapText("تعلّم", exact = true)
-            waitForText("الفيزياء")
-            capture("pf-02-learn")
-            tapText("الفيزياء", exact = true, last = true)
-            waitForText(lessonTitle)
-            capture("pf-03-subject")
             tapText("المهام", exact = true)
             waitForText("ما فعلته")
             capture("pf-04-quests")
