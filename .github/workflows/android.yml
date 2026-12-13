@@ -195,6 +195,7 @@ jobs:
             # has gone: the app is force-stopped and started here, and the screen is shot in a loop
             # from outside it. Each shot takes a few hundred milliseconds, so the run covers the
             # splash and the first screen behind it.
+            mkdir -p device-screens
             adb shell am force-stop com.eyadmkv.eduquest
             sleep 1
             adb shell am start -n com.eyadmkv.eduquest/.MainActivity || true
