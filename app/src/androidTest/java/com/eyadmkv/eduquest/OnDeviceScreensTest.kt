@@ -376,13 +376,20 @@ class OnDeviceScreensTest {
      */
     @Test
     fun portfolioWalk() {
+        // Before the activity, not after: launching first leaves the app on the onboarding screen
+        // while the test writes "onboarding done" behind it, and the walk then waits for a screen
+        // that never arrives. This is the order the other walks in this class already use.
+        awaitContent()
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
-            awaitContent()
+            waitForText("Home")
 
-            // The interface, in Arabic, through the language rows.
+            // The interface, in Arabic, through the language rows. The screen keeps its scroll
+            // position between visits, so it is taken to the top before its first row is waited on.
             tapText("Settings")
+            scrollToTop()
             waitForText("Language")
             tapText("العربية")
+            scrollToTop()
             waitForText("اللغة")
 
             // A clean record, so the numbers in the pictures are only this walk's.
