@@ -36,7 +36,9 @@ jobs:
           code=$(grep -oP 'versionCode = \K[0-9]+' app/build.gradle.kts)
           echo "name=$name" >> "$GITHUB_OUTPUT"
           echo "code=$code" >> "$GITHUB_OUTPUT"
-          echo "tag=v$name-$code" >> "$GITHUB_OUTPUT"
+          # The tag is the version name, which is what the owner names a release by. Each release
+          # still gets a new versionCode and a new tag, so no tag is ever reused or moved.
+          echo "tag=v$name" >> "$GITHUB_OUTPUT"
 
       # The key comes from the repository's secrets and is written outside the checkout, so it
       # never exists inside the working tree and cannot be picked up by a later git command.
