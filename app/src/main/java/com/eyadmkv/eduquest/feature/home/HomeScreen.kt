@@ -80,7 +80,6 @@ fun HomeScreen(
     onSeeAllSubjects: () -> Unit,
     onOpenSettings: () -> Unit,
     onStartPractice: (String) -> Unit,
-    photoPath: String? = null,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val contentLocale = com.eyadmkv.eduquest.core.localization.AppLanguage.current().contentLocale
@@ -111,11 +110,7 @@ fun HomeScreen(
     val nextSubject = if (state.continueLesson != null) state.continueSubject else state.suggestedSubject
 
     Column(Modifier.fillMaxSize().padding(contentPadding)) {
-        WordmarkBar(
-            streak = state.summary?.currentStreak ?: 0,
-            photoPath = photoPath,
-            onOpenSettings = onOpenSettings,
-        )
+        WordmarkBar(streak = state.summary?.currentStreak ?: 0)
 
         LazyColumn(
             modifier = Modifier.fillMaxSize().testTag("home-list"),
@@ -170,9 +165,14 @@ fun HomeScreen(
     }
 }
 
-/** The wordmark bar: the app's name, the streak only when there is one, and the avatar. */
+/**
+ * The wordmark bar: the app's name on one side, the streak on the other when there is one.
+ *
+ * There is no avatar here. A picture of a person in the corner of the home screen reads as an
+ * account, and this app has no accounts; the portrait belongs in About, where it is a credit.
+ */
 @Composable
-private fun WordmarkBar(streak: Int, photoPath: String?, onOpenSettings: () -> Unit) {
+private fun WordmarkBar(streak: Int) {
     Row(
         Modifier
             .fillMaxWidth()
@@ -202,18 +202,6 @@ private fun WordmarkBar(streak: Int, photoPath: String?, onOpenSettings: () -> U
                 )
             }
             Spacer(Modifier.width(Space.sm))
-        }
-        // The same picture About shows, and nothing at all when there is none: initials were
-        // turned down on About, so they are not a fallback here either.
-        if (hasAvatar(photoPath)) {
-            Avatar(
-                photoPath = photoPath,
-                size = 34.dp,
-                modifier = Modifier
-                    .clickable(onClick = onOpenSettings)
-                    .semantics(mergeDescendants = true) {}
-                    .testTag("home-avatar"),
-            )
         }
     }
 }
