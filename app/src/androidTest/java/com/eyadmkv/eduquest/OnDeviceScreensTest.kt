@@ -212,6 +212,9 @@ class OnDeviceScreensTest {
         ActivityScenario.launch(MainActivity::class.java).use {
             waitForText("Home")
             capture("01-home")
+            // The home is one decision and a list under it, so its second picture is the end of
+            // that list rather than another look at the top.
+            scrollToEndAndCapture("12-home-scrolled")
 
             listOf("Learn" to "02-learn", "Quests" to "03-quests", "Progress" to "04-progress", "Settings" to "05-settings")
                 .forEach { (tab, name) ->

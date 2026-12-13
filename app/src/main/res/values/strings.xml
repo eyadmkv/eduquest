@@ -460,4 +460,18 @@
     <!-- The one line at the top of the shell while the device has no connection. -->
     <string name="offline_strip">You are offline. Everything here still works, and your progress is saved on this device.</string>
     <string name="settings_reset_done">Learning record deleted.</string>
+    <string name="home_streak_days">%1$s-day streak</string>
+    <string name="home_hero_cta_continue">Start where I stopped</string>
+    <string name="home_lessons_of">%1$s of %2$s lessons</string>
+    <string name="home_xp">%1$s XP</string>
+    <string name="home_today">Today</string>
+    <string name="home_today_finished">Lesson · finished</string>
+    <string name="home_today_lesson">Lesson</string>
+    <string name="home_today_practice_title">Practice this lesson</string>
+    <string name="home_today_questions">%1$s questions</string>
+    <string name="home_today_mastery">Topic mastery</string>
+    <string name="home_today_mastery_ready">Ready when you are</string>
+    <string name="home_today_mastery_locked">Opens after %1$s more reviewed questions</string>
+    <string name="home_today_open">Open</string>
+    <string name="home_today_start">Start</string>
 </resources>

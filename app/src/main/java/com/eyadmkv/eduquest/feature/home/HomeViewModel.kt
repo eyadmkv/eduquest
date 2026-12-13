@@ -36,6 +36,14 @@ data class HomeState(
     val suggestedLesson: Lesson? = null,
     val suggestedSubject: Subject? = null,
     val summary: ProgressSummary? = null,
+    /** Total XP from the approved rules, never a made-up figure. */
+    val totalXp: Int = 0,
+    /** The last lesson this learner finished, for the Today list's ticked row. */
+    val lastFinishedLesson: Lesson? = null,
+    /** The unit the next lesson belongs to, so the mastery row can quote its real gate. */
+    val nextUnitId: String? = null,
+    /** Distinct questions already reviewed in that unit, against the unlock rule. */
+    val reviewedInUnit: Int = 0,
     val reviewSuggestion: ReviewSuggestion? = null,
     /** The lesson to practise when the learner takes the review card's own action. */
     val reviewPracticeLessonId: String? = null,
@@ -116,6 +124,7 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
         val nextUnstarted = data.lessons.firstOrNull {
             (data.lessonProgress[it.id]?.status ?: LessonStatus.NOT_STARTED) == LessonStatus.NOT_STARTED
         }
+        val totalXp = container.progressRepository.totalXp().first()
         val suggestion = data.summary.reviewSuggestions.firstOrNull()
         val reviewLessonId = suggestion?.let { s ->
             container.contentRepository.lessonsForUnit(s.unitId).first().firstOrNull()?.id
@@ -129,6 +138,14 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
             suggestedLesson = if (inProgress == null) nextUnstarted else null,
             suggestedSubject = if (inProgress == null) nextUnstarted?.let { l -> data.subjects.firstOrNull { it.id == l.subjectId } } else null,
             summary = data.summary,
+            totalXp = totalXp,
+            lastFinishedLesson = data.lessons.lastOrNull {
+                data.lessonProgress[it.id]?.status == LessonStatus.COMPLETED
+            },
+            nextUnitId = (inProgress ?: nextUnstarted)?.unitId,
+            reviewedInUnit = (inProgress ?: nextUnstarted)?.let { lesson ->
+                data.summary.topics.firstOrNull { it.unitId == lesson.unitId }?.distinctQuestionsPractised ?: 0
+            } ?: 0,
             reviewSuggestion = suggestion,
             reviewPracticeLessonId = reviewLessonId,
             greeting = greetingSlot(),

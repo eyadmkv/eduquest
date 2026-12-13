@@ -15,6 +15,8 @@ import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeUp
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
@@ -1457,5 +1459,26 @@ private fun TestTheme(content: @androidx.compose.runtime.Composable () -> Unit) 
             org.junit.Assert.assertNotNull("no text layout for $text", layout)
             org.junit.Assert.assertEquals("$text broke across lines", 1, layout!!.lineCount)
         }
+    }
+
+    /**
+     * Home scrolled to the end of the Today list.
+     *
+     * The home screen is one decision at the top and an ordered list under it, so the picture that
+     * shows the list is the picture of the bottom of the scroll, not the top of the page.
+     */
+    @Test
+    fun homeScrolled() {
+        composeRule.setContent { TestTheme { EduQuestApp(container) } }
+        waitForText("Today")
+        repeat(3) {
+            runCatching {
+                composeRule.onAllNodes(androidx.compose.ui.test.hasScrollAction())[0]
+                    .performTouchInput { swipeUp() }
+            }
+            composeRule.waitForIdle()
+        }
+        composeRule.mainClock.advanceTimeBy(600)
+        capture("12-home-scrolled")
     }
 }

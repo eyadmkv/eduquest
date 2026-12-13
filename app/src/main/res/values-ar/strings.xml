@@ -503,4 +503,18 @@
     <!-- السطر الوحيد أعلى الشاشة عندما لا يكون هناك اتصال. -->
     <string name="offline_strip">لا يوجد اتصال بالإنترنت. كل ما هنا يعمل كما هو، وتقدّمك محفوظ على هذا الجهاز.</string>
     <string name="settings_reset_done">تم حذف سجل التعلّم.</string>
+    <string name="home_streak_days">سلسلة %1$s يوم</string>
+    <string name="home_hero_cta_continue">أكمل من حيث توقفت</string>
+    <string name="home_lessons_of">%1$s من %2$s درسًا</string>
+    <string name="home_xp">%1$s نقطة</string>
+    <string name="home_today">اليوم</string>
+    <string name="home_today_finished">درس · مكتمل</string>
+    <string name="home_today_lesson">درس</string>
+    <string name="home_today_practice_title">تدرّب على هذا الدرس</string>
+    <string name="home_today_questions">%1$s سؤالًا</string>
+    <string name="home_today_mastery">إتقان الموضوع</string>
+    <string name="home_today_mastery_ready">جاهز متى شئت</string>
+    <string name="home_today_mastery_locked">يفتح بعد %1$s سؤالًا مُراجعًا</string>
+    <string name="home_today_open">افتح</string>
+    <string name="home_today_start">ابدأ</string>
 </resources>
