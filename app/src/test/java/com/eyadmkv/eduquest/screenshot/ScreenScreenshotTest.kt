@@ -1137,13 +1137,32 @@ class ScreenScreenshotTest {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("packs-list"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
-        runCatching {
-            composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
-                .performScrollToNode(hasText("Details", substring = true))
+        // With thirty packs the row can sit a swipe or two away and the first tap can land on a
+        // row whose toggle is off screen. Three tries, and the assertion still has to hold.
+        var opened = false
+        repeat(3) {
+            if (!opened) {
+                runCatching {
+                    composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
+                        .performScrollToNode(hasText("Details", substring = true))
+                }
+                composeRule.waitForIdle()
+                val toggles = composeRule.onAllNodesWithText("Details", substring = true)
+                    .fetchSemanticsNodes().size
+                for (index in 0 until toggles) {
+                    runCatching { toggles.let { composeRule.onAllNodesWithText("Details", substring = true)[index].performClick() } }
+                    opened = runCatching {
+                        composeRule.waitUntil(10_000) {
+                            composeRule.onAllNodesWithText("Hide details", substring = true)
+                                .fetchSemanticsNodes().isNotEmpty()
+                        }
+                        true
+                    }.getOrDefault(false)
+                    if (opened) return@repeat
+                }
+            }
         }
-        waitForText("Details")
-        composeRule.onAllNodesWithText("Details")[0].performClick()
-        waitForText("Hide details")
+        org.junit.Assert.assertTrue("the pack's details should open", opened)
         capture("13c-pack-details")
     }
 

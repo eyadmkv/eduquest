@@ -349,6 +349,16 @@ class OnDeviceScreensTest {
         compose.waitForIdle()
     }
 
+    /** Waits for a control by its content description, then taps it. */
+    private fun tapContentDescription(text: String, timeoutMs: Long = 60_000) {
+        compose.waitUntil(timeoutMs) {
+            compose.onAllNodesWithContentDescription(text, substring = true)
+                .fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onAllNodesWithContentDescription(text, substring = true)[0].performClick()
+        compose.waitForIdle()
+    }
+
     /** Scrolls the screen's list until the label is composed, so a lazy row can be tapped. */
     private fun scrollUntilText(text: String, maxSwipes: Int = 10, fromEnd: Boolean = false) {
         repeat(maxSwipes) {
@@ -507,6 +517,10 @@ class OnDeviceScreensTest {
             tapText("الفيزياء", exact = true, last = true)
             waitForText(lessonTitle)
             capture("pf-03-subject")
+            // The subject screen has its own bar with a back arrow and no bottom bar, and the
+            // system back from it pops the whole task, so the way out is the arrow it draws.
+            tapContentDescription("رجوع")
+            waitForText("الفيزياء")
             tapText("المهام", exact = true)
             waitForText("ما فعلته")
             capture("pf-04-quests")
