@@ -493,22 +493,20 @@ class OnDeviceScreensTest {
             // lesson: the lesson was the way in, and the practice is where the work was done.
             waitForText("رجوع إلى المادة", timeoutMs = 60_000)
 
-            // The five pictures. The subject and Learn are captured on the way back out of the
-            // practice, because the lesson and the practice are full-screen routes with no bottom
-            // bar, so the walk leaves them the way a learner does.
+            // The five pictures, each from the bar, in the order the page will show them. The
+            // result screen's way out lands on the home, so the walk starts the set there rather
+            // than assuming which screen it came back to.
             tapText("رجوع إلى المادة")
-            Thread.sleep(700)
-            waitForText(lessonTitle)
-            capture("pf-03-subject")
-            // The subject screen is a shell destination with the bar on it, so the way out is the
-            // bar. Back from it pops the whole task and finishes the activity, which is what the
-            // walk did once and then found no compose hierarchy at all.
-            tapText("تعلّم", exact = true)
-            waitForText("الفيزياء")
-            capture("pf-02-learn")
+            Thread.sleep(900)
             tapText("الرئيسية", exact = true)
             waitForText("اليوم")
             capture("pf-01-home")
+            tapText("تعلّم", exact = true)
+            waitForText("الفيزياء")
+            capture("pf-02-learn")
+            tapText("الفيزياء", exact = true, last = true)
+            waitForText(lessonTitle)
+            capture("pf-03-subject")
             tapText("المهام", exact = true)
             waitForText("ما فعلته")
             capture("pf-04-quests")
