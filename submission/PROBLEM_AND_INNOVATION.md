@@ -1,17 +1,17 @@
 # Problem and Innovation
 
 **Prepared:** 12 December 2026
-**Evidence commit:** `415016ac29a586f5d40af787a0b3d5563cf21218` (`main`)
+**Evidence commit:** `82a34f3ab4617a51316bac8f4f530d118f093ebf` (`main`, 13 December 2026), release `v1.0.5`
 **Status:** Drafted from repository evidence. Claims about the problem are labelled as hypothesis where the repository labels them so. No user research, survey or interview is claimed, because none exists.
 
 ---
 
 ## 1. The problem, stated honestly
 
-Eduquest starts from three concrete difficulties a Grade 11 student meets when studying alone. Each one is visible in the shape of the repository's own content and rules, not invented as market research.
+Eduquest starts from three concrete difficulties a secondary-school student meets when studying alone. Each one is visible in the shape of the repository's own content and rules, not invented as market research.
 
 **1. A curriculum is large and the student has to decide what to do tonight.**
-The ten Grade 11 packs bundled with the app are built against the Ministry of Education's 2026/2027 textbooks and contain 54 units and 164 lessons in this build alone (see `CONTENT_AND_IP_STATUS.md` for the per-pack source notes). Nothing in that surface tells a student which fifteen minutes are worth spending first. Eduquest's answer is structural: one lesson at a time, one practice set attached to it, and a home screen whose first card is the single next action.
+The twenty-nine packs bundled with the app are built against the Ministry of Education's 2026/2027 textbooks for Grades 10, 11 and 12, and contain 164 units and 785 lessons in this build alone (see `CONTENT_AND_IP_STATUS.md` for the per-pack source notes). Nothing in that surface tells a student which fifteen minutes are worth spending first. Eduquest's answer is structural: one lesson at a time, one practice set attached to it, and a home screen whose first card is the single next action.
 
 **2. Practice without explanation teaches a score, not a subject.**
 A quiz that only reports "7/10" leaves the student with the same gaps. Eduquest's practice screen shows the correct answer and, when the pack supplies one, the reason (`quiz_explanation`, `FeedbackCard` in `feature/quiz/QuizScreens.kt`). The content schema makes an explanation a per-question field, so a pack author is asked for it question by question.
@@ -23,14 +23,14 @@ The repository states the underlying diagnosis as a hypothesis to be validated, 
 
 > "Students may struggle to turn a large curriculum into manageable study actions. Quiz-only products can lack a coherent learning journey, while excessive gamification can reward activity instead of understanding." (`PRD.md`, "Problem hypothesis")
 
-**The inventory is pinned to one commit.** These figures are `main` at `415016a`. The working branch (`feat/mascot-instrumented`, `0e470dd`, 12 December 2026) already carries **17 packs**: the ten Grade 11 packs plus seven Grade 10 (`secondary-1`) packs, **90 units, 356 lessons and 776 questions**. Branches also exist for Grade 12 (twelve `secondary-3` packs) and preparatory grades 1 to 3 (eight packs each). The brief's "ten Grade 11 course packs" describes the first merge, not the finished product, and every count in this folder must be re-read at the submission commit.
+**The inventory at the submitted commit.** This build carries **29 course packs**: twelve for Grade 12, ten for Grade 11 and seven for Grade 10, **164 units, 785 lessons and 2,063 questions**, plus a demonstration pack for preparatory grade 1. The brief's "ten Grade 11 course packs" describes the first merge, not the finished product.
 
 **What is not claimed:** no interviews, no survey, no classroom pilot, no measured outcome. The repository contains none, and inventing one would be dishonest. **[APPLICANT]** If he has personal experience of this problem as a student, that belongs in the submission in his own words; it is the strongest evidence available and only he can supply it.
 
 ## 2. Why it matters for the declared audience
 
-- The competition's age group (12 to 18) is exactly the group sitting these textbooks, and the content is written for one of their years.
-- The app's audience is defined by the student's own choices at first run (stage, grade, focus subjects), so the product speaks to one year rather than to a generic learner.
+- The announcement's second age group (above 12 to 18) is exactly the group sitting these textbooks, and the content is written for three of their years, Grades 10, 11 and 12. The third secondary year, the one a student sits his final school examination in, arrived whole in this build: twelve packs, 74 units, 429 lessons and 1,287 questions.
+- The app's audience is defined by the student's own choices at first run (stage, grade, focus subjects), so the product speaks to the grade the student picks rather than to a generic learner.
 - The product decisions that protect this audience are visible in code and in `SECURITY.md`: no public profiles, no leaderboards, no comparison between students, no timers that punish, no shame copy for a missed day (`quests_fair_note`, `GAMIFICATION.md`).
 
 ## 3. What Eduquest actually does differently
@@ -50,10 +50,13 @@ Each manifest carries its curriculum id, academic year, grade, languages, review
 **3.4 Review suggestions show their evidence.**
 A topic is suggested for review when the learner has answered at least 5 questions in it, with accuracy below 70%, inside a 30-day window, and the screen prints those numbers next to the suggestion (`ReviewRuleDefaults`, `home_review_why`: "%1$d of %2$d correct in the last %3$d days"). It is a local rule, not machine learning, and the app says so. *Status: implemented.*
 
-**3.5 Rewards are gated on a real decision instead of being invented.**
-The app has an XP ledger, idempotent award identifiers, level-curve and badge interfaces, and a test that fails if a value is approved without a recorded decision (`ProgressionRules.kt`; `shippedRulesAreUnapprovedAndAwardNothing` in `app/src/test/java/com/eyadmkv/eduquest/domain/RulesAndValidationTest.kt`; `DECISIONS.md` D-012). The shipped state awards nothing and the Quests screen says why. For a judged competition this is a defensible position rather than a missing feature: the alternative, shipping invented XP values, is the one thing the brief forbids. *Status: implemented as architecture; no reward values exist yet, by decision.*
+**3.5 Rewards are stated as a policy and enforced by the ledger.**
+The app pays 10 XP for a correct answer and 20 XP for finishing a lesson, nothing for a replay, one level per 100 XP, four badges (first lesson, ten lessons, perfect practice, seven-day streak), and a streak counted on days a lesson was finished. The award event id is derived from the rules version, the event type and the source, so a repeated tap or a process restart hits the same primary key and writes nothing (`ProgressionRules.kt`, `XpAwarder.kt`, `XpLedgerTest`). The rules were an unapproved placeholder until the owner set these values; they are now approved, versioned `v1-owner-2026-12-12`, and every number is visible to the learner with its criterion. *Status: implemented and covered by tests; not playtested with students.*
 
-**3.6 Content is validated before it is installed.**
+**3.6 A topic can be tested under pressure, and a unit can be checked for mastery.**
+A timed challenge opens once ten questions in a topic have been reviewed: ten questions in 300 seconds, and 450 seconds automatically when the system font scale is 1.5 or more, because a learner who needs larger text should not be penalised for it (`ChallengeRules.kt`, `DECISIONS.md` D-020, D-022). A mastery check opens once every lesson in a unit is finished: ten questions from the unit, pass at seven (`DECISIONS.md` D-021, D-024). Both are local, deterministic and offline. *Status: implemented, covered by tests; the clock has never been observed on a real device.*
+
+**3.7 Content is validated before it is installed.**
 Installing a pack parses and checks the manifest, subjects, units, lessons and quizzes, rejects unknown stages and grades, unsupported locales, dangling references, duplicate ids, grade mismatches, questions with more than one correct option, and packs whose rights are unresolved but claim to be published. Warnings are shown in Settings; errors block the install. *Status: implemented, with unit coverage (`ContentPackValidatorTest`).*
 
 ## 4. What Eduquest does not claim
@@ -61,12 +64,12 @@ Installing a pack parses and checks the manifest, subjects, units, lessons and q
 - It is not the first app of its kind. It is not "revolutionary". No competitor is described as worse here; `COMPETITOR_ANALYSIS.md` compares published features and marks every unverified point.
 - It does not claim official curriculum alignment, Ministry approval, or teacher review. No pack has any of those.
 - It does not claim measured learning outcomes, engagement, or retention.
-- It does not claim a complete curriculum: one grade and ten subjects at the evidence commit, with declared gaps, and a second grade in progress.
-- It does not claim that gamification is finished. It is deliberately not started until the reward rules are approved.
+- It does not claim a complete curriculum: three grades and twenty-nine subjects, with declared gaps, out of the twelve grades in the Egyptian system.
+- It does not claim that the reward values are tuned. They are the owner's first policy and have not been playtested with students.
 
 ## 5. The honest one-sentence version
 
-Eduquest turns one grade's textbooks into an offline, trilingual, lesson-by-lesson study loop that records what a student actually answered and says plainly what it does not know. **[APPLICANT]** Confirm this sentence, or replace it with his own framing before it goes into the video.
+Eduquest turns three grades' textbooks into an offline, trilingual, lesson-by-lesson study loop that records what a student actually answered and says plainly what it does not know. **[APPLICANT]** Confirm this sentence, or replace it with his own framing before it goes into the video.
 
 ## 6. Wording that is safe to use in the submission
 
@@ -74,6 +77,6 @@ Eduquest turns one grade's textbooks into an offline, trilingual, lesson-by-less
 - "Three languages, including Egyptian Arabic as its own language rather than a dialect setting."
 - "Every pack declares the textbook chapters it covers, the ones it could not read, and that no teacher has reviewed it yet."
 - "Review suggestions are a published local rule: five answers, below seventy percent, thirty days, and the numbers are on screen."
-- "Rewards are deliberately not switched on, because inventing XP values would misrepresent the product."
+- "The reward rules are a published policy, not a hidden score: ten points for a correct answer, twenty for a lesson, one level per hundred, and every badge states its own criterion."
 
 Wording to avoid: "adaptive AI", "personalised learning engine", "proven to improve grades", "official curriculum", "Ministry approved", "first in Egypt".

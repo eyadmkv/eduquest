@@ -2,10 +2,10 @@
 
 **Prepared:** 12 December 2026
 **Repository:** `eyadmkv/eduquest` (GitHub, public)
-**Evidence commit:** `415016ac29a586f5d40af787a0b3d5563cf21218` (branch `main`, 12 December 2026)
+**Evidence commit:** `82a34f3ab4617a51316bac8f4f530d118f093ebf` (branch `main`, 13 December 2026), release `v1.0.5`
 **Status of this document:** Drafted from repository evidence. Every claim below is traceable to a file or command output in that commit. Anything that needs the applicant's own confirmation is marked **[APPLICANT]**.
 
-> **Note on the product name.** This document writes the product as **Eduquest**, per the brief. At the evidence commit the app still shows `EDUQUEST` in several places (`app_name` in `app/src/main/res/values/strings.xml` line 3, pack `publisher` fields, README). A branding pass is in progress in the repository; the submission cannot be final until the launcher label and the on-screen name read `Eduquest`. See `FINAL_SUBMISSION_CHECKLIST.md`.
+> **The product name.** The app now shows **Eduquest**: the launcher label and `app_name` read `Eduquest` at this commit, and a test fails the build if they regress (`BrandingTest`). Two places still read `EDUQUEST`: the `publisher` field of all 18 pack manifests and the heading of `README.md`. Neither is on a phone screen, and both are recorded in `FINAL_SUBMISSION_CHECKLIST.md`.
 
 ---
 
@@ -13,7 +13,7 @@
 
 Eduquest is a native Android study app for school students. It installs structured course packs, lets a student read a lesson and practise it with explained answers, records what they actually answered, and shows them what is worth reviewing next. It runs without an account and without a network connection.
 
-The unit of content is a **course pack**: a validated bundle of subjects, units, lessons and quizzes for one grade, with a manifest that declares its curriculum, academic year, languages, review status and rights status. Ten Grade 11 packs and one demonstration pack are bundled with the app.
+The unit of content is a **course pack**: a validated bundle of subjects, units, lessons and quizzes for one grade, with a manifest that declares its curriculum, academic year, languages, review status and rights status. Twenty-nine packs across Grades 10, 11 and 12, plus one demonstration pack, are bundled with the app.
 
 ## 2. The problem it addresses
 
@@ -27,8 +27,8 @@ The app's answer is a single loop: choose a subject, read a lesson, answer its q
 
 ## 3. Target audience
 
-- **Primary:** school students in Egypt. The content at the evidence commit is Grade 11 (`secondary-2`) across ten subjects; Grade 10 packs are already on the working branch.
-- **Age group declared for the competition:** 12 to 18.
+- **Primary:** school students in Egypt. The content at this commit covers three grades: Grade 12 (`secondary-3`) in twelve subjects, Grade 11 (`secondary-2`) in ten and Grade 10 (`secondary-1`) in seven.
+- **Age group declared in the announcement:** the second age group, above 12 to 18.
 - **Secondary stakeholders named in the repository:** parents and guardians, teachers and content reviewers, future content editors (`PRD.md`, "Users").
 - The app deliberately does not assume parent, teacher or administrator accounts in this release.
 
@@ -40,76 +40,119 @@ Verified by reading the source at the evidence commit, not by assuming that a fi
 | --- | --- | --- |
 | First run | Welcome screen, then language, school stage, grade, optional focus subjects, and a review step. Progress through onboarding is persisted so an interrupted first run resumes. | `feature/onboarding/OnboardingFlow.kt`, `OnboardingViewModel.kt`, `learner_profile.onboardingStep` |
 | Language | English, Modern Standard Arabic and Egyptian Arabic, switchable at first run and in Settings, applied per app through `AppCompatDelegate.setApplicationLocales`. | `core/localization/LocaleController.kt`, `res/values`, `res/values-ar`, `res/values-b+arz` |
-| Home | Greeting by time of day, "continue where you stopped", a start card, suggested lessons, subject list, a practice prompt, a "worth reviewing" card, and an activity summary. Empty state when no pack matches the chosen grade. | `feature/home/HomeScreen.kt` |
+| Home | The next lesson as the whole top of the page, with the subject glyph as a watermark and one filled action; a horizontal rail of the learner's subjects with progress; a Today list that orders the next steps (the lesson finished, the next lesson, its practice, and the topic's mastery with the number of reviewed questions left); a wordmark bar that shows the streak only when there is one; an avatar that opens Settings. Empty state when no pack matches the chosen grade. | `feature/home/HomeScreen.kt`, `HomeViewModel.kt` |
 | Learn | Subjects for the chosen grade, each with a lesson count and subject glyph; a subject detail screen listing units and lessons with per-lesson status. | `feature/learn/LearnScreens.kt` |
 | Lesson | Reading screen with title, learning objectives, timed reading estimate, content blocks (paragraphs, tips, warnings, notes), and actions to start practice or mark the lesson read. | `feature/lesson/LessonScreen.kt` |
 | Practice | One multiple-choice question at a time, immediate right/wrong feedback, the correct answer, and an explanation when the pack supplies one. Leaving mid-session is confirmed and answered questions stay saved. | `feature/quiz/QuizScreens.kt`, `QuizViewModel.kt` |
 | Result | Score, accuracy, per-question review list, and a retry action. The screen states plainly that no points were awarded. | `feature/quiz/QuizScreens.kt` (`ResultScreen`) |
 | Progress | Lessons completed, questions answered, accuracy, sessions, active days, per-topic detail, a 14-day strip, and review suggestions that show the evidence behind them. | `feature/progress/ProgressScreen.kt` |
-| Quests | An honest "rewards are waiting for approval" state, plus the learner's recorded activity. No XP, levels, badges or streaks are awarded. | `feature/quests/QuestsScreen.kt`, `domain/rules/ProgressionRules.kt` |
+| Quests | XP total, level and progress to the next level, streak, badges with their criteria, and the learner's recorded activity. | `feature/quests/QuestsScreen.kt`, `domain/rules/ProgressionRules.kt` |
+| Timed challenge | Opens on a topic once ten of its questions have been reviewed. Ten questions, 300 seconds, and 450 seconds automatically when the system font scale is 1.5 or more. A locked state explains what opens it. | `feature/challenge/ChallengeScreens.kt`, `domain/rules/ChallengeRules.kt`, `ChallengeClock.kt`, `DECISIONS.md` D-020, D-022, D-023 |
+| Mastery check | Opens on a unit once every lesson in it is finished. Ten questions drawn from the unit, pass mark seven of ten, and a result screen that states the mark. | same files, `DECISIONS.md` D-021, D-024 |
 | Settings | Language, stage, grade, focus subjects, installed content, delete learning record, About. | `feature/settings/SettingsScreens.kt` |
 | Content packs | List of installed packs with version, region, curriculum, rights and review status; install from a `manifest.json` chosen by the user, with validation before anything is written; remove a pack without deleting the learner's answers. | `feature/settings/SettingsScreens.kt` (`ContentPacksScreen`), `data/content/ContentPackValidator.kt` |
 | About | Who made the app, what it is, version, and the same honesty about content status. | `feature/about/AboutScreen.kt` |
 
 ## 5. What is in the app's database
 
-Room, schema version 1, exported to `app/schemas/com.eyadmkv.eduquest.data.db.EduQuestDatabase/1.json`. Sixteen entities:
+Room, schema version 3, exported to `app/schemas/com.eyadmkv.eduquest.data.db.EduQuestDatabase/`. Seventeen entities, with two recorded migrations (1 to 2, 2 to 3):
 
 - **Learner and settings:** `learner_profile`, `learner_subject_preference`, `app_setting`
 - **Installed content:** `content_pack`, `subject`, `unit`, `lesson`, `lesson_block`, `quiz`, `question`, `question_option`
-- **Learning record:** `practice_session`, `attempt`, `lesson_completion`, `progress_event`, `badge_award`
+- **Learning record:** `practice_session`, `attempt`, `lesson_completion`, `progress_event`, `badge_award`, `challenge_attempt`
 
 Two design rules are stated in the schema and visible in the code: content rows cascade with their pack, while attempts and progress events have no foreign key into content, so replacing a pack can never delete a learner's history; and no table stores a name, birth date, school, address, contact or device identifier.
 
-## 6. Content installed at the evidence commit
+## 6. Content in this build
 
-Ten Grade 11 (`secondary-2`) packs, one per subject, plus a first-preparatory demonstration pack.
+Twenty-nine course packs across three grades, plus one demonstration pack.
+
+**Grade 11 (`secondary-2`), ten subjects**
 
 | Pack | Units | Lessons | Questions |
 | --- | ---: | ---: | ---: |
-| Arabic (`secondary-2-arabic`) | 6 | 17 | 51 |
-| Business (`secondary-2-business`) | 5 | 10 | 30 |
-| Chemistry (`secondary-2-chemistry`) | 3 | 11 | 33 |
-| Egyptian History (`secondary-2-egyptian-history`) | 3 | 12 | 36 |
-| English (`secondary-2-english`) | 10 | 40 | 120 |
-| Financial Literacy (`secondary-2-financial-literacy`) | 6 | 22 | 66 |
-| Mathematics (`secondary-2-mathematics`) | 8 | 16 | 48 |
-| Physics (`secondary-2-physics`) | 7 | 14 | 42 |
-| Programming and AI (`secondary-2-programming-ai`) | 3 | 10 | 30 |
-| Psychology (`secondary-2-psychology`) | 3 | 12 | 36 |
+| Arabic | 6 | 17 | 51 |
+| Business | 5 | 10 | 30 |
+| Chemistry | 3 | 11 | 33 |
+| Egyptian History | 3 | 12 | 36 |
+| English | 10 | 40 | 120 |
+| Financial Literacy | 6 | 22 | 66 |
+| Mathematics | 8 | 16 | 48 |
+| Physics | 7 | 14 | 42 |
+| Programming and AI | 3 | 10 | 30 |
+| Psychology | 3 | 12 | 36 |
 | **Grade 11 total** | **54** | **164** | **492** |
-| Demonstration pack (`sample-pack`, preparatory 1) | 3 | 6 | 24 |
 
-**The inventory is pinned to one commit.** These figures are `main` at `415016a`. The working branch (`feat/mascot-instrumented`, `0e470dd`, 12 December 2026) already carries **17 packs**: the ten Grade 11 packs plus seven Grade 10 (`secondary-1`) packs, **90 units, 356 lessons and 776 questions**. Branches also exist for Grade 12 (twelve `secondary-3` packs) and preparatory grades 1 to 3 (eight packs each). The brief's "ten Grade 11 course packs" describes the first merge, not the finished product, and every count in this folder must be re-read at the submission commit.
+**Grade 10 (`secondary-1`), seven subjects**
+
+| Pack | Units | Lessons | Questions |
+| --- | ---: | ---: | ---: |
+| Arabic | 4 | 25 | 25 |
+| Egyptian History | 4 | 15 | 45 |
+| English | 7 | 36 | 36 |
+| Integrated Science | 2 | 14 | 42 |
+| Mathematics | 4 | 17 | 51 |
+| Philosophy and Logic | 2 | 23 | 23 |
+| Programming and AI | 13 | 62 | 62 |
+| **Grade 10 total** | **36** | **192** | **284** |
+
+**Grade 12 (`secondary-3`), twelve subjects**
+
+| Pack | Units | Lessons | Questions |
+| --- | ---: | ---: | ---: |
+| Applied Mathematics | 2 | 6 | 18 |
+| Arabic | 2 | 22 | 66 |
+| Arabic grammar | 12 | 59 | 177 |
+| Biology | 7 | 44 | 132 |
+| Chemistry | 5 | 24 | 72 |
+| English | 12 | 60 | 180 |
+| Geography | 5 | 74 | 222 |
+| History | 8 | 72 | 216 |
+| Physics | 2 | 8 | 24 |
+| Psychology and Sociology | 6 | 21 | 63 |
+| Pure Mathematics | 8 | 24 | 72 |
+| Statistics | 5 | 15 | 45 |
+| **Grade 12 total** | **74** | **429** | **1,287** |
+
+**Totals:** 29 packs, **164 units, 785 lessons and 2,063 questions**. The demonstration pack for preparatory grade 1 adds 3 units, 6 lessons and 24 questions, which makes 167 units, 791 lessons and 2,087 questions installed in total.
 
 Every pack carries all three languages for its text (`en`, `ar`, `arz`), is marked `contentReviewStatus: draft`, `license: UNCONFIRMED`, and states in its own `notes` that it is not approved by the Ministry of Education and not reviewed by a teacher. `CONTENT_AND_IP_STATUS.md` records each pack's declared coverage and gaps.
 
 ## 7. Technology, at a glance
 
-Kotlin, Jetpack Compose, Material 3, Room, Kotlin coroutines and Flow, single-activity navigation, Gradle with the Android Gradle Plugin. `applicationId com.eyadmkv.eduquest`, `minSdk 30`, `targetSdk 35`, `compileSdk 35`, version 0.2.0 (versionCode 2). No network permission is used by the app's own code; core learning needs no connection. `TECHNICAL_OVERVIEW.md` has the detail.
+Kotlin, Jetpack Compose, Material 3, Room, Kotlin coroutines and Flow, single-activity navigation, Gradle with the Android Gradle Plugin. `applicationId com.eyadmkv.eduquest`, `minSdk 30`, `targetSdk 35`, `compileSdk 35`, version **1.0.5 (versionCode 8)**. The app's own code uses no network permission and core learning needs no connection. `TECHNICAL_OVERVIEW.md` has the detail.
 
 ## 8. What the app does not have
 
 Stated here so that no submission document implies otherwise:
 
-- No XP, levels, badges or streaks are awarded. The rules exist as tested interfaces whose shipped implementations answer "no value approved" (`ProgressionRules.kt`).
-- No timed challenges and no mastery challenges at the evidence commit. These are being implemented; they must not appear in the video script or the overview until they are verified working.
 - No accounts, no cloud sync, no leaderboards, no social features, no advertising, no analytics.
-- No audio narration and no illustration set beyond subject glyphs and one fraction image.
-- At the evidence commit the content covers one grade (a second is already in the working branch), is draft, unreviewed by teachers, and has declared gaps (see `CONTENT_AND_IP_STATUS.md`).
+- No audio narration, and no illustration set beyond subject glyphs and one fraction image.
 - No teacher, parent or administrator roles.
+- The content is draft, unreviewed by teachers, and has declared gaps in all three grades (see `CONTENT_AND_IP_STATUS.md`). It covers three grades out of the twelve in the Egyptian system.
+- No physical-device pass and no spoken TalkBack pass have been performed by the project. The instrumented tests do run: 5 of them, on an API 30 emulator, in the CI `device` job, and they save screenshots. Everything else this folder says about behaviour is verified by the JVM suite and by CI, not by a phone in someone's hand.
 
 ## 9. Competition framing
 
 | Field | Value |
 | --- | --- |
-| Category | الإبداع والابتكار (Creativity and Innovation) |
-| Track | التطبيقات والمواقع الإلكترونية (Applications and Websites) |
-| Age group | 12 to 18 |
-| Relevant field | Smart education and skills development |
+| Award | State Award for the Young Creator, seventh round |
+| Announced by | The Supreme Council of Culture |
+| Application window | Closes 31 December 2026 |
+| Branch | Creativity and Innovation (الإبداع والابتكار) |
+| Track | Applications and Websites (التطبيقات والمواقع الإلكترونية) |
+| Age group | Second age group, above 12 to 18 |
+| Prizes | Two prizes per age band, four per branch, 40,000 EGP each, a shield and a certificate |
 | Platform | Native Android |
 | Minimum Android version | Android 11 (API 30) |
-| Installable build | GitHub release `v0.2.0-2`, asset `eduquest-v0.2.0-2.apk`, 5,005,234 bytes, published 12 December 2026, debug-signed, built from `415016a`, which is the commit this folder documents. The working branch (versionCode 3, version 1.0.0) has no published asset yet; see `TEST_RESULTS.md` section 2 |
+| Version | 1.0.5, versionCode 8 |
+| Build commit | `82a34f3ab4617a51316bac8f4f530d118f093ebf` |
+| APK | `eduquest-v1.0.5.apk`, 6,822,090 bytes |
+| SHA-256 | `6b871fb46c34b3fed674a43f14eb9ad426aaf2712fd51a9b84b4472358f5dcc5` |
+| Download | https://github.com/eyadmkv/eduquest/releases/download/v1.0.5/eduquest-v1.0.5.apk |
+| Source repository | https://github.com/eyadmkv/eduquest |
+
+> The official title is the Arabic one: جائزة الدولة للمبدع الصغير, as printed on the Supreme Council of Culture's announcement. "State Award for the Young Creator" is an English rendering of it.
 
 ## 10. Open items owned by the applicant
 

@@ -1,0 +1,28 @@
+@page { size: A4; margin: 18mm 16mm 18mm 16mm; }
+html { direction: rtl; }
+body { font-family: 'Noto Naskh Arabic', 'Noto Sans Arabic', serif; font-size: 11.5pt; line-height: 1.85; color: #1a1a1a; }
+h1 { font-size: 20pt; margin: 0 0 6pt 0; border-bottom: 2px solid #0f5132; padding-bottom: 4pt; }
+h2 { font-size: 15pt; margin: 16pt 0 5pt 0; color: #0f5132; }
+h3 { font-size: 12.5pt; margin: 12pt 0 4pt 0; }
+p, li { text-align: right; }
+blockquote { border-right: 3px solid #b08968; background: #faf6f0; margin: 8pt 0; padding: 6pt 10pt; }
+p code, li code, blockquote code, td p code { white-space: nowrap; }
+pre { direction: ltr; text-align: left; font-family: 'DejaVu Sans Mono', monospace; font-size: 9pt; background: #f6f6f6; padding: 6pt 8pt; line-height: 1.5; }
+code { font-family: 'DejaVu Sans Mono', monospace; font-size: 9pt; background: #f2f2f2; padding: 0 2pt; direction: ltr; unicode-bidi: embed; }
+table { border-collapse: collapse; width: 100%; margin: 8pt 0; font-size: 9.5pt; }
+td code, th code { font-size: 8.5pt; }
+.packs table { table-layout: fixed; }
+.packs td code { white-space: nowrap; }
+.ids table { table-layout: fixed; }
+.ids td code { font-size: 7.6pt; }
+.packs tr > :nth-child(1) { width: 33%; }
+.packs tr > :nth-child(2), .packs tr > :nth-child(3), .packs tr > :nth-child(4) { width: 12%; }
+.packs tr > :nth-child(5) { width: 31%; }
+th, td { border: 1px solid #999; padding: 4pt 6pt; text-align: right; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #eef3ef; }
+hr { border: none; border-top: 1px solid #ccc; margin: 12pt 0; }
+ul, ol { padding-right: 18pt; }
+@page wide { size: A4 landscape; margin: 14mm; }
+.wide { page: wide; }
+.wide table { font-size: 9pt; }
+.ltr { unicode-bidi: isolate; white-space: nowrap; }

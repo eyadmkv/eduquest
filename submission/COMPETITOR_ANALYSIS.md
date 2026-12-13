@@ -1,7 +1,7 @@
 # Competitor Analysis
 
 **Prepared:** 12 December 2026
-**Eduquest evidence commit:** `415016ac29a586f5d40af787a0b3d5563cf21218` (`main`)
+**Eduquest evidence commit:** `82a34f3ab4617a51316bac8f4f530d118f093ebf` (`main`), release `v1.0.5`
 **Competitor evidence:** official product pages fetched on 12 December 2026. The URL for every claim is recorded next to it.
 
 ## Method and its limits
@@ -14,22 +14,45 @@
 
 ## The comparison at a glance
 
-| | Eduquest (this project) | Nagwa | Nafham | Madrasty | Noon Academy | Orcas | Khan Academy |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| What it is | Offline study app with installed course packs | Curriculum lessons plus paid live classes | Free crowd-sourced curriculum videos | Interactive video courses, live sessions, question bank | Social learning platform with teachers and groups | 1-to-1 paid tutoring marketplace | Free mastery-based practice library |
-| Egyptian school curriculum | Grade 11 only, 10 subjects, draft | Yes, primary to secondary, Egyptian | Yes, primary to secondary, Egyptian | Yes, Egyptian, by grade | Yes, exam preparation by country | Yes, Egyptian system among others | Not the Egyptian curriculum |
-| Languages | English, MSA, Egyptian Arabic | Arabic and English | Arabic | Arabic | Arabic (interface languages unverified) | Arabic and English | English primarily; Arabic unverified |
-| Works fully offline | Yes, core loop | Unverified | Unverified | Unverified | Unverified | No, sessions are live or online | Partial: videos can be downloaded, practice needs connection |
-| Practice with per-question explanation | Yes, when the pack supplies one | Yes: class pages state questions are solved in detail | Videos plus Q&A | Yes, in-lesson questions | Yes | Homework and reports from the tutor | Yes |
-| Progress from the learner's own answers | Yes, plus review suggestions with stated basis | Yes | Not stated | Yes | Yes | Tutor reports | Yes, mastery levels |
-| Gamification | Architecture only; awards nothing by decision | Not stated | Not stated | Competitions | Challenges with friends | Not stated | Mastery levels (verified); points and badges unverified |
-| Account required | No | Yes, for classes | Free browsing; account for saving (unverified) | Yes, for plans | Yes | Yes | Optional |
-| Cost | Free, no paid service | Paid per session and monthly | Free | Paid plans, free trial | Free and paid tiers (unverified) | Paid packages | Free |
-| Platform | Native Android | Web, iOS, Android | Web, Android, iOS | Web and app | Web, Android, iOS | Web, iOS, Android | Web, iOS, Android |
+### One: what each product is, which curriculum, and in which languages
+
+| Product | What it is | Egyptian curriculum | Languages |
+| --- | --- | --- | --- |
+| **Eduquest** | Offline study app with installed course packs | Three grades (10, 11 and 12), 29 subjects, draft | English, MSA, Egyptian Arabic |
+| Nagwa | Curriculum lessons plus paid live classes | Yes, primary to secondary, Egyptian | Arabic and English |
+| Nafham | Free crowd-sourced curriculum videos | Yes, primary to secondary, Egyptian | Arabic |
+| Madrasty | Interactive video courses, live sessions, question bank | Yes, Egyptian, by grade | Arabic |
+| Noon Academy | Social learning platform with teachers and groups | Yes, exam preparation by country | Arabic (interface languages unverified) |
+| Orcas | 1-to-1 paid tutoring marketplace | Yes, Egyptian system among others | Arabic and English |
+| Khan Academy | Free mastery-based practice library | Not the Egyptian curriculum | English primarily; Arabic unverified |
+
+### Two: offline, practice with explanations, and progress
+
+| Product | Works fully offline | Practice with per-question explanation | Progress from the learner's own answers |
+| --- | --- | --- | --- |
+| **Eduquest** | Yes, core loop | Yes, when the pack supplies one | Yes, plus review suggestions with stated basis |
+| Nagwa | Unverified | Yes: class pages state questions are solved in detail | Yes |
+| Nafham | Unverified | Videos plus Q&A | Not stated |
+| Madrasty | Unverified | Yes, in-lesson questions | Yes |
+| Noon Academy | Unverified | Yes | Yes |
+| Orcas | No, sessions are live or online | Homework and reports from the tutor | Tutor reports |
+| Khan Academy | Partial: videos can be downloaded, practice needs connection | Yes | Yes, mastery levels |
+
+### Three: gamification, account, cost and platforms
+
+| Product | Gamification | Account required | Cost | Platform |
+| --- | --- | --- | --- | --- |
+| **Eduquest** | XP, levels, four badges, streaks, all with published values | No | Free, no paid service | Native Android |
+| Nagwa | Not stated | Yes, for classes | Paid per session and monthly | Web, iOS, Android |
+| Nafham | Not stated | Free browsing; account to save (unverified) | Free | Web, Android, iOS |
+| Madrasty | Competitions | Yes, for plans | Paid plans, free trial | Web and app |
+| Noon Academy | Challenges with friends | Yes | Free and paid tiers (unverified) | Web, Android, iOS |
+| Orcas | Not stated | Yes | Paid packages | Web, iOS, Android |
+| Khan Academy | Mastery levels (verified); points and badges unverified | Optional | Free | Web, iOS, Android |
 
 Every "unverified" cell is a place where I could not confirm the fact from an official source. None of them should be read as a claim that the product lacks the feature.
 
-**The Eduquest column is pinned to one commit.** Its content figures describe `main` at `415016a` (ten Grade 11 packs). The working branch already carries seventeen packs, adding Grade 10, so the coverage row above will read differently by submission; see `TEST_RESULTS.md` section 7 for the exact counts.
+**The Eduquest column describes the submitted build.** Version 1.0.5 carries 29 course packs across Grades 10, 11 and 12, 164 units, 785 lessons and 2,063 questions, plus a demonstration pack. It also ships a timed challenge per topic, which opens at ten reviewed questions and runs ten questions in 300 seconds, and a mastery check per unit, which opens when the unit's lessons are finished and passes at seven of ten. Both are local and offline. The exact build identity is in `TEST_RESULTS.md` section 7.
 
 ## The competitors, one at a time
 
@@ -142,4 +165,4 @@ A comparison that only lists advantages is not a comparison. On published eviden
 
 ## The defensible difference, in one paragraph
 
-For a Grade 11 student in Egypt who studies on a phone with limited data, Eduquest is the only product in this comparison whose entire loop (lesson, practice, explanation, result, progress, review suggestion) runs from installed content with no account and no connection, in Egyptian Arabic as well as MSA and English, and whose every content pack states which textbook chapters it covers, which it could not read, and that no teacher has reviewed it. That is a narrow claim, and it is the one the repository can support.
+For a secondary-school student in Egypt who studies on a phone with limited data, Eduquest is the only product in this comparison whose entire loop (lesson, practice, explanation, result, progress, review suggestion) runs from installed content with no account and no connection, in Egyptian Arabic as well as MSA and English, and whose every content pack states which textbook chapters it covers, which it could not read, and that no teacher has reviewed it. That is a narrow claim, and it is the one the repository can support.

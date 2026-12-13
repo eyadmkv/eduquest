@@ -1,7 +1,7 @@
 # Technical Overview
 
 **Prepared:** 12 December 2026
-**Evidence commit:** `415016ac29a586f5d40af787a0b3d5563cf21218` (`main`)
+**Evidence commit:** `82a34f3ab4617a51316bac8f4f530d118f093ebf` (`main`, 13 December 2026), release `v1.0.5`
 **How to read this document:** each section names the files that prove it. Nothing here is described from the documentation alone; where a document and the code disagree, the code is reported.
 
 ---
@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | Application id | `com.eyadmkv.eduquest` | `app/build.gradle.kts` |
 | Kotlin package root | `com.eyadmkv.eduquest` | `app/src/main/java/...` |
-| Version | 0.2.0, versionCode 2 | `app/build.gradle.kts` |
+| Version | 1.0.5, versionCode 8 | `app/build.gradle.kts` |
 | minSdk | 30 (Android 11) | `app/build.gradle.kts` |
 | targetSdk / compileSdk | 35 / 35 | `app/build.gradle.kts` |
 | JDK / JVM target | 17 | `app/build.gradle.kts` |
@@ -40,7 +40,7 @@ com.eyadmkv.eduquest
 ├── data/repository     content, progress, preferences
 ├── domain/model        curriculum, learning and progress models
 ├── domain/rules        scoring, review suggestions, progression surfaces
-├── feature/*           onboarding, home, learn, lesson, quiz, progress, quests, settings, about
+├── feature/*           onboarding, home, learn, lesson, quiz, challenge, progress, quests, settings, about
 └── ui                  navigation host, routes, ViewModel factory, app icons
 ```
 
@@ -50,13 +50,13 @@ com.eyadmkv.eduquest
 
 ## 4. The database
 
-Room, schema version 1, schema exported to `app/schemas/com.eyadmkv.eduquest.data.db.EduQuestDatabase/1.json`. Three DAOs (`LearnerDao`, `ContentDao`, `ProgressDao`) with 81 query, insert, update and transaction annotations between them.
+Room, schema version 3, schema exported to `app/schemas/com.eyadmkv.eduquest.data.db.EduQuestDatabase/`. Three DAOs (`LearnerDao`, `ContentDao`, `ProgressDao`) with 97 query, insert, update and transaction annotations between them.
 
-**Entities (16):** `learner_profile`, `learner_subject_preference`, `content_pack`, `subject`, `unit`, `lesson`, `lesson_block`, `quiz`, `question`, `question_option`, `practice_session`, `attempt`, `lesson_completion`, `progress_event`, `badge_award`, `app_setting`.
+**Entities (17):** `learner_profile`, `learner_subject_preference`, `content_pack`, `subject`, `unit`, `lesson`, `lesson_block`, `quiz`, `question`, `question_option`, `practice_session`, `attempt`, `lesson_completion`, `progress_event`, `badge_award`, `app_setting`, `challenge_attempt`.
 
-**Relationships:** content tables cascade from their pack (`content_pack` → `subject` → `unit` → `lesson` → `lesson_block`, and `lesson` → `quiz` → `question` → `question_option`). Learner tables do not: `attempt`, `practice_session`, `lesson_completion` and `progress_event` deliberately have no foreign key into content, so removing or replacing a pack cannot delete a learner's history. The remove-pack confirmation says so in plain language ("Its lessons and questions are removed. Your answers stay, so your record is not lost.").
+**Relationships:** content tables cascade from their pack (`content_pack` → `subject` → `unit` → `lesson` → `lesson_block`, and `lesson` → `quiz` → `question` → `question_option`). Learner tables do not: `attempt`, `practice_session`, `lesson_completion`, `progress_event` and `challenge_attempt` deliberately have no foreign key into content, so removing or replacing a pack cannot delete a learner's history. The remove-pack confirmation says so in plain language ("Its lessons and questions are removed. Your answers stay, so your record is not lost.").
 
-**Migrations:** version 1 is the first shipped schema, so the migration array is empty at this commit. The working branch has already moved to **schema version 3**, adding a migration for storing finished challenge attempts (`0e470dd`); this document describes version 1. `MIGRATION_POLICY` in `EduQuestDatabase.kt` states the rule new migrations must follow: preserve attempts, sessions, completions and progress events; no destructive migration in release builds. `DatabaseSchemaTest` fails when the database version moves ahead of the exported schema, when an intermediate version has no schema, or when a version above 1 arrives without a migration.
+**Migrations:** two are recorded and tested, `MIGRATION_1_2` and `MIGRATION_2_3`, and `MigrationTest` exercises them. Version 3 adds the challenge attempt table. `MIGRATION_POLICY` in `EduQuestDatabase.kt` states the rule new migrations must follow: preserve attempts, sessions, completions and progress events; no destructive migration in release builds. `DatabaseSchemaTest` fails when the database version moves ahead of the exported schema, when an intermediate version has no schema, or when a version above 1 arrives without a migration. `MIGRATION_POLICY` in `EduQuestDatabase.kt` states the rule new migrations must follow: preserve attempts, sessions, completions and progress events; no destructive migration in release builds. `DatabaseSchemaTest` fails when the database version moves ahead of the exported schema, when an intermediate version has no schema, or when a version above 1 arrives without a migration.
 
 **No personal data:** the profile stores a language tag, a stage, a grade, an onboarding flag and an onboarding step. No name, birth date, school, address, contact or device identifier is stored anywhere in the schema, and the class comment says so.
 
@@ -74,7 +74,7 @@ A pack is a folder with five JSON files: `manifest.json`, `subjects.json`, `unit
 
 ## 6. Localization
 
-- Three resource sets: `res/values` (English, 231 strings), `res/values-ar` (Modern Standard Arabic, 230), `res/values-b+arz` (Egyptian Arabic, 230). `app_name` is `translatable="false"` because it is a brand name.
+- Three resource sets: `res/values` (English, 382 strings), `res/values-ar` (Modern Standard Arabic, 381), `res/values-b+arz` (Egyptian Arabic, 381). `app_name` is `translatable="false"` because it is a brand name, and it reads `Eduquest`.
 - Egyptian Arabic uses the BCP-47 subtag `b+arz`; `values-arz` does not resolve on Android, which is why the folder is named the way it is (`TRANSLATIONS.md`).
 - Language is switched at runtime with `AppCompatDelegate.setApplicationLocales`, which backports per-app locales to API 30 (`core/localization/LocaleController.kt`).
 - `supportsRtl="true"` in the manifest; layouts use start/end semantics.
@@ -84,7 +84,7 @@ A pack is a folder with five JSON files: `manifest.json`, `subjects.json`, `unit
 ## 7. Design system and motion
 
 - Tokens for colour, spacing, radius and type in `core/designsystem/theme` (`Color.kt`, `Tokens.kt`, `Type.kt`, `Theme.kt`), with Material 3 semantic roles and a stable fallback palette.
-- Type: Inter for interface headings and body, Fraunces for display voice, IBM Plex Sans Arabic for Arabic text. All three are bundled as `.ttf` under `res/font` (see the licence note in `CONTENT_AND_IP_STATUS.md`).
+- Type: Inter for interface headings and body, Fraunces for display voice, IBM Plex Sans Arabic for Arabic text. All three are bundled as `.ttf` under `res/font`, with their OFL licence texts in `licenses/`, and `FontLicenceTest` fails the build if a licence file goes missing.
 - Shared components in `core/designsystem/component/Components.kt`: cards, section headers, empty state, error state, loading state, progress rail, primary button.
 - Motion uses Compose animation APIs only, driven from `LocalMotionEnabled`, so a reduced-motion setting collapses every animation to zero duration in one place (`DECISIONS.md` D-015).
 - Subject identity is drawn in code as a vector glyph per subject (`ui/component/SubjectGlyph.kt`), not as bitmap art.
@@ -95,22 +95,23 @@ A pack is a folder with five JSON files: `manifest.json`, `subjects.json`, `unit
 | --- | --- | --- |
 | Scoring | Whether a selected option is correct, and whether a selection is submittable at all | `domain/rules/ScoringRules.kt` |
 | Review suggestions | Which topics to suggest: at least 5 answers, accuracy below 70%, 30-day window, at most 3 suggestions, with the numbers shown to the learner | `domain/rules/ReviewSuggestionRules.kt`, `ReviewRuleDefaults` |
-| Progression | XP, levels, badges and streaks. The shipped implementations answer "no value approved", so nothing is awarded | `domain/rules/ProgressionRules.kt` |
+| Progression | 10 XP for a correct answer, 20 XP for finishing a lesson, nothing for replaying a question or a lesson already recorded, one level per 100 XP, four badges (first lesson, ten lessons, perfect practice, seven-day streak), and a streak counted on days a lesson was finished | `domain/rules/ProgressionRules.kt`, `DECISIONS.md` |
+| Challenges | A timed challenge opens at ten reviewed questions in a topic: ten questions, 300 seconds, 450 seconds at font scale 1.5 or more. A mastery check opens when every lesson in a unit is finished: ten questions, pass at seven | `domain/rules/ChallengeRules.kt`, `ChallengeClock.kt`, `DECISIONS.md` D-020 to D-024 |
 | XP idempotency | Award event ids are derived from rules version, event type and source, so a duplicate tap or a restart maps to the same primary key and the second write is a no-op | `domain/rules/XpAwarder.kt` |
 
 ## 9. Tests, CI and release
 
-- **44 JVM tests** across five classes at the evidence commit: `RulesAndValidationTest` (scoring, level boundaries, the reward gate, streak fixture, review rules, pack validation, localized text), `MultiPackInstallTest`, `DatabaseSchemaTest`, `ScreenScreenshotTest`, `OnboardingScreenshotTest`.
+- **200 JVM tests** in 30 classes at this commit. They cover scoring and validation, progression and the XP ledger, challenge rules and the challenge clock, migrations and schema, pack installation and identity, Arabic numerals and plural quantity, bidirectional text and the fraction order, branding, font licences, and 80 render-capture tests across the screens, the challenge flow, large text and Arabic RTL.
 - **Screenshot tests are gates, not just pictures.** Every capture renders a real screen over the real installer and repository, then fails the build if the rendered text contains a singular count followed by a plural noun, or if any clickable node has no text, content description or state description (`DECISIONS.md` D-014, D-016).
 - **Large text:** the same screens are rendered at font scale 1.5 and 2.0.
 - **CI, `Android` workflow:** on every push to `main` and every pull request, it runs `:app:assembleDebug`, `:app:testDebugUnitTest`, `:app:lintDebug` and `:app:assembleRelease`, then uploads the captures and reports. The workflow file is `.github/workflows/android.yml`.
 - **CI, `Release` workflow:** runs when `app/build.gradle.kts` changes on `main`, builds the release APK, and publishes it as a GitHub release asset.
-- **Published build:** release `v0.2.0-2`, asset `eduquest-v0.2.0-2.apk`, 5,005,234 bytes, published 12 December 2026, signed with the Android debug key. It installs on a device; it is not a Play upload (`DECISIONS.md` D-017, `RELEASE.md`). It is built from `415016a`, the commit this document describes. The working branch is at versionCode 3, versionName 1.0.0, and has no tag or published asset, so no downloadable APK exists yet for the newer tree (`TEST_RESULTS.md` section 2).
+- **Published build:** release `v1.0.5`, asset `eduquest-v1.0.5.apk`, 6,822,090 bytes, SHA-256 `6b871fb46c34b3fed674a43f14eb9ad426aaf2712fd51a9b84b4472358f5dcc5`, signed with the release key, built from `82a34f3` and published 13 December 2026. Download: https://github.com/eyadmkv/eduquest/releases/download/v1.0.5/eduquest-v1.0.5.apk. It installs on a device; it is not a Play upload.
 - **What CI does not do:** there is no emulator and no device in the build environment, so instrumented tests, a real TalkBack pass, process-recreation testing and performance profiling have not run. `TEST_RESULTS.md` records this without softening it.
 
 ## 10. Privacy and security
 
-- **No permissions.** `app/src/main/AndroidManifest.xml` declares none, and no source file requests one.
+- **One permission, no runtime prompt.** `app/src/main/AndroidManifest.xml` declares `ACCESS_NETWORK_STATE` only, which is a normal permission and asks the user nothing. There is no `INTERNET` permission, so the app cannot open a network connection even in principle.
 - **No network.** There is no HTTP client dependency and no network code; all content is bundled or installed from a file the user chooses.
 - **Backup off.** `android:allowBackup="false"` and `android:fullBackupContent="false"`, so the learning record does not leave the device through Android backup.
 - **Data minimisation.** The profile is a language, a stage, a grade and optional subject choices. No learner answers are logged.
@@ -119,9 +120,9 @@ A pack is a folder with five JSON files: `manifest.json`, `subjects.json`, `unit
 
 ## 11. Known technical limitations
 
-1. Content is draft, one grade, and has declared gaps. The app surfaces this rather than hiding it.
-2. No XP, levels, badges or streaks are active; the Quests screen explains why.
-3. No timed or mastery challenge feature exists at this commit.
+1. Content is draft, covers three grades, and has declared gaps. The app surfaces this rather than hiding it.
+2. Rewards are active, but the values are the owner's first policy and have not been playtested with students.
+3. The challenge flow is implemented and covered by tests, but its timing behaviour has never been observed on a real device.
 4. No instrumented or device test has run. Accessibility is verified at the semantics-tree level only.
 5. The release APK is debug-signed. A real upload key is the one thing needed before Google Play.
-6. `RELEASE.md` still describes the project as a "planning foundation" while the app ships an APK. That inconsistency sits in a root document owned by another workstream and is recorded in `FINAL_SUBMISSION_CHECKLIST.md` rather than edited here.
+6. Two places still read `EDUQUEST`: the `publisher` field in all 18 pack manifests, and the heading of `README.md`. Neither is visible on a phone screen, and both are recorded in `FINAL_SUBMISSION_CHECKLIST.md`.
