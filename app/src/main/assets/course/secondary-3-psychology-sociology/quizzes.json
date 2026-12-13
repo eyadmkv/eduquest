@@ -50,6 +50,92 @@
           "ar": "نادى بذكاءات متعددة مستقلة إلى حد كبير.",
           "arz": "نادى بذكاءات متعددة مستقلة نسبيًا."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A student is excellent at music and weak at mathematics. What does the theory of multiple intelligences say about this?",
+          "ar": "طالب بارع في الموسيقى وضعيف في الرياضيات. ماذا تقول نظرية الذكاءات المتعددة عن ذلك؟",
+          "arz": "طالب شاطر في الموسيقى وضعيف في الرياضيات. نظرية الذكاءات المتعددة بتقول إيه عن ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Strength in one intelligence does not require strength in another, because they are relatively independent",
+              "ar": "التفوق في ذكاء لا يلزم منه التفوق في آخر، لأنها مستقلة نسبيًا",
+              "arz": "التفوق في ذكاء مش لازم منه تفوق في تاني، لأنها مستقلة نسبيًا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The student must be weak in all intelligences at once",
+              "ar": "لا بد أن يكون الطالب ضعيفًا في كل الذكاءات معًا",
+              "arz": "لازم الطالب يبقى ضعيف في كل الذكاءات مع بعض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The musical strength will raise the mathematical score by itself",
+              "ar": "سيرفع التفوق الموسيقي درجة الرياضيات من تلقاء نفسه",
+              "arz": "التفوق الموسيقي هيرفع درجة الرياضيات لوحده"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Gardner treats the intelligences as relatively independent, so a profile can be high in one and low in another. That independence is exactly why one score cannot describe a person.",
+          "ar": "يعامل جاردنر الذكاءات على أنها مستقلة نسبيًا، فيمكن أن يكون الشخص مرتفعًا في ذكاء ومنخفضًا في آخر. وهذا الاستقلال هو بالضبط سبب أن درجة واحدة لا تصف شخصًا.",
+          "arz": "جاردنر بيعامل الذكاءات على إنها مستقلة نسبيًا، فممكن الشخص يبقى عالي في ذكاء ومنخفض في تاني. والاستقلال ده هو بالظبط سبب إن درجة واحدة ما بتوصفش شخص."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which claim would Gardner reject?",
+          "ar": "أي دعوى يرفضها جاردنر؟",
+          "arz": "أنهي كلام جاردنر بيرفضه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One score can describe a person intelligence",
+              "ar": "درجة واحدة تصف ذكاء الشخص",
+              "arz": "درجة واحدة توصف ذكاء الشخص"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Intelligences can be developed by practice",
+              "ar": "يمكن تنمية الذكاءات بالتدريب",
+              "arz": "الذكاءات ممكن تتنمى بالتدريب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Intelligences are relatively independent",
+              "ar": "الذكاءات مستقلة نسبيًا",
+              "arz": "الذكاءات مستقلة نسبيًا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "His whole argument is against the single score, since a person can be strong in one intelligence and weak in another. The other two claims are his own positions.",
+          "ar": "حجته كلها ضد الدرجة الواحدة، لأن الشخص قد يكون قويًا في ذكاء وضعيفًا في آخر. والدعويان الأخريان من مواقفه هو.",
+          "arz": "حجته كلها ضد الدرجة الواحدة، لأن الشخص ممكن يبقى قوي في ذكاء وضعيف في تاني. والكلامين التانيين من مواقفه هو."
+        }
       }
     ]
   },
@@ -103,6 +189,92 @@
           "en": "Repeated presentation without the natural stimulus produces extinction.",
           "ar": "التكرار دون المثير الطبيعي يؤدي إلى الانطفاء.",
           "arz": "التكرار من غير المثير الطبيعي بيوصل للانطفاء."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A bell is rung with food many times, then the bell is rung alone many times with no food. What happens?",
+          "ar": "يُقرع جرس مع الطعام مرات كثيرة، ثم يُقرع الجرس وحده مرات كثيرة دون طعام. ماذا يحدث؟",
+          "arz": "جرس بيتقرع مع الأكل مرات كتير، وبعدين بيتقرع لوحده مرات كتير من غير أكل. بيحصل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The response weakens and extinguishes",
+              "ar": "يضعف الاستجابة وينطفئ",
+              "arz": "الاستجابة بتضعف وبتنطفي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The response becomes stronger each time",
+              "ar": "تقوى الاستجابة في كل مرة",
+              "arz": "الاستجابة بتقوى كل مرة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The response disappears for ever and never returns",
+              "ar": "تختفي الاستجابة نهائيًا ولا تعود",
+              "arz": "الاستجابة بتختفي خالص وعمرها ما ترجع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Repeating the conditioned stimulus without the natural one weakens the response until it extinguishes. The page adds that it may return spontaneously after a rest, which is why disappearing for ever is wrong.",
+          "ar": "تكرار المثير الشرطي دون المثير الطبيعي يضعف الاستجابة حتى تنطفئ. وتضيف الصفحة أنها قد تعود تلقائيًا بعد راحة، ولهذا خطأ القول إنها تختفي نهائيًا.",
+          "arz": "تكرار المثير الشرطي من غير المثير الطبيعي بيضعف الاستجابة لحد ما تنطفي. والصفحة بتضيف إنها ممكن ترجع تلقائيًا بعد راحة، وعشان كده غلط نقول إنها بتختفي خالص."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In classical conditioning, what becomes conditioned?",
+          "ar": "في الإشراط الكلاسيكي، ما الذي يصير شرطيًا؟",
+          "arz": "في الإشراط الكلاسيكي، إيه اللي بيبقى شرطي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The neutral stimulus becomes conditioned and the response becomes conditioned",
+              "ar": "يصير المثير المحايد شرطيًا وتصير الاستجابة شرطية",
+              "arz": "المثير المحايد بيبقى شرطي والاستجابة بتبقى شرطية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The natural stimulus becomes neutral",
+              "ar": "يصير المثير الطبيعي محايدًا",
+              "arz": "المثير الطبيعي بيبقى محايد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Only the response changes, and the stimulus stays as it was",
+              "ar": "تتغير الاستجابة وحدها ويبقى المثير كما هو",
+              "arz": "الاستجابة بس هي اللي بتتغير والمثير بيفضل زي ما هو"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The pairing moves the neutral stimulus into the place of the natural one, so both the stimulus and the response carry the label conditioned. Saying only the response changes leaves the stimulus unexplained.",
+          "ar": "الاقتران ينقل المثير المحايد إلى موضع المثير الطبيعي، فيحمل المثير والاستجابة معًا صفة الشرطية. والقول إن الاستجابة وحدها تتغير يترك المثير دون تفسير.",
+          "arz": "الاقتران بينقل المثير المحايد لمكان المثير الطبيعي، فالمثير والاستجابة الاتنين بياخدوا صفة الشرطية. والقول إن الاستجابة بس هي اللي بتتغير بيسيب المثير من غير تفسير."
         }
       }
     ]
@@ -158,6 +330,92 @@
           "ar": "المعدل يختلف بين الأفراد لكن ترتيب المراحل لا يتغير.",
           "arz": "المعدل بيختلف بين الناس لكن ترتيب المراحل مبيتغيرش."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A child learns to sit before standing and to stand before walking, though children differ in the age at which each happens. Which principles does this show?",
+          "ar": "يتعلم الطفل الجلوس قبل الوقوف والوقوف قبل المشي، مع اختلاف الأطفال في العمر الذي يحدث فيه كل ذلك. أي مبدأين يظهرهما هذا؟",
+          "arz": "الطفل بيتعلم يقعد قبل ما يقف ويقف قبل ما يمشي، مع إن الأطفال بيختلفوا في العمر اللي بيحصل فيه كل ده. ده بيوضح أنهي مبدأين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A fixed sequence with a rate that differs between individuals",
+              "ar": "تسلسل ثابت بمعدل يختلف بين الأفراد",
+              "arz": "تسلسل ثابت بمعدل بيختلف بين الأفراد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A random order with an equal rate for all",
+              "ar": "ترتيب عشوائي بمعدل متساوٍ للجميع",
+              "arz": "ترتيب عشوائي بمعدل متساوي للكل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Growth that stops after childhood",
+              "ar": "نمو يتوقف بعد الطفولة",
+              "arz": "نمو بيقف بعد الطفولة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The order of the stages holds for everyone while the age differs, which is the principle that the rate varies between people and the sequence does not. Growth is also described as continuous to death, so stopping after childhood is wrong.",
+          "ar": "ترتيب المراحل ثابت للجميع مع اختلاف العمر، وهذا مبدأ أن المعدل يختلف بين الناس والتسلسل لا. والنمو أيضًا مستمر إلى الموت، فتوقفه بعد الطفولة خطأ.",
+          "arz": "ترتيب المراحل ثابت للكل مع اختلاف العمر، وده مبدأ إن المعدل بيختلف بين الناس والتسلسل لا. والنمو كمان مستمر للموت، فتوقفه بعد الطفولة غلط."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement about growth is wrong?",
+          "ar": "أي عبارة عن النمو خطأ؟",
+          "arz": "أنهي كلام عن النمو غلط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Growth means increase in size only",
+              "ar": "النمو هو زيادة في الحجم فقط",
+              "arz": "النمو هو زيادة في الحجم بس"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Growth continues from conception to death",
+              "ar": "النمو مستمر من التكوين إلى الموت",
+              "arz": "النمو مستمر من التكوين للموت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Growth follows a direction from head to foot",
+              "ar": "يتبع النمو اتجاهًا من الرأس إلى القدم",
+              "arz": "النمو بيمشي في اتجاه من الراس للقدم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The page opens by saying growth is a change in body, mind and social relations and not only an increase in size. The other two statements are printed principles.",
+          "ar": "تفتتح الصفحة بأن النمو تغير في الجسم والعقل والعلاقات الاجتماعية وليس زيادة في الحجم فقط. والعبارتان الأخريان من المبادئ المطبوعة.",
+          "arz": "الصفحة بتبدأ بأن النمو تغير في الجسم والعقل والعلاقات الاجتماعية مش زيادة في الحجم بس. والعبارتين التانيين من المبادئ المطبوعة."
+        }
       }
     ]
   },
@@ -211,6 +469,92 @@
           "en": "The two interact: limits from heredity, position from environment.",
           "ar": "يتفاعل العاملان: حدود من الوراثة وموضع من البيئة.",
           "arz": "الاتنين بيتفاعلوا: حدود من الوراثة ومكان من البيئة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two children have the same heredity for height but one grows taller. How does the unit explain this?",
+          "ar": "طفلان لهما الاستعداد الوراثي نفسه للطول لكن أحدهما يصير أطول. كيف تفسر الوحدة ذلك؟",
+          "arz": "طفلين ليهم نفس الاستعداد الوراثي للطول بس واحد فيهم بيطلع أطول. الوحدة بتفسر ده إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Heredity sets the limits and the environment decides where inside them the person reaches",
+              "ar": "تحدد الوراثة الحدود ويحدد البيئة الموضع الذي يبلغه الشخص داخلها",
+              "arz": "الوراثة بتحدد الحدود والبيئة بتحدد الشخص بيوصل فين جوّاها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Heredity decides everything and the environment has no role",
+              "ar": "الوراثة تحدد كل شيء ولا دور للبيئة",
+              "arz": "الوراثة بتحدد كل حاجة والبيئة ملوهاش دور"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The environment overrides heredity completely",
+              "ar": "تلغي البيئة أثر الوراثة تمامًا",
+              "arz": "البيئة بتلغي أثر الوراثة خالص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The two factors interact: heredity fixes the range and the environment places the person within it, so neither works alone. Both one-sided answers contradict that interaction.",
+          "ar": "العاملان يتفاعلان: فالوراثة تحدد المدى والبيئة تضع الشخص داخله، فلا يعمل أحدهما وحده. والإجابتان الأحاديتان تناقضان هذا التفاعل.",
+          "arz": "العاملين بيتفاعلوا: الوراثة بتحدد المدى والبيئة بتحط الشخص جوّاه، فولا واحد فيهم بيشتغل لوحده. والإجابتين الأحاديتين بيناقضوا التفاعل ده."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is an environmental factor named in the study of growth?",
+          "ar": "أي مما يأتي عامل بيئي تذكره دراسة النمو؟",
+          "arz": "أنهي واحد من دول عامل بيئي بذكره درس النمو؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Family relations",
+              "ar": "العلاقات الأسرية",
+              "arz": "العلاقات الأسرية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The limits set at conception",
+              "ar": "الحدود المحددة عند التكوين",
+              "arz": "الحدود المحددة عند التكوين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The sequence of stages",
+              "ar": "تسلسل المراحل",
+              "arz": "تسلسل المراحل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The environmental factors the unit names are nutrition, health, family relations, school and culture. The limits at conception belong to heredity, and the sequence of stages is a principle of growth, not an environmental factor.",
+          "ar": "العوامل البيئية التي تسميها الوحدة هي التغذية والصحة والعلاقات الأسرية والمدرسة والثقافة. والحدود عند التكوين تخص الوراثة، وتسلسل المراحل مبدأ من مبادئ النمو لا عامل بيئي.",
+          "arz": "العوامل البيئية اللي الوحدة بتسميها هي التغذية والصحة والعلاقات الأسرية والمدرسة والثقافة. والحدود عند التكوين بتخص الوراثة، وتسلسل المراحل مبدأ من مبادئ النمو مش عامل بيئي."
         }
       }
     ]
@@ -266,6 +610,92 @@
           "ar": "التنظيم الداخلي يفسر ثبات السلوك في المواقف المختلفة.",
           "arz": "التنظيم الداخلي بيفسّر ثبات السلوك في المواقف المختلفة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A researcher wants to explain why a person behaves similarly at work and at home. Which definition of personality does this?",
+          "ar": "يريد باحث أن يفسر تشابه سلوك شخص في العمل وفي البيت. أي تعريف للشخصية يفعل ذلك؟",
+          "arz": "باحث عايز يفسر ليه شخص سلوكه متشابه في الشغل وفي البيت. أنهي تعريف للشخصية بيعمل كده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Personality as an internal organisation",
+              "ar": "الشخصية تنظيم داخلي",
+              "arz": "الشخصية تنظيم داخلي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Personality as a stimulus",
+              "ar": "الشخصية مثير",
+              "arz": "الشخصية مثير"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Personality as a response",
+              "ar": "الشخصية استجابة",
+              "arz": "الشخصية استجابة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The internal organisation is the definition that explains consistency across situations, because it is the stable system that produces the behaviour. The stimulus looks at the impression left on others and the response at what observers see, and neither explains the stability.",
+          "ar": "التنظيم الداخلي هو التعريف الذي يفسر الثبات عبر المواقف، لأنه النظام المستقر الذي ينتج السلوك. والمثير ينظر إلى الانطباع الذي يتركه الشخص في الآخرين والاستجابة إلى ما يلاحظه المراقبون، ولا يفسر أي منهما الثبات.",
+          "arz": "التنظيم الداخلي هو التعريف اللي بيفسر الثبات عبر المواقف، لأنه النظام المستقر اللي بينتج السلوك. والمثير بينظر للانطباع اللي الشخص بيسيبه في الآخرين والاستجابة للي المراقبين بيشوفوه، وولا واحد فيهم بيفسر الثبات."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which definition of personality looks at the impression a person leaves on others?",
+          "ar": "أي تعريف للشخصية ينظر إلى الانطباع الذي يتركه الشخص في الآخرين؟",
+          "arz": "أنهي تعريف للشخصية بينظر للانطباع اللي الشخص بيسيبه في الآخرين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The definition as a stimulus",
+              "ar": "التعريف بوصفها مثيرًا",
+              "arz": "التعريف على إنها مثير"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The definition as a response",
+              "ar": "التعريف بوصفها استجابة",
+              "arz": "التعريف على إنها استجابة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The definition as an internal organisation",
+              "ar": "التعريف بوصفها تنظيمًا داخليًا",
+              "arz": "التعريف على إنها تنظيم داخلي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The stimulus definition starts from the effect on the observer, which is the impression left on others. The response definition starts from the behaviour observed, and the internal organisation from the system inside.",
+          "ar": "تعريف المثير يبدأ من الأثر في الملاحظ، وهو الانطباع المتروك في الآخرين. وتعريف الاستجابة يبدأ من السلوك الملاحظ، والتنظيم الداخلي من النظام الداخلي.",
+          "arz": "تعريف المثير بيبدأ من الأثر في اللي بيشوف، وهو الانطباع اللي بيتبقى في الآخرين. وتعريف الاستجابة بيبدأ من السلوك الملاحظ، والتنظيم الداخلي من النظام الداخلي."
+        }
       }
     ]
   },
@@ -319,6 +749,92 @@
           "en": "Healthy adjustment changes the situation or the plan rather than avoiding it.",
           "ar": "التوافق السليم يغيّر الموقف أو الخطة لا يتهرب منها.",
           "arz": "التوافق السليم بيغيّر الموقف أو الخطة مش بيهرب منها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A student fails a test and says the teacher is unfair to everyone instead of studying the weak topic. Which method of adjustment is this?",
+          "ar": "طالب يرسب في اختبار فيقول إن المعلم ظالم للجميع بدلًا من دراسة الموضوع الضعيف. أي أسلوب تكيف هذا؟",
+          "arz": "طالب سقط في اختبار فقال إن المدرس ظالم للكل بدل ما يدرس الموضوع الضعيف. ده أسلوب تكيف إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A defensive method, because it protects the self without solving the problem",
+              "ar": "أسلوب دفاعي، لأنه يحمي الذات دون حل المشكلة",
+              "arz": "أسلوب دفاعي، لأنه بيحمي الذات من غير ما يحل المشكلة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A healthy method, because it accepts a limit",
+              "ar": "أسلوب صحي، لأنه يقبل حدًا",
+              "arz": "أسلوب صحي، لأنه بيقبل حد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A healthy method, because it changes the plan",
+              "ar": "أسلوب صحي، لأنه يغير الخطة",
+              "arz": "أسلوب صحي، لأنه بيغير الخطة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Blaming others is one of the defensive methods the unit lists, and it leaves the weak topic untouched, so the difficulty returns. Healthy methods change the situation or the plan, which this does not.",
+          "ar": "إلقاء اللوم على الآخرين أحد الأساليب الدفاعية التي تذكرها الوحدة، ويترك الموضوع الضعيف دون معالجة فتعود الصعوبة. والأساليب الصحية تغير الموقف أو الخطة، وهذا ليس منها.",
+          "arz": "إلقاء اللوم على الآخرين واحد من الأساليب الدفاعية اللي الوحدة بتذكرها، وبیسيب الموضوع الضعيف من غير معالجة فالصعوبة بترجع. والأساليب الصحية بتغير الموقف أو الخطة، وده مش منها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is a healthy method of adjustment?",
+          "ar": "أي مما يأتي أسلوب تكيف صحي؟",
+          "arz": "أنهي واحد من دول أسلوب تكيف صحي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Asking for help with the part you cannot do alone",
+              "ar": "طلب المساعدة في الجزء الذي لا تستطيعه وحدك",
+              "arz": "تطلب مساعدة في الجزء اللي ما تقدرش تعمله لوحدك"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Denying that the problem exists",
+              "ar": "إنكار وجود المشكلة",
+              "arz": "تنكر إن المشكلة موجودة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Projecting the fault onto someone else",
+              "ar": "إسقاط الخطأ على شخص آخر",
+              "arz": "ترمي الغلط على حد تاني"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Asking for help changes the plan and moves the problem toward a solution. Denial and projection protect the self while leaving the problem in place, which the unit classes as defensive.",
+          "ar": "طلب المساعدة يغير الخطة ويدفع المشكلة نحو الحل. والإنكار والإسقاط يحميان الذات ويتركان المشكلة قائمة، وتصنفهما الوحدة دفاعيين.",
+          "arz": "طلب المساعدة بيغير الخطة وبيحرك المشكلة ناحية الحل. والإنكار والإسقاط بيحموا الذات وبيسيبوا المشكلة زي ما هي، والوحدة بتصنفهم دفاعيين."
         }
       }
     ]
@@ -374,6 +890,92 @@
           "ar": "الخارجية والعمومية والإلزام علاماته الثلاث.",
           "arz": "الخارجية والعمومية والإلزام علاماته التلاتة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A researcher studies how people queue in a bank because the bank is short of counters. Does this count as a social phenomenon for Durkheim?",
+          "ar": "يدرس باحث كيف يصطف الناس في مصرف لأن المصرف يعاني نقصًا في الشبابيك. هل يُعد هذا ظاهرة اجتماعية عند دوركايم؟",
+          "arz": "باحث بيدرس إزاي الناس بتصطف في بنك لأن البنك عنده نقص في الشبابيك. ده يعتبر ظاهرة اجتماعية عند دوركايم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Yes, because it is external to the individual, general in the society and binding on the individual",
+              "ar": "نعم، لأنه خارج عن الفرد وعام في المجتمع وملزم للفرد",
+              "arz": "أيوه، لأنه خارج عن الفرد وعام في المجتمع وملزم للفرد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "No, because it involves money",
+              "ar": "لا، لأنه يتعلق بالمال",
+              "arz": "لأ، لأنه بيتعلق بالفلوس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "No, because a queue is a personal habit",
+              "ar": "لا، لأن الاصطفاف عادة شخصية",
+              "arz": "لأ، لأن الاصطفاف عادة شخصية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The queue meets the three marks: it is outside the person, shared across the society and it constrains behaviour. A personal habit would fail those marks, which is the distinction the page draws.",
+          "ar": "الاصطفاف يحقق العلامات الثلاث: فهو خارج عن الشخص وعام في المجتمع ويلزم السلوك. والعادة الشخصية تفشل في هذه العلامات، وهذا هو الفرق الذي ترسمه الصفحة.",
+          "arz": "الاصطفاف بيحقق التلات علامات: هو بره عن الشخص وعام في المجتمع وملزم للسلوك. والعادة الشخصية بتفشل في العلامات دي، وده الفرق اللي الصفحة بترسمه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is NOT one of the marks Durkheim required of a social phenomenon?",
+          "ar": "أي مما يأتي ليس من العلامات التي اشترطها دوركايم في الظاهرة الاجتماعية؟",
+          "arz": "أنهي واحد من دول مش من العلامات اللي دوركايم اشترطها في الظاهرة الاجتماعية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is felt by the individual as pleasant",
+              "ar": "يشعر الفرد به على أنه ممتع",
+              "arz": "الفرد بيحس بيه على إنه ممتع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is external to the individual",
+              "ar": "خارج عن الفرد",
+              "arz": "خارج عن الفرد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is binding on the individual",
+              "ar": "ملزم للفرد",
+              "arz": "ملزم للفرد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The three marks are externality, generality and constraint, and pleasantness is none of them: a phenomenon can bind people and still be unpleasant. The other two are printed marks.",
+          "ar": "العلامات الثلاث هي الخروج عن الفرد والعموم والإلزام، والإمتاع ليس منها: فقد تكون الظاهرة ملزمة للناس ومع ذلك غير ممتعة. والعلامتان الأخريان مطبوعتان.",
+          "arz": "العلامات التلاتة هي الخروج عن الفرد والعموم والإلزام، والإمتاع مش منهم: الظاهرة ممكن تبقى ملزمة للناس وبرضه مش ممتعة. والعلامتين التانيين مطبوعتين."
+        }
       }
     ]
   },
@@ -427,6 +1029,92 @@
           "en": "Competition is goal-directed and non-harmful, while conflict aims to harm or block.",
           "ar": "التنافس موجه لهدف وغير ضار، أما الصراع فيقصد الإضرار أو الإعاقة.",
           "arz": "التنافس موجّه لهدف ومش ضار، أما الصراع فبيقصد الإضرار أو التعطيل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two companies compete for the same contract and neither tries to damage the other. Which social process is this?",
+          "ar": "تتنافس شركتان على العقد نفسه ولا تحاول أي منهما إلحاق الضرر بالأخرى. أي عملية اجتماعية هذه؟",
+          "arz": "شركتين بيتنافسوا على نفس العقد وولا واحدة فيهم بتحاول تأذي التانية. دي عملية اجتماعية إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Competition, because the goal is shared and limited but no harm is intended",
+              "ar": "التنافس، لأن الهدف مشترك ومحدود ولا يُقصد به ضرر",
+              "arz": "التنافس، لأن الهدف مشترك ومحدود ومفيش ضرر مقصود"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Conflict, because both want the same thing",
+              "ar": "الصراع، لأن الاثنتين تريدان الشيء نفسه",
+              "arz": "الصراع، لأن الاتنين عايزين نفس الحاجة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Assimilation, because the two companies work alike",
+              "ar": "الاندماج، لأن الشركتين تعملان بالطريقة نفسها",
+              "arz": "الاندماج، لأن الشركتين بيشتغلوا بنفس الطريقة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Competition seeks the same limited goal without harming the other, which is exactly what the two companies do. Conflict would add the intent to harm or block, and assimilation blends the groups themselves.",
+          "ar": "التنافس يسعى إلى الهدف المحدود نفسه دون إضرار بالآخر، وهو ما تفعله الشركتان تمامًا. والصراع يضيف قصد الإضرار أو الإعاقة، والاندماج يمزج الجماعتين نفسهما.",
+          "arz": "التنافس بيسعى لنفس الهدف المحدود من غير إضرار بالتاني، وده بالظبط اللي الشركتين بيعملوه. والصراع بيضيف قصد الإضرار أو الإعاقة، والاندماج بيمزج الجماعتين نفسهم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A long conflict between two groups ends in an agreement that settles it. Which process has taken place?",
+          "ar": "ينتهي صراع طويل بين جماعتين باتفاق يحسمه. أي عملية حدثت؟",
+          "arz": "صراع طويل بين جماعتين بينتهي باتفاق بيحسمه. حصلت عملية إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Accommodation, which settles a conflict",
+              "ar": "التوفيق، وهو الذي يحسم الصراع",
+              "arz": "التوفيق، وهو اللي بيحسم الصراع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Competition, which replaces the conflict",
+              "ar": "التنافس، وهو الذي يحل محل الصراع",
+              "arz": "التنافس، وهو اللي بيحل محل الصراع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Assimilation, which merges the two groups",
+              "ar": "الاندماج، وهو الذي يدمج الجماعتين",
+              "arz": "الاندماج، وهو اللي بيدمج الجماعتين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Accommodation is the process that settles a conflict, and the page notes that a conflict may end in accommodation. Assimilation would blend the two groups rather than settle a dispute between them.",
+          "ar": "التوفيق هو العملية التي تحسم الصراع، وتلاحظ الصفحة أن الصراع قد ينتهي بالتوفيق. والاندماج يمزج الجماعتين بدلًا من حسم خلاف بينهما.",
+          "arz": "التوفيق هو العملية اللي بتحسم الصراع، والصفحة بتلاحظ إن الصراع ممكن ينتهي بالتوفيق. والاندماج بيمزج الجماعتين بدل ما يحسم خلاف بينهم."
         }
       }
     ]
@@ -482,6 +1170,92 @@
           "ar": "التنمية تعتمد على الشروط الاجتماعية لا على رأس المال وحده.",
           "arz": "التنمية بتعتمد على الشروط الاجتماعية مش على رأس المال بس."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A factory is built in a town but nobody is trained to work in it and no local habits change. What does the unit say about this?",
+          "ar": "يُبنى مصنع في بلدة لكن لا أحد مدرب على العمل فيه ولا تتغير عادات محلية. ماذا تقول الوحدة عن ذلك؟",
+          "arz": "مصنع اتبنى في بلدة بس مفيش حد متدرب يشتغل فيه ومفيش عادات محلية اتغيرت. الوحدة بتقول إيه عن ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is not development, because development needs the economy and the society to change together",
+              "ar": "ليس تنمية، لأن التنمية تحتاج تغير الاقتصاد والمجتمع معًا",
+              "arz": "مش تنمية، لأن التنمية محتاجة الاقتصاد والمجتمع يتغيروا مع بعض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is development, because a factory was built",
+              "ar": "تنمية، لأن مصنعًا قد بُني",
+              "arz": "تنمية، لأن مصنع اتبنى"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is development only if the factory exports",
+              "ar": "تنمية فقط إذا صدّر المصنع",
+              "arz": "تنمية بس لو المصنع بيصدّر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Development is a planned change in the economy and the society together, so a building without trained people or changed habits is not development. The page uses exactly this example to make the point.",
+          "ar": "التنمية تغير مخطط في الاقتصاد والمجتمع معًا، فمبنى دون أشخاص مدربين أو عادات متغيرة ليس تنمية. والصفحة تستخدم هذا المثال نفسه لتوضيح الفكرة.",
+          "arz": "التنمية تغير مخطط في الاقتصاد والمجتمع مع بعض، فمبنى من غير ناس متدربة أو عادات متغيرة مش تنمية. والصفحة بتستخدم المثال ده نفسه عشان توضح الفكرة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is one of the social conditions of development named in the unit?",
+          "ar": "أي مما يأتي من الشروط الاجتماعية للتنمية التي تسميها الوحدة؟",
+          "arz": "أنهي واحد من دول من الشروط الاجتماعية للتنمية اللي الوحدة بتسميها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Participation in decisions",
+              "ar": "المشاركة في القرارات",
+              "arz": "المشاركة في القرارات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The size of the building",
+              "ar": "حجم المبنى",
+              "arz": "حجم المبنى"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The number of machines imported",
+              "ar": "عدد الآلات المستوردة",
+              "arz": "عدد الماكينات المستوردة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit lists education, health, participation in decisions and a law people trust as the social conditions. Buildings and imported machines are physical capital, which the page says is not enough on its own.",
+          "ar": "تذكر الوحدة التعليم والصحة والمشاركة في القرارات وقانون يثق به الناس كشروط اجتماعية. والمباني والآلات المستوردة رأس مال مادي، وتقول الصفحة إنه لا يكفي وحده.",
+          "arz": "الوحدة بتذكر التعليم والصحة والمشاركة في القرارات وقانون الناس بتثق فيه كشروط اجتماعية. والمباني والماكينات المستوردة رأس مال مادي، والصفحة بتقول إنه ما بيكفيش لوحده."
+        }
       }
     ]
   },
@@ -535,6 +1309,92 @@
           "en": "Planning is decided in advance and performance follows it.",
           "ar": "التخطيط يُحسم مقدمًا ويتبعه الأداء.",
           "arz": "التخطيط بيتحسم من الأول والأداء بيتبعه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Someone has a skill people pay for and a plan written before starting. Which requirement of free work does the plan meet?",
+          "ar": "شخص لديه مهارة يدفع الناس مقابلها وخطة مكتوبة قبل البدء. أي متطلب من متطلبات العمل الحر تحققه الخطة؟",
+          "arz": "حد عنده مهارة الناس بتدفع مقابلها وخطة مكتوبة قبل ما يبدأ. الخطة بتحقق أنهي متطلب من متطلبات العمل الحر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It separates planning from performance",
+              "ar": "تفصل التخطيط عن التنفيذ",
+              "arz": "بتفصل التخطيط عن التنفيذ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It provides the capital",
+              "ar": "توفر رأس المال",
+              "arz": "بتوفر رأس المال"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It registers the business legally",
+              "ar": "تسجل النشاط قانونيًا",
+              "arz": "بتسجل النشاط قانونيًا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The plan is the requirement that decides the work in advance so that performance follows it, which is exactly the separation of planning from performance. Capital and legal registration are separate requirements.",
+          "ar": "الخطة هي المتطلب الذي يقرر العمل مقدمًا ليتبعه التنفيذ، وهذا هو فصل التخطيط عن التنفيذ تمامًا. ورأس المال والتسجيل القانوني متطلبان آخران.",
+          "arz": "الخطة هي المتطلب اللي بيقرر الشغل مقدمًا عشان التنفيذ يتبعها، وده بالظبط فصل التخطيط عن التنفيذ. ورأس المال والتسجيل القانوني متطلبين تانيين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is a risk of free work rather than an advantage?",
+          "ar": "أي مما يأتي خطر من مخاطر العمل الحر لا ميزة من مزاياه؟",
+          "arz": "أنهي واحد من دول خطر من مخاطر العمل الحر مش ميزة من مزاياه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Income that is not stable",
+              "ar": "دخل غير مستقر",
+              "arz": "دخل مش مستقر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Independence in decisions",
+              "ar": "الاستقلال في القرارات",
+              "arz": "الاستقلال في القرارات"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A share in what is earned",
+              "ar": "نصيب من المكتسب",
+              "arz": "نصيب من اللي بيتكسب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit names unstable income and managing time and money alone as the risks. Independence and a share in what is earned are the advantages it lists.",
+          "ar": "تسمي الوحدة عدم استقرار الدخل وإدارة الوقت والمال وحدهما من المخاطر. والاستقلال والنصيب من المكتسب من المزايا التي تذكرها.",
+          "arz": "الوحدة بتسمي عدم استقرار الدخل وإدارة الوقت والفلوس لوحدك من المخاطر. والاستقلال والنصيب من اللي بيتكسب من المزايا اللي بتذكرها."
         }
       }
     ]
@@ -590,6 +1450,92 @@
           "ar": "الوحدة تعالج القضية بأسبابها وآثارها والمؤسسات.",
           "arz": "الوحدة بتعالج القضية بأسبابها وآثارها والمؤسسات."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Graduates cannot find work because what they studied does not match what employers need. Which part of the analysis is this?",
+          "ar": "لا يجد الخريجون عملًا لأن ما درسوه لا يطابق ما يحتاجه أصحاب العمل. أي جزء من التحليل هذا؟",
+          "arz": "الخريجين مش بيلاقوا شغل لأن اللي درسوه مش مطابق للي أصحاب العمل محتاجينه. ده أنهي جزء من التحليل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A social cause of unemployment",
+              "ar": "سبب اجتماعي للبطالة",
+              "arz": "سبب اجتماعي للبطالة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "An effect of unemployment",
+              "ar": "أثر من آثار البطالة",
+              "arz": "أثر من آثار البطالة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An institution that can act on it",
+              "ar": "مؤسسة يمكنها التصرف",
+              "arz": "مؤسسة تقدر تتصرف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The mismatch between what is taught and what is needed is one of the social causes the unit names, next to the economic causes. Poverty and migration are effects, and institutions are the third part of the analysis.",
+          "ar": "عدم التطابق بين ما يُدرَّس وما يُحتاج إليه أحد الأسباب الاجتماعية التي تسميها الوحدة إلى جانب الأسباب الاقتصادية. والفقر والهجرة آثار، والمؤسسات الجزء الثالث من التحليل.",
+          "arz": "عدم التطابق بين اللي بيتدرس واللي محتاجينه واحد من الأسباب الاجتماعية اللي الوحدة بتسميها جنب الأسباب الاقتصادية. والفقر والهجرة آثار، والمؤسسات الجزء التالت من التحليل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these is an effect of unemployment rather than a cause?",
+          "ar": "أي مما يأتي أثر للبطالة لا سبب لها؟",
+          "arz": "أنهي واحد من دول أثر للبطالة مش سبب ليها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Loss of skills and migration",
+              "ar": "فقد المهارات والهجرة",
+              "arz": "فقد المهارات والهجرة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A market that does not absorb graduates",
+              "ar": "سوق لا يستوعب الخريجين",
+              "arz": "سوق مش بيستوعب الخريجين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A mismatch between study and work",
+              "ar": "عدم تطابق بين الدراسة والعمل",
+              "arz": "عدم تطابق بين الدراسة والشغل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Poverty, migration and loss of skills are the effects the unit lists. The other two are causes, one economic and one social, which is the separation the unit teaches.",
+          "ar": "الفقر والهجرة وفقد المهارات هي الآثار التي تذكرها الوحدة. والاثنان الآخران سببان، أحدهما اقتصادي والآخر اجتماعي، وهذا هو الفصل الذي تعلمه الوحدة.",
+          "arz": "الفقر والهجرة وفقد المهارات هي الآثار اللي الوحدة بتذكرها. والاتنين التانيين أسباب، واحد اقتصادي وواحد اجتماعي، وده الفصل اللي الوحدة بتعلمه."
+        }
       }
     ]
   },
@@ -643,6 +1589,92 @@
           "en": "The problem is the relation between numbers and resources, not numbers alone.",
           "ar": "المشكلة في العلاقة بين الأعداد والموارد لا في الأعداد وحدها.",
           "arz": "المشكلة في العلاقة بين الأعداد والموارد مش في الأعداد لوحدها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A country population grows but its schools, water and housing do not change. What does the unit say about this?",
+          "ar": "يزيد سكان بلد ولا تتغير مدارسه ومياهه وإسكانه. ماذا تقول الوحدة عن ذلك؟",
+          "arz": "سكان بلد بيزيد بس مدارسه ومياهه وإسكانه ما بيتغيروش. الوحدة بتقول إيه عن ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Growth has become a problem, because it has outrun the resources and services",
+              "ar": "صار النمو مشكلة، لأنه تجاوز الموارد والخدمات",
+              "arz": "النمو بقى مشكلة، لأنه عدّى الموارد والخدمات"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Growth is never a problem by itself",
+              "ar": "النمو ليس مشكلة بذاته أبدًا",
+              "arz": "النمو مش مشكلة بذاته خالص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Growth is a problem only when the population is large",
+              "ar": "النمو مشكلة فقط عندما يكون السكان كثيرين",
+              "arz": "النمو مشكلة بس لما السكان يبقوا كتير"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit says growth becomes a problem when it outruns the resources and services a society can provide, which is this case. The bare statement that it is never a problem misses that condition.",
+          "ar": "تقول الوحدة إن النمو يصير مشكلة عندما يتجاوز الموارد والخدمات التي يستطيع المجتمع تقديمها، وهذا هو الحال هنا. والقول المجرد إنه ليس مشكلة أبدًا يغفل هذا الشرط.",
+          "arz": "الوحدة بتقول إن النمو بيبقى مشكلة لما يعدي الموارد والخدمات اللي المجتمع يقدر يقدمها، وده الحال هنا. والقول المجرد إنه مش مشكلة خالص بيغفل الشرط ده."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Who bears the heaviest effects of fast population growth, according to the unit?",
+          "ar": "من يتحمل أشد آثار النمو السكاني السريع وفق الوحدة؟",
+          "arz": "مين بيتحمل أشد آثار النمو السكاني السريع حسب الوحدة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The poorest districts",
+              "ar": "أفقر الأحياء",
+              "arz": "أفقر الأحياء"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The richest districts",
+              "ar": "أغنى الأحياء",
+              "arz": "أغنى الأحياء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Nobody, because the effects are spread evenly",
+              "ar": "لا أحد، لأن الآثار موزعة بالتساوي",
+              "arz": "ولا حد، لأن الآثار موزعة بالتساوي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit says the effects in housing, schools, water and waste fall hardest on the poorest districts. That uneven burden is why distribution is part of what sociologists study.",
+          "ar": "تقول الوحدة إن آثار الإسكان والمدارس والمياه والنفايات تقع أشد ما تقع على أفقر الأحياء. وهذا العبء غير المتساوي هو سبب أن التوزيع جزء مما يدرسه علماء الاجتماع.",
+          "arz": "الوحدة بتقول إن آثار الإسكان والمدارس والمياه والزبالة بتقع أشد ما تقع على أفقر الأحياء. والعبء غير المتساوي ده هو سبب إن التوزيع جزء من اللي بيدرسوه علماء الاجتماع."
         }
       }
     ]
