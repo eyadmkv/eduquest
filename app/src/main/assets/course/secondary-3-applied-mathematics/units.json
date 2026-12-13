@@ -1,68 +1,24 @@
 [
-  {
-    "id": "applied_mathematics.prep3.u1",
-    "subjectId": "applied_mathematics",
-    "gradeId": "secondary-3",
-    "sortOrder": 1,
-    "title": {
-      "en": "Moments",
-      "ar": "العزوم",
-      "arz": "العزوم"
-    }
-  },
-  {
-    "id": "applied_mathematics.prep3.u2",
-    "subjectId": "applied_mathematics",
-    "gradeId": "secondary-3",
-    "sortOrder": 2,
-    "title": {
-      "en": "Coplanar forces",
-      "ar": "القوى المستوية",
-      "arz": "القوى المستوية"
-    }
-  },
-  {
-    "id": "applied_mathematics.prep3.u3",
-    "subjectId": "applied_mathematics",
-    "gradeId": "secondary-3",
-    "sortOrder": 3,
-    "title": {
-      "en": "Couples",
-      "ar": "الازدواجات",
-      "arz": "الازدواجات"
-    }
-  },
-  {
-    "id": "applied_mathematics.prep3.u4",
-    "subjectId": "applied_mathematics",
-    "gradeId": "secondary-3",
-    "sortOrder": 4,
-    "title": {
-      "en": "Motion in a straight line",
-      "ar": "الحركة في خط مستقيم",
-      "arz": "الحركة في خط مستقيم"
-    }
-  },
-  {
-    "id": "applied_mathematics.prep3.u5",
-    "subjectId": "applied_mathematics",
-    "gradeId": "secondary-3",
-    "sortOrder": 5,
-    "title": {
-      "en": "Applications of Newton laws",
-      "ar": "تطبيقات على قوانين نيوتن للحركة",
-      "arz": "تطبيقات على قوانين نيوتن للحركة"
-    }
-  },
-  {
-    "id": "applied_mathematics.prep3.u6",
-    "subjectId": "applied_mathematics",
-    "gradeId": "secondary-3",
-    "sortOrder": 6,
-    "title": {
-      "en": "Work, energy and power",
-      "ar": "الشغل والطاقة والقدرة",
-      "arz": "الشغل والطاقة والقدرة"
-    }
+ {
+  "id": "applied_mathematics.prep3.u1",
+  "subjectId": "applied_mathematics",
+  "gradeId": "secondary-3",
+  "sortOrder": 1,
+  "title": {
+   "en": "Statics",
+   "ar": "الاستاتيكا",
+   "arz": "الاستاتيكا"
   }
+ },
+ {
+  "id": "applied_mathematics.prep3.u2",
+  "subjectId": "applied_mathematics",
+  "gradeId": "secondary-3",
+  "sortOrder": 2,
+  "title": {
+   "en": "Dynamics",
+   "ar": "الديناميكا",
+   "arz": "الديناميكا"
+  }
+ }
 ]

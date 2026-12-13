@@ -1,1822 +1,842 @@
 [
-  {
-    "id": "applied_mathematics.prep3.u1.l1.quiz",
-    "lessonId": "applied_mathematics.prep3.u1.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
-    },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "When is the moment of a force about a point zero?",
-          "ar": "متى يكون عزم قوة بالنسبة لنقطة صفرًا؟",
-          "arz": "إمتى عزم قوة بالنسبة لنقطة بيبقى صفر؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "When its line of action passes through the point",
-              "ar": "عندما يمر خط عملها بالنقطة",
-              "arz": "لما خط عملها بيعدي بالنقطة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "When the force is very large",
-              "ar": "عندما تكون القوة كبيرة جدًا",
-              "arz": "لما القوة تبقى كبيرة جدًا"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "When the distance is measured along the force",
-              "ar": "عندما تقاس المسافة في اتجاه القوة",
-              "arz": "لما المسافة تتقاس في اتجاه القوة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Moment is force times perpendicular distance, which vanishes at zero distance.",
-          "ar": "العزم قوة في مسافة عمودية، وتنعدم عند انعدام المسافة.",
-          "arz": "العزم قوة في مسافة عمودية، وبيبقى صفر لما المسافة صفر."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A force of 20 newtons acts at a point 3 metres from the origin, with its line of action perpendicular to the line joining that point to the origin. What is its moment about the origin?",
-          "ar": "قوة مقدارها ٢٠ نيوتن تؤثر في نقطة تبعد ٣ أمتار عن نقطة الأصل، وخط عملها عمودي على الخط الواصل بين تلك النقطة ونقطة الأصل. ما عزمها بالنسبة إلى نقطة الأصل؟",
-          "arz": "قوة مقدارها ٢٠ نيوتن بتأثر في نقطة بعيدة ٣ متر عن نقطة الأصل، وخط عملها عمودي على الخط الواصل بين النقطة دي ونقطة الأصل. عزمها بالنسبة لنقطة الأصل كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "60 newton metres",
-              "ar": "٦٠ نيوتن متر",
-              "arz": "٦٠ نيوتن متر"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "6 newton metres",
-              "ar": "٦ نيوتن متر",
-              "arz": "٦ نيوتن متر"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "23 newton metres",
-              "ar": "٢٣ نيوتن متر",
-              "arz": "٢٣ نيوتن متر"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The moment is the force times the perpendicular distance, so 20 times 3 is 60. Dividing instead of multiplying gives 6, and adding the two numbers is the slip that treats the moment as a sum.",
-          "ar": "العزم هو القوة في البعد العمودي، أي ٢٠ × ٣ = ٦٠. والقسمة بدل الضرب تعطي ٦، وجمع العددين هو الزلة التي تعامل العزم كمجموع.",
-          "arz": "العزم هو القوة في البعد العمودي، يعني ٢٠ × ٣ = ٦٠. والقسمة بدل الضرب بتدي ٦، وجمع العددين هو الغلط اللي بيعامل العزم كمجموع."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A force of 50 newtons acts at a point 4 metres from the origin, and its line of action passes through the origin. What is its moment about the origin?",
-          "ar": "قوة مقدارها ٥٠ نيوتن تؤثر في نقطة تبعد ٤ أمتار عن نقطة الأصل ويمر خط عملها بنقطة الأصل. ما عزمها بالنسبة إلى نقطة الأصل؟",
-          "arz": "قوة مقدارها ٥٠ نيوتن بتأثر في نقطة بعيدة ٤ متر عن نقطة الأصل وخط عملها بيعدي بنقطة الأصل. عزمها بالنسبة لنقطة الأصل كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Zero, because the perpendicular distance from the origin to the line of action is zero",
-              "ar": "صفر، لأن البعد العمودي من نقطة الأصل إلى خط العمل صفر",
-              "arz": "صفر، لأن البعد العمودي من نقطة الأصل لخط العمل صفر"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "200 newton metres, because the force is 50 and the distance is 4",
-              "ar": "٢٠٠ نيوتن متر، لأن القوة ٥٠ والبعد ٤",
-              "arz": "٢٠٠ نيوتن متر، لأن القوة ٥٠ والبعد ٤"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "50 newton metres, because the whole force acts at the point",
-              "ar": "٥٠ نيوتن متر، لأن القوة كلها تؤثر عند النقطة",
-              "arz": "٥٠ نيوتن متر، لأن القوة كلها بتأثر عند النقطة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The distance in the moment is measured perpendicular to the line of action, and a line through the origin has no perpendicular distance from it, so the moment vanishes however large the force is. Using the distance along the line of action is the error the printed tip names.",
-          "ar": "البعد في العزم يقاس عموديًا على خط العمل، والخط المار بنقطة الأصل ليس له بعد عمودي عنها، فينعدم العزم مهما كبرت القوة. واستخدام البعد في اتجاه خط العمل هو الخطأ الذي يسميه التنبيه المطبوع.",
-          "arz": "البعد في العزم بيتقاس عمودي على خط العمل، والخط اللي بيعدي بنقطة الأصل ملوش بعد عمودي عنها، فالعزم بينعدم مهما القوة كبرت. واستخدام البعد في اتجاه خط العمل هو الغلط اللي التنبيه المطبوع بيسميه."
-        }
-      }
-    ]
+ {
+  "id": "applied_mathematics.prep3.u1.l1.quiz",
+  "lessonId": "applied_mathematics.prep3.u1.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "applied_mathematics.prep3.u2.l1.quiz",
-    "lessonId": "applied_mathematics.prep3.u2.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What distance belongs in a moment calculation?",
+     "ar": "أي مسافة تدخل في حساب العزم؟",
+     "arz": "أنهي مسافة بتدخل في حساب العزم؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Where does the resultant of two unlike parallel forces lie?",
-          "ar": "أين تقع محصلة قوتين متوازيتين متضادتين؟",
-          "arz": "فين بتقع محصلة قوتين متوازيتين متضادتين؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Between the two forces",
-              "ar": "بين القوتين",
-              "arz": "بين القوتين"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "At the midpoint always",
-              "ar": "عند المنتصف دائمًا",
-              "arz": "عند المنتصف دايمًا"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Outside the two forces, on the side of the larger",
-              "ar": "خارج القوتين من ناحية الأكبر",
-              "arz": "برّه القوتين من ناحية الأكبر"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "c"
-        ],
-        "explanation": {
-          "en": "Unlike forces combine to a resultant outside them near the larger force.",
-          "ar": "القوتان المتضادتان تعطيان محصلة خارجهما قرب القوة الأكبر.",
-          "arz": "القوتين المتضادتين بيدّوا محصلة برّهم قريبة من الأكبر."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Two like parallel forces of 6 and 10 newtons act at points 4 metres apart. What is the magnitude of their resultant and its distance from the smaller force?",
-          "ar": "قوتان متوازيتان في الاتجاه نفسه مقدارهما ٦ و١٠ نيوتن تؤثران في نقطتين المسافة بينهما ٤ أمتار. ما مقدار المحصلة وبعدها عن القوة الأصغر؟",
-          "arz": "قوتين متوازيتين في نفس الاتجاه مقدارهم ٦ و١٠ نيوتن بيأثروا في نقطتين المسافة بينهم ٤ متر. مقدار المحصلة وبعدها عن القوة الأصغر كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "16 newtons, at 2.5 metres from the smaller force",
-              "ar": "١٦ نيوتن، على بعد ٢٫٥ متر من القوة الأصغر",
-              "arz": "١٦ نيوتن، على بعد ٢٫٥ متر من القوة الأصغر"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "16 newtons, at 1.5 metres from the smaller force",
-              "ar": "١٦ نيوتن، على بعد ١٫٥ متر من القوة الأصغر",
-              "arz": "١٦ نيوتن، على بعد ١٫٥ متر من القوة الأصغر"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "4 newtons, at 2.5 metres from the smaller force",
-              "ar": "٤ نيوتن، على بعد ٢٫٥ متر من القوة الأصغر",
-              "arz": "٤ نيوتن، على بعد ٢٫٥ متر من القوة الأصغر"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Like forces add, so the resultant is 16 newtons and lies between them, closer to the larger. Taking moments gives 10 times 4 over 16, which is 2.5 metres from the smaller force. Subtracting the forces gives the 4 of the last answer, which is what unlike forces would do.",
-          "ar": "القوتان في الاتجاه نفسه فتُجمعان، فالمحصلة ١٦ نيوتن وتقع بينهما أقرب إلى الأكبر. وأخذ العزوم يعطي ١٠ × ٤ ÷ ١٦ = ٢٫٥ متر من القوة الأصغر. وطرح القوتين يعطي ٤ في الإجابة الأخيرة، وهو ما تفعله القوتان المتضادتان.",
-          "arz": "القوتين في نفس الاتجاه فبيتجمعوا، فالمحصلة ١٦ نيوتن وبتقع بينهم أقرب للأكبر. وأخذ العزوم بيدي ١٠ × ٤ ÷ ١٦ = ٢٫٥ متر من القوة الأصغر. وطرح القوتين بيدي ٤ في الإجابة الأخيرة، وده اللي بتعمله القوتين المتضادتين."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Two unlike parallel forces of 12 and 4 newtons act 2 metres apart. Where does the resultant act?",
-          "ar": "قوتان متوازيتان متضادتان مقدارهما ١٢ و٤ نيوتن تؤثران والمسافة بينهما ٢ متر. أين تؤثر المحصلة؟",
-          "arz": "قوتين متوازيتين متضادتين مقدارهم ١٢ و٤ نيوتن والمسافة بينهم ٢ متر. المحصلة بتأثر فين؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "8 newtons, on the side of the 12 newton force, 1 metre from it",
-              "ar": "٨ نيوتن، في جهة القوة ١٢ نيوتن وعلى بعد متر منها",
-              "arz": "٨ نيوتن، في ناحية القوة ١٢ نيوتن وعلى بعد متر منها"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "8 newtons, between the two forces",
-              "ar": "٨ نيوتن، بين القوتين",
-              "arz": "٨ نيوتن، بين القوتين"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "16 newtons, on the side of the 12 newton force",
-              "ar": "١٦ نيوتن، في جهة القوة ١٢ نيوتن",
-              "arz": "١٦ نيوتن، في ناحية القوة ١٢ نيوتن"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Unlike forces subtract, so the resultant is 8 newtons, and it lies outside the two forces on the side of the larger one at a distance of 4 times 2 over 8, which is 1 metre from it. Placing it between the forces is the like-forces picture, and 16 comes from adding forces that oppose each other.",
-          "ar": "القوتان المتضادتان تطرحان، فالمحصلة ٨ نيوتن وتقع خارج القوتين في جهة الأكبر وعلى بعد ٤ × ٢ ÷ ٨ = متر واحد منها. ووضعها بين القوتين هو صورة القوتين المتوافقتين، و١٦ تأتي من جمع قوتين متعاكستين.",
-          "arz": "القوتين المتضادتين بيطرحوا، فالمحصلة ٨ نيوتن وبتقع بره القوتين في ناحية الأكبر وعلى بعد ٤ × ٢ ÷ ٨ = متر واحد منها. ووضعها بين القوتين دي صورة القوتين المتوافقتين، و١٦ بتيجي من جمع قوتين متعاكستين."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The perpendicular distance to the line of action",
+       "ar": "المسافة العمودية إلى خط العمل",
+       "arz": "المسافة العمودية لخط العمل"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The distance to the point of application",
+       "ar": "المسافة إلى نقطة التأثير",
+       "arz": "المسافة لنقطة التأثير"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The length of the force vector",
+       "ar": "طول متجه القوة",
+       "arz": "طول متجه القوة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Only the perpendicular component produces rotation.",
+     "ar": "المركبة العمودية وحدها تنتج الدوران.",
+     "arz": "المركبة العمودية بس هي اللي بتعمل الدوران."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A 20 newton force acts at 30 degrees to a 0.5 metre rod at its end. What is the moment about the far end?",
+     "ar": "قوة 20 نيوتن بزاوية 30 درجة على قضيب 0.5 متر عند طرفه. كم العزم حول الطرف البعيد؟",
+     "arz": "قوة 20 نيوتن بزاوية 30 درجة على قضيب 0.5 متر عند طرفه. العزم حول الطرف البعيد كام؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "5 newton metre",
+       "ar": "5 نيوتن متر",
+       "arz": "5 نيوتن متر"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "10 newton metre",
+       "ar": "10 نيوتن متر",
+       "arz": "10 نيوتن متر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "8.7 newton metre",
+       "ar": "8.7 نيوتن متر",
+       "arz": "8.7 نيوتن متر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The perpendicular component is 20 sine 30, which is 10, times 0.5 gives 5.",
+     "ar": "المركبة العمودية 20 جيب 30 أي 10، في 0.5 تساوي 5.",
+     "arz": "المركبة العمودية 20 جيب 30 يعني 10، في 0.5 بتساوي 5."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student uses the full 20 newtons with the full length. What is the slip?",
+     "ar": "يستخدم طالب القوة كاملة 20 نيوتن مع الطول الكامل. أين الخطأ؟",
+     "arz": "طالب بيستخدم القوة كاملة 20 نيوتن مع الطول الكامل. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The force must be resolved perpendicular to the rod first",
+       "ar": "يجب تحليل القوة عموديًا على القضيب أولًا",
+       "arz": "لازم القوة تتحلل عمودي على القضيب الأول"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Moment is measured in newtons",
+       "ar": "العزم يقاس بالنيوتن",
+       "arz": "العزم بيتقاس بالنيوتن"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Lengths do not enter moments",
+       "ar": "الأطوال لا تدخل في العزوم",
+       "arz": "الأطوال مش بتدخل في العزوم"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Only the component perpendicular to the arm turns the body.",
+     "ar": "المركبة العمودية على الذراع وحدها تدير الجسم.",
+     "arz": "المركبة العمودية على الدراع بس هي اللي بتلف الجسم."
+    }
+   }
+  ]
+ },
+ {
+  "id": "applied_mathematics.prep3.u1.l2.quiz",
+  "lessonId": "applied_mathematics.prep3.u1.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "applied_mathematics.prep3.u2.l2.quiz",
-    "lessonId": "applied_mathematics.prep3.u2.l2",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "How are coplanar forces combined?",
+     "ar": "كيف تجمع القوى المستوية؟",
+     "arz": "القوى المستوية بتتجمع إزاي؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which two conditions are enough for equilibrium of a rigid body in a plane?",
-          "ar": "أي شرطين يكفيان لاتزان جسم صلب في مستوى؟",
-          "arz": "أنهي شرطين كفاية لاتزان جسم صلب في مستوى؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Zero velocity and zero acceleration",
-              "ar": "انعدام السرعة والعجلة",
-              "arz": "صفر السرعة والعجلة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Zero sum of forces in two directions and zero sum of moments",
-              "ar": "انعدام مجموع القوى في اتجاهين وانعدام مجموع العزوم",
-              "arz": "صفر مجموع القوى في اتجاهين وصفر مجموع العزوم"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Zero sum of moments about one point only",
-              "ar": "انعدام مجموع العزوم حول نقطة واحدة فقط",
-              "arz": "صفر مجموع العزوم حول نقطة واحدة بس"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "b"
-        ],
-        "explanation": {
-          "en": "Both force and moment conditions are needed for a rigid body.",
-          "ar": "شرطا القوى والعزوم لازمان معًا للجسم الصلب.",
-          "arz": "شرطي القوى والعزوم لازمين مع بعض للجسم الصلب."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A uniform beam 4 metres long rests on two supports at its ends and carries a load of 60 newtons at 1 metre from the left end. What are the reactions at the left and right supports?",
-          "ar": "كمرة منتظمة طولها ٤ أمتار ترتكز على حاملين عند طرفيها وتحمل ثقلًا ٦٠ نيوتن على بعد متر من الطرف الأيسر. ما ردّا الفعل عند الحاملين الأيسر والأيمن؟",
-          "arz": "كمرة منتظمة طولها ٤ متر مرتكزة على حاملين عند طرفيها وشايلة حمل ٦٠ نيوتن على بعد متر من الطرف الشمال. ردّي الفعل عند الحاملين الشمال واليمين كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "45 newtons at the left support and 15 newtons at the right",
-              "ar": "٤٥ نيوتن عند الحامل الأيسر و١٥ نيوتن عند الأيمن",
-              "arz": "٤٥ نيوتن عند الحامل الشمال و١٥ نيوتن عند اليمين"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "30 newtons at each support",
-              "ar": "٣٠ نيوتن عند كل حامل",
-              "arz": "٣٠ نيوتن عند كل حامل"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "60 newtons at the left support and zero at the right",
-              "ar": "٦٠ نيوتن عند الحامل الأيسر وصفر عند الأيمن",
-              "arz": "٦٠ نيوتن عند الحامل الشمال وصفر عند اليمين"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Taking moments about the left support makes the left reaction disappear and gives the right one as 60 times 1 divided by 4, which is 15, and the force condition then gives 45 at the left. Halving the load ignores where it sits, and the last answer forgets the second support.",
-          "ar": "أخذ العزوم حول الحامل الأيسر يسقط رد الفعل الأيسر ويعطي الأيمن ٦٠ × ١ ÷ ٤ = ١٥، ثم تعطي حالة القوى ٤٥ عند الأيسر. وتنصيف الحمل يتجاهل موضعه، والإجابة الأخيرة تنسى الحامل الثاني.",
-          "arz": "أخذ العزوم حول الحامل الشمال بيشيل رد الفعل الشمال وبيجيب اليمين ٦٠ × ١ ÷ ٤ = ١٥، وبعدين حالة القوى بتدي ٤٥ عند الشمال. وتنصيف الحمل بيتجاهل مكانه، والإجابة الأخيرة بتنسى الحامل التاني."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why is the moment condition needed as well as the force condition for equilibrium?",
-          "ar": "لماذا تُحتاج حالة العزوم إلى جانب حالة القوى في الاتزان؟",
-          "arz": "ليه بنحتاج حالة العزوم جنب حالة القوى في الاتزان؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because forces can sum to zero and still turn the body",
-              "ar": "لأن القوى قد يكون مجموعها صفرًا ومع ذلك تدير الجسم",
-              "arz": "لأن القوى ممكن مجموعها يبقى صفر وبرضه بتلف الجسم"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because the forces may not be coplanar",
-              "ar": "لأن القوى قد لا تكون في مستوى واحد",
-              "arz": "لأن القوى ممكن ما تبقاش في مستوى واحد"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because moments are always larger than forces",
-              "ar": "لأن العزوم دائمًا أكبر من القوى",
-              "arz": "لأن العزوم دايمًا أكبر من القوى"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Two equal and opposite forces have a zero sum and a turning effect, so the force condition alone cannot tell that the body turns. The moment condition removes that case, which is why a rigid body needs both.",
-          "ar": "قوتان متساويتان متعاكستان مجموعهما صفر ولهما أثر دوراني، فحالة القوى وحدها لا تكشف أن الجسم يدور. وحالة العزوم تزيل هذه الحالة، ولهذا يحتاج الجسم الصلب الحالتين.",
-          "arz": "قوتين متساويتين متعاكستين مجموعهم صفر ولهم أثر دوراني، فحالة القوى لوحدها ما بتكشفش إن الجسم بيلف. وحالة العزوم بتشيل الحالة دي، وعشان كده الجسم الصلب محتاج الحالتين."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "By resolving into two perpendicular directions",
+       "ar": "بالتحليل في اتجاهين متعامدين",
+       "arz": "بالتحليل في اتجاهين متعامدين"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "By adding their magnitudes only",
+       "ar": "بجمع مقاديرها فقط",
+       "arz": "بجمع مقاديرها بس"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "By taking the largest force",
+       "ar": "بأخذ أكبر قوة",
+       "arz": "بأخذ أكبر قوة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Resolution gives two independent sums that combine into the resultant.",
+     "ar": "التحليل يعطي مجموعين مستقلين يتحدان في المحصلة.",
+     "arz": "التحليل بيدي مجموعين مستقلين بيتحدوا في المحصلة."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A 50 newton block has a friction coefficient of 0.3. What is the greatest resisting force?",
+     "ar": "جسم وزنه 50 نيوتن ومعامل احتكاكه 0.3. كم أكبر قوة مقاومة؟",
+     "arz": "جسم وزنه 50 نيوتن ومعامل احتكاكه 0.3. أكبر قوة مقاومة كام؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "15 newtons",
+       "ar": "15 نيوتن",
+       "arz": "15 نيوتن"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "50 newtons",
+       "ar": "50 نيوتن",
+       "arz": "50 نيوتن"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "0.3 newton",
+       "ar": "0.3 نيوتن",
+       "arz": "0.3 نيوتن"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Limiting friction is 0.3 times 50, which is 15 newtons.",
+     "ar": "الاحتكاك الحدي 0.3 في 50 أي 15 نيوتن.",
+     "arz": "الاحتكاك الحدي 0.3 في 50 يعني 15 نيوتن."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: friction always equals the applied force. What is the slip?",
+     "ar": "يكتب طالب: الاحتكاك يساوي القوة المؤثرة دائمًا. أين الخطأ؟",
+     "arz": "طالب كتب: الاحتكاك بيساوي القوة المؤثرة دايمًا. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It matches the applied force only up to the limiting value",
+       "ar": "يقابل القوة المؤثرة إلى الحد الأقصى فقط",
+       "arz": "بيقابل القوة المؤثرة لحد القيمة العظمى بس"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Friction is always zero",
+       "ar": "الاحتكاك دائمًا صفر",
+       "arz": "الاحتكاك دايمًا صفر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Friction is always larger",
+       "ar": "الاحتكاك دائمًا أكبر",
+       "arz": "الاحتكاك دايمًا أكبر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Beyond the limit the body moves and friction stays fixed.",
+     "ar": "بعد الحد يتحرك الجسم ويبقى الاحتكاك ثابتًا.",
+     "arz": "بعد الحد الجسم بيتحرك والاحتكاك بيفضل ثابت."
+    }
+   }
+  ]
+ },
+ {
+  "id": "applied_mathematics.prep3.u1.l3.quiz",
+  "lessonId": "applied_mathematics.prep3.u1.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "applied_mathematics.prep3.u3.l1.quiz",
-    "lessonId": "applied_mathematics.prep3.u3.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is the moment of a couple?",
+     "ar": "ما عزم الازدواج؟",
+     "arz": "عزم الازدواج إيه؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why does a couple produce rotation without translation?",
-          "ar": "لماذا يحدث الازدواج دورانًا دون انتقال؟",
-          "arz": "ليه الازدواج بيعمل دوران من غير انتقال؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because its two forces are equal and opposite, so their resultant force is zero",
-              "ar": "لأن قوتيه متساويتان ومتضادتان فمحصلتهما صفر",
-              "arz": "لأن قوتيه متساويتين ومتضادتين فمحصلتهم صفر"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because the two forces are parallel",
-              "ar": "لأن القوتين متوازيتان",
-              "arz": "لأن القوتين متوازيتين"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because its moment is zero",
-              "ar": "لأن عزمه صفر",
-              "arz": "لأن عزمه صفر"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Equal opposite forces cancel in translation but leave a net moment.",
-          "ar": "القوتان المتساويتان المتضادتان تتلاشيان في الانتقال وتبقى عزمًا صافيًا.",
-          "arz": "القوتين المتساويتين المتضادتين بيتلغوا في الانتقال ويفضل عزم صافي."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A couple is formed by two forces of 15 newtons whose lines of action are 0.4 metres apart. What is its moment?",
-          "ar": "يتكون ازدواج من قوتين مقدار كل منهما ١٥ نيوتن والمسافة بين خطي عملهما ٠٫٤ متر. ما عزمة؟",
-          "arz": "ازدواج مكوّن من قوتين مقدار كل واحدة ١٥ نيوتن والمسافة بين خطي عملهم ٠٫٤ متر. عزمة كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "6 newton metres",
-              "ar": "٦ نيوتن متر",
-              "arz": "٦ نيوتن متر"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "3.75 newton metres",
-              "ar": "٣٫٧٥ نيوتن متر",
-              "arz": "٣٫٧٥ نيوتن متر"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "37.5 newton metres",
-              "ar": "٣٧٫٥ نيوتن متر",
-              "arz": "٣٧٫٥ نيوتن متر"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The moment of a couple is one force times the perpendicular distance between the lines, so 15 times 0.4 is 6. Dividing gives 3.75, and shifting the decimal point gives 37.5.",
-          "ar": "عزم الازدواج هو إحدى القوتين في البعد العمودي بين الخطين، أي ١٥ × ٠٫٤ = ٦. والقسمة تعطي ٣٫٧٥، وإزاحة العلامة العشرية تعطي ٣٧٫٥.",
-          "arz": "عزم الازدواج هو واحدة من القوتين في البعد العمودي بين الخطين، يعني ١٥ × ٠٫٤ = ٦. والقسمة بتدي ٣٫٧٥، وإزاحة العلامة العشرية بتدي ٣٧٫٥."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "The same couple of moment 6 newton metres is taken about a point far from the two forces. What is its moment about that point?",
-          "ar": "الازدواج نفسه الذي عزمة ٦ نيوتن متر يُؤخذ حول نقطة بعيدة عن القوتين. ما عزمة بالنسبة إلى تلك النقطة؟",
-          "arz": "نفس الازدواج اللي عزمة ٦ نيوتن متر بيتاخد حول نقطة بعيدة عن القوتين. عزمة بالنسبة للنقطة دي كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Still 6 newton metres, because the moment of a couple is the same about every point",
-              "ar": "يبقى ٦ نيوتن متر، لأن عزم الازدواج واحد بالنسبة إلى كل نقطة",
-              "arz": "يفضل ٦ نيوتن متر، لأن عزم الازدواج واحد بالنسبة لكل نقطة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Zero, because the point is outside the two forces",
-              "ar": "صفر، لأن النقطة خارج القوتين",
-              "arz": "صفر، لأن النقطة بره القوتين"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Larger, because the point is farther away",
-              "ar": "أكبر، لأن النقطة أبعد",
-              "arz": "أكبر، لأن النقطة أبعد"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The two moments of the forces about any point differ by the same amount, because the forces are equal, opposite and parallel, so their sum does not depend on where the point is. That independence is what makes a couple a free vector.",
-          "ar": "عزما القوتين حول أي نقطة يختلفان بالمقدار نفسه، لأن القوتين متساويتان متعاكستان متوازيتان، فمجموعهما لا يعتمد على موضع النقطة. وهذا الاستقلال هو ما يجعل الازدواج متجهًا حرًا.",
-          "arz": "عزمي القوتين حول أي نقطة بيختلفوا بنفس المقدار، لأن القوتين متساويتين متعاكستين متوازيتين، فمجموعهم ما بيعتمدش على مكان النقطة. والاستقلال ده هو اللي بيخلي الازدواج متجه حر."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "One force times the perpendicular distance between the lines",
+       "ar": "إحدى القوتين في المسافة العمودية بين الخطين",
+       "arz": "واحدة من القوتين في المسافة العمودية بين الخطين"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The sum of the two forces",
+       "ar": "مجموع القوتين",
+       "arz": "مجموع القوتين"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The distance between the points of application",
+       "ar": "المسافة بين نقطتي التأثير",
+       "arz": "المسافة بين نقطتي التأثير"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The definition uses one force and the perpendicular gap.",
+     "ar": "التعريف يستخدم قوة واحدة والمسافة العمودية بينهما.",
+     "arz": "التعريف بيستخدم قوة واحدة والمسافة العمودية بينهم."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Two 30 newton forces act 0.4 metre apart in opposite directions. What is the couple moment?",
+     "ar": "قوتان 30 نيوتن بينهما 0.4 متر في اتجاهين متعاكسين. كم عزم الازدواج؟",
+     "arz": "قوتين 30 نيوتن بينهم 0.4 متر في اتجاهين متعاكسين. عزم الازدواج كام؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "12 newton metre",
+       "ar": "12 نيوتن متر",
+       "arz": "12 نيوتن متر"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "60 newton metre",
+       "ar": "60 نيوتن متر",
+       "arz": "60 نيوتن متر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "0 newton metre",
+       "ar": "صفر نيوتن متر",
+       "arz": "صفر نيوتن متر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The forces do not add to a resultant, so the moment is 30 times 0.4.",
+     "ar": "القوتان لا تجمعان إلى محصلة، فالعزم 30 في 0.4.",
+     "arz": "القوتين مش بيتجمعوا لمحصلة، فالعزم 30 في 0.4."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: a couple pushes the body sideways. What is the slip?",
+     "ar": "يكتب طالب: يدفع الازدواج الجسم جانبيًا. أين الخطأ؟",
+     "arz": "طالب كتب: الازدواج بيدفع الجسم جنب. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Its forces cancel, so it produces rotation only",
+       "ar": "قوتاه تتلاشيان، فهو ينتج دورانًا فقط",
+       "arz": "قوتينه بيتلاشوا، فهو بيعمل دوران بس"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "A couple has no forces",
+       "ar": "الازدواج بلا قوى",
+       "arz": "الازدواج مفيش فيه قوى"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Couples cannot act on solids",
+       "ar": "الازدواجات لا تؤثر في الأجسام الصلبة",
+       "arz": "الازدواجات مش بتأثر في الأجسام الصلبة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Equal opposite forces leave no net force, only a turning effect.",
+     "ar": "القوتان المتساويتان المتعاكستان تتركان قوة صافية صفرًا وأثرًا دورانيًا فقط.",
+     "arz": "القوتين المتساويتين المتعاكستين بيسيبوا قوة صافية صفر وأثر دوران بس."
+    }
+   }
+  ]
+ },
+ {
+  "id": "applied_mathematics.prep3.u2.l1.quiz",
+  "lessonId": "applied_mathematics.prep3.u2.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "applied_mathematics.prep3.u3.l2.quiz",
-    "lessonId": "applied_mathematics.prep3.u3.l2",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Velocity is which derivative of position?",
+     "ar": "السرعة أي مشتقة للموضع؟",
+     "arz": "السرعة مشتقة كام للموضع؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What is the moment of the resultant of several couples?",
-          "ar": "ما عزم محصلة عدة ازدواجات؟",
-          "arz": "عزم محصلة كذا ازدواج إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The largest of their moments",
-              "ar": "أكبر عزومها",
-              "arz": "أكبر عزم فيهم"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Zero always",
-              "ar": "صفر دائمًا",
-              "arz": "صفر دايمًا"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The algebraic sum of their moments",
-              "ar": "المجموع الجبري لعزومها",
-              "arz": "المجموع الجبري لعزومهم"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "c"
-        ],
-        "explanation": {
-          "en": "Couples add as signed moments because they have no resultant force.",
-          "ar": "الازدواجات تجمع كعزوم بإشارات لأنها بلا محصلة قوة.",
-          "arz": "الازدواجات بتتجمع كعزوم بإشارات لأن مالهاش محصلة قوة."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Three couples act on a plate with moments 12, minus 5 and minus 9 newton metres. What is the resultant couple and is the plate in equilibrium?",
-          "ar": "تؤثر ثلاثة أزدواجات على صفيحة عزومها ١٢ و−٥ و−٩ نيوتن متر. ما الازدواج المحصل وهل الصفيحة في اتزان؟",
-          "arz": "تلات أزدواجات بتأثر على صفيحة عزومهم ١٢ و−٥ و−٩ نيوتن متر. الازدواج المحصل إيه والصفيحة في اتزان ولا لأ؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Minus 2 newton metres, so the plate is not in equilibrium",
-              "ar": "−٢ نيوتن متر، فالصفيحة ليست في اتزان",
-              "arz": "−٢ نيوتن متر، فالصفيحة مش في اتزان"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Plus 2 newton metres, so the plate is in equilibrium",
-              "ar": "‎+٢ نيوتن متر، فالصفيحة في اتزان",
-              "arz": "‎+٢ نيوتن متر، فالصفيحة في اتزان"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "26 newton metres, so the plate is not in equilibrium",
-              "ar": "٢٦ نيوتن متر، فالصفيحة ليست في اتزان",
-              "arz": "٢٦ نيوتن متر، فالصفيحة مش في اتزان"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The couples add as signed moments, and 12 minus 5 minus 9 is minus 2, a clockwise couple, so the sum is not zero and the plate turns. Ignoring the signs gives 26, and a non-zero resultant couple rules out equilibrium whatever its size.",
-          "ar": "الأزدواجات تُجمع كعزوم مؤشرة، و١٢ − ٥ − ٩ = −٢، أي ازدواج في اتجاه عقارب الساعة، فالمجموع ليس صفرًا والصفيحة تدور. وإهمال الإشارات يعطي ٢٦، والازدواج المحصل غير الصفري ينفي الاتزان مهما كان مقداره.",
-          "arz": "الأزدواجات بتتجمع كعزوم مؤشرة، و١٢ − ٥ − ٩ = −٢، يعني ازدواج في اتجاه عقارب الساعة، فالمجموع مش صفر والصفيحة بتلف. وإهمال الإشارات بيدي ٢٦، والازدواج المحصل اللي مش صفر بينفي الاتزان مهما كان مقداره."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A body is acted on by couples only, and their moments add to zero. What can be said about it?",
-          "ar": "جسم تؤثر عليه أزدواجات فقط ومجموع عزومها صفر. ماذا يقال عنه؟",
-          "arz": "جسم بتأثر عليه أزدواجات بس ومجموع عزومهم صفر. بنقول عنه إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "It is in equilibrium, because a couple has no resultant force and the moments cancel",
-              "ar": "في اتزان، لأن الازدواج ليس له قوة محصلة والعزوم تتلاشى",
-              "arz": "في اتزان، لأن الازدواج ملوش قوة محصلة والعزوم بتتلاشى"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "It turns, because couples always rotate the body",
-              "ar": "يدور، لأن الأزدواجات تدير الجسم دائمًا",
-              "arz": "بيلف، لأن الأزدواجات بتلف الجسم دايمًا"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "It moves in a straight line, because the forces are equal and opposite",
-              "ar": "يتحرك في خط مستقيم، لأن القوى متساوية ومتعاكسة",
-              "arz": "بيتحرك في خط مستقيم، لأن القوى متساوية ومتعاكسة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "A couple carries no resultant force, so the only condition left is the sum of moments, and when that sum is zero the body is in equilibrium. A single couple would turn it, which is why the zero sum matters.",
-          "ar": "الازدواج لا يحمل قوة محصلة، فالشرط الباقي هو مجموع العزوم، وعندما يكون صفرًا يكون الجسم في اتزان. والازدواج الواحد يدير الجسم، ولهذا يهم انعدام المجموع.",
-          "arz": "الازدواج مش شايل قوة محصلة، فالشرط الباقي هو مجموع العزوم، ولما يبقى صفر الجسم بيبقى في اتزان. والازدواج الواحد بيلف الجسم، وعشان كده انعدام المجموع مهم."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The first with respect to time",
+       "ar": "الأولى بالنسبة للزمن",
+       "arz": "الأولى بالنسبة للزمن"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The second with respect to time",
+       "ar": "الثانية بالنسبة للزمن",
+       "arz": "التانية بالنسبة للزمن"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The first with respect to position",
+       "ar": "الأولى بالنسبة للموضع",
+       "arz": "الأولى بالنسبة للموضع"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Velocity is the rate of change of position, which is the first time derivative.",
+     "ar": "السرعة معدل تغير الموضع، وهي المشتقة الأولى بالنسبة للزمن.",
+     "arz": "السرعة معدل تغير الموضع، وهي المشتقة الأولى بالنسبة للزمن."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "For s equal t cubed minus six t squared, what is the velocity at t equal two?",
+     "ar": "عندما s تساوي t تكعيب ناقص ستة t تربيع، كم السرعة عند t تساوي 2؟",
+     "arz": "لما s بتساوي t تكعيب ناقص ستة t تربيع، السرعة عند t بتساوي 2 كام؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Minus twelve",
+       "ar": "سالب اثني عشر",
+       "arz": "سالب اتناشر"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Zero",
+       "ar": "صفر",
+       "arz": "صفر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Plus twelve",
+       "ar": "موجب اثني عشر",
+       "arz": "موجب اتناشر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The derivative is three t squared minus twelve t, which is minus twelve at two.",
+     "ar": "المشتقة ثلاثة t تربيع ناقص اثني عشر t، أي سالب اثني عشر عند 2.",
+     "arz": "المشتقة تلاتة t تربيع ناقص اتناشر t، يعني سالب اتناشر عند 2."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student integrates acceleration and stops at the antiderivative. What is missing?",
+     "ar": "يكامل طالب العجلة ويتوقف عند الدالة الأصلية. ما الناقص؟",
+     "arz": "طالب بيكامل العجلة وبيقف عند الدالة الأصلية. الناقص إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The constant of integration, fixed by the initial condition",
+       "ar": "ثابت التكامل، ويحدده الشرط الابتدائي",
+       "arz": "ثابت التكامل، وبيحدده الشرط الابتدائي"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "A second derivative",
+       "ar": "مشتقة ثانية",
+       "arz": "مشتقة تانية"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The units of time",
+       "ar": "وحدات الزمن",
+       "arz": "وحدات الزمن"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Without the constant the family of solutions is not one motion.",
+     "ar": "بلا الثابت تكون عائلة الحلول ليست حركة واحدة.",
+     "arz": "من غير الثابت عيلة الحلول مش حركة واحدة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "applied_mathematics.prep3.u2.l2.quiz",
+  "lessonId": "applied_mathematics.prep3.u2.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "applied_mathematics.prep3.u4.l1.quiz",
-    "lessonId": "applied_mathematics.prep3.u4.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "In a lift accelerating upward, how does the normal reaction compare with the weight?",
+     "ar": "في مصعد يتسارع لأعلى، كيف يقارن رد الفعل العمودي بالوزن؟",
+     "arz": "في مصعد بيتسارع لفوق، رد الفعل العمودي مقارنة بالوزن إيه؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What does differentiating the position vector with respect to time give?",
-          "ar": "ماذا يعطي تفاضل متجه الموضع بالنسبة للزمن؟",
-          "arz": "تفاضل متجه الموضع بالنسبة للزمن بيدّي إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The displacement only",
-              "ar": "الإزاحة فقط",
-              "arz": "الإزاحة بس"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The velocity vector",
-              "ar": "متجه السرعة",
-              "arz": "متجه السرعة"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The acceleration directly",
-              "ar": "العجلة مباشرة",
-              "arz": "العجلة على طول"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "b"
-        ],
-        "explanation": {
-          "en": "The first derivative of position is velocity, the second is acceleration.",
-          "ar": "المشتقة الأولى للموضع سرعة والثانية عجلة.",
-          "arz": "المشتقة الأولى للموضع سرعة والتانية عجلة."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A point moves so that its position vector is 3t squared along one axis and 2t along the other. What is its velocity vector?",
-          "ar": "تتحرك نقطة بحيث متجه موضعها ٣ع^2 على أحد المحورين و٢ع على الآخر. ما متجه سرعتها؟",
-          "arz": "نقطة بتتحرك ومتجه موضعها ٣ع تربيع على محور و٢ع على المحور التاني. متجه سرعتها إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "6t along the first axis and 2 along the second",
-              "ar": "٦ع على المحور الأول و٢ على الثاني",
-              "arz": "٦ع على المحور الأول و٢ على التاني"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "3t along the first axis and 2 along the second",
-              "ar": "٣ع على المحور الأول و٢ على الثاني",
-              "arz": "٣ع على المحور الأول و٢ على التاني"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "6 along the first axis and zero along the second",
-              "ar": "٦ على المحور الأول وصفر على الثاني",
-              "arz": "٦ على المحور الأول وصفر على التاني"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Velocity is the derivative of the position, and the derivative of 3t squared is 6t while the derivative of 2t is 2. Keeping 3t differentiates one power too few, and setting the second component to zero forgets that the second coordinate changes.",
-          "ar": "السرعة هي مشتقة الموضع، ومشتقة ٣ع^2 هي ٦ع ومشتقة ٢ع هي ٢. والاحتفاظ بـ ٣ع يشتق درجة أقل، وجعل المركبة الثانية صفرًا ينسى أن الإحداثي الثاني يتغير.",
-          "arz": "السرعة هي مشتقة الموضع، ومشتقة ٣ع تربيع هي ٦ع ومشتقة ٢ع هي ٢. والاحتفاظ بـ ٣ع بيشتق درجة أقل، وخلي المركبة التانية صفر بينسى إن الإحداثي التاني بيتغير."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What does differentiating the velocity vector with respect to time give?",
-          "ar": "ماذا يعطي اشتقاق متجه السرعة بالنسبة إلى الزمن؟",
-          "arz": "اشتقاق متجه السرعة بالنسبة للزمن بيدي إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The acceleration vector",
-              "ar": "متجه العجلة",
-              "arz": "متجه العجلة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The position vector again",
-              "ar": "متجه الموضع مرة أخرى",
-              "arz": "متجه الموضع تاني"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The displacement",
-              "ar": "الإزاحة",
-              "arz": "الإزاحة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The position is differentiated once to give velocity and a second time to give acceleration, so differentiating velocity gives the acceleration. Going back to the position would be integration.",
-          "ar": "الموضع يُشتق مرة لإعطاء السرعة ومرة ثانية لإعطاء العجلة، فاشتقاق السرعة يعطي العجلة. والرجوع إلى الموضع يكون بالتكامل.",
-          "arz": "الموضع بيتشتق مرة عشان يدي السرعة ومرة تانية عشان يدي العجلة، فاشتقاق السرعة بيدي العجلة. والرجوع للموضع بيكون بالتكامل."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It is larger",
+       "ar": "أكبر",
+       "arz": "أكبر"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It is equal",
+       "ar": "مساوٍ",
+       "arz": "مساوي"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It is smaller",
+       "ar": "أصغر",
+       "arz": "أصغر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The upward acceleration needs a net upward force, so the reaction exceeds the weight.",
+     "ar": "التسارع لأعلى يحتاج قوة صافية لأعلى، فيزيد رد الفعل على الوزن.",
+     "arz": "التسارع لفوق محتاج قوة صافية لفوق، فبرد الفعل بيزيد على الوزن."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "The cable of a falling lift is cut. What does a passenger feel?",
+     "ar": "يُنقطع حبل مصعد ساقط. بم يشعر الراكب؟",
+     "arz": "حبل مصعد واقع بيتقطع. الراكب بيحس بإيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Weightless, because both fall with the same acceleration",
+       "ar": "كأنه بلا وزن، لأن الاثنين يسقطان بالعجلة نفسها",
+       "arz": "كأنه ملوش وزن، لأن الاتنين بيقعوا بنفس العجلة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Heavier",
+       "ar": "أثقل",
+       "arz": "أتقل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The same as at rest",
+       "ar": "كما في السكون",
+       "arz": "زي وهو ساكن"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "With no support the normal reaction is zero, which is what weightlessness means.",
+     "ar": "بلا سند يكون رد الفعل صفرًا، وهذا معنى انعدام الوزن.",
+     "arz": "من غير سند رد الفعل بيبقى صفر، وده معنى انعدام الوزن."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student adds the two pulley equations without eliminating the tension. What is the slip?",
+     "ar": "يجمع طالب معادلتي البكرة دون حذف الشد. أين الخطأ؟",
+     "arz": "طالب بيجمع معادلتي البكرة من غير ما يشيل الشد. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Tension appears twice with opposite signs and must be eliminated",
+       "ar": "الشد يظهر مرتين بإشارتين متعاكستين ويجب حذفه",
+       "arz": "الشد بيظهر مرتين بإشارتين متعاكستين ولازم يتشال"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Tension is always zero",
+       "ar": "الشد دائمًا صفر",
+       "arz": "الشد دايمًا صفر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The masses must be equal",
+       "ar": "الكتلتان يجب أن تتساويا",
+       "arz": "الكتلتين لازم يتساووا"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Eliminating the internal force leaves one equation in the shared acceleration.",
+     "ar": "حذف القوة الداخلية يترك معادلة واحدة في العجلة المشتركة.",
+     "arz": "حذف القوة الداخلية بيسيب معادلة واحدة في العجلة المشتركة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "applied_mathematics.prep3.u2.l3.quiz",
+  "lessonId": "applied_mathematics.prep3.u2.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "applied_mathematics.prep3.u4.l2.quiz",
-    "lessonId": "applied_mathematics.prep3.u4.l2",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A force acts perpendicular to the motion. What work does it do?",
+     "ar": "قوة تؤثر عموديًا على الحركة. ما الشغل الذي تبذله؟",
+     "arz": "قوة بتأثر عمودي على الحركة. بتعمل شغل قد إيه؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why does integrating acceleration need an initial condition?",
-          "ar": "لماذا يحتاج تكامل العجلة إلى شرط ابتدائي؟",
-          "arz": "ليه تكامل العجلة محتاج شرط ابتدائي؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because the integral contains an arbitrary constant fixed by the starting velocity",
-              "ar": "لأن التكامل يحتوي ثابتًا يحدده السرعة الابتدائية",
-              "arz": "لأن التكامل فيه ثابت بيحدده السرعة الابتدائية"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because acceleration is constant",
-              "ar": "لأن العجلة ثابتة",
-              "arz": "لأن العجلة ثابتة"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because velocity is a scalar",
-              "ar": "لأن السرعة كمية قياسية",
-              "arz": "لأن السرعة كمية قياسية"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Integration adds a constant that the initial state determines.",
-          "ar": "التكامل يضيف ثابتًا يحدده الحالة الابتدائية.",
-          "arz": "التكامل بيضيف ثابت بيحدده الحالة الابتدائية."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A particle starts from rest with acceleration 6t along a line. What are its velocity and displacement after 2 seconds?",
-          "ar": "يبدأ جسيم من السكون بعجلة ٦ع في خط مستقيم. ما سرعته وإزاحته بعد ثانيتين؟",
-          "arz": "جسيم بيبدأ من السكون بعجلة ٦ع في خط مستقيم. سرعته وإزاحته بعد ثانيتين كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Velocity 12 and displacement 8",
-              "ar": "السرعة ١٢ والإزاحة ٨",
-              "arz": "السرعة ١٢ والإزاحة ٨"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Velocity 6 and displacement 4",
-              "ar": "السرعة ٦ والإزاحة ٤",
-              "arz": "السرعة ٦ والإزاحة ٤"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Velocity 12 and displacement 12",
-              "ar": "السرعة ١٢ والإزاحة ١٢",
-              "arz": "السرعة ١٢ والإزاحة ١٢"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Integrating 6t once gives 3t squared and starting from rest makes the constant zero, so the velocity at two is 12. Integrating again gives t cubed, which at two is 8. Stopping at the first integral leaves the velocity as the displacement, and 12 for both forgets the second integration.",
-          "ar": "تكامل ٦ع مرة يعطي ٣ع^2 والبدء من السكون يجعل الثابت صفرًا، فالسرعة عند ٢ تساوي ١٢. والتكامل مرة أخرى يعطي ع^3 أي ٨ عند ٢. والتوقف عند التكامل الأول يجعل السرعة إزاحة، و١٢ للاثنين تنسى التكامل الثاني.",
-          "arz": "تكامل ٦ع مرة بيدي ٣ع تربيع والبدء من السكون بيخلي الثابت صفر، فالسرعة عند ٢ بتساوي ١٢. والتكامل مرة تانية بيدي ع تكعيب يعني ٨ عند ٢. والوقوف عند التكامل الأول بيخلي السرعة إزاحة، و١٢ للاتنين بتنسى التكامل التاني."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A particle has acceleration 6t and starts from rest. What fixes the constant of integration when the velocity is found?",
-          "ar": "جسيم عجلته ٦ع ويبدأ من السكون. ما الذي يحدد ثابت التكامل عند إيجاد السرعة؟",
-          "arz": "جسيم عجلته ٦ع وبيبدأ من السكون. إيه اللي بيحدد ثابت التكامل لما نطلع السرعة؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The initial velocity being zero",
-              "ar": "كون السرعة الابتدائية صفرًا",
-              "arz": "إن السرعة الابتدائية صفر"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The value of the acceleration at the start",
-              "ar": "قيمة العجلة عند البداية",
-              "arz": "قيمة العجلة عند البداية"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The time interval of two seconds",
-              "ar": "الفترة الزمنية ثانيتان",
-              "arz": "الفترة الزمنية ثانيتين"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Integrating the acceleration leaves an arbitrary constant, and the state of the body at the first instant gives it a value, which here is zero because the particle starts from rest. The acceleration is already used in the integrand.",
-          "ar": "تكامل العجلة يترك ثابتًا اختياريًا، وتعطيه حالة الجسم في اللحظة الأولى قيمة، وهي هنا صفر لأن الجسيم يبدأ من السكون. والعجلة مستخدمة أصلًا في الدالة تحت التكامل.",
-          "arz": "تكامل العجلة بيسيب ثابت اختياري، وحالة الجسم في أول لحظة بتديه قيمة، وهي هنا صفر لأن الجسيم بيبدأ من السكون. والعجلة مستخدمة أصلًا في الدالة تحت التكامل."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "None",
+       "ar": "لا شيء",
+       "arz": "ولا حاجة"
       }
-    ]
-  },
-  {
-    "id": "applied_mathematics.prep3.u5.l1.quiz",
-    "lessonId": "applied_mathematics.prep3.u5.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Force times distance",
+       "ar": "القوة في المسافة",
+       "arz": "القوة في المسافة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Force times time",
+       "ar": "القوة في الزمن",
+       "arz": "القوة في الزمن"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The displacement in the force direction is zero.",
+     "ar": "الإزاحة في اتجاه القوة صفر.",
+     "arz": "الإزاحة في اتجاه القوة صفر."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A 1000 kilogram car reaches 20 metres per second from rest. What work was done on it?",
+     "ar": "سيارة 1000 كيلوجرام تصل 20 مترًا لكل ثانية من السكون. كم الشغل المبذول عليها؟",
+     "arz": "عربية 1000 كيلوجرام بتوصل 20 متر في الثانية من السكون. الشغل المبذول عليها كام؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What does the general form of Newton second law equate force to?",
-          "ar": "بماذا يساوي الشكل العام لقانون نيوتن الثاني القوة؟",
-          "arz": "الشكل العام لقانون نيوتن التاني بيساوي القوة بإيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The mass only",
-              "ar": "الكتلة فقط",
-              "arz": "الكتلة بس"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The velocity only",
-              "ar": "السرعة فقط",
-              "arz": "السرعة بس"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The rate of change of momentum",
-              "ar": "معدل تغير كمية الحركة",
-              "arz": "معدل تغير كمية الحركة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "c"
-        ],
-        "explanation": {
-          "en": "Force equals the rate of change of momentum, covering changing mass.",
-          "ar": "القوة تساوي معدل تغير كمية الحركة، ويشمل تغير الكتلة.",
-          "arz": "القوة = معدل تغير كمية الحركة، وبيشمل تغير الكتلة."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A rocket has mass 500 kilograms, velocity 200 metres per second and loses mass at 2 kilograms per second, while its acceleration is 4 metres per second squared. Taking force as mass times acceleration plus velocity times the rate of change of mass, what is the resultant force?",
-          "ar": "صاروخ كتلته ٥٠٠ كجم وسرعته ٢٠٠ م/ث ويفقد كتلة بمعدل ٢ كجم/ث وعجلته ٤ م/ث^2. بأخذ القوة على أنها الكتلة في العجلة زائد السرعة في معدل تغير الكتلة، ما القوة المحصلة؟",
-          "arz": "صاروخ كتلته ٥٠٠ كجم وسرعته ٢٠٠ متر في التانية وبيفقد كتلة بمعدل ٢ كجم في التانية وعجلته ٤ متر في التانية تربيع. لو القوة = الكتلة في العجلة زائد السرعة في معدل تغير الكتلة، القوة المحصلة كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "1600 newtons",
-              "ar": "١٦٠٠ نيوتن",
-              "arz": "١٦٠٠ نيوتن"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "2000 newtons",
-              "ar": "٢٠٠٠ نيوتن",
-              "arz": "٢٠٠٠ نيوتن"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "2400 newtons",
-              "ar": "٢٤٠٠ نيوتن",
-              "arz": "٢٤٠٠ نيوتن"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The mass times the acceleration is 2000 and the rate of change of mass is minus 2, so the second term is minus 400 and the force is 1600 newtons. Using the mass loss as positive gives 2400, and dropping the second term gives 2000.",
-          "ar": "الكتلة في العجلة ٢٠٠٠ ومعدل تغير الكتلة −٢، فالحد الثاني −٤٠٠ والقوة ١٦٠٠ نيوتن. وأخذ نقص الكتلة موجبًا يعطي ٢٤٠٠، وإسقاط الحد الثاني يعطي ٢٠٠٠.",
-          "arz": "الكتلة في العجلة ٢٠٠٠ ومعدل تغير الكتلة −٢، فالحد التاني −٤٠٠ والقوة ١٦٠٠ نيوتن. وأخذ نقص الكتلة موجب بيدي ٢٤٠٠، وإسقاط الحد التاني بيدي ٢٠٠٠."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why can a rocket accelerate in empty space where nothing pushes on it from outside?",
-          "ar": "لماذا يستطيع صاروخ أن يتسارع في فضاء خالٍ لا يدفعه فيه شيء من الخارج؟",
-          "arz": "ليه الصاروخ يقدر يتسارع في فضاء فاضي مفيش حاجة بتدفعه فيه من بره؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because it throws mass backwards, so its own momentum changes while the total momentum is conserved",
-              "ar": "لأنه يقذف كتلة إلى الخلف فيتغير متجه حركته مع بقاء متجه الحركة الكلي محفوظًا",
-              "arz": "لأنه بيقذف كتلة لورا فمتجه حركته بيتغير ومتجه الحركة الكلي محفوظ"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because the exhaust gases push against empty space",
-              "ar": "لأن غازات العادم تدفع الفضاء الخالي",
-              "arz": "لأن غازات العادم بتدفع الفضاء الفاضي"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because gravity is absent so no force is needed",
-              "ar": "لأن الجاذبية غائبة فلا حاجة إلى قوة",
-              "arz": "لأن الجاذبية غايبة فمفيش قوة مطلوبة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The general form of the second law works on the rate of change of momentum, and the rocket gains momentum by giving the ejected fuel momentum in the opposite direction. Nothing external is needed, which is why the empty space is not the obstacle.",
-          "ar": "الصورة العامة للقانون الثاني تعمل على معدل تغير متجه الحركة، ويكسب الصاروخ متجه حركة بإعطاء الوقود المقذوف متجه حركة في الاتجاه المضاد. ولا حاجة إلى شيء خارجي، ولهذا لا يمثل الفضاء الخالي عقبة.",
-          "arz": "الصورة العامة للقانون التاني بتشتغل على معدل تغير متجه الحركة، والصاروخ بيكسب متجه حركة لما بيدي للوقود المقذوف متجه حركة في الاتجاه المضاد. ومفيش حاجة خارجية مطلوبة، وعشان كده الفضاء الفاضي مش عقبة."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "200000 joules",
+       "ar": "200000 جول",
+       "arz": "200000 جول"
       }
-    ]
-  },
-  {
-    "id": "applied_mathematics.prep3.u5.l2.quiz",
-    "lessonId": "applied_mathematics.prep3.u5.l2",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "20000 joules",
+       "ar": "20000 جول",
+       "arz": "20000 جول"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "10000 joules",
+       "ar": "10000 جول",
+       "arz": "10000 جول"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Kinetic energy is half the mass times the speed squared, so 500 times 400.",
+     "ar": "طاقة الحركة نصف الكتلة في مربع السرعة، أي 500 في 400.",
+     "arz": "طاقة الحركة نص الكتلة في مربع السرعة، يعني 500 في 400."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student adds the friction work to the kinetic energy change and calls it net work. What is the slip?",
+     "ar": "يجمع طالب شغل الاحتكاك مع تغير طاقة الحركة ويسميه الشغل الصافي. أين الخطأ؟",
+     "arz": "طالب بيجمع شغل الاحتكاك مع تغير طاقة الحركة وبيسميه الشغل الصافي. الغلط فين؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why do two bodies joined by an inextensible string have the same magnitude of acceleration?",
-          "ar": "لماذا يكون لجسمين موصولين بخيط غير قابل للتمدد مقدار العجلة نفسه؟",
-          "arz": "ليه جسمين موصولين بخيط مش بيتمدد ليهم نفس مقدار العجلة؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because their masses are equal",
-              "ar": "لأن كتلتيهما متساويتان",
-              "arz": "لأن كتلتيهم متساويين"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because the string length is fixed, so their displacements match",
-              "ar": "لأن طول الخيط ثابت فتتساوى إزاحتهما",
-              "arz": "لأن طول الخيط ثابت فإزاحتهم بتتساوى"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because the pulley is smooth",
-              "ar": "لأن البكرة ملساء",
-              "arz": "لأن البكرة ملساء"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "b"
-        ],
-        "explanation": {
-          "en": "A fixed string length forces equal displacements and so equal accelerations.",
-          "ar": "طول الخيط الثابت يفرض إزاحات متساوية وبالتالي عجلات متساوية.",
-          "arz": "طول الخيط الثابت بيفرض إزاحات متساوية وبالتالي عجلات متساوية."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Masses of 3 kilograms on a smooth table and 5 kilograms hanging are joined by a light string over a smooth pulley. Taking g as 10 metres per second squared, what are the acceleration and the tension?",
-          "ar": "كتلتان ٣ كجم على منضدة ملساء و٥ كجم معلقة متصلتان بخيط خفيف عبر بكرة ملساء. بأخذ عجلة الجاذبية ١٠ م/ث^2، ما العجلة وشد الخيط؟",
-          "arz": "كتلتين ٣ كجم على ترابيزة ملساء و٥ كجم معلقة متصلين بخيط خفيف على بكرة ملساء. لو عجلة الجاذبية ١٠ متر في التانية تربيع، العجلة وشد الخيط كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Acceleration 6.25 and tension 18.75 newtons",
-              "ar": "العجلة ٦٫٢٥ والشد ١٨٫٧٥ نيوتن",
-              "arz": "العجلة ٦٫٢٥ والشد ١٨٫٧٥ نيوتن"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Acceleration 10 and tension 30 newtons",
-              "ar": "العجلة ١٠ والشد ٣٠ نيوتن",
-              "arz": "العجلة ١٠ والشد ٣٠ نيوتن"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Acceleration 6.25 and tension 50 newtons",
-              "ar": "العجلة ٦٫٢٥ والشد ٥٠ نيوتن",
-              "arz": "العجلة ٦٫٢٥ والشد ٥٠ نيوتن"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The hanging weight is 50 newtons and the total mass moved is 8 kilograms, so the acceleration is 50 over 8, which is 6.25, and the tension is the 3 kilogram mass times that acceleration, 18.75 newtons. Using the weight as the tension gives 50, and letting the body fall freely gives 10.",
-          "ar": "ثقل الكتلة المعلقة ٥٠ نيوتن والكتلة الكلية المتحركة ٨ كجم، فالعجلة ٥٠ ÷ ٨ = ٦٫٢٥، والشد هو الكتلة ٣ كجم في تلك العجلة أي ١٨٫٧٥ نيوتن. وأخذ الثقل شدًا يعطي ٥٠، وترك الجسم يسقط حرًا يعطي ١٠.",
-          "arz": "ثقل الكتلة المعلقة ٥٠ نيوتن والكتلة الكلية المتحركة ٨ كجم، فالعجلة ٥٠ ÷ ٨ = ٦٫٢٥، والشد هو الكتلة ٣ كجم في العجلة دي يعني ١٨٫٧٥ نيوتن. وأخذ الثقل شد بيدي ٥٠، وسيبان الجسم يسقط حر بيدي ١٠."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What happens to the acceleration and the tension if the table becomes rough?",
-          "ar": "ماذا يحدث للعجلة والشد إذا صارت المنضدة خشنة؟",
-          "arz": "بيحصل إيه للعجلة والشد لو الترابيزة بقت خشنة؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The acceleration falls and the tension changes",
-              "ar": "تقل العجلة ويتغير الشد",
-              "arz": "العجلة بتقل والشد بيتغير"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The acceleration falls and the tension stays the same",
-              "ar": "تقل العجلة ويبقى الشد كما هو",
-              "arz": "العجلة بتقل والشد بيفضل زي ما هو"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Neither changes, because the string is still taut",
-              "ar": "لا يتغير أي منهما، لأن الخيط يبقى مشدودًا",
-              "arz": "ولا واحد فيهم بيتغير، لأن الخيط بيفضل مشدود"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Friction adds a force opposing the motion of the body on the table, so the net driving force falls and with it the acceleration, and the tension follows from the new acceleration. A taut string does not fix the tension, it only makes the two accelerations equal.",
-          "ar": "الاحتكاك يضيف قوة تعارض حركة الجسم على المنضدة، فتقل القوة المحركة الصافية ومعها العجلة، ويتبع الشد العجلة الجديدة. وشد الخيط لا يثبّت الشد، بل يجعل العجلتين متساويتين فقط.",
-          "arz": "الاحتكاك بيضيف قوة بتعارض حركة الجسم على الترابيزة، فالقوة المحركة الصافية بتقل ومعاها العجلة، والشد بيتبع العجلة الجديدة. وشد الخيط ما بيثبتش الشد، هو بس بيخلي العجلتين متساويتين."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Friction work is negative in the net work; adding it doubles the loss",
+       "ar": "شغل الاحتكاك سالب في الشغل الصافي، وجمعه يضاعف الفقد",
+       "arz": "شغل الاحتكاك سالب في الشغل الصافي، وجمعه بيضاعف الفقد"
       }
-    ]
-  },
-  {
-    "id": "applied_mathematics.prep3.u5.l3.quiz",
-    "lessonId": "applied_mathematics.prep3.u5.l3",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
-    },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why does a safety belt reduce the force on a passenger?",
-          "ar": "لماذا يقلل حزام الأمان القوة الواقعة على الراكب؟",
-          "arz": "ليه حزام الأمان بيقلل القوة على الراكب؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because it lengthens the time over which momentum changes",
-              "ar": "لأنه يطيل الزمن الذي تتغير فيه كمية الحركة",
-              "arz": "لأنه بيطوّل الزمن اللي كمية الحركة بتتغير فيه"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because it reduces the momentum change to zero",
-              "ar": "لأنه يجعل تغير كمية الحركة صفرًا",
-              "arz": "لأنه بيخلّي تغير كمية الحركة صفر"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because it increases the passenger mass",
-              "ar": "لأنه يزيد كتلة الراكب",
-              "arz": "لأنه بيزيد كتلة الراكب"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The same impulse spread over a longer time gives a smaller force.",
-          "ar": "الدفع نفسه موزعًا على زمن أطول يعطي قوة أصغر.",
-          "arz": "الدفع نفسه موزع على زمن أطول بيدّي قوة أصغر."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A ball of mass 0.2 kilograms hits a wall at 10 metres per second and rebounds at 6 metres per second. What is the magnitude of the impulse?",
-          "ar": "كرة كتلتها ٠٫٢ كجم تصطدم بحائط بسرعة ١٠ م/ث وترتد بسرعة ٦ م/ث. ما مقدار الدفع؟",
-          "arz": "كورة كتلتها ٠٫٢ كجم بتخبط في حيطة بسرعة ١٠ متر في التانية وبترتد بسرعة ٦ متر في التانية. مقدار الدفع كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "3.2 newton seconds",
-              "ar": "٣٫٢ نيوتن ثانية",
-              "arz": "٣٫٢ نيوتن ثانية"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "0.8 newton seconds",
-              "ar": "٠٫٨ نيوتن ثانية",
-              "arz": "٠٫٨ نيوتن ثانية"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "2 newton seconds",
-              "ar": "٢ نيوتن ثانية",
-              "arz": "٢ نيوتن ثانية"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The velocities are in opposite directions, so the change of velocity is 6 plus 10, which is 16, and the impulse is 0.2 times 16, which is 3.2. Subtracting the speeds gives the 0.8 that ignores the reversal, and using only the approach speed gives 2.",
-          "ar": "السرعتان في اتجاهين متعاكسين، فتغير السرعة ٦ + ١٠ = ١٦، والدفع ٠٫٢ × ١٦ = ٣٫٢. وطرح السرعتين يعطي ٠٫٨ الذي يتجاهل الارتداد، واستخدام سرعة الاقتراب وحدها يعطي ٢.",
-          "arz": "السرعتين في اتجاهين متعاكسين، فتغير السرعة ٦ + ١٠ = ١٦، والدفع ٠٫٢ × ١٦ = ٣٫٢. وطرح السرعتين بيدي ٠٫٨ اللي بيتجاهل الارتداد، واستخدام سرعة الاقتراب لوحدها بيدي ٢."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What does the impulse of a force equal?",
-          "ar": "ما الذي يساويه دفع قوة؟",
-          "arz": "دفع قوة بيساوي إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The change of momentum of the body",
-              "ar": "التغير في متجه حركة الجسم",
-              "arz": "التغير في متجه حركة الجسم"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The force multiplied by the distance moved",
-              "ar": "القوة في المسافة المقطوعة",
-              "arz": "القوة في المسافة المقطوعة"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The mass multiplied by the time",
-              "ar": "الكتلة في الزمن",
-              "arz": "الكتلة في الزمن"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Impulse is force times the time it acts, and the second law turns that into the change of momentum, which is what makes the longer contact time of a safety belt matter. Force times distance is work, not impulse.",
-          "ar": "الدفع هو القوة في زمن تأثيرها، ويحوله القانون الثاني إلى التغير في متجه الحركة، ولهذا يهم زمن التلامس الأطول في حزام الأمان. والقوة في المسافة هي الشغل لا الدفع.",
-          "arz": "الدفع هو القوة في زمن تأثيرها، والقانون التاني بيحوله للتغير في متجه الحركة، وعشان كده زمن التلامس الأطول في حزام الأمان مهم. والقوة في المسافة هي الشغل مش الدفع."
-        }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Friction does no work",
+       "ar": "الاحتكاك لا يبذل شغلًا",
+       "arz": "الاحتكاك مبتعملش شغل"
       }
-    ]
-  },
-  {
-    "id": "applied_mathematics.prep3.u6.l1.quiz",
-    "lessonId": "applied_mathematics.prep3.u6.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
-    },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "When is the work done by a force zero?",
-          "ar": "متى يكون الشغل المبذول بقوة صفرًا؟",
-          "arz": "إمتى الشغل اللي بتعمله قوة بيبقى صفر؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "When the force is largest",
-              "ar": "عندما تكون القوة أكبر ما يمكن",
-              "arz": "لما القوة تبقى أكبر ما يمكن"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "When the displacement is along the force",
-              "ar": "عندما تكون الإزاحة في اتجاه القوة",
-              "arz": "لما الإزاحة تبقى في اتجاه القوة"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "When the force is perpendicular to the displacement",
-              "ar": "عندما تكون القوة عمودية على الإزاحة",
-              "arz": "لما القوة تبقى عمودية على الإزاحة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "c"
-        ],
-        "explanation": {
-          "en": "Only the component along the displacement does work.",
-          "ar": "المركبة في اتجاه الإزاحة وحدها تبذل شغلًا.",
-          "arz": "المركبة في اتجاه الإزاحة بس هي اللي بتعمل شغل."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A box is pulled 5 metres by a force of 40 newtons acting at 60 degrees to the horizontal. What is the work done by the force?",
-          "ar": "تُسحب صندوقًا مسافة ٥ أمتار بقوة ٤٠ نيوتن تميل بزاوية ٦٠ درجة على الأفق. ما الشغل الذي تبذله القوة؟",
-          "arz": "صندوق بيتسحب ٥ متر بقوة ٤٠ نيوتن مايلة بزاوية ٦٠ درجة على الأفق. الشغل اللي القوة بتعمله كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "100 joules",
-              "ar": "١٠٠ جول",
-              "arz": "١٠٠ جول"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "200 joules",
-              "ar": "٢٠٠ جول",
-              "arz": "٢٠٠ جول"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "173 joules",
-              "ar": "١٧٣ جول",
-              "arz": "١٧٣ جول"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Only the component along the displacement does work, and 40 times the cosine of 60 degrees is 20, so the work is 20 times 5, which is 100 joules. Using the whole force gives 200, and using the sine instead of the cosine gives about 173.",
-          "ar": "المركبة في اتجاه الإزاحة وحدها تبذل شغلًا، و٤٠ في جتا ٦٠° = ٢٠، فالشغل ٢٠ × ٥ = ١٠٠ جول. واستخدام القوة كلها يعطي ٢٠٠، واستخدام الجيب بدل جيب التمام يعطي نحو ١٧٣.",
-          "arz": "المركبة في اتجاه الإزاحة بس هي اللي بتعمل شغل، و٤٠ في جتا ٦٠° = ٢٠، فالشغل ٢٠ × ٥ = ١٠٠ جول. واستخدام القوة كلها بيدي ٢٠٠، واستخدام الجيب بدل جتا بيدي حوالي ١٧٣."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A body slides along a smooth horizontal floor. What is the work done by the reaction of the floor on the body?",
-          "ar": "ينزلق جسم على أرضية أفقية ملساء. ما الشغل الذي يبذله رد فعل الأرضية على الجسم؟",
-          "arz": "جسم بيزحلق على أرضية أفقية ملساء. رد فعل الأرضية على الجسم بيعمل شغل قد إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Zero, because the reaction is perpendicular to the displacement",
-              "ar": "صفر، لأن رد الفعل عمودي على الإزاحة",
-              "arz": "صفر، لأن رد الفعل عمودي على الإزاحة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Positive, because it supports the weight",
-              "ar": "موجب، لأنه يحمل الثقل",
-              "arz": "موجب، لأنه شايل الثقل"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Negative, because it opposes the motion",
-              "ar": "سالب، لأنه يعارض الحركة",
-              "arz": "سالب، لأنه بيعارض الحركة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The reaction of a smooth floor is vertical and the motion is horizontal, so the component along the displacement is zero and no work is done. A force that only supports a body does not do work on it while it moves sideways.",
-          "ar": "رد فعل الأرضية الملساء رأسي والحركة أفقية، فالمركبة في اتجاه الإزاحة صفر ولا شغل. والقوة التي تحمل الجسم فقط لا تبذل عليه شغلًا وهو يتحرك جانبيًا.",
-          "arz": "رد فعل الأرضية الملساء رأسي والحركة أفقية، فالمركبة في اتجاه الإزاحة صفر ومفيش شغل. والقوة اللي بتشيل الجسم بس ما بتعملش عليه شغل وهو بيتحرك جانبي."
-        }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Kinetic energy cannot change",
+       "ar": "طاقة الحركة لا تتغير",
+       "arz": "طاقة الحركة مش بتتغير"
       }
-    ]
-  },
-  {
-    "id": "applied_mathematics.prep3.u6.l2.quiz",
-    "lessonId": "applied_mathematics.prep3.u6.l2",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
-    },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What happens to mechanical energy when friction acts?",
-          "ar": "ماذا يحدث للطاقة الميكانيكية عند وجود احتكاك؟",
-          "arz": "بيحصل إيه للطاقة الميكانيكية لما يكون فيه احتكاك؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "It stays exactly the same",
-              "ar": "تبقى كما هي تمامًا",
-              "arz": "بتفضل زي ما هي بالظبط"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Part of it becomes heat, so the mechanical total falls",
-              "ar": "يتحول جزء منها إلى حرارة فيقل المجموع الميكانيكي",
-              "arz": "جزء منها بيتحول لحرارة فالمجموع الميكانيكي بيقل"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "It is created from nothing",
-              "ar": "تُخلق من العدم",
-              "arz": "بتتخلق من العدم"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "b"
-        ],
-        "explanation": {
-          "en": "Friction dissipates mechanical energy as heat.",
-          "ar": "الاحتكاك يبدد الطاقة الميكانيكية حرارة.",
-          "arz": "الاحتكاك بيبدد الطاقة الميكانيكية حرارة."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A ball is released from rest at a height of 5 metres and rolls down a smooth track. Taking g as 10 metres per second squared, what is its speed at the bottom?",
-          "ar": "تُترك كرة من السكون على ارتفاع ٥ أمتار وتتدحرج على مسار أملس. بأخذ عجلة الجاذبية ١٠ م/ث^2، ما سرعتها عند القاع؟",
-          "arz": "كورة بتتساب من السكون على ارتفاع ٥ متر وبتتدحرج على مسار أملس. لو عجلة الجاذبية ١٠ متر في التانية تربيع، سرعتها عند القاع كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "10 metres per second",
-              "ar": "١٠ م/ث",
-              "arz": "١٠ متر في التانية"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "50 metres per second",
-              "ar": "٥٠ م/ث",
-              "arz": "٥٠ متر في التانية"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "25 metres per second",
-              "ar": "٢٥ م/ث",
-              "arz": "٢٥ متر في التانية"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The potential energy is converted into kinetic energy, so half the square of the speed equals the acceleration times the height, which gives a speed of 10. Answering 50 keeps the potential energy without taking the square root, and 25 forgets the factor of one half in the kinetic energy.",
-          "ar": "تتحول طاقة الوضع إلى طاقة حركة، فنصف مربع السرعة يساوي العجلة في الارتفاع، وتعطي سرعة ١٠. والإجابة ٥٠ تحتفظ بطاقة الوضع دون أخذ الجذر، و٢٥ تنسى العامل نصف في طاقة الحركة.",
-          "arz": "طاقة الوضع بتتحول لطاقة حركة، فنص مربع السرعة بيساوي العجلة في الارتفاع، وبتدي سرعة ١٠. والإجابة ٥٠ بتحتفظ بطاقة الوضع من غير ما تاخد الجذر، و٢٥ بتنسى العامل نص في طاقة الحركة."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "How does the speed at the bottom change if the track is rough?",
-          "ar": "كيف تتغير السرعة عند القاع إذا كان المسار خشنًا؟",
-          "arz": "السرعة عند القاع بتتغير إزاي لو المسار بقى خشن؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "It is smaller, because friction turns part of the energy into heat",
-              "ar": "أصغر، لأن الاحتكاك يحول جزءًا من الطاقة إلى حرارة",
-              "arz": "أصغر، لأن الاحتكاك بيحول جزء من الطاقة لحرارة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "It is the same, because the height is the same",
-              "ar": "كما هي، لأن الارتفاع نفسه",
-              "arz": "زي ما هي، لأن الارتفاع نفسه"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "It is larger, because friction adds to the motion",
-              "ar": "أكبر، لأن الاحتكاك يضيف إلى الحركة",
-              "arz": "أكبر، لأن الاحتكاك بيضيف للحركة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The height fixes the total energy available, and friction removes part of it as heat, so less is left as kinetic energy and the speed is smaller. The height alone fixes the speed only when the track is smooth.",
-          "ar": "الارتفاع يحدد الطاقة الكلية المتاحة، والاحتكاك يأخذ جزءًا منها حرارةً، فيبقى أقل لطاقة الحركة وتكون السرعة أصغر. والارتفاع وحده يحدد السرعة فقط عندما يكون المسار أملس.",
-          "arz": "الارتفاع بيحدد الطاقة الكلية المتاحة، والاحتكاك بياخد جزء منها حرارة، فبيفضل أقل لطاقة الحركة والسرعة بتبقى أصغر. والارتفاع لوحده بيحدد السرعة بس لما المسار يبقى أملس."
-        }
-      }
-    ]
-  },
-  {
-    "id": "applied_mathematics.prep3.u6.l3.quiz",
-    "lessonId": "applied_mathematics.prep3.u6.l3",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
-    },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What does power equal for a body moving at constant speed?",
-          "ar": "ماذا تساوي القدرة لجسم يتحرك بسرعة ثابتة؟",
-          "arz": "القدرة بتساوي إيه لجسم بيتحرك بسرعة ثابتة؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Force multiplied by speed",
-              "ar": "القوة مضروبة في السرعة",
-              "arz": "القوة × السرعة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Force multiplied by time",
-              "ar": "القوة مضروبة في الزمن",
-              "arz": "القوة × الزمن"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Mass multiplied by speed",
-              "ar": "الكتلة مضروبة في السرعة",
-              "arz": "الكتلة × السرعة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Work per unit time becomes force times speed at constant velocity.",
-          "ar": "الشغل لكل وحدة زمن يصير قوة في سرعة عند السرعة الثابتة.",
-          "arz": "الشغل لكل وحدة زمن بيبقى قوة × سرعة عند السرعة الثابتة."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A motor lifts a load of weight 600 newtons at a steady speed of 0.5 metres per second. What is the useful power?",
-          "ar": "يرفع محرك ثقلًا وزنه ٦٠٠ نيوتن بسرعة ثابتة ٠٫٥ م/ث. ما القدرة المفيدة؟",
-          "arz": "موتور بيرفع حمل وزنه ٦٠٠ نيوتن بسرعة ثابتة ٠٫٥ متر في التانية. القدرة المفيدة كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "300 watts",
-              "ar": "٣٠٠ واط",
-              "arz": "٣٠٠ واط"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "1200 watts",
-              "ar": "١٢٠٠ واط",
-              "arz": "١٢٠٠ واط"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "3000 watts",
-              "ar": "٣٠٠٠ واط",
-              "arz": "٣٠٠٠ واط"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "At a steady speed the useful power is the weight times the speed, so 600 times 0.5 is 300 watts. Dividing gives 1200, and multiplying by ten by mistake gives 3000.",
-          "ar": "عند السرعة الثابتة القدرة المفيدة هي الثقل في السرعة، أي ٦٠٠ × ٠٫٥ = ٣٠٠ واط. والقسمة تعطي ١٢٠٠، والضرب في عشرة خطأً يعطي ٣٠٠٠.",
-          "arz": "عند السرعة الثابتة القدرة المفيدة هي الثقل في السرعة، يعني ٦٠٠ × ٠٫٥ = ٣٠٠ واط. والقسمة بتدي ١٢٠٠، والضرب في عشرة بالغلط بيدي ٣٠٠٠."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A motor draws 500 watts and delivers 400 watts of useful power. What is its efficiency?",
-          "ar": "يسحب محرك ٥٠٠ واط ويعطي ٤٠٠ واط قدرة مفيدة. ما كفاءته؟",
-          "arz": "موتور بيسحب ٥٠٠ واط وبيدي ٤٠٠ واط قدرة مفيدة. كفاءته كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "80 per cent",
-              "ar": "٨٠٪",
-              "arz": "٨٠٪"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "20 per cent",
-              "ar": "٢٠٪",
-              "arz": "٢٠٪"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "125 per cent",
-              "ar": "١٢٥٪",
-              "arz": "١٢٥٪"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Efficiency is the useful power divided by the power drawn, so 400 over 500 is 80 per cent. Answering 20 gives the loss instead of the useful part, and 125 per cent inverts the fraction and would claim more energy out than in.",
-          "ar": "الكفاءة هي القدرة المفيدة مقسومة على القدرة المسحوبة، أي ٤٠٠ ÷ ٥٠٠ = ٨٠٪. والإجابة ٢٠ تعطي الفقد بدل الجزء المفيد، و١٢٥٪ تقلب الكسر وتدعي طاقة أكبر مما دخل.",
-          "arz": "الكفاءة هي القدرة المفيدة على القدرة المسحوبة، يعني ٤٠٠ ÷ ٥٠٠ = ٨٠٪. والإجابة ٢٠ بتدي الفقد بدل الجزء المفيد، و١٢٥٪ بتقلب الكسر وبتدعي طاقة أكبر من اللي دخلت."
-        }
-      }
-    ]
-  }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The principle uses the algebraic sum, and friction enters with a minus sign.",
+     "ar": "يستخدم المبدأ المجموع الجبري، ويدخل الاحتكاك بإشارة سالبة.",
+     "arz": "المبدأ بيستخدم المجموع الجبري، والاحتكاك بيدخل بإشارة سالبة."
+    }
+   }
+  ]
+ }
 ]
