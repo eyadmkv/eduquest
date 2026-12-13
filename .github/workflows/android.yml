@@ -195,11 +195,20 @@ jobs:
             # has gone: the app is force-stopped and started here, and the screen is shot in a loop
             # from outside it. Each shot takes a few hundred milliseconds, so the run covers the
             # splash and the first screen behind it.
+            # The package is the debug one: the release id is what the signed APK uses, and
+            # starting that one from here starts nothing at all.
             mkdir -p device-screens
-            adb shell am force-stop com.eyadmkv.eduquest
+            pkg=com.eyadmkv.eduquest.debug
+            adb shell am force-stop $pkg
+            adb shell rm -f /sdcard/launch.mp4 || true
+            adb shell "screenrecord --time-limit 8 --bit-rate 12000000 /sdcard/launch.mp4" &
             sleep 1
-            adb shell am start -n com.eyadmkv.eduquest/.MainActivity || true
-            for i in $(seq -w 1 10); do adb exec-out screencap -p > "device-screens/splash-$i.png" || true; done
+            adb shell monkey -p $pkg -c android.intent.category.LAUNCHER 1 || true
+            for i in $(seq -w 1 12); do adb exec-out screencap -p > "device-screens/splash-$i.png" || true; done
+            sleep 4
+            adb pull /sdcard/launch.mp4 device-screens/launch.mp4 || true
+            adb shell am force-stop $pkg
+            ls -l device-screens || true
             # And the launcher itself, with the icon on it: home, then the app drawer, then a shot.
             adb shell input keyevent KEYCODE_HOME || true
             sleep 3
