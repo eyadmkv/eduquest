@@ -1,31 +1,35 @@
 # Approved work, in the order the owner set it
 
-Recorded 2026-12-13 from the owner's decisions. This file survives a restart: it is the queue, not a
-wish list, and nothing below is started until the item above it is finished.
+Recorded 2026-12-13 from the owner's decisions, and updated 02:29 with his two binding answers: the
+queue is continuous with no pause for approval between batches, and it ends in a real release
+(merge to `main`, version bump, tag, CI release APK) because he gave his explicit go for this batch.
 
-## Tonight, in this order
+## Batch 1 (done)
 
-1. **Device screenshots and the doubled app-bar answer.** The device job writes them; the walk test
-   records the challenge entry screen's semantics tree beside them (`07-mastery-entry-tree.txt`), which
-   is what settles whether two titles are really on screen at once or the still caught a transition.
-2. **Splash, direction C** (`docs/mockups/png/splash-c.png`): cream field in both modes, the
-   full-colour mark with no plate, the wordmark arriving at the bottom as
-   `windowSplashScreenBrandingImage`. The light flash on a dark phone was raised and he chose it anyway;
-   do not make it dark. A night variant of the same composition is a follow-up he has not asked for.
-3. **Settings, direction A** (`docs/mockups/png/settings-a.png`), with two corrections from him: the
-   sheet marks its selected row with the same tick the page uses, never radio circles, and the back
-   control is an arrow, not a chevron. Subject rows keep Parliment's tick pattern; he did not ask for
-   switches.
+1. **Device screenshots and the doubled app-bar answer.** Still the one thing outstanding. The walk
+   now writes to the app's internal files dir and CI pulls it with `run-as ... tar -cf - files/screens`;
+   five earlier pulls failed, four of them silently.
+2. **Splash, direction C** - in. Cream field in both modes, no plate, wordmark as branding image.
+   The light flash on a dark phone was raised and he chose it anyway; do not make it dark.
+3. **Settings, direction A** - in, with his two corrections: the tick marks the selection, the back
+   control is an arrow. Subject rows keep ticks, no switches.
 
-## Approved after tonight, in this order
+## Batch 2 (started)
 
-4. Every chooser as a sheet (no stock Android dropdowns anywhere).
-5. The restyled system surfaces (dialogs, menus, snackbars drawn in the app's own components).
-6. Confirm-before-destroy for حذف سجل التعلّم.
-7. The offline strip.
-8. The profile sheet pattern behind About.
-9. Motion and the MainActivity shell from Parliment: nav host construction, per-route transitions,
-   spring specs, back behaviour, sheet enter/dismiss, what is haptic and what is not.
+4. **Parliment's shell and motion** - sheets, springs, haptics and the offline strip are in;
+   predictive back needs its own pass on a device.
+5. **Every chooser as a titled sheet** - the settings picker is one; the rest of the app needs a sweep
+   for anything that is still a list of choices rather than a sheet.
+6. **Restyled system surfaces** - snackbar, tooltip and dialog are the app's own components now.
+7. **Confirm before destroy** for حذف سجل التعلّم - in, as a red sheet with a haptic and a snackbar.
+8. **The offline strip** - in; it is the shell's top bar while there is no connection.
+9. **The profile sheet behind About** - in; the name and picture are editable and stored in
+   `ProfileStore`, not the database.
+
+## Before the release
+
+- `pack-badge-reimport` is red in the unit suite and a red suite blocks the release APK.
+- `masteryChallengeStartsAndAsksAQuestion` times out on the device; he said leave it for tomorrow.
 
 ## Standing constraints
 
