@@ -149,9 +149,11 @@ jobs:
             # One line per command: the emulator runner executes each line with its own sh -c, so a
             # trailing backslash leaves an incomplete command behind.
             adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || echo "screenshot walk reported a failure; pulling whatever it captured"
-            adb shell ls -l /sdcard/Android/data/com.eyadmkv.eduquest.debug/files/screens || true
+            # API 30 will not let the adb shell read another app's external files, so the screens are
+            # taken through run-as, which runs as the app's own uid, and unpacked here.
+            adb exec-out run-as com.eyadmkv.eduquest.debug sh -c 'cd /sdcard/Android/data/com.eyadmkv.eduquest.debug/files && tar -cf - screens' > screens.tar || true
             mkdir -p device-screens
-            adb pull /sdcard/Android/data/com.eyadmkv.eduquest.debug/files/screens device-screens || true
+            tar -xf screens.tar -C device-screens || true
             ls -l device-screens
             # The debug build carries an applicationId suffix, so the app's files live under
             # com.eyadmkv.eduquest.debug. Nothing above this line may pass silently: a run with no
