@@ -50,6 +50,92 @@
           "ar": "تُوصف النوبة من خلال التحديثات والإبلاغ والطمأنة.",
           "arz": "النوبة بتتوصف من خلال التحديثات والتبليغ والتطمين."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A nurse explains the plan for the day to a patient and to the family. Which care verb fits?",
+          "ar": "تشرح ممرضة خطة اليوم لمريض ولأسرته. أي فعل من أفعال الرعاية يناسب الموضع؟",
+          "arz": "ممرضة بتشرح خطة اليوم لمريض ولأسرته. أنهي فعل من أفعال الرعاية يناسب المكان ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She briefs them.",
+              "ar": "تُوجز لهم الخطة.",
+              "arz": "بتوجزلهم الخطة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She charts them.",
+              "ar": "تُسجّلهم في الملف.",
+              "arz": "بتسجلهم في الملف."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She hands them over.",
+              "ar": "تُسلّمهم إلى الفريق التالي.",
+              "arz": "بتسلمهم للفريق اللي بعدها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Briefing is telling someone what they need to know, which is what happens to a family being told the plan. Charting belongs to the record, and handing over is what one shift does to the next, not what a nurse does to a family.",
+          "ar": "الإيجاز هو إبلاغ الشخص بما يحتاج معرفته، وهو ما يحدث لأسرة تُشرح لها الخطة. والتسجيل يخص الملف، والتسليم ما يفعله وردٌ للورد الذي يليه لا ما تفعله الممرضة بأسرة.",
+          "arz": "الإيجاز هو إنك تقول للشخص اللي محتاج يعرفه، وده اللي بيحصل لأسرة بتتشرح لها الخطة. والتسجيل بتاع الملف، والتسليم اللي بيعمله ورد للورد اللي بعده مش اللي بتعمله الممرضة بأسرة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence uses a care verb with the wrong object?",
+          "ar": "أي جملة تستخدم فعل رعاية مع المفعول الخطأ؟",
+          "arz": "أنهي جملة بتستخدم فعل رعاية مع المفعول الغلط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The nurse briefed the chart.",
+              "ar": "أوجزت الممرضة الملف.",
+              "arz": "الممرضة أوجزت الملف."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The nurse updated the chart.",
+              "ar": "حدّثت الممرضة الملف.",
+              "arz": "الممرضة حدّثت الملف."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The nurse reassured the patient.",
+              "ar": "طمأنت الممرضة المريض.",
+              "arz": "الممرضة طمأنت المريض."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A chart is a record, so it is updated or checked, not briefed; briefing takes a person who needs to be told. The other two sentences pair each verb with the object it takes in the unit.",
+          "ar": "الملف سجل، فيُحدَّث أو يُراجع ولا يُوجز؛ فالإيجاز يحتاج شخصًا يحتاج أن يُبلَّغ. والجملتان الأخريان تضعان كل فعل مع مفعوله في الوحدة.",
+          "arz": "الملف سجل، فبيتحدث أو بيتراجع ومش بيتوجز؛ لأن الإيجاز محتاج شخص محتاج إنه يتبلغ. والجملتين التانيين بيحطوا كل فعل مع مفعوله في الوحدة."
+        }
       }
     ]
   },
@@ -103,6 +189,92 @@
           "en": "The continuous form marks duration up to now.",
           "ar": "الصيغة المستمرة تدل على المدة حتى الآن.",
           "arz": "الصيغة المستمرة بتدل على المدة لحد دلوقتي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "She started updating the charts at nine and is still doing it. Which sentence says this?",
+          "ar": "بدأت تحديث الملفات في التاسعة وما زالت تفعل ذلك. أي جملة تعبّر عن هذا؟",
+          "arz": "بدأت تحدّث الملفات الساعة تسعة ولسه بتعمل كده. أنهي جملة بتقول ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She has been updating the charts since nine.",
+              "ar": "كانت تحدّث الملفات منذ التاسعة.",
+              "arz": "كانت بتحدّث الملفات من الساعة تسعة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She has updated the charts since nine.",
+              "ar": "حدّثت الملفات منذ التاسعة.",
+              "arz": "حدّثت الملفات من الساعة تسعة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She updates the charts since nine.",
+              "ar": "تحدّث الملفات منذ التاسعة.",
+              "arz": "بتحدّث الملفات من الساعة تسعة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The action began in the past and is still running, so the continuous form with since marks the duration. The simple perfect would suggest the updating is finished, and the present simple cannot sit with since.",
+          "ar": "بدأ الفعل في الماضي وما زال جاريًا، فالصيغة المستمرة مع منذ تدل على المدة. والمضارع التام البسيط يوحي بانتهاء التحديث، والمضارع البسيط لا يصح مع منذ.",
+          "arz": "الفعل بدأ في الماضي ولسه شغال، فالصيغة المستمرة مع من بتدل على المدة. والمضارع التام البسيط بيوحي إن التحديث خلص، والمضارع البسيط ما يصحش مع من."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is wrong in English?",
+          "ar": "أي جملة خطأ في الإنجليزية؟",
+          "arz": "أنهي جملة غلط في الإنجليزي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I have been knowing him for years.",
+              "ar": "أعرفه منذ سنوات بصيغة مستمرة.",
+              "arz": "أنا عارفه من سنين بصيغة مستمرة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "I have known him for years.",
+              "ar": "أعرفه منذ سنوات.",
+              "arz": "أنا عارفه من سنين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "I have been waiting for an hour.",
+              "ar": "أنتظر منذ ساعة.",
+              "arz": "أنا مستني من ساعة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Knowing is a state, not an activity, so it does not take the continuous form; the simple perfect is used. Waiting is an activity, which is why the third sentence is correct with the continuous.",
+          "ar": "المعرفة حالة لا نشاط، فلا تأخذ الصيغة المستمرة ويُستخدم التام البسيط. والانتظار نشاط، ولهذا تصح الجملة الثالثة بالصيغة المستمرة.",
+          "arz": "المعرفة حالة مش نشاط، فما بتاخدش الصيغة المستمرة وبيتستخدم التام البسيط. والانتظار نشاط، وعشان كده الجملة التالتة صح بالصيغة المستمرة."
         }
       }
     ]
@@ -158,6 +330,92 @@
           "ar": "الأوامر المنقولة تأخذ told ثم to والفعل المجرد.",
           "arz": "الأوامر المنقولة بتاخد told وبعدها to والفعل الأساسي."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "She said, I will check the machine today. Which reported statement is correct?",
+          "ar": "قالت: سأفحص الآلة اليوم. أي نقل غير مباشر صحيح؟",
+          "arz": "قالت: هفحص الماكينة النهاردة. أنهي نقل غير مباشر صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She said she would check the machine that day.",
+              "ar": "قالت إنها ستفحص الآلة ذلك اليوم.",
+              "arz": "قالت إنها هتفحص الماكينة اليوم ده."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She said she will check the machine today.",
+              "ar": "قالت إنها ستفحص الآلة اليوم.",
+              "arz": "قالت إنها هتفحص الماكينة النهاردة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She said she would check the machine today.",
+              "ar": "قالت إنها ستفحص الآلة اليوم.",
+              "arz": "قالت إنها هتفحص الماكينة النهاردة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Reported speech moves the tense one step back and changes the time word, so will becomes would and today becomes that day. Keeping will or keeping today leaves the report tied to the moment of speaking.",
+          "ar": "النقل غير المباشر يؤخر الزمن درجة ويغير ظرف الزمان، فيصير سوف سوف في الماضي واليوم ذلك اليوم. والإبقاء على الصيغة الأصلية أو على اليوم يربط النقل بلحظة الكلام.",
+          "arz": "النقل غير المباشر بيأخر الزمن درجة وبيغير ظرف الزمان، فبيبقى هـ هتتحول لصيغة الماضي والنهاردة تبقى اليوم ده. والإبقاء على الصيغة الأصلية أو على النهاردة بيربط النقل بلحظة الكلام."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "She said, switch off the machine. Which reported form is correct?",
+          "ar": "قالت: أطفئ الآلة. أي صيغة نقل صحيحة؟",
+          "arz": "قالت: اطفي الماكينة. أنهي صيغة نقل صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She told me to switch off the machine.",
+              "ar": "طلبت مني أن أطفئ الآلة.",
+              "arz": "طلبت مني أطفي الماكينة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She said me to switch off the machine.",
+              "ar": "قالت لي أن أطفئ الآلة.",
+              "arz": "قالت لي أطفي الماكينة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She told me switch off the machine.",
+              "ar": "طلبت مني أطفئ الآلة.",
+              "arz": "طلبت مني أطفي الماكينة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A reported command takes told plus the person plus the infinitive. Said cannot take a person as its object, and the infinitive needs its to, which the last answer drops.",
+          "ar": "الأمر المنقول يأخذ طلب من ثم الشخص ثم المصدر. والفعل قال لا يأخذ شخصًا مفعولًا، والمصدر يحتاج أداة النصب التي تسقطها الإجابة الأخيرة.",
+          "arz": "الأمر المنقول بياخد طلب من وبعدها الشخص وبعدها المصدر. وفعل قال ما بياخدش شخص مفعول، والمصدر محتاج أداة النصب اللي الإجابة الأخيرة بتشيلها."
+        }
       }
     ]
   },
@@ -211,6 +469,92 @@
           "en": "Precision lets the reader follow the process step by step.",
           "ar": "الدقة تعين القارئ على تتبع العملية خطوة بخطوة.",
           "arz": "الدقة بتساعد القارئ يتابع العملية خطوة بخطوة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A technician adjusts a machine until its measurements are accurate. Which verb describes this?",
+          "ar": "يضبط فني آلة حتى تصير قياساتها دقيقة. أي فعل يصف هذا؟",
+          "arz": "فني بيظبط ماكينة لحد ما قياساتها تبقى دقيقة. أنهي فعل بيوصف ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "He calibrates it.",
+              "ar": "يعايره.",
+              "arz": "بيعايره."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "He welds it.",
+              "ar": "يلحمها.",
+              "arz": "بيلحمها."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "He feeds it.",
+              "ar": "يغذيها.",
+              "arz": "بيغذيها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Calibrating is setting a machine so that its readings are accurate. Welding joins metal and feeding supplies the material, so neither names the adjustment of accuracy.",
+          "ar": "المعايرة ضبط الآلة حتى تكون قراءاتها دقيقة. واللحام يصل المعدن والتغذية تورّد المادة، فلا يسمي أي منهما ضبط الدقة.",
+          "arz": "المعايرة ضبط الماكينة لحد ما قراءاتها تبقى دقيقة. واللحام بيوصل المعدن والتغذية بتورد المادة، فولا واحد فيهم بيسمي ضبط الدقة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which description of a machine is too vague to be useful?",
+          "ar": "أي وصف لآلة غامض فلا يفيد؟",
+          "arz": "أنهي وصف لماكينة غامض فمش مفيد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The machine is good.",
+              "ar": "الآلة جيدة.",
+              "arz": "الماكينة كويسة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The press flattens the sheet to two millimetres.",
+              "ar": "يكبس المكبس الصفيحة حتى مليمترين.",
+              "arz": "المكبس بيضغط الصفيحة لمليمترين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The drill makes a six millimetre hole in the panel.",
+              "ar": "يثقب المثقاب ثقبًا قطره ستة مليمترات في اللوح.",
+              "arz": "المثقاب بيعمل خرم قطره ستة مليمتر في اللوح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A useful description names the action and its effect on the material, with a measurement. Saying that the machine is good names neither the part nor the action nor the effect.",
+          "ar": "الوصف المفيد يسمي الفعل وأثره في المادة بقياس. وقول إن الآلة جيدة لا يسمي الجزء ولا الفعل ولا الأثر.",
+          "arz": "الوصف المفيد بيسمي الفعل وأثره في المادة بقياس. وقول إن الماكينة كويسة ما بيسميش الجزء ولا الفعل ولا الأثر."
         }
       }
     ]
@@ -266,6 +610,92 @@
           "ar": "الوحدة تقابل بين المسؤولية عن الانبعاثات وعبء الضرر.",
           "arz": "الوحدة بتقابل بين المسؤولية عن الانبعاثات وعبء الضرر."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A country produces one per cent of global emissions but loses a third of its harvest to drought. Which sentence states the point of climate justice?",
+          "ar": "بلد ينتج واحدًا في المئة من الانبعاثات العالمية ويفقد ثلث محصوله بسبب الجفاف. أي جملة تعبّر عن مقصد العدالة المناخية؟",
+          "arz": "بلد بينتج واحد في المية من الانبعاثات العالمية وبيخسر تلت محصوله بسبب الجفاف. أنهي جملة بتقول مقصد العدالة المناخية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Those who emitted least are losing most.",
+              "ar": "الذين انبعثوا أقل هم أكثر من يخسر.",
+              "arz": "اللي انبعثوا أقل هما أكتر اللي بيخسروا."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Emissions and losses are spread evenly.",
+              "ar": "الانبعاثات والخسائر موزعة بالتساوي.",
+              "arz": "الانبعاثات والخسائر موزعة بالتساوي."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The country should emit more to recover.",
+              "ar": "ينبغي أن يزيد البلد انبعاثاته ليتعافى.",
+              "arz": "لازم البلد يزوّد انبعاثاته عشان يتعافى."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit names the imbalance as the point: the smallest emitters carry the largest losses. The second sentence denies the imbalance and the third draws a conclusion the unit never makes.",
+          "ar": "تسمي الوحدة اختلال التوازن مقصدًا: فأقل المنبعثين يحملون أكبر الخسائر. والجملة الثانية تنكر الاختلال والثالثة تستنتج ما لا تقوله الوحدة.",
+          "arz": "الوحدة بتسمي اختلال التوازن مقصد: أقل اللي بينبعثوا هما اللي شايلين أكبر خسائر. والجملة التانية بتنكر الاختلال والتالتة بتستنتج حاجة الوحدة ما بتقولهاش."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which claim would the unit reject?",
+          "ar": "أي دعوى ترفضها الوحدة؟",
+          "arz": "أنهي كلام الوحدة بترفضه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Climate change affects every country in the same way.",
+              "ar": "تؤثر التغيرات المناخية في كل بلد بالطريقة نفسها.",
+              "arz": "التغيرات المناخية بتأثر في كل بلد بنفس الطريقة."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Drought and flood both damage harvests.",
+              "ar": "الجفاف والفيضان كلاهما يضر بالمحاصيل.",
+              "arz": "الجفاف والفيضان الاتنين بيضروا بالمحاصيل."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Losses and emissions are unevenly distributed.",
+              "ar": "الخسائر والانبعاثات موزعة بشكل غير متساو.",
+              "arz": "الخسائر والانبعاثات موزعة بشكل مش متساوي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The whole unit argues that the harm is uneven, so the claim of equal effect is the one it rejects. The other two claims are the evidence it uses.",
+          "ar": "الوحدة كلها تحاجج بأن الضرر غير متساوٍ، فدعوى التأثير المتساوي هي التي ترفضها. والدعويان الأخريان هما الدليل الذي تستخدمه.",
+          "arz": "الوحدة كلها بتقول إن الضرر مش متساوي، فكلام التأثير المتساوي هو اللي بترفضه. والكلامين التانيين هما الدليل اللي بتستخدمه."
+        }
       }
     ]
   },
@@ -319,6 +749,92 @@
           "en": "Should have with a past participle marks a missed obligation.",
           "ar": "Should have مع التصريف الثالث تدل على واجب فائت.",
           "arz": "Should have مع التصريف التالت بتدل على واجب فايت."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The ground is wet this morning. Which sentence draws the deduction?",
+          "ar": "الأرض مبتلة هذا الصباح. أي جملة تستنتج الاستنتاج المنطقي؟",
+          "arz": "الأرض مبلولة الصبح. أنهي جملة بتستنتج الاستنتاج المنطقي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It must have rained last night.",
+              "ar": "لا بد أن المطر نزل ليلة أمس.",
+              "arz": "لازم يكون المطر نزل ليلة امبارح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It should have rained last night.",
+              "ar": "كان ينبغي أن ينزل المطر ليلة أمس.",
+              "arz": "كان المفروض المطر ينزل ليلة امبارح."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It could rain last night.",
+              "ar": "قد ينزل المطر ليلة أمس.",
+              "arz": "ممكن المطر ينزل ليلة امبارح."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A deduction about the past uses must have with the past participle. Should have expresses regret about what was not done, and the last sentence mixes a present modal with a past time.",
+          "ar": "الاستنتاج عن الماضي يستخدم لا بد أن مع التصريف الثالث. وكان ينبغي تعبّر عن الأسف على ما لم يُفعل، والجملة الأخيرة تخلط صيغة حاضرة بزمن ماضٍ.",
+          "arz": "الاستنتاج عن الماضي بيستخدم لازم يكون مع التصريف التالت. وكان المفروض بتعبّر عن الأسف على حاجة ما اتعملتش، والجملة الأخيرة بتخلط صيغة حاضرة بزمن ماضي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence places blame on someone for something they could have done?",
+          "ar": "أي جملة تلقي اللوم على شخص على شيء كان يمكن أن يفعله؟",
+          "arz": "أنهي جملة بتحط اللوم على حد على حاجة كان يقدر يعملها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "You could have warned me.",
+              "ar": "كان يمكن أن تحذرني.",
+              "arz": "كان ممكن تحذرني."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "We should have planted earlier.",
+              "ar": "كان ينبغي أن نزرع أبكر.",
+              "arz": "كان المفروض نزرع بدري."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It may have rained.",
+              "ar": "قد يكون المطر نزل.",
+              "arz": "يمكن المطر يكون نزل."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Could have with a person as its subject carries a reproach for something not done, which is blame. Should have marks regret without pointing at a person, and may have is a deduction.",
+          "ar": "يمكن أن مع شخص فاعلًا تحمل عتابًا على ما لم يُفعل، وهو اللوم. وكان ينبغي تدل على الأسف دون توجيه إلى شخص، وقد يكون استنتاجًا.",
+          "arz": "كان ممكن مع شخص فاعل بتحمل عتاب على حاجة ما اتعملتش، وده اللوم. وكان المفروض بتدل على الأسف من غير ما تشاور على شخص، ويمكن يكون استنتاج."
         }
       }
     ]
@@ -374,6 +890,92 @@
           "ar": "تحمي الحيدة صغار نسبة كبيرة من الأنواع البحرية.",
           "arz": "الحيدة بتحمي صغار نسبة كبيرة من الأنواع البحرية."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence combines the two facts the unit gives about reefs and whales?",
+          "ar": "أي جملة تجمع الحقيقتين اللتين تعطيهما الوحدة عن الحيدات والحيتان؟",
+          "arz": "أنهي جملة بتجمع الحقيقتين اللي الوحدة بتديهم عن الحيدان والحيتان؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Reefs shelter young marine life, and whales move nutrients across oceans.",
+              "ar": "تؤوي الحيدات صغار الكائنات البحرية وتنقل الحيتان المغذيات عبر المحيطات.",
+              "arz": "الحيدان بتأوي صغار الكائنات البحرية والحيتان بتنقل المغذيات عبر المحيطات."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Reefs move nutrients across oceans, and whales build limestone skeletons.",
+              "ar": "تنقل الحيدات المغذيات عبر المحيطات وتبني الحيتان هياكل جيرية.",
+              "arz": "الحيدان بتنقل المغذيات عبر المحيطات والحيتان بتبني هياكل جيرية."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Both reefs and whales live only in cold water.",
+              "ar": "تعيش الحيدات والحيتان في المياه الباردة فقط.",
+              "arz": "الحيدان والحيتان بيعيشوا في الميه الباردة بس."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The reef is the nursery built by tiny animals and the whale is the mover of nutrients, so the first sentence keeps each fact with its subject. The second swaps the two roles.",
+          "ar": "الحيد حضانة تبنيها كائنات صغيرة والحوت ناقل للمغذيات، فالجملة الأولى تحفظ كل حقيقة مع موضوعها. والثانية تبدل الدورين.",
+          "arz": "الحيد حضانة بتبنيها كائنات صغيرة والحوت ناقل للمغذيات، فالجملة الأولى بتحفظ كل حقيقة مع موضوعها. والتانية بتبدل الدورين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which statement about a coral reef is wrong?",
+          "ar": "أي عبارة عن الحيد المرجاني خطأ؟",
+          "arz": "أنهي كلام عن الحيد المرجاني غلط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is built by large fish.",
+              "ar": "يبنيه أسماك كبيرة.",
+              "arz": "بيبنيه سمك كبير."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is built by tiny animals.",
+              "ar": "تبنيه كائنات صغيرة.",
+              "arz": "بتبنيه كائنات صغيرة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It leaves a limestone skeleton.",
+              "ar": "يترك هيكلًا جيريًا.",
+              "arz": "بيسيب هيكل جيري."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The reef is built by tiny animals that leave a limestone skeleton, so the claim that large fish build it contradicts the unit. The other two statements repeat what the page says.",
+          "ar": "الحيد تبنيه كائنات صغيرة تترك هيكلًا جيريًا، فالقول بأن أسماكًا كبيرة تبنيه يناقض الوحدة. والعبارتان الأخريان تكرران ما تقوله الصفحة.",
+          "arz": "الحيد بتبنيه كائنات صغيرة بتسيب هيكل جيري، فالكلام إن سمك كبير بيبنيه بيناقض الوحدة. والعبارتين التانيين بيكرروا اللي الصفحة بتقوله."
+        }
       }
     ]
   },
@@ -427,6 +1029,92 @@
           "en": "The adverb is followed by a hyphen and the past participle, with no plural s.",
           "ar": "يأتي الظرف ثم شرطة ثم التصريف الثالث دون s الجمع.",
           "arz": "بييجي الظرف وبعده شرطة وبعده التصريف التالت من غير s الجمع."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which is correctly formed to describe a fish that swims fast?",
+          "ar": "أي صيغة صحيحة لوصف سمكة تسبح بسرعة؟",
+          "arz": "أنهي صيغة صح لوصف سمكة بتعوم بسرعة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A fast-swimming fish",
+              "ar": "سمكة سريعة السباحة",
+              "arz": "سمكة سريعة العوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A fast-swims fish",
+              "ar": "سمكة سريعة تسبح",
+              "arz": "سمكة سريعة بتعوم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A fast-swim fish",
+              "ar": "سمكة سريعة السباحة",
+              "arz": "سمكة سريعة العوم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The adverb comes first, then a hyphen, then the present participle. Keeping the finite verb or dropping the ending leaves a form that is not a compound adjective.",
+          "ar": "يأتي الظرف أولًا ثم شرطة ثم اسم الفاعل. والإبقاء على الفعل المصرّف أو حذف النهاية يترك صيغة ليست صفة مركبة.",
+          "arz": "الظرف بييجي الأول وبعده شرطة وبعده اسم الفاعل. والإبقاء على الفعل المصرّف أو شيل النهاية بيسيب صيغة مش صفة مركبة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which compound adjective is NOT correctly formed?",
+          "ar": "أي صفة مركبة غير صحيحة التكوين؟",
+          "arz": "أنهي صفة مركبة مش مظبوطة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A wells-preserved reef",
+              "ar": "حيد محفوظ آبار",
+              "arz": "حيد محفوظ آبار"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A well-preserved reef",
+              "ar": "حيد محفوظ جيدًا",
+              "arz": "حيد محفوظ كويس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A fast-swimming fish",
+              "ar": "سمكة سريعة السباحة",
+              "arz": "سمكة سريعة العوم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The first part is an adverb, which has no plural form, so the plural in the first answer is the error. The other two keep the adverb in its base form before the hyphen.",
+          "ar": "الجزء الأول ظرف ولا صيغة جمع له، فالجمع في الإجابة الأولى هو الخطأ. والإجابتان الأخريان تحفظان الظرف بصيغته الأساسية قبل الشرطة.",
+          "arz": "الجزء الأول ظرف وملوش صيغة جمع، فالجمع في الإجابة الأولى هو الغلط. والإجابتين التانيين بيحفظوا الظرف بصيغته الأساسية قبل الشرطة."
         }
       }
     ]
@@ -482,6 +1170,92 @@
           "ar": "الفعل السببي ينقل الفعل إلى فاعل آخر.",
           "arz": "الفعل السببي بينقل الفعل لفاعل تاني."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "She arranged for someone else to repair the machine. Which sentence says this?",
+          "ar": "رتّبت أن يصلح شخص آخر الآلة. أي جملة تعبّر عن هذا؟",
+          "arz": "رتّبت إن حد تاني يصلّح الماكينة. أنهي جملة بتقول ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She had the machine repaired.",
+              "ar": "جعلت الآلة تُصلَّح.",
+              "arz": "خلّت الماكينة تتصلّح."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She repaired the machine.",
+              "ar": "أصلحت الآلة.",
+              "arz": "صلّحت الماكينة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She had repaired the machine.",
+              "ar": "كانت قد أصلحت الآلة.",
+              "arz": "كانت صلّحت الماكينة."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The causative have with an object and a past participle means someone else did the task. The second sentence says she did it herself, and the third is the past perfect of her own repairing.",
+          "ar": "الصيغة السببية جعل مع مفعول والتصريف الثالث تعني أن غيرها أدى المهمة. والجملة الثانية تقول إنها فعلتها بنفسها، والثالثة ماضٍ تام لفعلها هي.",
+          "arz": "الصيغة السببية خلّى مع مفعول والتصريف التالت معناها إن حد تاني عمل المهمة. والجملة التانية بتقول إنها عملتها بنفسها، والتالتة ماضي تام لفعلها هي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is wrong?",
+          "ar": "أي جملة خطأ؟",
+          "arz": "أنهي جملة غلط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She had the report check.",
+              "ar": "جعلت التقرير يفحص.",
+              "arz": "خلّت التقرير يفحص."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She had the report checked.",
+              "ar": "جعلت التقرير يُفحص.",
+              "arz": "خلّت التقرير يتفحص."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She got the report checked.",
+              "ar": "جعلت التقرير يُفحص.",
+              "arz": "خلّت التقرير يتفحص."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The causative keeps the past participle, so the base form check in the first answer is the error. Have and get both work as the causative verb, which is why the other two are correct.",
+          "ar": "الصيغة السببية تحتفظ بالتصريف الثالث، فالصيغة الأساسية في الإجابة الأولى هي الخطأ. وكل من جعل وحصل يعملان فعلًا سببيًا، ولهذا تصح الأخريان.",
+          "arz": "الصيغة السببية بتحتفظ بالتصريف التالت، فالصيغة الأساسية في الإجابة الأولى هي الغلط. وخلّى وجاب الاتنين بيعملوا فعل سببي، وعشان كده الأخريين صح."
+        }
       }
     ]
   },
@@ -535,6 +1309,92 @@
           "en": "The unit puts adaptability ahead of a single skill.",
           "ar": "الوحدة تقدم القابلية للتكيف على المهارة الواحدة.",
           "arz": "الوحدة بتقدّم القدرة على التكيّف على المهارة الواحدة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A debate needs a position and one piece of evidence. Which sentence meets that?",
+          "ar": "يحتاج النقاش إلى موقف ودليل واحد. أي جملة تحقق ذلك؟",
+          "arz": "المناقشة محتاجة موقف ودليل واحد. أنهي جملة بتحقق ده؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Adaptability protects workers, because the jobs that grew need judgement.",
+              "ar": "المرونة تحمي العاملين، لأن الوظائف التي نمت تحتاج حكمًا.",
+              "arz": "المرونة بتحمي العاملين، لأن الوظايف اللي كبرت محتاجة حكم."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Adaptability is good.",
+              "ar": "المرونة جيدة.",
+              "arz": "المرونة كويسة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Everyone should learn one skill and keep it.",
+              "ar": "على كل شخص أن يتعلم مهارة واحدة ويحتفظ بها.",
+              "arz": "لازم كل واحد يتعلم مهارة واحدة ويحتفظ بيها."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The first sentence states a position and supports it with the change in the kinds of jobs. The second gives no evidence, and the third contradicts the unit, which says a single fixed skill is not what protects a worker.",
+          "ar": "الجملة الأولى تذكر موقفًا وتدعمه بتغير أنواع الوظائف. والثانية لا تعطي دليلًا، والثالثة تناقض الوحدة التي تقول إن مهارة واحدة ثابتة ليست ما يحمي العامل.",
+          "arz": "الجملة الأولى بتذكر موقف وبتدعمه بتغير أنواع الوظايف. والتانية ما بتديش دليل، والتالتة بتناقض الوحدة اللي بتقول إن مهارة واحدة ثابتة مش هي اللي بتحمي العامل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence is a claim with no evidence behind it?",
+          "ar": "أي جملة دعوى بلا دليل؟",
+          "arz": "أنهي جملة كلام من غير دليل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Routine jobs are better in every way.",
+              "ar": "الوظائف الروتينية أفضل من كل وجه.",
+              "arz": "الوظايف الروتينية أحسن من كل ناحية."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Routine jobs have declined while jobs needing judgement have grown.",
+              "ar": "تراجعت الوظائف الروتينية ونمت الوظائف التي تحتاج حكمًا.",
+              "arz": "الوظايف الروتينية قلت والوظايف اللي محتاجة حكم كبرت."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Training helps workers move between jobs.",
+              "ar": "يساعد التدريب العاملين على الانتقال بين الوظائف.",
+              "arz": "التدريب بيساعد العاملين يتنقلوا بين الوظايف."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The first sentence asserts a general preference and gives nothing to support it, so it cannot carry a debate. The other two make claims that the unit backs with the pattern of change and with training.",
+          "ar": "الجملة الأولى تجزم بتفضيل عام دون شيء يدعمه، فلا تحمل نقاشًا. والأخريان تقدمان دعاوى تدعمها الوحدة بنمط التغير وبالتدريب.",
+          "arz": "الجملة الأولى بتجزم بتفضيل عام من غير حاجة تدعمه، فمش بتحمل مناقشة. والأخيرين بيقدموا كلام الوحدة بتدعمه بنمط التغير وبالتدريب."
         }
       }
     ]
@@ -590,6 +1450,92 @@
           "ar": "السبب مع البديل يبقي الدعوة مفتوحة.",
           "arz": "السبب مع البديل بيخلّي الدعوة مفتوحة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A friend invited you for Friday but you are working. Which reply is right?",
+          "ar": "دعاك صديق ليوم الجمعة لكنك تعمل. أي رد صحيح؟",
+          "arz": "صاحبك عزمك يوم الجمعة بس انت شغال. أنهي رد صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "I would love to, but I am working that evening. Could we meet on Saturday instead?",
+              "ar": "أود ذلك، لكني أعمل تلك الليلة. هل يمكن أن نلتقي السبت بدلًا من ذلك؟",
+              "arz": "نفسي أجي، بس أنا شغال بالليل ده. ينفع نتقابل السبت بدل كده؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "No.",
+              "ar": "لا.",
+              "arz": "لأ."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Why did you invite me?",
+              "ar": "لماذا دعوتني؟",
+              "arz": "عزمتني ليه؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A refusal keeps the relationship by giving a reason and offering an alternative. The bare no gives neither, and the question turns the invitation into an accusation.",
+          "ar": "الرفض يحفظ العلاقة بذكر سبب وعرض بديل. والرفض المجرد لا يعطي أيًا منهما، والسؤال يحول الدعوة إلى اتهام.",
+          "arz": "الرفض بيحفظ العلاقة بذكر سبب وعرض بديل. والرفض المجرد ما بيديش ولا واحد فيهم، والسؤال بيحول العزومة لاتهام."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which invitation leaves the other person free to refuse?",
+          "ar": "أي دعوة تترك للآخر حرية الرفض؟",
+          "arz": "أنهي عزومة بتسيب للتاني حرية إنه يرفض؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Are you free to come round on Friday?",
+              "ar": "هل أنت متفرغ لتمر يوم الجمعة؟",
+              "arz": "انت فاضي تيجي عندنا يوم الجمعة؟"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "You are coming on Friday.",
+              "ar": "أنت آت يوم الجمعة.",
+              "arz": "انت جاي يوم الجمعة."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Come on Friday, no need to answer.",
+              "ar": "تعال الجمعة، لا حاجة للرد.",
+              "arz": "تعالى الجمعة، مش محتاج ترد."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Asking whether the person is free makes the invitation a question with a real answer. The other two are instructions, and the last one removes the answer altogether.",
+          "ar": "السؤال عن تفرغ الشخص يجعل الدعوة سؤالًا له إجابة حقيقية. والعبارتان الأخريان أمران، والأخيرة تلغي الإجابة كلها.",
+          "arz": "السؤال لو الشخص فاضي بيخلي العزومة سؤال ليه إجابة حقيقية. والعبارتين التانيين أمر، والأخيرة بتلغي الإجابة خالص."
+        }
       }
     ]
   },
@@ -643,6 +1589,92 @@
           "en": "A reported question uses statement order and no question mark.",
           "ar": "السؤال المنقول يأخذ ترتيب الخبر ولا علامة استفهام.",
           "arz": "السؤال المنقول بياخد ترتيب الخبر ومفيش علامة استفهام."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "She asked, where are you going? Which reported question is correct?",
+          "ar": "سألت: إلى أين تذهب؟ أي سؤال منقول صحيح؟",
+          "arz": "سألت: رايح فين؟ أنهي سؤال منقول صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She asked where I was going.",
+              "ar": "سألت إلى أين كنت أذهب.",
+              "arz": "سألت أنا رايح فين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She asked where was I going.",
+              "ar": "سألت إلى أين كنت أذهب.",
+              "arz": "سألت أنا رايح فين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She asked where I was going?",
+              "ar": "سألت إلى أين كنت أذهب؟",
+              "arz": "سألت أنا رايح فين؟"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A reported question keeps the question word, drops the inversion and drops the question mark, and the tense moves back. Keeping the inversion or the question mark leaves it half reported.",
+          "ar": "السؤال المنقول يحتفظ بأداة الاستفهام ويسقط التقديم وعلامة الاستفهام ويؤخر الزمن. والإبقاء على التقديم أو علامة الاستفهام يتركه نصف منقول.",
+          "arz": "السؤال المنقول بيحتفظ بأداة الاستفهام وبيشيل التقديم وعلامة الاستفهام وبيأخر الزمن. والإبقاء على التقديم أو علامة الاستفهام بيسيبه نص نقل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which reported question keeps the inversion, which is wrong?",
+          "ar": "أي سؤال منقول يحتفظ بتقديم الفعل، وهو خطأ؟",
+          "arz": "أنهي سؤال منقول بيحتفظ بتقديم الفعل، وده غلط؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "She asked me where was the party.",
+              "ar": "سألتني أين كانت الحفلة.",
+              "arz": "سألتني الحفلة كانت فين."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "She asked me where the party was.",
+              "ar": "سألتني أين كانت الحفلة.",
+              "arz": "سألتني الحفلة كانت فين."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "She asked me if I was coming.",
+              "ar": "سألتني إن كنت آتيًا.",
+              "arz": "سألتني لو أنا جاي."
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "In a reported question the subject comes before the verb, so keeping was before the party is the error. The other two put the subject first and use if for a yes or no question.",
+          "ar": "في السؤال المنقول يتقدم الفاعل على الفعل، فتقديم الفعل على الفاعل في الإجابة الأولى هو الخطأ. والأخريان تقدم الفاعل وتستخدمان إن للسؤال المغلق.",
+          "arz": "في السؤال المنقول الفاعل بيتقدم على الفعل، فتتقديم الفعل على الفاعل في الإجابة الأولى هو الغلط. والأخيرين بيقدموا الفاعل وبيستخدموا لو للسؤال المقفول."
         }
       }
     ]
