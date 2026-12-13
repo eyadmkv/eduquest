@@ -186,6 +186,16 @@ jobs:
             # One line per command: the emulator runner executes each line with its own sh -c, so a
             # trailing backslash leaves an incomplete command behind.
             adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || echo "screenshot walk reported a failure; pulling whatever it captured"
+            # The brand assets: the installed icon as the PackageManager hands it to the launcher,
+            # and the first second of a cold start frame by frame. Separate class, so a failure in
+            # the walk does not cost these, and its failure does not cost the walk's pictures.
+            adb shell am instrument -w -e class com.eyadmkv.eduquest.BrandAssetsOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || echo "brand capture reported a failure; pulling whatever it captured"
+            # And the launcher itself, with the icon on it: home, then the app drawer, then a shot.
+            adb shell input keyevent KEYCODE_HOME || true
+            sleep 3
+            adb shell input swipe 540 1900 540 500 250 || true
+            sleep 3
+            adb shell screencap -p /sdcard/launcher.png || true
             # API 30 will not let the adb shell read another app's external files, so the screens are
             # taken through run-as, which runs as the app's own uid, and unpacked here.
             # The walk writes its pictures to the app's own internal files directory, because on
@@ -199,6 +209,7 @@ jobs:
             ls -l screens.tar
             mkdir -p device-screens
             tar -xf screens.tar -C device-screens || true
+            adb pull /sdcard/launcher.png device-screens/launcher.png || true
             find device-screens -type f | head -40
             test -n "$(find device-screens -name '*.png' -print -quit)" || { echo "no screenshots were pulled"; exit 1; }
             adb shell am instrument -w -e class com.eyadmkv.eduquest.AppOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || true

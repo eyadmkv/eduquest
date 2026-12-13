@@ -1,42 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  The mark on its own: the same artwork as the launcher icon with the cream plate removed, so the
-  splash shows a mark rather than a square pasted on the background. Owner's choice, direction C:
-  cream field in both modes, full-colour mark, no plate.
+  Android 12 system splash icon (windowSplashScreenAnimatedIcon).
+  288dp canvas, art inside the inner 192dp circle the platform keeps, so the
+  system does not clip it and the handoff to the app's own splash does not move.
 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="192dp"
-    android:height="192dp"
-    android:viewportWidth="512"
-    android:viewportHeight="512">
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+    <group
+        android:translateX="20.1895"
+        android:translateY="11.9677"
+        android:scaleX="0.4836"
+        android:scaleY="0.4836">
     <path
-        android:fillColor="#172B66"
-        android:pathData="m256 94 145 65-145 66-145-66Z" />
+        android:fillColor="#101F52"
+        android:pathData="M132 428 L132 244 A124 124 0 0 1 380 244 L380 428 L311 428 L311 244 A55 55 0 0 0 201 244 L201 428 Z" />
     <path
-        android:fillColor="#10204F"
-        android:pathData="M170 178c48-21 124-21 172 0v52c-48-20-124-20-172 0Z" />
-    <path
-        android:fillColor="#F7B928"
-        android:pathData="M365 143c16 7 26 19 26 37v58h-16v-58c0-10-4-17-15-22Z" />
-    <path
-        android:fillColor="#F7B928"
-        android:pathData="M383,235 a11,11 0 1 1 0,22 a11,11 0 1 1 0,-22Z" />
-    <path
-        android:fillColor="#F7B928"
-        android:pathData="m383 257 22 61c2 7-3 13-11 14h-22c-8-1-13-7-11-14Z" />
-    <path
-        android:fillColor="#F6B51F"
-        android:pathData="m256 218 15 31 34 5-25 24 6 34-30-16-30 16 6-34-25-24 34-5Z" />
-    <path
-        android:fillColor="#172B66"
-        android:pathData="M59 341c71-3 132 9 197 65 65-56 126-68 197-65l15 74c-79-9-146-2-212 49-66-51-133-58-212-49Z" />
-    <path
-        android:fillColor="#2E55A0"
-        android:pathData="M80 331c69-4 125 12 176 62 51-50 107-66 176-62l10 49c-71-5-128 8-186 57-58-49-115-62-186-57Z" />
-    <path
-        android:fillColor="#F7B928"
-        android:pathData="M0 470c119 0 204-16 290-48 82-31 143-55 222-60v38c-77 4-136 29-209 58-91 36-177 54-303 54Z" />
-    <path
-        android:fillColor="#172B66"
-        android:pathData="M0 496c126 0 212-18 303-54 73-29 132-54 209-58v16c-76 6-131 30-197 57-91 37-184 55-315 55Z" />
+        android:fillColor="#F0A81E"
+        android:pathData="M228 122 Q256 118 284 122 L294 191 L218 191 Z" />
+    </group>
 </vector>

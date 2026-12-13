@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!--
-      Android 12 and later: the same starting theme, plus the wordmark as the splash branding image.
-      Branding is a platform attribute on API 31+, so it lives in this folder rather than in the base
-      theme, where it would not link against the compat library the app uses on API 30.
+      Android 12 and later: the same starting theme. The wordmark used to ride here as the platform's
+      splash branding image, pinned to the bottom of the screen, which left the dead gap under the
+      mark; the lockup is now one block drawn by the app, so this folder no longer overrides it.
     -->
     <style name="Theme.EduQuest.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/splash_background</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_mark</item>
-        <item name="android:windowSplashScreenBrandingImage">@drawable/splash_branding</item>
         <item name="postSplashScreenTheme">@style/Theme.EduQuest</item>
     </style>
 </resources>

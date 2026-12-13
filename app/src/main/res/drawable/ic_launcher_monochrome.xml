@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Monochrome layer for themed icons (API 33+).
+  One colour, so the system tint decides it. The keystone merges into the arch: the accent
+  cannot survive a single-colour tint, and a cut gap at the crown would read as a defect at 24dp.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="12.7298"
+        android:translateY="9.9892"
+        android:scaleX="0.1612"
+        android:scaleY="0.1612">
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M132 428 L132 244 A124 124 0 0 1 380 244 L380 428 L311 428 L311 244 A55 55 0 0 0 201 244 L201 428 Z" />
+    </group>
+</vector>
