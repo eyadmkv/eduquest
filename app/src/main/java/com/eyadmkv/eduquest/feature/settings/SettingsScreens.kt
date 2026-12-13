@@ -158,6 +158,7 @@ fun SettingsScreen(
                         val checked = subject.id in state.selectedSubjects
                         SettingsRow(
                             icon = AppIcons.CheckCircle,
+                            subjectId = subject.id,
                             title = subject.title.resolve(state.contentLocale),
                             supporting = null,
                             selected = checked,
@@ -698,6 +699,9 @@ private fun SettingsRow(
     selected: Boolean = false,
     tick: Boolean = false,
     chevron: Boolean = false,
+    // A subject row wears the subject's own glyph, the one the home screen draws, so the row
+    // says which subject it is without a second check mark beside the selection tick.
+    subjectId: String? = null,
     tint: androidx.compose.ui.graphics.Color = MaterialTheme.colorScheme.onSurface,
 ) {
     Row(
@@ -708,14 +712,31 @@ private fun SettingsRow(
             .padding(horizontal = Space.lg, vertical = Space.md),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Box(
-            Modifier
-                .size(38.dp)
-                .clip(androidx.compose.foundation.shape.CircleShape)
-                .background(tint.copy(alpha = 0.10f)),
-            contentAlignment = Alignment.Center,
-        ) {
-            Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(18.dp))
+        if (subjectId != null) {
+            val subjectTint = com.eyadmkv.eduquest.core.designsystem.theme.SubjectTints.forSubject(subjectId)
+            Box(
+                Modifier
+                    .size(38.dp)
+                    .clip(androidx.compose.foundation.shape.CircleShape)
+                    .background(subjectTint.container),
+                contentAlignment = Alignment.Center,
+            ) {
+                com.eyadmkv.eduquest.ui.component.SubjectGlyph(
+                    subjectId = subjectId,
+                    tint = subjectTint.onContainer,
+                    modifier = Modifier.size(20.dp),
+                )
+            }
+        } else {
+            Box(
+                Modifier
+                    .size(38.dp)
+                    .clip(androidx.compose.foundation.shape.CircleShape)
+                    .background(tint.copy(alpha = 0.10f)),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(icon, contentDescription = null, tint = tint, modifier = Modifier.size(18.dp))
+            }
         }
         Spacer(Modifier.width(Space.md))
         androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {

@@ -5,6 +5,8 @@ import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToIndex
+import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.printToString
 import kotlinx.coroutines.flow.first
@@ -63,6 +65,57 @@ class OnDeviceScreensTest {
         }
     }
 
+    /** Answers a lesson's practice questions so its questions count as reviewed. */
+    private suspend fun answerEveryQuestion(lessonId: String) {
+        val detail = container.contentRepository.lessonDetail(lessonId).first() ?: return
+        val quiz = detail.quiz ?: return
+        val session = container.progressRepository.startSession(
+            quizId = quiz.id,
+            lessonId = lessonId,
+            subjectId = detail.lesson.subjectId,
+            questionCount = quiz.questions.size,
+        )
+        var correct = 0
+        quiz.questions.forEach { question ->
+            val option = question.options.firstOrNull() ?: return@forEach
+            val outcome = container.progressRepository.submitAnswer(
+                sessionId = session.id,
+                quizId = quiz.id,
+                lessonId = lessonId,
+                subjectId = detail.lesson.subjectId,
+                unitId = detail.lesson.unitId,
+                contentVersion = detail.lesson.contentVersion,
+                question = question,
+                selectedOptionId = option.id,
+            )
+            if (outcome is com.eyadmkv.eduquest.data.repository.SubmitOutcome.Recorded &&
+                outcome.feedback.isCorrect
+            ) {
+                correct++
+            }
+        }
+        container.progressRepository.completeSession(
+            session.id,
+            com.eyadmkv.eduquest.domain.model.Score(correct, quiz.questions.size),
+        )
+    }
+
+    /**
+     * Scrolls the list on screen to its end and captures it.
+     *
+     * The owner's complaint was that the last row of a screen runs under the bottom bar. A capture
+     * of the top of a list cannot answer that, so these are taken at the end of the scroll, where
+     * the last row either clears the bar or does not.
+     */
+    private fun scrollToEndAndCapture(name: String) {
+        runCatching {
+            compose.onAllNodes(androidx.compose.ui.test.hasScrollAction())[0]
+                .performScrollToIndex(80)
+        }
+        compose.waitForIdle()
+        capture(name)
+    }
+
     private fun capture(name: String) {
         android.util.Log.i("OnDeviceScreens", "capturing $name into ${outDir.absolutePath}")
         compose.waitForIdle()
@@ -95,11 +148,19 @@ class OnDeviceScreensTest {
         // on the subject screen and does not know which topic that card belongs to.
         val topicName = runBlocking {
             val units = container.contentRepository.unitsForGrade("prep-1").first()
+            val first = units.first()
+            // Finishing the lessons is not enough: a mastery challenge opens on reviewed
+            // questions, and a question is reviewed by answering it. Without this the challenge
+            // route lands on the locked screen, the entry screen never appears, and the walk
+            // waits out its timeout, which is exactly how this test failed on every device run.
             units.forEach { unit ->
                 container.contentRepository.lessonsForUnit(unit.id).first()
                     .forEach { container.progressRepository.markLessonCompleted(it.id) }
             }
-            units.first().title.resolve("en")
+            container.contentRepository.lessonsForUnit(first.id).first().forEach { lesson ->
+                answerEveryQuestion(lesson.id)
+            }
+            first.title.resolve("en")
         }
         ActivityScenario.launch(MainActivity::class.java).use {
             waitForText("Home")
@@ -133,6 +194,7 @@ class OnDeviceScreensTest {
                     compose.onNodeWithText(tab).performClick()
                     compose.waitForIdle()
                     capture(name)
+                    if (tab == "Quests") scrollToEndAndCapture("10-quests-bottom")
                     if (tab == "Settings") {
                         // About is the screen where the portrait shows, so it is captured too.
                         if (compose.onAllNodesWithText("About", substring = true).fetchSemanticsNodes().isNotEmpty()) {
@@ -140,7 +202,16 @@ class OnDeviceScreensTest {
                             compose.waitForIdle()
                             waitForText("Eyad Mohammed")
                             capture("09-about")
+                            // Back to Settings: the arrow, not the word About.
+                            runCatching {
+                                compose.onAllNodesWithContentDescription(
+                                    InstrumentationRegistry.getInstrumentation()
+                                        .targetContext.getString(com.eyadmkv.eduquest.R.string.cd_back),
+                                )[0].performClick()
+                            }
                         }
+                        // The settings list's own end, after About is behind us.
+                        scrollToEndAndCapture("11-settings-bottom")
                     }
                 }
 
