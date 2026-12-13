@@ -2,6 +2,9 @@ package com.eyadmkv.eduquest
 
 import android.graphics.Bitmap
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasScrollAction
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -55,8 +58,10 @@ class OnDeviceScreensTest {
         val deadline = System.currentTimeMillis() + 90_000
         while (!container.contentReady.value && System.currentTimeMillis() < deadline) delay(100)
         assertTrue("bundled content never finished installing", container.contentReady.value)
-        // The demonstration pack is the one guaranteed to be in this checkout, so the walk uses the
-        // preparatory grade. Course packs live on their own branch and may not be here at all.
+        // DEMO PACK ONLY. This walk runs on the sample pack's preparatory grade, which is not the
+        // app's real content: it is the small demonstration pack that ships with every build. The
+        // real course content is the twenty-nine packs under assets/course, and the Arabic
+        // portfolio walk below is the one that shows it. These pictures are a test artifact.
         val subjects = container.contentRepository.subjectsOnce("prep-1")
         container.preferencesRepository.completeOnboarding("preparatory", "prep-1", subjects.map { it.id }.toSet())
     }
@@ -312,4 +317,131 @@ class OnDeviceScreensTest {
             }
         }
     }
+
+    /** Waits for a label, then taps the node that carries it. */
+    private fun tapText(text: String, exact: Boolean = false, last: Boolean = false, timeoutMs: Long = 90_000) {
+        val matcher = hasText(text, substring = !exact)
+        compose.waitUntil(timeoutMs) {
+            compose.onAllNodes(matcher).fetchSemanticsNodes().isNotEmpty()
+        }
+        val clickable = matcher and hasClickAction()
+        val nodes = compose.onAllNodes(clickable).fetchSemanticsNodes()
+        if (nodes.isNotEmpty()) {
+            val all = compose.onAllNodes(clickable)
+            if (last) all[nodes.size - 1].performClick() else all[0].performClick()
+        } else {
+            val plain = compose.onAllNodes(matcher).fetchSemanticsNodes()
+            val all = compose.onAllNodes(matcher)
+            if (last) all[plain.size - 1].performClick() else all[0].performClick()
+        }
+        compose.waitForIdle()
+    }
+
+    /** Scrolls the screen's list until the label is composed, so a lazy row can be tapped. */
+    private fun scrollUntilText(text: String, maxSwipes: Int = 10) {
+        repeat(maxSwipes) {
+            if (compose.onAllNodes(hasText(text, substring = true)).fetchSemanticsNodes().isNotEmpty()) return
+            runCatching {
+                compose.onAllNodes(hasScrollAction())[0].performTouchInput { swipeUp() }
+            }
+            compose.waitForIdle()
+            Thread.sleep(150)
+        }
+    }
+
+    private fun scrollToTop() {
+        repeat(8) {
+            runCatching {
+                compose.onAllNodes(hasScrollAction())[0].performTouchInput { swipeDown() }
+            }
+            compose.waitForIdle()
+        }
+    }
+
+    /**
+     * The portfolio walk: Arabic, a real grade with the new packs, and work done in the screens.
+     *
+     * The language, the clean record, the stage and the grade all go through Settings, and the
+     * lesson's questions are answered by tapping the answer rows. Nothing here is written to the
+     * database behind the screens, so the pictures show the app in use rather than the app empty.
+     */
+    @Test
+    fun portfolioWalk() {
+        ActivityScenario.launch(MainActivity::class.java).use {
+            awaitContent()
+
+            // The interface, in Arabic, through the language rows.
+            tapText("Settings")
+            waitForText("Language")
+            tapText("العربية")
+            waitForText("اللغة")
+
+            // A clean record, so the numbers in the pictures are only this walk's.
+            scrollUntilText("حذف سجل التعلّم")
+            tapText("حذف سجل التعلّم")
+            waitForText("حذف سجل تعلّمك؟")
+            tapText("حذف", exact = true, last = true)
+            Thread.sleep(600)
+
+            // Third secondary: the grade the twelve new packs belong to.
+            scrollToTop()
+            tapText("المرحلة", exact = true)
+            waitForText("المرحلة الثانوية")
+            tapText("المرحلة الثانوية", last = true)
+            waitForText("الصف الثالث الثانوي")
+            tapText("الصف الثالث الثانوي", last = true)
+            Thread.sleep(800)
+
+            // The lesson the pictures are about, and its own practice.
+            val lesson = runBlocking {
+                container.contentRepository.lessonsForGrade("secondary-3").first()
+                    .first { it.subjectId.contains("physics") }
+            }
+            val detail = runBlocking { container.contentRepository.lessonDetail(lesson.id).first() }
+            val questions = detail?.quiz?.questions.orEmpty()
+            val lessonTitle = lesson.title.resolve("ar")
+
+            tapText("تعلّم", exact = true)
+            waitForText("الفيزياء")
+            tapText("الفيزياء", exact = true, last = true)
+            scrollUntilText(lessonTitle)
+            tapText(lessonTitle)
+            scrollUntilText("ابدأ التدريب")
+            tapText("ابدأ التدريب")
+            waitForText("تحقق من الإجابة")
+
+            questions.take(3).forEachIndexed { index, question ->
+                val correct = question.options.firstOrNull { it.id in question.correctOptionIds }
+                    ?: question.options.first()
+                val answer = correct.text.resolve("ar").take(24)
+                tapText(answer)
+                tapText("تحقق من الإجابة")
+                if (index < 2) tapText("السؤال التالي") else tapText("اعرض النتيجة")
+            }
+            waitForText("رجوع إلى الدرس", timeoutMs = 60_000)
+
+            // The five pictures, in the order the page will show them.
+            tapText("الرئيسية", exact = true)
+            waitForText("اليوم")
+            capture("pf-01-home")
+            tapText("تعلّم", exact = true)
+            waitForText("الفيزياء")
+            capture("pf-02-learn")
+            tapText("الفيزياء", exact = true, last = true)
+            waitForText(lessonTitle)
+            capture("pf-03-subject")
+            tapText("المهام", exact = true)
+            waitForText("ما فعلته")
+            capture("pf-04-quests")
+            tapText("الإعدادات", exact = true)
+            waitForText("اللغة")
+            capture("pf-05-settings")
+
+            // Back to English, so the demo-pack walk after this one still finds its labels.
+            tapText("English", exact = true)
+            waitForText("Language")
+        }
+    }
+
+
 }
