@@ -1,0 +1,498 @@
+[
+ {
+  "id": "physics.prep3.u1.l1",
+  "subjectId": "physics",
+  "gradeId": "secondary-3",
+  "unitId": "physics.prep3.u1",
+  "sortOrder": 1,
+  "title": {
+   "en": "Current, Ohm law and Kirchhoff laws",
+   "ar": "التيار الكهربي وقانون أوم وقانونا كيرتشوف",
+   "arz": "التيار الكهربي وقانون أوم وقانوني كيرتشوف"
+  },
+  "learningObjectives": {
+   "en": [
+    "Use Ohm law and Kirchhoff laws on a circuit with more than one loop."
+   ],
+   "ar": [
+    "يستخدم قانون أوم وقانوني كيرتشوف في دائرة بأكثر من حلقة."
+   ],
+   "arz": [
+    "بيستخدم قانون أوم وقانوني كيرتشوف في دائرة بأكتر من حلقة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Ohm law holds for a component: the potential difference across it equals the current through it times its resistance. Kirchhoff laws hold for a whole circuit: the currents into a junction add to the currents out, and the potential changes round any closed loop add to zero. Series resistances add and carry the same current; parallel branches share the current and sit at the same potential difference.",
+     "ar": "يسري قانون أوم على مكوّن: ففرق الجهد عليه يساوي شدة التيار المار فيه في مقاومته. ويسري قانونا كيرتشوف على الدائرة كلها: فمجموع التيارات الداخلة إلى نقطة تفرع يساوي مجموع الخارج منها، ومجموع تغيرات الجهد حول أي حلقة مغلقة يساوي صفرًا. والمقاومات على التوالي تُجمع ويمر فيها التيار نفسه، وفروع التوازي تتقاسم التيار ويقع عليها فرق الجهد نفسه.",
+     "arz": "قانون أوم بيمشي على مكوّن: فرق الجهد عليه بيساوي شدة التيار اللي بيمر فيه في مقاومته. وقانوني كيرتشوف بيمشوا على الدايرة كلها: مجموع التيارات الداخلة لنقطة تفرع بيساوي الخارج منها، ومجموع تغيرات الجهد حوالين أي حلقة مقفولة بيساوي صفر. والمقاومات على التوالي بتتجمع والتيار فيها واحد، وفروع التوازي بتتقاسم التيار وفرق الجهد عليها واحد."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A battery of 12 volts drives a 4 ohm resistor in series with two 6 ohm resistors in parallel. Find the total resistance, the current from the battery, and the potential difference across the parallel pair.",
+     "ar": "بطارية 12 فولت تغذي مقاومة 4 أوم على التوالي مع مقاومتين 6 أوم على التوازي. أوجد المقاومة الكلية، وشدة التيار من البطارية، وفرق الجهد على الزوج المتوازي.",
+     "arz": "بطارية 12 فولت بتغذي مقاومة 4 أوم على التوالي مع مقاومتين 6 أوم على التوازي. طلّع المقاومة الكلية، وشدة التيار من البطارية، وفرق الجهد على الزوج المتوازي."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Find the equivalent resistance before you touch Ohm law. A circuit with one loop needs no Kirchhoff equation.",
+     "ar": "أوجد المقاومة المكافئة قبل أن تستخدم قانون أوم. فالدائرة ذات الحلقة الواحدة لا تحتاج معادلة كيرتشوف.",
+     "arz": "طلّع المقاومة المكافئة قبل ما تستخدم قانون أوم. الدايرة اللي فيها حلقة واحدة مش محتاجة معادلة كيرتشوف."
+    }
+   }
+  ],
+  "quizIds": [
+   "physics.prep3.u1.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "physics.prep3.u1.l2",
+  "subjectId": "physics",
+  "gradeId": "secondary-3",
+  "unitId": "physics.prep3.u1",
+  "sortOrder": 2,
+  "title": {
+   "en": "The magnetic effect of a current",
+   "ar": "التأثير المغناطيسي والتيار الكهربي",
+   "arz": "التأثير المغناطيسي والتيار الكهربي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Predict the force on a current-carrying wire in a magnetic field."
+   ],
+   "ar": [
+    "يتنبأ بالقوة على سلك يمر به تيار في مجال مغناطيسي."
+   ],
+   "arz": [
+    "يتوقع القوة على سلك بيمر فيه تيار في مجال مغناطيسي."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A current makes a magnetic field around itself, and a current placed in an external field feels a force. The force is greatest when the wire is perpendicular to the field and zero when it is parallel, which is why the relation carries the sine of the angle. Reversing either the current or the field reverses the force, and reversing both leaves it unchanged.",
+     "ar": "يصنع التيار مجالًا مغناطيسيًا حوله، والتيار الموضوع في مجال خارجي يشعر بقوة. والقوة أعظم ما تكون حين يكون السلك عموديًا على المجال وصفرًا حين يكون موازيًا له، ولهذا تحمل العلاقة جيب الزاوية. وعكس التيار أو المجال يعكس القوة، وعكسهما معًا يتركها كما هي.",
+     "arz": "التيار بيعمل مجال مغناطيسي حواليه، والتيار اللي في مجال برّاني بيحس بقوة. القوة أكبر ما تكون لما السلك عمودي على المجال وصفر لما يكون موازي، وعشان كده العلاقة فيها جيب الزاوية. وعكس التيار أو المجال بيعكس القوة، وعكسهم مع بعض بيسيبها زي ما هي."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A wire of length 0.2 metre carries 5 amperes at right angles to a field of flux density 0.4 tesla. Calculate the force, then say what happens to it if the wire is turned parallel to the field.",
+     "ar": "سلك طوله 0.2 متر يمر به تيار 5 أمبير عموديًا على مجال كثافة فيضه 0.4 تسلا. احسب القوة، ثم قل ما يحدث لها إذا أُدير السلك موازيًا للمجال.",
+     "arz": "سلك طوله 0.2 متر بيمر فيه تيار 5 أمبير عمودي على مجال كثافة فيضه 0.4 تسلا. احسب القوة، وبعدين قول بيحصل لها إيه لو السلك اتلف موازي للمجال."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The angle matters. A parallel wire feels nothing, so a zero answer can be correct.",
+     "ar": "الزاوية مهمة. فالسلك الموازي لا يشعر بشيء، فالجواب صفر قد يكون صحيحًا.",
+     "arz": "الزاوية مهمة. السلك الموازي مش بيحس بحاجة، فالجواب صفر ممكن يكون صح."
+    }
+   }
+  ],
+  "quizIds": [
+   "physics.prep3.u1.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "physics.prep3.u1.l3",
+  "subjectId": "physics",
+  "gradeId": "secondary-3",
+  "unitId": "physics.prep3.u1",
+  "sortOrder": 3,
+  "title": {
+   "en": "Electromagnetic induction",
+   "ar": "الحث الكهرومغناطيسي",
+   "arz": "الحث الكهرومغناطيسي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Apply Faraday and Lenz laws to a changing flux."
+   ],
+   "ar": [
+    "يطبق قانوني فاراداي ولنز على فيض متغير."
+   ],
+   "arz": [
+    "بيطبق قانوني فاراداي ولنز على فيض متغير."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A changing magnetic flux through a coil induces an electromotive force, and the size of that force follows the rate of change, not the amount of flux. Lenz law fixes the direction: the induced current makes a field that opposes the change that produced it. That opposition is why a generator needs mechanical work to keep turning.",
+     "ar": "يستحث الفيض المغناطيسي المتغير عبر ملف قوة دافعة كهربية، ويتبع مقدارها معدل التغير لا مقدار الفيض. ويحدد قانون لنز الاتجاه: فالتيار المستحث يصنع مجالًا يعارض التغير الذي أنتجه. وهذه المعارضة هي سبب حاجة المولد إلى شغل ميكانيكي ليبقى دائرًا.",
+     "arz": "الفيض المغناطيسي المتغير عبر ملف بيستحث قوة دافعة كهربية، وحجمها بيتبع معدل التغير مش مقدار الفيض. وقانون لنز بيحدد الاتجاه: التيار المستحث بيعمل مجال يعارض التغير اللي عمله. والمعارضة دي هي سبب إن المولد محتاج شغل ميكانيكي عشان يفضل يدور."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A magnet is pushed into a coil quickly and then slowly. Compare the induced electromotive force in the two cases and state the law that decides its direction.",
+     "ar": "يُدفع مغناطيس في ملف بسرعة ثم ببطء. قارن القوة الدافعة المستحثة في الحالتين واذكر القانون الذي يحدد اتجاهها.",
+     "arz": "مغناطيس بيتزق في ملف بسرعة وبعدين ببطء. قارن القوة الدافعة المستحثة في الحالتين واذكر القانون اللي بيحدد اتجاهها."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Rate, not total. A large flux changed slowly gives less than a small flux changed fast.",
+     "ar": "المعدل لا المجموع. فالفيض الكبير المتغير ببطء يعطي أقل من الفيض الصغير المتغير بسرعة.",
+     "arz": "المعدل مش المجموع. الفيض الكبير اللي بيتغير ببطء بيدي أقل من الفيض الصغير اللي بيتغير بسرعة."
+    }
+   }
+  ],
+  "quizIds": [
+   "physics.prep3.u1.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "physics.prep3.u1.l4",
+  "subjectId": "physics",
+  "gradeId": "secondary-3",
+  "unitId": "physics.prep3.u1",
+  "sortOrder": 4,
+  "title": {
+   "en": "Alternating current circuits",
+   "ar": "دوائر التيار المتردد",
+   "arz": "دوائر التيار المتردد"
+  },
+  "learningObjectives": {
+   "en": [
+    "Relate reactance, impedance and resonance in a series AC circuit."
+   ],
+   "ar": [
+    "يربط المفاعلة والمعاوقة والرنين في دائرة تيار متردد على التوالي."
+   ],
+   "arz": [
+    "بيربط المفاعلة والمعاوقة والرنين في دايرة تيار متردد على التوالي."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "In an AC circuit a capacitor and an inductor both oppose the current, but they do it in opposite phase. Capacitive reactance falls as frequency rises, inductive reactance rises with it, and the two cancel at one frequency: that is resonance, where impedance is smallest and current largest. Impedance combines resistance with the difference between the two reactances.",
+     "ar": "في دائرة التيار المتردد تعارض كل من المكثف والملف التيار، لكنهما يفعلان ذلك في طورين متعاكسين. فالمفاعلة السعوية تنخفض بارتفاع التردد، والمفاعلة الحثية ترتفع معه، وتتلاشى كلتاهما عند تردد واحد: وهو الرنين، حيث المعاوقة أصغر والتيار أكبر. وتجمع المعاوقة المقاومة مع الفرق بين المفاعلتين.",
+     "arz": "في دايرة التيار المتردد المكثف والملف بيعارضوا التيار، لكن في طورين متعاكسين. المفاعلة السعوية بتقل مع زيادة التردد، والحثية بتزيد معاه، والاتنين بيتلاشوا عند تردد واحد: وده الرنين، حيث المعاوقة أصغر والتيار أكبر. والمعاوقة بتجمع المقاومة مع الفرق بين المفاعلتين."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A series circuit holds a resistor, a coil and a capacitor. Say what happens to the current as the frequency is raised from well below resonance to well above it.",
+     "ar": "تحتوي دائرة على التوالي مقاومة وملفًا ومكثفًا. قل ما يحدث للتيار عند رفع التردد من أقل من الرنين بكثير إلى أعلى منه بكثير.",
+     "arz": "دايرة على التوالي فيها مقاومة وملف ومكثف. قول بيحصل إيه للتيار لما التردد يتعلى من أقل من الرنين بكتير لأعلى منه بكتير."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "At resonance the reactances cancel and impedance falls to the resistance alone.",
+     "ar": "عند الرنين تتلاشى المفاعلتان وتهبط المعاوقة إلى المقاومة وحدها.",
+     "arz": "عند الرنين المفاعلتين بيتلاشوا والمعاوقة بتنزل للمقاومة بس."
+    }
+   }
+  ],
+  "quizIds": [
+   "physics.prep3.u1.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "physics.prep3.u2.l1",
+  "subjectId": "physics",
+  "gradeId": "secondary-3",
+  "unitId": "physics.prep3.u2",
+  "sortOrder": 1,
+  "title": {
+   "en": "Wave-particle duality",
+   "ar": "ازدواجية الموجة والجسيم",
+   "arz": "ازدواجية الموجة والجسيم"
+  },
+  "learningObjectives": {
+   "en": [
+    "Use the photoelectric effect to show that light arrives in quanta."
+   ],
+   "ar": [
+    "يستخدم الظاهرة الكهروضوئية لبيان أن الضوء يصل في كميات."
+   ],
+   "arz": [
+    "بيستخدم الظاهرة الكهروضوئية عشان يوضّح إن النور بيوصل في كميات."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Light travels as a wave and interacts as a particle. In the photoelectric effect a metal releases electrons only above a threshold frequency, whatever the intensity, which a wave picture cannot explain: a brighter wave would give more energy to each electron. A photon picture does explain it, because one photon carries an energy set by its frequency and must exceed the work function.",
+     "ar": "ينتقل الضوء كموجة ويتفاعل كجسيم. ففي الظاهرة الكهروضوئية يحرر المعدن إلكترونات فقط فوق تردد حدي معين، مهما كانت الشدة، وهذا ما لا تفسره صورة الموجة: فالموجة الأشد تعطي كل إلكترون طاقة أكبر. أما صورة الفوتون فتفسره، لأن الفوتون الواحد يحمل طاقة يحددها تردده ويجب أن تتجاوز دالة الشغل.",
+     "arz": "النور بيمشي كموجة وبيتفاعل كجسيم. في الظاهرة الكهروضوئية المعدن بيحرر إلكترونات بس فوق تردد حدي، مهما كانت الشدة، وده الموجة مش بتفسره: الموجة الأشد بتدي كل إلكترون طاقة أكبر. لكن صورة الفوتون بتفسره، لأن الفوتون الواحد شايل طاقة بيحددها تردده ولازم تعدي دالة الشغل."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Light below the threshold frequency is made very intense and no electrons appear. Explain why in two sentences, using the photon idea.",
+     "ar": "يُجعل ضوء تحت التردد الحدي شديدًا جدًا فلا تظهر إلكترونات. اشرح السبب في جملتين مستخدمًا فكرة الفوتون.",
+     "arz": "نور تحت التردد الحدي بيتخلى شديد جدًا ومفيش إلكترونات بتظهر. اشرح السبب في جملتين وانت بتستخدم فكرة الفوتون."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Intensity is the number of photons, not the energy of one. More photons below the threshold change nothing.",
+     "ar": "الشدة عدد الفوتونات لا طاقة الفوتون الواحد. وفوتونات أكثر تحت الحد لا تغير شيئًا.",
+     "arz": "الشدة عدد الفوتونات مش طاقة الفوتون الواحد. فوتونات أكتر تحت الحد مبتغيّرش حاجة."
+    }
+   }
+  ],
+  "quizIds": [
+   "physics.prep3.u2.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "physics.prep3.u2.l2",
+  "subjectId": "physics",
+  "gradeId": "secondary-3",
+  "unitId": "physics.prep3.u2",
+  "sortOrder": 2,
+  "title": {
+   "en": "Atomic spectra",
+   "ar": "الأطياف الذرية",
+   "arz": "الأطياف الذرية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Read a line spectrum as evidence for discrete energy levels."
+   ],
+   "ar": [
+    "يقرأ الطيف الخطي دليلًا على مستويات طاقة منفصلة."
+   ],
+   "arz": [
+    "بيقرا الطيف الخطي دليل على مستويات طاقة منفصلة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A hot gas gives a spectrum of separate bright lines, not a continuous band. Each line is one electron falling between two fixed levels, so the line frequency measures the energy difference exactly. The set of lines in hydrogen is grouped into series, and each series ends at a level: Lyman in the ultraviolet, Balmer in the visible, Paschen beyond it.",
+     "ar": "يعطي الغاز الساخن طيفًا من خطوط لامعة منفصلة لا شريطًا متصلًا. وكل خط هو إلكترون يهبط بين مستويين محددين، فتردد الخط يقيس فرق الطاقة بدقة. وتُجمع خطوط الهيدروجين في سلاسل، وتنتهي كل سلسلة عند مستوى: ليمان في فوق البنفسجي، وبالمر في المرئي، وباشن بعد ذلك.",
+     "arz": "الغاز السخن بيدي طيف من خطوط لامعة منفصلة مش شريط متصل. وكل خط إلكترون بيهبط بين مستويين محددين، فتردد الخط بيقيس فرق الطاقة بالظبط. وخطوط الهيدروجين بتتجمع في سلاسل، وكل سلسلة بتنتهي عند مستوى: ليمان في فوق البنفسجي، وبالمر في المرئي، وباشن بعد كده."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Explain in three sentences why a line spectrum appears where a continuous spectrum would not, and name the series of hydrogen that carries the visible lines.",
+     "ar": "اشرح في ثلاث جمل لماذا يظهر الطيف الخطي حيث لا يظهر الطيف المتصل، وسمِّ سلسلة الهيدروجين التي تحمل الخطوط المرئية.",
+     "arz": "اشرح في تلات جمل ليه الطيف الخطي بيظهر مكان الطيف المتصل، وسمّي سلسلة الهيدروجين اللي شايلة الخطوط المرئية."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A line measures a difference between two levels, not the level itself.",
+     "ar": "الخط يقيس فرقًا بين مستويين لا المستوى نفسه.",
+     "arz": "الخط بيقيس فرق بين مستويين مش المستوى نفسه."
+    }
+   }
+  ],
+  "quizIds": [
+   "physics.prep3.u2.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "physics.prep3.u2.l3",
+  "subjectId": "physics",
+  "gradeId": "secondary-3",
+  "unitId": "physics.prep3.u2",
+  "sortOrder": 3,
+  "title": {
+   "en": "The laser",
+   "ar": "الليزر",
+   "arz": "الليزر"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain population inversion and why laser light is coherent."
+   ],
+   "ar": [
+    "يوضح الانقلاب السكاني ولماذا ضوء الليزر مترابط."
+   ],
+   "arz": [
+    "يوضّح الانقلاب السكاني وليه نور الليزر مترابط."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A laser needs three things: a medium with a metastable level, a pump that puts more atoms in the upper level than the lower, and a cavity with mirrors that keeps the light passing through. That imbalance is population inversion, and it lets one photon trigger emission from many atoms in step. The result is coherent light: one wavelength, one phase, one direction.",
+     "ar": "يحتاج الليزر ثلاثة أشياء: وسطًا فيه مستوى شبه مستقر، ومصدر ضخ يجعل ذرات المستوى الأعلى أكثر من ذرات الأسفل، وتجويفًا بمرايا يبقي الضوء مارًّا خلاله. وهذا الاختلال هو الانقلاب السكاني، وهو ما يتيح لفوتون واحد أن يحفز الانبعاث من ذرات كثيرة في خطوة واحدة. والناتج ضوء مترابط: طول موجي واحد وطور واحد واتجاه واحد.",
+     "arz": "الليزر محتاج تلات حاجات: وسط فيه مستوى شبه مستقر، ومصدر ضخ بيخلي ذرات المستوى الأعلى أكتر من الأسفل، وتجويف بمرايا بيخلي النور يعدي جواه. والاختلال ده هو الانقلاب السكاني، وهو اللي بيخلي فوتون واحد يحفز الانبعاث من ذرات كتير في خطوة واحدة. والناتج نور مترابط: طول موجي واحد وطور واحد واتجاه واحد."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Explain why a medium at ordinary temperature cannot lase, and say what the mirrors do to the light.",
+     "ar": "اشرح لماذا لا يستطيع وسط في درجة حرارة عادية أن يعمل ليزرًا، وقل ما تفعله المرايا بالضوء.",
+     "arz": "اشرح ليه وسط في حرارة عادية مش يقدر يعمل ليزر، وقول المرايا بتعمل إيه في النور."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Ordinary media absorb more than they emit. Lasing needs the upper level to be the crowded one.",
+     "ar": "الأوساط العادية تمتص أكثر مما تشع. والليزر يحتاج أن يكون المستوى الأعلى هو المزدحم.",
+     "arz": "الأوساط العادية بتمتص أكتر ما بتشع. والليزر محتاج المستوى الأعلى يكون هو المزدحم."
+    }
+   }
+  ],
+  "quizIds": [
+   "physics.prep3.u2.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "physics.prep3.u2.l4",
+  "subjectId": "physics",
+  "gradeId": "secondary-3",
+  "unitId": "physics.prep3.u2",
+  "sortOrder": 4,
+  "title": {
+   "en": "Modern electronics",
+   "ar": "الإلكترونيات الحديثة",
+   "arz": "الإلكترونيات الحديثة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain doping and the action of a diode and a transistor."
+   ],
+   "ar": [
+    "يوضح التشويب وعمل الوصلة الثنائية والترانزستور."
+   ],
+   "arz": [
+    "يوضّح التشويب وعمل الوصلة الثنائية والترانزستور."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Pure silicon is a poor conductor; doping it with a five-valent element adds free electrons and makes it n-type, and a three-valent element leaves holes and makes it p-type. Joined, the two form a junction that passes current one way only, which is a diode. A transistor is two such junctions together, and a small current at the base controls a large one in the collector, which is what makes amplification possible.",
+     "ar": "السيليكون النقي موصل رديء، وتشويبه بعنصر خماسي التكافؤ يضيف إلكترونات حرة فيصير من النوع السالب، وعنصر ثلاثي التكافؤ يترك فجوات فيصير من النوع الموجب. وبالوصلة بينهما تتكون وصلة تمرر التيار في اتجاه واحد فقط، وهي الوصلة الثنائية. والترانزستور وصلتان من هذا النوع معًا، ويحكم تيار صغير عند القاعدة تيارًا كبيرًا في المجمع، وهذا ما يتيح التكبير.",
+     "arz": "السيليكون النقي موصل ضعيف، وتشويبه بعنصر خماسي التكافؤ بيضيف إلكترونات حرة فبيبقى من النوع السالب، وعنصر تلاتي التكافؤ بيسيب فجوات فبيبقى من النوع الموجب. والوصلة بينهم بتعمل وصلة بتمرر التيار في اتجاه واحد بس، وهي الوصلة الثنائية. والترانزستور وصلتين من النوع ده مع بعض، وتيار صغير عند القاعدة بيحكم تيار كبير في المجمع، وده اللي بيخلي التكبير ممكن."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Explain in four sentences what a five-valent dopant does, what a three-valent dopant does, and why the junction between them conducts one way only.",
+     "ar": "اشرح في أربع جمل ما يفعله عنصر خماسي التكافؤ، وما يفعله عنصر ثلاثي التكافؤ، ولماذا تمرر الوصلة بينهما التيار في اتجاه واحد فقط.",
+     "arz": "اشرح في أربع جمل عنصر خماسي التكافؤ بيعمل إيه، وعنصر تلاتي التكافؤ بيعمل إيه، وليه الوصلة بينهم بتمرر التيار في اتجاه واحد بس."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Doping adds carriers, not charge overall. Both kinds of doped silicon stay electrically neutral.",
+     "ar": "التشويب يضيف حاملات لا شحنة كلية. فنوعا السيليكون المشوب يبقيان متعادلين كهربيًا.",
+     "arz": "التشويب بيضيف حاملات مش شحنة كلية. نوعي السيليكون المشوب بيفضلوا متعادلين كهربيًا."
+    }
+   }
+  ],
+  "quizIds": [
+   "physics.prep3.u2.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ }
+]

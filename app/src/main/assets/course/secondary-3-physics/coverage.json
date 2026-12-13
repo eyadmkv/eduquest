@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.physics.2026",
+  "packVersion": "2.0.0",
+  "subject": "physics",
+  "gradeId": "secondary-3",
+  "academicYear": "2026/2027",
+  "packTitle": {
+    "en": "Physics - Secondary 3",
+    "ar": "الفيزياء - الصف الثالث الثانوي",
+    "arz": "الفيزياء - تالتة ثانوي"
+  },
+  "scopeSummary": "Physics for Secondary 3, the whole volume: الوحدة الأولى الكهربية التيارية والكهرومغناطيسية with its four chapters (current and Ohm and Kirchhoff laws, the magnetic effect of a current, electromagnetic induction, alternating current circuits) and الوحدة الثانية مقدمة فى الفيزياء الحديثة with its four (wave-particle duality, atomic spectra, the laser, modern electronics). Each lesson is one printed chapter, titled from its page head. Every text, task and question is ours; no textbook prose is reproduced. The general revision section and the five appendices are read and recorded as not reproduced.",
+  "coverageLevel": "2 units and 8 lessons, one for each printed chapter of the book, three questions per lesson",
+  "sourceBook": {
+    "file": "Physics_Arabic_Sec3.pdf",
+    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+    "textLayer": "none (image-only scan)",
+    "pdfPages": 201,
+    "pagesRead": "all 201 PDF pages",
+    "pagesNotRead": "none",
+    "method": "every page rendered at 150 dpi and OCR of the page itself read page by page; the book contents page (PDF 3) was read as an image and its chapter list checked against the chapter openers; notes kept in sec3/notes/physics-pages.md",
+    "offset": "printed = PDF - 6 (PDF 8 prints 2, PDF 31 prints 25, PDF 60 prints 54, PDF 96 prints 90)"
+  },
+  "covered": {
+    "units": 2,
+    "lessons": 8,
+    "questions": 24,
+    "questionDepth": "three questions per lesson: one checks the idea the chapter teaches, one asks the student to apply or calculate with it, and one targets a mistake students actually make",
+    "unitList": [
+      {
+        "id": "physics.prep3.u1",
+        "title": {
+          "en": "Electricity and electromagnetism",
+          "ar": "الكهربية التيارية والكهرومغناطيسية",
+          "arz": "الكهربية التيارية والكهرومغناطيسية"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "physics.prep3.u1.l1",
+            "title": {
+              "en": "Current, Ohm law and Kirchhoff laws",
+              "ar": "التيار الكهربي وقانون أوم وقانونا كيرتشوف",
+              "arz": "التيار الكهربي وقانون أوم وقانوني كيرتشوف"
+            },
+            "questions": 3
+          },
+          {
+            "id": "physics.prep3.u1.l2",
+            "title": {
+              "en": "The magnetic effect of a current",
+              "ar": "التأثير المغناطيسي والتيار الكهربي",
+              "arz": "التأثير المغناطيسي والتيار الكهربي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "physics.prep3.u1.l3",
+            "title": {
+              "en": "Electromagnetic induction",
+              "ar": "الحث الكهرومغناطيسي",
+              "arz": "الحث الكهرومغناطيسي"
+            },
+            "questions": 3
+          },
+          {
+            "id": "physics.prep3.u1.l4",
+            "title": {
+              "en": "Alternating current circuits",
+              "ar": "دوائر التيار المتردد",
+              "arz": "دوائر التيار المتردد"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "physics.prep3.u2",
+        "title": {
+          "en": "Introduction to modern physics",
+          "ar": "مقدمة فى الفيزياء الحديثة",
+          "arz": "مقدمة في الفيزياء الحديثة"
+        },
+        "lessonCount": 4,
+        "lessons": [
+          {
+            "id": "physics.prep3.u2.l1",
+            "title": {
+              "en": "Wave-particle duality",
+              "ar": "ازدواجية الموجة والجسيم",
+              "arz": "ازدواجية الموجة والجسيم"
+            },
+            "questions": 3
+          },
+          {
+            "id": "physics.prep3.u2.l2",
+            "title": {
+              "en": "Atomic spectra",
+              "ar": "الأطياف الذرية",
+              "arz": "الأطياف الذرية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "physics.prep3.u2.l3",
+            "title": {
+              "en": "The laser",
+              "ar": "الليزر",
+              "arz": "الليزر"
+            },
+            "questions": 3
+          },
+          {
+            "id": "physics.prep3.u2.l4",
+            "title": {
+              "en": "Modern electronics",
+              "ar": "الإلكترونيات الحديثة",
+              "arz": "الإلكترونيات الحديثة"
+            },
+            "questions": 3
+          }
+        ]
+      }
+    ]
+  },
+  "missing": [
+    {
+      "item": "أسئلة وتدريبات عامة للمراجعة (PDF 181-187)",
+      "why": "printed revision matter",
+      "status": "read and deliberately not reproduced"
+    },
+    {
+      "item": "the five ملاحق: symbols and units, physical constants, prefixes, Greek letters, physics websites",
+      "why": "printed reference matter",
+      "status": "read and deliberately not reproduced"
+    }
+  ],
+  "sourcesConsulted": [
+    "the book PDF named above, at the pages listed",
+    "the per-page read record kept while reading, under sec3/notes/",
+    "https://sahl.io/eg/book/1448/%D8%AB%D8%A7%D9%84%D8%AB-%D8%AB%D8%A7%D9%86%D9%88%D9%8A/%D8%A7%D9%84%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1",
+    "https://zakermasr.com/",
+    "https://www.egypttelegraph.com/article/179322/"
+  ],
+  "needsVerification": [
+    "the chapter head titles were read from the page own text (OCR) and from the contents page image; a teacher should confirm each against the printed page",
+    "the Arabic and Egyptian Arabic renderings of the terminology are ours and need a language review",
+    "a qualified teacher has not reviewed the pack"
+  ],
+  "licence": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "teacherReviewed": false,
+  "teacherReviewNote": "no qualified teacher has reviewed this pack",
+  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
+  "scopeSummaryAr": "الفيزياء للصف الثالث الثانوي، الكتاب كامل: الوحدة الأولى الكهربية التيارية والكهرومغناطيسية بفصولها الأربعة (التيار وقانون أوم وقانونا كيرتشوف، والتأثير المغناطيسي، والحث الكهرومغناطيسي، ودوائر التيار المتردد)، والوحدة الثانية مقدمة في الفيزياء الحديثة بفصولها الأربعة (ازدواجية الموجة والجسيم، والأطياف الذرية، والليزر، والإلكترونيات الحديثة). وكل درس هنا فصل مطبوع، عنوانه من رأس صفحته. وكل النصوص والأسئلة من عندنا، ولا ننقل نصًا من الكتاب. أما أسئلة المراجعة العامة والملاحق الخمسة فقد قرئت ويُذكر أنها لم تُعَد.",
+  "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
+  "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
+  "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
+  "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
+  "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة",
+  "thinReason": "Thin because the book is thin at the top level, not because anything was skipped. The printed book is two units of four chapters, eight chapters in all, and this pack has exactly one lesson for each of the eight. All 201 PDF pages were read (image-only scan, OCR page by page) and the printed contents page was checked against the chapter openers. What the book also prints is the general revision questions and five appendices, which are not lessons; they are listed under missing rather than padded into lessons to make the pack look fuller.",
+  "thinReasonAr": "السبب أن الكتاب نفسه قليل الفصول لا أن شيئًا فات: الكتاب وحدتان كل واحدة أربعة فصول، ثمانية فصول في الإجمالي، والحزمة فيها درس واحد لكل فصل من الثمانية. قُرئت الصفحات كلها (٢٠١ صفحة، نسخة مصوّرة قراءة صفحة بصفحة) وقُوبلت صفحة المحتويات المطبوعة بافتتاحيات الفصول. والكتاب يطبع أيضًا أسئلة وتمارين عامة وخمسة ملاحق، وهي ليست دروسًا، فسُجّلت في الناقص ولم تُحوَّل إلى دروس لتبدو الحزمة أكبر."
+}

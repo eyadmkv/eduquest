@@ -1,0 +1,2934 @@
+[
+ {
+  "id": "psychology.prep3.u1.l1.quiz",
+  "lessonId": "psychology.prep3.u1.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does the single-ability view claim?",
+     "ar": "ماذا تدعي نظرة القدرة الواحدة؟",
+     "arz": "نظرة القدرة الواحدة بتقول إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "One general ability appears in every task",
+       "ar": "قدرة عامة واحدة تظهر في كل مهمة",
+       "arz": "قدرة عامة واحدة بتظهر في كل مهمة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Each field has its own ability",
+       "ar": "لكل ميدان قدرته",
+       "arz": "لكل ميدان قدرته"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Intelligence cannot be measured",
+       "ar": "الذكاء لا يقاس",
+       "arz": "الذكاء مش بيتقاس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "One score is enough on that view.",
+     "ar": "يكفي رقم واحد في هذه النظرة.",
+     "arz": "تكفي درجة واحدة في النظرة دي."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student fails language and excels at music. What does the multiple view say?",
+     "ar": "طالب يرسب في اللغة ويتفوق في الموسيقى. ماذا تقول نظرة التعدد؟",
+     "arz": "طالب بيرسب في اللغة ومتفوق في الموسيقى. نظرة التعدد بتقول إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "His musical ability is real and the language test measured one field",
+       "ar": "قدرته الموسيقية حقيقية والاختبار قاس ميدانًا واحدًا",
+       "arz": "قدرته الموسيقية حقيقية والاختبار قاس ميدان واحد"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "He has no intelligence at all",
+       "ar": "لا ذكاء له إطلاقًا",
+       "arz": "مفيش عنده ذكاء خالص"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The test must be repeated",
+       "ar": "يجب إعادة الاختبار",
+       "arz": "لازم يتعمل الاختبار تاني"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The view separates abilities, so one weak field does not cancel the others.",
+     "ar": "تفصل النظرة بين القدرات، فضعف ميدان لا يلغي غيره.",
+     "arz": "النظرة بتفصل بين القدرات، فضعف ميدان مش بيلغي غيره."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A teacher ranks a class by one test only. Which mistake is that?",
+     "ar": "يرتب معلم فصلًا باختبار واحد فقط. ما الخطأ؟",
+     "arz": "مدرس بيرتب فصل باختبار واحد بس. الغلط إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Judging several abilities from one field",
+       "ar": "الحكم على قدرات عدة من ميدان واحد",
+       "arz": "الحكم على قدرات كتير من ميدان واحد"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Testing at all",
+       "ar": "الاختبار أصلًا",
+       "arz": "الاختبار أصلًا"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Giving marks",
+       "ar": "إعطاء درجات",
+       "arz": "إداء درجات"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "One test speaks for one field, not for the whole person.",
+     "ar": "الاختبار الواحد يمثل ميدانًا لا الشخص كله.",
+     "arz": "الاختبار الواحد بيمثل ميدان مش الشخص كله."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u1.l2.quiz",
+  "lessonId": "psychology.prep3.u1.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which practice fits the behavioural view?",
+     "ar": "أي ممارسة توافق النظرة السلوكية؟",
+     "arz": "أنهي ممارسة توافق النظرة السلوكية؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Drill with immediate feedback",
+       "ar": "تدريب بتغذية راجعة فورية",
+       "arz": "تدريب بتغذية راجعة فورية"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "A discussion of meanings",
+       "ar": "مناقشة للمعاني",
+       "arz": "مناقشة للمعاني"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A model the class watches",
+       "ar": "نموذج يشاهده الفصل",
+       "arz": "نموذج الفصل بيشوفه"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Response and reward are its tools.",
+     "ar": "الاستجابة والتعزيز أداتاها.",
+     "arz": "الاستجابة والتعزيز أداتها."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which practice fits the cognitive view?",
+     "ar": "أي ممارسة توافق النظرة المعرفية؟",
+     "arz": "أنهي ممارسة توافق النظرة المعرفية؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "A task that organizes ideas into a structure",
+       "ar": "مهمة تنظم الأفكار في بنية",
+       "arz": "مهمة بتنظم الأفكار في بنية"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Repeating a list ten times",
+       "ar": "تكرار قائمة عشر مرات",
+       "arz": "تكرار لستة عشر مرات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Copying a model exactly",
+       "ar": "نسخ نموذج بدقة",
+       "arz": "نسخ نموذج بالظبط"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Organization and meaning are what the cognitive view studies.",
+     "ar": "التنظيم والمعنى ما تدرسه النظرة المعرفية.",
+     "arz": "التنظيم والمعنى اللي النظرة المعرفية بتدرسه."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A teacher uses only repetition for every topic. What does the book view say is missing?",
+     "ar": "يستخدم معلم التكرار وحده في كل موضوع. ما الذي يذكره الكتاب أنه ناقص؟",
+     "arz": "مدرس بيستخدم التكرار لوحده في كل موضوع. الكتاب بيقول الناقص إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Meaning and structure, and learning with others",
+       "ar": "المعنى والبنية والتعلم مع الآخرين",
+       "arz": "المعنى والبنية والتعلم مع الناس"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Nothing at all",
+       "ar": "لا شيء",
+       "arz": "ولا حاجة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "More repetition",
+       "ar": "مزيد من التكرار",
+       "arz": "زيادة التكرار"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "One view cannot cover all learning.",
+     "ar": "نظرة واحدة لا تغطي التعلم كله.",
+     "arz": "نظرة واحدة مش بتغطي التعلم كله."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u1.l3.quiz",
+  "lessonId": "psychology.prep3.u1.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Why distribute practice over days?",
+     "ar": "لماذا يوزع المران على أيام؟",
+     "arz": "ليه المران بيتوزع على أيام؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Memory settles between sittings",
+       "ar": "لأن الذاكرة تثبت بين الجلسات",
+       "arz": "لأن الذاكرة بتثبت بين الجلسات"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Because it takes less time",
+       "ar": "لأنه يستغرق وقتًا أقل",
+       "arz": "لأنه بياخد وقت أقل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Because the book says so only",
+       "ar": "لأن الكتاب يقول ذلك فقط",
+       "arz": "لأن الكتاب بيقول كده بس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Spacing lets memory consolidate.",
+     "ar": "التوزيع يتيح للذاكرة أن تثبت.",
+     "arz": "التوزيع بيسمح للذاكرة تثبت."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which is a self-test?",
+     "ar": "أي هذه اختبار ذاتي؟",
+     "arz": "أنهي واحدة اختبار لنفسك؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Closing the book and writing what you recall",
+       "ar": "إغلاق الكتاب وكتابة ما تتذكره",
+       "arz": "تقفل الكتاب وتكتب اللي فاكره"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Reading the page twice",
+       "ar": "قراءة الصفحة مرتين",
+       "arz": "تقرا الصفحة مرتين"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Highlighting the whole page",
+       "ar": "تظليل الصفحة كلها",
+       "arz": "تظلل الصفحة كلها"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Retrieval, not rereading, is the test.",
+     "ar": "الاسترجاع لا إعادة القراءة هو الاختبار.",
+     "arz": "الاسترجاع مش إعادة القراءة هو الاختبار."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student studies till dawn before the exam. What does the chapter say?",
+     "ar": "طالب يذاكر حتى الفجر قبل الامتحان. ماذا يقول الفصل؟",
+     "arz": "طالب بيذاكر للفجر قبل الامتحان. الفصل بيقول إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "He removed the rest that memory needs",
+       "ar": "أزال الراحة التي تحتاجها الذاكرة",
+       "arz": "شال الراحة اللي الذاكرة محتاجاها"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "He followed the best plan",
+       "ar": "اتبع أفضل خطة",
+       "arz": "اتبع أحسن خطة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "He tested himself well",
+       "ar": "اختبر نفسه جيدًا",
+       "arz": "اختبر نفسه كويس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Sleep is part of the work, not a gap in it.",
+     "ar": "النوم جزء من العمل لا فراغ فيه.",
+     "arz": "النوم جزء من الشغل مش فراغ فيه."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u2.l1.quiz",
+  "lessonId": "psychology.prep3.u2.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "How does the chapter define growth?",
+     "ar": "كيف يعرف الفصل النمو؟",
+     "arz": "الفصل بيعرّف النمو إزاي؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Continuous change in quantity and quality through life",
+       "ar": "تغير مستمر في الكم والكيف في الحياة",
+       "arz": "تغير مستمر في الكم والكيف في الحياة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Increase in height only",
+       "ar": "زيادة الطول فقط",
+       "arz": "زيادة الطول بس"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A stage that ends at eighteen",
+       "ar": "مرحلة تنتهي في الثامنة عشرة",
+       "arz": "مرحلة بتنتهي في التمنتاشر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Quantity and quality, and continuity, are both in the definition.",
+     "ar": "الكم والكيف والاستمرار كلها في التعريف.",
+     "arz": "الكم والكيف والاستمرار كلهم في التعريف."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What produces growth, on this chapter?",
+     "ar": "ما الذي ينتج النمو في هذا الفصل؟",
+     "arz": "إيه اللي بينتج النمو في الفصل ده؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Heredity and environment together",
+       "ar": "الوراثة والبيئة معًا",
+       "arz": "الوراثة والبيئة مع بعض"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Heredity alone",
+       "ar": "الوراثة وحدها",
+       "arz": "الوراثة لوحدها"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Environment alone",
+       "ar": "البيئة وحدها",
+       "arz": "البيئة لوحدها"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter refuses single-cause explanations.",
+     "ar": "يرفض الفصل التفسير بسب واحد.",
+     "arz": "الفصل بيرفض التفسير بسبب واحد."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Two students differ in rate of growth. Which principle covers that?",
+     "ar": "طالبان يختلفان في معدل النمو. أي مبدأ يغطي ذلك؟",
+     "arz": "طالبين بيختلفوا في معدل النمو. أنهي مبدأ بيغطي ده؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Rates differ between individuals",
+       "ar": "اختلاف المعدلات بين الأفراد",
+       "arz": "اختلاف المعدلات بين الأفراد"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Growth stops at a fixed age",
+       "ar": "توقف النمو في سن ثابتة",
+       "arz": "توقف النمو في سن ثابتة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Growth is only physical",
+       "ar": "النمو جسمي فقط",
+       "arz": "النمو جسمي بس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Individual difference in rate is one of the stated principles.",
+     "ar": "اختلاف المعدل بين الأفراد من المبادئ المذكورة.",
+     "arz": "اختلاف المعدل بين الأفراد من المبادئ المذكورة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u2.l2.quiz",
+  "lessonId": "psychology.prep3.u2.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What are the stages of childhood in the chapter order?",
+     "ar": "ما مراحل الطفولة بترتيب الفصل؟",
+     "arz": "مراحل الطفولة بترتيب الفصل إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Infancy, early, middle, late",
+       "ar": "الرضاعة والمبكرة والوسطى والمتأخرة",
+       "arz": "الرضاعة والمبكرة والوسطى والمتأخرة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Early, infancy, late, middle",
+       "ar": "المبكرة والرضاعة والمتأخرة والوسطى",
+       "arz": "المبكرة والرضاعة والمتأخرة والوسطى"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Infancy and adolescence only",
+       "ar": "الرضاعة والمراهقة فقط",
+       "arz": "الرضاعة والمراهقة بس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter runs from infancy to late childhood.",
+     "ar": "يسير الفصل من الرضاعة إلى الطفولة المتأخرة.",
+     "arz": "الفصل بيمشي من الرضاعة للطفولة المتأخرة."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which lines are followed in every stage?",
+     "ar": "أي الخطوط تتبع في كل مرحلة؟",
+     "arz": "أنهي خطوط بتتبع في كل مرحلة؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Physical, mental, emotional, social",
+       "ar": "الجسمي والعقلي والانفعالي والاجتماعي",
+       "arz": "الجسمي والعقلي والانفعالي والاجتماعي"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Verbal and written only",
+       "ar": "اللفظي والكتابي فقط",
+       "arz": "اللفظي والكتابي بس"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Economic and political",
+       "ar": "الاقتصادي والسياسي",
+       "arz": "الاقتصادي والسياسي"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The four lines organize each stage.",
+     "ar": "الخطوط الأربعة تنظم كل مرحلة.",
+     "arz": "الخطوط الأربعة بتنظم كل مرحلة."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Why does the order of stages matter practically?",
+     "ar": "لماذا يهم ترتيب المراحل عمليًا؟",
+     "arz": "ليه ترتيب المراحل مهم عملي؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "An unmet need in one stage shows later as a difficulty",
+       "ar": "لأن الحاجة غير الملباة تظهر لاحقًا صعوبة",
+       "arz": "لأن الحاجة اللي مبتتلباش بتظهر بعدها صعوبة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Because exams ask for the order",
+       "ar": "لأن الامتحان يسأل عن الترتيب",
+       "arz": "لأن الامتحان بيسأل عن الترتيب"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Because stages never overlap",
+       "ar": "لأن المراحل لا تتداخل",
+       "arz": "لأن المراحل مبتتداخلش"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Each stage prepares the next, so a gap carries forward.",
+     "ar": "كل مرحلة تهيئ التالية، فالنقص يمتد.",
+     "arz": "كل مرحلة بتهيئ اللي بعدها، فالنقص بيمتد."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u2.l3.quiz",
+  "lessonId": "psychology.prep3.u2.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does the chapter say about adolescent conflict?",
+     "ar": "ماذا يقول الفصل عن صراع المراهق؟",
+     "arz": "الفصل بيقول إيه عن صراع المراهق؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It is expected in the stage",
+       "ar": "أنه متوقع في المرحلة",
+       "arz": "إنه متوقع في المرحلة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It is always illness",
+       "ar": "أنه مرض دائمًا",
+       "arz": "إنه مرض دايمًا"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It proves bad upbringing",
+       "ar": "أنه دليل سوء تربية",
+       "arz": "إنه دليل سوء تربية"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter treats it as a normal feature of the stage.",
+     "ar": "يعالجه الفصل سمة عادية في المرحلة.",
+     "arz": "الفصل بيعالجه سمة عادية في المرحلة."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does pressure at this stage produce, on the chapter account?",
+     "ar": "ماذا ينتج الضغط في هذه المرحلة كما يذكر الفصل؟",
+     "arz": "الضغط في المرحلة دي بينتج إيه زي ما الفصل بيقول؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Distance, not discipline",
+       "ar": "بعدًا لا انضباطًا",
+       "arz": "بعد مش انضباط"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Instant obedience for ever",
+       "ar": "طاعة فورية للأبد",
+       "arz": "طاعة فورية للأبد"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Faster physical growth",
+       "ar": "نموًا جسميًا أسرع",
+       "arz": "نمو جسمي أسرع"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Pressure breaks the relation that guidance needs.",
+     "ar": "الضغط يقطع العلاقة التي يحتاجها التوجيه.",
+     "arz": "الضغط بيقطع العلاقة اللي التوجيه محتاجها."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which change is central in adolescence according to the chapter?",
+     "ar": "أي تغير محوري في المراهقة بحسب الفصل؟",
+     "arz": "أنهي تغير محوري في المراهقة حسب الفصل؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The search for independence and identity",
+       "ar": "البحث عن الاستقلال والهوية",
+       "arz": "البحث عن الاستقلال والهوية"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Loss of memory",
+       "ar": "فقدان الذاكرة",
+       "arz": "فقدان الذاكرة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "End of social growth",
+       "ar": "انتهاء النمو الاجتماعي",
+       "arz": "انتهاء النمو الاجتماعي"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Identity and independence are the marks the chapter stresses.",
+     "ar": "الهوية والاستقلال العلامتان اللتان يشدهما الفصل.",
+     "arz": "الهوية والاستقلال العلامتين اللي الفصل بيشدد عليهم."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u3.l1.quiz",
+  "lessonId": "psychology.prep3.u3.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is personality in the chapter?",
+     "ar": "ما الشخصية في الفصل؟",
+     "arz": "الشخصية إيه في الفصل؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "An organized whole of traits",
+       "ar": "كل منظم من السمات",
+       "arz": "كل منظم من السمات"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "A list of separate qualities",
+       "ar": "قائمة صفات منفصلة",
+       "arz": "لستة صفات منفصلة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "What people say about a person",
+       "ar": "كلام الناس عن الشخص",
+       "arz": "كلام الناس عن الشخص"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The organization of traits is what the definition rests on.",
+     "ar": "تنظيم السمات هو أساس التعريف.",
+     "arz": "تنظيم السمات هو أساس التعريف."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is the difference between personality and reputation?",
+     "ar": "ما الفرق بين الشخصية والسمعة؟",
+     "arz": "الفرق بين الشخصية والسمعة إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Reputation is what others say; personality is how the person deals with his world",
+       "ar": "السمعة كلام الآخرين، والشخصية تعامل الشخص مع عالمه",
+       "arz": "السمعة كلام الناس، والشخصية تعامل الشخص مع عالمه"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "There is no difference",
+       "ar": "لا فرق بينهما",
+       "arz": "مفيش فرق بينهم"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Reputation is scientific and personality is not",
+       "ar": "السمعة علمية والشخصية ليست كذلك",
+       "arz": "السمعة علمية والشخصية مش كده"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "One is a social judgment, the other is the working whole of traits.",
+     "ar": "إحداهما حكم اجتماعي والأخرى كل السمات العامل.",
+     "arz": "واحدة حكم اجتماعي والتانية كل السمات العامل."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student judges a classmate from one act. What is the error?",
+     "ar": "يحكم طالب على زميله من فعل واحد. ما الخطأ؟",
+     "arz": "طالب بيحكم على زميله من فعل واحد. الغلط إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "One act does not describe an organized whole",
+       "ar": "فعل واحد لا يصف كلًا منظمًا",
+       "arz": "فعل واحد مش بيوصف كل منظم"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The act is too small to notice",
+       "ar": "الفعل أصغر من أن يلاحظ",
+       "arz": "الفعل أصغر من إنه يتلاحظ"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "He should have asked the teacher",
+       "ar": "كان يجب أن يسأل المعلم",
+       "arz": "كان لازم يسأل المدرس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Personality shows in a pattern, not in one incident.",
+     "ar": "تظهر الشخصية في نمط لا في واقعة.",
+     "arz": "الشخصية بتظهر في نمط مش في واقعة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u3.l2.quiz",
+  "lessonId": "psychology.prep3.u3.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What are the sides of an attitude?",
+     "ar": "ما جوانب الاتجاه؟",
+     "arz": "جوانب الاتجاه إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Knowing, feeling and readiness to act",
+       "ar": "معرفي ووجداني وميل إلى الفعل",
+       "arz": "معرفي ووجداني وميل للفعل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Physical, mental and social",
+       "ar": "جسمي وعقلي واجتماعي",
+       "arz": "جسمي وعقلي واجتماعي"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Past, present and future",
+       "ar": "ماض وحاضر ومستقبل",
+       "arz": "ماضي وحاضر ومستقبل"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter names those three components.",
+     "ar": "يذكر الفصل هذه المكونات الثلاثة.",
+     "arz": "الفصل بيذكر المكونات التلاتة دي."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "How does a value differ from an attitude?",
+     "ar": "كيف تختلف القيمة عن الاتجاه؟",
+     "arz": "القيمة بتختلف عن الاتجاه إزاي؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It is wider and more stable",
+       "ar": "أوسع وأثبت",
+       "arz": "أوسع وأثبت"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It changes faster",
+       "ar": "تتغير أسرع",
+       "arz": "بتتغير أسرع"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It has no feeling side",
+       "ar": "لا جانب وجداني لها",
+       "arz": "مفيش جانب وجداني ليها"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A value is a standard and holds for longer.",
+     "ar": "القيمة معيار وتبقى أطول.",
+     "arz": "القيمة معيار وبتفضل أطول."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A lesson changes what a student thinks about an issue but not his deep standard. Why?",
+     "ar": "درس يغير رأي طالب في قضية لا معياره العميق. لماذا؟",
+     "arz": "درس بيغير رأي طالب في قضية مش معياره العميق. ليه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Attitudes shift with information; values change slowly",
+       "ar": "لأن الاتجاهات تتغير بالمعلومة والقيم ببطء",
+       "arz": "لأن الاتجاهات بتتغير بالمعلومة والقيم ببطء"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Because the lesson was wrong",
+       "ar": "لأن الدرس كان خطأ",
+       "arz": "لأن الدرس كان غلط"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Because he did not listen",
+       "ar": "لأنه لم يستمع",
+       "arz": "لأنه مسمعش"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The difference in stability is what the chapter explains.",
+     "ar": "اختلاف الثبات ما يفسره الفصل.",
+     "arz": "اختلاف الثبات اللي الفصل بيوضحه."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u3.l3.quiz",
+  "lessonId": "psychology.prep3.u3.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which is a facing way of adjustment?",
+     "ar": "أي هذه أسلوب مواجهة؟",
+     "arz": "أنهي واحدة أسلوب مواجهة؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Accepting the fact and asking for help",
+       "ar": "قبول الواقع وطلب المساعدة",
+       "arz": "قبول الواقع وطلب المساعدة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Denying the fact",
+       "ar": "إنكار الواقع",
+       "arz": "إنكار الواقع"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Blaming the teacher",
+       "ar": "لوم المعلم",
+       "arz": "لوم المدرس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Facing works on the problem instead of avoiding it.",
+     "ar": "المواجهة تعمل على المشكلة لا تتجنبها.",
+     "arz": "المواجهة بتشتغل على المشكلة مش بتتجنبها."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does avoidance do, on the chapter account?",
+     "ar": "ماذا يفعل التجنب كما يذكر الفصل؟",
+     "arz": "التجنب بيعمل إيه زي ما الفصل بيقول؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Relieves the moment and makes the problem heavier",
+       "ar": "يخفف اللحظة ويثقل المشكلة",
+       "arz": "بيخفف اللحظة وبيتقّل المشكلة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Ends the problem",
+       "ar": "ينهي المشكلة",
+       "arz": "بينهي المشكلة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Improves the relation with others",
+       "ar": "يحسن العلاقة بالآخرين",
+       "arz": "بيحسن العلاقة بالناس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "It buys relief now and pays later.",
+     "ar": "يشتري راحة الآن ويدفع بعدها.",
+     "arz": "بيشتري راحة دلوقتي ويدفع بعدها."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student says the marks do not matter and stops attending. Which way is that?",
+     "ar": "يقول طالب إن الدرجات لا تهم ويتوقف عن الحضور. أي أسلوب هذا؟",
+     "arz": "طالب بيقول الدرجات مش مهمة وبيبطّل يحضر. ده أنهي أسلوب؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Avoidance through denial",
+       "ar": "تجنب بالإنكار",
+       "arz": "تجنب بالإنكار"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Facing with a plan",
+       "ar": "مواجهة بخطة",
+       "arz": "مواجهة بخطة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Asking for help",
+       "ar": "طلب للمساعدة",
+       "arz": "طلب للمساعدة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Denying the value of the goal removes the need to act.",
+     "ar": "إنكار قيمة الهدف يزيل الحاجة إلى الفعل.",
+     "arz": "إنكار قيمة الهدف بيشيل الحاجة للفعل."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u3.l4.quiz",
+  "lessonId": "psychology.prep3.u3.l4",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is a conflict?",
+     "ar": "ما الصراع؟",
+     "arz": "الصراع إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "A choice between goals that cannot all be met",
+       "ar": "اختيار بين أهداف لا تتحقق كلها",
+       "arz": "اختيار بين أهداف مش بتتحقق كلها"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "A physical illness",
+       "ar": "مرض جسمي",
+       "arz": "مرض جسمي"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A lack of information",
+       "ar": "نقص في المعلومات",
+       "arz": "نقص في المعلومات"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The blocked choice is what defines it.",
+     "ar": "الاختيار المعوق هو ما يعرفه.",
+     "arz": "الاختيار المعوق هو اللي بيعرّفه."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which is a goal that attracts and repels at once?",
+     "ar": "أي هدف يجذب وينفر في وقت واحد؟",
+     "arz": "أنهي هدف بيجذب وبينفر في نفس الوقت؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "A job with high pay and a long daily journey",
+       "ar": "عمل بأجر عالٍ ورحلة يومية طويلة",
+       "arz": "شغل بأجر عالي ومشوار يومي طويل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Two pleasant offers",
+       "ar": "عرضان سارّان",
+       "arz": "عرضين حلوين"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Two unpleasant offers",
+       "ar": "عرضان سيئان",
+       "arz": "عرضين وحشين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "It carries a gain and a cost in the same option.",
+     "ar": "يحمل مكسبًا وتكلفة في الخيار نفسه.",
+     "arz": "بيحمل مكسب وتكلفة في نفس الخيار."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which is a healthy way of meeting frustration?",
+     "ar": "أي هذه أسلوب سليم لمواجهة الإحباط؟",
+     "arz": "أنهي واحدة أسلوب سليم لمواجهة الإحباط؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Changing the plan and accepting the limit",
+       "ar": "تغيير الخطة وقبول الحد",
+       "arz": "تغيير الخطة وقبول الحد"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Directing anger at a friend",
+       "ar": "توجيه الغضب إلى صديق",
+       "arz": "توجيه الغضب لصاحب"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Pretending nothing happened",
+       "ar": "التظاهر بأن شيئًا لم يحدث",
+       "arz": "التظاهر إن مفيش حاجة حصلت"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "It deals with the block instead of displacing it.",
+     "ar": "يعالج العائق بدل إزاحته.",
+     "arz": "بيعالج العايق بدل إزاحته."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u4.l1.quiz",
+  "lessonId": "psychology.prep3.u4.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is a social theory built from?",
+     "ar": "مما تُبنى النظرية الاجتماعية؟",
+     "arz": "النظرية الاجتماعية بتتبنى من إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Concepts, definitions and relations between them",
+       "ar": "مفاهيم وتعريفات وعلاقات بينها",
+       "arz": "مفاهيم وتعريفات وعلاقات بينها"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Numbers only",
+       "ar": "أرقام فقط",
+       "arz": "أرقام بس"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Personal opinions",
+       "ar": "آراء شخصية",
+       "arz": "آراء شخصية"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The connected statements rest on those parts.",
+     "ar": "القضايا المترابطة تقوم على هذه الأجزاء.",
+     "arz": "القضايا المترابطة قايمة على الأجزاء دي."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which is a function of theory for research?",
+     "ar": "أي هذه وظيفة للنظرية في البحث؟",
+     "arz": "أنهي واحدة وظيفة للنظرية في البحث؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Directing what the researcher looks for",
+       "ar": "توجيه الباحث إلى ما ينظر إليه",
+       "arz": "توجيه الباحث لما يبص عليه"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Replacing the data",
+       "ar": "إحلال محل البيانات",
+       "arz": "تحل محل البيانات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Ending the need for proof",
+       "ar": "إنهاء الحاجة إلى الدليل",
+       "arz": "إنهاء الحاجة للدليل"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Theory guides observation and prediction.",
+     "ar": "النظرية توجه الملاحظة والتنبؤ.",
+     "arz": "النظرية بتوجه الملاحظة والتنبؤ."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A researcher collects facts with no thread. What is missing?",
+     "ar": "باحث يجمع وقائع بلا خيط. ما الناقص؟",
+     "arz": "باحث بيجمع وقايع من غير خيط. الناقص إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "A theory that organizes them",
+       "ar": "نظرية تنظمها",
+       "arz": "نظرية بتنظمها"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "More facts",
+       "ar": "وقائع أكثر",
+       "arz": "وقايع أكتر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A longer report",
+       "ar": "تقرير أطول",
+       "arz": "تقرير أطول"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Facts without theory have no relation to each other.",
+     "ar": "الوقائع بلا نظرية لا تربطها علاقة.",
+     "arz": "الوقايع من غير نظرية مفيش علاقة بتربطها."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u4.l2.quiz",
+  "lessonId": "psychology.prep3.u4.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What turns interaction into a relation?",
+     "ar": "ما الذي يحول التفاعل إلى علاقة؟",
+     "arz": "إيه اللي بيحول التفاعل لعلاقة؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Repetition until it settles into a pattern",
+       "ar": "التكرار حتى يستقر نمطًا",
+       "arz": "التكرار لحد ما يستقر نمط"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "A single meeting",
+       "ar": "لقاء واحد",
+       "arz": "لقاء واحد"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A written contract",
+       "ar": "عقد مكتوب",
+       "arz": "عقد مكتوب"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Repetition is what the chapter uses to separate the two.",
+     "ar": "التكرار ما يفصل به الفصل بينهما.",
+     "arz": "التكرار اللي الفصل بيفصل بيه بينهم."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which of these is a form of interaction?",
+     "ar": "أي هذه صورة من صور التفاعل؟",
+     "arz": "أنهي واحدة صورة من صور التفاعل؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Cooperation",
+       "ar": "التعاون",
+       "arz": "التعاون"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Population size",
+       "ar": "حجم السكان",
+       "arz": "حجم السكان"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Climate",
+       "ar": "المناخ",
+       "arz": "المناخ"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Cooperation, competition and conflict are the named forms.",
+     "ar": "التعاون والتنافس والصراع الصور المذكورة.",
+     "arz": "التعاون والتنافس والصراع الصور المذكورة."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Is a formal relation a failed one?",
+     "ar": "هل العلاقة الرسمية علاقة فاشلة؟",
+     "arz": "العلاقة الرسمية علاقة فاشلة؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "No, formality is a kind of relation, not a fault",
+       "ar": "لا، فالرسمية نوع من العلاقة لا عيب",
+       "arz": "لأ، الرسمية نوع من العلاقة مش عيب"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Yes, all relations must be personal",
+       "ar": "نعم، فكل العلاقات يجب أن تكون شخصية",
+       "arz": "أيوه، كل العلاقات لازم تكون شخصية"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Yes, it is not a relation at all",
+       "ar": "نعم، فهي ليست علاقة أصلًا",
+       "arz": "أيوه، هي مش علاقة أصلًا"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter treats closeness and formality as varieties.",
+     "ar": "يعالج الفصل الوثاقة والرسمية تنوعًا.",
+     "arz": "الفصل بيعالج الوثاقة والرسمية كتنوع."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u4.l3.quiz",
+  "lessonId": "psychology.prep3.u4.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which processes pull a society together?",
+     "ar": "أي العمليات تجمع المجتمع؟",
+     "arz": "أنهي العمليات بتجمع المجتمع؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Cooperation and accommodation",
+       "ar": "التعاون والتوافق",
+       "arz": "التعاون والتوافق"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Competition and conflict",
+       "ar": "التنافس والصراع",
+       "arz": "التنافس والصراع"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Migration only",
+       "ar": "الهجرة فقط",
+       "arz": "الهجرة بس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter groups them by direction.",
+     "ar": "يجمعهما الفصل بحسب الاتجاه.",
+     "arz": "الفصل بيجمعهم حسب الاتجاه."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "How should a process be read, on the chapter?",
+     "ar": "كيف تقرأ العملية بحسب الفصل؟",
+     "arz": "العملية بتتقرا إزاي حسب الفصل؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "By its direction and its pace",
+       "ar": "باتجاهها وسرعتها",
+       "arz": "باتجاهها وسرعتها"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "By how loud it is",
+       "ar": "بمقدار ضجيجها",
+       "arz": "بمقدار ضجيجها"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "By the number of people talking about it",
+       "ar": "بعدد المتحدثين عنها",
+       "arz": "بعدد اللي بيتكلموا عنها"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Quiet processes can change more than noisy ones.",
+     "ar": "العمليات الهادئة قد تغير أكثر من الصاخبة.",
+     "arz": "العمليات الهادية ممكن تغير أكتر من الصاخبة."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A change took twenty years and nobody noticed it happening. Which reading fits?",
+     "ar": "تغير استغرق عشرين سنة ولم يلاحظه أحد. أي قراءة توافقه؟",
+     "arz": "تغير خد عشرين سنة ومحدش لاحظه. أنهي قراءة توافقه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "A slow process with a large effect",
+       "ar": "عملية بطيئة بأثر كبير",
+       "arz": "عملية بطيئة بأثر كبير"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "No process at all",
+       "ar": "لا عملية إطلاقًا",
+       "arz": "مفيش عملية خالص"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A sudden conflict",
+       "ar": "صراع مفاجئ",
+       "arz": "صراع مفاجئ"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Pace is separate from size of effect.",
+     "ar": "السرعة منفصلة عن حجم الأثر.",
+     "arz": "السرعة منفصلة عن حجم الأثر."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u4.l4.quiz",
+  "lessonId": "psychology.prep3.u4.l4",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What are the two marks of a social phenomenon?",
+     "ar": "ما علامتا الظاهرة الاجتماعية؟",
+     "arz": "علامتين الظاهرة الاجتماعية إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Generality and external pressure on the individual",
+       "ar": "العموم والضغط الخارجي على الفرد",
+       "arz": "العموم والضغط الخارجي على الفرد"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Age and income",
+       "ar": "السن والدخل",
+       "arz": "السن والدخل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Being new and being rare",
+       "ar": "الجدة والندرة",
+       "arz": "الجدة والندرة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Shared and pressing from outside are what the chapter names.",
+     "ar": "المشاركة والضغط من الخارج ما يذكره الفصل.",
+     "arz": "المشاركة والضغط من برّه اللي الفصل بيذكره."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Why does the pack include this chapter?",
+     "ar": "لماذا تضم الباقة هذا الفصل؟",
+     "arz": "ليه الباقة بتحط الفصل ده؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Because the page heads show it, though the contents page skips it",
+       "ar": "لأن رؤوس الصفحات تظهره وإن أغفلته صفحة المحتويات",
+       "arz": "لأن رؤوس الصفحات بتظهره وإن صفحة المحتويات أغفلته"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Because it is optional reading",
+       "ar": "لأنه قراءة اختيارية",
+       "arz": "لأنه قراءة اختيارية"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Because it replaces another chapter",
+       "ar": "لأنه بديل عن فصل آخر",
+       "arz": "لأنه بديل عن فصل تاني"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The page read outranks the contents page.",
+     "ar": "قراءة الصفحات تسبق صفحة المحتويات.",
+     "arz": "قراءة الصفحات بتسبق صفحة المحتويات."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "One student wears a strange hat once. Is that a social phenomenon?",
+     "ar": "طالب يلبس قبعة غريبة مرة واحدة. هل هذه ظاهرة اجتماعية؟",
+     "arz": "طالب بيلبس طاقية غريبة مرة واحدة. دي ظاهرة اجتماعية؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "No: it is neither general nor pressing from outside",
+       "ar": "لا: فهي ليست عامة ولا ضاغطة من الخارج",
+       "arz": "لأ: فهي مش عامة ولا ضاغطة من برّه"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Yes: it happened in public",
+       "ar": "نعم: فقد حدثت علنًا",
+       "arz": "أيوه: حصلت علن"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Yes: if a teacher saw it",
+       "ar": "نعم: إذا رآها معلم",
+       "arz": "أيوه: لو مدرس شافها"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A single act fails both tests.",
+     "ar": "الفعل الواحد يخفق في الاختبارين.",
+     "arz": "الفعل الواحد بيفشل في الاختبارين."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u5.l1.quiz",
+  "lessonId": "psychology.prep3.u5.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does sociology take from statistics?",
+     "ar": "ماذا يأخذ علم الاجتماع من الإحصاء؟",
+     "arz": "علم الاجتماع بياخد إيه من الإحصاء؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Tools of counting and analysis",
+       "ar": "أدوات العد والتحليل",
+       "arz": "أدوات العد والتحليل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Its explanation of the group",
+       "ar": "تفسيره للجماعة",
+       "arz": "تفسيره للجماعة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Its view of history",
+       "ar": "نظرته للتاريخ",
+       "arz": "نظرته للتاريخ"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Statistics supplies method, not the sociological question.",
+     "ar": "الإحصاء يمد بالمنهج لا بالسؤال الاجتماعي.",
+     "arz": "الإحصاء بيدّي المنهج مش السؤال الاجتماعي."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Where does the boundary of sociology lie?",
+     "ar": "أين يقع حد علم الاجتماع؟",
+     "arz": "حد علم الاجتماع فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "In the level it explains at, the group",
+       "ar": "في المستوى الذي يفسر عنده، وهو الجماعة",
+       "arz": "في المستوى اللي بيفسر عنده، وهو الجماعة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "In the topics nobody else studies",
+       "ar": "في الموضوعات التي لا يدرسها غيره",
+       "arz": "في الموضوعات اللي محدش غيره بيدرسها"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "In the country it studies",
+       "ar": "في البلد الذي يدرسه",
+       "arz": "في البلد اللي بيدرسه"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Shared topics are explained at different levels.",
+     "ar": "الموضوعات مشتركة وتُفسر على مستويات مختلفة.",
+     "arz": "الموضوعات مشتركة وبتتفسر على مستويات مختلفة."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Two students explain the same fight, one by temperament and one by group pressure. Which is sociological?",
+     "ar": "طالبان يفسران الخلاف نفسه، أحدهما بالمزاج والآخر بضغط الجماعة. أيهما اجتماعي؟",
+     "arz": "طالبين بيفسروا نفس الخلاف، واحد بالمزاج والتاني بضغط الجماعة. أنهي واحد اجتماعي؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The explanation by group pressure",
+       "ar": "التفسير بضغط الجماعة",
+       "arz": "التفسير بضغط الجماعة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The explanation by temperament",
+       "ar": "التفسير بالمزاج",
+       "arz": "التفسير بالمزاج"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Neither",
+       "ar": "لا هذا ولا ذاك",
+       "arz": "لا ده ولا ده"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The group level is the sociological one.",
+     "ar": "مستوى الجماعة هو الاجتماعي.",
+     "arz": "مستوى الجماعة هو الاجتماعي."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u5.l2.quiz",
+  "lessonId": "psychology.prep3.u5.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which belongs to non-material culture?",
+     "ar": "أي هذه من الثقافة غير المادية؟",
+     "arz": "أنهي واحدة من الثقافة غير المادية؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Beliefs and norms",
+       "ar": "العقائد والمعايير",
+       "arz": "العقايد والمعايير"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Tools",
+       "ar": "الأدوات",
+       "arz": "الأدوات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Buildings",
+       "ar": "المباني",
+       "arz": "المباني"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Beliefs and norms are learned and shared, not objects.",
+     "ar": "العقائد والمعايير متعلمة ومشاركة لا أشياء.",
+     "arz": "العقايد والمعايير متعلمة ومشاركة مش أشياء."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Where does social tension come from, on the chapter?",
+     "ar": "من أين يأتي التوتر الاجتماعي بحسب الفصل؟",
+     "arz": "التوتر الاجتماعي بييجي منين حسب الفصل؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "From the different speed of the two sides of culture",
+       "ar": "من اختلاف سرعة جانبي الثقافة",
+       "arz": "من اختلاف سرعة جانبي الثقافة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "From having no culture",
+       "ar": "من انعدام الثقافة",
+       "arz": "من انعدام الثقافة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "From too much language",
+       "ar": "من كثرة اللغة",
+       "arz": "من كترة اللغة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The lag between material and non-material parts is the source named.",
+     "ar": "تخلف الجانب غير المادي عن المادي هو المصدر المذكور.",
+     "arz": "تخلف الجانب غير المادي عن المادي هو المصدر المذكور."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A group buys new machines but keeps old work habits. What is that called here?",
+     "ar": "جماعة تشتري آلات جديدة وتحفظ عادات عمل قديمة. ماذا يسمى ذلك هنا؟",
+     "arz": "جماعة بتشتري ماكينات جديدة وبتحفظ عادات شغل قديمة. ده بيسمى إيه هنا؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "A gap between the two sides of culture",
+       "ar": "فجوة بين جانبي الثقافة",
+       "arz": "فجوة بين جانبي الثقافة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Total change",
+       "ar": "تغير كامل",
+       "arz": "تغير كامل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "No culture at all",
+       "ar": "انعدام الثقافة",
+       "arz": "انعدام الثقافة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "One side moved and the other did not.",
+     "ar": "تحرك جانب وسكن الآخر.",
+     "arz": "جانب اتحرك والتاني سكن."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u5.l3.quiz",
+  "lessonId": "psychology.prep3.u5.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "When does volunteering become a culture?",
+     "ar": "متى يصير التطوع ثقافة؟",
+     "arz": "التطوع بيبقى ثقافة امتى؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "When it is expected, taught and repeated",
+       "ar": "حين يكون متوقعًا ومعلَّمًا ومتكررًا",
+       "arz": "لما يكون متوقع ومتعلم ومتكرر"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "When one student helps once",
+       "ar": "حين يساعد طالب مرة",
+       "arz": "لما طالب يساعد مرة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "When it appears in the news",
+       "ar": "حين يظهر في الأخبار",
+       "arz": "لما يظهر في الأخبار"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A culture is shared and repeated, not a single act.",
+     "ar": "الثقافة مشاركة ومتكررة لا فعلًا واحدًا.",
+     "arz": "الثقافة مشاركة ومتكررة مش فعل واحد."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Why are institutions needed?",
+     "ar": "لماذا تلزم المؤسسات؟",
+     "arz": "ليه لازم مؤسسات؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "So the volunteer effort is not wasted",
+       "ar": "حتى لا يضيع جهد المتطوع",
+       "arz": "عشان مجهود المتطوع مبيضيعش"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "To collect money only",
+       "ar": "لجمع المال فقط",
+       "arz": "لجمع الفلوس بس"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "To replace the value",
+       "ar": "لتحل محل القيمة",
+       "arz": "عشان تحل محل القيمة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Organization turns good will into work that lasts.",
+     "ar": "التنظيم يحول النية الطيبة إلى عمل باق.",
+     "arz": "التنظيم بيحول النية الطيبة لعمل باقي."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is the risk in recognition?",
+     "ar": "ما الخطر في التقدير؟",
+     "arz": "الخطر في التقدير إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Turning the act into a show",
+       "ar": "تحويل الفعل إلى استعراض",
+       "arz": "تحويل الفعل لاستعراض"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Losing the volunteers",
+       "ar": "فقدان المتطوعين",
+       "arz": "فقدان المتطوعين"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Repeating the work",
+       "ar": "تكرار العمل",
+       "arz": "تكرار الشغل"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Recognition should keep people coming back, not display them.",
+     "ar": "التقدير يعيد الناس لا يعرضهم.",
+     "arz": "التقدير بيرجع الناس مش بيعرضهم."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u5.l4.quiz",
+  "lessonId": "psychology.prep3.u5.l4",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does self-employment need besides a skill?",
+     "ar": "ماذا يحتاج العمل الحر فوق المهارة؟",
+     "arz": "العمل الحر محتاج إيه فوق المهارة؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "A culture of risk, record and honest pricing",
+       "ar": "ثقافة مخاطرة وسجل وتسعير أمين",
+       "arz": "ثقافة مخاطرة وسجل وتسعير أمين"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "A government job",
+       "ar": "وظيفة حكومية",
+       "arz": "وظيفة حكومية"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A large loan only",
+       "ar": "قرض كبير فقط",
+       "arz": "قرض كبير بس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter separates the craft from the habits that keep it alive.",
+     "ar": "يفصل الفصل الصنعة عن العادات التي تحفظها.",
+     "arz": "الفصل بيفصل الصنعة عن العادات اللي بتحفظها."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Why separate project money from household money?",
+     "ar": "لماذا يفصل مال المشروع عن مال البيت؟",
+     "arz": "ليه نفصل فلوس المشروع عن فلوس البيت؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "So a loss is visible early",
+       "ar": "حتى تظهر الخسارة مبكرًا",
+       "arz": "عشان الخسارة تبان بدري"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "To pay less tax",
+       "ar": "لدفع ضريبة أقل",
+       "arz": "عشان ندفع ضريبة أقل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "To look professional",
+       "ar": "لأن المظهر مهني",
+       "arz": "عشان الشكل يبقى مهني"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Mixing hides the loss until it grows.",
+     "ar": "الخلط يخفي الخسارة حتى تكبر.",
+     "arz": "الخلط بيخفي الخسارة لحد ما تكبر."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A good craftsman project fails in a year. What is the likely cause on this chapter?",
+     "ar": "مشروع صانع ماهر يفشل في سنة. ما السبب المرجح بحسب الفصل؟",
+     "arz": "مشروع صانع شاطر بيفشل في سنة. السبب المرجح حسب الفصل؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Missing habits of record, pricing and separation",
+       "ar": "غياب عادات السجل والتسعير والفصل",
+       "arz": "غياب عادات السجل والتسعير والفصل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Weak craft",
+       "ar": "ضعف الصنعة",
+       "arz": "ضعف الصنعة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Too many customers",
+       "ar": "كثرة العملاء",
+       "arz": "كترة العملاء"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter says failure usually comes from outside the craft.",
+     "ar": "يقول الفصل إن الفشل غالبًا من خارج الصنعة.",
+     "arz": "الفصل بيقول الفشل غالبًا من برّه الصنعة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u6.l1.quiz",
+  "lessonId": "psychology.prep3.u6.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does research need to serve a decision?",
+     "ar": "ماذا يحتاج البحث ليخدم قرارًا؟",
+     "arz": "البحث محتاج إيه عشان يخدم قرار؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "A question the decision maker faces",
+       "ar": "سؤالًا يواجهه صاحب القرار",
+       "arz": "سؤال صاحب القرار بيواجهه"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "More tables",
+       "ar": "جداول أكثر",
+       "arz": "جداول أكتر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A longer report",
+       "ar": "تقريرًا أطول",
+       "arz": "تقرير أطول"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Relevance to a real decision is the condition.",
+     "ar": "الصلة بقرار حقيقي هي الشرط.",
+     "arz": "الصلة بقرار حقيقي هي الشرط."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What happens to a study with no recommendation?",
+     "ar": "ماذا يحدث لدراسة بلا توصية؟",
+     "arz": "الدراسة من غير توصية بيحصلها إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It stays on the shelf",
+       "ar": "تبقى على الرف",
+       "arz": "بتفضل على الرف"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It becomes a law",
+       "ar": "تصير قانونًا",
+       "arz": "بتبقى قانون"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter says the work ends in who does what.",
+     "ar": "يقول الفصل إن العمل ينتهي بتحديد من يفعل ماذا.",
+     "arz": "الفصل بيقول الشغل بينتهي بتحديد مين يعمل إيه."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which sequence does the chapter follow?",
+     "ar": "أي تسلسل يتبعه الفصل؟",
+     "arz": "الفصل بيتبع أنهي تسلسل؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Problem, data, reading, recommendation",
+       "ar": "المشكلة والبيانات والقراءة والتوصية",
+       "arz": "المشكلة والبيانات والقراءة والتوصية"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Recommendation, problem, data",
+       "ar": "التوصية والمشكلة والبيانات",
+       "arz": "التوصية والمشكلة والبيانات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Data, then nothing",
+       "ar": "البيانات ثم لا شيء",
+       "arz": "البيانات وبعدين ولا حاجة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The path starts at the problem and ends at an action.",
+     "ar": "الطريق يبدأ بالمشكلة وينتهي بفعل.",
+     "arz": "الطريق بيبدأ بالمشكلة وبينتهي بفعل."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u6.l2.quiz",
+  "lessonId": "psychology.prep3.u6.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is globalization?",
+     "ar": "ما العولمة؟",
+     "arz": "العولمة إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Widening flows of goods, money, information and people across borders",
+       "ar": "اتساع تدفق السلع والمال والمعلومات والناس عبر الحدود",
+       "arz": "اتساع تدفق السلع والفلوس والمعلومات والناس عبر الحدود"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "A single country policy",
+       "ar": "سياسة دولة واحدة",
+       "arz": "سياسة دولة واحدة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A kind of school",
+       "ar": "نوع من المدارس",
+       "arz": "نوع من المدارس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The definition rests on flows across borders.",
+     "ar": "التعريف يقوم على التدفق عبر الحدود.",
+     "arz": "التعريف قايم على التدفق عبر الحدود."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does the chapter propose as a response?",
+     "ar": "ماذا يقترح الفصل جوابًا؟",
+     "arz": "الفصل بيقترح إيه كجواب؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Selection and strengthening what is local",
+       "ar": "الاختيار وتقوية المحلي",
+       "arz": "الاختيار وتقوية المحلي"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Total refusal",
+       "ar": "الرفض الكامل",
+       "arz": "الرفض الكامل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Total acceptance",
+       "ar": "القبول الكامل",
+       "arz": "القبول الكامل"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Neither refusal nor surrender is the answer given.",
+     "ar": "لا الرفض ولا الاستسلام هو الجواب المذكور.",
+     "arz": "لا الرفض ولا الاستسلام هو الجواب المذكور."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Who is most exposed to the cost of globalization, on the chapter?",
+     "ar": "من أكثر من يتعرض لتكلفة العولمة بحسب الفصل؟",
+     "arz": "مين أكتر اللي بيتعرض لتكلفة العولمة حسب الفصل؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The weak who cannot compete",
+       "ar": "الضعيف الذي لا يقدر على المنافسة",
+       "arz": "الضعيف اللي مش قادر ينافس"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Large companies",
+       "ar": "الشركات الكبيرة",
+       "arz": "الشركات الكبيرة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Governments",
+       "ar": "الحكومات",
+       "arz": "الحكومات"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The inability to compete is what exposes them.",
+     "ar": "عدم القدرة على المنافسة هو ما يعرضهم.",
+     "arz": "عدم القدرة على المنافسة هو اللي بيعرضهم."
+    }
+   }
+  ]
+ },
+ {
+  "id": "psychology.prep3.u6.l3.quiz",
+  "lessonId": "psychology.prep3.u6.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "How does the chapter treat extremism?",
+     "ar": "كيف يعالج الفصل التطرف؟",
+     "arz": "الفصل بيعالج التطرف إزاي؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "As a social product with conditions behind it",
+       "ar": "نتاجًا اجتماعيًا له ظروف وراءه",
+       "arz": "نتاج اجتماعي ليه ظروف وراه"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "As a sudden personal defect",
+       "ar": "عيبًا شخصيًا مفاجئًا",
+       "arz": "عيب شخصي مفاجئ"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "As a foreign plot only",
+       "ar": "مؤامرة خارجية فقط",
+       "arz": "مؤامرة خارجية بس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter looks for the conditions that feed it.",
+     "ar": "يبحث الفصل عن الظروف التي تغذيه.",
+     "arz": "الفصل بيبحث عن الظروف اللي بتغذيه."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does a closed group offer someone with no belonging?",
+     "ar": "ماذا تقدم جماعة مغلقة لمن لا انتماء له؟",
+     "arz": "الجماعة المقفولة بتقدم إيه لمن مفيش له انتماء؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Certainty and belonging",
+       "ar": "يقينًا وانتماء",
+       "arz": "يقين وانتماء"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Training in debate",
+       "ar": "تدريبًا على الحوار",
+       "arz": "تدريب على الحوار"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A wider choice",
+       "ar": "خيارًا أوسع",
+       "arz": "خيار أوسع"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "That offer is what makes the closed group attractive.",
+     "ar": "هذا العرض ما يجعل الجماعة المغلقة جاذبة.",
+     "arz": "العرض ده اللي بيخلي الجماعة المقفولة جاذبة."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which response fits the chapter?",
+     "ar": "أي استجابة توافق الفصل؟",
+     "arz": "أنهي استجابة توافق الفصل؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Open discussion, real opportunity and lawful outlet for grievance",
+       "ar": "نقاش مفتوح وفرص حقيقية ومنفذ مشروع للتظلم",
+       "arz": "نقاش مفتوح وفرص حقيقية ومنفذ مشروع للتظلم"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Security measures alone",
+       "ar": "إجراءات أمنية وحدها",
+       "arz": "إجراءات أمنية لوحدها"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Silencing all criticism",
+       "ar": "إسكات كل نقد",
+       "arz": "تسكيت كل نقد"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The chapter joins education and society to security.",
+     "ar": "يجمع الفصل التعليم والمجتمع إلى الأمن.",
+     "arz": "الفصل بيجمع التعليم والمجتمع للأمن."
+    }
+   }
+  ]
+ }
+]

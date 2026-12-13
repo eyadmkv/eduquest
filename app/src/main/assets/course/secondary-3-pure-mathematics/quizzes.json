@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "pure_mathematics.prep3.u1.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u1.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How many terms are there in the expansion of (a+b)^n for a positive integer n?",
+          "ar": "كم عدد حدود مفكوك (أ+ب)^ن عندما يكون ن عددًا صحيحًا موجبًا؟",
+          "arz": "مفكوك (أ+ب) أس ن فيه كام حد لما ن يبقى عدد صحيح موجب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "n",
+              "ar": "ن",
+              "arz": "ن"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2n",
+              "ar": "٢ن",
+              "arz": "٢ن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "n+1",
+              "ar": "ن+١",
+              "arz": "ن+١"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "c"
+        ],
+        "explanation": {
+          "en": "The powers of a run from n down to zero, so the count of terms is n+1.",
+          "ar": "أسس أ تجري من ن إلى الصفر، فعدد الحدود ن+١.",
+          "arz": "أسس أ بتمشي من ن للصفر، فعدد الحدود ن+١."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the coefficient of x^3 y in the expansion of (2x+3y)^4.",
+          "ar": "أوجد معامل س^3 ص في مفكوك (٢س+٣ص)^4.",
+          "arz": "هات معامل س تكعيب في ص في مفكوك (٢س+٣ص) أس ٤."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "96",
+              "ar": "٩٦",
+              "arz": "٩٦"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "24",
+              "ar": "٢٤",
+              "arz": "٢٤"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "216",
+              "ar": "٢١٦",
+              "arz": "٢١٦"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The term with y to the first power has r = 1: four choose one, times 2 cubed, times 3, which is 4 times 8 times 3 and equals 96. Forgetting to raise the coefficients gives 24, and swapping the exponents of 2x and 3y gives 216.",
+          "ar": "الحد الذي أُس ص فيه ١ يأتي عند ر = ١: توافيق ٤ مأخوذة ١ في ٢ تكعيب في ٣، أي ٤ × ٨ × ٣ = ٩٦. وإهمال رفع المعاملات يعطي ٢٤، وتبديل الأسين بين ٢س و٣ص يعطي ٢١٦.",
+          "arz": "الحد اللي أس ص فيه ١ بييجي عند ر = ١: توافيق ٤ مأخوذة ١ في ٢ تكعيب في ٣، يعني ٤ × ٨ × ٣ = ٩٦. ولو نسيت ترفع المعاملات هتطلع ٢٤، ولو بدلت الأسس بين ٢س و٣ص هتطلع ٢١٦."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the expansion of (x-2)^5, which terms carry a minus sign?",
+          "ar": "في مفكوك (س − ٢)^5، أي الحدود تحمل إشارة سالبة؟",
+          "arz": "في مفكوك (س − ٢) أس ٥، أنهي حدود بتاخد إشارة سالبة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The terms in which the exponent of 2 is odd",
+              "ar": "الحدود التي أُس ٢ فيها فردي",
+              "arz": "الحدود اللي أس ٢ فيها فردي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "All the terms",
+              "ar": "كل الحدود",
+              "arz": "كل الحدود"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "No term, because a power of a difference stays positive",
+              "ar": "لا حد منها، لأن قوة الفرق تبقى موجبة",
+              "arz": "ولا حد، لأن قوة الفرق بتفضل موجبة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The expansion is the same as for a sum, with b replaced by minus 2, so each term picks up a factor of minus one raised to the exponent of 2. Odd exponents give negative terms and even exponents give positive ones.",
+          "ar": "المفكوك هو نفسه مفكوك المجموع مع تعويض ب بـ (−٢)، فيأخذ كل حد عامل (−١) مرفوعًا لأُس ٢. فالأسس الفردية تعطي حدودًا سالبة والأسس الزوجية تعطي حدودًا موجبة.",
+          "arz": "المفكوك زي مفكوك المجموع بالظبط بس ب بـ (−٢)، فكل حد بياخد عامل (−١) مرفوع لأس ٢. الأسس الفردية بتدي حدود سالبة والزوجية بتدي موجبة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u1.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u1.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the expansion of (a+b)^n, which expression is the term of rank r+1?",
+          "ar": "في مفكوك (أ+ب)^ن، أي مقدار يعبّر عن الحد الذي رتبته ر+١؟",
+          "arz": "في مفكوك (أ+ب) أس ن، أنهي مقدار بيوصف الحد اللي رتبته ر+١؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "nCr a^(n-r) b^r",
+              "ar": "ن ق ر أ^(ن−ر) ب^ر",
+              "arz": "ن ق ر أ^(ن−ر) ب^ر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "nCr a^r b^(n-r)",
+              "ar": "ن ق ر أ^ر ب^(ن−ر)",
+              "arz": "ن ق ر أ^ر ب^(ن−ر)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "rCn a^(n-r) b^r",
+              "ar": "ر ق ن أ^(ن−ر) ب^ر",
+              "arz": "ر ق ن أ^(ن−ر) ب^ر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The exponent of the first part falls as the rank rises, so the term of rank r+1 carries a to the power n-r and b to the power r, with the combination of n taken r.",
+          "ar": "أُس الجزء الأول ينقص بارتفاع الرتبة، فالحد الذي رتبته ر+١ يحمل أ أس (ن − ر) وب أس ر، مع توافيق ن مأخوذة ر.",
+          "arz": "أس الجزء الأول بينقص كل ما الرتبة تعلى، فالحد اللي رتبته ر+١ شايل أ أس (ن − ر) وب أس ر، مع توافيق ن مأخوذة ر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the term free of x in the expansion of (2x - 1/(2x))^8.",
+          "ar": "أوجد الحد الخالي من س في مفكوك (٢س − ١/(٢س))^8.",
+          "arz": "هات الحد الخالي من س في مفكوك (٢س − ١/(٢س)) أس ٨."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "70",
+              "ar": "٧٠",
+              "arz": "٧٠"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "448",
+              "ar": "٤٤٨",
+              "arz": "٤٤٨"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1120",
+              "ar": "١١٢٠",
+              "arz": "١١٢٠"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The collected exponent is 8-2r, so r = 4, and the coefficient is eight choose four with the powers of 2 cancelling, which is 70. The value 448 is the coefficient of x^4, which comes from r = 2, and 1120 comes from multiplying by 2 to the fourth when the two powers of 2 cancel.",
+          "ar": "الأُس المجموع ٨ − ٢ر، فـ ر = ٤، والمعامل توافيق ٨ مأخوذة ٤ بعد اختصار قوى ٢، أي ٧٠. والقيمة ٤٤٨ هي معامل س^4 وتأتي من ر = ٢، و١١٢٠ تأتي من الضرب في ٢ أس ٤ مع أن قوتي ٢ تختصران.",
+          "arz": "الأس المجموع ٨ − ٢ر، يعني ر = ٤، والمعامل توافيق ٨ مأخوذة ٤ بعد ما قوى ٢ تختصر، يعني ٧٠. والقيمة ٤٤٨ دي معامل س^4 وبتيجي من ر = ٢، و١١٢٠ بتيجي من الضرب في ٢ أس ٤ مع إن قوتي ٢ بيختصروا."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Does the expansion of (x^2 + 1/x)^6 contain a term in x^6?",
+          "ar": "هل يحتوي مفكوك (س^2 + ١/س)^6 على حد يشتمل على س^6؟",
+          "arz": "مفكوك (س^2 + ١/س) أس ٦ فيه حد فيه س^6 ولا لأ؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Yes, and its coefficient is 15",
+              "ar": "نعم، ومعامله ١٥",
+              "arz": "أيوه، ومعامله ١٥"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "No, because 6 is not a multiple of 3",
+              "ar": "لا، لأن ٦ ليست من مضاعفات ٣",
+              "arz": "لأ، لأن ٦ مش من مضاعفات ٣"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Yes, and its coefficient is 20",
+              "ar": "نعم، ومعامله ٢٠",
+              "arz": "أيوه، ومعامله ٢٠"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The collected exponent is 12-3r, and setting it to 6 gives r = 2, a whole number, so the term exists. Its coefficient is six choose two, which is 15.",
+          "ar": "الأُس المجموع ١٢ − ٣ر، ومساواته بـ ٦ تعطي ر = ٢ وهو عدد صحيح، فالحد موجود. ومعامله توافيق ٦ مأخوذة ٢ أي ١٥.",
+          "arz": "الأس المجموع ١٢ − ٣ر، ولو ساويتها بـ ٦ تطلع ر = ٢ وهو عدد صحيح، يبقى الحد موجود. ومعامله توافيق ٦ مأخوذة ٢ يعني ١٥."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u1.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u1.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the expansion of (a+b)^n, the ratio of the term of rank r+1 to the term of rank r equals which expression?",
+          "ar": "في مفكوك (أ+ب)^ن، النسبة بين الحد الذي رتبته ر+١ والحد الذي رتبته ر تساوي أي مقدار؟",
+          "arz": "في مفكوك (أ+ب) أس ن، النسبة بين الحد اللي رتبته ر+١ والحد اللي رتبته ر بتساوي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(n-r+1)/r multiplied by b/a",
+              "ar": "(ن − ر + ١)/ر مضروبًا في ب/أ",
+              "arz": "(ن − ر + ١)/ر مضروب في ب/أ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "r/(n-r+1) multiplied by b/a",
+              "ar": "ر/(ن − ر + ١) مضروبًا في ب/أ",
+              "arz": "ر/(ن − ر + ١) مضروب في ب/أ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(n-r)/r multiplied by b/a",
+              "ar": "(ن − ر)/ر مضروبًا في ب/أ",
+              "arz": "(ن − ر)/ر مضروب في ب/أ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The combinations divide to leave n-r+1 over r, and the two parts of the binomial contribute b over a, because the later term carries one more power of b and one less of a.",
+          "ar": "قسمة التوافيق تترك (ن − ر + ١)/ر، ويشارك جزآ ذات الحدين بـ ب/أ، لأن الحد اللاحق يحمل قوة أكبر من ب وقوة أقل من أ.",
+          "arz": "قسمة التوافيق بتسيب (ن − ر + ١)/ر، وجزأي ذات الحدين بيدوا ب/أ، لأن الحد اللي بعديه شايل قوة أكبر من ب وقوة أقل من أ."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In the expansion of (x+2y)^12, find the ratio of the third term to the second.",
+          "ar": "في مفكوك (س+٢ص)^12، أوجد نسبة الحد الثالث إلى الحد الثاني.",
+          "arz": "في مفكوك (س+٢ص) أس ١٢، هات نسبة الحد التالت للحد التاني."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "11y/x",
+              "ar": "١١ص/س",
+              "arz": "١١ص/س"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "22y/x",
+              "ar": "٢٢ص/س",
+              "arz": "٢٢ص/س"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "11y/(2x)",
+              "ar": "١١ص/(٢س)",
+              "arz": "١١ص/(٢س)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The factor is (12-2+1)/2, which is 11/2, and the ratio of the two parts is 2y/x, so the product is 11y/x. Squaring the 2 gives 22y/x, and dropping one of the twos gives 11y/(2x).",
+          "ar": "العامل (١٢ − ٢ + ١)/٢ يساوي ١١/٢، ونسبة الجزأين ٢ص/س، فالحاصل ١١ص/س. وتربيع الـ ٢ يعطي ٢٢ص/س، وإسقاط أحد الـ ٢ يعطي ١١ص/(٢س).",
+          "arz": "العامل (١٢ − ٢ + ١)/٢ بيساوي ١١/٢، ونسبة الجزأين ٢ص/س، فالحاصل ١١ص/س. ولو ربعت الـ ٢ هتطلع ٢٢ص/س، ولو شلت واحد من الـ ٢ هتطلع ١١ص/(٢س)."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Three consecutive coefficients in the expansion of (1+x)^n are 7, 21 and 35. Find n.",
+          "ar": "ثلاثة معاملات متتالية في مفكوك (١+س)^ن هي ٧ و٢١ و٣٥. أوجد ن.",
+          "arz": "تلات معاملات ورا بعض في مفكوك (١+س) أس ن هما ٧ و٢١ و٣٥. هات ن."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "7",
+              "ar": "٧",
+              "arz": "٧"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6",
+              "ar": "٦",
+              "arz": "٦"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "8",
+              "ar": "٨",
+              "arz": "٨"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The ratio 21/7 equals 3, and the ratio of consecutive coefficients is (n-r)/(r+1), so with r = 1 the equation gives n = 7. The next ratio, 35/21 = 5/3, agrees with n = 7.",
+          "ar": "النسبة ٢١/٧ تساوي ٣، ونسبة معاملين متتاليين هي (ن − ر)/(ر + ١)، فبـ ر = ١ تعطي المعادلة ن = ٧. والنسبة التالية ٣٥/٢١ = ٥/٣ توافق ن = ٧.",
+          "arz": "النسبة ٢١/٧ بتساوي ٣، ونسبة معاملين ورا بعض هي (ن − ر)/(ر + ١)، فبـ ر = ١ المعادلة بتدي ن = ٧. والنسبة اللي بعدها ٣٥/٢١ = ٥/٣ بتوافق ن = ٧."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u2.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u2.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For the number -1 plus root three times i, what are the modulus and the principal amplitude?",
+          "ar": "للعدد (−١ + √٣ ت)، ما المقياس والسعة الأساسية؟",
+          "arz": "للعدد (−١ + √٣ ت)، المقياس والسعة الأساسية كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2 and 2π/3",
+              "ar": "٢ و٢π/٣",
+              "arz": "٢ و٢π/٣"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2 and π/3",
+              "ar": "٢ وπ/٣",
+              "arz": "٢ وπ/٣"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4 and 2π/3",
+              "ar": "٤ و٢π/٣",
+              "arz": "٤ و٢π/٣"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The modulus is the square root of one plus three, which is two. The point is in the second quadrant, so the amplitude is pi minus pi over three, which is two pi over three. Reading pi over three comes from ignoring the quadrant, and four comes from forgetting the square root.",
+          "ar": "المقياس جذر (١ + ٣) = ٢. والنقطة في الربع الثاني، فالسعة π − π/٣ = ٢π/٣. وقراءة π/٣ تأتي من إهمال الربع، و٤ من إهمال الجذر.",
+          "arz": "المقياس جذر (١ + ٣) يعني ٢. والنقطة في الربع التاني، فالسعة π − π/٣ = ٢π/٣. وقراءة π/٣ بتيجي من إهمال الربع، و٤ من إهمال الجذر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Multiply 2(cos 40 + i sin 40) by 3(cos 110 + i sin 110).",
+          "ar": "اضرب ٢(جتا ٤٠ + ت جا ٤٠) في ٣(جتا ١١٠ + ت جا ١١٠).",
+          "arz": "اضرب ٢(جتا ٤٠ + ت جا ٤٠) في ٣(جتا ١١٠ + ت جا ١١٠)."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "6(cos 150 + i sin 150)",
+              "ar": "٦(جتا ١٥٠ + ت جا ١٥٠)",
+              "arz": "٦(جتا ١٥٠ + ت جا ١٥٠)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "6(cos 70 + i sin 70)",
+              "ar": "٦(جتا ٧٠ + ت جا ٧٠)",
+              "arz": "٦(جتا ٧٠ + ت جا ٧٠)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "5(cos 150 + i sin 150)",
+              "ar": "٥(جتا ١٥٠ + ت جا ١٥٠)",
+              "arz": "٥(جتا ١٥٠ + ت جا ١٥٠)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "In the trigonometric form the moduli multiply, giving six, and the amplitudes add, giving one hundred and fifty degrees. Subtracting the amplitudes instead of adding gives seventy, and adding the moduli instead of multiplying gives five.",
+          "ar": "في الصورة المثلثية تُضرب المقاييس فنحصل على ٦، وتُجمع السعات فنحصل على ١٥٠°. وطرح السعتين بدل جمعهما يعطي ٧٠، وجمع المقياسين بدل ضربهما يعطي ٥.",
+          "arz": "في الصورة المثلثية المقاييس بتتضرب فبيطلع ٦، والسعات بتتجمع فبيطلع ١٥٠°. ولو طرحت السعتين بدل ما تجمعهم هتطلع ٧٠، ولو جمعت المقياسين بدل ما تضربهم هتطلع ٥."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the principal amplitude of the number -1 - i?",
+          "ar": "ما السعة الأساسية للعدد (−١ − ت)؟",
+          "arz": "السعة الأساسية للعدد (−١ − ت) كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "-3π/4",
+              "ar": "−٣π/٤",
+              "arz": "−٣π/٤"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "π/4",
+              "ar": "π/٤",
+              "arz": "π/٤"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "5π/4",
+              "ar": "٥π/٤",
+              "arz": "٥π/٤"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The point is in the third quadrant, on the bisector, so the amplitude is minus three pi over four. Reading pi over four uses the tangent without the quadrant, and five pi over four is a correct amplitude of the same number but outside the principal range.",
+          "ar": "النقطة في الربع الثالث وعلى منصفه، فالسعة −٣π/٤. وقراءة π/٤ تستخدم الظل دون الربع، و٥π/٤ سعة صحيحة للعدد نفسه لكنها خارج المدى الأساسي.",
+          "arz": "النقطة في الربع التالت وعلى منصفه، فالسعة −٣π/٤. وقراءة π/٤ بتستخدم الظل من غير الربع، و٥π/٤ سعة صح لنفس العدد بس بره المدى الأساسي."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u2.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u2.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For a positive integer n, (cos A + i sin A)^n equals which expression?",
+          "ar": "لعدد صحيح موجب ن، فإن (جتا أ + ت جا أ)^ن تساوي أي مقدار؟",
+          "arz": "لعدد صحيح موجب ن، (جتا أ + ت جا أ) أس ن بتساوي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "cos nA + i sin nA",
+              "ar": "جتا ن أ + ت جا ن أ",
+              "arz": "جتا ن أ + ت جا ن أ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "n(cos A + i sin A)",
+              "ar": "ن(جتا أ + ت جا أ)",
+              "arz": "ن(جتا أ + ت جا أ)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "cos A^n + i sin A^n",
+              "ar": "جتا أ^ن + ت جا أ^ن",
+              "arz": "جتا أ^ن + ت جا أ^ن"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The theorem multiplies the angle by the exponent and leaves the bracket of modulus one alone, which is the whole statement of de Moivre.",
+          "ar": "تضرب النظرية الزاوية في الأُس وتترك قوس المقياس الواحد كما هو، وهذا هو نص ديموافر كله.",
+          "arz": "النظرية بتضرب الزاوية في الأس وبتسيب قوس المقياس الواحد زي ما هو، وده نص ديموافر كله."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the value of (1 - i)^8.",
+          "ar": "أوجد قيمة (١ − ت)^8.",
+          "arz": "هات قيمة (١ − ت) أس ٨."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "16",
+              "ar": "١٦",
+              "arz": "١٦"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "16i",
+              "ar": "١٦ت",
+              "arz": "١٦ت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "-16",
+              "ar": "−١٦",
+              "arz": "−١٦"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The modulus is the square root of two and the amplitude is minus pi over four. The modulus to the eighth is sixteen and the angle becomes minus two whole turns, which points along the positive horizontal axis, so the value is sixteen. Keeping the angle as minus pi over four and writing sixteen i comes from forgetting the multiplication of the angle.",
+          "ar": "المقياس جذر ٢ والسعة −π/٤. والمقياس أس ٨ يساوي ١٦، والزاوية تصير دورتين كاملتين سالبتين أي على الاتجاه الموجب للمحور الأفقي، فالقيمة ١٦. وكتابة ١٦ت تأتي من إهمال ضرب الزاوية.",
+          "arz": "المقياس جذر ٢ والسعة −π/٤. والمقياس أس ٨ بيساوي ١٦، والزاوية بقت دورتين كاملتين سالبتين يعني على الاتجاه الموجب للمحور الأفقي، فالقيمة ١٦. وكتابة ١٦ت بتيجي من إهمال ضرب الزاوية."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Expressed in powers of cos A alone, cos 3A equals which expression?",
+          "ar": "بالصورة بدلالة قوى جتا أ وحدها، فإن جتا ٣أ تساوي أي مقدار؟",
+          "arz": "بدلالة قوى جتا أ لوحدها، جتا ٣أ بتساوي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4cos^3 A - 3cos A",
+              "ar": "٤جتا^3 أ − ٣جتا أ",
+              "arz": "٤جتا^3 أ − ٣جتا أ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3cos A - 4cos^3 A",
+              "ar": "٣جتا أ − ٤جتا^3 أ",
+              "arz": "٣جتا أ − ٤جتا^3 أ"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4cos^3 A + 3cos A",
+              "ar": "٤جتا^3 أ + ٣جتا أ",
+              "arz": "٤جتا^3 أ + ٣جتا أ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Expanding the cube of the bracket by de Moivre and comparing the real parts gives the cosine of three times the angle as four cosine cubed minus three cosine. Reversing the two terms changes the sign of the result, and adding the terms forgets that the middle step is a subtraction.",
+          "ar": "بفك تكعيب القوس بديموافر ومقارنة الجزأين الحقيقيين ينتج جيب تمام ثلاثة أمثال الزاوية على صورة أربعة جتا تكعيب ناقص ثلاثة جتا. وقلب الحدين يغير إشارة الناتج، وجمعهما ينسى أن الخطوة الوسطى طرح.",
+          "arz": "بفك تكعيب القوس بديموافر ومقارنة الجزأين الحقيقيين بيطلع جيب تمام تلاتة أمثال الزاوية على صورة أربعة جتا تكعيب ناقص تلاتة جتا. وقلب الحدين بيغير إشارة الناتج، وجمعهم بينسى إن الخطوة الوسطى طرح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u2.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u2.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What are the three cube roots of one?",
+          "ar": "ما الجذور التكعيبية الثلاثة للواحد؟",
+          "arz": "الجذور التكعيبية التلاتة للواحد إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1, and minus a half plus or minus root three over two times i",
+              "ar": "١، وسالب نصف زائد أو ناقص جذر ٣ على ٢ في ت",
+              "arz": "١، وسالب نص زائد أو ناقص جذر ٣ على ٢ في ت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1, and a half plus or minus root three over two times i",
+              "ar": "١، ونصف زائد أو ناقص جذر ٣ على ٢ في ت",
+              "arz": "١، ونص زائد أو ناقص جذر ٣ على ٢ في ت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "1, minus 1, and i",
+              "ar": "١، وسالب ١، وت",
+              "arz": "١، وسالب ١، وت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Dividing the three roots of unity by de Moivre gives one at angle zero and the other two at plus and minus two pi over three, whose real part is minus a half. Writing a plus a half puts the two roots outside the unit circle.",
+          "ar": "بقسمة جذور الواحد الثلاثة بديموافر نحصل على الواحد بزاوية صفر والآخرين بزاويتي زائد وناقص ٢π/٣، وجزؤهما الحقيقي سالب نصف. وكتابة زائد نصف تضع الجذرين خارج دائرة الوحدة.",
+          "arz": "بقسمة جذور الواحد التلاتة بديموافر بيطلع الواحد بزاوية صفر والاتنين التانيين بزاويتين زائد وناقص ٢π/٣، وجزؤهم الحقيقي سالب نص. وكتابة زائد نص بتحط الجذرين بره دايرة الوحدة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Simplify 1 + omega + omega^2 + ... up to omega^10.",
+          "ar": "بسّط ١ + ω + ω^2 + … حتى ω^10.",
+          "arz": "بسّط ١ + ω + ω تربيع + … لحد ω أس ١٠."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "-omega^2",
+              "ar": "−ω^2",
+              "arz": "−ω^2"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "omega",
+              "ar": "ω",
+              "arz": "ω"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0",
+              "ar": "صفر",
+              "arz": "صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The eleven terms hold three complete groups whose sum is zero, and the remaining two terms are omega to the ninth, which is one, and omega to the tenth, which is omega. So the total is one plus omega, and that equals minus omega squared because the three roots add to zero.",
+          "ar": "الحدود الأحد عشر تحتوي ثلاث مجموعات كاملة مجموعها صفر، والباقي حدان هما ω^9 = ١ وω^10 = ω. فالمجموع ١ + ω، ويساوي −ω^2 لأن الجذور الثلاثة مجموعها صفر.",
+          "arz": "الحدود الأحداشر فيهم تلات مجموعات كاملة مجموعهم صفر، والباقي حدين هما ω أس ٩ = ١ وω أس ١٠ = ω. فالمجموع ١ + ω، وبيساوي −ω تربيع لأن الجذور التلاتة مجموعهم صفر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the value of omega + omega squared?",
+          "ar": "ما قيمة ω + ω^2؟",
+          "arz": "قيمة ω + ω تربيع كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "-1",
+              "ar": "−١",
+              "arz": "−١"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1",
+              "ar": "١",
+              "arz": "١"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0",
+              "ar": "صفر",
+              "arz": "صفر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "One plus omega plus omega squared is zero, so omega plus omega squared is minus one. Answering one drops the root at one from the sum, and answering zero forgets that the root at one is there.",
+          "ar": "١ + ω + ω^2 = صفر، فـ ω + ω^2 = −١. والإجابة بـ ١ تُسقط الجذر الواحد من المجموع، والإجابة بصفر تنسى وجوده.",
+          "arz": "١ + ω + ω تربيع = صفر، يعني ω + ω تربيع = −١. والإجابة بـ ١ بتشيل الجذر الواحد من المجموع، والإجابة بصفر بتنسى وجوده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u3.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u3.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How is the distance between two points in space computed from their coordinates?",
+          "ar": "كيف يُحسب البعد بين نقطتين في الفراغ من إحداثياتهما؟",
+          "arz": "البعد بين نقطتين في الفراغ بيتحسب إزاي من إحداثياتهم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The square root of the sum of the squares of the three differences of the coordinates",
+              "ar": "الجذر التربيعي لمجموع مربعات فروق الإحداثيات الثلاثة",
+              "arz": "الجذر التربيعي لمجموع مربعات فروق الإحداثيات التلاتة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The sum of the three differences of the coordinates",
+              "ar": "مجموع فروق الإحداثيات الثلاثة",
+              "arz": "مجموع فروق الإحداثيات التلاتة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The square root of the sum of the squares of two differences, because the third is fixed",
+              "ar": "الجذر التربيعي لمجموع مربعي فرقين، لأن الفرق الثالث ثابت",
+              "arz": "الجذر التربيعي لمجموع مربعي فرقين، لأن الفرق التالت ثابت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The rule is Pythagoras applied twice, so all three differences enter and each is squared before they are added. A sum of differences without squares can be zero for two different points.",
+          "ar": "القاعدة هي فيثاغورس مطبقة مرتين، فتدخل الفروق الثلاثة كلها ويُربَّع كل فرق قبل الجمع. ومجموع الفروق دون تربيع قد يكون صفرًا لنقطتين مختلفتين.",
+          "arz": "القاعدة هي فيثاغورس مطبقة مرتين، فالفروق التلاتة كلها بتدخل وكل فرق بيتربع قبل الجمع. ومجموع الفروق من غير تربيع ممكن يبقى صفر لنقطتين مختلفتين."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the distance between the points (1, 2, 3) and (4, 6, 3).",
+          "ar": "أوجد البعد بين النقطتين (١، ٢، ٣) و(٤، ٦، ٣).",
+          "arz": "هات البعد بين النقطتين (١، ٢، ٣) و(٤، ٦، ٣)."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "5",
+              "ar": "٥",
+              "arz": "٥"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "25",
+              "ar": "٢٥",
+              "arz": "٢٥"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "7",
+              "ar": "٧",
+              "arz": "٧"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The three differences are three, four and zero, so the square of the distance is nine plus sixteen, which is twenty five, and the distance is five. Answering twenty five stops before the square root, and seven adds the differences instead of squaring them.",
+          "ar": "الفروق الثلاثة ٣ و٤ وصفر، فمربع البعد ٩ + ١٦ = ٢٥، والبعد ٥. والإجابة ٢٥ تتوقف قبل الجذر، و٧ تجمع الفروق دون تربيع.",
+          "arz": "الفروق التلاتة ٣ و٤ وصفر، فمربع البعد ٩ + ١٦ = ٢٥، والبعد ٥. والإجابة ٢٥ بتوقف قبل الجذر، و٧ بتجمع الفروق من غير تربيع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the midpoint of the segment joining (1, -2, 3) and (3, 4, -1).",
+          "ar": "أوجد منتصف القطعة الواصلة بين (١، −٢، ٣) و(٣، ٤، −١).",
+          "arz": "هات منتصف القطعة اللي بتوصل (١، −٢، ٣) و(٣، ٤، −١)."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(2, 1, 1)",
+              "ar": "(٢، ١، ١)",
+              "arz": "(٢، ١، ١)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "(4, 2, 2)",
+              "ar": "(٤، ٢، ٢)",
+              "arz": "(٤، ٢، ٢)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(2, 1, 2)",
+              "ar": "(٢، ١، ٢)",
+              "arz": "(٢، ١، ٢)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Each coordinate is the average of the two ends: two, one and one. The answer four, two, two forgets to divide by two, and the last one averages the third coordinate with the wrong pair.",
+          "ar": "كل إحداثي متوسط الطرفين: ٢ و١ و١. والإجابة ٤ و٢ و٢ تنسى القسمة على ٢، والأخيرة تأخذ متوسط الإحداثي الثالث من زوج خطأ.",
+          "arz": "كل إحداثي متوسط الطرفين: ٢ و١ و١. والإجابة ٤ و٢ و٢ بتنسى القسمة على ٢، والأخيرة بتاخد متوسط الإحداثي التالت من زوج غلط."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u3.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u3.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the norm of the vector whose components are x, y and z?",
+          "ar": "ما معيار المتجه الذي مركباته س وص وع؟",
+          "arz": "معيار المتجه اللي مركباته س وص وع كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The square root of the sum of the three squares",
+              "ar": "الجذر التربيعي لمجموع المربعات الثلاثة",
+              "arz": "الجذر التربيعي لمجموع المربعات التلاتة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The sum of the three components",
+              "ar": "مجموع المركبات الثلاث",
+              "arz": "مجموع المركبات التلاتة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The square root of the sum of the two squares in the horizontal plane",
+              "ar": "الجذر التربيعي لمجموع المربعين في المستوى الأفقي",
+              "arz": "الجذر التربيعي لمجموع المربعين في المستوى الأفقي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The norm is the distance from the origin to the point, so it is the square root of the sum of the three squares, and it is never negative.",
+          "ar": "المعيار هو بعد النقطة عن نقطة الأصل، فهو الجذر التربيعي لمجموع المربعات الثلاثة، ولا يكون سالبًا أبدًا.",
+          "arz": "المعيار هو بعد النقطة عن نقطة الأصل، فهو الجذر التربيعي لمجموع المربعات التلاتة، وعمره ما يبقى سالب."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the unit vector in the direction of the vector (2, -1, 2).",
+          "ar": "أوجد متجه الوحدة في اتجاه المتجه (٢، −١، ٢).",
+          "arz": "هات متجه الوحدة في اتجاه المتجه (٢، −١، ٢)."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(2/3, -1/3, 2/3)",
+              "ar": "(٢/٣، −١/٣، ٢/٣)",
+              "arz": "(٢/٣، −١/٣، ٢/٣)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "(2, -1, 2)",
+              "ar": "(٢، −١، ٢)",
+              "arz": "(٢، −١، ٢)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(1/3, -1/3, 1/3)",
+              "ar": "(١/٣، −١/٣، ١/٣)",
+              "arz": "(١/٣، −١/٣، ١/٣)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The norm is the square root of four plus one plus four, which is three, so each component is divided by three. Returning the vector itself leaves its norm at three, and dividing by three after replacing the first component with one gives the last answer.",
+          "ar": "المعيار جذر (٤ + ١ + ٤) = ٣، فتُقسم كل مركبة على ٣. وإرجاع المتجه نفسه يترك معياره ٣، والقسمة على ٣ بعد جعل المركبة الأولى واحدًا تعطي الإجابة الأخيرة.",
+          "arz": "المعيار جذر (٤ + ١ + ٤) = ٣، فكل مركبة بتتقسم على ٣. وإرجاع المتجه نفسه بيسيب معياره ٣، والقسمة على ٣ بعد ما تخلي المركبة الأولى واحد بتدي الإجابة الأخيرة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The point A is (1, 2, 3) and the point B is (4, 0, -1). What is the vector from A to B?",
+          "ar": "النقطة أ هي (١، ٢، ٣) والنقطة ب هي (٤، ٠، −١). ما المتجه من أ إلى ب؟",
+          "arz": "النقطة أ هي (١، ٢، ٣) والنقطة ب هي (٤، ٠، −١). المتجه من أ لـ ب إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(3, -2, -4)",
+              "ar": "(٣، −٢، −٤)",
+              "arz": "(٣، −٢، −٤)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "(-3, 2, 4)",
+              "ar": "(−٣، ٢، ٤)",
+              "arz": "(−٣، ٢، ٤)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(5, 2, 2)",
+              "ar": "(٥، ٢، ٢)",
+              "arz": "(٥، ٢، ٢)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The vector from A to B is B minus A, component by component, which gives three, minus two and minus four. The second answer reverses the order, and the third adds the coordinates instead of subtracting them.",
+          "ar": "المتجه من أ إلى ب هو ب ناقص أ مركبةً مركبة، فيعطي ٣ و−٢ و−٤. والإجابة الثانية تقلب الترتيب، والثالثة تجمع الإحداثيات بدل طرحها.",
+          "arz": "المتجه من أ لـ ب هو ب ناقص أ مركبة مركبة، فبيطلع ٣ و−٢ و−٤. والإجابة التانية بتقلب الترتيب، والتالتة بتجمع الإحداثيات بدل ما تطرحهم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u3.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u3.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In coordinates, the scalar product of two vectors is which of these?",
+          "ar": "في الإحداثيات، الضرب القياسي لمتجهين هو أي مما يأتي؟",
+          "arz": "في الإحداثيات، الضرب القياسي لمتجهين هو إيه من دول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The sum of the products of matching components",
+              "ar": "مجموع حواصل ضرب المركبات المتناظرة",
+              "arz": "مجموع حواصل ضرب المركبات المتناظرة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The determinant of the two vectors",
+              "ar": "محدد المتجهين",
+              "arz": "محدد المتجهين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The product of the two norms",
+              "ar": "حاصل ضرب المعيارين",
+              "arz": "حاصل ضرب المعيارين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The scalar product is the sum of the products of matching components, which equals the product of the norms times the cosine of the angle. The product of the norms alone is the value when the angle is zero, and the determinant belongs to the vector product.",
+          "ar": "الضرب القياسي مجموع حواصل ضرب المركبات المتناظرة، ويساوي حاصل ضرب المعيارين في جيب تمام الزاوية. وحاصل ضرب المعيارين وحده هو القيمة عندما تكون الزاوية صفرًا، والمحدد يخص الضرب الاتجاهي.",
+          "arz": "الضرب القياسي مجموع حواصل ضرب المركبات المتناظرة، وبيساوي حاصل ضرب المعيارين في جيب تمام الزاوية. وحاصل ضرب المعيارين لوحده هو القيمة لما الزاوية تبقى صفر، والمحدد بتاع الضرب الاتجاهي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the angle between the vectors (1, 0, 1) and (0, 1, 1).",
+          "ar": "أوجد الزاوية بين المتجهين (١، ٠، ١) و(٠، ١، ١).",
+          "arz": "هات الزاوية بين المتجهين (١، ٠، ١) و(٠، ١، ١)."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "60 degrees",
+              "ar": "٦٠°",
+              "arz": "٦٠°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "45 degrees",
+              "ar": "٤٥°",
+              "arz": "٤٥°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "90 degrees",
+              "ar": "٩٠°",
+              "arz": "٩٠°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The scalar product is one and each norm is the square root of two, so the cosine of the angle is a half and the angle is sixty degrees. Ninety degrees would need a zero scalar product, and forty five degrees would need a cosine of root two over two.",
+          "ar": "الضرب القياسي ١ وكل معيار جذر ٢، فجيب تمام الزاوية نصف والزاوية ٦٠°. و٩٠° تحتاج ضربًا قياسيًا صفرًا، و٤٥° تحتاج جيب تمام جذر ٢ على ٢.",
+          "arz": "الضرب القياسي ١ وكل معيار جذر ٢، فجيب تمام الزاوية نص والزاوية ٦٠°. و٩٠° عايزة ضرب قياسي صفر، و٤٥° عايزة جيب تمام جذر ٢ على ٢."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the vector product of a vector with itself?",
+          "ar": "ما الضرب الاتجاهي للمتجه في نفسه؟",
+          "arz": "الضرب الاتجاهي للمتجه في نفسه بيساوي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The zero vector",
+              "ar": "المتجه الصفري",
+              "arz": "المتجه الصفري"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The square of its norm",
+              "ar": "مربع معياره",
+              "arz": "مربع معياره"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The unit vector in its direction",
+              "ar": "متجه الوحدة في اتجاهه",
+              "arz": "متجه الوحدة في اتجاهه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The angle between a vector and itself is zero, so the sine is zero and the product is the zero vector. The square of the norm is what the scalar product of the vector with itself gives.",
+          "ar": "الزاوية بين المتجه ونفسه صفر، فالجيب صفر والضرب هو المتجه الصفري. ومربع المعيار هو ناتج الضرب القياسي للمتجه في نفسه.",
+          "arz": "الزاوية بين المتجه ونفسه صفر، فالجيب صفر والضرب هو المتجه الصفري. ومربع المعيار هو ناتج الضرب القياسي للمتجه في نفسه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u4.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u4.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A line passes through the point with coordinates (x1, y1, z1) and has direction ratios a, b and c. Which is its cartesian form?",
+          "ar": "مستقيم يمر بالنقطة (س١، ص١، ع١) ونسب اتجاهه أ و ب و جـ. ما صورته الإحداثية؟",
+          "arz": "مستقيم بيمر بالنقطة (س١، ص١، ع١) ونسب اتجاهه أ و ب و جـ. صورته الإحداثية إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(x-x1)/a = (y-y1)/b = (z-z1)/c",
+              "ar": "(س − س١)/أ = (ص − ص١)/ب = (ع − ع١)/جـ",
+              "arz": "(س − س١)/أ = (ص − ص١)/ب = (ع − ع١)/جـ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "a(x-x1) = b(y-y1) = c(z-z1)",
+              "ar": "أ(س − س١) = ب(ص − ص١) = جـ(ع − ع١)",
+              "arz": "أ(س − س١) = ب(ص − ص١) = جـ(ع − ع١)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a x + b y + c z = 0",
+              "ar": "أ س + ب ص + جـ ع = ٠",
+              "arz": "أ س + ب ص + جـ ع = ٠"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The cartesian form divides each coordinate difference by the matching direction ratio, because the parameter has the same value in the three parametric equations. Multiplying instead of dividing describes a plane through the point, and the last form is a plane through the origin.",
+          "ar": "الصورة الإحداثية تقسم كل فرق إحداثي على نسبة الاتجاه المقابلة، لأن البارامتر له القيمة نفسها في المعادلات البارامترية الثلاث. والضرب بدل القسمة يصف مستوى يمر بالنقطة، والصورة الأخيرة مستوى يمر بنقطة الأصل.",
+          "arz": "الصورة الإحداثية بتقسم كل فرق إحداثي على نسبة الاتجاه المقابلة، لأن البارامتر ليه نفس القيمة في المعادلات البارامترية التلاتة. والضرب بدل القسمة بيوصف مستوى بيمر بالنقطة، والصورة الأخيرة مستوى بيمر بنقطة الأصل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the angle between two lines whose direction vectors are (2, 1, 2) and (1, 2, -2).",
+          "ar": "أوجد الزاوية بين مستقيمين متجهّا اتجاههما (٢، ١، ٢) و(١، ٢، −٢).",
+          "arz": "هات الزاوية بين مستقيمين متجهي اتجاههم (٢، ١، ٢) و(١، ٢، −٢)."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "90 degrees",
+              "ar": "٩٠°",
+              "arz": "٩٠°"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "45 degrees",
+              "ar": "٤٥°",
+              "arz": "٤٥°"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "60 degrees",
+              "ar": "٦٠°",
+              "arz": "٦٠°"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The scalar product is two plus two minus four, which is zero, so the cosine of the angle is zero and the lines are perpendicular. Reading the answer as sixty degrees comes from dividing the scalar product by the wrong product of norms.",
+          "ar": "الضرب القياسي ٢ + ٢ − ٤ = صفر، فجيب تمام الزاوية صفر والمستقيمان متعامدان. وقراءة الإجابة ٦٠° تأتي من قسمة الضرب القياسي على حاصل ضرب خطأ للمعيارين.",
+          "arz": "الضرب القياسي ٢ + ٢ − ٤ = صفر، فجيب تمام الزاوية صفر والمستقيمين متعامدين. وقراءة الإجابة ٦٠° بتيجي من قسمة الضرب القياسي على حاصل ضرب غلط للمعيارين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which triple is a direction vector of the line (x-1)/2 = (y+3)/(-1) = z/4?",
+          "ar": "أي ثلاثي يمثل متجه اتجاه للمستقيم (س − ١)/٢ = (ص + ٣)/(−١) = ع/٤؟",
+          "arz": "أنهي تلاتي متجه اتجاه للمستقيم (س − ١)/٢ = (ص + ٣)/(−١) = ع/٤؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "(2, -1, 4)",
+              "ar": "(٢، −١، ٤)",
+              "arz": "(٢، −١، ٤)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "(2, 1, 4)",
+              "ar": "(٢، ١، ٤)",
+              "arz": "(٢، ١، ٤)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(1, -3, 0)",
+              "ar": "(١، −٣، ٠)",
+              "arz": "(١، −٣، ٠)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The direction ratios are the three denominators, with their signs, so the triple is two, minus one and four. The second answer loses the minus sign of the second denominator, and the third is the point the line passes through.",
+          "ar": "نسب الاتجاه هي المقامات الثلاثة بإشاراتها، فالثلاثي ٢ و−١ و٤. والإجابة الثانية تضيع إشارة المقام الثاني، والثالثة هي النقطة التي يمر بها المستقيم.",
+          "arz": "نسب الاتجاه هي المقامات التلاتة بإشاراتها، فالتلاتي ٢ و−١ و٤. والإجابة التانية بتضيع إشارة المقام التاني، والتالتة هي النقطة اللي المستقيم بيمر بيها."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u4.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u4.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the general equation of a plane look like?",
+          "ar": "كيف تبدو المعادلة العامة للمستوى؟",
+          "arz": "المعادلة العامة للمستوى شكلها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "a x + b y + c z + d = 0, where a, b and c are the components of a normal to the plane",
+              "ar": "أ س + ب ص + جـ ع + د = ٠، حيث أ و ب و جـ مركبات عمودي على المستوى",
+              "arz": "أ س + ب ص + جـ ع + د = ٠، والمقصود إن أ و ب و جـ مركبات عمودي على المستوى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x/a + y/b + z/c = 1, where a, b and c are the components of a normal",
+              "ar": "س/أ + ص/ب + ع/جـ = ١، حيث أ و ب و جـ مركبات عمودي",
+              "arz": "س/أ + ص/ب + ع/جـ = ١، والمقصود إن أ و ب و جـ مركبات عمودي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "a x + b y + c z + d = 0, where a, b and c are the direction ratios of a line in the plane",
+              "ar": "أ س + ب ص + جـ ع + د = ٠، حيث أ و ب و جـ نسب اتجاه مستقيم في المستوى",
+              "arz": "أ س + ب ص + جـ ع + د = ٠، والمقصود إن أ و ب و جـ نسب اتجاه مستقيم في المستوى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The coefficients in the general equation are the components of the normal, which is what makes the equation describe a plane. The intercept form is a special case of it, and direction ratios of a line lying in the plane belong to the plane, not to its normal.",
+          "ar": "المعاملات في المعادلة العامة هي مركبات العمودي، وهذا ما يجعل المعادلة تصف مستوى. وصورة الأجزاء المقطوعة حالة خاصة منها، ونسب اتجاه مستقيم واقع في المستوى تخص المستوى لا عموديه.",
+          "arz": "المعاملات في المعادلة العامة هي مركبات العمودي، وده اللي بيخلي المعادلة توصف مستوى. وصورة الأجزاء المقطوعة حالة خاصة منها، ونسب اتجاه مستقيم واقع في المستوى بتخص المستوى مش عموديه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the perpendicular distance from the point (1, 2, 3) to the plane 2x + 2y + z - 6 = 0.",
+          "ar": "أوجد البعد العمودي من النقطة (١، ٢، ٣) إلى المستوى ٢س + ٢ص + ع − ٦ = ٠.",
+          "arz": "هات البعد العمودي من النقطة (١، ٢، ٣) للمستوى ٢س + ٢ص + ع − ٦ = ٠."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "1",
+              "ar": "١",
+              "arz": "١"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3",
+              "ar": "٣",
+              "arz": "٣"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "5",
+              "ar": "٥",
+              "arz": "٥"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Substituting the point gives two plus four plus three minus six, which is three, and the norm of the normal is three, so the distance is one. Answering three forgets to divide by the norm, and five substitutes the coordinates without the coefficient of z.",
+          "ar": "التعويض بالنقطة يعطي ٢ + ٤ + ٣ − ٦ = ٣، ومعيار العمودي ٣، فالبعد ١. والإجابة ٣ تنسى القسمة على المعيار، و٥ تعوّض الإحداثيات دون معامل ع.",
+          "arz": "التعويض بالنقطة بيدي ٢ + ٤ + ٣ − ٦ = ٣، ومعيار العمودي ٣، فالبعد ١. والإجابة ٣ بتنسى القسمة على المعيار، و٥ بتعوّض الإحداثيات من غير معامل ع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A plane passes through the point (1, 0, 0) and has the normal (2, -1, 3). Which is its equation?",
+          "ar": "مستوى يمر بالنقطة (١، ٠، ٠) وعموديه (٢، −١، ٣). ما معادلته؟",
+          "arz": "مستوى بيمر بالنقطة (١، ٠، ٠) وعموديه (٢، −١، ٣). معادلته إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2x - y + 3z = 2",
+              "ar": "٢س − ص + ٣ع = ٢",
+              "arz": "٢س − ص + ٣ع = ٢"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2x - y + 3z = 0",
+              "ar": "٢س − ص + ٣ع = ٠",
+              "arz": "٢س − ص + ٣ع = ٠"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2x + y + 3z = 2",
+              "ar": "٢س + ص + ٣ع = ٢",
+              "arz": "٢س + ص + ٣ع = ٢"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Substituting the point into the left side gives two, so the constant is two. Setting the right side to zero is the plane through the origin with the same normal, and the third answer changes the sign of the coefficient of y.",
+          "ar": "التعويض بالنقطة في الطرف الأيسر يعطي ٢، فالثابت ٢. وجعل الطرف الأيمن صفرًا هو المستوى المار بنقطة الأصل بالعمودي نفسه، والإجابة الثالثة تغير إشارة معامل ص.",
+          "arz": "التعويض بالنقطة في الطرف الشمال بيدي ٢، فالثابت ٢. وخلي الطرف اليمين صفر ده المستوى اللي بيمر بنقطة الأصل بنفس العمودي، والإجابة التالتة بتغير إشارة معامل ص."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u5.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u5.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of tan x?",
+          "ar": "ما مشتقة ظا س؟",
+          "arz": "مشتقة ظا س إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "sec squared x",
+              "ar": "قا^2 س",
+              "arz": "قا تربيع س"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "sec x tan x",
+              "ar": "قا س ظا س",
+              "arz": "قا س ظا س"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "minus csc squared x",
+              "ar": "سالب قتا^2 س",
+              "arz": "سالب قتا تربيع س"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative of the tangent is the square of the secant, which is the first row of the printed table. The second answer is the derivative of the secant, and the third belongs to the cotangent.",
+          "ar": "مشتقة الظل هي مربع القا، وهي الصف الأول في الجدول المطبوع. والإجابة الثانية مشتقة القا، والثالثة تخص الظتا.",
+          "arz": "مشتقة الظل هي مربع القا، وهي الصف الأول في الجدول المطبوع. والإجابة التانية مشتقة القا، والتالتة بتخص الظتا."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the integral of csc squared x with respect to x.",
+          "ar": "أوجد تكامل قتا^2 س بالنسبة إلى س.",
+          "arz": "هات تكامل قتا تربيع س بالنسبة لـ س."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "minus cot x plus a constant",
+              "ar": "سالب ظتا س + ث",
+              "arz": "سالب ظتا س + ث"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "cot x plus a constant",
+              "ar": "ظتا س + ث",
+              "arz": "ظتا س + ث"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "minus csc x plus a constant",
+              "ar": "سالب قتا س + ث",
+              "arz": "سالب قتا س + ث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative of the cotangent is minus csc squared, so the integral of csc squared is minus cot. Dropping the minus sign is the slip the sign warning is there for, and minus csc is the integral of csc times cot.",
+          "ar": "مشتقة الظتا هي سالب قتا^2، فتكامل قتا^2 هو سالب ظتا. وإسقاط الإشارة السالبة هو الزلة التي من أجلها التحذير، وسالب قتا هي تكامل قتا في ظتا.",
+          "arz": "مشتقة الظتا هي سالب قتا تربيع، فتكامل قتا تربيع هو سالب ظتا. وإسقاط الإشارة السالبة هو الغلط اللي عشانه التحذير، وسالب قتا هي تكامل قتا في ظتا."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of sec x?",
+          "ar": "ما مشتقة قا س؟",
+          "arz": "مشتقة قا س إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "sec x tan x",
+              "ar": "قا س ظا س",
+              "arz": "قا س ظا س"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "minus sec x tan x",
+              "ar": "سالب قا س ظا س",
+              "arz": "سالب قا س ظا س"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "sec squared x",
+              "ar": "قا^2 س",
+              "arz": "قا تربيع س"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative of the secant is positive, secant times tangent. The minus sign belongs to the cosecant, which is where the two functions stop being symmetric, and sec squared is the derivative of the tangent.",
+          "ar": "مشتقة القا موجبة وهي قا في ظا. والإشارة السالبة تخص القتا، وهنا يتوقف تماثل الدالتين، وقا^2 هي مشتقة الظل.",
+          "arz": "مشتقة القا موجبة وهي قا في ظا. والإشارة السالبة بتخص القتا، وهنا بيقف تماثل الدالتين، وقا تربيع هي مشتقة الظل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u6.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In parametric equations, how is the derivative of y with respect to x found?",
+          "ar": "في المعادلات البارامترية، كيف تُوجد مشتقة ص بالنسبة إلى س؟",
+          "arz": "في المعادلات البارامترية، مشتقة ص بالنسبة لـ س بتتجاب إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The derivative of y with respect to the parameter divided by the derivative of x with respect to the parameter",
+              "ar": "مشتقة ص بالنسبة إلى البارامتر مقسومة على مشتقة س بالنسبة إلى البارامتر",
+              "arz": "مشتقة ص بالنسبة للبارامتر مقسومة على مشتقة س بالنسبة للبارامتر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The derivative of x with respect to the parameter divided by the derivative of y with respect to the parameter",
+              "ar": "مشتقة س بالنسبة إلى البارامتر مقسومة على مشتقة ص بالنسبة إلى البارامتر",
+              "arz": "مشتقة س بالنسبة للبارامتر مقسومة على مشتقة ص بالنسبة للبارامتر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The product of the two derivatives with respect to the parameter",
+              "ar": "حاصل ضرب المشتقتين بالنسبة إلى البارامتر",
+              "arz": "حاصل ضرب المشتقتين بالنسبة للبارامتر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The slope is the change in y for a change in x, so the derivative of y is divided by the derivative of x, both taken with respect to the parameter. Reversing the division gives the reciprocal of the slope.",
+          "ar": "الميل هو تغير ص مقابل تغير س، فتُقسم مشتقة ص على مشتقة س وكلتاهما بالنسبة إلى البارامتر. وقلب القسمة يعطي مقلوب الميل.",
+          "arz": "الميل هو تغير ص مقابل تغير س، فبتتقسم مشتقة ص على مشتقة س والاتنين بالنسبة للبارامتر. وقلب القسمة بيدي مقلوب الميل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For the relation x squared plus y squared equals 25, what is the value of y dash at the point (3, 4)?",
+          "ar": "للعلاقة س^2 + ص^2 = ٢٥، ما قيمة ص´ عند النقطة (٣، ٤)؟",
+          "arz": "للعلاقة س تربيع + ص تربيع = ٢٥، ص´ عند النقطة (٣، ٤) بيساوي كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "-3/4",
+              "ar": "−٣/٤",
+              "arz": "−٣/٤"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "3/4",
+              "ar": "٣/٤",
+              "arz": "٣/٤"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "-4/3",
+              "ar": "−٤/٣",
+              "arz": "−٤/٣"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Differentiating both sides gives 2x plus 2y y dash equals zero, so y dash is minus x over y, which at (3, 4) is minus three quarters. Dropping the minus sign gives the positive value, and inverting the fraction gives the reciprocal.",
+          "ar": "اشتقاق الطرفين يعطي ٢س + ٢ص ص´ = ٠، فص´ = −س/ص، وعند (٣، ٤) تساوي −٣/٤. وإسقاط الإشارة يعطي القيمة الموجبة، وقلب الكسر يعطي المقلوب.",
+          "arz": "اشتقاق الطرفين بيدي ٢س + ٢ص ص´ = ٠، فص´ = −س/ص، وعند (٣، ٤) بتساوي −٣/٤. وإسقاط الإشارة بيدي القيمة الموجبة، وقلب الكسر بيدي المقلوب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For the parametric equations x = t squared and y = t cubed, what is the derivative of y with respect to x?",
+          "ar": "للمعادلتين البارامتريتين س = ع^2 وص = ع^3، ما مشتقة ص بالنسبة إلى س؟",
+          "arz": "للمعادلتين البارامتريتين س = ع تربيع وص = ع تكعيب، مشتقة ص بالنسبة لـ س إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3t/2",
+              "ar": "٣ع/٢",
+              "arz": "٣ع/٢"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "2/(3t)",
+              "ar": "٢/(٣ع)",
+              "arz": "٢/(٣ع)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "6t cubed",
+              "ar": "٦ع^3",
+              "arz": "٦ع تكعيب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative of y with respect to the parameter is 3t squared and the derivative of x is 2t, so the quotient is three t over two. The reciprocal is the second answer, and multiplying instead of dividing gives the third.",
+          "ar": "مشتقة ص بالنسبة إلى البارامتر ٣ع^2 ومشتقة س هي ٢ع، فالقسمة تعطي ٣ع/٢. والمقلوب هو الإجابة الثانية، والضرب بدل القسمة يعطي الثالثة.",
+          "arz": "مشتقة ص بالنسبة للبارامتر ٣ع تربيع ومشتقة س هي ٢ع، فالقسمة بتدي ٣ع/٢. والمقلوب هو الإجابة التانية، والضرب بدل القسمة بيدي التالتة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u6.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the second derivative of a function measure?",
+          "ar": "ماذا تقيس المشتقة الثانية للدالة؟",
+          "arz": "المشتقة التانية للدالة بتقيس إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "How the slope itself changes",
+              "ar": "كيف يتغير الميل نفسه",
+              "arz": "الميل نفسه بيتغير إزاي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The value of the function at a point",
+              "ar": "قيمة الدالة عند نقطة",
+              "arz": "قيمة الدالة عند نقطة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The reciprocal of the slope",
+              "ar": "مقلوب الميل",
+              "arz": "مقلوب الميل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The first derivative gives the slope and the second gives the rate at which that slope changes, which is what decides the direction of bending.",
+          "ar": "المشتقة الأولى تعطي الميل والثانية تعطي معدل تغير ذلك الميل، وهو ما يحدد اتجاه التحدب.",
+          "arz": "المشتقة الأولى بتدي الميل والتانية بتدي معدل تغير الميل ده، وهو اللي بيحدد اتجاه التحدب."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For the function y equals x to the fourth, what is the value of the second derivative at x equal to one?",
+          "ar": "للدالة ص = س^4، ما قيمة المشتقة الثانية عند س = ١؟",
+          "arz": "للدالة ص = س أس ٤، قيمة المشتقة التانية عند س = ١ كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "12",
+              "ar": "١٢",
+              "arz": "١٢"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "24",
+              "ar": "٢٤",
+              "arz": "٢٤"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4",
+              "ar": "٤",
+              "arz": "٤"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The first derivative is four x cubed and the second is twelve x squared, which at one is twelve. The value 24 comes from differentiating a fourth power twice and keeping the wrong coefficient, and 4 is the first derivative at one.",
+          "ar": "المشتقة الأولى ٤س^3 والثانية ١٢س^2، وعند س = ١ تساوي ١٢. والقيمة ٢٤ تأتي من خطأ في معامل الاشتقاق مرتين، و٤ هي المشتقة الأولى عند س = ١.",
+          "arz": "المشتقة الأولى ٤س تكعيب والتانية ١٢س تربيع، وعند س = ١ بتساوي ١٢. والقيمة ٢٤ بتيجي من غلط في معامل الاشتقاق مرتين، و٤ هي المشتقة الأولى عند س = ١."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "For the relation x squared plus y squared equals 25, what is the second derivative?",
+          "ar": "للعلاقة س^2 + ص^2 = ٢٥، ما المشتقة الثانية؟",
+          "arz": "للعلاقة س تربيع + ص تربيع = ٢٥، المشتقة التانية إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "minus 25 over y cubed",
+              "ar": "سالب ٢٥/ص^3",
+              "arz": "سالب ٢٥ على ص تكعيب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "minus x over y cubed",
+              "ar": "سالب س/ص^3",
+              "arz": "سالب س على ص تكعيب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "25 over y cubed",
+              "ar": "٢٥/ص^3",
+              "arz": "٢٥ على ص تكعيب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Differentiating y dash equals minus x over y once more and substituting x squared plus y squared equals 25 gives minus 25 over y cubed. Keeping the first derivative instead of differentiating gives the second answer, and losing the minus sign gives the third.",
+          "ar": "اشتقاق ص´ = −س/ص مرة أخرى والتعويض بـ س^2 + ص^2 = ٢٥ يعطي −٢٥/ص^3. والاحتفاظ بالمشتقة الأولى دون اشتقاق يعطي الإجابة الثانية، وإسقاط الإشارة يعطي الثالثة.",
+          "arz": "اشتقاق ص´ = −س/ص مرة تانية والتعويض بـ س تربيع + ص تربيع = ٢٥ بيدي سالب ٢٥ على ص تكعيب. والاحتفاظ بالمشتقة الأولى من غير اشتقاق بيدي الإجابة التانية، وإسقاط الإشارة بيدي التالتة."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u6.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of e to the x?",
+          "ar": "ما مشتقة هـ^س؟",
+          "arz": "مشتقة هـ أس س إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "e to the x",
+              "ar": "هـ^س",
+              "arz": "هـ أس س"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x times e to the x minus one",
+              "ar": "س في هـ^(س−١)",
+              "arz": "س في هـ أس (س−١)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "one over e to the x",
+              "ar": "١/هـ^س",
+              "arz": "١ على هـ أس س"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The exponential function is the function whose derivative is itself, which is the property the pages build the whole section on.",
+          "ar": "الدالة الأسية هي الدالة التي تساوي مشتقتها نفسها، وهذه هي الخاصية التي تبني عليها الصفحات القسم كله.",
+          "arz": "الدالة الأسية هي الدالة اللي مشتقتها نفسها، ودي الخاصية اللي الصفحات بتبني عليها القسم كله."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the derivative of e raised to the power two x plus one.",
+          "ar": "أوجد مشتقة هـ مرفوعة إلى (٢س + ١).",
+          "arz": "هات مشتقة هـ مرفوعة لـ (٢س + ١)."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2 e to the power two x plus one",
+              "ar": "٢هـ^(٢س+١)",
+              "arz": "٢هـ أس (٢س+١)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "e to the power two x plus one",
+              "ar": "هـ^(٢س+١)",
+              "arz": "هـ أس (٢س+١)"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "(2x+1) e to the power two x",
+              "ar": "(٢س+١)هـ^(٢س)",
+              "arz": "(٢س+١)هـ أس ٢س"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The outer derivative repeats the exponential and the chain rule multiplies by the derivative of the exponent, which is two. Dropping that factor is the usual slip, and the third answer differentiates the exponent as if it were a product rule term.",
+          "ar": "المشتقة الخارجية تعيد الدالة الأسية وقاعدة السلسلة تضرب في مشتقة الأُس وهي ٢. وإسقاط هذا العامل هو الزلة المعتادة، والإجابة الثالثة تشتق الأُس كأنه حد في قاعدة الضرب.",
+          "arz": "المشتقة الخارجية بتعيد الدالة الأسية وقاعدة السلسلة بتضرب في مشتقة الأس وهي ٢. وإسقاط العامل ده هو الغلط المعتاد، والإجابة التالتة بتشتق الأس كأنه حد في قاعدة الضرب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the derivative of the natural logarithm of x squared?",
+          "ar": "ما مشتقة اللوغاريتم الطبيعي لـ س^2؟",
+          "arz": "مشتقة اللوغاريتم الطبيعي لـ س تربيع إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2/x",
+              "ar": "٢/س",
+              "arz": "٢/س"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1 over x squared",
+              "ar": "١/س^2",
+              "arz": "١ على س تربيع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2x",
+              "ar": "٢س",
+              "arz": "٢س"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative of the logarithm of a function is the derivative of the function divided by the function, which is two x over x squared, and that simplifies to two over x. Keeping the square in the denominator forgets the simplification, and two x is the derivative of the inside alone.",
+          "ar": "مشتقة لوغاريتم دالة هي مشتقة الدالة مقسومة على الدالة، أي ٢س/س^2، وهي تبسط إلى ٢/س. والاحتفاظ بالمربع في المقام ينسى التبسيط، و٢س هي مشتقة الداخل وحده.",
+          "arz": "مشتقة لوغاريتم دالة هي مشتقة الدالة مقسومة على الدالة، يعني ٢س على س تربيع، وهي بتتبسط لـ ٢/س. والاحتفاظ بالمربع في المقام بينسى التبسيط، و٢س هي مشتقة الداخل لوحده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u6.l4.quiz",
+    "lessonId": "pure_mathematics.prep3.u6.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In a related rates problem, when are the numerical values substituted?",
+          "ar": "في مسألة معدلات مرتبطة، متى تُعوَّض القيم العددية؟",
+          "arz": "في مسألة معدلات مرتبطة، امتى بتتعوّض القيم العددية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "After differentiating both sides with respect to time",
+              "ar": "بعد اشتقاق الطرفين بالنسبة إلى الزمن",
+              "arz": "بعد اشتقاق الطرفين بالنسبة للزمن"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Before differentiating, so the equation is simpler",
+              "ar": "قبل الاشتقاق حتى تكون المعادلة أبسط",
+              "arz": "قبل الاشتقاق عشان المعادلة تبقى أبسط"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "In the middle of the differentiation, on the side with the unknown",
+              "ar": "في أثناء الاشتقاق، في الطرف الذي فيه المجهول",
+              "arz": "في وسط الاشتقاق، في الطرف اللي فيه المجهول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Substituting first turns the changing quantities into constants, and the derivative of a constant is zero, so the rates disappear. The values belong at the end, once the equation linking the rates is written.",
+          "ar": "التعويض أولًا يحول الكميات المتغيرة إلى ثوابت، ومشتقة الثابت صفر، فتختفي المعدلات. والقيم موضعها في النهاية بعد كتابة المعادلة التي تربط المعدلات.",
+          "arz": "التعويض الأول بيحول الكميات المتغيرة لثوابت، ومشتقة الثابت صفر، فالمعدلات بتختفي. والقيم مكانها في الآخر بعد ما تكتب المعادلة اللي بتربط المعدلات."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The radius of a circle grows at two centimetres per second. At what rate does the area grow when the radius is five centimetres?",
+          "ar": "نصف قطر دائرة يزيد بمعدل ٢ سم/ث. بمعدل كم تزيد المساحة عندما يكون نصف القطر ٥ سم؟",
+          "arz": "نصف قطر دايرة بيزيد بمعدل ٢ سم/ث. المساحة بتزيد بمعدل كام لما نصف القطر يبقى ٥ سم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "20 pi square centimetres per second",
+              "ar": "٢٠π سم^2/ث",
+              "arz": "٢٠π سم تربيع في التانية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "10 pi square centimetres per second",
+              "ar": "١٠π سم^2/ث",
+              "arz": "١٠π سم تربيع في التانية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "4 pi square centimetres per second",
+              "ar": "٤π سم^2/ث",
+              "arz": "٤π سم تربيع في التانية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The area is pi times the square of the radius, so its rate is two pi times the radius times the rate of the radius, which is two pi times five times two and equals twenty pi. Forgetting the factor of two gives ten pi, and using the radius rate alone gives four pi.",
+          "ar": "المساحة π في مربع نصف القطر، فمعدلها ٢π في نصف القطر في معدل نصف القطر، أي ٢π × ٥ × ٢ = ٢٠π. وإهمال العامل ٢ يعطي ١٠π، واستخدام معدل نصف القطر وحده يعطي ٤π.",
+          "arz": "المساحة π في مربع نصف القطر، فمعدلها ٢π في نصف القطر في معدل نصف القطر، يعني ٢π × ٥ × ٢ = ٢٠π. وإهمال العامل ٢ بيدي ١٠π، واستخدام معدل نصف القطر لوحده بيدي ٤π."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A balloon is being deflated so that its volume shrinks. What is the sign of the rate of change of its volume?",
+          "ar": "بالون يُفرَّغ من الهواء فيتناقص حجمه. ما إشارة معدل تغير حجمه؟",
+          "arz": "بالون بيتفرغ من الهوا فحجمه بيقل. إشارة معدل تغير حجمه إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Negative, because the volume is decreasing",
+              "ar": "سالبة، لأن الحجم يتناقص",
+              "arz": "سالبة، لأن الحجم بيقل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Positive, because a rate of change is always positive",
+              "ar": "موجبة، لأن معدل التغير موجب دائمًا",
+              "arz": "موجبة، لأن معدل التغير موجب دايمًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Zero, because the balloon stays a sphere",
+              "ar": "صفر، لأن البالون يبقى كرة",
+              "arz": "صفر، لأن البالون بيفضل كرة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A quantity that is shrinking has a negative rate, and the pages fix the convention that a growing quantity carries a positive rate. The shape staying spherical says nothing about the size.",
+          "ar": "الكمية المتناقصة معدلها سالب، وتثبّت الصفحات الاصطلاح أن الكمية المتزايدة معدلها موجب. وبقاء الشكل كرويًا لا يقول شيئًا عن الحجم.",
+          "arz": "الكمية اللي بتقل معدلها سالب، والصفحات بتثبت الاصطلاح إن الكمية اللي بتزيد معدلها موجب. وفضل الشكل كروي مش بيقول حاجة عن الحجم."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u7.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "On an interval where the first derivative is positive, the function is which of these?",
+          "ar": "على فترة تكون فيها المشتقة الأولى موجبة، تكون الدالة أي مما يأتي؟",
+          "arz": "على فترة مشتقتها الأولى موجبة، الدالة بتبقى إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Increasing",
+              "ar": "متزايدة",
+              "arz": "بتزيد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Decreasing",
+              "ar": "متناقصة",
+              "arz": "بتقل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Constant",
+              "ar": "ثابتة",
+              "arz": "ثابتة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A positive derivative means the values rise as the variable rises, which is the definition of increasing on that interval.",
+          "ar": "المشتقة الموجبة تعني أن القيم تزيد بزيادة المتغير، وهذا تعريف التزايد على تلك الفترة.",
+          "arz": "المشتقة الموجبة معناها إن القيم بتزيد مع زيادة المتغير، وده تعريف التزايد على الفترة دي."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The function is x cubed minus three x. On which intervals is it increasing?",
+          "ar": "الدالة هي س^3 − ٣س. على أي فترات تكون متزايدة؟",
+          "arz": "الدالة هي س تكعيب − ٣س. بتزيد على أنهي فترات؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The intervals beyond minus one and beyond one",
+              "ar": "الفترتان الأقل من سالب ١ والأكبر من ١",
+              "arz": "الفترتين الأقل من سالب ١ والأكبر من ١"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The interval between minus one and one",
+              "ar": "الفترة بين سالب ١ و١",
+              "arz": "الفترة بين سالب ١ و١"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "All the real numbers",
+              "ar": "كل الأعداد الحقيقية",
+              "arz": "كل الأعداد الحقيقية"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative is three x squared minus three, which is zero at plus and minus one and positive outside them, so the function increases there and decreases between them. Answering the middle interval gives the decreasing part, and answering all the numbers ignores the two zeros.",
+          "ar": "المشتقة ٣س^2 − ٣، وتنعدم عند ١ و−١ وتكون موجبة خارجهما، فالدالة تتزايد هناك وتتناقص بينهما. والإجابة بالفترة الوسطى تعطي جزء التناقص، والإجابة بكل الأعداد تتجاهل الصفرين.",
+          "arz": "المشتقة ٣س تربيع − ٣، وبتنعدم عند ١ و−١ وبتكون موجبة برّاهم، فالدالة بتزيد هناك وبتقل بينهم. والإجابة بالفترة الوسطى بتدي جزء التناقص، والإجابة بكل الأعداد بتتجاهل الصفرين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The function x cubed increases on the whole real line although which of these is true?",
+          "ar": "الدالة س^3 تتزايد على المستقيم الحقيقي كله مع أن أي مما يأتي صحيح؟",
+          "arz": "الدالة س تكعيب بتزيد على المستقيم الحقيقي كله مع إن إيه من دول صح؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its derivative is zero at the origin",
+              "ar": "مشتقتها صفر عند نقطة الأصل",
+              "arz": "مشتقتها صفر عند نقطة الأصل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its derivative is negative at the origin",
+              "ar": "مشتقتها سالبة عند نقطة الأصل",
+              "arz": "مشتقتها سالبة عند نقطة الأصل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has a minimum at the origin",
+              "ar": "لها قيمة صغرى عند نقطة الأصل",
+              "arz": "ليها قيمة صغرى عند نقطة الأصل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The derivative is three x squared, which is zero at the origin and positive everywhere else, so the sign never turns negative and the function never falls. A zero derivative at one point is not a change of direction.",
+          "ar": "المشتقة ٣س^2، وهي صفر عند نقطة الأصل وموجبة في كل ما عداها، فلا تنقلب الإشارة ولا تنقص الدالة. وانعدام المشتقة عند نقطة ليس تغيرًا في الاتجاه.",
+          "arz": "المشتقة ٣س تربيع، وهي صفر عند نقطة الأصل وموجبة في كل حاجة غيرها، فالإشارة ما بتتقلبش والدالة ما بتقلش. وانعدام المشتقة عند نقطة مش تغير في الاتجاه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u7.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is a critical point of a function?",
+          "ar": "ما النقطة الحرجة للدالة؟",
+          "arz": "النقطة الحرجة للدالة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A point of the domain where the derivative is zero or does not exist",
+              "ar": "نقطة من المجال تنعدم عندها المشتقة أو لا توجد",
+              "arz": "نقطة من المجال المشتقة بتنعدم عندها أو مش موجودة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A point where the value of the function is zero",
+              "ar": "نقطة تكون فيها قيمة الدالة صفرًا",
+              "arz": "نقطة قيمة الدالة فيها صفر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A point where the function changes sign",
+              "ar": "نقطة تتغير عندها إشارة الدالة",
+              "arz": "نقطة إشارة الدالة بتتغير عندها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The definition is about the derivative, not about the value: a point where the derivative vanishes or fails to exist is critical, and only then is it examined for an extremum.",
+          "ar": "التعريف يتعلق بالمشتقة لا بالقيمة: فالنقطة التي تنعدم عندها المشتقة أو لا توجد هي الحرجة، وعندها فقط تُفحص لتكون قيمة قصوى.",
+          "arz": "التعريف بيتعلق بالمشتقة مش بالقيمة: النقطة اللي المشتقة بتنعدم عندها أو مش موجودة هي الحرجة، وعندها بس بتتفحص عشان تبقى قيمة قصوى."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The function is x cubed minus three x plus two on the closed interval from minus two to two. What are its absolute maximum and minimum on that interval?",
+          "ar": "الدالة هي س^3 − ٣س + ٢ على الفترة المغلقة [−٢، ٢]. ما قيمتها العظمى المطلقة والصغرى المطلقة عليها؟",
+          "arz": "الدالة هي س تكعيب − ٣س + ٢ على الفترة المغلقة [−٢، ٢]. قيمتها العظمى المطلقة والصغرى المطلقة عليها كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4 and 0",
+              "ar": "٤ و٠",
+              "arz": "٤ و٠"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "4 and minus 2",
+              "ar": "٤ و−٢",
+              "arz": "٤ و−٢"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "2 and 0",
+              "ar": "٢ و٠",
+              "arz": "٢ و٠"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The critical points are at plus and minus one, where the values are four and zero, and the endpoints give zero and four. Comparing the four values leaves a maximum of four and a minimum of zero. The middle answer takes the minimum from a value the function does not have on this interval.",
+          "ar": "النقطتان الحرجتان عند ١ و−١ وقيمتا الدالة عندهما ٤ وصفر، والطرفان يعطيان صفرًا و٤. وبمقارنة القيم الأربع تكون العظمى ٤ والصغرى صفرًا. والإجابة الوسطى تأخذ صغرى بقيمة لا تأخذها الدالة على هذه الفترة.",
+          "arz": "النقطتين الحرجتين عند ١ و−١ وقيم الدالة عندهم ٤ وصفر، والطرفين بيدوا صفر و٤. وبمقارنة القيم الأربعة العظمى ٤ والصغرى صفر. والإجابة الوسطى بتاخد صغرى بقيمة الدالة مش واخداها على الفترة دي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "To find the absolute maximum of a function on a closed interval, which values are compared?",
+          "ar": "لإيجاد القيمة العظمى المطلقة لدالة على فترة مغلقة، أي القيم تُقارن؟",
+          "arz": "عشان تجيب القيمة العظمى المطلقة لدالة على فترة مغلقة، بتتقارن أنهي قيم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The values at the critical points and at the two endpoints",
+              "ar": "القيم عند النقاط الحرجة وعند طرفي الفترة",
+              "arz": "القيم عند النقط الحرجة وعند طرفي الفترة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The values at the critical points only",
+              "ar": "القيم عند النقاط الحرجة فقط",
+              "arz": "القيم عند النقط الحرجة بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The sign of the second derivative at the two endpoints",
+              "ar": "إشارة المشتقة الثانية عند طرفي الفترة",
+              "arz": "إشارة المشتقة التانية عند طرفي الفترة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The absolute extreme value can sit at an endpoint, which the first derivative test never sees, so the endpoints must enter the comparison along with every critical point inside.",
+          "ar": "قد تكون القيمة القصوى المطلقة عند طرف، واختبار المشتقة الأولى لا يراها، فلابد أن يدخل الطرفان المقارنة مع كل نقطة حرجة داخلة.",
+          "arz": "ممكن القيمة القصوى المطلقة تبقى عند طرف، واختبار المشتقة الأولى مش شايفها، فلازم الطرفين يدخلوا المقارنة مع كل نقطة حرجة جوّه."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u7.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where the second derivative of a function is positive, what does its curve do?",
+          "ar": "حيث تكون المشتقة الثانية للدالة موجبة، ماذا يفعل منحناها؟",
+          "arz": "لما المشتقة التانية موجبة، منحنى الدالة بيعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It bends upwards",
+              "ar": "يتحدب لأعلى",
+              "arz": "بيتحدب لفوق"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It bends downwards",
+              "ar": "يتحدب لأسفل",
+              "arz": "بيتحدب لتحت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It has an inflection point",
+              "ar": "له نقطة انقلاب",
+              "arz": "ليه نقطة انقلاب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A positive second derivative means the slope is increasing, which is what bending upwards means. An inflection needs a change in the direction of bending, not one sign.",
+          "ar": "المشتقة الثانية الموجبة تعني أن الميل يتزايد، وهذا معنى التحدب لأعلى. والانقلاب يحتاج تغيرًا في اتجاه التحدب لا إشارة واحدة.",
+          "arz": "المشتقة التانية الموجبة معناها إن الميل بيزيد، وده معنى التحدب لفوق. والانقلاب محتاج تغير في اتجاه التحدب مش إشارة واحدة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The function is x cubed minus three x squared. Where is its inflection point?",
+          "ar": "الدالة هي س^3 − ٣س^2. أين نقطة انقلابها؟",
+          "arz": "الدالة هي س تكعيب − ٣س تربيع. نقطة انقلابها فين؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "At the point (1, -2)",
+              "ar": "عند النقطة (١، −٢)",
+              "arz": "عند النقطة (١، −٢)"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "At the origin",
+              "ar": "عند نقطة الأصل",
+              "arz": "عند نقطة الأصل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "At the point (2, -4)",
+              "ar": "عند النقطة (٢، −٤)",
+              "arz": "عند النقطة (٢، −٤)"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The second derivative is six x minus six, which is zero at one and changes sign there, and the value of the function at one is minus two. The origin is a critical point of the first derivative, not an inflection.",
+          "ar": "المشتقة الثانية ٦س − ٦، وتنعدم عند ١ وتتغير إشارتها هناك، وقيمة الدالة عند ١ هي −٢. ونقطة الأصل نقطة حرجة للمشتقة الأولى وليست انقلابًا.",
+          "arz": "المشتقة التانية ٦س − ٦، وبتنعدم عند ١ وإشارتها بتتغير هناك، وقيمة الدالة عند ١ هي −٢. ونقطة الأصل نقطة حرجة للمشتقة الأولى ومش انقلاب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "If the second derivative is zero at a critical point, what follows?",
+          "ar": "إذا انعدمت المشتقة الثانية عند نقطة حرجة، فماذا يلزم من ذلك؟",
+          "arz": "لو المشتقة التانية انعدمت عند نقطة حرجة، يلزم من ده إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The test is undecided and the first derivative test must be used",
+              "ar": "الاختبار غير حاسم ولا بد من استخدام اختبار المشتقة الأولى",
+              "arz": "الاختبار مش حاسم ولازم نستخدم اختبار المشتقة الأولى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The point is certainly an inflection point",
+              "ar": "النقطة نقطة انقلاب بالتأكيد",
+              "arz": "النقطة نقطة انقلاب بالتأكيد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The point is certainly a local minimum",
+              "ar": "النقطة قيمة صغرى محلية بالتأكيد",
+              "arz": "النقطة قيمة صغرى محلية بالتأكيد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The second derivative test only decides when the second derivative is not zero. When it vanishes the sign of the first derivative on the two sides has to be examined instead.",
+          "ar": "اختبار المشتقة الثانية يحسم فقط عندما لا تنعدم المشتقة الثانية. وعند انعدامها تُفحص إشارة المشتقة الأولى على الجانبين بدلًا من ذلك.",
+          "arz": "اختبار المشتقة التانية بيحسم بس لما المشتقة التانية ما تنعدمش. ولما تنعدم بتتفحص إشارة المشتقة الأولى على الجنبتين بدل كده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u7.l4.quiz",
+    "lessonId": "pure_mathematics.prep3.u7.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In a modelling problem, what is the given constraint used for?",
+          "ar": "في مسألة نمذجة، فيم يُستخدم القيد المعطى؟",
+          "arz": "في مسألة نمذجة، القيد المعطى بيتستخدم في إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "To write the quantity to be optimised as a function of one variable",
+              "ar": "لكتابة الكمية المطلوب تعظيمها دالة في متغير واحد",
+              "arz": "عشان تكتب الكمية المطلوب تعظيمها دالة في متغير واحد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "To remove the derivative from the problem",
+              "ar": "لحذف المشتقة من المسألة",
+              "arz": "عشان تشيل المشتقة من المسألة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "To fix the answer before differentiating",
+              "ar": "لتثبيت الإجابة قبل الاشتقاق",
+              "arz": "عشان تثبت الإجابة قبل الاشتقاق"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The constraint ties the two variables, so one can be eliminated and the quantity becomes a function of a single variable that the derivative can handle.",
+          "ar": "القيد يربط المتغيرين، فيمكن حذف أحدهما وتصبح الكمية دالة في متغير واحد تتعامل معها المشتقة.",
+          "arz": "القيد بيربط المتغيرين، فيمكن نشيل واحد وتصير الكمية دالة في متغير واحد المشتقة تتعامل معاه."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two positive numbers have a sum of twenty. What are they if their product is as large as possible?",
+          "ar": "عددان موجبان مجموعهما ٢٠. ما هما إذا كان حاصل ضربهما أكبر ما يمكن؟",
+          "arz": "عددين موجبين مجموعهم ٢٠. هما إيه لو حاصل ضربهم أكبر ما يمكن؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "10 and 10",
+              "ar": "١٠ و١٠",
+              "arz": "١٠ و١٠"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "15 and 5",
+              "ar": "١٥ و٥",
+              "arz": "١٥ و٥"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "20 and 0",
+              "ar": "٢٠ و٠",
+              "arz": "٢٠ و٠"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Writing the second number as twenty minus the first makes the product a quadratic whose maximum is at half the sum, so both numbers are ten. The last pair is not positive, which the problem requires.",
+          "ar": "كتابة العدد الثاني ٢٠ ناقص الأول تجعل حاصل الضرب مقدارًا تربيعيًا قيمته العظمى عند نصف المجموع، فالعددان ١٠ و١٠. والزوج الأخير ليس موجبًا كما تشترط المسألة.",
+          "arz": "كتابة العدد التاني ٢٠ ناقص الأول بتخلي حاصل الضرب مقدار تربيعي عظماه عند نص المجموع، فالعددين ١٠ و١٠. والزوج الأخير مش موجب زي ما المسألة بتشترط."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A rectangular pen is built against an existing wall using twenty metres of fencing for the other three sides. What is the largest area it can enclose?",
+          "ar": "تُبنى حظيرة مستطيلة ملاصقة لحائط قائم باستخدام ٢٠ مترًا من السلك للأضلاع الثلاثة الأخرى. ما أكبر مساحة يمكن أن تحيط بها؟",
+          "arz": "حظيرة مستطيلة ملزوقة في حيطة بُنيت بـ ٢٠ متر سلك للتلات أضلاع التانية. أكبر مساحة تقدر تحوّطها كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "50 square metres",
+              "ar": "٥٠ م^2",
+              "arz": "٥٠ متر تربيع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "100 square metres",
+              "ar": "١٠٠ م^2",
+              "arz": "١٠٠ متر تربيع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "25 square metres",
+              "ar": "٢٥ م^2",
+              "arz": "٢٥ متر تربيع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "If the side perpendicular to the wall is x, the side along the wall is twenty minus two x, and the area is largest at x equal to five, which gives an area of fifty. Answering one hundred forgets that the wall is one of the four sides, and twenty five comes from using the whole twenty for each of two sides.",
+          "ar": "إذا كان الضلع العمودي على الحائط س، فالضلع الموازي للحائط ٢٠ − ٢س، والمساحة أكبر ما يمكن عند س = ٥ فتصير ٥٠. والإجابة ١٠٠ تنسى أن الحائط أحد الأضلاع الأربعة، و٢٥ تأتي من استخدام العشرين كاملة في ضلعين.",
+          "arz": "لو الضلع العمودي على الحيطة س، فالضلع الموازي للحيطة ٢٠ − ٢س، والمساحة أكبر ما يمكن عند س = ٥ فتبقى ٥٠. والإجابة ١٠٠ بتنسى إن الحيطة واحد من الأربع أضلاع، و٢٥ بتيجي من استخدام العشرين كلها في ضلعين."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l1.quiz",
+    "lessonId": "pure_mathematics.prep3.u8.l1",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the indefinite integral of e raised to kx with respect to x, where k is not zero?",
+          "ar": "ما التكامل غير المحدد لـ هـ^(كس) بالنسبة إلى س، حيث ك لا تساوي صفرًا؟",
+          "arz": "التكامل غير المحدد لـ هـ أس (كس) بالنسبة لـ س إيه، و ك مش صفر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One over k times e to the kx plus a constant",
+              "ar": "(١/ك)هـ^(كس) + ث",
+              "arz": "(١/ك)هـ أس (كس) + ث"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "k times e to the kx plus a constant",
+              "ar": "ك هـ^(كس) + ث",
+              "arz": "ك هـ أس (كس) + ث"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "e to the kx plus a constant",
+              "ar": "هـ^(كس) + ث",
+              "arz": "هـ أس (كس) + ث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Differentiating the answer must return the integrand, and the derivative of e to kx carries a factor of k, so the integral divides by k. Multiplying by k doubles the factor instead of cancelling it.",
+          "ar": "اشتقاق الإجابة يجب أن يعيد الدالة تحت التكامل، ومشتقة هـ^(كس) تحمل العامل ك، فالتكامل يقسم على ك. والضرب في ك يضاعف العامل بدل أن يختصره.",
+          "arz": "اشتقاق الإجابة لازم يرجّع الدالة تحت التكامل، ومشتقة هـ أس (كس) شايلة العامل ك، فالتكامل بيقسم على ك. والضرب في ك بيضاعف العامل بدل ما يختصره."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the integral of two x plus one over x squared plus x with respect to x.",
+          "ar": "أوجد تكامل (٢س + ١)/(س^2 + س) بالنسبة إلى س.",
+          "arz": "هات تكامل (٢س + ١) على (س تربيع + س) بالنسبة لـ س."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The logarithm of the absolute value of x squared plus x, plus a constant",
+              "ar": "لو |س^2 + س| + ث",
+              "arz": "لو |س تربيع + س| + ث"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Twice the logarithm of the absolute value of x squared plus x, plus a constant",
+              "ar": "٢ لو |س^2 + س| + ث",
+              "arz": "٢ لو |س تربيع + س| + ث"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One over x squared plus x, plus a constant",
+              "ar": "١/(س^2 + س) + ث",
+              "arz": "١ على (س تربيع + س) + ث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The numerator is exactly the derivative of the denominator, so the integral is the logarithm of the absolute value of the denominator. Multiplying the logarithm by two would need a factor of two in the numerator, and the third answer differentiates instead of integrating.",
+          "ar": "البسط هو مشتقة المقام تمامًا، فالتكامل لوغاريتم القيمة المطلقة للمقام. وضرب اللوغاريتم في ٢ يحتاج عامل ٢ في البسط، والإجابة الثالثة تشتق بدل أن تكامل.",
+          "arz": "البسط هو مشتقة المقام بالظبط، فالتكامل لوغاريتم القيمة المطلقة للمقام. وضرب اللوغاريتم في ٢ محتاج عامل ٢ في البسط، والإجابة التالتة بتشتق بدل ما تكامل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the integral of one over x with respect to x?",
+          "ar": "ما تكامل ١/س بالنسبة إلى س؟",
+          "arz": "تكامل ١ على س بالنسبة لـ س إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The logarithm of the absolute value of x, plus a constant",
+              "ar": "لو |س| + ث",
+              "arz": "لو |س| + ث"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The logarithm of x, plus a constant, with no absolute value",
+              "ar": "لو س + ث دون قيمة مطلقة",
+              "arz": "لو س + ث من غير قيمة مطلقة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "One over the logarithm of x, plus a constant",
+              "ar": "١/لو س + ث",
+              "arz": "١ على لو س + ث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The integral holds for negative values of x as well, and there the logarithm is not defined, so the absolute value is required. Without it the answer covers only positive values, and the last answer is the reciprocal of the right one.",
+          "ar": "التكامل يصح للقيم السالبة لـ س أيضًا، واللوغاريتم غير معرف عندها، فالقيمة المطلقة لازمة. وبدونها تغطي الإجابة القيم الموجبة فقط، والإجابة الأخيرة مقلوب الصحيحة.",
+          "arz": "التكامل بيصح للقيم السالبة لـ س كمان، واللوغاريتم مش معرف عندها، فالقيمة المطلقة لازمة. ومن غيرها الإجابة بتغطي القيم الموجبة بس، والإجابة الأخيرة مقلوب الصح."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l2.quiz",
+    "lessonId": "pure_mathematics.prep3.u8.l2",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Integration by parts writes the integral of u dv as which expression?",
+          "ar": "التكامل بالتجزئ يكتب تكامل ص دع على صورة أي مقدار؟",
+          "arz": "التكامل بالتجزئ بيكتب تكامل ص دع على صورة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "u v minus the integral of v du",
+              "ar": "ص ع − تكامل ع دص",
+              "arz": "ص ع − تكامل ع دص"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "u v plus the integral of v du",
+              "ar": "ص ع + تكامل ع دص",
+              "arz": "ص ع + تكامل ع دص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "u times the integral of dv",
+              "ar": "ص × تكامل دع",
+              "arz": "ص × تكامل دع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The formula comes from the product rule and carries a minus sign between the two terms, because the derivative of the product is the sum of two terms and the integral of one of them is moved to the other side.",
+          "ar": "الصيغة تأتي من قاعدة الضرب وتحمل إشارة سالبة بين الحدين، لأن مشتقة حاصل الضرب مجموع حدين وينقل تكامل أحدهما إلى الطرف الآخر.",
+          "arz": "الصيغة بتيجي من قاعدة الضرب وفيها إشارة سالبة بين الحدين، لأن مشتقة حاصل الضرب مجموع حدين وتكامل واحد منهم بيتنقل للطرف التاني."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the integral of x times e to the x with respect to x.",
+          "ar": "أوجد تكامل س هـ^س بالنسبة إلى س.",
+          "arz": "هات تكامل س في هـ أس س بالنسبة لـ س."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "x e to the x minus e to the x, plus a constant",
+              "ar": "س هـ^س − هـ^س + ث",
+              "arz": "س هـ أس س − هـ أس س + ث"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "x e to the x plus e to the x, plus a constant",
+              "ar": "س هـ^س + هـ^س + ث",
+              "arz": "س هـ أس س + هـ أس س + ث"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "e to the x plus a constant",
+              "ar": "هـ^س + ث",
+              "arz": "هـ أس س + ث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Taking u as x and dv as e to the x dx gives uv as x e to the x and the remaining integral of e to the x dx, so the answer is x e to the x minus e to the x. The plus sign comes from the wrong sign in the parts formula, and the last answer drops the product term.",
+          "ar": "بأخذ ص = س و دع = هـ^س دس يكون ص ع = س هـ^س والتكامل الباقي تكامل هـ^س دس، فالإجابة س هـ^س − هـ^س. والإشارة الموجبة تأتي من خطأ في إشارة صيغة التجزئ، والإجابة الأخيرة تسقط حد حاصل الضرب.",
+          "arz": "بأخذ ص = س و دع = هـ أس س دس بيطلع ص ع = س هـ أس س والتكامل الباقي تكامل هـ أس س دس، فالإجابة س هـ أس س − هـ أس س. والإشارة الموجبة بتيجي من غلط في إشارة صيغة التجزئ، والإجابة الأخيرة بتشيل حد حاصل الضرب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the integral of x times the square of x squared plus one, all raised to the fifth power, with respect to x.",
+          "ar": "أوجد تكامل س(س^2 + ١)^5 بالنسبة إلى س.",
+          "arz": "هات تكامل س في (س تربيع + ١) أس ٥ بالنسبة لـ س."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One twelfth of the sixth power of x squared plus one, plus a constant",
+              "ar": "(١/١٢)(س^2 + ١)^6 + ث",
+              "arz": "(١/١٢)(س تربيع + ١) أس ٦ + ث"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One sixth of the sixth power of x squared plus one, plus a constant",
+              "ar": "(١/٦)(س^2 + ١)^6 + ث",
+              "arz": "(١/٦)(س تربيع + ١) أس ٦ + ث"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Six times the fourth power of x squared plus one, plus a constant",
+              "ar": "٦(س^2 + ١)^4 + ث",
+              "arz": "٦(س تربيع + ١) أس ٤ + ث"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Substituting u as x squared plus one gives du as two x dx, so the x dx supplies one half and the power rule supplies one sixth, and the two together give one twelfth. Forgetting the one half leaves one sixth, and the third answer differentiates instead of integrating.",
+          "ar": "التعويض بـ ع = س^2 + ١ يعطي دع = ٢س دس، فـ س دس يعطي نصفًا وقاعدة القوة تعطي سدسًا، ومجموعهما ١/١٢. وإهمال النصف يترك ١/٦، والإجابة الثالثة تشتق بدل أن تكامل.",
+          "arz": "التعويض بـ ع = س تربيع + ١ بيدي دع = ٢س دس، فـ س دس بيدي نص وقاعدة القوة بتدي سدس، ومجموعهم ١/١٢. وإهمال النص بيسيب ١/٦، والإجابة التالتة بتشتق بدل ما تكامل."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l3.quiz",
+    "lessonId": "pure_mathematics.prep3.u8.l3",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "According to the fundamental theorem, the definite integral from a to b of a function equals which of these?",
+          "ar": "بالنظرية الأساسية، التكامل المحدد من أ إلى ب للدالة يساوي أي مما يأتي؟",
+          "arz": "بالنظرية الأساسية، التكامل المحدد من أ لـ ب للدالة بيساوي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The value of an antiderivative at b minus its value at a",
+              "ar": "قيمة المشتقة العكسية عند ب ناقص قيمتها عند أ",
+              "arz": "قيمة المشتقة العكسية عند ب ناقص قيمتها عند أ"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The value of an antiderivative at a minus its value at b",
+              "ar": "قيمة المشتقة العكسية عند أ ناقص قيمتها عند ب",
+              "arz": "قيمة المشتقة العكسية عند أ ناقص قيمتها عند ب"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The antiderivative plus an arbitrary constant",
+              "ar": "المشتقة العكسية زائد ثابت اختياري",
+              "arz": "المشتقة العكسية زائد ثابت اختياري"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The upper limit comes first and the lower limit is subtracted, which is why reversing the limits changes the sign of the answer. The constant is not written because it cancels in the subtraction.",
+          "ar": "الحد الأعلى يأتي أولًا ويُطرح الحد الأدنى، ولهذا يغير قلب الحدين إشارة الإجابة. ولا يُكتب الثابت لأنه يختصر في الطرح.",
+          "arz": "الحد الأعلى بييجي الأول والحد الأدنى بيتطرح، وعشان كده قلب الحدين بيغير إشارة الإجابة. والثابت ما بيتكتبش لأنه بيختصر في الطرح."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Evaluate the definite integral from zero to one of two x plus one with respect to x.",
+          "ar": "احسب التكامل المحدد من ٠ إلى ١ لـ (٢س + ١) بالنسبة إلى س.",
+          "arz": "احسب التكامل المحدد من ٠ لـ ١ لـ (٢س + ١) بالنسبة لـ س."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "2",
+              "ar": "٢",
+              "arz": "٢"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "1",
+              "ar": "١",
+              "arz": "١"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "3",
+              "ar": "٣",
+              "arz": "٣"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "An antiderivative is x squared plus x, which gives two at the upper limit and zero at the lower, so the value is two. Answering one forgets the term in x, and three adds the limits instead of subtracting the values.",
+          "ar": "المشتقة العكسية س^2 + س، وتعطي ٢ عند الحد الأعلى وصفرًا عند الأدنى، فالقيمة ٢. والإجابة ١ تنسى الحد في س، و٣ تجمع الحدين بدل طرح القيمتين.",
+          "arz": "المشتقة العكسية س تربيع + س، وبتدي ٢ عند الحد الأعلى وصفر عند الأدنى، فالقيمة ٢. والإجابة ١ بتنسى الحد في س، و٣ بتجمع الحدين بدل ما تطرح القيمتين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Without calculating, what is the definite integral from minus one to one of x cubed with respect to x?",
+          "ar": "دون حساب، ما التكامل المحدد من −١ إلى ١ لـ س^3 بالنسبة إلى س؟",
+          "arz": "من غير حساب، التكامل المحدد من −١ لـ ١ لـ س تكعيب بالنسبة لـ س كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Zero, because the function is odd and the interval is symmetric",
+              "ar": "صفر، لأن الدالة فردية والفترة متماثلة",
+              "arz": "صفر، لأن الدالة فردية والفترة متماثلة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "One half",
+              "ar": "١/٢",
+              "arz": "١/٢"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Two",
+              "ar": "٢",
+              "arz": "٢"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The cube is odd, so the part of the curve below the axis on one side cancels the part above it on the other, and the integral is zero. Computing it also gives zero, which the property saves the work of showing.",
+          "ar": "التكعيب دالة فردية، فالجزء الذي تحت المحور من جهة يلغي الجزء الذي فوقه من الجهة الأخرى، والتكامل صفر. وحسابه يعطي صفرًا أيضًا، والخامّة توفر عناء إظهار ذلك.",
+          "arz": "التكعيب دالة فردية، فالجزء اللي تحت المحور من ناحية بيلغي اللي فوقه من الناحية التانية، والتكامل صفر. وحسابه بيدي صفر كمان، والخاصية بتوفر عناء إظهار ده."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pure_mathematics.prep3.u8.l4.quiz",
+    "lessonId": "pure_mathematics.prep3.u8.l4",
+    "title": {
+      "en": "Practice check",
+      "ar": "تدريب للتحقق من الفهم",
+      "arz": "جرّب اللي فهمته"
+    },
+    "questions": [
+      {
+        "id": "q1",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the volume of the solid formed by rotating the region under a curve about the horizontal axis?",
+          "ar": "ما حجم الجسم الناشئ من دوران المنطقة تحت منحنى حول المحور الأفقي؟",
+          "arz": "حجم الجسم الناتج من دوران المنطقة تحت منحنى حول المحور الأفقي إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Pi times the integral of the square of the function",
+              "ar": "π في تكامل مربع الدالة",
+              "arz": "π في تكامل مربع الدالة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pi times the integral of the function",
+              "ar": "π في تكامل الدالة",
+              "arz": "π في تكامل الدالة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Two pi times the integral of the function",
+              "ar": "٢π في تكامل الدالة",
+              "arz": "٢π في تكامل الدالة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The volume is a sum of thin discs whose radius is the value of the function, so the area of each disc is pi times the square of the function and that square must be inside the integral.",
+          "ar": "الحجم مجموع أقراص رقيقة نصف قطرها قيمة الدالة، فمساحة كل قرص π في مربع الدالة، وهذا المربع لا بد أن يكون داخل التكامل.",
+          "arz": "الحجم مجموع أقراص رقيقة نصف قطرها قيمة الدالة، فمساحة كل قرص π في مربع الدالة، والمربع ده لازم يبقى جوه التكامل."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the area of the region between the curve y equals x squared and the horizontal axis, from x equal to zero to x equal to three.",
+          "ar": "أوجد مساحة المنطقة بين المنحنى ص = س^2 والمحور الأفقي من س = ٠ إلى س = ٣.",
+          "arz": "هات مساحة المنطقة بين المنحنى ص = س تربيع والمحور الأفقي من س = ٠ لـ س = ٣."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "9",
+              "ar": "٩",
+              "arz": "٩"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "27",
+              "ar": "٢٧",
+              "arz": "٢٧"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "6",
+              "ar": "٦",
+              "arz": "٦"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The integral of x squared is one third of x cubed, and at three that is nine. Answering twenty seven forgets the one third, and six comes from integrating x instead of x squared.",
+          "ar": "تكامل س^2 هو ثلث س^3، وعند ٣ يساوي ٩. والإجابة ٢٧ تنسى الثلث، و٦ تأتي من تكامل س بدل س^2.",
+          "arz": "تكامل س تربيع هو تلت س تكعيب، وعند ٣ بيساوي ٩. والإجابة ٢٧ بتنسى التلت، و٦ بتيجي من تكامل س بدل س تربيع."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Find the volume of the solid formed by rotating the line y equals x about the horizontal axis, from x equal to zero to x equal to one.",
+          "ar": "أوجد حجم الجسم الناشئ من دوران المستقيم ص = س حول المحور الأفقي من س = ٠ إلى س = ١.",
+          "arz": "هات حجم الجسم الناتج من دوران المستقيم ص = س حول المحور الأفقي من س = ٠ لـ س = ١."
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Pi over three",
+              "ar": "π/٣",
+              "arz": "π على ٣"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Pi over two",
+              "ar": "π/٢",
+              "arz": "π على ٢"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Two pi over three",
+              "ar": "٢π/٣",
+              "arz": "٢π على ٣"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The square of x is x squared, whose integral from zero to one is one third, so the volume is pi over three. Pi over two comes from integrating x without squaring, and the last answer from squaring the whole result.",
+          "ar": "مربع س هو س^2، وتكاملها من ٠ إلى ١ ثلث، فالحجم π/٣. وπ/٢ تأتي من تكامل س دون تربيع، والإجابة الأخيرة من تربيع الناتج كله.",
+          "arz": "مربع س هو س تربيع، وتكاملها من ٠ لـ ١ تلت، فالحجم π على ٣. وπ على ٢ بتيجي من تكامل س من غير تربيع، والإجابة الأخيرة من تربيع الناتج كله."
+        }
+      }
+    ]
+  }
+]

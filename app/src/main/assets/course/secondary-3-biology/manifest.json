@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.biology.2026",
+  "packVersion": "1.1.0",
+  "region": "EG",
+  "curriculumId": "eduquest.eg.general-secondary-2026-2027.draft",
+  "academicYear": "2026/2027",
+  "stageId": "secondary",
+  "gradeIds": [
+    "secondary-3"
+  ],
+  "subjectIds": [
+    "biology"
+  ],
+  "locales": [
+    "en",
+    "ar",
+    "arz"
+  ],
+  "minimumAppVersion": "0.1.0",
+  "publisher": "EDUQUEST",
+  "license": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "isSample": false,
+  "title": {
+    "en": "Biology - Secondary 3",
+    "ar": "الأحياء - الصف الثالث الثانوي",
+    "arz": "الأحياء - تالتة ثانوي"
+  },
+  "notes": "Draft, original supplementary practice for the Secondary 3 book. Source: Biology_ARABIC_Sec3.pdf in the Ministry library 2026/2027 Secondary 3 collection. The ministry publishes this subject as one volume for the school year (no Term 2 folder exists for Secondary 3 in 2026/2027), so the pack covers the whole volume. The book is a scan with no text layer, so the pages were read as images: the contents page (PDF 4), the seven chapter openers (PDF 5, 23, 39, 77, 103, 121 and 143) and then the body pages chapter by chapter, from page 6 to page 167. The coloured section headings were listed off those pages and each one is a lesson, in printed order, so the pack is at section level and not at chapter level. Chapter one is nine lessons, chapter two seven, chapter three nine, chapter four five, chapter five four, chapter six four and chapter seven six. The last two pages of chapter one and the exercise pages at the end of each chapter were read but carry no new headings, so nothing from them is taught; the exercises themselves are not reproduced. Every lesson has three questions, the second of which asks the student to work something out from the lesson rather than recall a statement, and the wrong options are the mistakes students usually make. All tasks, values and questions are ours; the book examples, diagrams and exercises are not reproduced. Not an official textbook and not Ministry-approved material; the app scores are practice only. Coverage and limitations are recorded machine-readably in coverage.json beside this manifest: what is covered, what is missing and why, which pages were read, what still needs checking, the licence status and the fact that no teacher has reviewed it."
+}

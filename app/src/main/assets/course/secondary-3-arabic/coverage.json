@@ -1,0 +1,107 @@
+{
+ "schemaVersion": 1,
+ "packId": "eduquest.eg.secondary3.arabic.2026",
+ "packVersion": "2.0.0",
+ "subject": "arabic",
+ "gradeId": "secondary-3",
+ "academicYear": "2026/2027",
+ "packTitle": {
+  "en": "Arabic language - Secondary 3",
+  "ar": "اللغة العربية - الصف الثالث الثانوي",
+  "arz": "اللغة العربية - تالتة ثانوي"
+ },
+ "scopeSummary": "Arabic language for Secondary 3, the whole volume, in the book own two halves. The first half is الأدب والنصوص: the five printed prose topics, the six poetry schools each with its model text and its study, then المقال, القصة القصيرة, المسرح and عناصر التجربة الشعرية. The second half is التدريبات اللغوية: النطق والإملاء, الأبنية, and the printed units three to seven. Every lesson is written by us from what its pages teach; the model poems, the prose texts and the short story are read and deliberately not reproduced, and the lessons work on the features and the school history instead of quoting them. Where the book prints a unit or topic number without a title, the pack keeps the printed number and names the subject from the pages, and this record says so. The applied drill passages at the end of the volume (printed pages 207-231) are not built as separate lessons; the skills they train are covered inside the language units.",
+ "coverageLevel": "the book two halves are both represented: 15 literature and text lessons and 7 language-skill lessons, 22 in all, three questions per lesson",
+ "sourceBook": {
+  "file": "Arabic_language_Sec3.pdf",
+  "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+  "textLayer": "none (image-only scan)",
+  "pdfPages": 232,
+  "pagesRead": "all 232 PDF pages",
+  "pagesNotRead": "none",
+  "method": "every page rendered at 150 dpi and OCR of the page itself read page by page; notes kept in sec3/notes/arabic-pages.md",
+  "offset": "not yet settled; to be read from the printed numbers on the body pages"
+ },
+ "covered": {
+  "units": 2,
+  "lessons": 22,
+  "questions": 66,
+  "questionDepth": "three questions per lesson: one on the idea the lesson teaches, one that applies or calculates with it, and one aimed at a mistake students actually make",
+  "unitList": [
+   {
+    "unit": "الأدب والنصوص",
+    "lessons": [
+     "إرادة التغيير",
+     "التبادل الثقافي العربي والإسلامي",
+     "القدس مدينة عربية إسلامية",
+     "الموضوع الرابع: فروض الكفايات",
+     "الموضوع الخامس: الحرية والكرامة",
+     "مدرسة الإحياء والبعث وجيل التطوير",
+     "المدارس الرومانتيكية: الاتجاه الوجداني",
+     "مدرسة الديوان",
+     "مدرسة أبولو",
+     "الرابطة القلمية وأدب المهاجر",
+     "الواقعية والشعر الجديد",
+     "المقال",
+     "القصة القصيرة",
+     "المسرح",
+     "عناصر التجربة الشعرية"
+    ]
+   },
+   {
+    "unit": "التدريبات اللغوية",
+    "lessons": [
+     "النطق والإملاء",
+     "الأبنية",
+     "الوحدة الثالثة: الحروف الناسخة",
+     "الوحدة الرابعة: في إعراب الاسم",
+     "الوحدة الخامسة: أدوات الشرط وأساليب النداء",
+     "الوحدة السادسة: أساليب في نصوص متصلة",
+     "الوحدة السابعة: الممنوع من الصرف"
+    ]
+   }
+  ]
+ },
+ "missing": [
+  {
+   "item": "the model poems, the prose texts and the short story themselves",
+   "why": "copyrighted literary texts",
+   "status": "read on the pages and deliberately not reproduced; the lessons teach the features around them"
+  },
+  {
+   "item": "the printed titles of the fourth and fifth prose topics, and of language units three, five and six",
+   "why": "the book prints a number with no title for each of them",
+   "status": "the pack keeps the printed number and names the subject from the pages; this is a naming choice, not a printed title"
+  },
+  {
+   "item": "the applied drill passages at the end of the volume, printed pages 207-231",
+   "why": "they are exercises on texts, not lessons with their own lesson list",
+   "status": "read and not built as separate lessons; their skills sit inside the language units"
+  },
+  {
+   "item": "a printed page number to settle the offset",
+   "why": "the scanned pages carry no printed folio that could be read with confidence",
+   "status": "the offset is not asserted; page references here are PDF pages"
+  }
+ ],
+ "sourcesConsulted": [
+  "Arabic_language_Sec3.pdf, 232 pages, Ministry library 2026/2027 Secondary 3 Term 1 student book collection, every page rendered at 150 dpi and read as an image, OCR used only to index page heads and every title confirmed against the page image"
+ ],
+ "needsVerification": [
+  "the Arabic and Egyptian Arabic renderings of the literary terminology are ours and need a language review",
+  "a qualified teacher has not reviewed the pack",
+  "the printed titles for the numbered topics and units need a check against a print copy"
+ ],
+ "licence": "UNCONFIRMED",
+ "contentReviewStatus": "draft",
+ "teacherReviewed": false,
+ "teacherReviewNote": "Draft. Not reviewed by a teacher.",
+ "officialAlignment": false,
+ "notOfficialTextbook": "This pack is original practice material. It is not approved by the Ministry of Education and is not officially aligned to the textbook.",
+ "scopeSummaryAr": "اللغة العربية للصف الثالث الثانوي، الكتاب كامل، في نصفيه اللذين يضعهما الكتاب. فالنصف الأول الأدب والنصوص: الموضوعات النثرية الخمسة المطبوعة، ومدارس الشعر الست كل منها بنصها ودراستها، ثم المقال والقصة القصيرة والمسرح وعناصر التجربة الشعرية. والنصف الثاني التدريبات اللغوية: النطق والإملاء، والأبنية، والوحدات المطبوعة من الثالثة إلى السابعة. وكل درس مكتوب من عندنا من مجموع ما تعلمه صفحاته؛ أما النصوص الشعرية والنثرية والقصة القصيرة فقد قرئت ولم تُنقل عمدًا، ويعمل الدرس على السمات وتاريخ المدرسة لا على الاقتباس. وحيث يطبع الكتاب رقمًا بلا عنوان حفظت الباقة الرقم المطبوع وسمت الموضوع من صفحاته، وهذا السجل يبين ذلك. أما التدريبات التطبيقية في آخر الكتاب (الصفحات المطبوعة 207-231) فلم تُبن دروسًا مستقلة، والمهارات التي تدربها مغطاة داخل الوحدات اللغوية.",
+ "coverageGapAr": "النصوص الأدبية نفسها لم تُنقل، والموضوعات والوحدات التي يطبعها الكتاب برقم بلا عنوان تحمل في الباقة رقمها المطبوع مع تسمية الموضوع من الصفحات، والتدريبات التطبيقية في آخر الكتاب لم تُبن دروسًا مستقلة.",
+ "teacherReviewNoteAr": "مسودة. لم يراجعها معلم.",
+ "officialAlignmentAr": "لا ادعاء باعتماد الوزارة أو بمطابقة رسمية.",
+ "notOfficialTextbookAr": "هذه الباقة مادة تدريبية من إعدادنا، وليست معتمدة من وزارة التربية والتعليم وليست مطابقة رسمية للكتاب.",
+ "licenceNoteAr": "الترخيص غير مؤكد."
+}

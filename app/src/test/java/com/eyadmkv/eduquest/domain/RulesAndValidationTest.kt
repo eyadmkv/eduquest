@@ -20,6 +20,8 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
 import org.junit.Test
 import java.io.File
 import java.time.LocalDate
@@ -271,6 +273,30 @@ class ContentPackValidatorTest {
             }
         }
         assertTrue("bundled course packs failed validation:\n" + failures.joinToString("\n"), failures.isEmpty())
+
+        // The counts, printed rather than asserted: a submission document that claims a number
+        // has to be comparable against what the app actually installs, and a printed line is the
+        // only way that comparison can be made by someone reading the run.
+        val json = kotlinx.serialization.json.Json { ignoreUnknownKeys = true }
+        var totalUnits = 0
+        var totalLessons = 0
+        var totalQuestions = 0
+        val lines = packs.map { dir ->
+            val units = json.parseToJsonElement(File(dir, PackSource.UNITS).readText())
+                .jsonArray.size
+            val lessons = json.parseToJsonElement(File(dir, PackSource.LESSONS).readText())
+                .jsonArray.size
+            val questions = json.parseToJsonElement(File(dir, PackSource.QUIZZES).readText())
+                .jsonArray.sumOf { quiz ->
+                    quiz.jsonObject["questions"]?.jsonArray?.size ?: 0
+                }
+            totalUnits += units
+            totalLessons += lessons
+            totalQuestions += questions
+            "${dir.name}: $units units, $lessons lessons, $questions questions"
+        }
+        println("BUNDLED PACKS: ${packs.size} packs, $totalUnits units, $totalLessons lessons, $totalQuestions questions")
+        lines.forEach { println("  $it") }
     }
 
     /** Reads a course pack directory the way the app reads it from assets. */

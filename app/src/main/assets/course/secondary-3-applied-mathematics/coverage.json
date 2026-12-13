@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "packId": "eduquest.eg.secondary3.applied-mathematics.2026",
+  "packVersion": "2.0.0",
+  "subject": "applied_mathematics",
+  "gradeId": "secondary-3",
+  "academicYear": "2026/2027",
+  "packTitle": {
+    "en": "Applied Mathematics - Secondary 3",
+    "ar": "الرياضيات التطبيقية - الصف الثالث الثانوي",
+    "arz": "الرياضيات التطبيقية - تالتة ثانوي"
+  },
+  "scopeSummary": "Applied mathematics for Secondary 3, the whole volume: الاستاتيكا (moments, coplanar forces and friction, couples) and الديناميكا (motion in a straight line and the calculus of vector functions, applications of Newton laws including lifts and pulleys, work energy and power). Each lesson is one printed section, titled from its page head. The book numbers its units separately inside each half, so the two halves are modelled as two units here and the printed section titles are kept. Every text, task and question is ours; no textbook prose is reproduced. The two prerequisite reviews are read and recorded as not reproduced.",
+  "coverageLevel": "2 units and 6 lessons, one for each printed section of the statics half and the dynamics half, three questions per lesson",
+  "sourceBook": {
+    "file": "applied_Mathematics_ARABIC_Sec3.pdf",
+    "library": "Ministry of Education e-learning content library, Secondry3, Term1, StudentBook, 2026_2027",
+    "textLayer": "none (image-only scan)",
+    "pdfPages": 162,
+    "pagesRead": "all 162 PDF pages",
+    "pagesNotRead": "none",
+    "method": "every page rendered at 150 dpi and OCR of the page itself read page by page; notes kept in sec3/notes/applied-maths-pages.md",
+    "offset": "not yet settled from the printed numbers on the body pages; the section starts were located from the page heads"
+  },
+  "covered": {
+    "units": 2,
+    "lessons": 6,
+    "questions": 18,
+    "questionDepth": "three questions per lesson: one checks the idea the section teaches, one asks the student to apply or calculate with it, and one targets a mistake students actually make",
+    "unitList": [
+      {
+        "id": "applied_mathematics.prep3.u1",
+        "title": {
+          "en": "Statics",
+          "ar": "الاستاتيكا",
+          "arz": "الاستاتيكا"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "applied_mathematics.prep3.u1.l1",
+            "title": {
+              "en": "Moments",
+              "ar": "العزوم",
+              "arz": "العزوم"
+            },
+            "questions": 3
+          },
+          {
+            "id": "applied_mathematics.prep3.u1.l2",
+            "title": {
+              "en": "Coplanar forces",
+              "ar": "القوى المستوية",
+              "arz": "القوى المستوية"
+            },
+            "questions": 3
+          },
+          {
+            "id": "applied_mathematics.prep3.u1.l3",
+            "title": {
+              "en": "Couples",
+              "ar": "الازدواجات",
+              "arz": "الازدواجات"
+            },
+            "questions": 3
+          }
+        ]
+      },
+      {
+        "id": "applied_mathematics.prep3.u2",
+        "title": {
+          "en": "Dynamics",
+          "ar": "الديناميكا",
+          "arz": "الديناميكا"
+        },
+        "lessonCount": 3,
+        "lessons": [
+          {
+            "id": "applied_mathematics.prep3.u2.l1",
+            "title": {
+              "en": "Motion in a straight line and vector calculus",
+              "ar": "الحركة في خط مستقيم وتفاضل وتكامل الدوال المتجهة",
+              "arz": "الحركة في خط مستقيم وتفاضل وتكامل الدوال المتجهة"
+            },
+            "questions": 3
+          },
+          {
+            "id": "applied_mathematics.prep3.u2.l2",
+            "title": {
+              "en": "Applications of Newton laws",
+              "ar": "تطبيقات على قوانين نيوتن",
+              "arz": "تطبيقات على قوانين نيوتن"
+            },
+            "questions": 3
+          },
+          {
+            "id": "applied_mathematics.prep3.u2.l3",
+            "title": {
+              "en": "Work, energy and power",
+              "ar": "الشغل والطاقة والقدرة",
+              "arz": "الشغل والطاقة والقدرة"
+            },
+            "questions": 3
+          }
+        ]
+      }
+    ]
+  },
+  "missing": [
+    {
+      "item": "the two prerequisite review sections (متطلبات قبلية فى الاستاتيكا and فى الديناميكا)",
+      "why": "printed review matter that precedes the units",
+      "status": "read and deliberately not reproduced"
+    },
+    {
+      "item": "the printed page marked لا يمتحن فيها الطالب (PDF 63)",
+      "why": "printed matter excluded from the examination",
+      "status": "read and noted, not reproduced"
+    }
+  ],
+  "sourcesConsulted": [
+    "the book PDF named above, at the pages listed",
+    "the per-page read record kept while reading, under sec3/notes/",
+    "https://www.egypttelegraph.com/article/181090/"
+  ],
+  "needsVerification": [
+    "the exact printed section titles should be confirmed against the page images; the OCR of the Arabic heads is unreliable",
+    "the printed offset has not been settled",
+    "the Arabic and Egyptian Arabic renderings of the terminology are ours and need a language review",
+    "a qualified teacher has not reviewed the pack"
+  ],
+  "licence": "UNCONFIRMED",
+  "contentReviewStatus": "draft",
+  "teacherReviewed": false,
+  "teacherReviewNote": "no qualified teacher has reviewed this pack",
+  "officialAlignment": "none claimed; the book was used as the source of facts, and no approval or endorsement by the ministry or any other body is claimed or implied",
+  "notOfficialTextbook": "not an official textbook; not reviewed or approved by the ministry",
+  "scopeSummaryAr": "الرياضيات التطبيقية للصف الثالث الثانوي، الكتاب كامل: الاستاتيكا (العزوم، والقوى المستوية والاحتكاك، والازدواجات) والديناميكا (الحركة في خط مستقيم وتفاضل وتكامل الدوال المتجهة، وتطبيقات قوانين نيوتن ومنها المصاعد والبكرات، والشغل والطاقة والقدرة). وكل درس هو قسم مطبوع، عنوانه من رأس صفحته. والكتاب يرقم وحداته من جديد في كل نصف، فنُظم النصفان هنا كوحدتين مع الحفاظ على عناوين الأقسام المطبوعة. وكل النصوص والأسئلة من عندنا، ولا ننقل نصًا من الكتاب. أما مراجعتا المتطلبات القبلية فقد قرئتا ويُذكر أنهما لم تُعَدا.",
+  "coverageGapAr": "الصفحات المذكورة أعلاه لم تُقرأ بعد، وتقرأ قبل أن تخرج الحزمة من حالة المسودة.",
+  "teacherReviewNoteAr": "لم يراجع هذه الحزمة أي معلم مؤهل",
+  "officialAlignmentAr": "لا يُدَّعى أي اعتماد أو مواءمة رسمية؛ استُخدم الكتاب مصدرًا للحقائق فقط، ولا يُنسب إلى الوزارة أو أي جهة أخرى أي موافقة أو تأييد",
+  "notOfficialTextbookAr": "ليس كتابًا مدرسيًا رسميًا، ولم تراجعه الوزارة ولم تعتمده",
+  "licenceNoteAr": "حالة الترخيص غير مؤكدة، والحزمة في حالة مسودة",
+  "thinReason": "Thin for the same reason: the printed book is headed by section, not by lesson. The statics half has three printed sections (moments, coplanar forces, couples) and the dynamics half has three (motion in a straight line, applications of Newton's laws, work energy and power), six in all, and this pack has exactly one lesson for each of the six. All 162 PDF pages were read. The two prerequisite reviews and the page the book marks as not examinable are printed matter rather than lessons, and they are listed under missing.",
+  "thinReasonAr": "السبب نفسه: الكتاب معنون بالأقسام لا بالدروس. نصف الاستاتيكا فيه ثلاثة أقسام مطبوعة (العزوم، القوى المستوية، الازدواجات) ونصف الديناميكا فيه ثلاثة (الحركة في خط مستقيم، تطبيقات على قوانين نيوتن، الشغل والطاقة والقدرة)، أي ستة أقسام، والحزمة فيها درس واحد لكل قسم. قُرئت الصفحات كلها (١٦٢ صفحة). ومتطلبا الاستاتيكا والديناميكا، والصفحة التي كتب عليها الكتاب «لا يمتحن فيها الطالب»، مواد مطبوعة لا دروس، وهي مسجلة في الناقص."
+}
