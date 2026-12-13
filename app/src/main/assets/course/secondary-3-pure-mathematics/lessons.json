@@ -12,13 +12,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Expand a binomial power and write any single term of it."
+        "en"
       ],
       "ar": [
-        "يفك قوة ذات حدين ويكتب أي حد منها."
+        "ar"
       ],
       "arz": [
-        "بيفك قوة ذات حدين وبيكتب أي حد منها."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -27,18 +27,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "For a positive integer n, the expansion of (a+b) raised to n has n+1 terms, the powers of a fall from n to zero while those of b rise from zero to n, and each coefficient is the combination of n taken at the term index. The general term is the combination of n taken r multiplied by a to the power n minus r and b to the power r, so any single term can be written without expanding the whole bracket.",
-          "ar": "لقوة ذات حدين بأُس صحيح موجب n مفكوك فيه n+1 حدًا، تنقص فيه أسس a من n إلى الصفر وتزيد أسس b من الصفر إلى n، ومعامل كل حد هو التوافيق على ترتيب الحد. والحد العام هو توافيق n مأخوذة r مضروبة في a أس n ناقص r وفي b أس r، فيمكن كتابة أي حد دون فك القوس كله.",
-          "arz": "لقوة ذات حدين بأُس صحيح موجب n المفكوك فيه n+1 حد، أسس a بتنقص من n للصفر وأسس b بتزيد من الصفر لـn، ومعامل كل حد هو التوافيق على ترتيب الحد. والحد العام توافيق n مأخوذة r مضروبة في a أس n ناقص r وفي b أس r، فممكن نكتب أي حد من غير ما نفك القوس كله."
+          "en": "For a positive integer n the expansion of (a+b)^n has n+1 terms. The powers of a fall from n to zero and the powers of b rise from zero to n, so in every term the two exponents add up to n. The coefficient of the term in which the exponent of b is r is the combination of n taken r. The rows of Pascal triangle give the same numbers, and the sum of every row is 2^n, which is why the coefficients of a whole expansion add up to 2^n. The expansion of (a-b)^n follows the same pattern with the signs alternating.",
+          "ar": "لقوة ذات حدين بأُس صحيح موجب ن مفكوك فيه ن+١ حدًا. تنقص أسس أ من ن إلى الصفر وتزيد أسس ب من الصفر إلى ن، فمجموع الأسين في كل حد يساوي ن. ومعامل الحد الذي أُس ب فيه ر هو توافيق ن مأخوذة ر. وتعطي صفوف مثلث باسكال الأعداد نفسها، ومجموع كل صف ٢^ن، ولذلك يكون مجموع معاملات المفكوك كله ٢^ن. ويأتي مفكوك (أ − ب)^ن على النمط نفسه بإشارات متبادلة.",
+          "arz": "لما تفك (أ+ب) أس ن وأس ن عدد صحيح موجب، بيطلع المفكوك فيه ن+١ حد. أسس أ بتنقص من ن للصفر وأسس ب بتزيد من الصفر لـن، ومجموع الأسين في أي حد بيساوي ن. ومعامل الحد اللي أس ب فيه ر هو توافيق ن مأخوذة ر. وصفوف مثلث باسكال بتدينا نفس الأرقام، ومجموع أي صف ٢^ن، وعشان كده مجموع معاملات المفكوك كله ٢^ن. و(أ − ب) أس ن بييجي بنفس الشكل بس بإشارات متبادلة."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A student needs only the term in x cubed from a fifth power. Explain why the general term saves work and what r must be.",
-          "ar": "طالب يحتاج الحد المشتمل على x تكعيب فقط من قوة خامسة. فسر لماذا يوفر الحد العام الجهد وما قيمة r.",
-          "arz": "طالب محتاج الحد اللي فيه x تكعيب بس من قوة خامسة. فسّر ليه الحد العام بيوفر الشغل وقيمة r إيه."
+          "en": "A student needs only the term in x cubed from (2x+3)^5. Say which value of r produces it, and why the general term is faster than writing the whole expansion.",
+          "ar": "طالب يحتاج الحد المشتمل على س تكعيب من مفكوك (٢س+٣)^5 وحده. حدد قيمة ر التي تعطيه، وبيّن لماذا الحد العام أسرع من كتابة المفكوك كله.",
+          "arz": "طالب عايز الحد اللي فيه س تكعيب بس من مفكوك (٢س+٣)^5. قوله ر بتساوي كام عشان يطلع، وليه الحد العام أسرع من إنك تكتب المفكوك كله."
         }
       },
       {
@@ -46,9 +46,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The term is the combination of five taken three, times two cubed, which is ten times eight.",
-          "ar": "الحد هو توافيق خمسة مأخوذة ثلاثة في 2 تكعيب، أي عشرة في ثمانية.",
-          "arz": "الحد هو توافيق خمسة مأخوذة تلاتة في 2 تكعيب، يعني عشرة في تمانية."
+          "en": "Two slips the pages warn about: the number of terms is n+1 and not n, and in (a-b)^n the sign alternates, so a term is negative whenever the exponent of b in it is odd. Writing every term positive is the error the printed examples are there to stop.",
+          "ar": "خطأان تحذر منهما الصفحات: عدد الحدود ن+١ لا ن، وفي (أ − ب)^ن تتبادل الإشارات، فيكون الحد سالبًا كلما كان أُس ب فيه فرديًا. وكتابة كل الحدود موجبة هي الخطأ الذي تمنعه الأمثلة المحلولة.",
+          "arz": "فيه غلطتين الصفحات بتحذر منهم: عدد الحدود ن+١ مش ن، وفي (أ − ب) أس ن الإشارات بتتبادل، فالحد بيبقى سالب كل ما أس ب فيه يبقى فردي. وكتابة كل الحدود موجبة هو الغلط اللي الأمثلة المحلولة موجودة عشان تمنعه."
         }
       }
     ],
@@ -69,18 +69,18 @@
     "sortOrder": 2,
     "title": {
       "en": "The term containing a given power of x",
-      "ar": "إيجاد الحد المشتمل على س ك من المفكوك",
-      "arz": "إيجاد الحد المشتمل على س ك من المفكوك"
+      "ar": "إيجاد الحد المشتمل على س^ك من مفكوك ذي الحدين",
+      "arz": "إيجاد الحد المشتمل على س^ك من مفكوك ذي الحدين"
     },
     "learningObjectives": {
       "en": [
-        "Find one named term without expanding the bracket."
+        "en"
       ],
       "ar": [
-        "يجد حدًا معينًا دون فك القوس."
+        "ar"
       ],
       "arz": [
-        "بيلاقي حد معين من غير ما يفك القوس."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -89,18 +89,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "To find the term in a named power of x, write the general term with the two parts of the bracket in place, collect the powers of x into one exponent, then set that exponent equal to the wanted power and solve for r. The value of r must be a whole number between zero and n; if it is not, the bracket has no such term, which is itself the answer.",
-          "ar": "لإيجاد الحد المشتمل على قوة معينة من x نكتب الحد العام بعد وضع جزأي القوس، ثم نجمع أسس x في أس واحد، ونساويه بالقوة المطلوبة ونحل لإيجاد r. ويجب أن تكون r عددًا صحيحًا بين الصفر وn، وإلا فالمفكوك لا يحتوي هذا الحد، وهذا نفسه هو الجواب.",
-          "arz": "عشان نلاقي الحد اللي فيه قوة معينة من x بنكتب الحد العام بعد ما نحط جزأي القوس، وبعدين نجمع أسس x في أس واحد، ونساويه بالقوة المطلوبة ونحل عشان نجيب r. ولازم r تكون عدد صحيح بين الصفر وn، وإلا المفكوك مافيهوش الحد ده، وده نفسه الجواب."
+          "en": "Every term can be written from the general term: the term of rank r+1 is the combination of n taken r, multiplied by the first part to the power n-r and the second part to the power r. To find the term in a given power of x, collect the powers of x inside that general term into a single exponent written in terms of r, set it equal to the power asked for and solve for r. If r comes out a whole number between zero and n the term exists and its coefficient can be calculated; if it does not, the expansion has no such term. The term free of x is the one where the collected exponent is zero.",
+          "ar": "يمكن كتابة أي حد من الحد العام: الحد الذي رتبته ر+١ هو توافيق ن مأخوذة ر مضروبة في الجزء الأول أس (ن − ر) وفي الجزء الثاني أس ر. ولإيجاد الحد المشتمل على قوة معينة من س نجمع قوى س داخل الحد العام في أُس واحد بدلالة ر، ونساويه بالقوة المطلوبة ونحل بالنسبة إلى ر. فإن خرجت ر عددًا صحيحًا بين الصفر ون كان الحد موجودًا وأمكن حساب معامله، وإلا فالمفكوك لا يحتوي هذا الحد. والحد الخالي من س هو الذي يكون فيه الأُس المجموع صفرًا.",
+          "arz": "أي حد تقدر تكتبه من الحد العام: الحد اللي رتبته ر+١ هو توافيق ن مأخوذة ر في الجزء الأول أس (ن − ر) وفي الجزء التاني أس ر. وعشان تلاقي الحد اللي فيه قوة معينة من س، بتجمع قوى س جوه الحد العام في أس واحد بدلالة ر، وتساويه بالقوة المطلوبة وتطلع ر. لو ر طلعت عدد صحيح بين الصفر ون يبقى الحد موجود وتقدر تحسب معامله، ولو ما طلعتش يبقى المفكوك ما فيهوش الحد ده. والحد الخالي من س هو اللي الأس المجموع فيه بيساوي صفر."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A student sets the exponent equal to the wanted power and gets r equal to seven and a half. What should they conclude?",
-          "ar": "طالب ساوى الأس بالقوة المطلوبة فحصل على r تساوي سبعة ونصفًا. ماذا يستنتج؟",
-          "arz": "طالب ساوى الأس بالقوة المطلوبة فطلع r سبعة ونص. يستنتج إيه؟"
+          "en": "A student is asked for the term free of x in (2x - 1/(2x))^8 and writes the general term with the power of x collected. Ask them to solve for r and to say what the coefficient is once the powers of 2 are counted.",
+          "ar": "طالب مطلوب منه الحد الخالي من س في مفكوك (٢س − ١/(٢س))^8، فكتب الحد العام بعد جمع قوى س. اطلب منه حل المعادلة في ر ثم تحديد المعامل بعد حساب قوى ٢.",
+          "arz": "طالب مطلوب منه الحد الخالي من س في مفكوك (٢س − ١/(٢س))^8، فكتب الحد العام بعد ما جمع قوى س. قوله يحل على ر ويقول المعامل كام بعد ما يحسب قوى ٢."
         }
       },
       {
@@ -108,9 +108,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The wanted term has r equal to two, so the coefficient is the combination of six taken two times four.",
-          "ar": "الحد المطلوب فيه r تساوي اثنين، فالمعامل توافيق ستة مأخوذة اثنين في أربعة.",
-          "arz": "الحد المطلوب فيه r بتساوي اتنين، فالمعامل توافيق ستة مأخوذة اتنين في أربعة."
+          "en": "A fractional or negative value of r is an answer, not a failure: it proves the expansion has no such term, which is how the printed examples settle the question. Do not round r to the nearest whole number and do not answer with the nearest term instead.",
+          "ar": "القيمة الكسرية أو السالبة لـ ر إجابة لا فشل: فهي تثبت أن المفكوك لا يحتوي هذا الحد، وبها تحسم الأمثلة المحلولة السؤال. لا تقرّب ر إلى أقرب عدد صحيح ولا تجب بالحد الأقرب بدلًا من المطلوب.",
+          "arz": "لو ر طلعت كسر أو سالبة دي إجابة مش فشل: هي بتثبت إن المفكوك ما فيهوش الحد ده، وبها الأمثلة المحلولة بتحسم السؤال. ما تقرّبش ر لأقرب عدد صحيح وما تجاوبش بالحد الأقرب بدل المطلوب."
         }
       }
     ],
@@ -130,19 +130,19 @@
     "unitId": "pure_mathematics.prep3.u1",
     "sortOrder": 3,
     "title": {
-      "en": "The ratio between two consecutive terms",
-      "ar": "النسبة بين حدين متتاليين من المفكوك",
-      "arz": "النسبة بين حدين متتاليين من المفكوك"
+      "en": "The ratio between two consecutive terms of a binomial expansion",
+      "ar": "النسبة بين حدين متتاليين من مفكوك ذي الحدين",
+      "arz": "النسبة بين حدين متتاليين من مفكوك ذي حدين"
     },
     "learningObjectives": {
       "en": [
-        "Use a ratio to order the terms of an expansion."
+        "en"
       ],
       "ar": [
-        "يستخدم النسبة لترتيب حدود المفكوك."
+        "ar"
       ],
       "arz": [
-        "بيستخدم النسبة لترتيب حدود المفكوك."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -151,18 +151,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "The ratio of one term to the term before it is found by dividing their general forms, and after cancelling it reduces to a fraction that depends on r, on n and on the two parts of the bracket. When that ratio equals one the two terms are equal, above one the terms are still growing, and below one they are shrinking, so the ratio locates the greatest term.",
-          "ar": "تُوجد نسبة حد إلى الحد السابق عليه بقسمة صورتيهما العامتين، وبعد الاختصار تصير كسرًا يعتمد على r وعلى n وعلى جزأي القوس. فإذا ساوت النسبة الواحد تساوى الحدان، وإذا زادت فالحدود في تزايد، وإذا نقصت فالحدود في تناقص، فالنسبة تحدد أكبر حد.",
-          "arz": "نسبة حد للحد اللي قبله بتتوجد بقسمة صورتهم العامة، وبعد الاختصار بتبقى كسر بيعتمد على r وعلى n وعلى جزأي القوس. فلو النسبة ساوت واحد الحدين اتساووا، ولو زادت الحدود بتزيد، ولو نقصت الحدود بتنقص، فالنسبة بتحدد أكبر حد."
+          "en": "Dividing a term of the expansion by the term before it cancels most of the combinations and leaves a factor of n-r+1 over r, multiplied by the ratio of the second part of the binomial to the first. Dropping the two parts leaves the ratio of two consecutive coefficients. The same division, written with the inequality that the ratio is greater than one, shows where the terms stop growing, which is how the largest term of an expansion is located: the terms grow while the ratio stays above one and shrink after it falls below one.",
+          "ar": "قسمة حد من المفكوك على الحد الذي يسبقه تختصر معظم التوافيق وتترك عاملًا مقداره (ن − ر + ١)/ر مضروبًا في نسبة الجزء الثاني من ذات الحدين إلى الأول. وبإسقاط الجزأين تبقى نسبة معاملين متتاليين. والقسمة نفسها، مكتوبة بمتباينة أن النسبة أكبر من الواحد، تبيّن أين تتوقف الحدود عن التزايد، وبها يُعيَّن أكبر حد في المفكوك: الحدود تزيد ما دامت النسبة أكبر من واحد وتنقص بعد أن تصير أقل منه.",
+          "arz": "لما تقسم حد في المفكوك على الحد اللي قبله، معظم التوافيق بتختصر ويفضل عامل مقداره (ن − ر + ١)/ر مضروب في نسبة الجزء التاني من ذات الحدين للأول. ولو شلت الجزأين تفضل نسبة معاملين ورا بعض. ونفس القسمة، لو كتبتها بمتباينة إن النسبة أكبر من واحد، بتوريك الحدود بتوقف تزيد فين، وبها بتحدد أكبر حد في المفكوك: الحدود بتزيد طول ما النسبة فوق واحد وبتنقص بعد ما تنزل تحته."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A student wants the greatest term of an expansion. Explain how the ratio between consecutive terms finds it.",
-          "ar": "طالب يريد أكبر حد في مفكوك. فسر كيف تجده النسبة بين حدين متتاليين.",
-          "arz": "طالب عايز أكبر حد في مفكوك. فسّر إزاي النسبة بين حدين متتاليين بتلاقيه."
+          "en": "A student wants the largest term of (x+2y)^12 and starts by comparing each term with the one before it. Ask them what the ratio must cross for the terms to stop growing.",
+          "ar": "طالب يريد أكبر حد في مفكوك (س+٢ص)^12 وبدأ يقارن كل حد بالذي يسبقه. اسأله عند أي قيمة تعبر النسبة حتى تتوقف الحدود عن التزايد.",
+          "arz": "طالب عايز أكبر حد في مفكوك (س+٢ص)^12 وبدأ يقارن كل حد باللي قبله. اسأله النسبة بتعدي إيه عشان الحدود توقف تزيد."
         }
       },
       {
@@ -170,9 +170,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "Equal consecutive terms is exactly the case where the ratio is one.",
-          "ar": "تساوي الحدين المتتاليين هو بالضبط حالة النسبة الواحد.",
-          "arz": "تساوي الحدين المتتاليين هو بالظبط حالة النسبة الواحد."
+          "en": "The formula compares the term of rank r+1 with the term before it, so a question asking for the fifth term over the sixth needs the ratio turned upside down. The printed warning is there because the order is the usual slip, and the same slip appears when the ratio of the two parts is written the wrong way round.",
+          "ar": "الصيغة تقارن الحد الذي رتبته ر+١ بالحد الذي يسبقه، فالسؤال عن الحد الخامس نسبة إلى السادس يحتاج قلب النسبة. والتحذير المطبوع موجود لأن الترتيب هو الزلة المعتادة، والزلة نفسها تظهر عند كتابة نسبة الجزأين مقلوبة.",
+          "arz": "الصيغة بتقارن الحد اللي رتبته ر+١ باللي قبله، فالسؤال عن الخامس نسبة للسادس محتاج تقلب النسبة. والتحذير المطبوع موجود لأن الترتيب هو الغلط المعتاد، ونفس الغلط بيظهر لما تكتب نسبة الجزأين مقلوبة."
         }
       }
     ],
@@ -198,13 +198,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Convert between algebraic and trigonometric form."
+        "en"
       ],
       "ar": [
-        "يحول بين الصورة الجبرية والمثلثية."
+        "ar"
       ],
       "arz": [
-        "بيحوّل بين الصورة الجبرية والمثلثية."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -213,18 +213,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "A complex number written as a plus b i can be drawn as a point, and its distance from the origin is the modulus while the angle its radius makes with the positive real axis is the argument. In trigonometric form the number is the modulus multiplied by the cosine of the argument plus i sine of the same angle. Multiplication then multiplies the moduli and adds the arguments, and division divides the moduli and subtracts the arguments.",
-          "ar": "العدد المركب المكتوب a + b i يمكن رسمه نقطةً، وبعده عن نقطة الأصل هو المقياس، والزاوية التي يصنعها نصف قطره مع المحور الحقيقي الموجب هي السعة. وفي الصورة المثلثية يكون العدد المقياس مضروبًا في جيب تمام السعة زائد i جيب السعة نفسها. وعندئذ يضرب الضرب المقياسين ويجمع السعتين، ويقسم القسمة المقياسين ويطرح السعتين.",
-          "arz": "العدد المركب المكتوب a + b i ممكن نرسمه نقطة، وبعده عن نقطة الأصل هو المقياس، والزاوية اللي بيعملها نصف قطره مع المحور الحقيقي الموجب هي السعة. وفي الصورة المثلثية العدد هو المقياس مضروب في جيب تمام السعة زائد i جيب نفس السعة. وساعتها الضرب بيضرب المقياسين وبيجمع السعتين، والقسمة بتقسم المقياسين وبتطرح السعتين."
+          "en": "A complex number is drawn on the Argand plane with its real part on the horizontal axis and its imaginary part on the vertical one. Its modulus is the distance from the origin, the square root of the sum of the squares of the two parts, and its amplitude is the angle between the positive direction of the horizontal axis and the line from the origin to the point. The quadrant decides the amplitude, because the tangent alone cannot tell a point from its reflection through the origin. Writing the number as the modulus multiplied by the cosine of the amplitude plus the imaginary unit times the sine of the amplitude is the trigonometric form. In that form a product multiplies the moduli and adds the amplitudes, and a quotient divides the moduli and subtracts them, which is what makes the form worth using.",
+          "ar": "يُرسم العدد المركب على مستوى أرغاند بجزئه الحقيقي على المحور الأفقي وجزئه التخيلي على المحور الرأسي. ومقياسه هو بعده عن نقطة الأصل، أي الجذر التربيعي لمجموع مربعي الجزأين، وسعته هي الزاوية بين الاتجاه الموجب للمحور الأفقي والخط المار من نقطة الأصل إلى النقطة. والربع هو الذي يحدد السعة، لأن الظل وحده لا يفرّق بين النقطة وانعكاسها حول نقطة الأصل. وكتابة العدد في صورة المقياس مضروبًا في جيب تمام السعة زائد الوحدة التخيلية في جيب السعة هي الصورة المثلثية. وفي هذه الصورة يُضرب حاصل ضرب عددين في مقياسيهما ويجمع في سعتيهما، ويقسم خارج قسمة عددين مقياسيهما ويطرح في سعتيهما، وهذا ما يجعل للصورة فائدة.",
+          "arz": "العدد المركب بيترسم على مستوى أرغاند بجزئه الحقيقي على المحور الأفقي وجزئه التخيلي على المحور الرأسي. ومقياسه بعده عن نقطة الأصل، يعني الجذر التربيعي لمجموع مربعي الجزأين، وسعته الزاوية بين الاتجاه الموجب للمحور الأفقي والخط اللي رايح من نقطة الأصل للنقطة. والربع هو اللي بيحدد السعة، لأن الظل لوحده ما بيفرقش بين النقطة وانعكاسها حول نقطة الأصل. ولو كتبت العدد على إنه المقياس مضروب في جيب تمام السعة زائد الوحدة التخيلية في جيب السعة، دي الصورة المثلثية. وفي الصورة دي حاصل ضرب عددين بيتضرب مقياسيهم وبيتجمع سعتيهم، وخارج القسمة بيقسم المقياسين وبيطرح السعتين، وده اللي بيخلي للصورة لازمة."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "Two complex numbers are multiplied. Explain why the answer has the product of the moduli and the sum of the arguments.",
-          "ar": "يُضرب عددان مركبان. فسر لماذا يكون الجواب حاصل ضرب المقياسين ومجموع السعتين.",
-          "arz": "عددين مركبين بيتضربوا. فسّر ليه الجواب حاصل ضرب المقياسين ومجموع السعتين."
+          "en": "A student is given the number minus one minus i and writes its amplitude as pi over four. Ask them to draw it on the Argand plane and say what the correct amplitude is and why the tangent alone misled them.",
+          "ar": "طالب أُعطي العدد (١ − ت) سالبًا وكتب سعته π/٤. اطلب منه رسمه على مستوى أرغاند وتحديد السعة الصحيحة وسبب خداع الظل له وحده.",
+          "arz": "طالب أخد العدد (١ − ت) بالسالب وكتب سعته π/٤. قوله يرسمه على مستوى أرغاند ويقول السعة الصح كام وليه الظل لوحده غشّه."
         }
       },
       {
@@ -232,9 +232,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The modulus is the square root of nine plus sixteen.",
-          "ar": "المقياس هو جذر تسعة زائد ستة عشر.",
-          "arz": "المقياس هو جذر تسعة زائد ستة عشر."
+          "en": "The pages warn about the amplitude twice: the tangent of the amplitude gives the same value in two opposite quadrants, so the position of the point must be checked, and the amplitude has no single value because adding a whole turn gives another one, which is why the principal amplitude is fixed between minus pi and pi. They also warn about the special values on the axes, where the tangent is undefined or zero and the amplitude is read from the figure.",
+          "ar": "تحذر الصفحات من السعة مرتين: ظل السعة يعطي القيمة نفسها في ربعين متقابلين، فلا بد من التحقق من موضع النقطة، وللسعة عدد غير منتهٍ من القيم لأن إضافة دورة كاملة تعطي قيمة أخرى، ولهذا تُثبَّت السعة الأساسية بين −π وπ. وتحذر أيضًا من القيم الخاصة على المحاور، حيث الظل غير معرف أو صفر وتُقرأ السعة من الرسم.",
+          "arz": "الصفحات بتحذر من السعة مرتين: ظل السعة بيدي نفس القيمة في ربعين متقابلين، فلازم تتأكد من مكان النقطة، والسعة ليها عدد ما بيخلصش من القيم لأن إضافة دورة كاملة بتدي قيمة تانية، وعشان كده السعة الأساسية بتتثبت بين −π وπ. وكمان بتحذر من القيم الخاصة على المحاور، لما الظل يبقى مش معرّف أو صفر والسعة بتتقرأ من الرسم."
         }
       }
     ],
@@ -260,13 +260,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Raise a complex number to a power quickly."
+        "en"
       ],
       "ar": [
-        "يرفع عددًا مركبًا لقوة بسرعة."
+        "ar"
       ],
       "arz": [
-        "بيرفع عدد مركب لقوة بسرعة."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -275,18 +275,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "The theorem of de Moivre says that a complex number in trigonometric form raised to a whole power has its modulus raised to that power and its argument multiplied by it. The rule turns a long repeated multiplication into one step, and it works for negative powers too, where the modulus goes to the same power in the denominator.",
-          "ar": "تقول نظرية ديموافر إن العدد المركب في الصورة المثلثية إذا رُفع لقوة صحيحة ارتفع مقياسه لتلك القوة وضُربت سعته فيها. فتحول القاعدة ضربًا متكررًا طويلًا إلى خطوة واحدة، وتصلح للقوى السالبة أيضًا حيث يذهب المقياس إلى القوة نفسها في المقام.",
-          "arz": "نظرية ديموافر بتقول إن العدد المركب في الصورة المثلثية لو اترفع لقوة صحيحة مقياسه بيترفع للقوة دي وسعته بتتضرب فيها. فالقاعدة بتحول ضرب متكرر طويل لخطوة واحدة، وبتنفع للقوى السالبة كمان حيث المقياس بيروح للقوة نفسها في المقام."
+          "en": "The theorem states that for a positive integer n, the bracket of cosine of an angle plus the imaginary unit times its sine, raised to n, equals the cosine of n times the angle plus the imaginary unit times the sine of n times the angle. A number whose modulus is not one carries its modulus to the same power, so its power is the modulus to n multiplied by that bracket with the angle multiplied by n. The theorem runs in both directions: it computes a high power in one step, and it turns the cosine or the sine of a multiple angle into powers of the cosine or sine of the single angle. Its other use is solving equations of the form z to n equals a number, where the angle plus whole turns is divided by n.",
+          "ar": "تنص النظرية على أن قوس جيب تمام زاوية زائد الوحدة التخيلية في جيبها مرفوعًا إلى قوة صحيحة موجبة ن يساوي جيب تمام ن مضروبة في الزاوية زائد الوحدة التخيلية في جيب ن مضروبة في الزاوية. والعدد الذي لا يساوي مقياسه واحدًا يُرفع مقياسه إلى القوة نفسها، فتصير قوته المقياس أس ن مضروبًا في القوس نفسه مع ضرب الزاوية في ن. وتعمل النظرية في الاتجاهين: فهي تحسب قوة كبيرة في خطوة، وتحوّل جيب تمام زاوية مضاعفة أو جيبها إلى قوى جيب تمام الزاوية الواحدة أو جيبها. واستخدامها الآخر حل معادلات على الصورة ع^ن = عدد، حيث تُقسم الزاوية مضافًا إليها دورات كاملة على ن.",
+          "arz": "النظرية بتقول إن قوس جيب تمام زاوية زائد الوحدة التخيلية في جيبها مرفوع لقوة صحيحة موجبة ن بيساوي جيب تمام ن في الزاوية زائد الوحدة التخيلية في جيب ن في الزاوية. والعدد اللي مقياسه مش واحد، مقياسه بيترفع لنفس القوة، فقوته بتبقى المقياس أس ن مضروب في نفس القوس والزاوية مضروبة في ن. والنظرية بتشتغل في الاتجاهين: بتحسب قوة كبيرة في خطوة واحدة، وبتخلي جيب تمام زاوية مضاعفة أو جيبها يبقى قوى جيب تمام الزاوية الواحدة أو جيبها. واستخدامها التاني حل معادلات على الصورة ع أس ن = عدد، وفيها الزاوية زائد دورات كاملة بتتقسم على ن."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A student must compute a complex number to the twelfth power. Explain what de Moivre saves and what it does not change.",
-          "ar": "طالب عليه أن يحسب عددًا مركبًا أس اثني عشر. فسر ما توفره ديموافر وما لا تغيره.",
-          "arz": "طالب لازم يحسب عدد مركب أس اتناشر. فسّر ديموافر بتوفر إيه ومابتغيّرش إيه."
+          "en": "A student computes (1 - i)^8 and writes 16i. Ask them to state the modulus and the amplitude of 1 - i first, and to say what the angle becomes after multiplying it by eight.",
+          "ar": "طالب حسب (١ − ت)^8 فكتب ١٦ت. اطلب منه تحديد المقياس والسعة للعدد (١ − ت) أولًا، ثم بيان الزاوية بعد ضربها في ثمانية.",
+          "arz": "طالب حسب (١ − ت) أس ٨ فكتب ١٦ت. قوله الأول يجيب المقياس والسعة للعدد (١ − ت)، وبعدين يقول الزاوية بقت كام بعد ما تضربها في تمانية."
         }
       },
       {
@@ -294,9 +294,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The argument is multiplied, the modulus is raised.",
-          "ar": "السعة تُضرب، والمقياس يُرفع.",
-          "arz": "السعة بتتضرب، والمقياس بيترفع."
+          "en": "The modulus must be raised with the bracket: applying the theorem to the bracket alone gives the direction of the power and loses its size. The pages also fix n as a positive integer in this form, and treat the fractional case through roots rather than by the same formula, so a root written as a fractional power needs the roots section, not this one.",
+          "ar": "لا بد من رفع المقياس مع القوس: فتطبيق النظرية على القوس وحده يعطي اتجاه القوة ويضيع حجمها. وتثبّت الصفحات ن عددًا صحيحًا موجبًا في هذه الصورة، وتعالج الحالة الكسرية بالجذور لا بالصيغة نفسها، فالجذر المكتوب كقوة كسرية يحتاج قسم الجذور لا هذا القسم.",
+          "arz": "لازم ترفع المقياس مع القوس: لو طبقت النظرية على القوس لوحده هتجيب اتجاه القوة وتضيع حجمها. والصفحات بتثبت ن عدد صحيح موجب في الصورة دي، وبتعالج الحالة الكسرية بالجذور مش بنفس الصيغة، فالجذر المكتوب كقوة كسرية محتاج قسم الجذور مش القسم ده."
         }
       }
     ],
@@ -322,13 +322,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Use the roots of one to simplify powers."
+        "en"
       ],
       "ar": [
-        "يستخدم جذور الواحد لتبسيط القوى."
+        "ar"
       ],
       "arz": [
-        "بيستخدم جذور الواحد لتبسيط القوى."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -337,18 +337,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "The equation of the cube of a number equal to one has three roots: one itself, and two complex roots that are the square of each other. The three roots add to zero, each of the two complex roots satisfies the relation that its square plus itself plus one is zero, and every cube of a root returns to one, so a high power can be reduced by dividing its exponent by three.",
-          "ar": "لمعادلة تكعيب العدد يساوي واحد ثلاثة جذور: الواحد نفسه، وجذران مركبان أحدهما مربع الآخر. ومجموع الجذور الثلاثة صفر، وكل من الجذرين المركبين يحقق أن مربعه زائد نفسه زائد واحد يساوي صفرًا، وتكعيب أي جذر يعود إلى واحد، فتُختصر القوة الكبيرة بقسمة أسها على ثلاثة.",
-          "arz": "معادلة تكعيب العدد يساوي واحد ليها تلات جذور: الواحد نفسه، وجذرين مركبين واحد منهم مربع التاني. ومجموع التلات جذور صفر، وكل جذر من المركبين بيحقق إن مربعه زائد نفسه زائد واحد يساوي صفر، وتكعيب أي جذر بيرجع لواحد، فالقوة الكبيرة بتتختصر بقسمة أسها على تلاتة."
+          "en": "The equation z cubed equals one has three roots: one, and the two numbers minus a half plus or minus root three over two times the imaginary unit. The first of the two is written omega and the second omega squared. All three lie on the unit circle and are the vertices of an equilateral triangle. Three relations do most of the work: omega cubed is one, one plus omega plus omega squared is zero, and the conjugate of omega is its square, which is also its reciprocal. Because of the first relation the powers of omega repeat every three, so any power reduces to one of the three roots by dividing the exponent by three and keeping the remainder.",
+          "ar": "للمعادلة ع^3 = ١ ثلاثة جذور: الواحد، والعددان سالب نصف زائد أو ناقص جذر ثلاثة على اثنين في الوحدة التخيلية. ويُرمز لأول الاثنين بـ ω وللثاني بـ ω^2. والجذور الثلاثة تقع على دائرة الوحدة وتكوّن رؤوس مثلث متساوي الأضلاع. وتقوم ثلاث علاقات بمعظم العمل: ω^3 = ١، و١ + ω + ω^2 = صفر، ومرافق ω هو مربعه وهو أيضًا مقلوبه. وبسبب العلاقة الأولى تتكرر قوى ω كل ثلاثة، فأي قوة تختزل إلى أحد الجذور الثلاثة بقسمة الأُس على ثلاثة والأخذ بالباقي.",
+          "arz": "معادلة ع أس ٣ = ١ ليها تلات جذور: الواحد، والعددين سالب نص زائد أو ناقص جذر تلاتة على اتنين في الوحدة التخيلية. وأول الاتنين بنرمز له ω والتاني ω تربيع. والجذور التلاتة على دايرة الوحدة وبيعملوا رؤوس مثلث متساوي الأضلاع. وتلات علاقات بيعملوا معظم الشغل: ω تكعيب = ١، و١ + ω + ω تربيع = صفر، ومرافق ω هو مربعه وهو كمان مقلوبه. وبسبب العلاقة الأولى قوى ω بتتكرر كل تلاتة، فأي قوة بتختزل لواحد من الجذور التلاتة بقسمة الأس على تلاتة والأخذ بالباقي."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A student meets the tenth power of a complex cube root of one. Explain how to reduce it without multiplying.",
-          "ar": "طالب يقابل القوة العاشرة لأحد الجذور التكعيبية المركبة للواحد. فسر كيف يختصرها دون ضرب.",
-          "arz": "طالب بيقابل القوة العاشرة لواحد من الجذور التكعيبية المركبة للواحد. فسّر إزاي يختصرها من غير ضرب."
+          "en": "A student has to simplify one plus omega plus omega squared plus omega cubed up to omega to the tenth. Ask them how many complete groups of three they can remove and what is left.",
+          "ar": "طالب مطلوب منه تبسيط ١ + ω + ω^2 + ω^3 حتى ω^10. اسأله كم مجموعة كاملة من ثلاثة يستطيع حذفها وما يتبقى.",
+          "arz": "طالب مطلوب منه يبسط ١ + ω + ω تربيع + ω تكعيب لحد ω أس ١٠. اسأله كام مجموعة كاملة من تلاتة يقدر يشيلها ويفضل إيه."
         }
       },
       {
@@ -356,9 +356,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The three roots add to zero, which is used constantly in simplification.",
-          "ar": "مجموع الجذور الثلاثة صفر، ويُستخدم كثيرًا في التبسيط.",
-          "arz": "مجموع التلات جذور صفر، وبيتستخدم كتير في التبسيط."
+          "en": "Omega is not minus one, and omega squared is not omega: the three roots are distinct and only their sum is zero. The other slip the pages warn about is reducing a power by the exponent itself instead of by the remainder after dividing by three, which turns a whole power into the wrong root.",
+          "ar": "ω ليست سالب واحد، وω^2 ليست ω: الجذور الثلاثة مختلفة ومجموعها وحده صفر. والزلة الأخرى التي تحذر منها الصفحات اختزال القوة بالأُس نفسه بدل الباقي بعد القسمة على ثلاثة، فيتحول أُس كامل إلى الجذر الخطأ.",
+          "arz": "ω مش سالب واحد، وω تربيع مش ω: الجذور التلاتة مختلفة ومجموعهم بس هو الصفر. والغلط التاني اللي الصفحات بتحذر منه اختزال القوة بالأس نفسه بدل الباقي بعد القسمة على تلاتة، فالقوة الكاملة بتتحول للجذر الغلط."
         }
       }
     ],
@@ -384,13 +384,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Find a distance between two points in space."
+        "en"
       ],
       "ar": [
-        "يجد البعد بين نقطتين في الفراغ."
+        "ar"
       ],
       "arz": [
-        "بيلاقي البعد بين نقطتين في الفراغ."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -399,18 +399,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "A point in space is fixed by three coordinates measured along three axes that meet at right angles. The distance between two points is the square root of the sum of the squares of the three differences of their coordinates, which is the same rule as in the plane with one more square added. The midpoint of a segment has for each coordinate the average of the two points.",
-          "ar": "تتحدد النقطة في الفراغ بثلاثة إحداثيات على ثلاثة محاور متعامدة. والبعد بين نقطتين هو جذر مجموع مربعات فروق الإحداثيات الثلاثة، وهي القاعدة نفسها في المستوى بزيادة مربع واحد. ومنتصف القطعة إحداثيه في كل اتجاه متوسط إحداثي الطرفين.",
-          "arz": "النقطة في الفراغ بتتحدد بتلات إحداثيات على تلات محاور متعامدة. والبعد بين نقطتين هو جذر مجموع مربعات فروق الإحداثيات التلاتة، وهي نفس القاعدة في المستوى بزيادة مربع واحد. ومنتصف القطعة إحداثيه في كل اتجاه متوسط إحداثي الطرفين."
+          "en": "A point in space is fixed by three coordinates read along three axes that meet at right angles at the origin, and the same point is the corner of a rectangular box whose edges lie along the axes. The distance between two points uses the Pythagoras argument twice: the square of the distance is the sum of the squares of the three differences of the coordinates, so the distance is the square root of that sum. In the plane the same rule keeps two differences instead of three. The midpoint of a segment has coordinates that are the averages of the coordinates of its two ends, each coordinate averaged on its own.",
+          "ar": "تُعيَّن النقطة في الفراغ بثلاثة إحداثيات تُقرأ على ثلاثة محاور متعامدة تلتقي في نقطة الأصل، والنقطة نفسها رأس متوازي مستطيلات أحرفه على المحاور. ويستخدم البعد بين نقطتين حجة فيثاغورس مرتين: فمربع البعد هو مجموع مربعات فروق الإحداثيات الثلاثة، والبعد هو الجذر التربيعي لهذا المجموع. وفي المستوى تحتفظ القاعدة نفسها بفرقين لا ثلاثة. ومنتصف القطعة المستقيمة إحداثياته هي متوسطات إحداثيات طرفيها، كل إحداثي على حدة.",
+          "arz": "النقطة في الفراغ بتتعين بتلات إحداثيات بتتقرأ على تلات محاور متعامدة بتلتقي في نقطة الأصل، والنقطة نفسها رأس متوازي مستطيلات أحرفه على المحاور. والبعد بين نقطتين بيستخدم حجة فيثاغورس مرتين: مربع البعد هو مجموع مربعات فروق الإحداثيات التلاتة، والبعد هو الجذر التربيعي للمجموع ده. وفي المستوى نفس القاعدة بس بفرقين مش تلاتة. ومنتصف القطعة إحداثياته متوسطات إحداثيات طرفيها، كل إحداثي لوحده."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A student measures a diagonal of a box. Explain why the space distance formula applies and what each difference represents.",
-          "ar": "طالب يقيس قطرًا في صندوق. فسر لماذا تنطبق قاعدة البعد في الفراغ وما الذي يمثله كل فرق.",
-          "arz": "طالب بيقيس قطر في صندوق. فسّر ليه قاعدة البعد في الفراغ بتنطبق وكل فرق بيمثل إيه."
+          "en": "A student measures the distance from (1, 2, 3) to (4, 6, 3) and answers seven. Ask them to write the three differences before squaring and to say which difference they treated wrongly.",
+          "ar": "طالب قاس البعد بين (١، ٢، ٣) و(٤، ٦، ٣) فكان جوابه ٧. اطلب منه كتابة الفروق الثلاثة قبل التربيع وبيان الفرق الذي عالجه خطأ.",
+          "arz": "طالب قاس البعد بين (١، ٢، ٣) و(٤، ٦، ٣) وطلع جوابه ٧. قوله يكتب الفروق التلاتة قبل التربيع ويقول عالج أنهي فرق غلط."
         }
       },
       {
@@ -418,9 +418,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The squares of the differences are nine, sixteen and zero.",
-          "ar": "مربعات الفروق تسعة وستة عشر وصفر.",
-          "arz": "مربعات الفروق تسعة وستة عشر وصفر."
+          "en": "Dropping one of the three differences is the usual slip, and it happens when one coordinate is the same in both points, because the missing term looks harmless. The second slip is in the midpoint: averaging two coordinates and adding the third, or forgetting to divide the sum by two at all.",
+          "ar": "إسقاط أحد الفروق الثلاثة هو الزلة المعتادة، وتحدث عندما يتساوى إحداثي في النقطتين لأن الحد الغائب يبدو غير مؤثر. والزلة الثانية في المنتصف: أخذ متوسط إحداثيين وجمع الثالث، أو نسيان القسمة على اثنين أصلًا.",
+          "arz": "إسقاط واحد من الفروق التلاتة هو الغلط المعتاد، وبيحصل لما إحداثي يبقى زي ما هو في النقطتين لأن الحد الغايب بيبان مش مؤثر. والغلط التاني في المنتصف: تجيب متوسط إحداثيين وتجمع التالت، أو تنسى تقسم على اتنين خالص."
         }
       }
     ],
@@ -446,13 +446,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Write a vector in components and find its length."
+        "en"
       ],
       "ar": [
-        "يكتب متجهًا بمركباته ويجد طوله."
+        "ar"
       ],
       "arz": [
-        "بيكتب متجه بمركباته وبيجيب طوله."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -461,18 +461,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "A vector in space is written as its three components along the axes, and two vectors are added or subtracted component by component. Its length is the square root of the sum of the squares of the components, and dividing it by that length gives a unit vector in the same direction. Multiplying by a scalar changes the length and may reverse the direction without changing the line it lies on.",
-          "ar": "يُكتب المتجه في الفراغ بمركباته الثلاث على المحاور، ويُجمع المتجهان أو يُطرحان مركبًا مركبًا. وطوله جذر مجموع مربعات مركباته، وقسمته على هذا الطول تعطي متجه وحدة في الاتجاه نفسه. والضرب في عدد قياسي يغير الطول وقد يعكس الاتجاه دون تغيير المستقيم الذي يقع عليه.",
-          "arz": "المتجه في الفراغ بيتكتب بمركباته التلاتة على المحاور، والمتجهين بيتجمعوا ولا بيتطرحوا مركب مركب. وطوله جذر مجموع مربعات مركباته، وقسمته على الطول ده بتدي متجه وحدة في نفس الاتجاه. والضرب في عدد قياسي بيغير الطول وممكن يعكس الاتجاه من غير ما يغير المستقيم اللي هو عليه."
+          "en": "The position vector of a point is the ordered triple of its coordinates, and its norm is the square root of the sum of the squares of the three components. Two vectors are equal when their three components are equal, and vectors are added and multiplied by a number component by component. A vector whose norm is one is a unit vector, and dividing any vector by its norm gives the unit vector in its direction. The vector from A to B is the position vector of B minus the position vector of A, and the reverse direction is its negative. A vector can be written as a combination of the three unit vectors along the axes, and the angles it makes with the axes are described by their cosines, whose squares add up to one.",
+          "ar": "متجه موضع النقطة هو الثلاثي المرتب من إحداثياتها، ومعياره هو الجذر التربيعي لمجموع مربعات المركبات الثلاث. ويتساوى متجهان إذا تساوت مركباتهما الثلاث، وتُجمع المتجهات وتُضرب في عدد مركبةً مركبة. والمتجه الذي معياره واحد هو متجه وحدة، وقسمة أي متجه على معياره تعطي متجه الوحدة في اتجاهه. والمتجه من أ إلى ب هو متجه موضع ب ناقص متجه موضع أ، والاتجاه العكسي هو نظيره السالب. ويمكن كتابة المتجه بدلالة متجهات الوحدة الثلاثة على المحاور، وتوصف الزوايا التي يصنعها مع المحاور بجيوب تمامها التي مجموع مربعاتها واحد.",
+          "arz": "متجه موضع النقطة هو التلاتي المرتب من إحداثياتها، ومعياره الجذر التربيعي لمجموع مربعات المركبات التلاتة. ومتجهين بيتساووا لما مركباتهم التلاتة تتساوى، والمتجهات بتتجمع وبتتضرب في عدد مركبة مركبة. والمتجه اللي معياره واحد هو متجه وحدة، وقسمة أي متجه على معياره بتدي متجه الوحدة في اتجاهه. والمتجه من أ لـ ب هو متجه موضع ب ناقص متجه موضع أ، والاتجاه العكسي هو نظيره السالب. والمتجه ممكن يتكتب بدلالة متجهات الوحدة التلاتة على المحاور، والزوايا اللي بيعملها مع المحاور بتتوصف بجيوب تمامها اللي مجموع مربعاتها واحد."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A student needs a unit vector along a given direction. Explain the two steps and what the result tells you.",
-          "ar": "طالب يحتاج متجه وحدة في اتجاه معطى. فسر الخطوتين وما يخبرك به الناتج.",
-          "arz": "طالب محتاج متجه وحدة في اتجاه معطى. فسّر الخطوتين والناتج بيقولك إيه."
+          "en": "A student is asked for the unit vector in the direction of (2, -1, 2) and answers (1, -1, 1). Ask them for the norm first, and for the number each component must be divided by.",
+          "ar": "طالب مطلوب منه متجه الوحدة في اتجاه (٢، −١، ٢) فأجاب (١، −١، ١). اطلب منه حساب المعيار أولًا، والعدد الذي تُقسم عليه كل مركبة.",
+          "arz": "طالب مطلوب منه متجه الوحدة في اتجاه (٢، −١، ٢) فجاوب (١، −١، ١). قوله يجيب المعيار الأول، والعدد اللي كل مركبة بتتقسم عليه."
         }
       },
       {
@@ -480,9 +480,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The squares are four, one and four, and their sum is nine.",
-          "ar": "المربعات أربعة وواحد وأربعة ومجموعها تسعة.",
-          "arz": "المربعات أربعة وواحد وأربعة ومجموعهم تسعة."
+          "en": "The pages warn that the norm of a sum is not the sum of the norms; the triangle inequality makes it smaller unless the two vectors point the same way, so a norm cannot be distributed over a sum. They also warn about the order in the vector from A to B, which is B minus A, and reversing it changes the sign of every component.",
+          "ar": "تحذر الصفحات من أن معيار المجموع ليس مجموع المعيارين؛ فمتباينة المثلث تجعله أصغر إلا إذا اتجه المتجهان الاتجاه نفسه، فلا يوزَّع المعيار على الجمع. وتحذر أيضًا من الترتيب في المتجه من أ إلى ب فهو ب ناقص أ، وقلبه يغير إشارة كل مركبة.",
+          "arz": "الصفحات بتحذر إن معيار المجموع مش مجموع المعيارين؛ متباينة المثلث بتخليه أصغر إلا لو المتجهين في نفس الاتجاه، فالمعيار ما بيتوزعش على الجمع. وكمان بتحذر من الترتيب في المتجه من أ لـ ب فهو ب ناقص أ، وقلبه بيغير إشارة كل مركبة."
         }
       }
     ],
@@ -502,19 +502,19 @@
     "unitId": "pure_mathematics.prep3.u3",
     "sortOrder": 3,
     "title": {
-      "en": "The product of vectors",
+      "en": "Multiplying vectors",
       "ar": "ضرب المتجهات",
       "arz": "ضرب المتجهات"
     },
     "learningObjectives": {
       "en": [
-        "Use the two products and read what each tells you."
+        "en"
       ],
       "ar": [
-        "يستخدم الضربين ويقرأ ما يخبر به كل منهما."
+        "ar"
       ],
       "arz": [
-        "بيستخدم الضربين ويقرا كل واحد بيقول إيه."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -523,18 +523,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "Two vectors have two products. The scalar product multiplies matching components and adds, giving a number that is zero exactly when the two are perpendicular, and it equals the product of the lengths times the cosine of the angle between them. The vector product gives a new vector perpendicular to both, its length is the product of the lengths times the sine of the angle, and its direction follows the right hand rule.",
-          "ar": "للمتجهين ضربان. الضرب القياسي يضرب المركبات المتناظرة ويجمع فيعطي عددًا يساوي صفرًا إذا وفقط إذا كان المتجهان متعامدين، ويساوي حاصل ضرب الطولين في جيب تمام الزاوية بينهما. والضرب الاتجاهي يعطي متجهًا جديدًا عموديًا عليهما، وطوله حاصل ضرب الطولين في جيب الزاوية، واتجاهه وفق قاعدة اليد اليمنى.",
-          "arz": "للمتجهين ضربين. الضرب القياسي بيضرب المركبات المتناظرة وبيجمع فبيدي عدد بيساوي صفر لو وفقط لو المتجهين متعامدين، وبيساوي حاصل ضرب الطولين في جيب تمام الزاوية بينهم. والضرب الاتجاهي بيدي متجه جديد عمودي عليهم، وطوله حاصل ضرب الطولين في جيب الزاوية، واتجاهه حسب قاعدة اليد اليمنى."
+          "en": "Two products are defined on vectors in space. The scalar product of two vectors is the product of their norms and the cosine of the angle between them, and in coordinates it is the sum of the products of matching components; it is a number, and it is zero exactly when the two vectors are perpendicular, which is the test for perpendicularity. The vector product is the product of the norms and the sine of the angle, directed along the perpendicular to both by the right hand rule, and in coordinates it is the determinant whose first row is the three unit vectors; it is a vector, it changes sign when the two vectors are swapped, and its norm is the area of the parallelogram they span. The scalar triple product of three vectors is the determinant of their components and gives the volume of the parallelepiped they span, and it vanishes when the three lie in one plane.",
+          "ar": "يُعرَّف للمتجهات في الفراغ ضربان. الضرب القياسي لمتجهين هو حاصل ضرب معياريهما في جيب تمام الزاوية بينهما، وفي الإحداثيات هو مجموع حواصل ضرب المركبات المتناظرة؛ وهو عدد، وينعدم تمامًا عندما يكون المتجهان متعامدين، وهذا هو اختبار التعامد. والضرب الاتجاهي هو حاصل ضرب المعيارين في جيب الزاوية، واتجاهه عمودي على المتجهين وفق قاعدة اليد اليمنى، وفي الإحداثيات هو المحدد الذي صفّه الأول متجهات الوحدة الثلاثة؛ وهو متجه، وتتغير إشارته بتبديل المتجهين، ومعياره مساحة متوازي الأضلاع الذي يحددانه. والضرب الثلاثي القياسي لثلاثة متجهات هو محدد مركباتها ويعطي حجم متوازي السطوح الذي تحددانه، وينعدم إذا كانت الثلاثة في مستوى واحد.",
+          "arz": "للمتجهات في الفراغ فيه ضربين. الضرب القياسي لمتجهين هو حاصل ضرب معياريهم في جيب تمام الزاوية بينهم، وفي الإحداثيات هو مجموع حواصل ضرب المركبات المتناظرة؛ وهو عدد، وبيبقى صفر بالظبط لما المتجهين يبقوا متعامدين، وده اختبار التعامد. والضرب الاتجاهي هو حاصل ضرب المعيارين في جيب الزاوية، واتجاهه عمودي على الاتنين بقاعدة اليد اليمنى، وفي الإحداثيات هو المحدد اللي صفّه الأول متجهات الوحدة التلاتة؛ وهو متجه، وإشارته بتتغير لو بدلت المتجهين، ومعياره مساحة متوازي الأضلاع اللي بيعملوه. والضرب الثلاثي القياسي لتلات متجهات هو محدد مركباتهم وبيعطي حجم متوازي السطوح اللي بيعملوه، وبيبقى صفر لو التلاتة في مستوى واحد."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "Two vectors are given and a student needs to know whether they are perpendicular. Which product answers that, and why?",
-          "ar": "متجهان معطيان ويحتاج طالب أن يعرف هل هما متعامدان. أي ضرب يجيب عن ذلك ولماذا؟",
-          "arz": "متجهين معطيين وطالب محتاج يعرف هما متعامدين ولا لأ. أنهي ضرب بيجاوب على كده وليه؟"
+          "en": "A student computes the scalar product of two vectors and writes the answer as a vector. Ask them what kind of quantity each of the two products gives, and which one changes sign when the two vectors are swapped.",
+          "ar": "طالب حسب الضرب القياسي لمتجهين وكتب الناتج متجهًا. اسأله عن نوع الكمية التي يعطيها كل ضرب، وأيهما تتغير إشارته بتبديل المتجهين.",
+          "arz": "طالب حسب الضرب القياسي لمتجهين وكتب الناتج متجه. اسأله كل ضرب بيدي كمية من نوع إيه، وأنهي واحد إشارته بتتغير لما تبدل المتجهين."
         }
       },
       {
@@ -542,9 +542,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "Two plus zero minus three gives minus one.",
-          "ar": "اثنان زائد صفر ناقص ثلاثة يساوي سالب واحد.",
-          "arz": "اتنين زائد صفر ناقص تلاتة يساوي سالب واحد."
+          "en": "The two products are constantly mixed up: the scalar product gives a number and the vector product gives a vector, and only the vector product changes sign when the order is reversed. The pages also warn that the brackets in the triple product are necessary, because the dot and the cross cannot be exchanged, and that the vector product of a vector with itself is the zero vector, not the square of its norm.",
+          "ar": "يُخلط بين الضربين دائمًا: فالضرب القياسي يعطي عددًا والاتجاهي يعطي متجهًا، والاتجاهي وحده تتغير إشارته بقلب الترتيب. وتحذر الصفحات أيضًا من أن الأقواس في الضرب الثلاثي ضرورية لأن الضرب القياسي والاتجاهي لا يتبادلان، وأن الضرب الاتجاهي للمتجه في نفسه هو المتجه الصفري لا مربع معياره.",
+          "arz": "الخلط بين الضربين دايب: القياسي بيدي عدد والاتجاهي بيدي متجه، والاتجاهي بس إشارته بتتغير لما تقلب الترتيب. والصفحات كمان بتحذر إن الأقواس في الضرب الثلاثي لازمة لأن القياسي والاتجاهي ما بيتبادلوش، وإن الضرب الاتجاهي للمتجه في نفسه هو المتجه الصفري مش مربع معياره."
         }
       }
     ],
@@ -564,19 +564,19 @@
     "unitId": "pure_mathematics.prep3.u4",
     "sortOrder": 1,
     "title": {
-      "en": "The equation of a line in space",
+      "en": "The equation of a straight line in space",
       "ar": "معادلة المستقيم في الفراغ",
       "arz": "معادلة المستقيم في الفراغ"
     },
     "learningObjectives": {
       "en": [
-        "Write a line from a point and a direction."
+        "en"
       ],
       "ar": [
-        "يكتب معادلة مستقيم من نقطة واتجاه."
+        "ar"
       ],
       "arz": [
-        "بيكتب معادلة مستقيم من نقطة واتجاه."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -585,18 +585,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "A line in space is fixed by one point on it and one direction vector along it, and every point of the line is reached by starting at that point and adding a multiple of the direction. This gives the parametric form, and eliminating the parameter gives the symmetric form in which each coordinate difference is divided by its matching component of the direction. Two lines are parallel when their directions are multiples, and perpendicular when the scalar product of the directions is zero.",
-          "ar": "يُحدد المستقيم في الفراغ بنقطة عليه ومتجه اتجاه واحد، وتُبلَغ كل نقطة عليه بالبدء من تلك النقطة وإضافة مضاعف للاتجاه. وهذا يعطي الصورة البارامترية، وحذف البارامتر يعطي الصورة المتماثلة التي يُقسم فيها كل فرق إحداثي على المركبة المناظرة من الاتجاه. والمستقيمان متوازيان إذا كان اتجاهاهما مضاعفين، ومتعامدان إذا كان الضرب القياسي للاتجاهين صفرًا.",
-          "arz": "المستقيم في الفراغ بيتحدد بنقطة عليه ومتجه اتجاه واحد، وكل نقطة عليه بتتوصل بالبدء من النقطة دي وإضافة مضاعف للاتجاه. وده بيدي الصورة البارامترية، وحذف البارامتر بيدي الصورة المتماثلة اللي فيها كل فرق إحداثي بيتقسم على المركبة المناظرة من الاتجاه. والمستقيمين متوازيين لو اتجاهيهم مضاعفين، ومتعامدين لو الضرب القياسي للاتجاهين صفر."
+          "en": "A line in space is fixed by a point on it and a direction vector, and the direction vector is found from two points on the line by subtracting their position vectors. The vector form writes the position vector of any point of the line as the position vector of the fixed point plus a real number times the direction vector, and that number is a parameter which selects the point. Writing the same statement for the three coordinates gives the parametric equations, and eliminating the parameter gives the cartesian equations, in which the three coordinate differences are each divided by a component of the direction vector and the three quotients are set equal. The angle between two lines is the angle between their direction vectors and is found from the scalar product, two lines are parallel when their direction vectors are proportional, and perpendicular when that scalar product is zero.",
+          "ar": "يُعيَّن المستقيم في الفراغ بنقطة عليه ومتجه اتجاه، ويُوجد متجه الاتجاه من نقطتين عليه بطرح متجهي موضعهما. والصورة المتجهة تكتب متجه موضع أي نقطة على المستقيم على صورة متجه موضع النقطة المعلومة زائد عدد حقيقي في متجه الاتجاه، وهذا العدد بارامتر يختار النقطة. وكتابة العبارة نفسها للإحداثيات الثلاثة تعطي المعادلات البارامترية، وحذف البارامتر يعطي المعادلات الإحداثية التي تُقسم فيها فروق الإحداثيات الثلاثة على مركبات متجه الاتجاه وتُساوى القسمة الثلاثة. والزاوية بين مستقيمين هي الزاوية بين متجهي اتجاههما وتُوجد من الضرب القياسي، ويكون المستقيمان متوازيين إذا تناسبت مركبات متجهي الاتجاه، ومتعامدين إذا كان ذلك الضرب صفرًا.",
+          "arz": "المستقيم في الفراغ بيتعين بنقطة عليه ومتجه اتجاه، ومتجه الاتجاه بيتجاب من نقطتين عليه بطرح متجهي موضعهم. والصورة المتجهة بتكتب متجه موضع أي نقطة على المستقيم على إنه متجه موضع النقطة المعلومة زائد عدد حقيقي في متجه الاتجاه، والعدد ده بارامتر بيختار النقطة. وكتابة نفس الكلام للتلات إحداثيات بتدي المعادلات البارامترية، وحذف البارامتر بيدي المعادلات الإحداثية اللي فيها فروق الإحداثيات التلاتة بتتقسم على مركبات متجه الاتجاه والقسمة التلاتة بتتساوى. والزاوية بين مستقيمين هي الزاوية بين متجهي اتجاههم وبتتجاب من الضرب القياسي، والمستقيمين بيبقوا متوازيين لو مركبات متجهي الاتجاه متناسبة، ومتعامدين لو الضرب ده صفر."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "Two lines are given by their equations. Explain how to decide whether they are parallel or perpendicular.",
-          "ar": "مستقيمان معطيان بمعادلتيهما. فسر كيف تحدد هل هما متوازيان أم متعامدان.",
-          "arz": "مستقيمين معطيين بمعادلتيهم. فسّر إزاي تحدد هما متوازيين ولا متعامدين."
+          "en": "A student is given the line whose cartesian equations are x minus one over two equals y plus three over minus one equals z over four, and is asked for a direction vector. Ask them which numbers in the equations they take and why the point is not a direction.",
+          "ar": "طالب أُعطي المستقيم الذي معادلاته الإحداثية (س − ١)/٢ = (ص + ٣)/(−١) = ع/٤، وطُلب منه متجه اتجاه. اسأله عن الأعداد التي يأخذها من المعادلات وعن سبب أن النقطة ليست اتجاهًا.",
+          "arz": "طالب أخد المستقيم اللي معادلاته الإحداثية (س − ١)/٢ = (ص + ٣)/(−١) = ع/٤، وطُلب منه متجه اتجاه. اسأله بياخد أنهي أرقام من المعادلات وليه النقطة مش اتجاه."
         }
       },
       {
@@ -604,9 +604,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The parametric form starts from a point and adds a multiple of the direction.",
-          "ar": "الصورة البارامترية تبدأ من نقطة وتضيف مضاعف الاتجاه.",
-          "arz": "الصورة البارامترية بتبدأ من نقطة وبتضيف مضاعف الاتجاه."
+          "en": "The pages name two errors here: writing the equation of a line in space in the plane form of a sum of coordinates equal to a constant, which describes a plane and not a line, and writing the cartesian equations with the direction cosines where the direction ratios belong. They also note that direction ratios may be multiplied by any non-zero number, so several triples describe the same line and a wrong-looking triple can still be correct.",
+          "ar": "تسمي الصفحات خطأين هنا: كتابة معادلة مستقيم في الفراغ على صورة المستوى، أي مجموع إحداثيات يساوي ثابتًا، وهي تصف مستوى لا مستقيمًا، وكتابة المعادلات الإحداثية بجيوب تمام الاتجاه مكان نسب الاتجاه. وتلاحظ أيضًا أن نسب الاتجاه يمكن ضربها في أي عدد غير صفري، فعدة ثلاثيات تصف المستقيم نفسه وقد يكون الثلاثي المختلف صحيحًا.",
+          "arz": "الصفحات بتسمي غلطتين هنا: كتابة معادلة مستقيم في الفراغ على صورة المستوى، يعني مجموع إحداثيات بيساوي ثابت، ودي بتوصف مستوى مش مستقيم، وكتابة المعادلات الإحداثية بجيوب تمام الاتجاه مكان نسب الاتجاه. وكمان بتلاحظ إن نسب الاتجاه ممكن تتضرب في أي عدد مش صفر، فكذا تلاتي بيوصفوا نفس المستقيم ويمكن التلاتي المختلف يبقى صح."
         }
       }
     ],
@@ -632,13 +632,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Write a plane from a point and a normal."
+        "en"
       ],
       "ar": [
-        "يكتب معادلة مستوى من نقطة وعمودي."
+        "ar"
       ],
       "arz": [
-        "بيكتب معادلة مستوى من نقطة وعمودي."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -647,18 +647,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "A plane is fixed by one point on it and one vector perpendicular to it, called the normal. Every point of the plane satisfies the condition that the vector joining it to the fixed point has zero scalar product with the normal, which gives the equation in the form of the sum of the coordinate times the matching component of the normal equal to a constant. Two planes are parallel when their normals are multiples and perpendicular when those normals have zero scalar product.",
-          "ar": "يُحدد المستوى بنقطة عليه ومتجه عمودي عليه يسمى العمودي. وكل نقطة في المستوى تحقق أن المتجه الواصل منها إلى النقطة الثابتة ضربه القياسي في العمودي صفر، ومن ذلك معادلة على صورة مجموع الإحداثي مضروبًا في المركبة المناظرة من العمودي يساوي ثابتًا. والمستويان متوازيان إذا كان عمودياهما مضاعفين، ومتعامدان إذا كان ضربهما القياسي صفرًا.",
-          "arz": "المستوى بيتحدد بنقطة عليه ومتجه عمودي عليه اسمه العمودي. وكل نقطة في المستوى بتحقق إن المتجه الواصل منها للنقطة الثابتة ضربه القياسي في العمودي صفر، ومن ده معادلة على صورة مجموع الإحداثي مضروب في المركبة المناظرة من العمودي يساوي ثابت. والمستويين متوازيين لو عموديهم مضاعفين، ومتعامدين لو ضربهم القياسي صفر."
+          "en": "A plane is fixed by a point on it and a vector perpendicular to it, called the normal. A point lies on the plane exactly when the vector joining it to the fixed point is perpendicular to the normal, and writing that scalar product as zero gives the vector equation of the plane; expanding it gives the general equation, in which the components of the normal are the coefficients and the constant comes from substituting the known point. A plane through three points that are not on one line is found by taking the cross product of two vectors in it as the normal. The angle between two planes is the angle between their normals, two planes are parallel when their normals are proportional and perpendicular when the scalar product of the normals is zero. The perpendicular distance from a point to a plane is the value of the general equation at the point, in absolute value, divided by the norm of the normal.",
+          "ar": "يُعيَّن المستوى بنقطة عليه ومتجه عمودي عليه يسمى العمودي. وتقع النقطة على المستوى إذا وفقط إذا كان المتجه الواصل منها إلى النقطة المعلومة عموديًا على العمودي، وكتابة هذا الضرب القياسي صفرًا تعطي المعادلة المتجهة للمستوى؛ وفكّها يعطي المعادلة العامة التي تكون فيها مركبات العمودي هي المعاملات ويأتي الثابت من التعويض بالنقطة المعلومة. والمستوى المار بثلاث نقاط ليست على استقامة واحدة يُوجد بأخذ الضرب الاتجاهي لمتجهين فيه عموديًا. والزاوية بين مستويين هي الزاوية بين عمودييهما، والمستويان متوازيان إذا تناسبت مركبات عمودييهما ومتعامدان إذا كان الضرب القياسي لهما صفرًا. والبعد العمودي من نقطة إلى مستوى هو قيمة المعادلة العامة عند النقطة بالقيمة المطلقة مقسومة على معيار العمودي.",
+          "arz": "المستوى بيتعين بنقطة عليه ومتجه عمودي عليه اسمه العمودي. والنقطة بتقع على المستوى لو وفقط لو المتجه الواصل منها للنقطة المعلومة عمودي على العمودي، وكتابة الضرب القياسي ده صفر بتدي المعادلة المتجهة للمستوى؛ وفكها بيدي المعادلة العامة اللي فيها مركبات العمودي هي المعاملات والثابت بييجي من التعويض بالنقطة المعلومة. والمستوى اللي بيمر بتلات نقط مش على استقامة واحدة بيتجاب بأخذ الضرب الاتجاهي لمتجهين فيه عمودي. والزاوية بين مستويين هي الزاوية بين عمودييهم، والمستويين متوازيين لو مركبات عمودييهم متناسبة ومتعامدين لو الضرب القياسي لهم صفر. والبعد العمودي من نقطة لمستوى هو قيمة المعادلة العامة عند النقطة بالقيمة المطلقة مقسومة على معيار العمودي."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A plane and a line are given. Explain which vector you would read off each equation before testing their relation.",
-          "ar": "مستوٍ ومستقيم معطيان. فسر أي متجه تقرأه من كل معادلة قبل اختبار العلاقة بينهما.",
-          "arz": "مستوى ومستقيم معطيين. فسّر أنهي متجه بتقراه من كل معادلة قبل ما تختبر العلاقة بينهم."
+          "en": "A student is given the plane through the point (1, 0, 0) with normal (2, -1, 3) and writes 2x - y + 3z = 0. Ask them to substitute the given point into their own equation and to say what the constant must be.",
+          "ar": "طالب أُعطي المستوى المار بالنقطة (١، ٠، ٠) وعموديه (٢، −١، ٣) فكتب ٢س − ص + ٣ع = ٠. اطلب منه التعويض بالنقطة المعلومة في معادلته وبيان قيمة الثابت.",
+          "arz": "طالب أخد المستوى اللي بيمر بالنقطة (١، ٠، ٠) وعموديه (٢، −١، ٣) فكتب ٢س − ص + ٣ع = ٠. قوله يعوّض بالنقطة المعلومة في معادلته ويقول الثابت لازم يبقى كام."
         }
       },
       {
@@ -666,9 +666,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The normal direction fixes the tilt of the plane.",
-          "ar": "الاتجاه العمودي يحدد ميل المستوى.",
-          "arz": "الاتجاه العمودي بيحدد ميل المستوى."
+          "en": "The vector that enters the equation is the normal, not a direction vector lying in the plane, and the pages warn about the constant when the equation is built from a point: substituting the point is the only safe way to get it. In the distance formula the constant keeps its sign inside the absolute value, and dropping the absolute value gives a negative distance, which cannot be.",
+          "ar": "المتجه الذي يدخل المعادلة هو العمودي لا متجه اتجاه يقع في المستوى، وتحذر الصفحات من الثابت عند بناء المعادلة من نقطة: والتعويض بالنقطة هو الطريق الآمن الوحيد لحسابه. وفي صيغة البعد يحتفظ الثابت بإشارته داخل القيمة المطلقة، وإسقاط القيمة المطلقة يعطي بعدًا سالبًا وهو محال.",
+          "arz": "المتجه اللي بيدخل المعادلة هو العمودي مش متجه اتجاه واقع في المستوى، والصفحات بتحذر من الثابت لما تبني المعادلة من نقطة: والتعويض بالنقطة هو الطريق الآمن الوحيد لحسابه. وفي صيغة البعد الثابت بيحتفظ بإشارته جوه القيمة المطلقة، وإسقاط القيمة المطلقة بيدي بعد سالب وده مستحيل."
         }
       }
     ],
@@ -688,19 +688,19 @@
     "unitId": "pure_mathematics.prep3.u5",
     "sortOrder": 1,
     "title": {
-      "en": "Preliminaries in differentiation and integration",
-      "ar": "مقدمات في التفاضل والتكامل",
-      "arz": "مقدمات في التفاضل والتكامل"
+      "en": "Prior requirements: derivatives and integrals of the trigonometric functions",
+      "ar": "متطلبات قبلية: مشتقات وتكاملات الدوال المثلثية",
+      "arz": "متطلبات قبلية: مشتقات وتكاملات الدوال المثلثية"
     },
     "learningObjectives": {
       "en": [
-        "Use the rate of change and the limit behind the derivative."
+        "en"
       ],
       "ar": [
-        "يستخدم معدل التغير والنهاية التي وراء المشتقة."
+        "ar"
       ],
       "arz": [
-        "بيستخدم معدل التغير والنهاية اللي ورا المشتقة."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -709,18 +709,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "The average rate of change of a function over an interval is the change in the value divided by the change in the input, and the derivative is the limit of that quotient as the interval shrinks to nothing. A function is continuous at a point when its value there equals the limit it approaches, and differentiability needs continuity first, so a jump in the curve removes the derivative at that point.",
-          "ar": "معدل التغير المتوسط لدالة على فترة هو تغير القيمة مقسومًا على تغير المدخل، والمشتقة هي نهاية هذا الخارج حين تقصر الفترة حتى تنعدم. والدالة متصلة عند نقطة إذا ساوى مقدارها هناك النهاية التي تقترب منها، والاشتقاق يحتاج الاتصال أولًا، فالقفزة في المنحنى تزيل المشتقة عند تلك النقطة.",
-          "arz": "معدل التغير المتوسط لدالة على فترة هو تغير القيمة مقسوم على تغير المدخل، والمشتقة هي نهاية الخارج ده لما الفترة تقصر لحد ما تنعدم. والدالة متصلة عند نقطة لو مقدارها هناك ساوى النهاية اللي بتقرب منها، والاشتقاق محتاج الاتصال الأول، فالقفزة في المنحنى بتشيل المشتقة عند النقطة دي."
+          "en": "Two pages printed before part two begins collect what the student must carry into the work that follows. The derivatives of the reciprocal trigonometric functions come from the quotient rule: the derivative of tan x is sec squared x, the derivative of sec x is sec x tan x, and the derivative of csc x is minus csc x cot x, each checked against the graph of the function. The matching integrals run the other way, and the pages print six of them, each with the condition the angle must satisfy: the integrals of sine, of cosine, of sec squared, of csc squared, of sec multiplied by tan, and of csc multiplied by cot.",
+          "ar": "تجمع صفحتان مطبوعتان قبل بداية الجزء الثاني ما يجب أن يحمله الطالب إلى العمل اللاحق. ومشتقات مقلوبات الدوال المثلثية تأتي من قاعدة القسمة: مشتقة ظا س هي قا^2 س، ومشتقة قا س هي قا س ظا س، ومشتقة قتا س هي سالب قتا س ظتا س، وكل نتيجة تتحقق من الرسم البياني للدالة. والتكاملات المناظرة تجري في الاتجاه المعاكس، وتطبع الصفحات ستة منها، لكل واحد شرط على الزاوية: تكامل الجيب، وتكامل جيب التمام، وتكامل قا^2، وتكامل قتا^2، وتكامل قا في ظا، وتكامل قتا في ظتا.",
+          "arz": "فيه صفحتين مطبوعتين قبل بداية الجزء التاني بيجمعوا اللي الطالب لازم يشيله للشغل اللي بعده. ومشتقات مقلوبات الدوال المثلثية بتيجي من قاعدة القسمة: مشتقة ظا س هي قا تربيع س، ومشتقة قا س هي قا س ظا س، ومشتقة قتا س هي سالب قتا س ظتا س، وكل نتيجة بتتحقق من رسم الدالة. والتكاملات المناظرة بتمشي في الاتجاه العكسي، والصفحات بتطبع ستة منهم، وكل واحد بشروط على الزاوية: تكامل الجيب، وتكامل جيب التمام، وتكامل قا تربيع، وتكامل قتا تربيع، وتكامل قا في ظا، وتكامل قتا في ظتا."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A car covers 120 km in two hours. Explain why the average speed does not tell you the speed at any one moment.",
-          "ar": "تقطع سيارة 120 كم في ساعتين. فسر لماذا لا تخبرك السرعة المتوسطة بالسرعة في لحظة بعينها.",
-          "arz": "عربية بتقطع 120 كم في ساعتين. فسّر ليه السرعة المتوسطة مابتقولكش السرعة في لحظة معينة."
+          "en": "A student integrates sec squared x and writes tan x, then integrates sec x tan x and writes tan x again. Ask them to read the table in one direction only and to say which row gives which result.",
+          "ar": "طالب كامل قا^2 س فكتب ظا س، ثم كامل قا س ظا س فكتب ظا س مرة أخرى. اطلب منه قراءة الجدول في اتجاه واحد وتحديد الصف الذي يعطي كل نتيجة.",
+          "arz": "طالب كامل قا تربيع س فكتب ظا س، وبعدين كامل قا س ظا س فكتب ظا س تاني. قوله يقرا الجدول في اتجاه واحد ويقول أنهي صف بيدي أنهي نتيجة."
         }
       },
       {
@@ -728,9 +728,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "Nine minus one over two is four.",
-          "ar": "تسعة ناقص واحد على اثنين يساوي أربعة.",
-          "arz": "تسعة ناقص واحد على اتنين يساوي أربعة."
+          "en": "The sign of the derivative of the cosecant is negative, and the pages warn about it because the secant and the cosecant look symmetric and are not. The other warning is the direction of the table: the integral of sec squared is tan, but the integral of sec times tan is sec, so reading a row backwards swaps the two answers.",
+          "ar": "إشارة مشتقة القتا سالبة، وتحذر منها الصفحات لأن القا والقتا تبدوان متماثلتين وليستا كذلك. والتحذير الآخر هو اتجاه الجدول: فتكامل قا^2 هو ظا، أما تكامل قا في ظا فهو قا، فقراءة الصف في الاتجاه المعاكس تبدل الإجابتين.",
+          "arz": "إشارة مشتقة القتا سالبة، والصفحات بتحذر منها لأن القا والقتا بيبانوا متماثلين ومش كده. والتحذير التاني اتجاه الجدول: تكامل قا تربيع هو ظا، لكن تكامل قا في ظا هو قا، فقراءة الصف بالعكس بتبدل الإجابتين."
         }
       }
     ],
@@ -756,13 +756,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Differentiate a relation and a pair of parametric equations."
+        "en"
       ],
       "ar": [
-        "يشتق علاقة وزوجًا من المعادلات البارامترية."
+        "ar"
       ],
       "arz": [
-        "بيشتق علاقة وزوج معادلات بارامترية."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -771,18 +771,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "When a relation mixes x and y without solving for y, differentiate both sides with respect to x and treat y as a function of x, so every derivative of y carries the factor dy by dx. When both x and y are given in terms of a third variable, differentiate each with respect to that variable and divide, so dy by dx is the derivative of y over the derivative of x.",
-          "ar": "حين تخلط علاقة بين x وy دون حل لإيجاد y، نشتق الطرفين بالنسبة إلى x ونعامل y دالة في x، فكل مشتقة لـ y تحمل العامل dy على dx. وحين يُعطى x وy بدلالة متغير ثالث، نشتق كلًا منهما بالنسبة إليه ونقسم، فتكون dy على dx هي مشتقة y على مشتقة x.",
-          "arz": "لما علاقة تخلط x وy من غير حل لـy، بنشتق الطرفين بالنسبة لـx وبنعامل y دالة في x، فكل مشتقة لـy بتشيل العامل dy على dx. ولما x وy بيتعطوا بدلالة متغير تالت، بنشتق كل واحد بالنسبة له ونقسم، فـ dy على dx هي مشتقة y على مشتقة x."
+          "en": "An explicit function gives y directly in terms of x. In a relation the two variables are tied together and the relation may not be solvable for y at all, and the pages show that a relation can fail the vertical line test and so describe a curve rather than a function. To differentiate implicitly, differentiate both sides with respect to x, remembering that y is a function of x, so every derivative of a term in y carries a factor of y dash, and then solve the resulting equation for y dash. For parametric equations, where x and y are each given in terms of a third variable, y dash is the derivative of y with respect to that variable divided by the derivative of x with respect to the same variable.",
+          "ar": "الدالة الصريحة تعطي ص مباشرة بدلالة س. وفي العلاقة يرتبط المتغيران معًا وقد لا تكون العلاقة قابلة للحل بالنسبة إلى ص أصلًا، وتبيّن الصفحات أن العلاقة قد تفشل في اختبار الخط الرأسي فتوصف منحنى لا دالة. وللاشتقاق الضمني تُشتق الطرفان بالنسبة إلى س مع تذكر أن ص دالة في س، فكل مشتقة حد فيه ص تحمل عامل ص´، ثم تُحل المعادلة الناتجة بالنسبة إلى ص´. وفي المعادلات البارامترية، حيث يُعطى كل من س وص بدلالة متغير ثالث، تكون ص´ هي مشتقة ص بالنسبة إلى ذلك المتغير مقسومة على مشتقة س بالنسبة إلى المتغير نفسه.",
+          "arz": "الدالة الصريحة بتدي ص على طول بدلالة س. وفي العلاقة المتغيرين مربوطين ببعض وممكن العلاقة ما تتحلش بالنسبة لـ ص خالص، والصفحات بتوضح إن العلاقة ممكن تفشل في اختبار الخط الرأسي فتبقى منحنى مش دالة. وعشان تشتق ضمنيًا بتشتق الطرفين بالنسبة لـ س مع إن ص دالة في س، فكل مشتقة حد فيه ص شايلة عامل ص´، وبعدين تحل المعادلة الناتجة بالنسبة لـ ص´. وفي المعادلات البارامترية، اللي فيها س وص كل واحد بدلالة متغير تالت، ص´ هي مشتقة ص بالنسبة للمتغير ده مقسومة على مشتقة س بالنسبة لنفس المتغير."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A circle and a curve given by two parametric equations are both to be differentiated. Explain which method suits each and why.",
-          "ar": "دائرة ومنحنى معطى بمعادلتين بارامتريتين يراد اشتقاقهما. فسر أي طريقة تلائم كلًا منهما ولماذا.",
-          "arz": "دايرة ومنحنى معطى بمعادلتين بارامتريتين عايزين نشتقهم. فسّر أنهي طريقة تناسب كل واحد وليه."
+          "en": "A student differentiates x squared plus y squared equals 25 and writes 2x plus 2y, then stops. Ask them what the derivative of y squared is and what must be solved for at the end.",
+          "ar": "طالب اشتق س^2 + ص^2 = ٢٥ فكتب ٢س + ٢ص ثم توقف. اسأله عن مشتقة ص^2 وعن المقدار الذي يجب حل المعادلة بالنسبة إليه.",
+          "arz": "طالب اشتق س تربيع + ص تربيع = ٢٥ فكتب ٢س + ٢ص وبعدين وقف. اسأله مشتقة ص تربيع إيه وإيه اللي لازم يحل المعادلة بالنسبة له."
         }
       },
       {
@@ -790,9 +790,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "Differentiating both sides gives two x plus two y dy by dx equal zero.",
-          "ar": "اشتقاق الطرفين يعطي 2x زائد 2y dy على dx يساوي صفرًا.",
-          "arz": "اشتقاق الطرفين بيدي 2x زائد 2y dy على dx يساوي صفر."
+          "en": "Forgetting the factor y dash when differentiating a term in y is the error the pages warn about, because the term is differentiated with respect to x and not with respect to y. In the parametric case the warning is the direction of the division: y dash is the derivative of y over the derivative of x, and turning it upside down answers the reciprocal slope.",
+          "ar": "نسيان العامل ص´ عند اشتقاق حد فيه ص هو الخطأ الذي تحذر منه الصفحات، لأن الحد يُشتق بالنسبة إلى س لا بالنسبة إلى ص. وفي الحالة البارامترية يكون التحذير في اتجاه القسمة: فص´ هي مشتقة ص على مشتقة س، وقلبها يعطي مقلوب الميل.",
+          "arz": "نسيان العامل ص´ لما تشتق حد فيه ص هو الغلط اللي الصفحات بتحذر منه، لأن الحد بيتشتق بالنسبة لـ س مش بالنسبة لـ ص. وفي الحالة البارامترية التحذير في اتجاه القسمة: ص´ هي مشتقة ص على مشتقة س، وقلبها بيدي مقلوب الميل."
         }
       }
     ],
@@ -818,13 +818,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Differentiate more than once and read what the second one means."
+        "en"
       ],
       "ar": [
-        "يشتق أكثر من مرة ويقرأ معنى الثانية."
+        "ar"
       ],
       "arz": [
-        "بيشتق أكتر من مرة ويقرا معنى التانية."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -833,18 +833,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "The second derivative is the derivative of the first, and it measures how the slope itself changes. Where the second derivative is positive the curve bends upward and where it is negative the curve bends downward, and a zero second derivative at a point marks a possible change of bending. Higher derivatives follow the same way, each from the one before it.",
-          "ar": "المشتقة الثانية هي مشتقة الأولى، وهي تقيس كيف يتغير الميل نفسه. فحيث تكون المشتقة الثانية موجبة يتقعر المنحنى لأعلى، وحيث تكون سالبة يتقعر لأسفل، وانعدامها عند نقطة يدل على تغير محتمل في التقعر. وتأتي المشتقات الأعلى بالطريقة نفسها، كل واحدة من التي قبلها.",
-          "arz": "المشتقة التانية هي مشتقة الأولى، وهي بتقيس الميل نفسه بيتغير إزاي. فلما المشتقة التانية موجبة المنحنى بيتقعر لفوق، ولما سالبة بيتقعر لتحت، وانعدامها عند نقطة بيدل على تغير محتمل في التقعر. والمشتقات الأعلى بتيجي بنفس الطريقة، كل واحدة من اللي قبلها."
+          "en": "Differentiating the first derivative gives the second derivative, differentiating that gives the third, and the process continues as far as the function allows. The second derivative is written y double dash, or d squared y over d x squared, and the nth derivative is written with n in place of the two. The second derivative measures how the slope itself changes, so it decides whether the curve bends up or down, and it is used later to classify the points where the slope is zero. A second derivative can also be found implicitly, by differentiating the relation once more and substituting the first derivative already found.",
+          "ar": "اشتقاق المشتقة الأولى يعطي المشتقة الثانية، واشتقاقها يعطي الثالثة، وتستمر العملية بقدر ما تسمح الدالة. وتُكتب المشتقة الثانية ص´´ أو د^2ص/دس^2، وتُكتب المشتقة النونية بوضع ن مكان الاثنين. والمشتقة الثانية تقيس تغير الميل نفسه، فتحكم في تحدب المنحنى لأعلى أو لأسفل، وتُستخدم بعد ذلك في تصنيف النقاط التي ينعدم عندها الميل. ويمكن أيضًا إيجاد المشتقة الثانية ضمنيًا باشتقاق العلاقة مرة أخرى والتعويض بالمشتقة الأولى التي سبق إيجادها.",
+          "arz": "اشتقاق المشتقة الأولى بيدي المشتقة التانية، واشتقاقها بيدي التالتة، والعملية بتكمل على قد ما الدالة تسمح. والمشتقة التانية بتتكتب ص´´ أو د تربيع ص على د س تربيع، والمشتقة النونية بتتكتب بوضع ن مكان الاتنين. والمشتقة التانية بتقيس تغير الميل نفسه، فبتحكم في تحدب المنحنى لفوق أو لتحت، وبتتستخدم بعد كده في تصنيف النقاط اللي الميل بينعدم عندها. وكمان ممكن تجيب المشتقة التانية ضمنيًا باشتقاق العلاقة مرة تانية والتعويض بالمشتقة الأولى اللي اتجابت قبل كده."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A curve whose slope keeps increasing as you move right has a positive second derivative everywhere on that stretch.",
-          "ar": "منحنى يزيد ميله باستمرار كلما تحركت يمينًا مشتقته الثانية موجبة في ذلك المقطع كله.",
-          "arz": "منحنى ميله بيزيد على طول كل ما تتحرك يمين مشتقته التانية موجبة في المقطع ده كله."
+          "en": "A student writes the square of the first derivative as the second derivative. Ask them to write both expressions in full and to say which one measures how the slope changes.",
+          "ar": "طالب كتب مربع المشتقة الأولى على أنه المشتقة الثانية. اطلب منه كتابة المقدارين كاملين وبيان أيهما يقيس تغير الميل.",
+          "arz": "طالب كتب مربع المشتقة الأولى على إنه المشتقة التانية. قوله يكتب المقدارين كاملين ويقول أنهي واحد بيقيس تغير الميل."
         }
       },
       {
@@ -852,9 +852,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The first derivative is three x squared, whose derivative is six x.",
-          "ar": "المشتقة الأولى 3x تربيع ومشتقتها 6x.",
-          "arz": "المشتقة الأولى 3x تربيع ومشتقتها 6x."
+          "en": "The pages warn that the square of the first derivative and the second derivative are different objects: the square is the derivative multiplied by itself, while the second derivative is the derivative of the derivative. Writing one for the other changes the answer completely, and it happens most often when the relation is differentiated implicitly and the square of y dash appears in the working.",
+          "ar": "تحذر الصفحات من أن مربع المشتقة الأولى والمشتقة الثانية مقداران مختلفان: فالمربع هو المشتقة مضروبة في نفسها، أما المشتقة الثانية فهي مشتقة المشتقة. وكتابة أحدهما مكان الآخر تغير الناتج كله، ويحدث ذلك أكثر ما يحدث عند الاشتقاق الضمني حين يظهر مربع ص´ في الحل.",
+          "arz": "الصفحات بتحذر إن مربع المشتقة الأولى والمشتقة التانية حاجتين مختلفتين: المربع هو المشتقة مضروبة في نفسها، أما المشتقة التانية فهي مشتقة المشتقة. وكتابة واحد مكان التاني بتغير الناتج كله، وده بيحصل أكتر لما تشتق ضمنيًا ويظهر مربع ص´ في الحل."
         }
       }
     ],
@@ -874,19 +874,19 @@
     "unitId": "pure_mathematics.prep3.u6",
     "sortOrder": 3,
     "title": {
-      "en": "Derivatives of exponential and logarithmic functions",
+      "en": "Derivatives of the exponential and logarithmic functions",
       "ar": "مشتقات الدوال الأسية واللوغاريتمية",
       "arz": "مشتقات الدوال الأسية واللوغاريتمية"
     },
     "learningObjectives": {
       "en": [
-        "Differentiate an exponential and a logarithm."
+        "en"
       ],
       "ar": [
-        "يشتق دالة أسية ولوغاريتمًا."
+        "ar"
       ],
       "arz": [
-        "بيشتق دالة أسية ولوغاريتم."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -895,18 +895,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "The derivative of e raised to x is itself, and for e raised to a function of x the derivative is the same exponential multiplied by the derivative of the exponent. The derivative of the natural logarithm of x is one over x, and for a logarithm of a function the derivative is the derivative of that function over the function itself. These two rules let a product or a quotient of powers be turned into a sum before differentiating.",
-          "ar": "مشتقة e أس x هي نفسها، ولـ e أس دالة في x تكون المشتقة هي الأسية نفسها مضروبة في مشتقة الأس. ومشتقة اللوغاريتم الطبيعي لـ x هي واحد على x، ولوغاريتم دالة مشتقته مشتقة الدالة على الدالة نفسها. وهاتان القاعدتان تتيحان تحويل حاصل ضرب أو خارج قوى إلى مجموع قبل الاشتقاق.",
-          "arz": "مشتقة e أس x هي نفسها، ولـ e أس دالة في x المشتقة هي الأسية نفسها مضروبة في مشتقة الأس. ومشتقة اللوغاريتم الطبيعي لـx هي واحد على x، ولوغاريتم دالة مشتقته مشتقة الدالة على الدالة نفسها. والقاعدتين دول بيخلوا حاصل ضرب ولا خارج قوى يتحول لمجموع قبل الاشتقاق."
+          "en": "The number e is defined as the limit of one plus one over n raised to n, and as the sum of the series one plus one over one factorial plus one over two factorial and so on. The function e to the x is the one function whose derivative is itself, its graph passes through the points (0, 1) and (1, e), it is one to one so it has an inverse, and that inverse is the natural logarithm. The derivative of the natural logarithm of x is one over x, and the two rules combine with the chain rule: the derivative of e to a function is e to that function times the derivative of the function, and the derivative of the logarithm of a function is the derivative of the function divided by the function.",
+          "ar": "يُعرَّف العدد هـ بأنه نهاية (١ + ١/ن)^ن، وبأنه مجموع المتسلسلة ١ + ١/١! + ١/٢! وهكذا. والدالة هـ^س هي الدالة التي تساوي مشتقتها نفسها، ويمر منحناها بالنقطتين (٠، ١) و(١، هـ)، وهي دالة واحدة لواحد فتقبل دالة عكسية هي اللوغاريتم الطبيعي. ومشتقة اللوغاريتم الطبيعي لـ س هي ١/س، وتتحد القاعدتان مع قاعدة السلسلة: فمشتقة هـ مرفوعة إلى دالة هي هـ لتلك الدالة في مشتقة الدالة، ومشتقة لوغاريتم دالة هي مشتقة الدالة مقسومة على الدالة.",
+          "arz": "العدد هـ متعرّف على إنه نهاية (١ + ١/ن) أس ن، وعلى إنه مجموع المتسلسلة ١ + ١/١! + ١/٢! وهكذا. والدالة هـ أس س هي الدالة اللي مشتقتها نفسها، ومنحناها بيمر بالنقطتين (٠، ١) و(١، هـ)، وهي واحدة لواحد فليها دالة عكسية هي اللوغاريتم الطبيعي. ومشتقة لوغاريتم س الطبيعي هي ١/س، والقاعدتين بيتحدوا مع قاعدة السلسلة: مشتقة هـ مرفوعة لدالة هي هـ للدالة دي في مشتقة الدالة، ومشتقة لوغاريتم دالة هي مشتقة الدالة مقسومة على الدالة."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A population that doubles every hour is written as an exponential, and its rate of growth is proportional to its size.",
-          "ar": "عدد سكان يتضاعف كل ساعة يُكتب دالة أسية، ومعدل نموه يتناسب مع حجمه.",
-          "arz": "عدد سكان بيتضاعف كل ساعة بيتكتب دالة أسية، ومعدل نموه بيتناسب مع حجمه."
+          "en": "A student differentiates the logarithm of five x and writes five over x. Ask them to differentiate it as a chain and to say what the inner derivative is.",
+          "ar": "طالب اشتق لوغاريتم ٥س فكتب ٥/س. اطلب منه اشتقاقها كسلسلة وبيان المشتقة الداخلية.",
+          "arz": "طالب اشتق لوغاريتم ٥ س فكتب ٥/س. قوله يشتقها كسلسلة ويقول المشتقة الداخلية إيه."
         }
       },
       {
@@ -914,9 +914,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The exponent derivative is two, and it multiplies the exponential.",
-          "ar": "مشتقة الأس اثنان وتضرب الأسية.",
-          "arz": "مشتقة الأس اتنين وبتضرب الأسية."
+          "en": "The logarithm in this book is the natural logarithm, whose base is e, so the derivative is one over x and not the derivative for base ten, which carries a factor of the logarithm of ten in the denominator. The other warning is the chain factor: differentiating e to a function without multiplying by the derivative of that function is the usual slip.",
+          "ar": "اللوغاريتم في هذا الكتاب هو اللوغاريتم الطبيعي أساسه هـ، فمشتقته ١/س لا مشتقة الأساس عشرة التي تحمل عامل لوغاريتم عشرة في المقام. والتحذير الآخر هو عامل السلسلة: فاشتقاق هـ مرفوعة إلى دالة دون الضرب في مشتقة تلك الدالة هو الزلة المعتادة.",
+          "arz": "اللوغاريتم في الكتاب ده هو اللوغاريتم الطبيعي أساسه هـ، فمشتقته ١/س مش مشتقة الأساس عشرة اللي شايلة عامل لوغاريتم عشرة في المقام. والتحذير التاني عامل السلسلة: اشتقاق هـ مرفوعة لدالة من غير ضرب في مشتقة الدالة دي هو الغلط المعتاد."
         }
       }
     ],
@@ -942,13 +942,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Connect two rates that move together."
+        "en"
       ],
       "ar": [
-        "يربط معدلين يتغيران معًا."
+        "ar"
       ],
       "arz": [
-        "بيربط معدلين بيتغيروا مع بعض."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -957,18 +957,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "When two quantities are tied by an equation and both change with time, differentiating that equation with respect to time gives a relation between their rates. The method needs the chain rule, and the known rate is substituted to find the other. A balloon being filled, a ladder sliding down a wall and a shadow moving are all cases of the same idea.",
-          "ar": "حين يرتبط مقداران بمعادلة ويتغير كلاهما بالزمن، فإن اشتقاق المعادلة بالنسبة إلى الزمن يعطي علاقة بين معدليهما. وتحتاج الطريقة قاعدة السلسلة، ويُعوض بالمعدل المعلوم لإيجاد الآخر. وانتفاخ بالون وانزلاق سلم على حائط وحركة ظل حالات للفكرة نفسها.",
-          "arz": "لما مقدارين مرتبطين بمعادلة وكل واحد بيتغير بالزمن، اشتقاق المعادلة بالنسبة للزمن بيدي علاقة بين معدلهم. والطريقة محتاجة قاعدة السلسلة، وبنعوض بالمعدل المعلوم عشان نلاقي التاني. وانتفاخ بالون وانزلاق سلم على حيطة وحركة ظل حالات لنفس الفكرة."
+          "en": "When two quantities change with time and an equation ties them together, differentiating that equation with respect to time ties their rates together as well. The working follows fixed steps: name the variables and what is known about them, draw the figure if there is one, write the equation that links the quantities, differentiate both sides with respect to time so that every variable carries its own rate, and only then substitute the values at the moment asked about. A rate is positive when the quantity is growing and negative when it is shrinking, so the sign of the answer carries the meaning of the problem.",
+          "ar": "عندما تتغير كميتان مع الزمن وتربطهما معادلة، فإن اشتقاق تلك المعادلة بالنسبة إلى الزمن يربط معدلي تغيرهما أيضًا. ويسير الحل في خطوات ثابتة: تسمية المتغيرات والمعلوم عنها، ورسم الشكل إن وجد، وكتابة المعادلة التي تربط الكميات، واشتقاق الطرفين بالنسبة إلى الزمن فيحمل كل متغير معدله، ثم التعويض بالقيم عند اللحظة المطلوبة بعد ذلك فقط. والمعدل موجب عندما تنمو الكمية وسالب عندما تنقص، فإشارة الإجابة تحمل معنى المسألة.",
+          "arz": "لما كميتين يتغيروا مع الزمن وفيه معادلة بتربطهم، اشتقاق المعادلة دي بالنسبة للزمن بيربط معدلي تغيرهم كمان. والحل بيمشي في خطوات ثابتة: تسمي المتغيرات والمعلوم عنهم، وترسم الشكل لو موجود، وتكتب المعادلة اللي بتربط الكميات، وتشتق الطرفين بالنسبة للزمن فكل متغير يشيل معدله، وبعد كده بس تعوّض بالقيم عند اللحظة المطلوبة. والمعدل موجب لما الكمية تكبر وسالب لما تقل، فإشارة الإجابة شايلة معنى المسألة."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "Air is pumped into a balloon so that its radius grows by half a centimetre each second, and the question asks how fast the volume grows at that moment.",
-          "ar": "يُضخ هواء في بالون فيزيد نصف قطره نصف سنتيمتر كل ثانية، والسؤال كيف يزيد الحجم في تلك اللحظة.",
-          "arz": "هوا بيتضخ في بالون فنص قطر بيزيد نص سنتيمتر كل ثانية، والسؤال الحجم بيزيد إزاي في اللحظة دي."
+          "en": "A student is told that the radius of a circle grows at two centimetres per second and is asked for the rate at which the area grows when the radius is five. Ask them to write the equation linking area and radius, and to say why substituting the five before differentiating gives zero.",
+          "ar": "طالب أُخبر أن نصف قطر دائرة يزيد بمعدل ٢ سم/ث وطُلب منه معدل تزايد المساحة عندما يكون نصف القطر ٥. اطلب منه كتابة المعادلة التي تربط المساحة ونصف القطر، وبيان سبب أن التعويض بالخمسة قبل الاشتقاق يعطي صفرًا.",
+          "arz": "طالب اتقاله إن نصف قطر دايرة بيزيد بمعدل ٢ سم/ث وطُلب منه معدل تزايد المساحة لما نصف القطر يبقى ٥. قوله يكتب المعادلة اللي بتربط المساحة ونصف القطر، ويقول ليه التعويض بالخمسة قبل الاشتقاق بيدي صفر."
         }
       },
       {
@@ -976,9 +976,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "Differentiating the cube brings down three, which cancels the denominator.",
-          "ar": "اشتقاق التكعيب ينزل ثلاثة فتلغي المقام.",
-          "arz": "اشتقاق التكعيب بينزل تلاتة فبتلغي المقام."
+          "en": "Substituting the numerical values before differentiating turns every changing quantity into a constant and makes the derivative zero, which is why the pages put the substitution last. The other warning is the sign: a shrinking quantity has a negative rate, and answering with a positive rate for a balloon that is being deflated contradicts the problem.",
+          "ar": "التعويض بالقيم العددية قبل الاشتقاق يحول كل كمية متغيرة إلى ثابت ويجعل المشتقة صفرًا، ولهذا تضع الصفحات التعويض في النهاية. والتحذير الآخر هو الإشارة: فالكمية المتناقصة معدلها سالب، والإجابة بمعدل موجب لبالون يُفرَّغ من الهواء تناقض المسألة.",
+          "arz": "التعويض بالقيم العددية قبل الاشتقاق بيحول كل كمية متغيرة لثابت وبيخلي المشتقة صفر، وعشان كده الصفحات بتحط التعويض في الآخر. والتحذير التاني الإشارة: الكمية اللي بتقل معدلها سالب، والإجابة بمعدل موجب لبالون بيتفرغ من الهوا بتناقض المسألة."
         }
       }
     ],
@@ -1004,13 +1004,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Read the sign of the derivative as a direction."
+        "en"
       ],
       "ar": [
-        "يقرأ إشارة المشتقة كاتجاه."
+        "ar"
       ],
       "arz": [
-        "بيقرا إشارة المشتقة كاتجاه."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -1019,18 +1019,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "A function increases on an interval when its first derivative is positive there and decreases when it is negative, and the points where the derivative is zero or absent are the critical points that may separate the two. A sign table of the first derivative therefore tells the whole story of rise and fall without drawing the curve.",
-          "ar": "تتزايد الدالة على فترة إذا كانت مشتقتها الأولى موجبة فيها وتتناقص إذا كانت سالبة، والنقاط التي تنعدم فيها المشتقة أو تغيب هي النقاط الحرجة التي قد تفصل بين الحالتين. فجدول إشارة المشتقة الأولى يحكي قصة الصعود والهبوط كلها دون رسم المنحنى.",
-          "arz": "الدالة بتتزايد على فترة لو مشتقتها الأولى موجبة فيها وبتتناقص لو سالبة، والنقاط اللي المشتقة فيها بتنعدم ولا بتغيب هي النقاط الحرجة اللي ممكن تفصل بين الحالتين. فجدول إشارة المشتقة الأولى بيحكي قصة الطلوع والنزول كلها من غير رسم المنحنى."
+          "en": "A function is increasing on an interval when its values rise as the variable rises, and decreasing when they fall. The first derivative decides it: on an interval where the derivative is positive the function is increasing, and where it is negative it is decreasing. The test is made on an interval and not at a single point, and the pages give a fixed procedure: find the derivative, solve for the values where it is zero or where it does not exist, and study the sign of the derivative on the intervals that those values cut the domain into. The ends of the intervals come from the domain of the function, not from the derivative.",
+          "ar": "تكون الدالة متزايدة على فترة عندما تزيد قيمها بزيادة المتغير، ومتناقصة عندما تنقص. والمشتقة الأولى هي التي تحكم: فالدالة متزايدة على فترة تكون فيها المشتقة موجبة، ومتناقصة حيث تكون المشتقة سالبة. ويُجرى الاختبار على فترة لا عند نقطة واحدة، وتعطي الصفحات خطوات ثابتة: إيجاد المشتقة، وحل المعادلة عند القيم التي تنعدم عندها أو التي لا توجد عندها، ثم دراسة إشارة المشتقة على الفترات التي تقسم بها تلك القيم مجال الدالة. وأطراف الفترات تأتي من مجال الدالة لا من المشتقة.",
+          "arz": "الدالة بتزيد على فترة لما قيمها تكبر مع زيادة المتغير، وبتقل لما قيمها تقل. والمشتقة الأولى هي اللي بتحكم: الدالة بتزيد على فترة مشتقتها فيها موجبة، وبتقل لما المشتقة سالبة. والاختبار بيتعمل على فترة مش عند نقطة واحدة، والصفحات بتدي خطوات ثابتة: تجيب المشتقة، وتحل عند القيم اللي بتنعدم عندها أو مش موجودة عندها، وبعدين تدرس إشارة المشتقة على الفترات اللي القيم دي بتقسم بيها مجال الدالة. وأطراف الفترات بتيجي من مجال الدالة مش من المشتقة."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A curve rises then falls. Explain what the sign of its first derivative must have done and where.",
-          "ar": "منحنى يصعد ثم يهبط. فسر ماذا فعلت إشارة مشتقته الأولى وأين.",
-          "arz": "منحنى بيطلع وبعدين بينزل. فسّر إشارة مشتقته الأولى عملت إيه وفين."
+          "en": "A student is asked where the function x cubed minus three x increases and answers that it increases everywhere because the derivative is a square-like expression. Ask them to solve for the zeros of the derivative and to test the sign between them.",
+          "ar": "طالب سُئل عن فترات تزايد الدالة س^3 − ٣س فأجاب أنها تتزايد في كل مكان. اطلب منه حل المعادلة عند أصفار المشتقة واختبار الإشارة بينها.",
+          "arz": "طالب اتسأل الدالة س تكعيب − ٣س بتزيد فين فجاوب إنها بتزيد في كل حتة. قوله يحل عند أصفار المشتقة ويختبر الإشارة بينهم."
         }
       },
       {
@@ -1038,9 +1038,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The derivative is two x minus four, negative below two.",
-          "ar": "المشتقة 2x ناقص 4 وسالبة تحت اثنين.",
-          "arz": "المشتقة 2x ناقص 4 وسالبة تحت اتنين."
+          "en": "A zero derivative at a single point does not stop a function from increasing: the cube function increases on the whole line although its derivative is zero at the origin, which is why the sign over the whole interval decides and not the value at one point. The other warning is that the intervals are read from the domain, so a value outside the domain never opens an interval.",
+          "ar": "انعدام المشتقة عند نقطة واحدة لا يمنع الدالة من التزايد: فدالة التكعيب تتزايد على المستقيم كله مع أن مشتقتها صفر عند نقطة الأصل، ولهذا تحكم الإشارة على الفترة كلها لا القيمة عند نقطة. والتحذير الآخر أن الفترات تُقرأ من المجال، فالقيمة الخارجة عن المجال لا تفتح فترة.",
+          "arz": "انعدام المشتقة عند نقطة واحدة مش بيمنع الدالة إنها تزيد: دالة التكعيب بتزيد على المستقيم كله مع إن مشتقتها صفر عند نقطة الأصل، وعشان كده الإشارة على الفترة كلها هي اللي بتحكم مش القيمة عند نقطة. والتحذير التاني إن الفترات بتتقرأ من المجال، فالقيمة اللي بره المجال مش بتفتح فترة."
         }
       }
     ],
@@ -1060,19 +1060,19 @@
     "unitId": "pure_mathematics.prep3.u7",
     "sortOrder": 2,
     "title": {
-      "en": "Maximum and minimum values",
-      "ar": "القيم العظمى والصغرى",
-      "arz": "القيم العظمى والصغرى"
+      "en": "Maxima and minima",
+      "ar": "القيم العظمى والصغرى (القيم القصوى)",
+      "arz": "القيم العظمى والصغرى (القيم القصوى)"
     },
     "learningObjectives": {
       "en": [
-        "Test a critical point and name it."
+        "en"
       ],
       "ar": [
-        "يختبر نقطة حرجة ويسميها."
+        "ar"
       ],
       "arz": [
-        "بيختبر نقطة حرجة وبيسميها."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -1081,18 +1081,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "At a critical point the derivative is zero, and the first derivative test reads the sign before and after it: a change from positive to negative gives a local maximum, from negative to positive a local minimum, and no change gives neither. The second derivative test is quicker when it works: a negative second derivative at the point gives a maximum and a positive one gives a minimum.",
-          "ar": "عند النقطة الحرجة تنعدم المشتقة، ويقرأ اختبار المشتقة الأولى الإشارة قبلها وبعدها: فتغيرها من موجب إلى سالب يعطي قيمة عظمى محلية، ومن سالب إلى موجب قيمة صغرى، وعدم التغير لا يعطي شيئًا. واختبار المشتقة الثانية أسرع إذا صح: فسالبها عند النقطة يعطي عظمى وموجبها يعطي صغرى.",
-          "arz": "عند النقطة الحرجة المشتقة بتنعدم، واختبار المشتقة الأولى بيقرا الإشارة قبلها وبعدها: التغير من موجب لسالب بيدي قيمة عظمى محلية، ومن سالب لموجب صغرى، وعدم التغير مابيدي حاجة. واختبار المشتقة الثانية أسرع لو صح: سالبها عند النقطة بيدي عظمى وموجبها بيدي صغرى."
+          "en": "A critical point of a function is a point of its domain where the derivative is zero or where the derivative does not exist. The first derivative test classifies a critical point by the sign of the derivative on either side of it: a change from positive to negative gives a local maximum, a change from negative to positive gives a local minimum, and no change gives neither. The pages state the necessary condition that a local extremum inside an interval forces the derivative to be zero there. On a closed interval the absolute maximum and minimum are found by comparing the value of the function at the two endpoints and at every critical point inside, because the largest value can sit at an end.",
+          "ar": "النقطة الحرجة للدالة هي نقطة من مجالها تنعدم عندها المشتقة أو لا توجد. ويصنف اختبار المشتقة الأولى النقطة الحرجة بإشارة المشتقة على جانبيها: فالتغير من الموجب إلى السالب يعطي قيمة عظمى محلية، والتغير من السالب إلى الموجب يعطي قيمة صغرى محلية، وعدم التغير لا يعطي شيئًا. وتذكر الصفحات الشرط الضروري أن القيمة المحلية داخل فترة تفرض انعدام المشتقة عندها. وعلى فترة مغلقة تُوجد القيمة العظمى المطلقة والصغرى المطلقة بمقارنة قيمة الدالة عند طرفي الفترة وعند كل نقطة حرجة داخلها، لأن أكبر قيمة قد تكون عند طرف.",
+          "arz": "النقطة الحرجة للدالة هي نقطة من مجالها المشتقة بتنعدم عندها أو مش موجودة. واختبار المشتقة الأولى بيصنف النقطة الحرجة بإشارة المشتقة على جنبيها: التغير من الموجب للسالب بيدي قيمة عظمى محلية، والتغير من السالب للموجب بيدي قيمة صغرى محلية، ولو مفيش تغير مفيش حاجة. والصفحات بتذكر الشرط الضروري إن القيمة المحلية جوه فترة بتفرض انعدام المشتقة عندها. وعلى فترة مغلقة القيمة العظمى المطلقة والصغرى المطلقة بتتجاب بمقارنة قيمة الدالة عند طرفي الفترة وعند كل نقطة حرجة جوّاها، لأن أكبر قيمة ممكن تبقى عند طرف."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A function has a zero derivative at a point but no maximum or minimum there. Explain how that is possible.",
-          "ar": "لدالة مشتقة صفرية عند نقطة لكن لا عظمى ولا صغرى هناك. فسر كيف يكون ذلك.",
-          "arz": "دالة مشتقتها صفر عند نقطة بس مافيش عظمى ولا صغرى هناك. فسّر ده إزاي."
+          "en": "A student is asked for the absolute maximum of a cubic on a closed interval and answers with the larger of the two local maxima. Ask them what else has to be checked, and why an endpoint can win.",
+          "ar": "طالب سُئل عن القيمة العظمى المطلقة لدالة تكعيبية على فترة مغلقة فأجاب بأكبر القيمتين العظميين المحليتين. اسأله عما يجب التحقق منه أيضًا، ولماذا يمكن أن يفوز أحد الطرفين.",
+          "arz": "طالب اتسأل عن القيمة العظمى المطلقة لدالة تكعيبية على فترة مغلقة فجاوب بأكبر القيمتين العظميين المحليتين. اسأله إيه كمان لازم يتأكد منه، وليه ممكن طرف من الطرفين يكسب."
         }
       },
       {
@@ -1100,9 +1100,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The derivative is three x squared minus three, which vanishes at both.",
-          "ar": "المشتقة 3x تربيع ناقص 3 وتنعدم عند الاثنين.",
-          "arz": "المشتقة 3x تربيع ناقص 3 وبتنعدم عند الاتنين."
+          "en": "A local maximum can be smaller than a local minimum of the same function, which the pages print as a warning beside the fractional example, so the words local and absolute are not interchangeable. A critical point is not automatically an extremum either: the sign of the derivative must actually change there.",
+          "ar": "قد تكون القيمة العظمى المحلية أصغر من القيمة الصغرى المحلية في الدالة نفسها، وهذا ما تطبعه الصفحات تحذيرًا بجوار المثال الكسري، فلفظا محلية ومطلقة غير متبادلين. والنقطة الحرجة ليست قيمة قصوى تلقائيًا: فلا بد أن تتغير إشارة المشتقة عندها فعلًا.",
+          "arz": "ممكن القيمة العظمى المحلية تبقى أصغر من القيمة الصغرى المحلية في نفس الدالة، وده اللي الصفحات بتطبعه تحذير جنب المثال الكسري، فكلمتي محلية ومطلقة مش بدل بعض. والنقطة الحرجة مش قيمة قصوى أوتوماتيك: لازم إشارة المشتقة تتغير عندها فعلًا."
         }
       }
     ],
@@ -1122,19 +1122,19 @@
     "unitId": "pure_mathematics.prep3.u7",
     "sortOrder": 3,
     "title": {
-      "en": "Studying a curve",
+      "en": "Investigating and sketching curves",
       "ar": "دراسة المنحنيات",
       "arz": "دراسة المنحنيات"
     },
     "learningObjectives": {
       "en": [
-        "Collect the facts that let you draw a curve."
+        "en"
       ],
       "ar": [
-        "يجمع الحقائق التي تتيح رسم منحنى."
+        "ar"
       ],
       "arz": [
-        "بيجمع الحقائق اللي بتخليك ترسم منحنى."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -1143,18 +1143,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "Studying a curve means collecting its intercepts with the axes, its symmetry, its asymptotes where the denominator vanishes or the values run away, the intervals of rise and fall from the first derivative, and the bending from the second, then joining these into one sketch. Each fact narrows the drawing, and the sketch should show every one of them.",
-          "ar": "دراسة المنحنى تعني جمع تقاطعاته مع المحورين وتماثله ومقارباته حيث ينعدم المقام أو تذهب القيم إلى ما لا نهاية، وفترات صعوده وهبوطه من المشتقة الأولى، وتقعرّه من الثانية، ثم جمع ذلك في رسم واحد. وكل حقيقة تضيق الرسم، وينبغي أن يظهر الرسم كل واحدة منها.",
-          "arz": "دراسة المنحنى معناها تجميع تقاطعاته مع المحورين وتماثله ومقارباته حيث المقام بينعدم ولا القيم بتروح لما لا نهاية، وفترات طلوعه ونزوله من المشتقة الأولى، وتقعرّه من التانية، وبعدين تجميع ده في رسم واحد. وكل حقيقة بتضيّق الرسم، والرسم لازم يبين كل واحدة منهم."
+          "en": "The second derivative decides the bending of a curve: where it is positive the curve bends upwards, where it is negative it bends downwards, and the pages state this as the second derivative test for convexity. A point where the direction of bending changes is an inflection point, and at such a point the tangent cuts the curve. An inflection point needs a tangent, so a point where the derivative does not exist is not one even if the bending appears to change there. The second derivative also classifies critical points: positive gives a local minimum, negative gives a local maximum, and zero leaves the test undecided. Sketching a curve then follows fixed steps: symmetry, the intervals of increase and decrease, the local values, the inflection points, a table of variations, the intercepts with the axes, and the drawing.",
+          "ar": "تحكم المشتقة الثانية في تحدب المنحنى: حيث تكون موجبة يتجه المنحنى للتحدب لأعلى، وحيث تكون سالبة يتجه للتحدب لأسفل، وتذكر الصفحات ذلك كاختبار المشتقة الثانية للتحدب. والنقطة التي يتغير عندها اتجاه التحدب هي نقطة انقلاب، وعندها يقطع المماس المنحنى. ونقطة الانقلاب تحتاج مماسًا، فالنقطة التي لا توجد عندها المشتقة ليست نقطة انقلاب حتى لو بدا التحدب متغيرًا عندها. وتصنف المشتقة الثانية النقاط الحرجة أيضًا: فالموجبة تعطي قيمة صغرى محلية، والسالب قيمة عظمى محلية، والصفر يترك الاختبار غير حاسم. ثم يجري رسم المنحنى في خطوات ثابتة: التماثل، وفترات التزايد والتناقص، والقيم المحلية، ونقاط الانقلاب، وجدول التغيرات، وتقاطع المنحنى مع المحورين، والرسم.",
+          "arz": "المشتقة التانية بتحكم في تحدب المنحنى: لما تبقى موجبة المنحنى بيتحدب لفوق، ولما تبقى سالبة بيتحدب لتحت، والصفحات بتذكر ده كاختبار المشتقة التانية للتحدب. والنقطة اللي اتجاه التحدب بيتغير عندها هي نقطة انقلاب، وعندها المماس بيقطع المنحنى. ونقطة الانقلاب محتاجة مماس، فالنقطة اللي المشتقة مش موجودة عندها مش نقطة انقلاب حتى لو التحدب باين إنه بيتغير عندها. والمشتقة التانية كمان بتصنف النقط الحرجة: الموجبة بتدي قيمة صغرى محلية، والسالب قيمة عظمى محلية، والصفر بيسيب الاختبار من غير حسم. وبعد كده الرسم بيمشي في خطوات ثابتة: التماثل، وفترات التزايد والتناقص، والقيم المحلية، ونقط الانقلاب، وجدول التغيرات، وتقاطع المنحنى مع المحورين، والرسم."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A curve is to be sketched and its equation has a denominator. Explain what you look for first and why.",
-          "ar": "منحنى يراد رسمه ومعادلته بها مقام. فسر ما تبحث عنه أولًا ولماذا.",
-          "arz": "منحنى عايزين نرسمه ومعادلته فيها مقام. فسّر بتدور على إيه الأول وليه."
+          "en": "A student finds a point where the second derivative is zero and marks it as an inflection point. Ask them to test the sign of the second derivative on both sides of that point before deciding.",
+          "ar": "طالب وجد نقطة تنعدم عندها المشتقة الثانية فاعتبرها نقطة انقلاب. اطلب منه اختبار إشارة المشتقة الثانية على جانبي النقطة قبل الحكم.",
+          "arz": "طالب لقى نقطة المشتقة التانية بتنعدم عندها فاعتبرها نقطة انقلاب. قوله يختبر إشارة المشتقة التانية على جنبي النقطة قبل ما يحكم."
         }
       },
       {
@@ -1162,9 +1162,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "A vanishing denominator sends the values away.",
-          "ar": "انعدام المقام يذهب بالقيم بعيدًا.",
-          "arz": "انعدام المقام بيوّدي القيم بعيد."
+          "en": "A zero second derivative does not prove an inflection: the direction of bending must actually change on the two sides. The pages also warn that the tangent at an inflection point cuts the curve, which is what tells an inflection apart from a maximum or a minimum, and that a curve may have more than one inflection point.",
+          "ar": "انعدام المشتقة الثانية لا يثبت وجود انقلاب: فلا بد أن يتغير اتجاه التحدب فعلًا على الجانبين. وتحذر الصفحات أيضًا من أن المماس عند نقطة الانقلاب يقطع المنحنى، وبذلك تُفرَّق نقطة الانقلاب من القيمة العظمى أو الصغرى، وأن للمنحنى قد يكون أكثر من نقطة انقلاب.",
+          "arz": "انعدام المشتقة التانية مش بيثبت انقلاب: لازم اتجاه التحدب يتغير فعلًا على الجنبتين. والصفحات كمان بتحذر إن المماس عند نقطة الانقلاب بيقطع المنحنى، وبكده بتتفرق نقطة الانقلاب عن القيمة العظمى أو الصغرى، وإن المنحنى ممكن يكون ليه أكتر من نقطة انقلاب."
         }
       }
     ],
@@ -1184,19 +1184,19 @@
     "unitId": "pure_mathematics.prep3.u7",
     "sortOrder": 4,
     "title": {
-      "en": "Applications of maximum and minimum values",
+      "en": "Applications of maxima and minima",
       "ar": "تطبيقات على القيم العظمى والصغرى",
       "arz": "تطبيقات على القيم العظمى والصغرى"
     },
     "learningObjectives": {
       "en": [
-        "Turn a word problem into one function and optimise it."
+        "en"
       ],
       "ar": [
-        "يحول مسألة كلامية إلى دالة واحدة ويحسنها."
+        "ar"
       ],
       "arz": [
-        "بيحوّل مسألة كلامية لدالة واحدة وبيحسنها."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -1205,18 +1205,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "Most optimisation problems ask for the largest area, the smallest cost or the shortest distance under a fixed condition. The method is to write the quantity wanted as a function of one variable by using the condition to remove the other, differentiate, solve for the critical point, and check with the second derivative that the answer is the kind asked for. The answer must then be read back in the units of the question.",
-          "ar": "أكثر مسائل التحسين تطلب أكبر مساحة أو أقل تكلفة أو أقصر مسافة تحت شرط ثابت. والطريقة أن تُكتب الكمية المطلوبة دالة في متغير واحد باستخدام الشرط لحذف الآخر، ثم تُشتق ويُحل لإيجاد النقطة الحرجة، ويُتحقق بالمشتقة الثانية أن الجواب من النوع المطلوب. ثم يُقرأ الجواب بوحدات المسألة.",
-          "arz": "أكتر مسائل التحسين بتطلب أكبر مساحة ولا أقل تكلفة ولا أقصر مسافة تحت شرط ثابت. والطريقة إن الكمية المطلوبة تتكتب دالة في متغير واحد باستخدام الشرط لحذف التاني، وبعدين تتشتق ويتحل عشان نلاقي النقطة الحرجة، ونتحقق بالمشتقة التانية إن الجواب من النوع المطلوب. وبعدين الجواب يتقرا بوحدات المسألة."
+          "en": "The applied problems are set as a modelling exercise in fixed stages: name the quantity to be made largest or smallest, draw a figure if the situation has one, write the relation that links the variables from the geometry or from the statement, use the given constraint to write the quantity as a function of one variable, restrict the domain to the values the situation allows, then find the extremum with the derivative and check which kind it is. The answer is read back into the problem with its unit. The pages solve this way for the largest rectangle inside a triangle, the cheapest cylindrical silo, the shortest ladder over a fence and the sector with the smallest perimeter.",
+          "ar": "تُطرح المسائل التطبيقية كتمرين نمذجة بمراحل ثابتة: تسمية الكمية المطلوب تعظيمها أو تصغيرها، ورسم الشكل إن كان للموقف شكل، وكتابة العلاقة التي تربط المتغيرات من الهندسة أو من نص المسألة، واستخدام القيد المعطى لكتابة الكمية دالة في متغير واحد، وتقييد المجال بالقيم التي يسمح بها الموقف، ثم إيجاد القيمة القصوى بالمشتقة والتحقق من نوعها. وتُعاد الإجابة إلى المسألة بوحدتها. وتحل الصفحات بهذا الطريق أكبر مستطيل داخل مثلث، وأقل تكلفة لصومعة أسطوانية، وأقصر سلم فوق سياج، والقطاع الدائري الأقل محيطًا.",
+          "arz": "المسائل التطبيقية بتتطرح كتمرين نمذجة بمراحل ثابتة: تسمي الكمية المطلوب تعظيمها أو تصغيرها، وترسم الشكل لو الموقف ليه شكل، وتكتب العلاقة اللي بتربط المتغيرات من الهندسة أو من نص المسألة، وتستخدم القيد المعطى عشان تكتب الكمية دالة في متغير واحد، وتقيد المجال بالقيم اللي الموقف بيسمح بيها، وبعد كده تجيب القيمة القصوى بالمشتقة وتتأكد نوعها. والإجابة بترجع للمسألة بوحدتها. والصفحات بتحل بالطريق ده أكبر مستطيل جوه مثلث، وأقل تكلفة لصومعة أسطوانية، وأقصر سلم فوق سياج، والقطاع الدائري الأقل محيط."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A rectangle has a perimeter of twenty and the area is to be largest. Explain the steps that lead to the answer.",
-          "ar": "مستطيل محيطه عشرون والمساحة مطلوبة أكبر ما يمكن. فسر الخطوات المؤدية إلى الجواب.",
-          "arz": "مستطيل محيطه عشرين والمساحة مطلوبة أكبر ما يمكن. فسّر الخطوات اللي بتوصل للجواب."
+          "en": "A student is given twenty metres of fencing to enclose a rectangular pen against an existing wall and writes the area as a function of both sides. Ask them to use the fencing constraint to remove one variable and to say what values the remaining one may take.",
+          "ar": "طالب أُعطي ٢٠ مترًا من السلك لتحويط حظيرة مستطيلة ملاصقة لحائط قائم فكتب المساحة دالة في الضلعين. اطلب منه استخدام قيد السلك لحذف متغير وبيان القيم التي يجوز أن يأخذها المتغير الباقي.",
+          "arz": "طالب أخد ٢٠ متر سلك عشان يحوّط حظيرة مستطيلة ملزوقة في حيطة فكتب المساحة دالة في الضلعين. قوله يستخدم قيد السلك عشان يشيل متغير ويقول المتغير الباقي ممكن ياخد أنهي قيم."
         }
       },
       {
@@ -1224,9 +1224,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The area is ten x minus x squared, largest at five.",
-          "ar": "المساحة 10x ناقص x تربيع وأكبرها عند خمسة.",
-          "arz": "المساحة 10x ناقص x تربيع وأكبرها عند خمسة."
+          "en": "The domain restriction is part of the answer: a length cannot be negative and a side cannot exceed what the fencing allows, so a critical point outside the allowed range is rejected even if the derivative vanishes there. The other warning is answering the maximum of the wrong quantity, such as the area when the cost was asked for.",
+          "ar": "تقييد المجال جزء من الإجابة: فالطول لا يكون سالبًا ولا يتجاوز الضلع ما يسمح به السلك، فالنقطة الحرجة الخارجة عن المدى المسموح تُرفض حتى لو انعدمت المشتقة عندها. والتحذير الآخر الإجابة بعظمى كمية غير المطلوبة، كالمساحة حين يُطلب أقل تكلفة.",
+          "arz": "تقييد المجال جزء من الإجابة: الطول ما يبقاش سالب والضلع ما يتعداش اللي السلك بيسمح بيه، فالنقطة الحرجة اللي بره المدى المسموح بتترفض حتى لو المشتقة انعدمت عندها. والتحذير التاني الإجابة بعظمى كمية مش المطلوبة، زي المساحة لما المطلوب أقل تكلفة."
         }
       }
     ],
@@ -1246,19 +1246,19 @@
     "unitId": "pure_mathematics.prep3.u8",
     "sortOrder": 1,
     "title": {
-      "en": "Integrating exponential and logarithmic functions",
+      "en": "Integrating the exponential and logarithmic functions",
       "ar": "تكامل الدوال الأسية واللوغاريتمية",
       "arz": "تكامل الدوال الأسية واللوغاريتمية"
     },
     "learningObjectives": {
       "en": [
-        "Integrate the exponential and the reciprocal."
+        "en"
       ],
       "ar": [
-        "يكامل الأسية ومقلوب المتغير."
+        "ar"
       ],
       "arz": [
-        "بيكامل الأسية ومقلوب المتغير."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -1267,18 +1267,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "The integral of e raised to a function is the same exponential divided by the derivative of the exponent, and the integral of one over x is the natural logarithm of the absolute value of x. Every such result carries a constant, and the constant disappears only when the integral is definite.",
-          "ar": "تكامل e أس دالة هو الأسية نفسها مقسومة على مشتقة الأس، وتكامل واحد على x هو اللوغاريتم الطبيعي للقيمة المطلقة لـ x. وكل نتيجة كهذه تحمل ثابتًا، والثابت يزول فقط إذا كان التكامل محددًا.",
-          "arz": "تكامل e أس دالة هو الأسية نفسها مقسومة على مشتقة الأس، وتكامل واحد على x هو اللوغاريتم الطبيعي للقيمة المطلقة لـx. وكل نتيجة زي دي بتشيل ثابت، والثابت بيزول بس لو التكامل محدد."
+          "en": "Integration reverses differentiation, so a function whose derivative is the given one is called an antiderivative of it, and the indefinite integral is the whole family of antiderivatives, written with an arbitrary constant because every constant disappears on differentiation. The exponential function is its own derivative, so its integral is itself, and for an exponent multiplied by a constant the integral of e to kx is one over k times e to kx plus the constant. A quotient whose numerator is the derivative of its denominator integrates to the logarithm of the absolute value of the denominator plus the constant, which is why the integral of one over x is the logarithm of the absolute value of x.",
+          "ar": "التكامل عكس الاشتقاق، فالدالة التي مشتقتها الدالة المعطاة تسمى مشتقة عكسية لها، والتكامل غير المحدد هو عائلة المشتقات العكسية كلها، ويُكتب بثابت اختياري لأن كل ثابت يختفي بالاشتقاق. والدالة الأسية مشتقتها نفسها، فتكاملها نفسها، وإذا كان الأُس مضروبًا في ثابت فإن تكامل هـ^(كس) هو (١/ك)هـ^(كس) زائد الثابت. والخارج الذي بسطه مشتقة مقامه يُكامل إلى لوغاريتم القيمة المطلقة للمقام زائد الثابت، ولهذا يكون تكامل ١/س هو لوغاريتم القيمة المطلقة لـ س.",
+          "arz": "التكامل عكس الاشتقاق، فالدالة اللي مشتقتها الدالة المعطاة اسمها مشتقة عكسية ليها، والتكامل غير المحدد هو عائلة المشتقات العكسية كلها، وبيتكتب بثابت اختياري لأن كل ثابت بيختفي بالاشتقاق. والدالة الأسية مشتقتها نفسها، فتكاملها نفسها، ولو الأس مضروب في ثابت فتكامل هـ أس (كس) هو (١/ك)هـ أس (كس) زائد الثابت. والخارج اللي بسطه مشتقة مقامه بيتكامل لوغاريتم القيمة المطلقة للمقام زائد الثابت، وعشان كده تكامل ١/س هو لوغاريتم القيمة المطلقة لـ س."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A quantity that loses a fixed fraction of itself every year is written as an exponential, and the total lost over a period is an integral of that exponential.",
-          "ar": "كمية تفقد نسبة ثابتة من نفسها كل عام تُكتب أسية، والمجموع المفقود على فترة تكامل لتلك الأسية.",
-          "arz": "كمية بتفقد نسبة ثابتة منها كل سنة بتتكتب أسية، والمجموع اللي بيروح على فترة تكامل للأسية دي."
+          "en": "A student integrates e raised to three x and writes e to the three x plus a constant. Ask them to differentiate their answer back and to say what factor is missing.",
+          "ar": "طالب كامل هـ^(٣س) فكتب هـ^(٣س) زائد ثابت. اطلب منه اشتقاق إجابته والتحقق وبيان العامل الناقص.",
+          "arz": "طالب كامل هـ أس (٣س) فكتب هـ أس (٣س) زائد ثابت. قوله يشتق إجابته ويتحقق ويقول العامل الناقص إيه."
         }
       },
       {
@@ -1286,9 +1286,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "Dividing by the derivative of the exponent is the rule.",
-          "ar": "القاعدة هي القسمة على مشتقة الأس.",
-          "arz": "القاعدة هي القسمة على مشتقة الأس."
+          "en": "Three slips the pages warn about: dropping the constant of integration, dropping the factor one over k when the exponent carries a constant, and writing the logarithm without the absolute value, which leaves the integral undefined for negative values although the integrand is defined there.",
+          "ar": "ثلاث زلات تحذر منها الصفحات: إسقاط ثابت التكامل، وإسقاط العامل (١/ك) عندما يحمل الأُس ثابتًا، وكتابة اللوغاريتم دون القيمة المطلقة، فيصير التكامل غير معرف للقيم السالبة مع أن الدالة تحت التكامل معرفة عندها.",
+          "arz": "تلات غلطات الصفحات بتحذر منهم: إسقاط ثابت التكامل، وإسقاط العامل (١/ك) لما الأس شايل ثابت، وكتابة اللوغاريتم من غير القيمة المطلقة، فالتكامل يبقى مش معرف للقيم السالبة مع إن الدالة تحت التكامل معرفة عندها."
         }
       }
     ],
@@ -1314,13 +1314,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Choose a method that fits the integrand."
+        "en"
       ],
       "ar": [
-        "يختار طريقة تلائم المقدار المكامَل."
+        "ar"
       ],
       "arz": [
-        "بيختار طريقة تناسب المقدار المكامَل."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -1329,18 +1329,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "When the integrand contains a function and its derivative, substitute a new variable for the inner function and the integral simplifies. When it is a product of two different kinds, integrate by parts with the formula that moves the derivative from one factor to the other. When it is a fraction of polynomials, break it into partial fractions first.",
-          "ar": "حين يشتمل المقدار على دالة ومشتقتها نعوض بمتغير جديد عن الدالة الداخلية فيبسط التكامل. وحين يكون حاصل ضرب نوعين مختلفين نكامل بالأجزاء بالقاعدة التي تنقل الاشتقاق من عامل إلى الآخر. وحين يكون كسرًا من كثيرات حدود نحلله إلى كسور جزئية أولًا.",
-          "arz": "لما المقدار فيه دالة ومشتقتها بنعوض بمتغير جديد عن الدالة الداخلية فالتكامل يتبسط. ولما يكون حاصل ضرب نوعين مختلفين بنكامل بالأجزاء بالقاعدة اللي بتنقل الاشتقاق من عامل للتاني. ولما يكون كسر من كثيرات حدود بنحلله لكسور جزئية الأول."
+          "en": "No single rule integrates every function, so the work is to recognise the form and choose a method. Substitution reverses the chain rule: choose the inner function, write its differential, replace the integral by one in the new variable, integrate, and return to the original variable. Integration by parts comes from the product rule and writes the integral of u dv as u v minus the integral of v du, so the choice of u and v decides whether the new integral is easier: u should be the part that gets simpler when differentiated, and dv the part that is easy to integrate. The table of standard integrals gives the results of the elementary functions and is used throughout.",
+          "ar": "لا توجد قاعدة واحدة تكامل كل دالة، فالعمل هو التعرف على الصورة واختيار الطريقة. والتعويض يعكس قاعدة السلسلة: اختر الدالة الداخلية، واكتب تفاضلها، واستبدل التكامل بآخر في المتغير الجديد، وكامل، ثم ارجع إلى المتغير الأصلي. والتكامل بالتجزئ يأتي من قاعدة الضرب ويكتب تكامل ص دع على صورة ص ع ناقص تكامل ع دص، فاختيار ص وع هو الذي يحدد إن كان التكامل الجديد أسهل: فيكون ص هو الجزء الذي يبسط بالاشتقاق، وع الجزء السهل التكامل. وجدول التكاملات القياسية يعطي نتائج الدوال الأساسية ويُستخدم في كل مكان.",
+          "arz": "مفيش قاعدة واحدة بتكامل كل دالة، فالشغل إنك تعرف الصورة وتختار الطريقة. والتعويض بيعكس قاعدة السلسلة: اختار الدالة الداخلية، واكتب تفاضلها، وبدّل التكامل بواحد في المتغير الجديد، وكامل، وبعدين ارجع للمتغير الأصلي. والتكامل بالتجزئ بييجي من قاعدة الضرب وبيكتب تكامل ص دع على صورة ص ع ناقص تكامل ع دص، فاختيار ص وع هو اللي بيحدد إن كان التكامل الجديد أسهل: ص يبقى الجزء اللي بيتبسط بالاشتقاق، وع الجزء السهل التكامل. وجدول التكاملات القياسية بيدي نتايج الدوال الأساسية وبيتستخدم في كل حتة."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A student meets the integral of two x times the cube of x squared plus one and notices that the first factor is the derivative of what is inside the bracket.",
-          "ar": "طالب يقابل تكامل 2x في تكعيب (x تربيع زائد واحد) ويلاحظ أن العامل الأول مشتقة ما داخل القوس.",
-          "arz": "طالب بيقابل تكامل 2x في تكعيب (x تربيع زائد واحد) وبياخد باله إن العامل الأول مشتقة اللي جوه القوس."
+          "en": "A student substitutes in a term and returns an answer written in the new variable. Ask them what the last step of the substitution is, and why the answer must be given in the original variable.",
+          "ar": "طالب عوّض في حد فجاءت إجابته مكتوبة في المتغير الجديد. اسأله عن الخطوة الأخيرة في التعويض، وعن سبب وجوب تقديم الإجابة في المتغير الأصلي.",
+          "arz": "طالب عوّض في حد فطلعت إجابته مكتوبة في المتغير الجديد. اسأله الخطوة الأخيرة في التعويض إيه، وليه الإجابة لازم تبقى في المتغير الأصلي."
         }
       },
       {
@@ -1348,9 +1348,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "Substitution collapses the integrand into one variable.",
-          "ar": "التعويض يطوي المقدار في متغير واحد.",
-          "arz": "التعويض بيطوي المقدار في متغير واحد."
+          "en": "Two slips the pages warn about: leaving the answer in the new variable after a substitution, which the printed flow chart puts back through the last step, and choosing u and v so that the new integral is harder than the one you started with, which is the reason the choice rules are printed.",
+          "ar": "زلة تحذر منها الصفحات: ترك الإجابة في المتغير الجديد بعد التعويض، والمخطط المطبوع يعيدها بالخطوة الأخيرة، واختيار ص وع بحيث يصير التكامل الجديد أصعب من الذي بدأت به، ولهذا تُطبع قواعد الاختيار.",
+          "arz": "غلطتين الصفحات بتحذر منهم: تسيب الإجابة في المتغير الجديد بعد التعويض، والمخطط المطبوع بيرجّعها بالخطوة الأخيرة، واختيار ص وع بحيث التكامل الجديد يطلع أصعب من اللي بدأت بيه، وعشان كده قواعد الاختيار مطبوعة."
         }
       }
     ],
@@ -1376,13 +1376,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Evaluate a definite integral and know its properties."
+        "en"
       ],
       "ar": [
-        "يحسب تكاملًا محددًا ويعرف خواصه."
+        "ar"
       ],
       "arz": [
-        "بيحسب تكامل محدد وبيعرف خواصه."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -1391,18 +1391,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "A definite integral has two limits and gives a number, not a function, so the constant of integration cancels. It is evaluated by finding any primitive and subtracting its value at the lower limit from its value at the upper, and it equals zero when the two limits are equal and changes sign when they are exchanged.",
-          "ar": "للتكامل المحدد حدان ويعطي عددًا لا دالة، فيزول ثابت التكامل. ويُحسب بإيجاد أي دالة أصلية وطرح قيمتها عند الحد الأدنى من قيمتها عند الأعلى، ويساوي صفرًا إذا تساوى الحدان ويغير إشارته إذا تبادلا.",
-          "arz": "للتكامل المحدد حدين وبيدي عدد مش دالة، فثابت التكامل بيزول. وبيتحسب بإيجاد أي دالة أصلية وطرح قيمتها عند الحد الأدنى من قيمتها عند الأعلى، وبيساوي صفر لو الحدين اتساووا وبيغير إشارته لو اتبادلوا."
+          "en": "The definite integral of a function between two limits is the value of any antiderivative at the upper limit minus its value at the lower limit, which is the fundamental theorem of the subject. The arbitrary constant disappears in the subtraction, so no constant is written in a definite integral. Three properties do most of the work: reversing the two limits changes the sign, equal limits give zero, and an interval can be split at a point inside it into two integrals added together. A function that is odd integrates to zero over an interval symmetric about the origin, and an even function integrates to twice its integral over the half interval, which saves the whole calculation.",
+          "ar": "التكامل المحدد للدالة بين حدين هو قيمة أي مشتقة عكسية عند الحد الأعلى ناقص قيمتها عند الحد الأدنى، وهذه هي النظرية الأساسية في الموضوع. والثابت الاختياري يختفي بالطرح، فلا يُكتب ثابت في التكامل المحدد. وتقوم ثلاث خواص بمعظم العمل: قلب الحدين يغير الإشارة، وتساوي الحدين يعطي صفرًا، ويمكن تجزئة الفترة عند نقطة داخلها إلى تكاملين مجموعهما. والدالة الفردية تكاملها صفر على فترة متماثلة حول نقطة الأصل، والدالة الزوجية تكاملها ضعف تكاملها على نصف الفترة، وذلك يوفر الحساب كله.",
+          "arz": "التكامل المحدد للدالة بين حدين هو قيمة أي مشتقة عكسية عند الحد الأعلى ناقص قيمتها عند الحد الأدنى، ودي النظرية الأساسية في الموضوع. والثابت الاختياري بيختفي بالطرح، فما بيتكتبش ثابت في التكامل المحدد. وتلات خواص بيعملوا معظم الشغل: قلب الحدين بيغير الإشارة، وتساوي الحدين بيدي صفر، والفترة ممكن تتجزأ عند نقطة جوّاها لتكاملين مجموعهم. والدالة الفردية تكاملها صفر على فترة متماثلة حول نقطة الأصل، والزوجية تكاملها ضعف تكاملها على نص الفترة، وده بيوفر الحساب كله."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A swimming pool is filled at a rate that changes with time, and the water inside after two hours is the definite integral of that rate over those two hours.",
-          "ar": "حوض يُملأ بمعدل يتغير بالزمن، والماء داخله بعد ساعتين هو التكامل المحدد لهذا المعدل على الساعتين.",
-          "arz": "حوض بيتملي بمعدل بيتغير بالزمن، والماية اللي جواه بعد ساعتين هي التكامل المحدد للمعدل ده على الساعتين."
+          "en": "A student evaluates a definite integral by finding the antiderivative, adding a constant, and then substituting the limits. Ask them what happens to the constant in the subtraction and what the answer should be.",
+          "ar": "طالب حسب تكاملًا محددًا فوجد المشتقة العكسية وأضاف ثابتًا ثم عوّض بالحدين. اسأله عما يحدث للثابت في الطرح وما ينبغي أن تكون الإجابة.",
+          "arz": "طالب حسب تكامل محدد فطلع المشتقة العكسية وزوّد ثابت وبعدين عوّض بالحدين. اسأله الثابت بيحصل له إيه في الطرح والإجابة المفروض تبقى إيه."
         }
       },
       {
@@ -1410,9 +1410,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The primitive is x cubed over three, which gives a third.",
-          "ar": "الدالة الأصلية x تكعيب على ثلاثة فتعطي الثلث.",
-          "arz": "الدالة الأصلية x تكعيب على تلاتة فبتدي التلث."
+          "en": "The definite integral is a number and it can be negative when the curve lies below the axis, so it is not an area until the absolute value is taken. The pages also warn that when a substitution is used the limits must be changed with it, or the answer must be returned to the original variable before the limits are substituted.",
+          "ar": "التكامل المحدد عدد وقد يكون سالبًا عندما يقع المنحنى أسفل المحور، فهو ليس مساحة حتى تُؤخذ القيمة المطلقة. وتحذر الصفحات أيضًا من أنه عند استخدام التعويض لا بد من تغيير الحدين معه، أو إعادة الإجابة إلى المتغير الأصلي قبل التعويض بالحدين.",
+          "arz": "التكامل المحدد عدد وممكن يبقى سالب لما المنحنى تحت المحور، فهو مش مساحة لحد ما تاخد القيمة المطلقة. والصفحات كمان بتحذر إنك لما تستخدم التعويض لازم تغير الحدين معاه، أو ترجّع الإجابة للمتغير الأصلي قبل ما تعوّض بالحدين."
         }
       }
     ],
@@ -1438,13 +1438,13 @@
     },
     "learningObjectives": {
       "en": [
-        "Use the integral to measure an area."
+        "en"
       ],
       "ar": [
-        "يستخدم التكامل لقياس مساحة."
+        "ar"
       ],
       "arz": [
-        "بيستخدم التكامل لقياس مساحة."
+        "arz"
       ]
     },
     "estimatedDurationSeconds": 420,
@@ -1453,18 +1453,18 @@
         "id": "b1",
         "type": "text",
         "body": {
-          "en": "The definite integral of a positive function over an interval is the area between its curve and the axis over that interval. When two curves bound a region, the area is the integral of the upper curve minus the lower one between the two points where they meet, and the limits must be found by solving their equations together.",
-          "ar": "التكامل المحدد لدالة موجبة على فترة هو المساحة بين منحناها والمحور على تلك الفترة. وحين يحد منحنيان منطقة، تكون المساحة تكامل المنحنى الأعلى ناقص الأدنى بين نقطتي تقاطعهما، وتُوجد الحدود بحل معادلتيهما معًا.",
-          "arz": "التكامل المحدد لدالة موجبة على فترة هو المساحة بين منحناها والمحور على الفترة دي. ولما منحنيين يحدوا منطقة، المساحة تكامل المنحنى الأعلى ناقص الأدنى بين نقطتي تقاطعهم، والحدود بتتوجد بحل معادلتيهم مع بعض."
+          "en": "The area of the region between the curve of a function and the horizontal axis, from one value to another, is the integral of the absolute value of the function over that interval. When the curve crosses the axis inside the interval the integral must be split at the crossing points, because the parts below the axis enter the integral with a minus sign and would otherwise cancel part of the area above it. The area between two curves is the integral of the upper curve minus the lower one. Rotating a region about the axis turns it into a solid, and its volume is pi times the integral of the square of the function, so the square sits inside the integral and the height of the solid is the value of the function.",
+          "ar": "مساحة المنطقة بين منحنى دالة والمحور الأفقي، من قيمة إلى أخرى، هي تكامل القيمة المطلقة للدالة على تلك الفترة. وعندما يعبر المنحنى المحور داخل الفترة لا بد من تجزئة التكامل عند نقط التقاطع، لأن الأجزاء التي تحت المحور تدخل التكامل بإشارة سالبة وإلا ألغت جزءًا من المساحة التي فوقه. ومساحة المنطقة بين منحنيين هي تكامل المنحنى الأعلى ناقص الأدنى. ودوران منطقة حول المحور يحولها إلى جسم، وحجمه π في تكامل مربع الدالة، فالمربع داخل التكامل وارتفاع الجسم هو قيمة الدالة.",
+          "arz": "مساحة المنطقة بين منحنى دالة والمحور الأفقي، من قيمة لتانية، هي تكامل القيمة المطلقة للدالة على الفترة دي. ولما المنحنى يعدي المحور جوه الفترة لازم التكامل يتجزأ عند نقط التقاطع، لأن الأجزاء اللي تحت المحور بتدخل التكامل بإشارة سالبة وإلا تلغي جزء من المساحة اللي فوقه. ومساحة المنطقة بين منحنيين هي تكامل المنحنى الأعلى ناقص الأدنى. ودوران منطقة حول المحور بيحولها لجسم، وحجمه π في تكامل مربع الدالة، فالمربع جوه التكامل وارتفاع الجسم هو قيمة الدالة."
         }
       },
       {
         "id": "b2",
         "type": "text",
         "body": {
-          "en": "A plot of land is bounded by a straight path, the x axis and a wall at two, and its area is the definite integral of the line from zero to two.",
-          "ar": "قطعة أرض يحدها ممر مستقيم ومحور x وجدار عند اثنين، ومساحتها هي التكامل المحدد للمستقيم من صفر إلى اثنين.",
-          "arz": "قطعة أرض بيحدها ممر مستقيم ومحور x وحيطة عند اتنين، ومساحتها هي التكامل المحدد للمستقيم من صفر لاتنين."
+          "en": "A student finds the area between a curve that crosses the axis and the axis by integrating straight across the crossing point, and gets a small answer. Ask them where the interval must be split and why the parts below the axis must be counted positively.",
+          "ar": "طالب أوجد المساحة بين منحنى يعبر المحور والمحور فكامل مباشرة عبر نقطة العبور فجاءت الإجابة صغيرة. اسأله عن موضع تجزئة الفترة وعن سبب وجوب حساب الأجزاء التي تحت المحور بالموجب.",
+          "arz": "طالب طلع المساحة بين منحنى بيعدي المحور والمحور فكامل على طول عبر نقطة العبور فالإجابة طلعت صغيرة. اسأله فين لازم الفترة تتجزأ وليه الأجزاء اللي تحت المحور لازم تتحسب بالموجب."
         }
       },
       {
@@ -1472,9 +1472,9 @@
         "type": "callout",
         "tone": "tip",
         "body": {
-          "en": "The integral of x gives x squared over two, which is two.",
-          "ar": "تكامل x يعطي x تربيع على اثنين أي اثنين.",
-          "arz": "تكامل x بيدي x تربيع على اتنين يعني اتنين."
+          "en": "Integrating straight across a zero of the function gives the difference of the signed areas, which can be smaller than the true area, and that is why the pages split the interval and take the absolute value. The second warning is in the volume formula: the function is squared inside the integral, so squaring after integrating gives a different and wrong answer.",
+          "ar": "التكامل مباشرة عبر صفر الدالة يعطي فرق المساحات المؤشرة، وقد يكون أصغر من المساحة الحقيقية، ولهذا تجزئ الصفحات الفترة وتأخذ القيمة المطلقة. والتحذير الثاني في صيغة الحجم: فالدالة تُربَّع داخل التكامل، والتربيع بعد التكامل يعطي إجابة مختلفة وخاطئة.",
+          "arz": "التكامل على طول عبر صفر الدالة بيدي فرق المساحات المؤشرة، وممكن يبقى أصغر من المساحة الحقيقية، وعشان كده الصفحات بتجزأ الفترة وتاخد القيمة المطلقة. والتحذير التاني في صيغة الحجم: الدالة بتتربع جوه التكامل، والتربيع بعد التكامل بيدي إجابة مختلفة وغلط."
         }
       }
     ],
