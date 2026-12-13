@@ -211,6 +211,9 @@ class OnDeviceScreensTest {
         awaitContent()
         ActivityScenario.launch(MainActivity::class.java).use {
             waitForText("Home")
+            // The home composes after the content is installed, and the first picture was taken
+            // during its skeleton: wait for the Today list, which only exists with real data.
+            runCatching { waitForText("Today") }
             capture("01-home")
             // The home is one decision and a list under it, so its second picture is the end of
             // that list rather than another look at the top.
