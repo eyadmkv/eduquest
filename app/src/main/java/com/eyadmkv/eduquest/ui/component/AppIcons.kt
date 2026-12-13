@@ -1,6 +1,7 @@
 package com.eyadmkv.eduquest.ui.component
 
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.PathFillType
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
@@ -369,6 +370,174 @@ object AppIcons {
         lineTo(8.8f, 5.1f)
         lineTo(10.9f, 5.4f)
         close()
+    }
+
+
+    // The bottom bar's five, drawn as one family on the same 24dp grid at the same 1.8 stroke:
+    // outlined for the tab you are not on, the same drawing closed and filled for the tab you are.
+    // House, open book, flag, trend, sliders. Rendered in both states in
+    // docs/mockups/png/nav-icons.png, which is the sheet the set was approved from.
+
+    private fun navIcon(
+        name: String,
+        block: ImageVector.Builder.() -> Unit,
+    ): ImageVector = ImageVector.Builder(
+        name = name,
+        defaultWidth = 24.dp,
+        defaultHeight = 24.dp,
+        viewportWidth = 24f,
+        viewportHeight = 24f,
+    ).apply(block).build()
+
+    private fun ImageVector.Builder.line(width: Float = 1.8f, block: PathBuilder.() -> Unit) =
+        path(
+            stroke = SolidColor(Color.Black),
+            strokeLineWidth = width,
+            strokeLineCap = StrokeCap.Round,
+            strokeLineJoin = StrokeJoin.Round,
+            pathBuilder = block,
+        )
+
+    private fun ImageVector.Builder.solid(evenOdd: Boolean = false, block: PathBuilder.() -> Unit) =
+        path(
+            fill = SolidColor(Color.Black),
+            pathFillType = if (evenOdd) PathFillType.EvenOdd else PathFillType.NonZero,
+            pathBuilder = block,
+        )
+
+    private fun PathBuilder.circle(cx: Float, cy: Float, r: Float) {
+        moveTo(cx - r, cy)
+        arcTo(r, r, 0f, isMoreThanHalf = true, isPositiveArc = true, x1 = cx + r, y1 = cy)
+        arcTo(r, r, 0f, isMoreThanHalf = true, isPositiveArc = true, x1 = cx - r, y1 = cy)
+        close()
+    }
+
+    private fun PathBuilder.houseBody() {
+        moveTo(4f, 20.2f)
+        verticalLineTo(10.4f)
+        lineTo(12f, 3.8f)
+        lineTo(20f, 10.4f)
+        verticalLineTo(20.2f)
+        horizontalLineTo(4f)
+        close()
+    }
+
+    private fun PathBuilder.houseDoor() {
+        moveTo(9.6f, 20.2f)
+        verticalLineTo(14.8f)
+        horizontalLineTo(14.4f)
+        verticalLineTo(20.2f)
+    }
+
+    private fun PathBuilder.bookBody() {
+        moveTo(12f, 6.9f)
+        curveTo(10.1f, 5.4f, 7.6f, 4.7f, 4.4f, 4.7f)
+        verticalLineTo(18.3f)
+        curveTo(7.6f, 18.3f, 10.1f, 19f, 12f, 20.5f)
+        curveTo(13.9f, 19f, 16.4f, 18.3f, 19.6f, 18.3f)
+        verticalLineTo(4.7f)
+        curveTo(16.4f, 4.7f, 13.9f, 5.4f, 12f, 6.9f)
+        close()
+    }
+
+    private fun PathBuilder.flagBody() {
+        moveTo(6.4f, 4.9f)
+        curveTo(9.3f, 3.2f, 12.3f, 6.5f, 15.3f, 4.9f)
+        verticalLineTo(12.1f)
+        curveTo(12.3f, 13.7f, 9.3f, 10.4f, 6.4f, 12.1f)
+        close()
+    }
+
+    private fun PathBuilder.flagPole() {
+        moveTo(6.4f, 3.4f)
+        verticalLineTo(20.6f)
+    }
+
+    private fun PathBuilder.trendLine(width: Float) {
+        moveTo(3.8f, 17.4f)
+        lineTo(8.7f, 12.5f)
+        lineTo(11.8f, 15.6f)
+        lineTo(19.4f, 8f)
+    }
+
+    private fun PathBuilder.trendHead() {
+        moveTo(15.1f, 7.9f)
+        horizontalLineTo(19.4f)
+        verticalLineTo(12.2f)
+    }
+
+    private fun ImageVector.Builder.sliders(width: Float, knobFilled: Boolean) {
+        if (knobFilled) {
+            line(width) { moveTo(3.4f, 9.2f); horizontalLineTo(8.6f) }
+            solid { circle(11.4f, 9.2f, 3.2f) }
+            line(width) { moveTo(14.2f, 9.2f); horizontalLineTo(20.6f) }
+            line(width) { moveTo(3.4f, 15.4f); horizontalLineTo(11.8f) }
+            solid { circle(14.6f, 15.4f, 3.2f) }
+            line(width) { moveTo(17.4f, 15.4f); horizontalLineTo(20.6f) }
+        } else {
+            line(width) { moveTo(3.4f, 9.2f); horizontalLineTo(8.6f) }
+            line(width) { circle(11.4f, 9.2f, 2.8f) }
+            line(width) { moveTo(14.2f, 9.2f); horizontalLineTo(20.6f) }
+            line(width) { moveTo(3.4f, 15.4f); horizontalLineTo(11.8f) }
+            line(width) { circle(14.6f, 15.4f, 2.8f) }
+            line(width) { moveTo(17.4f, 15.4f); horizontalLineTo(20.6f) }
+        }
+    }
+
+    val NavHome: ImageVector = navIcon("NavHome") {
+        line { houseBody(); houseDoor() }
+    }
+
+    val NavHomeFilled: ImageVector = navIcon("NavHomeFilled") {
+        solid(evenOdd = true) { houseBody(); houseDoor() }
+    }
+
+    val NavLearn: ImageVector = navIcon("NavLearn") {
+        line { bookBody() }
+        line { moveTo(12f, 6.9f); verticalLineTo(20.5f) }
+    }
+
+    val NavLearnFilled: ImageVector = navIcon("NavLearnFilled") {
+        solid(evenOdd = true) {
+            bookBody()
+            moveTo(11.25f, 6.9f)
+            horizontalLineTo(12.75f)
+            verticalLineTo(20.5f)
+            horizontalLineTo(11.25f)
+            close()
+        }
+    }
+
+    val NavQuests: ImageVector = navIcon("NavQuests") {
+        line { flagPole(); flagBody() }
+    }
+
+    val NavQuestsFilled: ImageVector = navIcon("NavQuestsFilled") {
+        line { flagPole() }
+        solid { flagBody() }
+    }
+
+    val NavProgress: ImageVector = navIcon("NavProgress") {
+        line { trendLine(1.8f) }
+        line { trendHead() }
+    }
+
+    val NavProgressFilled: ImageVector = navIcon("NavProgressFilled") {
+        line(2.6f) { trendLine(2.6f) }
+        solid {
+            moveTo(15.4f, 7.5f)
+            horizontalLineTo(19.5f)
+            verticalLineTo(11.6f)
+            close()
+        }
+    }
+
+    val NavSettings: ImageVector = navIcon("NavSettings") {
+        sliders(1.8f, knobFilled = false)
+    }
+
+    val NavSettingsFilled: ImageVector = navIcon("NavSettingsFilled") {
+        sliders(2.4f, knobFilled = true)
     }
 
     /** Small filled dot used in bullets and legends. */

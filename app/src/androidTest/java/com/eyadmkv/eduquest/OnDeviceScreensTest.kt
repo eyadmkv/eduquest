@@ -533,6 +533,19 @@ class OnDeviceScreensTest {
             waitForText("الفيزياء")
             tapText("المهام", exact = true)
             waitForText("ما فعلته")
+            // The XP the database holds, written beside the pictures: the screen said 0 XP once
+            // while the practice's own result screen said 30, and this says which of the two is
+            // wrong without another guess.
+            File(outDir, "pf-xp.txt").writeText(
+                "totalXp=" + runBlocking { container.progressRepository.totalXp().first() } + "\n",
+            )
+            // Give the level card a moment to take the figure before the picture is taken.
+            runCatching {
+                compose.waitUntil(15_000) {
+                    compose.onAllNodesWithText("٠ نقطة خبرة").fetchSemanticsNodes().isEmpty()
+                }
+            }
+            Thread.sleep(400)
             capture("pf-04-quests")
             tapText("الإعدادات", exact = true)
             waitForText("اللغة")

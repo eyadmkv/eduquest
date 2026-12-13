@@ -74,6 +74,8 @@ private data class MainDestination(
     val route: String,
     val labelRes: Int,
     val icon: androidx.compose.ui.graphics.vector.ImageVector,
+    /** The same drawing, closed and filled, for the tab the learner is on. */
+    val iconSelected: androidx.compose.ui.graphics.vector.ImageVector = icon,
 )
 
 @Composable
@@ -340,14 +342,24 @@ private fun MainShell(
     content: @Composable (androidx.compose.foundation.layout.PaddingValues) -> Unit,
 ) {
     val destinations = listOf(
-        MainDestination(Routes.HOME, R.string.nav_home, AppIcons.Home),
-        MainDestination(Routes.LEARN, R.string.nav_learn, AppIcons.Book),
-        MainDestination(Routes.QUESTS, R.string.nav_quests, AppIcons.Trophy),
-        MainDestination(Routes.PROGRESS, R.string.nav_progress, AppIcons.Insights),
+        MainDestination(Routes.HOME, R.string.nav_home, AppIcons.NavHome, AppIcons.NavHomeFilled),
+        MainDestination(Routes.LEARN, R.string.nav_learn, AppIcons.NavLearn, AppIcons.NavLearnFilled),
+        MainDestination(Routes.QUESTS, R.string.nav_quests, AppIcons.NavQuests, AppIcons.NavQuestsFilled),
+        MainDestination(
+            Routes.PROGRESS,
+            R.string.nav_progress,
+            AppIcons.NavProgress,
+            AppIcons.NavProgressFilled,
+        ),
         // Settings is a destination, not a hidden route: language, stage, grade, installed
         // content, the privacy note, the reset and About all live behind it, so it needs a door
         // on the same shelf as the tabs rather than only a link from two screens.
-        MainDestination(Routes.SETTINGS, R.string.nav_settings, AppIcons.Settings),
+        MainDestination(
+            Routes.SETTINGS,
+            R.string.nav_settings,
+            AppIcons.NavSettings,
+            AppIcons.NavSettingsFilled,
+        ),
     )
     val backStackEntry by navController.currentBackStackEntryAsState()
     val online = rememberOnline()
@@ -393,7 +405,12 @@ private fun MainShell(
                                 }
                             }
                         },
-                        icon = { Icon(destination.icon, contentDescription = null) },
+                        icon = {
+                            Icon(
+                                if (selected) destination.iconSelected else destination.icon,
+                                contentDescription = null,
+                            )
+                        },
                         // The label is kept at every font scale: the person who turned the text up
                         // is the one who most needs to read which tab is which. Above 1.5x the five
                         // labels cannot fit on one line, so they wrap to two and the bar grows to
