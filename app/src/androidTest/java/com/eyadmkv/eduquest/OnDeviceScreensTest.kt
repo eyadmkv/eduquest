@@ -38,8 +38,11 @@ class OnDeviceScreensTest {
     private val container get() = app.container
 
     private val outDir: File by lazy {
+        // Internal storage, not the app's external files directory. On API 30 the adb shell
+        // cannot read another app's external files, and run-as reaches the internal dir without
+        // any of that: /data/data/<package>/files/screens, which is also what the CI job pulls.
         File(
-            InstrumentationRegistry.getInstrumentation().targetContext.getExternalFilesDir(null),
+            InstrumentationRegistry.getInstrumentation().targetContext.filesDir,
             "screens",
         ).apply { mkdirs() }
     }

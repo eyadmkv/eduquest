@@ -151,20 +151,19 @@ jobs:
             adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || echo "screenshot walk reported a failure; pulling whatever it captured"
             # API 30 will not let the adb shell read another app's external files, so the screens are
             # taken through run-as, which runs as the app's own uid, and unpacked here.
-            # The whole device command has to be one quoted argument: adb joins its arguments and
-            # hands the line to the device shell, so an unquoted `sh -c '...'` arrives with its
-            # quotes stripped and the device shell runs `run-as ... sh -c cd` and then `tar` as the
-            # shell user, which writes an empty archive. Quoted, the device shell sees the quoting.
-            adb exec-out run-as com.eyadmkv.eduquest.debug ls -l /sdcard/Android/data/com.eyadmkv.eduquest.debug/files/screens || true
-            adb exec-out "run-as com.eyadmkv.eduquest.debug sh -c 'cd /sdcard/Android/data/com.eyadmkv.eduquest.debug/files && tar -cf - screens'" > screens.tar || true
+            # The walk writes its pictures to the app's own internal files directory, because on
+            # API 30 the adb shell cannot read another app's external files at all. run-as runs as
+            # the app's own uid and can read it, and its working directory is /data/data/<package>,
+            # so the path is relative and short. The listing comes first and goes through
+            # `adb shell` rather than exec-out, because shell merges the device's stderr into the
+            # log: an empty archive with no message is what cost four runs tonight.
+            adb shell run-as com.eyadmkv.eduquest.debug ls -l files/screens || true
+            adb exec-out run-as com.eyadmkv.eduquest.debug tar -cf - files/screens > screens.tar || true
             ls -l screens.tar
             mkdir -p device-screens
             tar -xf screens.tar -C device-screens || true
             find device-screens -type f | head -40
-            # The debug build carries an applicationId suffix, so the app's files live under
-            # com.eyadmkv.eduquest.debug. Nothing above this line may pass silently: a run with no
-            # screenshots is a failure, not a green tick.
-            test -n "$(ls -A device-screens)" || { echo "no screenshots were pulled"; exit 1; }
+            test -n "$(find device-screens -name '*.png' -print -quit)" || { echo "no screenshots were pulled"; exit 1; }
             adb shell am instrument -w -e class com.eyadmkv.eduquest.AppOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || true
 
       - name: Upload device screenshots
