@@ -1266,7 +1266,7 @@ class ScreenScreenshotTest {
     fun about() {
         composeRule.setContent {
             TestTheme {
-                com.eyadmkv.eduquest.feature.about.AboutScreen(onBack = {})
+                com.eyadmkv.eduquest.feature.about.AboutScreen(profileStore = container.profileStore, onBack = {})
             }
         }
         waitForText("Eyad Mohammed")
@@ -1332,7 +1332,7 @@ class ScreenScreenshotTest {
     fun aboutArabicRtl() {
         composeRule.setContent {
             TestTheme {
-                com.eyadmkv.eduquest.feature.about.AboutScreen(onBack = {})
+                com.eyadmkv.eduquest.feature.about.AboutScreen(profileStore = container.profileStore, onBack = {})
             }
         }
         composeRule.waitForIdle()
