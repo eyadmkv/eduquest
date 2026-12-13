@@ -186,10 +186,19 @@ jobs:
             # One line per command: the emulator runner executes each line with its own sh -c, so a
             # trailing backslash leaves an incomplete command behind.
             adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || echo "screenshot walk reported a failure; pulling whatever it captured"
-            # The brand assets: the installed icon as the PackageManager hands it to the launcher,
-            # and the first second of a cold start frame by frame. Separate class, so a failure in
-            # the walk does not cost these, and its failure does not cost the walk's pictures.
+            # The brand assets: the installed icon as the PackageManager hands it to the launcher.
+            # Separate class, so a failure in the walk does not cost these, and its failure does
+            # not cost the walk's pictures.
             adb shell am instrument -w -e class com.eyadmkv.eduquest.BrandAssetsOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || echo "brand capture reported a failure; pulling whatever it captured"
+            # The cold start, from the host. The system splash window is drawn before the app's
+            # first frame exists, so a screenshot taken from inside the app always arrives after it
+            # has gone: the app is force-stopped and started here, and the screen is shot in a loop
+            # from outside it. Each shot takes a few hundred milliseconds, so the run covers the
+            # splash and the first screen behind it.
+            adb shell am force-stop com.eyadmkv.eduquest
+            sleep 1
+            adb shell am start -n com.eyadmkv.eduquest/.MainActivity || true
+            for i in $(seq -w 1 10); do adb exec-out screencap -p > "device-screens/splash-$i.png" || true; done
             # And the launcher itself, with the icon on it: home, then the app drawer, then a shot.
             adb shell input keyevent KEYCODE_HOME || true
             sleep 3

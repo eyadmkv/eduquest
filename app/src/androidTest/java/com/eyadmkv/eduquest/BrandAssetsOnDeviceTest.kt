@@ -4,7 +4,6 @@ import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.drawable.Drawable
-import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -16,13 +15,18 @@ import org.junit.runner.RunWith
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 
 /**
- * The installed app's own icon, and the first second of a cold start, photographed on the device.
+ * The installed app's own icon, photographed on the device.
  *
  * The icon is drawn from the PackageManager's copy of the installed APK's drawable, so it is the
- * adaptive icon the launcher is actually handed rather than a design render. The launch frames are
- * taken in a tight loop right after the activity starts, which is the only way to catch the system
- * splash window: it is drawn before the app's first frame exists, so a normal capture arrives after
- * it is gone.
+ * adaptive icon the launcher is actually handed rather than a design render. Two limits worth
+ * knowing when reading the pictures: drawn at arbitrary bounds the adaptive icon fills the whole
+ * square, which the launcher does not do (it insets the foreground), so these show the artwork's
+ * shape rather than its on-launcher size; and the launcher's own rendering is the better evidence,
+ * which is why the workflow also photographs the app drawer.
+ *
+ * The cold start is photographed from the host instead of from in here: the system splash window is
+ * drawn before the app's first frame exists, and a screenshot taken from inside the app cannot
+ * arrive early enough to catch it.
  */
 @RunWith(AndroidJUnit4::class)
 class BrandAssetsOnDeviceTest {
@@ -70,16 +74,6 @@ class BrandAssetsOnDeviceTest {
         context.getDrawable(R.mipmap.ic_launcher_round)?.let { roundDrawable ->
             save("brand-icon-round-48-light", drawIcon(roundDrawable, legacy, Color.WHITE))
             save("brand-icon-round-108-light", drawIcon(roundDrawable, adaptive, Color.WHITE))
-        }
-
-        // The launch, frame by frame: the system splash is only on screen for the first moment.
-        ActivityScenario.launch(MainActivity::class.java).use {
-            val automation = InstrumentationRegistry.getInstrumentation().uiAutomation
-            repeat(14) { frame ->
-                val bitmap = automation.takeScreenshot()
-                save("brand-launch-%02d".format(frame), bitmap)
-                Thread.sleep(120)
-            }
         }
     }
 }
