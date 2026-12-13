@@ -157,7 +157,12 @@ fun ProfileSheet(
     }
 }
 
-/** The picture on the card: the learner's own, else the bundled portrait, else the monogram. */
+/**
+ * The learner's picture: their own photo if they chose one, else the bundled portrait.
+ *
+ * Initials used to stand in when neither was there, and the learner had already turned them down
+ * on this very card, so they are gone: with no picture there is no circle rather than a monogram.
+ */
 @Composable
 fun Avatar(
     photoPath: String?,
@@ -168,6 +173,7 @@ fun Avatar(
         photoPath?.let { path -> BitmapFactory.decodeFile(path)?.asImageBitmap() }
     }
     val portrait = AboutPortrait
+    if (bitmap == null && portrait == null) return
     Box(
         modifier
             .size(size)
@@ -175,30 +181,27 @@ fun Avatar(
             .background(MaterialTheme.colorScheme.primaryContainer),
         contentAlignment = Alignment.Center,
     ) {
-        when {
-            bitmap != null -> Image(
+        if (bitmap != null) {
+            Image(
                 bitmap = bitmap,
                 contentDescription = stringResource(R.string.about_portrait_cd),
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.fillMaxSize(),
             )
-            portrait != null -> Image(
+        } else if (portrait != null) {
+            Image(
                 painter = androidx.compose.ui.res.painterResource(portrait),
                 contentDescription = stringResource(R.string.about_portrait_cd),
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.fillMaxSize(),
             )
-            else -> Text(
-                stringResource(R.string.about_monogram),
-                style = com.eyadmkv.eduquest.core.designsystem.theme.numericStyle(
-                    20,
-                    com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme.isArabic,
-                ),
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
-            )
         }
     }
 }
+
+/** Whether the avatar has a picture to draw at all, so a caller can skip the circle entirely. */
+fun hasAvatar(photoPath: String?): Boolean =
+    AboutPortrait != null || photoPath?.let { BitmapFactory.decodeFile(it) != null } == true
 
 /** Kept here so the fallback order is one place: chosen picture, bundled portrait, monogram. */
 internal val AboutPortrait: Int? = R.drawable.about_portrait

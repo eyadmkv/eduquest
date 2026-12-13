@@ -43,6 +43,8 @@ import com.eyadmkv.eduquest.R
 import com.eyadmkv.eduquest.core.designsystem.component.EmptyState
 import com.eyadmkv.eduquest.core.designsystem.component.ErrorState
 import com.eyadmkv.eduquest.core.designsystem.component.ListSkeleton
+import com.eyadmkv.eduquest.feature.about.Avatar
+import com.eyadmkv.eduquest.feature.about.hasAvatar
 import com.eyadmkv.eduquest.core.designsystem.theme.EduQuestTheme
 import com.eyadmkv.eduquest.core.designsystem.theme.Space
 import com.eyadmkv.eduquest.core.designsystem.theme.SubjectTints
@@ -78,7 +80,7 @@ fun HomeScreen(
     onSeeAllSubjects: () -> Unit,
     onOpenSettings: () -> Unit,
     onStartPractice: (String) -> Unit,
-    displayName: String? = null,
+    photoPath: String? = null,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val contentLocale = com.eyadmkv.eduquest.core.localization.AppLanguage.current().contentLocale
@@ -111,8 +113,7 @@ fun HomeScreen(
     Column(Modifier.fillMaxSize().padding(contentPadding)) {
         WordmarkBar(
             streak = state.summary?.currentStreak ?: 0,
-            initial = displayName?.trim()?.take(1)?.uppercase()
-                ?: stringResource(R.string.about_monogram),
+            photoPath = photoPath,
             onOpenSettings = onOpenSettings,
         )
 
@@ -171,7 +172,7 @@ fun HomeScreen(
 
 /** The wordmark bar: the app's name, the streak only when there is one, and the avatar. */
 @Composable
-private fun WordmarkBar(streak: Int, initial: String, onOpenSettings: () -> Unit) {
+private fun WordmarkBar(streak: Int, photoPath: String?, onOpenSettings: () -> Unit) {
     Row(
         Modifier
             .fillMaxWidth()
@@ -202,20 +203,16 @@ private fun WordmarkBar(streak: Int, initial: String, onOpenSettings: () -> Unit
             }
             Spacer(Modifier.width(Space.sm))
         }
-        Box(
-            Modifier
-                .size(34.dp)
-                .clip(CircleShape)
-                .background(MaterialTheme.colorScheme.primaryContainer)
-                .clickable(onClick = onOpenSettings)
-                .semantics(mergeDescendants = true) {}
-                .testTag("home-avatar"),
-            contentAlignment = Alignment.Center,
-        ) {
-            Text(
-                initial,
-                style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
+        // The same picture About shows, and nothing at all when there is none: initials were
+        // turned down on About, so they are not a fallback here either.
+        if (hasAvatar(photoPath)) {
+            Avatar(
+                photoPath = photoPath,
+                size = 34.dp,
+                modifier = Modifier
+                    .clickable(onClick = onOpenSettings)
+                    .semantics(mergeDescendants = true) {}
+                    .testTag("home-avatar"),
             )
         }
     }

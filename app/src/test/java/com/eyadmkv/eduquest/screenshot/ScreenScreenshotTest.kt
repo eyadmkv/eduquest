@@ -137,8 +137,10 @@ class ScreenScreenshotTest {
     /** Waits until real data has arrived, then captures. Loading states are not screenshots. */
     // The CI runner is slower and busier than this machine: a 15 second budget timed out on a
     // different render test on each of three runs, which is a budget problem rather than three
-    // defects. The wait is generous because a slow pass is honest and a flaky red is not.
-    private fun waitForText(text: String, timeoutMs: Long = 45_000) {
+    // defects. Forty-five seconds still lost a different onboarding screen on two runs after the
+    // pack count grew to thirty, so the budget is three minutes: a slow pass is honest and a
+    // flaky red is not.
+    private fun waitForText(text: String, timeoutMs: Long = 180_000) {
         composeRule.waitUntil(timeoutMs) {
             composeRule.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty()
         }

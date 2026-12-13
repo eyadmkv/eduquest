@@ -148,8 +148,8 @@ fun EduQuestApp(container: AppContainer) {
                     HomeScreen(
                         viewModel = vm,
                         contentPadding = padding,
-                        displayName = container.profileStore.profile
-                            .collectAsStateWithLifecycle().value.displayName,
+                        photoPath = container.profileStore.profile
+                            .collectAsStateWithLifecycle().value.photoPath,
                         onOpenLesson = { lessonId -> navController.navigate(Routes.lesson(lessonId)) },
                         onOpenSubject = { subjectId -> navController.navigate(Routes.subject(subjectId)) },
                         onSeeAllSubjects = { navController.navigateMain(Routes.LEARN) },
