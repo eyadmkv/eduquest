@@ -46,6 +46,23 @@ queue is continuous with no pause for approval between batches, and it ends in a
 - Device screens are good at 1080x2400 in run 49049111656: all seven show the screen their name
   says. 07-timed-challenge is the locked state, because the walk has not reviewed ten questions.
 
+
+## Released
+
+- v1.0.1 (versionCode 4), commit 9b177d3: the whole batch he queued, plus the first real device
+  screens.
+- v1.0.2 (versionCode 5), commit 42c802b: subject glyphs in Settings, the bottom-of-scroll
+  captures proving the last row clears the bar, and the mastery walk fixed (the subject screen's
+  control is labelled "Topic mastery"; "Start mastery challenge" is inside the entry it opens).
+- Tags now read `v<versionName>`; v0.1.0-1 and v0.2.0-2 are untouched.
+
+## Next, in daylight
+
+- Robolectric's jar fetch is the flake behind three red runs tonight: pin and cache those
+  artifacts on the runner instead of re-running until green.
+- The device walk now captures 01 to 11 including 07-mastery-entry, 08-mastery-question,
+  10-quests-bottom and 11-settings-bottom; keep those names stable.
+
 ## Standing constraints
 
 - Nothing to `main` without his explicit go-ahead; `main` means shippable to him.
