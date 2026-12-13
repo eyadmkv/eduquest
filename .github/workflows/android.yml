@@ -146,6 +146,10 @@ jobs:
             ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest --stacktrace
             adb install -r -t app/build/outputs/apk/debug/app-debug.apk
             adb install -r -t app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+            # The default AVD frame is 320x640, which is too small to judge a layout on. These are
+            # the submission's pictures, so the device is put at a real phone's resolution first.
+            adb shell wm size 1080x2400
+            adb shell wm density 440
             # One line per command: the emulator runner executes each line with its own sh -c, so a
             # trailing backslash leaves an incomplete command behind.
             adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || echo "screenshot walk reported a failure; pulling whatever it captured"

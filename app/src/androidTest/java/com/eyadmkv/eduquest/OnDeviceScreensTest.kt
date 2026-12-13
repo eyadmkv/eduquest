@@ -67,6 +67,12 @@ class OnDeviceScreensTest {
         android.util.Log.i("OnDeviceScreens", "capturing $name into ${outDir.absolutePath}")
         compose.waitForIdle()
         InstrumentationRegistry.getInstrumentation().waitForIdleSync()
+        // takeScreenshot() hands back the last frame the display actually composited, not the
+        // composition state: with idle syncs alone, the shot taken right after a navigation was
+        // still the previous screen, which is how two different screens arrived as the same
+        // picture. A pause past a couple of frames, then another idle sync, is the cheap fix.
+        Thread.sleep(450)
+        InstrumentationRegistry.getInstrumentation().waitForIdleSync()
         val bitmap: Bitmap = InstrumentationRegistry.getInstrumentation().uiAutomation.takeScreenshot()
         FileOutputStream(File(outDir, "$name.png")).use { out ->
             bitmap.compress(Bitmap.CompressFormat.PNG, 100, out)
