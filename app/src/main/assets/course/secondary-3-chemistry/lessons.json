@@ -1,994 +1,1490 @@
 [
-  {
-    "id": "chemistry.prep3.u1.l1",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u1",
-    "sortOrder": 1,
-    "title": {
-      "en": "Electronic configuration and oxidation states",
-      "ar": "التوزيع الإلكتروني وحالات التأكسد",
-      "arz": "التوزيع الإلكتروني وحالات التأكسد"
-    },
-    "learningObjectives": {
-      "en": [
-        "Write the configuration of the first transition series and explain its oxidation states."
-      ],
-      "ar": [
-        "يكتب توزيع السلسلة الانتقالية الأولى ويشرح حالات تأكسدها."
-      ],
-      "arz": [
-        "بيكتب توزيع السلسلة الانتقالية الأولى ويشرح حالات تأكسدها."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "In the first transition series the 3d level fills after the 4s level, so the configuration runs from argon core 4s1 3d1 to 4s1 3d10, with chromium and copper taking an extra stability from a half-filled or filled d level. Because the 4s electrons and some 3d electrons are close in energy, these metals show several oxidation states, and the +2 state is common while higher states become less stable across the series.",
-          "ar": "في السلسلة الانتقالية الأولى يمتلئ المستوى 3d بعد المستوى 4s، فيكون التوزيع من قلب الأرجون 4s1 3d1 إلى 4s1 3d10، ويأخذ الكروم والنحاس ثباتًا إضافيًا من نصف امتلاء أو امتلاء المستوى d. ولأن إلكترونات 4s وبعض إلكترونات 3d متقاربة في الطاقة تظهر حالات تأكسد متعددة، والحالة +2 شائعة بينما تقل ثبات الحالات الأعلى عبر السلسلة.",
-          "arz": "في السلسلة الانتقالية الأولى المستوى 3d بيتملى بعد 4s، فالتوزيع من قلب الأرجون 4s1 3d1 لـ 4s1 3d10، والكروم والنحاس بياخدوا ثبات زيادة من نص امتلاء أو امتلاء المستوى d. ولأن إلكترونات 4s وبعض 3d قريبة في الطاقة بتظهر حالات تأكسد متعددة، والحالة +2 شايعة بينما ثبات الحالات الأعلى بيقل عبر السلسلة."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Write the configuration of iron and of copper, then explain why Fe2+ changes easily to Fe3+ while the same change is difficult for manganese.",
-          "ar": "اكتب توزيع الحديد والنحاس، ثم بيّن لماذا يتحول Fe2+ بسهولة إلى Fe3+ بينما يصعب التحول نفسه في المنجنيز.",
-          "arz": "اكتب توزيع الحديد والنحاس، وبعدين بيّن ليه Fe2+ بيتحول بسهولة لـ Fe3+ بينما نفس التحول صعب في المنجنيز."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Half-filled and filled d levels carry extra exchange stability.",
-          "ar": "نصف الامتلاء والامتلاء الكامل للمستوى d يحملان ثباتًا إضافيًا.",
-          "arz": "نص الامتلاء والامتلاء الكامل للمستوى d فيهم ثبات زيادة."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u1.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
+ {
+  "id": "chemistry.prep3.u1.l1",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u1",
+  "sortOrder": 1,
+  "title": {
+   "en": "The first transition series",
+   "ar": "السلسلة الانتقالية الأولى",
+   "arz": "السلسلة الانتقالية الأولى"
   },
-  {
-    "id": "chemistry.prep3.u1.l2",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u1",
-    "sortOrder": 2,
-    "title": {
-      "en": "Colour, magnetism, catalysis and iron",
-      "ar": "اللون والمغناطيسية والحفز وخامات الحديد",
-      "arz": "اللون والمغناطيسية والحفز وخامات الحديد"
-    },
-    "learningObjectives": {
-      "en": [
-        "Link d electrons to the properties and to iron extraction."
-      ],
-      "ar": [
-        "يربط إلكترونات d بالخواص وباستخلاص الحديد."
-      ],
-      "arz": [
-        "بيربط إلكترونات d بالخواص وباستخلاص الحديد."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Colour comes from the absorption of light that moves an electron between split d levels, so ions with partly filled d levels are coloured while d10 ions are not. Unpaired d electrons make a substance paramagnetic and alignment of domains makes iron ferromagnetic. The same partly filled levels let these metals and their oxides act as catalysts, and iron is extracted from its ores in the blast furnace and turned into alloys such as steel and stainless steel.",
-          "ar": "يأتي اللون من امتصاص ضوء ينقل إلكترونًا بين مستويات d منفصلة، فتكون الأيونات ذات المستوى d الممتلئ جزئيًا ملونة، بخلاف أيونات d10. وتجعل إلكترونات d غير المزدوجة المادة بارامغناطيسية، ويجعل ترتيب المجالات الحديد فيرومغناطيسيًا. والمستويات الممتلئة جزئيًا نفسها تتيح لهذه الفلزات وأكاسيدها العمل حفازات، ويُستخلص الحديد من خاماته في الفرن العالي ويُحول إلى سبائك كالصلب والصلب الذي لا يصدأ.",
-          "arz": "اللون بييجي من امتصاص ضوء بينقل إلكترون بين مستويات d منفصلة، فالأيونات اللي مستواها d ممتلئ جزئيًا بتطلع ملونة، بخلاف أيونات d10. وإلكترونات d اللي مش مزدوجة بتخلّي المادة بارامغناطيسية، وترتيب المجالات بيخلّي الحديد فيرومغناطيسي. ونفس المستويات دي بتخلّي الفلزات وأكاسيدها تشتغل حفازات، والحديد بيستخلص من خاماته في الفرن العالي وبيتحول لسبائك زي الصلب والصلب اللي مايصدّيش."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Two ions, one with a d5 and one with a d10 configuration, are compared for colour and magnetism. Predict both properties for each and explain.",
-          "ar": "أيونان، أحدهما بتوزيع d5 والآخر d10، يقارنان في اللون والمغناطيسية. توقع الخاصيتين لكل منهما واشرح.",
-          "arz": "أيونين، واحد بتوزيع d5 والتاني d10، بيتقارنوا في اللون والمغناطيسية. توقّع الخاصيتين لكل واحد واشرح."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Colour needs a partly filled d level to allow a d to d transition.",
-          "ar": "اللون يحتاج مستوى d ممتلئًا جزئيًا يتيح انتقالًا بين مستويات d.",
-          "arz": "اللون محتاج مستوى d ممتلئ جزئيًا يسمح بانتقال بين مستويات d."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u1.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
+  "learningObjectives": {
+   "en": [
+    "Locate the first transition series and explain what fills across it."
+   ],
+   "ar": [
+    "يحدد السلسلة الانتقالية الأولى ويوضح ما يمتلئ عبرها."
+   ],
+   "arz": [
+    "يحدد السلسلة الانتقالية الأولى ويوضّح إيه اللي بيتملى عبرها."
+   ]
   },
-  {
-    "id": "chemistry.prep3.u2.l1",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u2",
-    "sortOrder": 1,
-    "title": {
-      "en": "Qualitative analysis",
-      "ar": "التحليل النوعي",
-      "arz": "التحليل النوعي"
-    },
-    "learningObjectives": {
-      "en": [
-        "Identify ions by their reactions."
-      ],
-      "ar": [
-        "يعرف الأيونات من تفاعلاتها."
-      ],
-      "arz": [
-        "بيعرف الأيونات من تفاعلاتها."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Qualitative analysis asks which substances are present, and it works by reactions that give an identifiable sign: a precipitate of known colour, a gas with a known smell, or a flame colour. Each test narrows the possibilities, so a scheme runs from group tests to a confirmatory test, and a single sign is never enough on its own.",
-          "ar": "يسأل التحليل النوعي عن المواد الموجودة، ويعمل بتفاعلات تعطي علامة مميزة: راسب بلون معروف، أو غاز برائحة معروفة، أو لون لهب. وكل اختبار يضيق الاحتمالات، فيسير المخطط من اختبارات المجموعات إلى اختبار تأكيدي، ولا تكفي علامة واحدة وحدها.",
-          "arz": "التحليل النوعي بيسأل عن المواد الموجودة، وبيشتغل بتفاعلات بتدّي علامة مميزة: راسب بلون معروف، أو غاز برائحة معروفة، أو لون لهب. وكل اختبار بيضيّق الاحتمالات، فالمخطط بيمشي من اختبارات المجموعات لاختبار تأكيدي، وعلامة واحدة لوحدها مش كفاية."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A solution gives a white precipitate with sodium hydroxide that dissolves in excess, and a lilac flame colour. Name the ion and the two tests that support it, then say which test is confirmatory.",
-          "ar": "محلول يعطي راسبًا أبيض مع هيدروكسيد الصوديوم يذوب في الزيادة، ولون لهب بنفسجيًا. سمِّ الأيون والاختبارين المؤيدين له، ثم بيّن أي الاختبارين تأكيدي.",
-          "arz": "محلول بيدّي راسب أبيض مع هيدروكسيد الصوديوم بيذوب في الزيادة، ولون لهب بنفسجي. سمّي الأيون والاختبارين اللي بيأكدوه، وبعدين بيّن أنهي اختبار تأكيدي."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "One sign is not unique, so tests narrow and then confirm.",
-          "ar": "العلامة الواحدة غير قاطعة، فالاختبارات تضيق ثم تؤكد.",
-          "arz": "العلامة الواحدة مش قاطعة، فالاختبارات بتضيّق وبعدين تأكد."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u2.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The first transition series runs from scandium to zinc, ten elements in period four. Across it the 3d subshell fills while the outer 4s stays at two electrons, which is why the elements resemble each other more than the groups on either side. Zinc is counted in the block but not as a typical transition element, because its 3d is full in every common ion.",
+     "ar": "تمتد السلسلة الانتقالية الأولى من السكانديوم إلى الزنك، عشرة عناصر في الدورة الرابعة. وعبرها يمتلئ المستوى الفرعي 3d بينما يبقى المستوى الخارجي 4s بإلكترونين، ولهذا يتشابه العناصر أكثر من المجموعات المجاورة. ويُعد الزنك داخل الكتلة لا عنصرًا انتقاليًا معتادًا، لأن مستواه 3d ممتلئ في كل أيوناته الشائعة.",
+     "arz": "السلسلة الانتقالية الأولى بتمتد من السكانديوم للزنك، عشرة عناصر في الدورة الرابعة. وعبرها المستوى الفرعي 3d بيتملى والمستوى الخارجي 4s بيفضل بإلكترونين، وعشان كده العناصر بتتشابه أكتر من المجموعات اللي جنبها. والزنك بيتحسب جوه الكتلة مش عنصر انتقالي معتاد، لأن 3d بتاعه ممتلي في كل أيوناته الشائعة."
     }
-  },
-  {
-    "id": "chemistry.prep3.u2.l2",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u2",
-    "sortOrder": 2,
-    "title": {
-      "en": "Quantitative analysis: precipitation and titration",
-      "ar": "التحليل الكمي: الترسيب والمعايرة",
-      "arz": "التحليل الكمي: الترسيب والمعايرة"
-    },
-    "learningObjectives": {
-      "en": [
-        "Compute a mass from a precipitation result."
-      ],
-      "ar": [
-        "يحسب كتلة من نتيجة ترسيب."
-      ],
-      "arz": [
-        "بيحسب كتلة من نتيجة ترسيب."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "In gravimetric analysis the substance is turned into a pure, insoluble compound of known formula, which is filtered, dried or ignited, and weighed. The mass of the precipitate gives the amount of the original substance through the mole ratio in the equation. Volumetric analysis does the same with volumes: a titre of known concentration reaches the end point, and the mole ratio gives the unknown concentration.",
-          "ar": "في التحليل الوزني تُحوَّل المادة إلى مركب نقي غير ذائب معروف الصيغة، يُرشَّح ويُجفف أو يُحرق ويُوزن. وتعطي كتلة الراسب مقدار المادة الأصلية من خلال نسبة المولات في المعادلة. ويعمل التحليل الحجمي الأمر نفسه بالحجوم: فيصل حجم معروف التركيز إلى نقطة النهاية، وتعطي نسبة المولات التركيز المجهول.",
-          "arz": "في التحليل الوزني المادة بتتحول لمركب نقي مش ذايب معروف الصيغة، بيترشح وبيتجفف أو بيتحرق وبيتوزن. وكتلة الراسب بتدّي مقدار المادة الأصلية من خلال نسبة المولات في المعادلة. والتحليل الحجمي بيعمل نفس الحاجة بالحجوم: حجم معروف التركيز بيوصل لنقطة النهاية، ونسبة المولات بتدّي التركيز المجهول."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A chloride solution is treated with excess silver nitrate and gives 1.435 grams of precipitate. Use the equation silver nitrate plus sodium chloride giving silver chloride plus sodium nitrate, with molar masses 143.5 for silver chloride and 58.5 for sodium chloride, to find the mass of sodium chloride.",
-          "ar": "يعالج محلول كلوريد بزيادة نترات الفضة فيعطي 1.435 جرام راسبًا. استخدم المعادلة: نترات الفضة + كلوريد الصوديوم تعطي كلوريد الفضة + نترات الصوديوم، والكتل المولية 143.5 لكلوريد الفضة و58.5 لكلوريد الصوديوم، لإيجاد كتلة كلوريد الصوديوم.",
-          "arz": "محلول كلوريد بيتعالج بزيادة نترات الفضة فبيدّي 1.435 جرام راسب. استخدم المعادلة: نترات الفضة + كلوريد الصوديوم بتدّي كلوريد الفضة + نترات الصوديوم، والكتل المولية 143.5 لكلوريد الفضة و58.5 لكلوريد الصوديوم، عشان تلاقي كتلة كلوريد الصوديوم."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Impurities and water would be weighed as if they were the compound.",
-          "ar": "الشوائب والماء ستُوزن كأنها من المركب.",
-          "arz": "الشوايب والمية هيتوزنوا كأنهم من المركب."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u2.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write the electron configuration of the 4s and 3d levels for iron and for zinc, and say which of them is not a typical transition element and why.",
+     "ar": "اكتب التركيب الإلكتروني للمستويين 4s و 3d في الحديد والزنك، وقل أيهما ليس عنصرًا انتقاليًا معتادًا ولماذا.",
+     "arz": "اكتب التركيب الإلكتروني للمستويين 4s و 3d في الحديد والزنك، وقول مين فيهم مش عنصر انتقالي معتاد وليه."
     }
-  },
-  {
-    "id": "chemistry.prep3.u2.l3",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u2",
-    "sortOrder": 3,
-    "title": {
-      "en": "Testing for anions and cations",
-      "ar": "الكشف عن الشقوق الحامضية والقاعدية",
-      "arz": "الكشف عن الشقوق الحامضية والقاعدية"
-    },
-    "learningObjectives": {
-      "en": [
-        "Choose the right test for a given ion."
-      ],
-      "ar": [
-        "يختار الاختبار المناسب لأيون معين."
-      ],
-      "arz": [
-        "بيختار الاختبار المناسب لأيون معين."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Anions are identified by the gas or precipitate they give with a reagent: carbonates release carbon dioxide that turns limewater milky, sulphites release sulphur dioxide that decolourises potassium permanganate, and chlorides, bromides and iodides give precipitates with silver nitrate that differ in colour and in solubility in ammonia. Cations are identified by hydroxide precipitates, by their colour and by whether they dissolve in excess, and by flame colours such as the lilac of potassium and the brick red of calcium.",
-          "ar": "يُكشف عن الشقوق الحامضية بالغاز أو الراسب الذي تعطيه مع كاشف: فالكربونات تطلق ثاني أكسيد الكربون الذي يعكر ماء الجير، والكبريتيت تطلق ثاني أكسيد الكبريت الذي يزيل لون برمنجنات البوتاسيوم، والكلوريدات والبروميدات واليوديدات تعطي مع نترات الفضة رواسب تختلف لونا وذوبانا في الأمونيا. ويُكشف عن الشقوق القاعدية برواسب الهيدروكسيد ولونها وذوبانها في الزيادة، وبألوان اللهب كالبنفسجي للبوتاسيوم والأحمر الطوبي للكالسيوم.",
-          "arz": "الكشف عن الشقوق الحامضية بالغاز أو الراسب اللي بتديه مع كاشف: الكربونات بتطلع ثاني أكسيد الكربون اللي بيعكر مية الجير، والكبريتيت بتطلع ثاني أكسيد الكبريت اللي بيشيل لون برمنجنات البوتاسيوم، والكلوريدات والبروميدات واليوديدات بتدي مع نترات الفضة رواسب بتختلف في اللون والذوبان في الأمونيا. والكشف عن الشقوق القاعدية برواسب الهيدروكسيد ولونها وذوبانها في الزيادة، وبألوان اللهب زي البنفسجي للبوتاسيوم والأحمر الطوبي للكالسيوم."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A salt gives a white precipitate with sodium hydroxide that dissolves in excess, and no gas with dilute acid. Which cation is likely, and which additional test would confirm it?",
-          "ar": "ملح يعطي راسبا أبيض مع هيدروكسيد الصوديوم يذوب في الزيادة، ولا يعطي غازا مع حمض مخفف. أي شق قاعدي محتمل، وأي اختبار إضافي يؤكده؟",
-          "arz": "ملح بيدي راسب أبيض مع هيدروكسيد الصوديوم بيذوب في الزيادة، ومابيديش غاز مع حمض مخفف. أنهي شق قاعدي محتمل، وأنهي اختبار زيادة بيأكده؟"
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Both give silver halides, but they differ in colour and in solubility in ammonia.",
-          "ar": "كلاهما يعطي هاليدات فضة تختلف لونا وذوبانا في الأمونيا.",
-          "arz": "الاتنين بيدوا هاليدات فضة بتختلف في اللون والذوبان في الأمونيا."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u2.l3.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Count the 3d electrons, not the total. Two elements with the same 3d count behave alike even when their masses differ.",
+     "ar": "اعدد إلكترونات 3d لا المجموع. فعنصران لهما العدد نفسه من إلكترونات 3d يتشابهان وإن اختلفت كتلتهما.",
+     "arz": "عدّ إلكترونات 3d مش المجموع. عنصرين ليهم نفس عدد إلكترونات 3d بيتشابهوا ولو كتلتهم مختلفة."
     }
-  },
-  {
-    "id": "chemistry.prep3.u2.l4",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u2",
-    "sortOrder": 4,
-    "title": {
-      "en": "Acid base titration and laboratory accuracy",
-      "ar": "معايرة الحمض والقاعدة ودقة الأدوات",
-      "arz": "معايرة الحمض والقاعدة ودقة الأدوات"
-    },
-    "learningObjectives": {
-      "en": [
-        "Explain the choice of indicator and the source of error."
-      ],
-      "ar": [
-        "يشرح اختيار الدليل ومصدر الخطأ."
-      ],
-      "arz": [
-        "بيشرح اختيار الدليل ومصدر الخطأ."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "In a titration the indicator must change colour in the pH range of the equivalence point: phenolphthalein suits a weak acid with a strong base, methyl orange suits a strong acid with a weak base, and either suits a strong acid with a strong base. Accuracy depends on the burette and pipette being read at eye level, on rinsing them with the solution they will hold, and on repeating the titration to a consistent titre.",
-          "ar": "في المعايرة يجب أن يتغير لون الدليل في مدى الأس الهيدروجيني لنقطة التكافؤ: فالفينولفثالين يناسب حمضا ضعيفا مع قاعدة قوية، والميثيل البرتقالي يناسب حمضا قويا مع قاعدة ضعيفة، وأي منهما يناسب القوي مع القوي. وتتوقف الدقة على قراءة السحاحة والماصة عند مستوى العين، وعلى غسلهما بالمحلول الذي سيحتويانه، وعلى تكرار المعايرة للوصول إلى حجم متفق عليه.",
-          "arz": "في المعايرة لون الدليل لازم يتغير في مدى الأس الهيدروجيني لنقطة التكافؤ: الفينولفثالين يناسب حمض ضعيف مع قاعدة قوية، والميثيل البرتقالي يناسب حمض قوي مع قاعدة ضعيفة، وأي واحد فيهم يناسب القوي مع القوي. والدقة بتتوقف على قراءة السحاحة والماصة عند مستوى العين، وعلى غسلهم بالمحلول اللي هيشيلوه، وعلى تكرار المعايرة للوصول لحجم متفق عليه."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A student titrates a weak acid with sodium hydroxide using methyl orange and gets an early end point. Explain the mistake and the fix.",
-          "ar": "طالب يعاير حمضا ضعيفا بهيدروكسيد الصوديوم مستخدما الميثيل البرتقالي فيصل إلى نقطة نهاية مبكرة. بين الخطأ والتصحيح.",
-          "arz": "طالب بيعاير حمض ضعيف بهيدروكسيد الصوديوم مستخدم الميثيل البرتقالي فبيوصل لنقطة نهاية بدري. بين الغلط والتصحيح."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The indicator must change within the pH of the equivalence point.",
-          "ar": "يجب أن يتغير الدليل داخل الأس الهيدروجيني لنقطة التكافؤ.",
-          "arz": "الدليل لازم يتغير جوه الأس الهيدروجيني لنقطة التكافؤ."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u2.l4.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "chemistry.prep3.u3.l1",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u3",
-    "sortOrder": 1,
-    "title": {
-      "en": "The equilibrium constant",
-      "ar": "ثابت الاتزان",
-      "arz": "ثابت الاتزان"
-    },
-    "learningObjectives": {
-      "en": [
-        "Write and use the expression for Kc."
-      ],
-      "ar": [
-        "يكتب تعبير Kc ويستخدمه."
-      ],
-      "arz": [
-        "بيكتب تعبير Kc ويستخدمه."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "For a reversible reaction at equilibrium the ratio of the products concentrations to the reactants concentrations, each raised to its coefficient, is constant at a given temperature: Kc. A large Kc means the equilibrium lies towards the products and a small one towards the reactants. Kc depends on temperature only, not on pressure or on the starting amounts, and it says nothing about how fast equilibrium is reached.",
-          "ar": "لتفاعل انعكاسي في حالة اتزان تكون نسبة تراكيز النواتج إلى تراكيز المتفاعلات، كل منها مرفوعًا لمعامله، ثابتة عند درجة حرارة معينة: Kc. فقيمة Kc الكبيرة تعني أن الاتزان يميل إلى النواتج والصغيرة إلى المتفاعلات. ويتوقف Kc على درجة الحرارة وحدها لا على الضغط أو الكميات الابتدائية، ولا يقول شيئًا عن سرعة الوصول إلى الاتزان.",
-          "arz": "للتفاعل الانعكاسي في حالة اتزان نسبة تراكيز النواتج لتراكيز المتفاعلات، وكل واحد مرفوع لمعامله، ثابتة عند درجة حرارة معينة: Kc. فقيمة Kc الكبيرة معناها الاتزان مايل للنواتج والصغيرة للمتفاعلات. و Kc بيتوقف على درجة الحرارة بس مش على الضغط ولا الكميات الابتدائية، ومش بيقول حاجة عن سرعة الوصول للاتزان."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Write the Kc expression for nitrogen plus three hydrogen giving two ammonia, then predict which side lies favoured if Kc is very small at a given temperature.",
-          "ar": "اكتب تعبير Kc للتفاعل: نيتروجين + ثلاثة هيدروجين تعطي أمونيا، ثم توقع أي الجانبين يغلب إذا كانت Kc صغيرة جدًا عند درجة حرارة معينة.",
-          "arz": "اكتب تعبير Kc للتفاعل: نيتروجين + تلات هيدروجين بتدّي أمونيا، وبعدين توقّع أنهي ناحية بتغلب لو Kc صغيرة جدًا عند درجة حرارة معينة."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "A small Kc means the reactant concentrations dominate at equilibrium.",
-          "ar": "Kc الصغيرة تعني غلبة تراكيز المتفاعلات عند الاتزان.",
-          "arz": "Kc الصغيرة معناها تراكيز المتفاعلات هي الغالبة عند الاتزان."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u3.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "chemistry.prep3.u3.l2",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u3",
-    "sortOrder": 2,
-    "title": {
-      "en": "Le Chatelier principle and ionic equilibrium",
-      "ar": "قاعدة لوشاتيليه والاتزان الأيوني",
-      "arz": "قاعدة لوشاتيليه والاتزان الأيوني"
-    },
-    "learningObjectives": {
-      "en": [
-        "Predict the shift caused by a change."
-      ],
-      "ar": [
-        "يتنبأ بإزاحة الاتزان عند التغير."
-      ],
-      "arz": [
-        "بيتوقّع إزاحة الاتزان عند التغير."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "When a system at equilibrium is disturbed, it shifts in the direction that opposes the change: raising the temperature favours the endothermic direction, increasing pressure favours the side with fewer gas molecules, and adding a reactant drives the reaction forward. In a weak acid solution the same rule explains why adding its own ion lowers the degree of dissociation, the common ion effect.",
-          "ar": "إذا أُخلّ باتزان نظام أزاح نفسه في الاتجاه الذي يقاوم التغير: فرفع درجة الحرارة يرجح الاتجاه الماص للحرارة، وزيادة الضغط ترجح الجانب الأقل جزيئات غازية، وإضافة متفاعل تدفع التفاعل إلى الأمام. وفي محلول حمض ضعيف تفسر القاعدة نفسها لماذا تقلل إضافة أيون الحمض نفسه من درجة التفكك، وهو تأثير الأيون المشترك.",
-          "arz": "لو اتخل باتزان نظام بيزيح نفسه في الاتجاه اللي بيقاوم التغير: فرفع درجة الحرارة بيرجّح الاتجاه الماص للحرارة، وزيادة الضغط بترجّح الجانب الأقل جزيئات غازية، وإضافة متفاعل بتدفع التفاعل للأمام. وفي محلول حمض ضعيف نفس القاعدة بتفسّر ليه إضافة أيون الحمض نفسه بتقلل درجة التفكك، وده تأثير الأيون المشترك."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "For nitrogen plus three hydrogen giving two ammonia, which is exothermic, predict the effect on ammonia yield of raising the temperature and of raising the pressure.",
-          "ar": "للتفاعل: نيتروجين + ثلاثة هيدروجين تعطي أمونيا، وهو طارد للحرارة، توقع أثر رفع درجة الحرارة ورفع الضغط على محصول الأمونيا.",
-          "arz": "للتفاعل: نيتروجين + تلات هيدروجين بتدّي أمونيا، وهو طارد للحرارة، توقّع أثر رفع درجة الحرارة ورفع الضغط على محصول الأمونيا."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Higher pressure favours the side with fewer gas molecules.",
-          "ar": "الضغط الأعلى يرجح الجانب الأقل جزيئات غازية.",
-          "arz": "الضغط الأعلى بيرجّح الجانب الأقل جزيئات غازية."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u3.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "chemistry.prep3.u3.l3",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u3",
-    "sortOrder": 3,
-    "title": {
-      "en": "Ionic equilibrium: water, pH and solubility product",
-      "ar": "الاتزان الأيوني: الماء والأس الهيدروجيني وحاصل الإذابة",
-      "arz": "الاتزان الأيوني: المية والأس الهيدروجيني وحاصل الإذابة"
-    },
-    "learningObjectives": {
-      "en": [
-        "Use pH and Ksp in calculations."
-      ],
-      "ar": [
-        "يستخدم الأس الهيدروجيني وحاصل الإذابة في الحسابات."
-      ],
-      "arz": [
-        "بيستخدم الأس الهيدروجيني وحاصل الإذابة في الحسابات."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Water ionises slightly into hydrogen and hydroxide ions, and the product of their concentrations is constant at a given temperature, which gives pH plus pOH equal to fourteen at 25 degrees. A low pH means a higher hydrogen ion concentration, and each unit of pH is a tenfold change. For a sparingly soluble salt the product of its ion concentrations at saturation is its solubility product, and a solution whose ion product exceeds it precipitates.",
-          "ar": "يتأين الماء قليلا إلى أيوني الهيدروجين والهيدروكسيد، وحاصل ضرب تركيزيهما ثابت عند درجة حرارة معينة، ومنه يكون مجموع الأس الهيدروجيني والأس الهيدروكسيلي أربعة عشر عند 25 درجة. والأس المنخفض يعني تركيزا أعلى لأيون الهيدروجين، وكل وحدة في الأس تعني تغيرا بمقدار عشرة أمثال. ولملح قليل الذوبان يكون حاصل ضرب تركيزي أيونيه عند التشبع هو حاصل إذابته، والمحلول الذي يتجاوز حاصل ضرب أيونيه هذا الحد يترسب.",
-          "arz": "المية بتتأين شوية لأيون هيدروجين وهيدروكسيد، وحاصل ضرب تركيزهم ثابت عند درجة حرارة معينة، ومنه مجموع الأس الهيدروجيني والأس الهيدروكسيلي = أربعتاشر عند 25 درجة. والأس الواطي معناه تركيز أعلى لأيون الهيدروجين، وكل وحدة في الأس تغير بعشرة أمثال. ولملح قليل الذوبان حاصل ضرب تركيز أيونيه عند التشبع هو حاصل إذابته، والمحلول اللي يتجاوز الحد ده بيترسب."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A solution has a pH of 3. Find its hydrogen ion concentration and its pOH, then say what happens if a drop of strong base is added.",
-          "ar": "محلول أس هيدروجيني 3. أوجد تركيز أيون الهيدروجين والأس الهيدروكسيلي، ثم بين ما يحدث عند إضافة قطرة قاعدة قوية.",
-          "arz": "محلول أس هيدروجيني 3. لاقي تركيز أيون الهيدروجين والأس الهيدروكسيلي، وبعدين بين إيه اللي يحصل لو ضفت قطرة قاعدة قوية."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "It sets the saturation condition for a sparingly soluble salt.",
-          "ar": "يحدد شرط التشبع لملح قليل الذوبان.",
-          "arz": "بيحدد شرط التشبع لملح قليل الذوبان."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u3.l3.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "chemistry.prep3.u4.l1",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u4",
-    "sortOrder": 1,
-    "title": {
-      "en": "Galvanic cells",
-      "ar": "الخلايا الجلفانية",
-      "arz": "الخلايا الجلفانية"
-    },
-    "learningObjectives": {
-      "en": [
-        "Explain how a galvanic cell produces a voltage."
-      ],
-      "ar": [
-        "يشرح كيف تنتج الخلية الجلفانية جهدًا."
-      ],
-      "arz": [
-        "بيشرح إزاي الخلية الجلفانية بتطلع جهد."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "In a galvanic cell the two half reactions are separated, so the electrons released by the oxidation at the anode travel through an external wire to the cathode, where reduction takes place. The salt bridge keeps the solutions neutral by carrying ions, the cell voltage is the difference between the two electrode potentials, and the more negative electrode is the anode.",
-          "ar": "في الخلية الجلفانية يُفصل نصفا التفاعل، فتنطلق الإلكترونات من التأكسد عند الأنود وتسير في سلك خارجي إلى الكاثود حيث يحدث الاختزال. ويحفظ الجسر الملحي تعادل المحلولين بحمل الأيونات، وجهد الخلية هو الفرق بين جهدي القطبين، والقطب الأكثر سالبية هو الأنود.",
-          "arz": "في الخلية الجلفانية نصفي التفاعل بيتفصلوا، فالإلكترونات بتطلع من التأكسد عند الأنود وتمشي في سلك خارجي للكاثود حيث بيحصل الاختزال. والجسر الملحي بيحفظ تعادل المحلولين بحمل الأيونات، وجهد الخلية هو الفرق بين جهدي القطبين، والقطب الأكتر سالبية هو الأنود."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A cell is built from zinc and copper electrodes. Name the anode, the direction of electron flow and the sign of the cell voltage, then explain the role of the salt bridge.",
-          "ar": "خلية مبنية من قطبَي الزنك والنحاس. سمِّ الأنود واتجاه سير الإلكترونات وإشارة جهد الخلية، ثم بيّن دور الجسر الملحي.",
-          "arz": "خلية معمولة من قطبين زنك ونحاس. سمّي الأنود واتجاه سير الإلكترونات وإشارة جهد الخلية، وبعدين بيّن دور الجسر الملحي."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Ions move through the bridge to balance charge in each half cell.",
-          "ar": "تنتقل الأيونات في الجسر لتوازن الشحنة في كل نصف خلية.",
-          "arz": "الأيونات بتتحرك في الجسر لتوازن الشحنة في كل نص خلية."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u4.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "chemistry.prep3.u4.l2",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u4",
-    "sortOrder": 2,
-    "title": {
-      "en": "Electrolysis and corrosion",
-      "ar": "التحليل الكهربي والتآكل",
-      "arz": "التحليل الكهربي والتآكل"
-    },
-    "learningObjectives": {
-      "en": [
-        "Apply electrolysis and explain rusting."
-      ],
-      "ar": [
-        "يطبق التحليل الكهربي ويفسر الصدأ."
-      ],
-      "arz": [
-        "بيطبّق التحليل الكهربي ويفسّر الصدأ."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Electrolysis uses an external supply to force a reaction that would not happen alone: at the cathode cations gain electrons and at the anode anions lose them, and the products depend on which ions are present and on their discharge potentials. Iron rusts when oxygen and water reach it and an electrolyte completes the circuit, so protection works by breaking one of these: painting, greasing, galvanising with zinc, or connecting a more active metal.",
-          "ar": "يستخدم التحليل الكهربي مصدرًا خارجيًا لفرض تفاعل لا يحدث وحده: ففي الكاثود تكتسب الكاتيونات إلكترونات وفي الأنود تفقدها الأنيونات، وتتوقف النواتج على الأيونات الموجودة وجهود تفريغها. ويصدأ الحديد عندما يصله الأكسجين والماء ويكمل إلكتروليت الدائرة، فالحماية تكسر أحد هذه: بالطلاء أو الشحم أو الجلفنة بالزنك أو توصيل فلز أنشط.",
-          "arz": "التحليل الكهربي بيستخدم مصدر خارجي عشان يفرض تفاعل مش بيحصل لوحده: في الكاثود الكاتيونات بتكسب إلكترونات وفي الأنود الأنيونات بتفقدها، والنواتج بتتوقف على الأيونات الموجودة وجهود تفريغها. والحديد بيصدّي لما الأكسجين والمية يوصلوله وإلكتروليت بيكمّل الدايرة، فالحماية بتكسر واحدة من دول: بالطلاء أو الشحم أو الجلفنة بالزنك أو توصيل فلز أنشط."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A steel gate is bolted to a zinc plate. Explain why the gate does not rust and what would happen if the zinc were replaced by copper.",
-          "ar": "بوابة صلب مربوطة بلوح زنك. بيّن لماذا لا تصدأ وما يحدث إذا استُبدل الزنك بالنحاس.",
-          "arz": "بوابة صلب مربوطة بلوح زنك. بيّن ليه مابتصدّيش وإيه اللي يحصل لو الزنك اتبدّل بنحاس."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The more active metal oxidises first and protects the iron.",
-          "ar": "الفلز الأنشط يتأكسد أولًا فيحمي الحديد.",
-          "arz": "الفلز الأنشط بيتأكسد الأول فيحمي الحديد."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u4.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "chemistry.prep3.u4.l3",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u4",
-    "sortOrder": 3,
-    "title": {
-      "en": "Faraday laws and electrolysis products",
-      "ar": "قانون فاراداي ونواتج التحليل الكهربي",
-      "arz": "قانون فاراداي ونواتج التحليل الكهربي"
-    },
-    "learningObjectives": {
-      "en": [
-        "Compute a deposited mass and predict products."
-      ],
-      "ar": [
-        "يحسب كتلة مترسبة ويتوقع النواتج."
-      ],
-      "arz": [
-        "بيحسب كتلة مترسبة ويتوقع النواتج."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Faraday law states that the mass deposited at an electrode is proportional to the quantity of charge passed, and for a given charge the mass is proportional to the equivalent mass. The quantity is current multiplied by time, and one mole of electrons carries 96500 coulombs. The product at each electrode depends on the ions present and on their discharge potentials, so the electrolysis of brine differs from that of copper sulphate solution.",
-          "ar": "ينص قانون فاراداي على أن الكتلة المترسبة عند القطب تتناسب مع كمية الشحنة المارة، ولمقدار معين من الشحنة تتناسب الكتلة مع الكتلة المكافئة. والكمية هي شدة التيار مضروبة في الزمن، والمول من الإلكترونات يحمل 96500 كولوم. ويعتمد الناتج عند كل قطب على الأيونات الموجودة وجهود تفريغها، فتحليل محلول ملح الطعام يختلف عن تحليل محلول كبريتات النحاس.",
-          "arz": "قانون فاراداي بيقول إن الكتلة المترسبة عند القطب بتتناسب مع كمية الشحنة المارة، ولمقدار معين من الشحنة الكتلة بتتناسب مع الكتلة المكافئة. والكمية هي شدة التيار في الزمن، ومول الإلكترونات بيحمل 96500 كولوم. والناتج عند كل قطب بيعتمد على الأيونات الموجودة وجهود تفريغها، فتحليل محلول ملح الطعام مختلف عن تحليل محلول كبريتات النحاس."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "A current of 2 amperes passes for 30 minutes through copper sulphate solution. Find the charge passed, then say what is deposited at the cathode and what is released at the anode.",
-          "ar": "تيار شدته 2 أمبير يمر 30 دقيقة في محلول كبريتات النحاس. أوجد الشحنة المارة، ثم بين ما يترسب عند الكاثود وما ينطلق عند الأنود.",
-          "arz": "تيار شدته 2 أمبير بيمشي 30 دقيقة في محلول كبريتات النحاس. لاقي الشحنة المارة، وبعدين بين إيه اللي بيترسب عند الكاثود وإيه اللي بينطلق عند الأنود."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "One faraday is 96500 coulombs per mole of electrons.",
-          "ar": "الفاراداي الواحد يساوي 96500 كولوم لكل مول إلكترونات.",
-          "arz": "الفاراداي الواحد بيساوي 96500 كولوم لكل مول إلكترونات."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u4.l3.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "chemistry.prep3.u5.l1",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u5",
-    "sortOrder": 1,
-    "title": {
-      "en": "Hydrocarbons and isomerism",
-      "ar": "الهيدروكربونات والتصاوغ",
-      "arz": "الهيدروكربونات والتصاوغ"
-    },
-    "learningObjectives": {
-      "en": [
-        "Compare substitution and addition in hydrocarbons."
-      ],
-      "ar": [
-        "يقارن بين الاستبدال والإضافة في الهيدروكربونات."
-      ],
-      "arz": [
-        "بيقارن بين الاستبدال والإضافة في الهيدروكربونات."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Alkanes are saturated and react mainly by substitution, in which a halogen takes the place of a hydrogen in the presence of light, because their bonds are single and strong. Alkenes are unsaturated and react mainly by addition across the double bond, so bromine water loses its colour, which is the test that separates the two families. Isomers share a molecular formula but differ in structure, which is why their properties differ.",
-          "ar": "الألكانات مشبعة وتتفاعل أساسًا بالاستبدال، فيحل الهالوجين محل الهيدروجين في وجود الضوء، لأن روابطها أحادية قوية. والألكينات غير مشبعة وتتفاعل أساسًا بالإضافة على الرابطة المزدوجة، فيفقد ماء البروم لونه، وهو الاختبار الذي يفصل العائلتين. والمتصاوغات تشترك في الصيغة الجزيئية وتختلف في البناء، ولذلك تختلف خواصها.",
-          "arz": "الألكانات مشبعة وبتتفاعل أساسًا بالاستبدال، فالهالوجين بيحل محل الهيدروجين في وجود الضوء، لأن روابطها أحادية قوية. والألكينات مش مشبعة وبتتفاعل أساسًا بالإضافة على الرابطة المزدوجة، فمية البروم بتفقد لونها، وده الاختبار اللي بيفصل العائلتين. والمتصاوغات بتشترك في الصيغة الجزيئية وبتختلف في البناء، وعشان كده خواصها بتختلف."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Explain why bromine water is decolourised by an alkene but not by an alkane, then draw two isomers of butane and say how they differ.",
-          "ar": "بيّن لماذا يفقد ماء البروم لونه مع الألكين ولا يفعله مع الألكان، ثم ارسم متصاوغين للبيوتان وبيّن كيف يختلفان.",
-          "arz": "بيّن ليه مية البروم بتفقد لونها مع الألكين ومش مع الألكان، وبعدين ارسم متصاوغين للبيوتان وبيّن إزاي بيختلفوا."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The double bond allows addition, which saturated alkanes cannot do.",
-          "ar": "الرابطة المزدوجة تتيح الإضافة التي لا تفعلها الألكانات المشبعة.",
-          "arz": "الرابطة المزدوجة بتتيح الإضافة اللي الألكانات المشبعة مش بتعملها."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u5.l1.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "chemistry.prep3.u5.l2",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u5",
-    "sortOrder": 2,
-    "title": {
-      "en": "Functional groups and polymers",
-      "ar": "المجموعات الوظيفية والبوليمرات",
-      "arz": "المجموعات الوظيفية والبوليمرات"
-    },
-    "learningObjectives": {
-      "en": [
-        "Identify a functional group and name its reaction."
-      ],
-      "ar": [
-        "يميز المجموعة الوظيفية ويسمي تفاعلها."
-      ],
-      "arz": [
-        "بيميّز المجموعة الوظيفية ويسمّي تفاعلها."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "A functional group decides the chemistry of a molecule: the hydroxyl gives alcohols, which oxidise to aldehydes and then to acids, the carboxyl group gives acids that react with alcohols to form esters, and the amino group gives amines. Addition polymerisation joins monomers that keep all their atoms, while condensation polymerisation joins them with the loss of a small molecule such as water, which is how polyesters and polyamides form.",
-          "ar": "تحدد المجموعة الوظيفية كيمياء الجزيء: فالهيدروكسيل يعطي الكحولات التي تتأكسد إلى ألدهيدات ثم إلى أحماض، والكربوكسيل يعطي أحماضًا تتفاعل مع الكحولات لتكوين الإسترات، والأمينو يعطي الأمينات. وتضم بلمرة الإضافة مونومرات تحتفظ بكل ذراتها، أما بلمرة التكثيف فتضمها مع فقد جزيء صغير كالماء، وهكذا تتكون البوليإسترات والبوليأميدات.",
-          "arz": "المجموعة الوظيفية بتحدد كيمياء الجزيء: الهيدروكسيل بيدّي الكحولات اللي بتتأكسد لألدهيدات وبعدها لأحماض، والكربوكسيل بيدّي أحماض بتتفاعل مع الكحولات لتكوين الإسترات، والأمينو بيدّي الأمينات. وبلمرة الإضافة بتضم مونومرات بتحتفظ بكل ذراتها، أما بلمرة التكثيف فبتضمها مع فقد جزيء صغير زي المية، وكده بتتكوّن البوليإسترات والبوليأميدات."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Classify these as addition or condensation polymers and give the functional group involved in each: polythene, a polyester, nylon.",
-          "ar": "صنف ما يلي بلمرة إضافة أو تكثيف واذكر المجموعة الوظيفية في كل منها: البولي إيثيلين، بولي إستر، النايلون.",
-          "arz": "صنّف اللي جاي بلمرة إضافة ولا تكثيف واذكر المجموعة الوظيفية في كل واحد: البولي إيثيلين، بولي إستر، النايلون."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Condensation joins monomers with the loss of a small molecule.",
-          "ar": "التكثيف يضم المونومرات مع فقد جزيء صغير.",
-          "arz": "التكثيف بيضم المونومرات مع فقد جزيء صغير."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u5.l2.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "chemistry.prep3.u5.l3",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u5",
-    "sortOrder": 3,
-    "title": {
-      "en": "Alcohols and phenols",
-      "ar": "الكحولات والفينولات",
-      "arz": "الكحولات والفينولات"
-    },
-    "learningObjectives": {
-      "en": [
-        "Classify an alcohol and distinguish it from a phenol."
-      ],
-      "ar": [
-        "يصنف الكحول ويفرقه عن الفينول."
-      ],
-      "arz": [
-        "بيصنف الكحول ويفرقه عن الفينول."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "Alcohols carry the hydroxyl group on a carbon that is not part of a benzene ring, and they are classified as primary, secondary or tertiary by the number of carbons attached to that carbon. Phenols carry the hydroxyl directly on the ring, which makes the hydrogen more acidic and gives a colour with iron three chloride. Ethanol can be tested by the iodoform reaction, while phenol gives a white precipitate with bromine water.",
-          "ar": "تحمل الكحولات مجموعة الهيدروكسيل على كربون غير داخل في حلقة بنزين، وتصنف إلى أولية وثانوية وثلاثية بحسب عدد ذرات الكربون المتصلة بذلك الكربون. أما الفينولات فتحمل الهيدروكسيل على الحلقة مباشرة، فيصير الهيدروجين أكثر حامضية وتعطي لونا مع كلوريد الحديد الثلاثي. ويُكشف عن الإيثانول بتفاعل اليودوفورم، ويعطي الفينول راسبا أبيض مع ماء البروم.",
-          "arz": "الكحولات بتحمل مجموعة الهيدروكسيل على كربون مش جوه حلقة بنزين، وبتتصنف أولية وثانوية وتلاتية حسب عدد ذرات الكربون المتصلة بالكربون ده. أما الفينولات فبتحمل الهيدروكسيل على الحلقة مباشرة، فالهيدروجين بيبقى أكتر حامضية وبتدي لون مع كلوريد الحديد التلاتي. والإيثانول بيتكشف بتفاعل اليودوفورم، والفينول بيدي راسب أبيض مع مية البروم."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Classify these as primary, secondary or tertiary and say which is a phenol: propan-2-ol, butan-1-ol, 2-methylpropan-2-ol, and the compound with hydroxyl on a benzene ring.",
-          "ar": "صنف ما يلي أولي أو ثانوي أو ثلاثي وبين أيهما فينول: بروبان-2-ول، بيوتان-1-ول، 2-ميثيل بروبان-2-ول، والمركب الذي على الهيدروكسيل فيه حلقة بنزين.",
-          "arz": "صنف اللي جاي أولي ولا ثانوي ولا تلاتي وبين أنهي واحد فينول: بروبان-2-ول، بيوتان-1-ول، 2-ميثيل بروبان-2-ول، والمركب اللي الهيدروكسيل فيه على حلقة بنزين."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "The direct attachment to the ring raises acidity and changes its tests.",
-          "ar": "الاتصال المباشر بالحلقة يرفع الحامضية ويغير اختباراته.",
-          "arz": "الاتصال المباشر بالحلقة بيرفع الحامضية وبيغير اختباراته."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u5.l3.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
-  },
-  {
-    "id": "chemistry.prep3.u5.l4",
-    "subjectId": "chemistry",
-    "gradeId": "secondary-3",
-    "unitId": "chemistry.prep3.u5",
-    "sortOrder": 4,
-    "title": {
-      "en": "Carboxylic acids and esters",
-      "ar": "الأحماض الكربوكسيلية والإسترات",
-      "arz": "الأحماض الكربوكسيلية والإسترات"
-    },
-    "learningObjectives": {
-      "en": [
-        "Relate the functional group to naming and reactions."
-      ],
-      "ar": [
-        "يربط المجموعة الوظيفية بالتسمية والتفاعلات."
-      ],
-      "arz": [
-        "بيربط المجموعة الوظيفية بالتسمية والتفاعلات."
-      ]
-    },
-    "estimatedDurationSeconds": 420,
-    "blocks": [
-      {
-        "id": "b1",
-        "type": "text",
-        "body": {
-          "en": "A carboxylic acid carries the carboxyl group and is named from the parent alkane with the ending -oic acid, and it reacts with an alcohol in the presence of an acid catalyst to give an ester and water, a reaction called esterification. Esters are named from the alcohol part first and the acid part second, and they are responsible for the smell of many fruits and are used as solvents and flavourings.",
-          "ar": "يحمل الحمض الكربوكسيلي مجموعة الكربوكسيل ويسمى من الألكان الأصلي بلاحقة -ويك أسيد، ويتفاعل مع كحول في وجود حامض كحفاز ليعطي إسترا وماء، ويسمى هذا التفاعل الأسترة. وتسمى الإسترات بذكر جزء الكحول أولا ثم جزء الحمض، وهي مسؤولة عن رائحة كثير من الفواكه وتستخدم مذيبات ومواد منكهة.",
-          "arz": "الحمض الكربوكسيلي بيحمل مجموعة الكربوكسيل وبيتسمى من الألكان الأصلي بلاحقة -ويك أسيد، وبيتفاعل مع كحول في وجود حامض كحفاز عشان يدي إستر ومية، والتفاعل ده اسمه الأسترة. والإسترات بتتسمى بذكر جزء الكحول الأول وبعدين جزء الحمض، وهي مسؤولة عن ريحة كتير من الفواكه وبتتستخدم مذيبات ومواد منكهة."
-        }
-      },
-      {
-        "id": "b2",
-        "type": "text",
-        "body": {
-          "en": "Write the ester formed from ethanol and ethanoic acid, name it, and state the conditions of the reaction.",
-          "ar": "اكتب الإستر المتكون من الإيثانول وحمض الإيثانويك، وسمه، واذكر ظروف التفاعل.",
-          "arz": "اكتب الإستر اللي بيتكون من الإيثانول وحمض الإيثانويك، وسميه، واذكر ظروف التفاعل."
-        }
-      },
-      {
-        "id": "b3",
-        "type": "callout",
-        "tone": "tip",
-        "body": {
-          "en": "Esterification joins the acid and the alcohol with the loss of water.",
-          "ar": "الأسترة تضم الحمض والكحول مع فقد الماء.",
-          "arz": "الأسترة بتضم الحمض والكحول مع فقد المية."
-        }
-      }
-    ],
-    "quizIds": [
-      "chemistry.prep3.u5.l4.quiz"
-    ],
-    "review": {
-      "status": "draft",
-      "reviewerIds": [],
-      "reviewedAt": null
-    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u1.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
   }
+ },
+ {
+  "id": "chemistry.prep3.u1.l2",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u1",
+  "sortOrder": 2,
+  "title": {
+   "en": "General properties of the first transition series",
+   "ar": "الخواص العامة لعناصر السلسلة الانتقالية الأولى",
+   "arz": "الخواص العامة لعناصر السلسلة الانتقالية الأولى"
+  },
+  "learningObjectives": {
+   "en": [
+    "Link the partly filled 3d level to the properties the series shows."
+   ],
+   "ar": [
+    "يربط المستوى 3d الناقص بالخواص التي تُظهرها السلسلة."
+   ],
+   "arz": [
+    "بيربط المستوى 3d الناقص بالخواص اللي السلسلة بتبيّنها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A partly filled d level explains four properties at once: several oxidation states, coloured ions, catalytic action and paramagnetism. Colour and magnetism come from electrons moving between d orbitals, and catalysis comes from the surface holding reactants in place. Density and hardness rise across the series because the atoms pull closer as the nuclear charge grows.",
+     "ar": "يفسر المستوى d الناقص أربع خواص دفعة واحدة: حالات تأكسد عدة، وأيونات ملونة، وعملًا حفزيًا، وبارامغناطيسية. فاللون والمغناطيسية ينبعان من انتقال الإلكترونات بين مدارات d، والحفز ينبع من تثبيت السطح للمتفاعلات في مكانها. وتزداد الكثافة والصلابة عبر السلسلة لأن الذرات تتقارب بنمو الشحنة النووية.",
+     "arz": "المستوى d الناقص بيفسّر أربع خواص مرة واحدة: حالات تأكسد كتير، وأيونات ملوّنة، وعمل حفزي، وبارامغناطيسية. اللون والمغناطيسية بيجوا من انتقال الإلكترونات بين مدارات d، والحفز بيجي من إن السطح بيثبّت المتفاعلات في مكانها. والكثافة والصلابة بيزيدوا عبر السلسلة لأن الذرات بتقرب من بعضها مع زيادة الشحنة النووية."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Name three coloured ions from the series and write, for each, what the colour tells you about the d electrons.",
+     "ar": "اذكر ثلاثة أيونات ملونة من السلسلة واكتب لكل واحد ما يخبرك به اللون عن إلكترونات d.",
+     "arz": "اذكر تلات أيونات ملوّنة من السلسلة واكتب لكل واحد اللون بيقولك إيه عن إلكترونات d."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "An ion with an empty or full d level is not coloured. Colour needs an electron that can move.",
+     "ar": "الأيون الذي مستواه d فارغ أو ممتلئ ليس ملونًا. فاللون يحتاج إلكترونًا يستطيع الانتقال.",
+     "arz": "الأيون اللي مستواه d فاضي أو ممتلي مش ملوّن. اللون محتاج إلكترون يقدر ينتقل."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u1.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u1.l3",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u1",
+  "sortOrder": 3,
+  "title": {
+   "en": "Extraction of iron",
+   "ar": "استخلاص الحديد",
+   "arz": "استخلاص الحديد"
+  },
+  "learningObjectives": {
+   "en": [
+    "Follow the iron extraction stages and say what each stage removes."
+   ],
+   "ar": [
+    "يتتبع مراحل استخلاص الحديد ويبين ما يزيله كل مرحلة."
+   ],
+   "arz": [
+    "يتابع مراحل استخلاص الحديد ويقول كل مرحلة بتشيل إيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Iron is extracted in a blast furnace fed from the top with ore, coke and limestone, and blasted from below with hot air. Coke burns to carbon monoxide, which reduces the ore to iron; limestone decomposes to lime, which removes silica as slag. The slag floats on the molten iron, so the two are drawn off at different levels.",
+     "ar": "يُستخلص الحديد في فرن عالٍ يُغذى من أعلاه بالخام والفحم والحجر الجيري، ويُنفخ فيه الهواء الساخن من أسفله. فيحترق الفحم إلى أول أكسيد الكربون الذي يختزل الخام إلى حديد، ويتفكك الحجر الجيري إلى جير يزيل السيليكا خبثًا. ويطفو الخبث على الحديد المنصهر، فيُسحب كل منهما من مستوى مختلف.",
+     "arz": "الحديد بيتستخلص في فرن عالي بيتغذى من فوق بالخام والفحم والحجر الجيري، وبيتنفخ فيه هوا سخن من تحت. الفحم بيحترق لأول أكسيد الكربون اللي بيختزل الخام لحديد، والحجر الجيري بيتفكك لجير بيشيل السيليكا خبث. والخبث بيطفو على الحديد المنصهر، فكل واحد بيتسحب من مستوى مختلف."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write the three furnace inputs and say what each one does, then name the two products drawn off and where each leaves the furnace.",
+     "ar": "اكتب مدخلات الفرن الثلاثة وقل ما يفعله كل منها، ثم سمِّ المنتجين المسحوبين ومن أين يخرج كل منهما.",
+     "arz": "اكتب التلات مدخلات بتاعة الفرن وقول كل واحد بيعمل إيه، وبعدين سمّي المنتجين اللي بيتسحبوا ومن فين كل واحد بيخرج."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Limestone does not reduce anything. Its job is to take the sand out as slag.",
+     "ar": "الحجر الجيري لا يختزل شيئًا، بل وظيفته إخراج الرمل خبثًا.",
+     "arz": "الحجر الجيري مش بيختزل حاجة، شغله يطلّع الرمل خبث."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u1.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u1.l4",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u1",
+  "sortOrder": 4,
+  "title": {
+   "en": "Alloys",
+   "ar": "السبائك",
+   "arz": "السبائك"
+  },
+  "learningObjectives": {
+   "en": [
+    "Distinguish a substitutional alloy from an interstitial one and say why each is harder."
+   ],
+   "ar": [
+    "يفرق بين السبيكة الاستبدالية والسبيكة البينية ويبين سبب صلابة كل منهما."
+   ],
+   "arz": [
+    "يفرّق بين السبيكة الاستبدالية والسبيكة البينية ويقول ليه كل واحدة أصلب."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An alloy mixes a metal with another element to make it harder or more resistant. In a substitutional alloy the added atoms take the place of some host atoms and must be of similar size, as in brass. In an interstitial alloy the added atoms sit in the gaps between host atoms, and they are smaller, as carbon in steel. Both work by stopping layers of atoms from sliding past each other.",
+     "ar": "تخلط السبيكة فلزًا بعنصر آخر لتصيره أصلب أو أكثر مقاومة. وفي السبيكة الاستبدالية تحل ذرات العنصر المضاف محل بعض ذرات الفلز الأصلي ويجب أن تكون قريبة الحجم، كما في النحاس الأصفر. وفي السبيكة البينية تستقر الذرات المضافة في الفراغات بين ذرات الفلز، وهي أصغر، كالكربون في الصلب. وكلتاهما تعمل بمنع انزلاق طبقات الذرات.",
+     "arz": "السبيكة بتخلط فلز بعنصر تاني عشان يبقى أصلب أو أكتر مقاومة. في السبيكة الاستبدالية ذرات العنصر المضاف بتحل محل بعض ذرات الفلز الأصلي ولازم تكون قريبة في الحجم، زي النحاس الأصفر. وفي السبيكة البينية الذرات المضافة بتقعد في الفراغات بين ذرات الفلز، وهي أصغر، زي الكربون في الصلب. والاتنين بيشتغلوا بمنع طبقات الذرات إنها تتزحلق على بعض."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Classify brass and steel as substitutional or interstitial, name the added element in each, and say which requirement on atom size applies.",
+     "ar": "صنّف النحاس الأصفر والصلب استبداليًا أو بينيًا، وسمِّ العنصر المضاف في كل منهما، وقل أي شرط على حجم الذرة ينطبق.",
+     "arz": "صنّف النحاس الأصفر والصلب استبدالي ولا بيني، وسمّي العنصر المضاف في كل واحد، وقول أنهي شرط على حجم الذرة بينطبق."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The size of the added atom decides the type. Similar size substitutes; much smaller fits between.",
+     "ar": "حجم الذرة المضافة يحدد النوع. فالمتقارب الحجم يستبدل، والأصغر كثيرًا يستقر بين الذرات.",
+     "arz": "حجم الذرة المضافة هو اللي بيحدد النوع. القريب في الحجم بيستبدل، والأصغر بكتير بيقعد بين الذرات."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u1.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u1.l5",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u1",
+  "sortOrder": 5,
+  "title": {
+   "en": "Properties of iron compounds",
+   "ar": "خواص مركبات الحديد",
+   "arz": "خواص مركبات الحديد"
+  },
+  "learningObjectives": {
+   "en": [
+    "Use the colour and behaviour of iron two and iron three compounds to tell them apart."
+   ],
+   "ar": [
+    "يستخدم لون مركبات الحديد الثنائي والثلاثي وسلوكها للتمييز بينها."
+   ],
+   "arz": [
+    "بيستخدم لون مركبات الحديد الثنائي والثلاثي وسلوكها للتمييز بينها."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Iron two and iron three salts differ in colour and in what they do with alkali. Iron two salts are pale green and give a green precipitate with sodium hydroxide that darkens in air as it oxidises. Iron three salts are yellow-brown and give a red-brown precipitate at once. Iron two is the reducing partner: it gives up an electron and becomes iron three.",
+     "ar": "تختلف أملاح الحديد الثنائي والثلاثي في اللون وفي فعلها مع القلويات. فأملاح الحديد الثنائي خضراء باهتة وتعطي مع هيدروكسيد الصوديوم راسبًا أخضر يغمق في الهواء إذ يتأكسد. وأملاح الحديد الثلاثي صفراء مائلة للبني وتعطي راسبًا بنيًا محمرًا فورًا. والحديد الثنائي هو الطرف المختزِل: يفقد إلكترونًا فيصير ثلاثيًا.",
+     "arz": "أملاح الحديد الثنائي والثلاثي بتختلف في اللون وفي فعلها مع القلويات. أملاح الحديد الثنائي خضرا باهتة وبتدي مع هيدروكسيد الصوديوم راسب أخضر بيغمق في الهوا لما يتأكسد. وأملاح الحديد التلاتي صفرا مائلة للبني وبتدي راسب بني محمر على طول. والحديد الثنائي هو الطرف المختزِل: بيدي إلكترون ويبقى تلاتي."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Describe a test that separates an iron two salt from an iron three salt, including the colour before and after standing in air.",
+     "ar": "صف اختبارًا يفصل ملح حديد ثنائي عن ملح حديد ثلاثي، بما فيه اللون قبل الوقوف في الهواء وبعده.",
+     "arz": "اوصف اختبار بيفصل ملح حديد ثنائي عن ملح حديد تلاتي، ومعاه اللون قبل الوقوف في الهوا وبعده."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A green precipitate that browns at the surface is iron two oxidising, not iron three from the start.",
+     "ar": "الراسب الأخضر الذي يبني على سطحه هو حديد ثنائي يتأكسد، لا حديد ثلاثي من البداية.",
+     "arz": "الراسب الأخضر اللي بيبقى بني على سطحه هو حديد ثنائي بيتأكسد، مش حديد تلاتي من الأول."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u1.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u2.l1",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u2",
+  "sortOrder": 1,
+  "title": {
+   "en": "Qualitative analysis",
+   "ar": "التحليل النوعي",
+   "arz": "التحليل النوعي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Identify a cation from the precipitate an alkali gives it."
+   ],
+   "ar": [
+    "يحدد الكاتيون من الراسب الذي يعطيه مع القلويات."
+   ],
+   "arz": [
+    "يحدد الكاتيون من الراسب اللي بيديه مع القلويات."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Qualitative analysis asks what is present, not how much. Cations are sorted into analytical groups by what precipitates them: dilute hydrochloric acid drops group one as chlorides, hydrogen sulphide in acid drops group two as sulphides, and ammonium sulphide drops group three. Within a group, the colour of the precipitate and whether it dissolves in excess reagent separate the members.",
+     "ar": "يسأل التحليل النوعي عما هو موجود لا عن كميته. وتُصنف الكاتيونات إلى مجموعات تحليلية بحسب ما يرسبها: فيرسب حمض الهيدروكلوريك المخفف المجموعة الأولى كلوريدات، وكبريتيد الهيدروجين في وسط حمضي المجموعة الثانية كبريتيدات، وكبريتيد الأمونيوم المجموعة الثالثة. وداخل المجموعة يفصل بين الأعضاء لون الراسب وهل يذوب في زيادة الكاشف.",
+     "arz": "التحليل النوعي بيسأل عن اللي موجود مش عن كميته. والكاتيونات بتتصنّف لمجموعات تحليلية على أساس اللي بيرسبها: حمض الهيدروكلوريك المخفف بيرسب المجموعة الأولى كلوريدات، وكبريتيد الهيدروجين في وسط حمضي المجموعة التانية كبريتيدات، وكبريتيد الأمونيوم المجموعة التالتة. وجوه المجموعة بيفصل بين الأعضاء لون الراسب وهل بيذوب في زيادة الكاشف."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A solution gives a white precipitate with dilute hydrochloric acid that dissolves in hot water. Name the cation and write the test that confirms it.",
+     "ar": "يعطي محلول راسبًا أبيض مع حمض الهيدروكلوريك المخفف يذوب في الماء الساخن. سمِّ الكاتيون واكتب الاختبار الذي يؤكده.",
+     "arz": "محلول بيدي راسب أبيض مع حمض الهيدروكلوريك المخفف وبيذوب في المية السخنة. سمّي الكاتيون واكتب الاختبار اللي بيأكده."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The group reagent tells you the group; the colour and the excess test tell you the member.",
+     "ar": "كاشف المجموعة يخبرك بالمجموعة، واللون واختبار الزيادة يخبرانك بالعضو.",
+     "arz": "كاشف المجموعة بيقولك المجموعة، واللون واختبار الزيادة بيقولوا العضو."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u2.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u2.l2",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u2",
+  "sortOrder": 2,
+  "title": {
+   "en": "Quantitative analysis",
+   "ar": "التحليل الكمي",
+   "arz": "التحليل الكمي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Calculate a concentration from a titration and explain what the end point marks."
+   ],
+   "ar": [
+    "يحسب تركيزًا من معايرة ويوضح ما تدل عليه نقطة النهاية."
+   ],
+   "arz": [
+    "بيحسب تركيز من معايرة ويوضّح نقطة النهاية بتدل على إيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Quantitative analysis asks how much. In a titration a solution of known concentration is run from a burette into a measured volume of the unknown until the indicator changes, and that change marks the end point. The calculation rests on the mole ratio in the balanced equation: the moles delivered equal the moles needed, adjusted by that ratio.",
+     "ar": "يسأل التحليل الكمي عن الكمية. وفي المعايرة يُصَب محلول معلوم التركيز من السحاحة في حجم مقيس من المجهول حتى يتغير الدليل، وهذا التغير يدل على نقطة النهاية. ويقوم الحساب على نسبة المولات في المعادلة الموزونة: فالمولات المصبوبة تساوي المولات اللازمة بعد ضبطها بتلك النسبة.",
+     "arz": "التحليل الكمي بيسأل عن الكمية. في المعايرة محلول تركيزه معروف بيتصب من السحاحة في حجم مقيس من المجهول لحد ما الدليل يتغير، والتغير ده بيدل على نقطة النهاية. والحساب قايم على نسبة المولات في المعادلة الموزونة: المولات اللي اتصبت بتساوي المولات اللازمة بعد ضبطها بالنسبة دي."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Twenty-five cubic centimetres of sodium hydroxide need twenty cubic centimetres of hydrochloric acid at 0.1 mol per litre. Calculate the alkali concentration and say what assumption the calculation rests on.",
+     "ar": "يحتاج خمسة وعشرون سنتيمترًا مكعبًا من هيدروكسيد الصوديوم إلى عشرين سنتيمترًا مكعبًا من حمض الهيدروكلوريك بتركيز 0.1 مول لكل لتر. احسب تركيز القلوي وقل على أي افتراض يقوم الحساب.",
+     "arz": "خمسة وعشرين سنتيمتر مكعب من هيدروكسيد الصوديوم محتاجين عشرين سنتيمتر مكعب من حمض الهيدروكلوريك بتركيز 0.1 مول في اللتر. احسب تركيز القلوي وقول الحساب قايم على أنهي افتراض."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Multiply concentration by volume in litres before using the ratio. Mixing units is the commonest error in titration work.",
+     "ar": "اضرب التركيز في الحجم باللتر قبل استخدام النسبة. وخلط الوحدات أشيع خطأ في حساب المعايرة.",
+     "arz": "اضرب التركيز في الحجم باللتر قبل ما تستخدم النسبة. وخلط الوحدات أشيع غلط في حساب المعايرة."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u2.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u3.l1",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u3",
+  "sortOrder": 1,
+  "title": {
+   "en": "Chemical equilibrium",
+   "ar": "الاتزان الكيميائي",
+   "arz": "الاتزان الكيميائي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain equilibrium as two rates becoming equal and say what stays constant."
+   ],
+   "ar": [
+    "يوضح الاتزان بتساوي معدلين ويبين ما يبقى ثابتًا."
+   ],
+   "arz": [
+    "يوضّح الاتزان بتساوي معدلين ويقول إيه اللي بيفضل ثابت."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Equilibrium in a closed vessel is dynamic, not a stop. The forward and reverse reactions keep running at equal rates, so the concentrations of reactants and products stop changing while both reactions continue. Nothing is used up and nothing is finished: the system has reached a state it can hold only while the conditions hold.",
+     "ar": "الاتزان في إناء مغلق ديناميكي لا توقف. فالتفاعل الأمامي والعكسي يستمران بمعدلين متساويين، فتتوقف تراكيز المتفاعلات والنواتج عن التغير مع استمرار التفاعلين. ولا شيء يُستهلك ولا شيء ينتهي: بل بلغ النظام حالة لا يحفظها إلا إذا حفظت الظروف.",
+     "arz": "الاتزان في إناء مقفول ديناميكي مش وقفة. التفاعل الأمامي والعكسي بيفضلوا شغالين بمعدلين متساويين، فتراكيز المتفاعلات والنواتج بتوقف عن التغير والتفاعلين لسه شغالين. مفيش حاجة بتستهلك ومفيش حاجة بتخلص: النظام وصل لحالة مش بيحفظها غير لو الظروف فضلت زي ما هي."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write four sentences on a closed flask of water and vapour: what the two rates are, why the level stops changing, and what happens if the lid is opened.",
+     "ar": "اكتب أربع جمل عن دورق مغلق فيه ماء وبخار: ما المعدلان، ولماذا يتوقف المستوى عن التغير، وما يحدث إذا فُتح الغطاء.",
+     "arz": "اكتب أربع جمل عن دورق مقفول فيه مية وبخار: المعدلين إيه، وليه المستوى بيوقف عن التغير، وبيحصل إيه لو الغطا اتفتح."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Equality of rates is not equality of amounts. At equilibrium there may be far more of one substance than the other.",
+     "ar": "تساوي المعدلين ليس تساوي الكميات. فقد يكون في الاتزان قدر أكبر بكثير من إحدى المادتين.",
+     "arz": "تساوي المعدلين مش تساوي الكميات. في الاتزان ممكن يكون فيه قدر أكبر بكتير من مادة عن التانية."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u3.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u3.l2",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u3",
+  "sortOrder": 2,
+  "title": {
+   "en": "Rate of reaction and the factors that change it",
+   "ar": "معدل التفاعل الكيميائي والعوامل المؤثرة فيه",
+   "arz": "معدل التفاعل والعوامل اللي بتغيّره"
+  },
+  "learningObjectives": {
+   "en": [
+    "Predict the effect of concentration, surface area, temperature and catalyst on rate."
+   ],
+   "ar": [
+    "يتنبأ بأثر التركيز ومساحة السطح والحرارة والعامل الحفاز على المعدل."
+   ],
+   "arz": [
+    "يتوقع أثر التركيز ومساحة السطح والحرارة والعامل الحفاز على المعدل."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Rate measures how fast concentrations change, and every factor that raises the number of effective collisions raises the rate. More concentration means more particles in the same space; a powder exposes more surface than one lump of the same mass; heat makes collisions harder and more frequent; a catalyst opens a path with lower activation energy without being used up.",
+     "ar": "يقيس المعدل سرعة تغير التراكيز، وكل عامل يزيد عدد التصادمات الفعالة يزيد المعدل. فزيادة التركيز تعني جزيئات أكثر في الحجم نفسه، والمسحوق يعرض سطحًا أكبر من كتلة واحدة بالكتلة نفسها، والحرارة تجعل التصادمات أعنف وأكثر تكرارًا، والعامل الحفاز يفتح مسارًا بطاقة تنشيط أقل دون أن يُستهلك.",
+     "arz": "المعدل بيقيس سرعة تغير التراكيز، وكل عامل بيزود عدد التصادمات الفعالة بيزود المعدل. زيادة التركيز معناها جزيئات أكتر في نفس الحجم، والمسحوق بيعرض سطح أكبر من كتلة واحدة بنفس الكتلة، والحرارة بتخلي التصادمات أعنف وأكتر، والعامل الحفاز بيفتح طريق بطاقة تنشيط أقل من غير ما يستهلك."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Two equal masses of marble, one lump and one powder, are added to acid of the same concentration. Predict which finishes first, and say what the total gas volume will be in each case.",
+     "ar": "تُضاف كتلتان متساويتان من الرخام، إحداهما كتلة واحدة والأخرى مسحوق، إلى حمض بالتركيز نفسه. توقع أيهما ينتهي أولًا، وقل ما سيكون حجم الغاز الكلي في كل حالة.",
+     "arz": "كتلتين متساويتين من الرخام، واحدة كتلة والأخرى مسحوق، بيتضافوا لحمض بنفس التركيز. توقع مين هيخلص الأول، وقول حجم الغاز الكلي هيكون كام في كل حالة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Surface area changes the speed, not the total. The same mass gives the same total gas, faster or slower.",
+     "ar": "مساحة السطح تغير السرعة لا المجموع. فالكتلة نفسها تعطي الغاز الكلي نفسه، أسرع أو أبطأ.",
+     "arz": "مساحة السطح بتغيّر السرعة مش المجموع. نفس الكتلة بتدي نفس الغاز الكلي، أسرع ولا أبطأ."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u3.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u3.l3",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u3",
+  "sortOrder": 3,
+  "title": {
+   "en": "The equilibrium constant and the law of mass action",
+   "ar": "ثابت الاتزان وقانون فعل الكتلة",
+   "arz": "ثابت الاتزان وقانون فعل الكتلة"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write the equilibrium expression for a reaction and read what a large value means."
+   ],
+   "ar": [
+    "يكتب تعبير الاتزان لتفاعل ويقرأ ما تعنيه القيمة الكبيرة."
+   ],
+   "arz": [
+    "يكتب تعبير الاتزان لتفاعل ويقرا القيمة الكبيرة معناها إيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "The law of mass action puts the product concentrations over the reactant concentrations, each raised to the power of its coefficient in the balanced equation. The constant is fixed at a given temperature: a large value means the products dominate at equilibrium, a small one means the reactants do. Solids and pure liquids are left out because their concentration does not change.",
+     "ar": "يضع قانون فعل الكتلة تراكيز النواتج فوق تراكيز المتفاعلات، كل منها مرفوعًا لأس معامله في المعادلة الموزونة. والثابت مقرر عند درجة حرارة معينة: فالقيمة الكبيرة تعني غلبة النواتج عند الاتزان، والصغيرة غلبة المتفاعلات. وتُستبعد المواد الصلبة والسوائل النقية لأن تركيزها لا يتغير.",
+     "arz": "قانون فعل الكتلة بيحط تراكيز النواتج فوق تراكيز المتفاعلات، وكل واحد مرفوع لأس معامله في المعادلة الموزونة. والثابت ثابت عند درجة حرارة معينة: القيمة الكبيرة معناها النواتج غالبة عند الاتزان، والصغيرة معناها المتفاعلات غالبة. والمواد الصلبة والسوائل النقية بتتشال لأن تركيزها مش بيتغير."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write the equilibrium expression for nitrogen plus three hydrogen giving two ammonia, then say what a very large constant tells a factory.",
+     "ar": "اكتب تعبير الاتزان للنيتروجين مع ثلاثة من الهيدروجين لإنتاج جزيئين من الأمونيا، ثم قل ما تخبر به القيمة الكبيرة جدًا مصنعًا.",
+     "arz": "اكتب تعبير الاتزان للنيتروجين مع تلاتة هيدروجين اللي بيدّوا جزيئين أمونيا، وبعدين قول القيمة الكبيرة جدًا بتقول للمصنع إيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Only gases and dissolved species enter the expression. A solid in the equation does not appear in it.",
+     "ar": "لا يدخل التعبير إلا الغازات والأنواع الذائبة. فالصلب في المعادلة لا يظهر فيه.",
+     "arz": "مش بيدخل التعبير غير الغازات والأنواع الذايبة. الصلب في المعادلة مش بيظهر فيه."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u3.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u3.l4",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u3",
+  "sortOrder": 4,
+  "title": {
+   "en": "Ionic equilibrium",
+   "ar": "الاتزان الأيوني",
+   "arz": "الاتزان الأيوني"
+  },
+  "learningObjectives": {
+   "en": [
+    "Relate the hydrogen ion concentration to pH and use the dilution law for a weak acid."
+   ],
+   "ar": [
+    "يربط تركيز أيون الهيدروجين بالرقم الهيدروجيني ويستخدم قانون التخفيف للحمض الضعيف."
+   ],
+   "arz": [
+    "بيربط تركيز أيون الهيدروجين بالرقم الهيدروجيني ويستخدم قانون التخفيف للحمض الضعيف."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A weak acid ionises partly, so an equilibrium sits between the undissociated acid and its ions. Ostwald dilution law says the degree of ionisation rises as the solution is diluted, because dilution pushes the equilibrium towards the ions. The pH is the negative logarithm of the hydrogen ion concentration, so each unit of pH is a factor of ten.",
+     "ar": "يتأين الحمض الضعيف جزئيًا، فيقوم اتزان بين الحمض غير المتأين وأيوناته. ويقول قانون استفالد للتخفيف إن درجة التأين ترتفع بتخفيف المحلول، لأن التخفيف يدفع الاتزان نحو الأيونات. والرقم الهيدروجيني هو اللوغاريتم السالب لتركيز أيون الهيدروجين، فكل وحدة فيه تعني عاملًا مقداره عشرة.",
+     "arz": "الحمض الضعيف بيتأين جزئيًا، فبيقوم اتزان بين الحمض غير المتأين وأيوناته. وقانون استفالد للتخفيف بيقول إن درجة التأين بتزيد لما المحلول يتخفف، لأن التخفيف بيزق الاتزان ناحية الأيونات. والرقم الهيدروجيني هو اللوغاريتم السالب لتركيز أيون الهيدروجين، فكل وحدة فيه معناها عامل عشرة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A weak acid at 0.1 mol per litre is diluted ten times. Say what happens to the degree of ionisation and to the pH, and why the two move in opposite directions.",
+     "ar": "يُخفف حمض ضعيف تركيزه 0.1 مول لكل لتر عشر مرات. قل ما يحدث لدرجة التأين وللرقم الهيدروجيني، ولماذا يتحركان في اتجاهين متعاكسين.",
+     "arz": "حمض ضعيف تركيزه 0.1 مول في اللتر بيتخفف عشر مرات. قول بيحصل إيه لدرجة التأين وللرقم الهيدروجيني، وليه الاتنين بيتحركوا في اتجاهين متعاكسين."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "pH falls by one when the hydrogen ion concentration rises ten times. The scale is logarithmic, not linear.",
+     "ar": "ينخفض الرقم الهيدروجيني بواحد عندما يرتفع تركيز أيون الهيدروجين عشر مرات. فالمقياس لوغاريتمي لا خطي.",
+     "arz": "الرقم الهيدروجيني بيقل بواحد لما تركيز أيون الهيدروجين يزيد عشر مرات. المقياس لوغاريتمي مش خطي."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u3.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u4.l1",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u4",
+  "sortOrder": 1,
+  "title": {
+   "en": "Galvanic cells and the electrochemical series",
+   "ar": "الخلايا الجلفانية وسلسلة الجهود الكهربية",
+   "arz": "الخلايا الجلفانية وسلسلة الجهود الكهربية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Identify the anode and cathode of a galvanic cell from the series."
+   ],
+   "ar": [
+    "يحدد المصعد والمهبط في خلية جلفانية من السلسلة."
+   ],
+   "arz": [
+    "يحدد المصعد والمهبط في خلية جلفانية من السلسلة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A galvanic cell turns a spontaneous redox reaction into a current. Oxidation happens at the anode, which is the more reactive metal and the negative electrode; reduction happens at the cathode. The cell voltage is the difference between the two electrode potentials, so the pair furthest apart in the series gives the largest voltage.",
+     "ar": "تحول الخلية الجلفانية تفاعل أكسدة واختزال تلقائيًا إلى تيار. فتحدث الأكسدة عند المصعد، وهو الفلز الأكثر نشاطًا والقطب السالب، ويحدث الاختزال عند المهبط. وجهد الخلية فرق جهدي القطبين، فتعطي أوسع زوجين تباعدًا في السلسلة أكبر جهد.",
+     "arz": "الخلية الجلفانية بتحول تفاعل أكسدة واختزال تلقائي لتيار. الأكسدة بتحصل عند المصعد، وهو الفلز الأنشط والقطب السالب، والاختزال بيحصل عند المهبط. وجهد الخلية فرق جهدي القطبين، فأبعد زوجين في السلسلة بيدّوا أكبر جهد."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A zinc and a copper electrode are put in their salt solutions. Name the anode and the cathode, write what happens at each, and say which way the electrons travel in the wire.",
+     "ar": "يوضع قطب زنك وقطب نحاس في محلولي ملحيهما. سمِّ المصعد والمهبط، واكتب ما يحدث عند كل منهما، وقل في أي اتجاه تنتقل الإلكترونات في السلك.",
+     "arz": "قطب زنك وقطب نحاس بيتحطوا في محلولي ملحهم. سمّي المصعد والمهبط، واكتب بيحصل إيه عند كل واحد، وقول الإلكترونات بتمشي في السلك في أنهي اتجاه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The more reactive metal is oxidised, so it is the anode and the negative pole. The names follow the reaction, not the size of the plate.",
+     "ar": "الفلز الأكثر نشاطًا يتأكسد، فهو المصعد والقطب السالب. والأسماء تتبع التفاعل لا حجم اللوح.",
+     "arz": "الفلز الأنشط بيتأكسد، فهو المصعد والقطب السالب. والأسماء بتتبع التفاعل مش حجم اللوح."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u4.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u4.l2",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u4",
+  "sortOrder": 2,
+  "title": {
+   "en": "Dry cells and accumulators",
+   "ar": "الخلايا الجافة والمراكم",
+   "arz": "الخلايا الجافة والمراكم"
+  },
+  "learningObjectives": {
+   "en": [
+    "Tell a primary cell from a secondary one by what happens on discharge."
+   ],
+   "ar": [
+    "يفرق بين الخلية الأولية والثانوية بما يحدث عند التفريغ."
+   ],
+   "arz": [
+    "بيفرّق بين الخلية الأولية والثانوية باللي بيحصل عند التفريغ."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A dry cell is primary: its reactants are sealed in and the reaction cannot be run backwards, so it is used once. A lead accumulator is secondary: on discharge the lead and lead dioxide both become lead sulphate, and on charging the current reverses that change. That reversibility is the whole difference, and it is why a car battery can be recharged while a torch cell cannot.",
+     "ar": "الخلية الجافة أولية: متفاعلاتها محكمة الإغلاق ولا يمكن رد فعلها، فتُستخدم مرة. ومركم الرصاص ثانوي: فعند التفريغ يصير الرصاص وثاني أكسيد الرصاص كبريتات رصاص، وعند الشحن يعكس التيار ذلك التغير. وهذا العكس هو الفرق كله، ولهذا يمكن شحن بطارية سيارة دون خلية مصباح.",
+     "arz": "الخلية الجافة أولية: متفاعلاتها مقفولة ومش ينفع نرد فعلها، فبتتستخدم مرة. ومركم الرصاص ثانوي: عند التفريغ الرصاص وثاني أكسيد الرصاص بيبقوا كبريتات رصاص، وعند الشحن التيار بيعكس التغير ده. والعكس ده هو الفرق كله، وعشان كده بطارية العربية بتتشحن وخلية الكشّاف لأ."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Describe what happens inside a lead accumulator during discharge and during charging, and name the substance that forms on both plates.",
+     "ar": "صف ما يحدث داخل مركم رصاص أثناء التفريغ وأثناء الشحن، وسمِّ المادة التي تتكون على اللوحين.",
+     "arz": "اوصف بيحصل إيه جوه مركم رصاص وقت التفريغ ووقت الشحن، وسمّي المادة اللي بتتكوّن على اللوحين."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The test of a secondary cell is not that it can be recharged, but that the discharge reaction can be reversed.",
+     "ar": "اختبار الخلية الثانوية ليس أنها تُشحن، بل أن تفاعل التفريغ يمكن عكسه.",
+     "arz": "اختبار الخلية الثانوية مش إنها بتتشحن، لكن إن تفاعل التفريغ ينفع يتعكس."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u4.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u4.l3",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u4",
+  "sortOrder": 3,
+  "title": {
+   "en": "Corrosion of metals and its protection",
+   "ar": "تآكل المعادن وحمايتها",
+   "arz": "تآكل المعادن وحمايتها"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain rusting as an electrochemical process and choose a protection method."
+   ],
+   "ar": [
+    "يوضح الصدأ عملية إلكتروكيميائية ويختار طريقة حماية."
+   ],
+   "arz": [
+    "يوضّح الصدأ عملية إلكتروكيميائية ويختار طريقة حماية."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Rusting needs iron, oxygen and water together, and it is electrochemical: iron gives up electrons at one point and oxygen takes them at another, so the metal is lost unevenly. Protection therefore works by breaking one of the three conditions or by supplying a more reactive metal that gives up its electrons instead. Painting and greasing break the water contact; galvanising and sacrificial anodes work the second way.",
+     "ar": "يحتاج الصدأ إلى الحديد والأكسجين والماء معًا، وهو إلكتروكيميائي: فيفقد الحديد إلكترونات في موضع ويأخذها الأكسجين في موضع آخر، فيتآكل المعدن على غير انتظام. فتعمل الحماية بكسر أحد الشروط الثلاثة أو بتوفير فلز أنشط يفقد إلكتروناته بدلًا منه. فالدهان والشحم يكسران اتصال الماء، والجلفنة والأقطاب المضحية تعملان بالطريقة الثانية.",
+     "arz": "الصدأ محتاج حديد وأكسجين ومية مع بعض، وهو إلكتروكيميائي: الحديد بيدي إلكترونات في مكان والأكسجين بياخدها في مكان تاني، فالمعدن بيتآكل مش بالتساوي. فالحماية بتشتغل بكسر واحد من التلات شروط أو بتوفير فلز أنشط بيدي إلكتروناته بدله. الدهان والشحم بيكسروا اتصال المية، والجلفنة والأقطاب المضحية بتشتغل بالطريقة التانية."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A steel pipeline is buried in wet soil. Choose two protection methods, say for each what it does to the corrosion conditions, and name the one that still works if the coating is scratched.",
+     "ar": "يُدفن أنبوب فولاذي في تربة رطبة. اختر طريقتين للحماية، وقل ما تفعله كل منهما بشروط التآكل، وسمِّ الطريقة التي تبقى عاملة إذا خُدش الطلاء.",
+     "arz": "أنبوب فولاذي مدفون في تراب مبلول. اختار طريقتين للحماية، وقول كل واحدة بتعمل إيه في شروط التآكل، وسمّي الطريقة اللي بتفضل شغالة لو الطلاء اتخدش."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A coating protects only while it is unbroken. A sacrificial metal protects even when the surface is damaged.",
+     "ar": "الطلاء يحمي ما دام سليمًا، والفلز المضحي يحمي حتى إذا تضرر السطح.",
+     "arz": "الطلاء بيحمي طول ما هو سليم، والفلز المضحي بيحمي حتى لو السطح اتخرب."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u4.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u4.l4",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u4",
+  "sortOrder": 4,
+  "title": {
+   "en": "Electrolytic cells and Faraday law",
+   "ar": "الخلايا الإلكتروليتية وقانون فاراداي",
+   "arz": "الخلايا الإلكتروليتية وقانون فاراداي"
+  },
+  "learningObjectives": {
+   "en": [
+    "Use Faraday law to relate charge passed to mass deposited."
+   ],
+   "ar": [
+    "يستخدم قانون فاراداي لربط الشحنة المارة بالكتلة المترسبة."
+   ],
+   "arz": [
+    "بيستخدم قانون فاراداي عشان يربط الشحنة اللي عدّت بالكتلة المترسبة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An electrolytic cell drives a non-spontaneous reaction with an external supply, so the anode is positive here, the reverse of the galvanic case. Faraday law says the mass deposited is proportional to the charge passed, with one mole of electrons carrying 96500 coulombs. Charge is current multiplied by time, so the calculation runs from amperes and seconds to moles and grams.",
+     "ar": "تدفع الخلية الإلكتروليتية تفاعلًا غير تلقائي بمصدر خارجي، فالمصعد هنا موجب، وهو عكس حالة الخلية الجلفانية. ويقول قانون فاراداي إن الكتلة المترسبة تتناسب مع الشحنة المارة، وأن مولًا واحدًا من الإلكترونات يحمل 96500 كولوم. والشحنة هي شدة التيار في الزمن، فيجري الحساب من الأمبيرات والثواني إلى المولات والجرامات.",
+     "arz": "الخلية الإلكتروليتية بتدفع تفاعل مش تلقائي بمصدر برّه، فالمصعد هنا موجب، وده عكس الخلية الجلفانية. وقانون فاراداي بيقول إن الكتلة المترسبة بتتناسب مع الشحنة اللي عدّت، ومول إلكترونات واحد شايل 96500 كولوم. والشحنة هي شدة التيار في الزمن، فالحساب بيمشي من الأمبير والثواني للمولات والجرامات."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "A current of two amperes runs for ten minutes. Calculate the charge passed, then say what else you need before you can find the mass of copper deposited.",
+     "ar": "يسري تيار شدته أمبيران لمدة عشر دقائق. احسب الشحنة المارة، ثم قل ما تحتاجه أيضًا قبل أن تجد كتلة النحاس المترسبة.",
+     "arz": "تيار شدته أمبيرين بيمشي عشر دقايق. احسب الشحنة اللي عدّت، وبعدين قول محتاج إيه كمان قبل ما تلاقي كتلة النحاس المترسبة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Convert minutes to seconds before multiplying. Charge is coulombs, and the constant is per mole of electrons.",
+     "ar": "حوّل الدقائق إلى ثوانٍ قبل الضرب. فالشحنة بالكولوم، والثابت لكل مول من الإلكترونات.",
+     "arz": "حوّل الدقايق لثواني قبل الضرب. الشحنة بالكولوم، والثابت لكل مول إلكترونات."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u4.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u5.l1",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u5",
+  "sortOrder": 1,
+  "title": {
+   "en": "Introduction to organic chemistry",
+   "ar": "مدخل إلى الكيمياء العضوية",
+   "arz": "مدخل للكيمياء العضوية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain what makes a carbon compound organic and why carbon forms so many."
+   ],
+   "ar": [
+    "يوضح ما يجعل مركب الكربون عضويًا ولماذا يكون الكربون هذا العدد الكبير."
+   ],
+   "arz": [
+    "يوضّح إيه اللي بيخلي مركب الكربون عضوي وليه الكربون بيعمل العدد الكبير ده."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Organic chemistry is the chemistry of carbon compounds, and carbon earns the field by bonding to itself in chains and rings while still holding hydrogen, oxygen and nitrogen. That tetravalent, self-linking behaviour gives millions of compounds from a handful of elements. A few carbon compounds, the oxides and carbonates, are counted as inorganic because they carry no carbon to carbon bond.",
+     "ar": "الكيمياء العضوية كيمياء مركبات الكربون، والكربون يستحق هذا المجال لأنه يرتبط بنفسه في سلاسل وحلقات مع احتفاظه بالهيدروجين والأكسجين والنيتروجين. وهذا السلوك الرباعي ذاتي الارتباط يعطي ملايين المركبات من عناصر قليلة. وقليل من مركبات الكربون، وهي الأكاسيد والكربونات، تُعد غير عضوية لأنها لا تحمل رابطة كربون بكربون.",
+     "arz": "الكيمياء العضوية كيمياء مركبات الكربون، والكربون استحق المجال ده لأنه بيرتبط بنفسه في سلاسل وحلقات ومعاه هيدروجين وأكسجين ونيتروجين. والسلوك الرباعي ذاتي الارتباط ده بيدي ملايين المركبات من عناصر قليلة. وشوية مركبات كربون، الأكاسيد والكربونات، بتتحسب غير عضوية لأنها مفيهاش رابطة كربون بكربون."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "List four elements that appear in organic compounds and say which one is present in every organic compound, then explain why carbon dioxide is not counted as organic.",
+     "ar": "اسرد أربعة عناصر تظهر في المركبات العضوية وقل أيها موجود في كل مركب عضوي، ثم اشرح لماذا لا يُعد ثاني أكسيد الكربون عضويًا.",
+     "arz": "اسرد أربع عناصر بتظهر في المركبات العضوية وقول مين فيهم موجود في كل مركب عضوي، وبعدين اشرح ليه ثاني أكسيد الكربون مش بيتحسب عضوي."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The carbon to carbon bond is the test. A compound can contain carbon and still be inorganic.",
+     "ar": "الرابطة بين كربون وكربون هي الاختبار. فقد يحتوي المركب على الكربون ويبقى غير عضوي.",
+     "arz": "الرابطة بين كربون وكربون هي الاختبار. المركب ممكن يكون فيه كربون ويفضل غير عضوي."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u5.l1.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u5.l2",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u5",
+  "sortOrder": 2,
+  "title": {
+   "en": "Formulae and isomers",
+   "ar": "الصيغ والمتشكلات",
+   "arz": "الصيغ والمتشكلات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write a molecular and a structural formula, and draw two isomers of one formula."
+   ],
+   "ar": [
+    "يكتب الصيغة الجزيئية والبنائية ويرسم متشكلين لصيغة واحدة."
+   ],
+   "arz": [
+    "يكتب الصيغة الجزيئية والبنائية ويرسم متشكلين لصيغة واحدة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A molecular formula counts the atoms and says nothing about arrangement; a structural formula shows which atom is bonded to which. Two compounds with the same molecular formula but different arrangements are isomers, and they differ in properties because the bonds differ. Ethanol and dimethyl ether share the formula of two carbons, six hydrogens and one oxygen and behave as different substances.",
+     "ar": "الصيغة الجزيئية تعد الذرات ولا تقول شيئًا عن الترتيب، والصيغة البنائية تبين أي ذرة مرتبطة بأي. والمركبان اللذان لهما الصيغة الجزيئية نفسها وترتيبان مختلفان هما متشكلان، ويختلفان في الخواص لاختلاف الروابط. فالإيثانول وثنائي ميثيل الإيثر يشتركان في صيغة من كربونين وستة هيدروجينات وأكسجين، ويسلكان كيانين مختلفين.",
+     "arz": "الصيغة الجزيئية بتعد الذرات ومبتقولش حاجة عن الترتيب، والصيغة البنائية بتبيّن أنهي ذرة مرتبطة بأنهي. والمركبين اللي ليهم نفس الصيغة الجزيئية وترتيب مختلف هما متشكلين، وبيختلفوا في الخواص لاختلاف الروابط. الإيثانول وثنائي ميثيل الإيثر ليهم نفس الصيغة: كربونين وستة هيدروجين وأكسجين، وكل واحد بيتصرف كحاجة مختلفة."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Take the formula with two carbons, six hydrogens and one oxygen, write two structural formulae for it, and say which property would let you tell the two apart in the laboratory.",
+     "ar": "خذ الصيغة التي فيها كربونان وستة هيدروجينات وأكسجين، واكتب لها صيغتين بنائيتين، وقل أي خاصية تميز بينهما في المعمل.",
+     "arz": "خد الصيغة اللي فيها كربونين وستة هيدروجين وأكسجين، واكتب لها صيغتين بنائيتين، وقول أنهي خاصية تفرّق بينهم في المعمل."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Same formula, different drawing, different substance. Never read a molecular formula as a structure.",
+     "ar": "صيغة واحدة ورسم مختلف ومادة مختلفة. لا تقرأ الصيغة الجزيئية كأنها بنية.",
+     "arz": "صيغة واحدة ورسم مختلف ومادة مختلفة. متقراش الصيغة الجزيئية كأنها بنية."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u5.l2.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u5.l3",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u5",
+  "sortOrder": 3,
+  "title": {
+   "en": "Hydrocarbons and alkanes",
+   "ar": "الهيدروكربونات والألكانات",
+   "arz": "الهيدروكربونات والألكانات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Name a straight-chain alkane and predict its substitution reaction."
+   ],
+   "ar": [
+    "يسمي ألكانًا مستقيم السلسلة ويتنبأ بتفاعل الاستبدال فيه."
+   ],
+   "arz": [
+    "يسمي ألكان مستقيم السلسلة ويتوقع تفاعل الاستبدال فيه."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An alkane holds only single carbon to carbon bonds, so it is saturated and unreactive towards addition. Its reactions are substitutions: a halogen takes the place of a hydrogen in the presence of light, and hydrogen chloride is released. Names follow the count of carbons, from methane for one to decane for ten, and boiling point rises with chain length because the molecules touch over a larger area.",
+     "ar": "لا يحمل الألكان إلا روابط أحادية بين ذرات الكربون، فهو مشبع وغير نشط تجاه الإضافة. وتفاعلاته استبدالية: فيحل الهالوجين محل الهيدروجين في وجود الضوء، وينطلق كلوريد الهيدروجين. وتتبع الأسماء عدد ذرات الكربون، من الميثان لواحد إلى الديكان لعشرة، وترتفع درجة الغليان بطول السلسلة لأن الجزيئات تتلامس على مساحة أكبر.",
+     "arz": "الألكان مفيهوش غير روابط أحادية بين ذرات الكربون، فهو مشبع ومش نشط ناحية الإضافة. وتفاعلاته استبدالية: الهالوجين بيحل محل الهيدروجين في وجود النور، وبيطلع كلوريد الهيدروجين. والأسماء بتتبع عدد ذرات الكربون، من الميثان لواحد للديكان لعشرة، ودرجة الغليان بتعلى بطول السلسلة لأن الجزيئات بتتلامس على مساحة أكبر."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write the substitution of one hydrogen in ethane by chlorine, name both organic products, and say why the reaction needs light.",
+     "ar": "اكتب استبدال هيدروجين واحد في الإيثان بالكلور، وسمِّ الناتجين العضويين، وقل لماذا يحتاج التفاعل ضوءًا.",
+     "arz": "اكتب استبدال هيدروجين واحد في الإيثان بالكلور، وسمّي الناتجين العضويين، وقول ليه التفاعل محتاج نور."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Alkanes substitute, alkenes add. The type of bond decides the type of reaction.",
+     "ar": "الألكانات تستبدل والألكينات تضيف. فنوع الرابطة يحدد نوع التفاعل.",
+     "arz": "الألكانات بتستبدل والألكينات بتضيف. نوع الرابطة بيحدد نوع التفاعل."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u5.l3.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u5.l4",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u5",
+  "sortOrder": 4,
+  "title": {
+   "en": "Alkenes",
+   "ar": "الألكينات",
+   "arz": "الألكينات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain addition across a double bond and name the product of hydrogenation."
+   ],
+   "ar": [
+    "يوضح الإضافة عبر الرابطة المزدوجة ويسمي ناتج الهدرجة."
+   ],
+   "arz": [
+    "يوضّح الإضافة على الرابطة المزدوجة ويسمي ناتج الهدرجة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An alkene carries a carbon to carbon double bond, which is a region of high electron density and the reason alkenes are unsaturated and reactive. Addition opens one of the two bonds and attaches a group to each carbon: hydrogen gives an alkane, bromine water is decolourised, and many molecules join to give a polymer. The decolourising of bromine water is the standard test that separates an alkene from an alkane.",
+     "ar": "يحمل الألكين رابطة مزدوجة بين ذرتي كربون، وهي منطقة كثافة إلكترونية عالية وسبب كون الألكينات غير مشبعة ونشطة. وتفتح الإضافة إحدى الرابطتين وتصل مجموعة بكل كربون: فيعطي الهيدروجين ألكانًا، ويُزيل البروم ماء البروم لونه، وتتحد جزيئات كثيرة فتعطي بوليمرًا. وإزالة لون ماء البروم هي الاختبار المعتاد الذي يفصل الألكين عن الألكان.",
+     "arz": "الألكين فيه رابطة مزدوجة بين ذرتي كربون، وهي منطقة كثافة إلكترونية عالية وسبب إن الألكينات مش مشبعة ونشطة. والإضافة بتفتح واحدة من الرابطتين وبتوصل مجموعة بكل كربون: الهيدروجين بيدي ألكان، وماء البروم بيتشال لونه، وجزيئات كتير بتتحد وبتدي بوليمر. وإزالة لون ماء البروم هي الاختبار المعتاد اللي بيفصل الألكين عن الألكان."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Ethane and ethene are each shaken with bromine water. Say what you see in each tube and explain the difference from the bonds present.",
+     "ar": "يُرج الإيثان والإيثين كل مع ماء البروم. قل ما تراه في كل أنبوبة واشرح الفرق من الروابط الموجودة.",
+     "arz": "الإيثان والإيثين بيتارجوا كل واحد مع ماء البروم. قول بتشوف إيه في كل أنبوبة واشرح الفرق من الروابط الموجودة."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Bromine water is the test, and the alkene is the one that turns it colourless.",
+     "ar": "ماء البروم هو الاختبار، والألكين هو الذي يزيل لونه.",
+     "arz": "ماء البروم هو الاختبار، والألكين هو اللي بيشيل لونه."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u5.l4.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u5.l5",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u5",
+  "sortOrder": 5,
+  "title": {
+   "en": "Alkynes",
+   "ar": "الألكاينات",
+   "arz": "الألكاينات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Compare the addition capacity of a triple bond with a double bond."
+   ],
+   "ar": [
+    "يقارن سعة الإضافة في الرابطة الثلاثية بالمزدوجة."
+   ],
+   "arz": [
+    "يقارن سعة الإضافة في الرابطة التلاتية بالمزدوجة."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An alkyne carries a carbon to carbon triple bond, so it is more unsaturated than an alkene and can take two additions before it is saturated. Ethyne takes two molecules of hydrogen to become ethane, and with hydrogen chloride the first addition gives a chloroalkene. Ethyne burns with a very hot flame in oxygen, which is why it is used in welding.",
+     "ar": "يحمل الألكاين رابطة ثلاثية بين ذرتي كربون، فهو أقل تشبعًا من الألكين ويستطيع أخذ إضافتين قبل أن يشبع. ويأخذ الإيثاين جزيئين من الهيدروجين ليصير إيثانًا، ومع كلوريد الهيدروجين تعطي الإضافة الأولى كلورو ألكين. ويحترق الإيثاين بلهب شديد الحرارة في الأكسجين، ولهذا يُستخدم في اللحام.",
+     "arz": "الألكاين فيه رابطة تلاتية بين ذرتي كربون، فهو أقل تشبع من الألكين ويقدر ياخد إضافتين قبل ما يشبع. الإيثاين بياخد جزيئين هيدروجين ويبقى إيثان، ومع كلوريد الهيدروجين الإضافة الأولى بتدي كلورو ألكين. والإيثاين بيحترق بلهب حرارته عالية في الأكسجين، وعشان كده بيتستخدم في اللحام."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write how many molecules of hydrogen ethyne takes to become ethane, and say what the count tells you about the number of bonds opened.",
+     "ar": "اكتب كم جزيء هيدروجين يأخذه الإيثاين ليصير إيثانًا، وقل ما يخبرك به العدد عن عدد الروابط المفتوحة.",
+     "arz": "اكتب الإيثاين بياخد كام جزيء هيدروجين عشان يبقى إيثان، وقول العدد بيقولك إيه عن عدد الروابط اللي بتتفتح."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Count the bonds, not the atoms. A triple bond takes two additions, a double bond one.",
+     "ar": "اعدد الروابط لا الذرات. فالرابطة الثلاثية تأخذ إضافتين والمزدوجة واحدة.",
+     "arz": "عدّ الروابط مش الذرات. الرابطة التلاتية بتاخد إضافتين والمزدوجة واحدة."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u5.l5.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u5.l6",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u5",
+  "sortOrder": 6,
+  "title": {
+   "en": "Aromatic hydrocarbons and benzene",
+   "ar": "الهيدروكربونات العطرية والبنزين",
+   "arz": "الهيدروكربونات العطرية والبنزين"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain why benzene substitutes rather than adds."
+   ],
+   "ar": [
+    "يوضح لماذا يستبدل البنزين ولا يضيف."
+   ],
+   "arz": [
+    "يوضّح ليه البنزين بيستبدل ومش بيضيف."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "Benzene is a ring of six carbons with its six pi electrons spread over the whole ring rather than fixed in three double bonds. That delocalisation makes the ring unusually stable, so a reagent that would add across a double bond instead takes the place of a hydrogen. Substitution keeps the ring intact, and addition would destroy the stability that the molecule has.",
+     "ar": "البنزين حلقة من ست ذرات كربون إلكتروناتها الست من النوع باي موزعة على الحلقة كلها لا مثبتة في ثلاث روابط مزدوجة. وهذا التمركز اللامركزي يجعل الحلقة شديدة الثبات، فالكاشف الذي كان سيضيف عبر رابطة مزدوجة يحل محل هيدروجين بدلًا من ذلك. فالاستبدال يحفظ الحلقة، والإضافة تهدم الثبات الذي تملكه الجزيء.",
+     "arz": "البنزين حلقة من ست ذرات كربون وإلكتروناتها الست من النوع باي موزعة على الحلقة كلها مش مثبتة في تلات روابط مزدوجة. والتمركز اللامركزي ده بيخلي الحلقة ثابتة جدًا، فالكاشف اللي كان هيضيف على رابطة مزدوجة بيحل محل هيدروجين بدل كده. الاستبدال بيحفظ الحلقة، والإضافة بتهدّ الثبات اللي الجزيء عنده."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write what happens when benzene meets chlorine in sunlight, name the product, and say why no addition product forms.",
+     "ar": "اكتب ما يحدث عندما يلاقي البنزين الكلور في ضوء الشمس، وسمِّ الناتج، وقل لماذا لا يتكون ناتج إضافة.",
+     "arz": "اكتب بيحصل إيه لما البنزين يقابل الكلور في نور الشمس، وسمّي الناتج، وقول ليه مفيش ناتج إضافة بيتكوّن."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Delocalisation is the reason. Where electrons are spread over a ring, the ring prefers to keep them.",
+     "ar": "التمركز اللامركزي هو السبب. فحيث تنتشر الإلكترونات على حلقة تفضل الحلقة الاحتفاظ بها.",
+     "arz": "التمركز اللامركزي هو السبب. لما الإلكترونات تنتشر على حلقة، الحلقة بتفضل تحتفظ بيها."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u5.l6.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u5.l7",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u5",
+  "sortOrder": 7,
+  "title": {
+   "en": "Alcohols and phenols",
+   "ar": "الكحولات والفينولات",
+   "arz": "الكحولات والفينولات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Distinguish a primary alcohol from a phenol by structure and by reaction."
+   ],
+   "ar": [
+    "يفرق بين الكحول الأولي والفينول بالبنية والتفاعل."
+   ],
+   "arz": [
+    "بيفرّق بين الكحول الأولي والفينول بالبنية والتفاعل."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An alcohol carries the hydroxyl group on a saturated carbon; a phenol carries it directly on a benzene ring. That difference changes the chemistry: phenol is acidic enough to dissolve in sodium hydroxide, while ethanol is not, and phenol gives a violet colour with iron three chloride. Alcohols are classified by how many carbons sit on the hydroxyl-bearing carbon: one for primary, two for secondary, three for tertiary.",
+     "ar": "يحمل الكحول مجموعة الهيدروكسيل على كربون مشبع، ويحملها الفينول مباشرة على حلقة بنزين. وهذا الفرق يغير الكيمياء: فالفينول حامضي بما يكفي ليذوب في هيدروكسيد الصوديوم، والإيثانول ليس كذلك، ويعطي الفينول لونًا بنفسجيًا مع كلوريد الحديد الثلاثي. وتُصنف الكحولات بعدد الكربونات المتصلة بكربون الهيدروكسيل: واحد أولي، واثنان ثانوي، وثلاثة ثلاثي.",
+     "arz": "الكحول بيشيل مجموعة الهيدروكسيل على كربون مشبع، والفينول بيشيلها على طول على حلقة بنزين. والفرق ده بيغيّر الكيمياء: الفينول حامضي كفاية يذوب في هيدروكسيد الصوديوم، والإيثانول لأ، والفينول بيدي لون بنفسجي مع كلوريد الحديد التلاتي. والكحولات بتتصنّف بعدد الكربونات على كربون الهيدروكسيل: واحد أولي، واتنين ثانوي، وتلاتة تلاتي."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Give one test that separates ethanol from phenol and say what you would see in each case, then classify propan-2-ol as primary, secondary or tertiary.",
+     "ar": "أعط اختبارًا يفصل الإيثانول عن الفينول وقل ما ستراه في كل حالة، ثم صنف بروبان-2-ول أوليًا أو ثانويًا أو ثلاثيًا.",
+     "arz": "ادي اختبار بيفصل الإيثانول عن الفينول وقول هتشوف إيه في كل حالة، وبعدين صنّف بروبان-2-ول أولي ولا ثانوي ولا تلاتي."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "The position of the hydroxyl group decides the class. On a ring it is a phenol; on a chain it is an alcohol.",
+     "ar": "موضع مجموعة الهيدروكسيل يحدد الصنف. فعلى الحلقة فينول، وعلى السلسلة كحول.",
+     "arz": "مكان مجموعة الهيدروكسيل بيحدد الصنف. على الحلقة فينول، وعلى السلسلة كحول."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u5.l7.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u5.l8",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u5",
+  "sortOrder": 8,
+  "title": {
+   "en": "Carboxylic acids",
+   "ar": "الأحماض الكربوكسيلية",
+   "arz": "الأحماض الكربوكسيلية"
+  },
+  "learningObjectives": {
+   "en": [
+    "Explain the acidity of a carboxylic acid and its reaction with a carbonate."
+   ],
+   "ar": [
+    "يوضح حموضة الحمض الكربوكسيلي وتفاعله مع الكربونات."
+   ],
+   "arz": [
+    "يوضّح حموضة الحمض الكربوكسيلي وتفاعله مع الكربونات."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "A carboxylic acid carries the carboxyl group, a carbon double-bonded to oxygen and single-bonded to a hydroxyl. The group gives up its proton more readily than an alcohol because the resulting ion spreads its charge over two oxygens. With a carbonate it releases carbon dioxide, and with an alcohol it forms an ester, which is the reaction that builds fats and flavourings.",
+     "ar": "يحمل الحمض الكربوكسيلي مجموعة الكربوكسيل: كربون مرتبط بأكسجين برابطة مزدوجة وبمجموعة هيدروكسيل برابطة أحادية. وتفقد المجموعة بروتونها أسهل من الكحول لأن الأيون الناتج يوزع شحنته على أكسجينين. ومع الكربونات يطلق ثاني أكسيد الكربون، ومع الكحول يكوّن أسترًا، وهو التفاعل الذي يبني الدهون والنكهات.",
+     "arz": "الحمض الكربوكسيلي فيه مجموعة الكربوكسيل: كربون مرتبط بأكسجين برابطة مزدوجة وبمجموعة هيدروكسيل برابطة أحادية. والمجموعة بتفقد بروتونها أسهل من الكحول لأن الأيون اللي بيتكوّن بيوزع شحنته على أكسجينين. ومع الكربونات بيطلق ثاني أكسيد الكربون، ومع الكحول بيعمل أستر، وده التفاعل اللي بيبني الدهون والنكهات."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write the reaction of ethanoic acid with sodium carbonate, name the gas released, and say which test confirms that gas.",
+     "ar": "اكتب تفاعل حمض الإيثانويك مع كربونات الصوديوم، وسمِّ الغاز المنطلق، وقل أي اختبار يؤكد ذلك الغاز.",
+     "arz": "اكتب تفاعل حمض الإيثانويك مع كربونات الصوديوم، وسمّي الغاز اللي بيطلع، وقول أنهي اختبار بيأكد الغاز ده."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "A carbonate that fizzes with a compound is evidence of an acid, and limewater confirms the gas.",
+     "ar": "الكربونات التي تُحدث فورانًا مع مركب دليل على حمض، وماء الجير يؤكد الغاز.",
+     "arz": "الكربونات اللي بتعمل فوران مع مركب دليل على حمض، وماء الجير بيأكد الغاز."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u5.l8.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ },
+ {
+  "id": "chemistry.prep3.u5.l9",
+  "subjectId": "chemistry",
+  "gradeId": "secondary-3",
+  "unitId": "chemistry.prep3.u5",
+  "sortOrder": 9,
+  "title": {
+   "en": "Esters",
+   "ar": "الأسترات",
+   "arz": "الأسترات"
+  },
+  "learningObjectives": {
+   "en": [
+    "Write an esterification and its hydrolysis, and name the products of each."
+   ],
+   "ar": [
+    "يكتب الأسترة وحلمأتها ويسمي نواتج كل منهما."
+   ],
+   "arz": [
+    "يكتب الأسترة والتحلل المائي بتاعها ويسمي نواتج كل واحد."
+   ]
+  },
+  "estimatedDurationSeconds": 420,
+  "blocks": [
+   {
+    "id": "b1",
+    "type": "text",
+    "body": {
+     "en": "An ester forms when a carboxylic acid and an alcohol join and lose water, and the reaction is slow unless a little acid is added to catalyse it. The ester is the compound behind most fruit smells and the base of fats and oils when the alcohol is glycerol. Hydrolysis reverses it: with acid it gives the acid and the alcohol back, and with alkali it gives the salt of the acid, which is what soap making is.",
+     "ar": "يتكون الأستر حين يتحد حمض كربوكسيلي وكحول ويفقدا ماءً، والتفاعل بطيء ما لم يُضف قليل من الحمض لحفزه. والأستر هو المركب وراء معظم روائح الفاكهة وأساس الدهون والزيوت حين يكون الكحول جليسرولًا. ويحلله الماء عكسيًا: فمع الحمض يعيد الحمض والكحول، ومع القلوي يعطي ملح الحمض، وهو ما تقوم عليه صناعة الصابون.",
+     "arz": "الأستر بيتكوّن لما حمض كربوكسيلي وكحول يتحدوا ويفقدوا مية، والتفاعل بطيء إلا لو اتضاف شوية حمض يحفزه. والأستر هو المركب ورا معظم ريحة الفاكهة وأساس الدهون والزيوت لما الكحول يكون جليسرول. والتحلل المائي بيعكسه: مع الحمض بيرجع الحمض والكحول، ومع القلوي بيدي ملح الحمض، وده اللي صناعة الصابون قايمة عليه."
+    }
+   },
+   {
+    "id": "b2",
+    "type": "text",
+    "body": {
+     "en": "Write the esterification of ethanoic acid with ethanol, name the ester, then say what alkali hydrolysis of that ester produces.",
+     "ar": "اكتب أسترة حمض الإيثانويك مع الإيثانول، وسمِّ الأستر، ثم قل ما ينتجه التحلل القلوي لذلك الأستر.",
+     "arz": "اكتب أسترة حمض الإيثانويك مع الإيثانول، وسمّي الأستر، وبعدين قول التحلل القلوي للأستر ده بينتج إيه."
+    }
+   },
+   {
+    "id": "b3",
+    "type": "callout",
+    "tone": "tip",
+    "body": {
+     "en": "Esterification loses water and hydrolysis adds it back. Read the direction before you name the products.",
+     "ar": "الأسترة تفقد ماءً والتحلل المائي يعيده. اقرأ الاتجاه قبل أن تسمي النواتج.",
+     "arz": "الأسترة بتفقد مية والتحلل المائي بيرجّعها. اقرا الاتجاه قبل ما تسمي النواتج."
+    }
+   }
+  ],
+  "quizIds": [
+   "chemistry.prep3.u5.l9.quiz"
+  ],
+  "review": {
+   "status": "draft",
+   "reviewerIds": [],
+   "reviewedAt": null
+  }
+ }
 ]

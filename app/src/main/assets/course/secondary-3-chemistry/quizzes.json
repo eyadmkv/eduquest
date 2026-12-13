@@ -1,2242 +1,3362 @@
 [
-  {
-    "id": "chemistry.prep3.u1.l1.quiz",
-    "lessonId": "chemistry.prep3.u1.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
-    },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why does chromium have the configuration 4s1 3d5 rather than 4s2 3d4?",
-          "ar": "لماذا يأخذ الكروم التوزيع 4s1 3d5 بدل 4s2 3d4؟",
-          "arz": "ليه الكروم بياخد التوزيع 4s1 3d5 بدل 4s2 3d4؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because a half-filled d level is more stable",
-              "ar": "لأن نصف امتلاء المستوى d أكثر ثباتًا",
-              "arz": "لأن نص امتلاء المستوى d أكتر ثبات"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because the 4s level cannot hold two electrons",
-              "ar": "لأن المستوى 4s لا يحمل إلكترونين",
-              "arz": "لأن المستوى 4s مش بيشيل إلكترونين"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because chromium has one electron fewer",
-              "ar": "لأن الكروم أقل بإلكترون واحد",
-              "arz": "لأن الكروم أقل بإلكترون واحد"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Half-filled and filled d levels carry extra exchange stability.",
-          "ar": "نصف الامتلاء والامتلاء الكامل للمستوى d يحملان ثباتًا إضافيًا.",
-          "arz": "نص الامتلاء والامتلاء الكامل للمستوى d فيهم ثبات زيادة."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What is the oxidation state of manganese in the permanganate ion?",
-          "ar": "ما حالة التأكسد للمنجنيز في أيون البرمنجنات؟",
-          "arz": "حالة التأكسد للمنجنيز في أيون البرمنجنات كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Plus seven",
-              "ar": "‎+٧",
-              "arz": "‎+٧"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Plus two",
-              "ar": "‎+٢",
-              "arz": "‎+٢"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Plus four",
-              "ar": "‎+٤",
-              "arz": "‎+٤"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Four oxygens carry minus eight and the ion carries minus one, so the manganese must carry plus seven. Plus four is the state in manganese dioxide, a different compound.",
-          "ar": "أربع ذرات أكسجين تحمل −٨ والأيون يحمل −١، فلا بد أن يحمل المنجنيز +٧. والحالة +٤ هي حالة ثاني أكسيد المنجنيز، وهو مركب آخر.",
-          "arz": "أربع ذرات أكسجين شايلة −٨ والأيون شايل −١، فلازم المنجنيز يشيل +٧. والحالة +٤ دي حالة ثاني أكسيد المنجنيز، وهو مركب تاني."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why does copper take one electron into the d level rather than filling the outer level?",
-          "ar": "لماذا يأخذ النحاس إلكترونًا واحدًا في المستوى الفرعي بدلًا من ملء المستوى الخارجي؟",
-          "arz": "ليه النحاس بياخد إلكترون واحد في المستوى الفرعي بدل ما يملأ المستوى الخارجي؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because a filled d level is more stable than a filled outer level",
-              "ar": "لأن المستوى الفرعي الممتلئ أكثر استقرارًا من المستوى الخارجي الممتلئ",
-              "arz": "لأن المستوى الفرعي المملي أكتر استقرار من المستوى الخارجي المملي"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because copper has only one electron to place",
-              "ar": "لأن النحاس لديه إلكترون واحد فقط يضعه",
-              "arz": "لأن النحاس عنده إلكترون واحد بس يحطه"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because the outer level cannot hold two electrons",
-              "ar": "لأن المستوى الخارجي لا يستوعب إلكترونين",
-              "arz": "لأن المستوى الخارجي ما بيستوعبش إلكترونين"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The exception is explained by the extra stability of a filled d level, just as chromium gains it from a half-filled one. The outer level can hold two electrons, so the third answer is wrong.",
-          "ar": "يُفسَّر الشذوذ بالاستقرار الإضافي للمستوى الفرعي الممتلئ، كما يكسبه الكروم من المستوى النصف ممتلئ. والمستوى الخارجي يستوعب إلكترونين، فالإجابة الثالثة خطأ.",
-          "arz": "الشذوذ بيتفسر بالاستقرار الزيادة للمستوى الفرعي المملي، زي ما الكروم بيكسبه من المستوى النص مملي. والمستوى الخارجي بيستوعب إلكترونين، فالإجابة التالتة غلط."
-        }
-      }
-    ]
+ {
+  "id": "chemistry.prep3.u1.l1.quiz",
+  "lessonId": "chemistry.prep3.u1.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u1.l2.quiz",
-    "lessonId": "chemistry.prep3.u1.l2",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which subshell fills across the first transition series?",
+     "ar": "أي مستوى فرعي يمتلئ عبر السلسلة الانتقالية الأولى؟",
+     "arz": "أنهي مستوى فرعي بيتملى عبر السلسلة الانتقالية الأولى؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why are ions with a d10 configuration colourless?",
-          "ar": "لماذا تكون الأيونات ذات التوزيع d10 عديمة اللون؟",
-          "arz": "ليه الأيونات اللي توزيعها d10 بتبقى من غير لون؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because they contain no electrons",
-              "ar": "لأنها لا تحتوي إلكترونات",
-              "arz": "لأنها مافيهاش إلكترونات"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because they are always paramagnetic",
-              "ar": "لأنها بارامغناطيسية دائمًا",
-              "arz": "لأنها بارامغناطيسية دايمًا"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because no electron can move between d levels within that filled set",
-              "ar": "لأنه لا يمكن لإلكترون أن ينتقل بين مستويات d في هذا المستوى الممتلئ",
-              "arz": "لأن مفيش إلكترون يقدر ينتقل بين مستويات d في المستوى الممتلئ ده"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "c"
-        ],
-        "explanation": {
-          "en": "Colour needs a partly filled d level to allow a d to d transition.",
-          "ar": "اللون يحتاج مستوى d ممتلئًا جزئيًا يتيح انتقالًا بين مستويات d.",
-          "arz": "اللون محتاج مستوى d ممتلئ جزئيًا يسمح بانتقال بين مستويات d."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which of these ions is colourless?",
-          "ar": "أي من هذه الأيونات عديم اللون؟",
-          "arz": "أنهي واحد من الأيونات دي عديم اللون؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The zinc ion, because its d level is full",
-              "ar": "أيون الزنك، لأن مستواه الفرعي ممتلئ",
-              "arz": "أيون الزنك، لأن مستواه الفرعي مملي"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The copper two plus ion, because it has one unpaired electron",
-              "ar": "أيون النحاس الثنائي، لأن لديه إلكترونًا غير مزدوج",
-              "arz": "أيون النحاس الثنائي، لأن عنده إلكترون مش مزدوج"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The iron three plus ion, because it has five unpaired electrons",
-              "ar": "أيون الحديد الثلاثي، لأن لديه خمسة إلكترونات غير مزدوجة",
-              "arz": "أيون الحديد التلاتي، لأن عنده خمسة إلكترونات مش مزدوجة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Colour needs an electron that can move between split d levels, and a full d level offers none, so the zinc ion is colourless. The other two have partly filled levels and are coloured.",
-          "ar": "اللون يحتاج إلكترونًا ينتقل بين مستويات فرعية متشطرة، والمستوى الممتلئ لا يعطي ذلك، فأيون الزنك عديم اللون. والآخران مستواهما ممتلئ جزئيًا ولهما لون.",
-          "arz": "اللون محتاج إلكترون يقدر ينتقل بين مستويات فرعية متشطرة، والمستوى المملي ما بيديش كده، فأيون الزنك عديم اللون. والاتنين التانيين مستواهم مملي جزئيًا ولهم لون."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What makes a substance paramagnetic?",
-          "ar": "ما الذي يجعل المادة بارامغناطيسية؟",
-          "arz": "إيه اللي بيخلي المادة بارامغناطيسية؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Unpaired electrons whose magnetic effects add up",
-              "ar": "إلكترونات غير مزدوجة تتجمع آثارها المغناطيسية",
-              "arz": "إلكترونات مش مزدوجة آثارها المغناطيسية بتتجمع"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "A full d level",
-              "ar": "مستوى فرعي ممتلئ",
-              "arz": "مستوى فرعي مملي"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The presence of a metal ion of any kind",
-              "ar": "وجود أيون فلزي من أي نوع",
-              "arz": "وجود أيون فلزي من أي نوع"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Paramagnetism comes from unpaired electrons, and a substance is strongly so when their effects line up. A full level leaves no unpaired electron, so it is not the cause.",
-          "ar": "البارامغناطيسية تأتي من الإلكترونات غير المزدوجة، وتقوى عندما تصطف آثارها. والمستوى الممتلئ لا يترك إلكترونًا غير مزدوج، فهو ليس السبب.",
-          "arz": "البارامغناطيسية بتيجي من الإلكترونات المش مزدوجة، وبتقوى لما آثارها تصطف. والمستوى المملي ما بيسيبش إلكترون مش مزدوج، فهو مش السبب."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "3d",
+       "ar": "3d",
+       "arz": "3d"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "4p",
+       "ar": "4p",
+       "arz": "4p"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "4s",
+       "ar": "4s",
+       "arz": "4s"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The 3d subshell fills while 4s stays at two.",
+     "ar": "يمتلئ المستوى 3d ويبقى 4s بإلكترونين.",
+     "arz": "3d بيتملى و4s بيفضل بإلكترونين."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Scandium has one 3d electron and zinc has ten. Which statement follows?",
+     "ar": "للسكانديوم إلكترون واحد في 3d وللزنك عشرة. أي عبارة تتبع ذلك؟",
+     "arz": "السكانديوم عنده إلكترون واحد في 3d والزنك عنده عشرة. أنهي عبارة بتتبع كده؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Zinc 3d is full, so it is not a typical transition element",
+       "ar": "مستوى 3d في الزنك ممتلئ، فهو ليس عنصرًا انتقاليًا معتادًا",
+       "arz": "3d في الزنك ممتلي، فهو مش عنصر انتقالي معتاد"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Scandium has the full subshell",
+       "ar": "السكانديوم مستواه ممتلئ",
+       "arz": "السكانديوم مستواه ممتلي"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Both have the same ion charge",
+       "ar": "لكليهما الشحنة نفسها في الأيون",
+       "arz": "الاتنين ليهم نفس شحنة الأيون"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A full 3d subshell removes the partly filled level that gives transition behaviour.",
+     "ar": "امتلاء 3d يزيل المستوى الناقص الذي يمنح السلوك الانتقالي.",
+     "arz": "امتلال 3d بيشيل المستوى الناقص اللي بيدي السلوك الانتقالي."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: the transition elements are the metals of period four. What is the slip?",
+     "ar": "يكتب طالب: العناصر الانتقالية هي فلزات الدورة الرابعة. أين الخطأ؟",
+     "arz": "طالب كتب: العناصر الانتقالية هي فلزات الدورة الرابعة. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Potassium and calcium are period four metals and are not transition elements",
+       "ar": "البوتاسيوم والكالسيوم فلزان في الدورة الرابعة وليسا انتقاليين",
+       "arz": "البوتاسيوم والكالسيوم فلزين في الدورة الرابعة ومش انتقاليين"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Transition elements are not metals",
+       "ar": "العناصر الانتقالية ليست فلزات",
+       "arz": "العناصر الانتقالية مش فلزات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Period four has ten elements",
+       "ar": "الدورة الرابعة فيها عشرة عناصر",
+       "arz": "الدورة الرابعة فيها عشرة عناصر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The series starts at scandium, so the two metals before it are outside it.",
+     "ar": "تبدأ السلسلة بالسكانديوم، فالفلزان قبله خارجها.",
+     "arz": "السلسلة بتبدأ بالسكانديوم، فالفلزين اللي قبله برّاها."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u1.l2.quiz",
+  "lessonId": "chemistry.prep3.u1.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u2.l1.quiz",
-    "lessonId": "chemistry.prep3.u2.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which property is explained by a partly filled d level?",
+     "ar": "أي خاصية يفسرها المستوى d الناقص؟",
+     "arz": "أنهي خاصية بيفسّرها المستوى d الناقص؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why does a qualitative scheme need more than one test?",
-          "ar": "لماذا يحتاج مخطط التحليل النوعي أكثر من اختبار؟",
-          "arz": "ليه مخطط التحليل النوعي محتاج أكتر من اختبار؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because colours cannot be seen",
-              "ar": "لأن الألوان لا تُرى",
-              "arz": "لأن الألوان مش بتتشاف"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because one sign may fit several ions, so a confirmatory test is needed",
-              "ar": "لأن العلامة الواحدة قد تناسب عدة أيونات فيلزم اختبار تأكيدي",
-              "arz": "لأن العلامة الواحدة ممكن تناسب كذا أيون فلازم اختبار تأكيدي"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because each test destroys the sample",
-              "ar": "لأن كل اختبار يتلف العينة",
-              "arz": "لأن كل اختبار بيبوّظ العينة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "b"
-        ],
-        "explanation": {
-          "en": "One sign is not unique, so tests narrow and then confirm.",
-          "ar": "العلامة الواحدة غير قاطعة، فالاختبارات تضيق ثم تؤكد.",
-          "arz": "العلامة الواحدة مش قاطعة، فالاختبارات بتضيّق وبعدين تأكد."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why does a qualitative scheme use several tests on the same sample?",
-          "ar": "لماذا يستخدم المخطط النوعي عدة اختبارات على العينة نفسها؟",
-          "arz": "ليه المخطط النوعي بيستخدم كذا اختبار على نفس العينة؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because each test narrows the possibilities and a single sign can be shared by more than one substance",
-              "ar": "لأن كل اختبار يضيق الاحتمالات وقد تشترك أكثر من مادة في علامة واحدة",
-              "arz": "لأن كل اختبار بيضيق الاحتمالات وممكن أكتر من مادة تشترك في علامة واحدة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because one test gives a different answer each time",
-              "ar": "لأن الاختبار الواحد يعطي إجابة مختلفة كل مرة",
-              "arz": "لأن الاختبار الواحد بيدي إجابة مختلفة كل مرة"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because the tests must be repeated to use up the sample",
-              "ar": "لأن الاختبارات تُكرر لاستهلاك العينة",
-              "arz": "لأن الاختبارات بتتكرر عشان تستهلك العينة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "A precipitate colour or a gas can belong to more than one substance, so the tests are combined until only one possibility is left. Repetition for its own sake is not the reason.",
-          "ar": "قد ينتمي لون الراسب أو الغاز إلى أكثر من مادة، فتُجمع الاختبارات حتى تبقى إمكانية واحدة. والتكرار لذاته ليس السبب.",
-          "arz": "لون الراسب أو الغاز ممكن يخص أكتر من مادة، فبتتجمع الاختبارات لحد ما تفضل إمكانية واحدة. والتكرار لذاته مش السبب."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What does a positive qualitative test tell you?",
-          "ar": "ماذا يخبرك الاختبار النوعي الإيجابي؟",
-          "arz": "الاختبار النوعي الموجب بيقولك إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "That the substance is present, not how much of it there is",
-              "ar": "أن المادة موجودة، لا كميتها",
-              "arz": "إن المادة موجودة، مش كميتها"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Both the substance and its exact amount",
-              "ar": "المادة وكميتها الدقيقة معًا",
-              "arz": "المادة وكميتها الدقيقة مع بعض"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The mass of the sample",
-              "ar": "كتلة العينة",
-              "arz": "كتلة العينة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Qualitative analysis answers which substances are present, and the amount belongs to quantitative analysis. That separation is the point of the two units.",
-          "ar": "التحليل النوعي يجيب عن أي المواد موجودة، والكمية تخص التحليل الكمي. وهذا الفصل هو مقصد الوحدتين.",
-          "arz": "التحليل النوعي بيجاوب عن أنهي مواد موجودة، والكمية بتخص التحليل الكمي. والفصل ده هو مقصد الوحدتين."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Coloured ions",
+       "ar": "أيونات ملونة",
+       "arz": "أيونات ملوّنة"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "A fixed oxidation state",
+       "ar": "حالة تأكسد ثابتة",
+       "arz": "حالة تأكسد ثابتة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Colourlessness in every compound",
+       "ar": "عدم اللون في كل مركب",
+       "arz": "مفيش لون في كل مركب"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Colour comes from electron transitions inside a partly filled d level.",
+     "ar": "اللون ينبع من انتقالات إلكترونية داخل مستوى d ناقص.",
+     "arz": "اللون بيجي من انتقالات إلكترونية جوه مستوى d ناقص."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Zinc two-plus is colourless. What is the reason?",
+     "ar": "أيون الزنك الثنائي بلا لون. ما السبب؟",
+     "arz": "أيون الزنك الثنائي ملوّنش. السبب إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Its 3d level is full, so no d electron can move",
+       "ar": "مستواه 3d ممتلئ فلا يستطيع إلكترون d الانتقال",
+       "arz": "مستواه 3d ممتلي فمفيش إلكترون d يقدر ينتقل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It has no electrons",
+       "ar": "ليس فيه إلكترونات",
+       "arz": "مفيش فيه إلكترونات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It is not a metal",
+       "ar": "ليس فلزًا",
+       "arz": "مش فلز"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A full subshell leaves no vacancy for the transition that produces colour.",
+     "ar": "المستوى الممتلئ لا يترك فراغًا للانتقال الذي ينتج اللون.",
+     "arz": "المستوى الممتلي مبيسيبش فراغ للانتقال اللي بينتج اللون."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: transition metals are catalysts because they are hard. What is the slip?",
+     "ar": "يكتب طالب: الفلزات الانتقالية عوامل حفز لأنها صلبة. أين الخطأ؟",
+     "arz": "طالب كتب: الفلزات الانتقالية عوامل حفز لأنها صلبة. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Catalysis comes from the surface holding reactants, not from hardness",
+       "ar": "الحفز ينبع من تثبيت السطح للمتفاعلات لا من الصلابة",
+       "arz": "الحفز بيجي من تثبيت السطح للمتفاعلات مش من الصلابة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Hardness prevents catalysis",
+       "ar": "الصلابة تمنع الحفز",
+       "arz": "الصلابة بتمنع الحفز"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "They are not catalysts",
+       "ar": "ليست عوامل حفز",
+       "arz": "مش عوامل حفز"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The mechanism is surface adsorption and variable oxidation states, not mechanical hardness.",
+     "ar": "الميكانيزم امتزاز سطحي وحالات تأكسد متغيرة لا صلابة ميكانيكية.",
+     "arz": "الميكانيزم امتزاز على السطح وحالات تأكسد متغيرة مش صلابة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u1.l3.quiz",
+  "lessonId": "chemistry.prep3.u1.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u2.l2.quiz",
-    "lessonId": "chemistry.prep3.u2.l2",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which gas reduces the iron ore in the furnace?",
+     "ar": "أي غاز يختزل خام الحديد في الفرن؟",
+     "arz": "أنهي غاز بيختزل خام الحديد في الفرن؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why must the precipitate be washed and dried before weighing?",
-          "ar": "لماذا يجب غسل الراسب وتجفيفه قبل الوزن؟",
-          "arz": "ليه لازم الراسب يتغسل ويتجفف قبل الوزن؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "So its mass is only the compound, without soluble impurities or water",
-              "ar": "لتكون كتلته للمركب وحده دون شوائب ذائبة أو ماء",
-              "arz": "عشان كتلته تبقى للمركب لوحده من غير شوايب ذايبة أو مية"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "To make it dissolve again",
-              "ar": "لإذابته مرة أخرى",
-              "arz": "عشان يدوب تاني"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "To change its formula",
-              "ar": "لتغيير صيغته",
-              "arz": "عشان صيغته تتغير"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Impurities and water would be weighed as if they were the compound.",
-          "ar": "الشوائب والماء ستُوزن كأنها من المركب.",
-          "arz": "الشوايب والمية هيتوزنوا كأنهم من المركب."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why is the precipitate washed before it is dried and weighed?",
-          "ar": "لماذا يُغسل الراسب قبل تجفيفه ووزنه؟",
-          "arz": "ليه الراسب بيتغسل قبل ما يتجفف ويتوزن؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "To remove soluble impurities that would add to the weighed mass",
-              "ar": "لإزالة الشوائب الذائبة التي تضيف إلى الكتلة الموزونة",
-              "arz": "عشان نشيل الشوايب الذايبة اللي بتضيف للكتلة الموزونة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "To make the precipitate dissolve again",
-              "ar": "لإذابة الراسب مرة أخرى",
-              "arz": "عشان الراسب يدوب تاني"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "To change its formula",
-              "ar": "لتغيير صيغته",
-              "arz": "عشان صيغته تتغير"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Any soluble material left in the precipitate is weighed with it and inflates the result, so washing removes it. Washing must not dissolve the precipitate itself.",
-          "ar": "أي مادة ذائبة تبقى في الراسب تُوزن معه فتضخم النتيجة، فالغسل يزيلها. ولا يجوز أن يذيب الغسل الراسب نفسه.",
-          "arz": "أي مادة ذايبة تفضل في الراسب بتتوزن معاه فبتكبر النتيجة، فالغسل بيشيلها. وما ينفعش الغسل يديب الراسب نفسه."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What happens to the calculated amount if the precipitate is weighed wet?",
-          "ar": "ماذا يحدث للكمية المحسوبة إذا وُزن الراسب مبللًا؟",
-          "arz": "الكمية المحسوبة بيحصل لها إيه لو الراسب اتوزن مبلول؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "It comes out too large, because the water is counted as precipitate",
-              "ar": "تأتي أكبر من الحقيقة، لأن الماء يُحسب راسبًا",
-              "arz": "بتطلع أكبر من الحقيقة، لأن الميه بتتحسب راسب"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "It comes out too small, because water evaporates",
-              "ar": "تأتي أصغر من الحقيقة، لأن الماء يتبخر",
-              "arz": "بتطلع أصغر من الحقيقة، لأن الميه بتتبخر"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "It does not change, because water has no mass",
-              "ar": "لا تتغير، لأن الماء بلا كتلة",
-              "arz": "ما بتتغيرش، لأن الميه من غير كتلة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The balance measures the precipitate plus the water, so the mass and the amount derived from it are both too large. Drying to constant mass is what prevents this.",
-          "ar": "الميزان يقيس الراسب مع الماء، فتكون الكتلة والكمية المشتقة منها أكبر من الحقيقة. والتجفيف إلى كتلة ثابتة هو ما يمنع ذلك.",
-          "arz": "الميزان بيقيس الراسب مع الميه، فالكتلة والكمية المشتقة منها بتطلع أكبر من الحقيقة. والتجفيف لكتلة ثابتة هو اللي بيمنع ده."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Carbon monoxide",
+       "ar": "أول أكسيد الكربون",
+       "arz": "أول أكسيد الكربون"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Carbon dioxide",
+       "ar": "ثاني أكسيد الكربون",
+       "arz": "ثاني أكسيد الكربون"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Nitrogen",
+       "ar": "النيتروجين",
+       "arz": "النيتروجين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Coke burns to carbon monoxide, and that is the reducing agent.",
+     "ar": "يحترق الفحم إلى أول أكسيد الكربون، وهو العامل المختزل.",
+     "arz": "الفحم بيحترق لأول أكسيد الكربون، وهو العامل المختزل."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "The ore carries silica. Which input removes it, and as what?",
+     "ar": "يحمل الخام سيليكا. أي مدخل يزيلها، وفي صورة ماذا؟",
+     "arz": "الخام فيه سيليكا. أنهي مدخل بيشيلها، وفي صورة إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Limestone, as slag",
+       "ar": "الحجر الجيري، في صورة خبث",
+       "arz": "الحجر الجيري، في صورة خبث"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Coke, as carbon dioxide",
+       "ar": "الفحم، في صورة ثاني أكسيد الكربون",
+       "arz": "الفحم، في صورة ثاني أكسيد الكربون"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Hot air, as nitrogen",
+       "ar": "الهواء الساخن، في صورة نيتروجين",
+       "arz": "الهوا السخن، في صورة نيتروجين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Lime from limestone combines with silica to form slag.",
+     "ar": "الجير الناتج من الحجر الجيري يتحد مع السيليكا مكونًا خبثًا.",
+     "arz": "الجير اللي من الحجر الجيري بيتحد مع السيليكا ويعمل خبث."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: the slag sinks because it is heavier. What is the slip?",
+     "ar": "يكتب طالب: يغوص الخبث لأنه أثقل. أين الخطأ؟",
+     "arz": "طالب كتب: الخبث بيغوص لأنه أتقل. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Slag is less dense than molten iron and floats on it",
+       "ar": "كثافة الخبث أقل من الحديد المنصهر فيطفو عليه",
+       "arz": "كثافة الخبث أقل من الحديد المنصهر فبيطفو عليه"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Slag is a gas",
+       "ar": "الخبث غاز",
+       "arz": "الخبث غاز"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Slag does not form in the furnace",
+       "ar": "الخبث لا يتكون في الفرن",
+       "arz": "الخبث مش بيتكوّن في الفرن"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The two products separate by density, and the slag is the upper layer.",
+     "ar": "ينفصل المنتجان بالكثافة، والخبث هو الطبقة العليا.",
+     "arz": "المنتجين بينفصلوا بالكثافة، والخبث هو الطبقة اللي فوق."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u1.l4.quiz",
+  "lessonId": "chemistry.prep3.u1.l4",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u2.l3.quiz",
-    "lessonId": "chemistry.prep3.u2.l3",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Carbon in steel forms which kind of alloy?",
+     "ar": "الكربون في الصلب يكون أي نوع من السبائك؟",
+     "arz": "الكربون في الصلب بيعمل أنهي نوع من السبائك؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which reagent distinguishes a chloride from a bromide?",
-          "ar": "أي كاشف يفرق بين الكلوريد والبروميد؟",
-          "arz": "أنهي كاشف بيفرق بين الكلوريد والبروميد؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Sodium hydroxide alone",
-              "ar": "هيدروكسيد الصوديوم وحده",
-              "arz": "هيدروكسيد الصوديوم لوحده"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Litmus paper alone",
-              "ar": "ورق عباد الشمس وحده",
-              "arz": "ورق عباد الشمس لوحده"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Silver nitrate followed by ammonia solution",
-              "ar": "نترات الفضة ثم محلول الأمونيا",
-              "arz": "نترات الفضة وبعدها محلول الأمونيا"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "c"
-        ],
-        "explanation": {
-          "en": "Both give silver halides, but they differ in colour and in solubility in ammonia.",
-          "ar": "كلاهما يعطي هاليدات فضة تختلف لونا وذوبانا في الأمونيا.",
-          "arz": "الاتنين بيدوا هاليدات فضة بتختلف في اللون والذوبان في الأمونيا."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A gas given off by a salt turns limewater milky. Which anion does this indicate?",
-          "ar": "غاز ينطلق من ملح فيعكر ماء الجير. أي أيون يدل عليه ذلك؟",
-          "arz": "غاز بيطلع من ملح فبيعكّر مية الجير. ده بيدل على أنهي أيون؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The carbonate ion",
-              "ar": "أيون الكربونات",
-              "arz": "أيون الكربونات"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The chloride ion",
-              "ar": "أيون الكلوريد",
-              "arz": "أيون الكلوريد"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The sulphate ion",
-              "ar": "أيون الكبريتات",
-              "arz": "أيون الكبريتات"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Carbonates release carbon dioxide, and carbon dioxide turns limewater milky. Chlorides give a precipitate with silver nitrate and sulphates with barium chloride, neither of which is a gas test.",
-          "ar": "الكربونات تطلق ثاني أكسيد الكربون، وثاني أكسيد الكربون يعكر ماء الجير. والكلوريدات تعطي راسبًا مع نترات الفضة والكبريتات مع كلوريد الباريوم، وليس أي منهما اختبار غاز.",
-          "arz": "الكربونات بتطلق ثاني أكسيد الكربون، وثاني أكسيد الكربون بيعكّر مية الجير. والكلوريدات بتدي راسب مع نترات الفضة والكبريتات مع كلوريد الباريوم، ومفيش واحد فيهم اختبار غاز."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which reagent distinguishes a chloride from a bromide?",
-          "ar": "أي كاشف يفرّق بين الكلوريد والبروميد؟",
-          "arz": "أنهي كاشف بيفرّق بين الكلوريد والبروميد؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Silver nitrate followed by dilute ammonia, because the two precipitates differ in how easily they dissolve",
-              "ar": "نترات الفضة ثم الأمونيا المخففة، لأن الراسبين يختلفان في سهولة ذوبانهما",
-              "arz": "نترات الفضة وبعدها الأمونيا المخففة، لأن الراسبين بيختلفوا في سهولة ذوبانهم"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Limewater, because it turns milky with one of them",
-              "ar": "ماء الجير، لأنه يعكر مع أحدهما",
-              "arz": "مية الجير، لأنها بتعكّر مع واحد منهم"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Litmus paper alone, because the two have different colours",
-              "ar": "ورق عباد الشمس وحده، لأن اللونين مختلفان",
-              "arz": "ورق عباد الشمس لوحده، لأن اللونين مختلفين"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Both halides give a precipitate with silver nitrate, and the difference appears in the ammonia that dissolves the chloride precipitate easily and the bromide one only in concentrated ammonia. Limewater and litmus do not separate halides.",
-          "ar": "كلاهما يعطي راسبًا مع نترات الفضة، ويظهر الفرق في الأمونيا التي تذيب راسب الكلوريد بسهولة وراسب البروميد في الأمونيا المركزة فقط. وماء الجير وعباد الشمس لا يفصلان الهاليدات.",
-          "arz": "الاتنين بيدوا راسب مع نترات الفضة، والفرق بيظهر في الأمونيا اللي بتديب راسب الكلوريد بسهولة وراسب البروميد في الأمونيا المركزة بس. ومية الجير وعباد الشمس ما بيفصلوش الهاليدات."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Interstitial",
+       "ar": "بينية",
+       "arz": "بينية"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Substitutional",
+       "ar": "استبدالية",
+       "arz": "استبدالية"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A compound with a fixed formula",
+       "ar": "مركبًا بصيغة ثابتة",
+       "arz": "مركب بصيغة ثابتة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Carbon atoms are small enough to sit in the gaps between iron atoms.",
+     "ar": "ذرات الكربون صغيرة بما يكفي للاستقرار في الفراغات بين ذرات الحديد.",
+     "arz": "ذرات الكربون صغيرة كفاية تقعد في الفراغات بين ذرات الحديد."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Two metals of very different atomic size are melted together. What is likely?",
+     "ar": "يُصهر فلزان مختلفان كثيرًا في الحجم معًا. ما المرجح؟",
+     "arz": "فلزين مختلفين كتير في الحجم بيتصهروا مع بعض. المتوقع إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Substitution is unlikely, so a substitutional alloy does not form easily",
+       "ar": "الاستبدال غير مرجح، فلا تتكون سبيكة استبدالية بسهولة",
+       "arz": "الاستبدال مش متوقع، فسبيكة استبدالية مش بتتكوّن بسهولة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The alloy will be softer than both",
+       "ar": "السبيكة ستكون أطرى من كليهما",
+       "arz": "السبيكة هتبقى أطرى من الاتنين"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "They cannot be melted",
+       "ar": "لا يمكن صهرهما",
+       "arz": "مش ينفع يتصهروا"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Substitution needs similar size, which is why the rule is stated in the lesson.",
+     "ar": "الاستبدال يحتاج تقارب الحجم، ولهذا تُذكر القاعدة في الدرس.",
+     "arz": "الاستبدال محتاج تقارب الحجم، وعشان كده القاعدة متذكورة في الدرس."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: an alloy is a metal with a higher melting point. What is the slip?",
+     "ar": "يكتب طالب: السبيكة فلز له درجة انصهار أعلى. أين الخطأ؟",
+     "arz": "طالب كتب: السبيكة فلز درجة انصهاره أعلى. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "An alloy is a mixture of a metal with another element, not a melting point",
+       "ar": "السبيكة خليط من فلز وعنصر آخر لا درجة انصهار",
+       "arz": "السبيكة خليط من فلز وعنصر تاني مش درجة انصهار"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Alloys never melt",
+       "ar": "السبائك لا تنصهر أبدًا",
+       "arz": "السبائك عمرها ما بتنصهر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Metals cannot be mixed",
+       "ar": "الفلزات لا تخلط",
+       "arz": "الفلزات مش بتتخلط"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The definition is about composition; melting point is only a consequence.",
+     "ar": "التعريف عن التركيب، ودرجة الانصهار نتيجة فقط.",
+     "arz": "التعريف عن التركيب، ودرجة الانصهار نتيجة بس."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u1.l5.quiz",
+  "lessonId": "chemistry.prep3.u1.l5",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u2.l4.quiz",
-    "lessonId": "chemistry.prep3.u2.l4",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which colour belongs to an iron three salt in solution?",
+     "ar": "أي لون يخص ملح حديد ثلاثي في المحلول؟",
+     "arz": "أنهي لون يخص ملح حديد تلاتي في المحلول؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why is phenolphthalein preferred for a weak acid with a strong base?",
-          "ar": "لماذا يفضل الفينولفثالين مع حمض ضعيف وقاعدة قوية؟",
-          "arz": "ليه بنفضل الفينولفثالين مع حمض ضعيف وقاعدة قوية؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because it reacts with the acid",
-              "ar": "لأنه يتفاعل مع الحمض",
-              "arz": "لأنه بيتفاعل مع الحمض"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because it changes colour in the alkaline range of the equivalence point",
-              "ar": "لأنه يتغير لونه في المدى القلوي لنقطة التكافؤ",
-              "arz": "لأنه بيتغير لونه في المدى القلوي لنقطة التكافؤ"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because it is colourless in acid",
-              "ar": "لأنه عديم اللون في الحمض",
-              "arz": "لأنه من غير لون في الحمض"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "b"
-        ],
-        "explanation": {
-          "en": "The indicator must change within the pH of the equivalence point.",
-          "ar": "يجب أن يتغير الدليل داخل الأس الهيدروجيني لنقطة التكافؤ.",
-          "arz": "الدليل لازم يتغير جوه الأس الهيدروجيني لنقطة التكافؤ."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which indicator suits a titration of a strong acid with a weak base?",
-          "ar": "أي دليل يناسب معايرة حمض قوي مع قاعدة ضعيفة؟",
-          "arz": "أنهي دليل يناسب معايرة حمض قوي مع قاعدة ضعيفة؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Methyl orange, because the equivalence point is acidic",
-              "ar": "الميثيل البرتقالي، لأن نقطة التكافؤ حمضية",
-              "arz": "الميثيل البرتقالي، لأن نقطة التكافؤ حمضية"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Phenolphthalein, because the equivalence point is basic",
-              "ar": "الفينولفثالين، لأن نقطة التكافؤ قاعدية",
-              "arz": "الفينولفثالين، لأن نقطة التكافؤ قاعدية"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Either of them, because the equivalence point is neutral",
-              "ar": "أي منهما، لأن نقطة التكافؤ متعادلة",
-              "arz": "أي واحد فيهم، لأن نقطة التكافؤ متعادلة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The salt of a strong acid and a weak base is acidic at the equivalence point, so the indicator must change in the acidic range, which methyl orange does. Phenolphthalein changes in the basic range.",
-          "ar": "ملح الحمض القوي والقاعدة الضعيفة حمضي عند نقطة التكافؤ، فيجب أن يتغير الدليل في المدى الحمضي، وهو ما يفعله الميثيل البرتقالي. والفينولفثالين يتغير في المدى القاعدي.",
-          "arz": "ملح الحمض القوي والقاعدة الضعيفة حمضي عند نقطة التكافؤ، فلازم الدليل يتغير في المدى الحمضي، وده اللي بيعمله الميثيل البرتقالي. والفينولفثالين بيتغير في المدى القاعدي."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What decides the choice of indicator in a titration?",
-          "ar": "ما الذي يحكم اختيار الدليل في المعايرة؟",
-          "arz": "إيه اللي بيحكم اختيار الدليل في المعايرة؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The pH range in which it changes compared with the pH of the equivalence point",
-              "ar": "مدى الأس الهيدروجيني الذي يتغير فيه مقارنًا بأس نقطة التكافؤ",
-              "arz": "مدى الأس الهيدروجيني اللي بيتغير فيه مقارنة بأس نقطة التكافؤ"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Its colour, so that the change is easy to see",
-              "ar": "لونه، حتى يكون التغير سهل الرؤية",
-              "arz": "لونه، عشان التغير يبان بسهولة"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Its price and availability",
-              "ar": "سعره وتوفره",
-              "arz": "سعره وتوفره"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The indicator must change within the pH jump at the equivalence point, so its range is matched to that pH. A clear colour helps the eye but does not decide correctness.",
-          "ar": "يجب أن يتغير الدليل داخل القفزة في الأس الهيدروجيني عند نقطة التكافؤ، فيُطابق مداه مع ذلك الأس. ووضوح اللون يعين العين لكنه لا يحكم الصحة.",
-          "arz": "لازم الدليل يتغير جوه القفزة في الأس الهيدروجيني عند نقطة التكافؤ، فمداه بيتطابق مع الأس ده. ووضوح اللون بيساعد العين بس مش بيحكم الصح."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Yellow-brown",
+       "ar": "أصفر مائل للبني",
+       "arz": "أصفر مائل للبني"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Pale green",
+       "ar": "أخضر باهت",
+       "arz": "أخضر باهت"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Colourless",
+       "ar": "بلا لون",
+       "arz": "ملوش لون"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Iron three solutions are yellow-brown; iron two is pale green.",
+     "ar": "محاليل الحديد الثلاثي صفراء مائلة للبني، والثنائي أخضر باهت.",
+     "arz": "محاليل الحديد التلاتي صفرا مائلة للبني، والثنائي أخضر باهت."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A green precipitate browns on standing. What happened?",
+     "ar": "راسب أخضر يبني عند الوقوف. ماذا حدث؟",
+     "arz": "راسب أخضر بيبقى بني وهو واقف. حصل إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Iron two was oxidised to iron three by air",
+       "ar": "تأكسد الحديد الثنائي إلى ثلاثي بالهواء",
+       "arz": "الحديد الثنائي اتأكسد لتلاتي بالهوا"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Iron three was reduced to iron two",
+       "ar": "اختُزل الحديد الثلاثي إلى ثنائي",
+       "arz": "الحديد التلاتي اتختزل لثنائي"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The precipitate dried out",
+       "ar": "جف الراسب",
+       "arz": "الراسب نشف"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Air oxidises the iron two hydroxide, and the colour moves to the iron three one.",
+     "ar": "يؤكسد الهواء هيدروكسيد الحديد الثنائي، فينتقل اللون إلى لون الحديد الثلاثي.",
+     "arz": "الهوا بيأكسد هيدروكسيد الحديد الثنائي، فاللون بيروح للون الحديد التلاتي."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: iron two is an oxidising agent because it turns into iron three. What is the slip?",
+     "ar": "يكتب طالب: الحديد الثنائي عامل مؤكسد لأنه يتحول إلى ثلاثي. أين الخطأ؟",
+     "arz": "طالب كتب: الحديد الثنائي عامل مؤكسد لأنه بيتحول لتلاتي. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Losing an electron makes it a reducing agent",
+       "ar": "فقد الإلكترون يجعله عاملًا مختزلًا",
+       "arz": "فقد الإلكترون بيخليه عامل مختزل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Iron two cannot change",
+       "ar": "الحديد الثنائي لا يتغير",
+       "arz": "الحديد الثنائي مش بيتغير"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Iron three is colourless",
+       "ar": "الحديد الثلاثي بلا لون",
+       "arz": "الحديد التلاتي ملوش لون"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Oxidation is loss of electrons, and the species that loses them reduces the other.",
+     "ar": "الأكسدة فقد إلكترونات، ومن يفقدها يختزل غيره.",
+     "arz": "الأكسدة فقد إلكترونات، واللي بيفقدها بيختزل غيره."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u2.l1.quiz",
+  "lessonId": "chemistry.prep3.u2.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u3.l1.quiz",
-    "lessonId": "chemistry.prep3.u3.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does qualitative analysis determine?",
+     "ar": "ما الذي يحدده التحليل النوعي؟",
+     "arz": "التحليل النوعي بيحدد إيه؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What does a very small Kc tell you?",
-          "ar": "ماذا تخبرك قيمة Kc الصغيرة جدًا؟",
-          "arz": "قيمة Kc الصغيرة جدًا بتقولك إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The equilibrium lies towards the reactants",
-              "ar": "أن الاتزان يميل إلى المتفاعلات",
-              "arz": "إن الاتزان مايل للمتفاعلات"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The reaction is very fast",
-              "ar": "أن التفاعل سريع جدًا",
-              "arz": "إن التفاعل سريع جدًا"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The reaction does not reach equilibrium",
-              "ar": "أن التفاعل لا يصل إلى الاتزان",
-              "arz": "إن التفاعل مش بيوصل لاتزان"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "A small Kc means the reactant concentrations dominate at equilibrium.",
-          "ar": "Kc الصغيرة تعني غلبة تراكيز المتفاعلات عند الاتزان.",
-          "arz": "Kc الصغيرة معناها تراكيز المتفاعلات هي الغالبة عند الاتزان."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A reaction has an equilibrium constant of 100 at a given temperature. What does this mean?",
-          "ar": "تفاعل ثابت اتزانه ١٠٠ عند درجة حرارة معينة. ماذا يعني ذلك؟",
-          "arz": "تفاعل ثابت اتزانه ١٠٠ عند درجة حرارة معينة. ده معناه إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The equilibrium lies towards the products",
-              "ar": "الاتزان يميل نحو النواتج",
-              "arz": "الاتزان مايل ناحية النواتج"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The equilibrium lies towards the reactants",
-              "ar": "الاتزان يميل نحو المتفاعلات",
-              "arz": "الاتزان مايل ناحية المتفاعلات"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The reaction has stopped before any product forms",
-              "ar": "توقف التفاعل قبل تكوّن أي ناتج",
-              "arz": "التفاعل وقف قبل ما يتكون أي ناتج"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "A large constant means the product concentrations dominate the reactant concentrations at equilibrium. A small constant would mean the opposite, and equilibrium is a balance of rates, not a stop.",
-          "ar": "الثابت الكبير يعني أن تراكيز النواتج تغلب تراكيز المتفاعلات عند الاتزان. والثابت الصغير يعني العكس، والاتزان توازن معدلات لا توقف.",
-          "arz": "الثابت الكبير معناه إن تراكيز النواتج بتغلب تراكيز المتفاعلات عند الاتزان. والثابت الصغير معناه العكس، والاتزان توازن معدلات مش توقف."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What happens to the value of the equilibrium constant when the temperature changes?",
-          "ar": "ماذا يحدث لقيمة ثابت الاتزان عندما تتغير درجة الحرارة؟",
-          "arz": "قيمة ثابت الاتزان بيحصل لها إيه لما درجة الحرارة تتغير؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "It changes, because the constant is fixed only at a given temperature",
-              "ar": "تتغير، لأن الثابت يثبت عند درجة حرارة معينة فقط",
-              "arz": "بتتغير، لأن الثابت بيتثبت عند درجة حرارة معينة بس"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "It stays the same, because constants never change",
-              "ar": "تبقى كما هي، لأن الثوابت لا تتغير",
-              "arz": "بتفضل زي ما هي، لأن الثوابت ما بتتغيرش"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "It becomes zero",
-              "ar": "تصير صفرًا",
-              "arz": "بتبقى صفر"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The constant is defined at a stated temperature, so changing the temperature changes its value. Concentration changes shift the position of equilibrium without changing the constant.",
-          "ar": "الثابت معرف عند درجة حرارة محددة، فتغيير درجة الحرارة يغير قيمته. وتغيرات التركيز تزحزح موضع الاتزان دون أن تغير الثابت.",
-          "arz": "الثابت معرّف عند درجة حرارة محددة، فتغيير درجة الحرارة بيغير قيمته. وتغيرات التركيز بتزحزح موضع الاتزان من غير ما تغير الثابت."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Which substances are present",
+       "ar": "أي المواد موجودة",
+       "arz": "أنهي مواد موجودة"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "How much of each substance is present",
+       "ar": "كمية كل مادة موجودة",
+       "arz": "كمية كل مادة موجودة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The reaction rate",
+       "ar": "سرعة التفاعل",
+       "arz": "سرعة التفاعل"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Identity is the question; quantity belongs to quantitative analysis.",
+     "ar": "الهوية هي السؤال، والكمية تخص التحليل الكمي.",
+     "arz": "الهوية هي السؤال، والكمية بتخص التحليل الكمي."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Two cations give white precipitates with the same group reagent. What separates them?",
+     "ar": "كاتيونان يعطيان راسبين أبيضين مع الكاشف نفسه. ما الذي يفصل بينهما؟",
+     "arz": "كاتيونين بيدّوا راسبين أبيضين مع نفس الكاشف. إيه اللي بيفصل بينهم؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Whether the precipitate dissolves in excess reagent",
+       "ar": "هل يذوب الراسب في زيادة الكاشف",
+       "arz": "هل الراسب بيذوب في زيادة الكاشف"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The colour of the solution only",
+       "ar": "لون المحلول فقط",
+       "arz": "لون المحلول بس"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The mass of the sample",
+       "ar": "كتلة العينة",
+       "arz": "كتلة العينة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Solubility in excess is the standard second step inside a group.",
+     "ar": "الذوبان في الزيادة هو الخطوة الثانية المعتادة داخل المجموعة.",
+     "arz": "الذوبان في الزيادة هو الخطوة التانية المعتادة جوه المجموعة."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: the group reagent identifies the exact cation. What is the slip?",
+     "ar": "يكتب طالب: كاشف المجموعة يحدد الكاتيون بدقة. أين الخطأ؟",
+     "arz": "طالب كتب: كاشف المجموعة بيحدد الكاتيون بالظبط. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It identifies the group, and a second test identifies the member",
+       "ar": "يحدد المجموعة، واختبار ثانٍ يحدد العضو",
+       "arz": "بيحدد المجموعة، واختبار تاني بيحدد العضو"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It identifies nothing",
+       "ar": "لا يحدد شيئًا",
+       "arz": "مبيحددش حاجة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It identifies the anion",
+       "ar": "يحدد الأنيون",
+       "arz": "بيحدد الأنيون"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Group reagents separate groups; members need their own tests.",
+     "ar": "كواشف المجموعات تفصل المجموعات، والأعضاء يحتاجون اختباراتها.",
+     "arz": "كواشف المجموعات بتفصل المجموعات، والأعضاء محتاجين اختباراتهم."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u2.l2.quiz",
+  "lessonId": "chemistry.prep3.u2.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u3.l2.quiz",
-    "lessonId": "chemistry.prep3.u3.l2",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does the end point of a titration mark?",
+     "ar": "علام تدل نقطة نهاية المعايرة؟",
+     "arz": "نقطة نهاية المعايرة بتدل على إيه؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which change raises the yield of a gaseous product when the forward reaction has fewer gas molecules?",
-          "ar": "أي تغير يرفع محصول ناتج غازي عندما يكون للتفاعل الأمامي جزيئات غازية أقل؟",
-          "arz": "أنهي تغيير بيرفع محصول ناتج غازي لما التفاعل الأمامي جزيئاته الغازية أقل؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Raising the temperature always",
-              "ar": "رفع درجة الحرارة دائمًا",
-              "arz": "رفع درجة الحرارة دايمًا"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Adding a catalyst",
-              "ar": "إضافة حفاز",
-              "arz": "إضافة حفاز"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Raising the pressure",
-              "ar": "رفع الضغط",
-              "arz": "رفع الضغط"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "c"
-        ],
-        "explanation": {
-          "en": "Higher pressure favours the side with fewer gas molecules.",
-          "ar": "الضغط الأعلى يرجح الجانب الأقل جزيئات غازية.",
-          "arz": "الضغط الأعلى بيرجّح الجانب الأقل جزيئات غازية."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "The forward reaction is exothermic. What does raising the temperature do to the yield of the product?",
-          "ar": "التفاعل الأمامي طارد للحرارة. ماذا يفعل رفع درجة الحرارة بمردود الناتج؟",
-          "arz": "التفاعل الأمامي طارد للحرارة. رفع درجة الحرارة بيعمل إيه في مردود الناتج؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "It lowers it, because the system shifts in the endothermic direction",
-              "ar": "يخفضه، لأن النظام ينزاح في الاتجاه الماص للحرارة",
-              "arz": "بيقلله، لأن النظام بيتزحزح في الاتجاه الماص للحرارة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "It raises it, because heat speeds up all reactions",
-              "ar": "يرفعه، لأن الحرارة تسرع كل التفاعلات",
-              "arz": "بيرفعه، لأن الحرارة بتسرع كل التفاعلات"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "It leaves it unchanged, because temperature affects only the rate",
-              "ar": "يتركه دون تغيير، لأن الحرارة تؤثر في المعدل فقط",
-              "arz": "بيسيبه زي ما هو، لأن الحرارة بتأثر في المعدل بس"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The system opposes the added heat by favouring the endothermic direction, which is the reverse reaction, so less product is present at the new equilibrium. Temperature changes both the rate and the position.",
-          "ar": "يعارض النظام الحرارة المضافة بتفضيل الاتجاه الماص للحرارة، وهو التفاعل العكسي، فيقل الناتج عند الاتزان الجديد. والحرارة تغير المعدل والموضع معًا.",
-          "arz": "النظام بيعارض الحرارة المضافة بإنه يفضل الاتجاه الماص للحرارة، وهو التفاعل العكسي، فالناتج بيقل عند الاتزان الجديد. والحرارة بتغير المعدل والموضع مع بعض."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What does a catalyst do to the position of equilibrium?",
-          "ar": "ماذا يفعل العامل المساعد بموضع الاتزان؟",
-          "arz": "العامل المساعد بيعمل إيه في موضع الاتزان؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Nothing, because it speeds the forward and reverse reactions equally",
-              "ar": "لا شيء، لأنه يسرع التفاعلين الأمامي والعكسي بالتساوي",
-              "arz": "ولا حاجة، لأنه بيسرع التفاعلين الأمامي والعكسي بالتساوي"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "It shifts it towards the products",
-              "ar": "يزحزحه نحو النواتج",
-              "arz": "بيزحزحه ناحية النواتج"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "It shifts it towards the reactants",
-              "ar": "يزحزحه نحو المتفاعلات",
-              "arz": "بيزحزحه ناحية المتفاعلات"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "A catalyst lowers the activation energy of both directions by the same amount, so equilibrium is reached sooner at the same position. It changes the rate, not the yield.",
-          "ar": "العامل المساعد يخفض طاقة التنشيط في الاتجاهين بالمقدار نفسه، فيُبلغ الاتزان أسرع عند الموضع نفسه. وهو يغير المعدل لا المردود.",
-          "arz": "العامل المساعد بيخفض طاقة التنشيط في الاتجاهين بنفس المقدار، فالاتزان بيتبلغ أسرع عند نفس الموضع. وهو بيغير المعدل مش المردود."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The moment the indicator changes colour at the equivalence volume",
+       "ar": "اللحظة التي يتغير فيها لون الدليل عند حجم التكافؤ",
+       "arz": "اللحظة اللي لون الدليل بيتغير فيها عند حجم التكافؤ"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The moment all the solution has been used",
+       "ar": "اللحظة التي يُستهلك فيها المحلول كله",
+       "arz": "اللحظة اللي المحلول كله بيخلص فيها"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The start of the reaction",
+       "ar": "بداية التفاعل",
+       "arz": "بداية التفاعل"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The colour change is the practical signal of the equivalence volume.",
+     "ar": "تغير اللون هو الإشارة العملية لحجم التكافؤ.",
+     "arz": "تغير اللون هو الإشارة العملية لحجم التكافؤ."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Twenty cubic centimetres of acid at 0.1 mol per litre is used. How many moles is that?",
+     "ar": "استُخدم عشرون سنتيمترًا مكعبًا من حمض بتركيز 0.1 مول لكل لتر. كم مولًا يساوي ذلك؟",
+     "arz": "اتستخدم عشرين سنتيمتر مكعب حمض بتركيز 0.1 مول في اللتر. ده كام مول؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "0.002 mol",
+       "ar": "0.002 مول",
+       "arz": "0.002 مول"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "0.02 mol",
+       "ar": "0.02 مول",
+       "arz": "0.02 مول"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "0.2 mol",
+       "ar": "0.2 مول",
+       "arz": "0.2 مول"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Twenty cubic centimetres is 0.020 litres, and 0.020 times 0.1 is 0.002.",
+     "ar": "عشرون سنتيمترًا مكعبًا تساوي 0.020 لتر، وضربها في 0.1 يساوي 0.002.",
+     "arz": "عشرين سنتيمتر مكعب بيساووا 0.020 لتر، وضربهم في 0.1 بيساوي 0.002."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student divides moles by the volume in cubic centimetres and reports the concentration. What is the slip?",
+     "ar": "يقسم طالب المولات على الحجم بالسنتيمتر المكعب ويعلن التركيز. أين الخطأ؟",
+     "arz": "طالب بيقسم المولات على الحجم بالسنتيمتر المكعب وبيعلن التركيز. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Concentration is per litre, so the volume must be converted first",
+       "ar": "التركيز لكل لتر، فيجب تحويل الحجم أولًا",
+       "arz": "التركيز لكل لتر، فلازم الحجم يتحول الأول"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Moles cannot be divided",
+       "ar": "المولات لا تقسم",
+       "arz": "المولات مش بتتقسم"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The indicator was wrong",
+       "ar": "الدليل كان خطأ",
+       "arz": "الدليل كان غلط"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Unit consistency decides the answer; cubic centimetres must become litres.",
+     "ar": "اتساق الوحدات يحسم الجواب، فيجب أن تصير السنتيمترات المكعبة لترات.",
+     "arz": "اتساق الوحدات بيحسم الجواب، فلازم السنتيمترات المكعبة تبقى لترات."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u3.l1.quiz",
+  "lessonId": "chemistry.prep3.u3.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u3.l3.quiz",
-    "lessonId": "chemistry.prep3.u3.l3",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "At equilibrium, what is equal?",
+     "ar": "عند الاتزان، ما الذي يتساوى؟",
+     "arz": "عند الاتزان، إيه اللي بيتساوى؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What does a solubility product tell you?",
-          "ar": "ماذا يخبرك حاصل الإذابة؟",
-          "arz": "حاصل الإذابة بيقولك إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The colour of the solution",
-              "ar": "لون المحلول",
-              "arz": "لون المحلول"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The limit of ion concentrations before a sparingly soluble salt precipitates",
-              "ar": "حد تراكيز الأيونات قبل ترسب ملح قليل الذوبان",
-              "arz": "حد تراكيز الأيونات قبل ما يترسب ملح قليل الذوبان"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The speed of dissolution only",
-              "ar": "سرعة الذوبان فقط",
-              "arz": "سرعة الذوبان بس"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "b"
-        ],
-        "explanation": {
-          "en": "It sets the saturation condition for a sparingly soluble salt.",
-          "ar": "يحدد شرط التشبع لملح قليل الذوبان.",
-          "arz": "بيحدد شرط التشبع لملح قليل الذوبان."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A solution has a hydrogen ion concentration of 10 to the power minus 3 mole per litre. What is its pH?",
-          "ar": "لمحلول تركيز أيون الهيدروجين فيه ١٠ أس سالب ٣ مول لكل لتر. ما الأس الهيدروجيني له؟",
-          "arz": "لمحلول تركيز أيون الهيدروجين فيه ١٠ أس سالب ٣ مول لكل لتر. الأس الهيدروجيني بتاعه كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "3",
-              "ar": "٣",
-              "arz": "٣"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "11",
-              "ar": "١١",
-              "arz": "١١"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Negative 3",
-              "ar": "−٣",
-              "arz": "−٣"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The pH is the negative logarithm of the hydrogen ion concentration, so the exponent with its sign changed gives 3. Eleven would be the pOH at this concentration, and a pH cannot be negative here.",
-          "ar": "الأس الهيدروجيني هو سالب لوغاريتم تركيز أيون الهيدروجين، فأس العدد بإشارة معاكسة يعطي ٣. و١١ هو الأس الهيدروكسيدي عند هذا التركيز، ولا يمكن أن يكون الأس الهيدروجيني سالبًا هنا.",
-          "arz": "الأس الهيدروجيني هو سالب لوغاريتم تركيز أيون الهيدروجين، فأس العدد بإشارة معاكسة بيدي ٣. و١١ هو الأس الهيدروكسيدي عند التركيز ده، والأس الهيدروجيني ما ينفعش يبقى سالب هنا."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "At 25 degrees, what is the sum of pH and pOH for any aqueous solution?",
-          "ar": "عند ٢٥ درجة، ما مجموع الأس الهيدروجيني والأس الهيدروكسيدي لأي محلول مائي؟",
-          "arz": "عند ٢٥ درجة، مجموع الأس الهيدروجيني والأس الهيدروكسيدي لأي محلول مائي كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "14",
-              "ar": "١٤",
-              "arz": "١٤"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "7",
-              "ar": "٧",
-              "arz": "٧"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "1",
-              "ar": "١",
-              "arz": "١"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The product of the two ion concentrations is constant at a fixed temperature, and at 25 degrees it gives a sum of 14. Seven is the value each takes in a neutral solution, not their sum.",
-          "ar": "حاصل ضرب تركيزي الأيونين ثابت عند درجة حرارة معينة، وعند ٢٥ درجة يعطي مجموعًا ١٤. والسبعة هي قيمة كل منهما في محلول متعادل لا مجموعهما.",
-          "arz": "حاصل ضرب تركيزي الأيونين ثابت عند درجة حرارة معينة، وعند ٢٥ درجة بيدي مجموع ١٤. والسبعة هي قيمة كل واحد منهم في محلول متعادل مش مجموعهم."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The forward and reverse rates",
+       "ar": "المعدلان الأمامي والعكسي",
+       "arz": "المعدلين الأمامي والعكسي"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The masses of reactants and products",
+       "ar": "كتلتا المتفاعلات والنواتج",
+       "arz": "كتلتين المتفاعلات والنواتج"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The volumes of the two sides",
+       "ar": "حجما الطرفين",
+       "arz": "حجمين الطرفين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Equality of rates is the definition; amounts can differ widely.",
+     "ar": "تساوي المعدلين هو التعريف، والكميات قد تختلف كثيرًا.",
+     "arz": "تساوي المعدلين هو التعريف، والكميات ممكن تختلف كتير."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A sealed flask is left for a week with no change in concentration. What can you say?",
+     "ar": "يُترك دورق مغلق أسبوعًا دون تغير في التركيز. ماذا تستطيع أن تقول؟",
+     "arz": "دورق مقفول بيتساب أسبوع من غير تغير في التركيز. تقدر تقول إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Both reactions are still running at equal rates",
+       "ar": "التفاعلان ما زالا جاريين بمعدلين متساويين",
+       "arz": "التفاعلين لسه شغالين بمعدلين متساويين"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Both reactions have stopped",
+       "ar": "توقف التفاعلان",
+       "arz": "التفاعلين وقفوا"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Only the forward reaction continues",
+       "ar": "يستمر التفاعل الأمامي وحده",
+       "arz": "التفاعل الأمامي بس اللي شغال"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A steady concentration with a closed system means the two rates match.",
+     "ar": "ثبات التركيز في نظام مغلق يعني تساوي المعدلين.",
+     "arz": "ثبات التركيز في نظام مقفول معناه تساوي المعدلين."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: at equilibrium the reaction has finished. What is the slip?",
+     "ar": "يكتب طالب: عند الاتزان يكون التفاعل قد انتهى. أين الخطأ؟",
+     "arz": "طالب كتب: عند الاتزان التفاعل بيكون خلص. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Both reactions continue; only the net change is zero",
+       "ar": "التفاعلان مستمران، وإنما التغير الصافي صفر",
+       "arz": "التفاعلين مستمرين، والتغير الصافي بس صفر"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Equilibrium never happens",
+       "ar": "الاتزان لا يحدث أبدًا",
+       "arz": "الاتزان عمره ما بيحصل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "One product must vanish",
+       "ar": "أحد النواتج يجب أن يختفي",
+       "arz": "لازم ناتج يختفي"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Dynamic equilibrium means activity continues with no net change.",
+     "ar": "الاتزان الديناميكي يعني استمرار النشاط دون تغير صافٍ.",
+     "arz": "الاتزان الديناميكي معناه النشاط مستمر من غير تغير صافي."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u3.l2.quiz",
+  "lessonId": "chemistry.prep3.u3.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u4.l1.quiz",
-    "lessonId": "chemistry.prep3.u4.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which change raises the rate without changing the total product?",
+     "ar": "أي تغيير يزيد المعدل دون تغيير الناتج الكلي؟",
+     "arz": "أنهي تغيير بيزود المعدل من غير ما يغيّر الناتج الكلي؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What is the role of the salt bridge?",
-          "ar": "ما دور الجسر الملحي؟",
-          "arz": "دور الجسر الملحي إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "It carries ions to keep both solutions electrically neutral",
-              "ar": "يحمل أيونات ليبقي المحلولين متعادلين كهربيًا",
-              "arz": "بيحمل أيونات عشان يخلّي المحلولين متعادلين كهربيًا"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "It carries electrons between the electrodes",
-              "ar": "ينقل الإلكترونات بين القطبين",
-              "arz": "بينقل الإلكترونات بين القطبين"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "It heats the cell",
-              "ar": "يسخّن الخلية",
-              "arz": "بيسخّن الخلية"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Ions move through the bridge to balance charge in each half cell.",
-          "ar": "تنتقل الأيونات في الجسر لتوازن الشحنة في كل نصف خلية.",
-          "arz": "الأيونات بتتحرك في الجسر لتوازن الشحنة في كل نص خلية."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "In a galvanic cell, in which direction do the electrons travel through the external wire?",
-          "ar": "في خلية جلفانية، في أي اتجاه تنتقل الإلكترونات عبر السلك الخارجي؟",
-          "arz": "في خلية جلفانية، الإلكترونات بتمشي في أنهي اتجاه عبر السلك الخارجي؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "From the anode to the cathode",
-              "ar": "من الأنود إلى الكاثود",
-              "arz": "من الأنود للكاثود"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "From the cathode to the anode",
-              "ar": "من الكاثود إلى الأنود",
-              "arz": "من الكاثود للأنود"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Through the salt bridge only",
-              "ar": "عبر قنطرة الملح وحدها",
-              "arz": "عبر قنطرة الملح بس"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Oxidation at the anode releases electrons and reduction at the cathode consumes them, so they travel through the wire from anode to cathode. The salt bridge carries ions, not electrons.",
-          "ar": "الأكسدة عند الأنود تحرر الإلكترونات والاختزال عند الكاثود يستهلكها، فتنتقل عبر السلك من الأنود إلى الكاثود. وقنطرة الملح تحمل أيونات لا إلكترونات.",
-          "arz": "الأكسدة عند الأنود بتحرر الإلكترونات والاختزال عند الكاثود بيستهلكها، فبتمشي عبر السلك من الأنود للكاثود. وقنطرة الملح بتحمل أيونات مش إلكترونات."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What happens at the anode of a galvanic cell?",
-          "ar": "ماذا يحدث عند أنود الخلية الجلفانية؟",
-          "arz": "بيحصل إيه عند أنود الخلية الجلفانية؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Oxidation, with electrons released",
-              "ar": "أكسدة مع تحرر إلكترونات",
-              "arz": "أكسدة مع تحرر إلكترونات"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Reduction, with electrons gained",
-              "ar": "اختزال مع اكتساب إلكترونات",
-              "arz": "اختزال مع اكتساب إلكترونات"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Neither, because the electrode is inert",
-              "ar": "لا شيء، لأن القطب خامل",
-              "arz": "ولا حاجة، لأن القطب خامل"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The anode is where oxidation takes place in both galvanic cells and electrolysis, so electrons leave the electrode there. Reduction belongs to the cathode.",
-          "ar": "الأنود هو موضع الأكسدة في الخلايا الجلفانية والتحليل الكهربائي معًا، فالإلكترونات تترك القطب عنده. والاختزال يخص الكاثود.",
-          "arz": "الأنود هو مكان الأكسدة في الخلايا الجلفانية والتحليل الكهربائي مع بعض، فالإلكترونات بتسيب القطب عنده. والاختزال بيخص الكاثود."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Grinding the solid into a powder",
+       "ar": "سحق الصلب إلى مسحوق",
+       "arz": "سحق الصلب لمسحوق"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Adding more acid",
+       "ar": "إضافة حمض أكثر",
+       "arz": "إضافة حمض أكتر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Adding more solid",
+       "ar": "إضافة صلب أكثر",
+       "arz": "إضافة صلب أكتر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Powder increases exposed surface, so the same mass reacts faster.",
+     "ar": "المسحوق يزيد السطح المعرض، فتتفاعل الكتلة نفسها أسرع.",
+     "arz": "المسحوق بيزود السطح المعرض، فنفس الكتلة بتتفاعل أسرع."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A catalyst is added. What does it change?",
+     "ar": "يُضاف عامل حفاز. ما الذي يغيره؟",
+     "arz": "بيتضاف عامل حفاز. بيغيّر إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The activation energy of the path",
+       "ar": "طاقة تنشيط المسار",
+       "arz": "طاقة تنشيط الطريق"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The equilibrium position",
+       "ar": "موضع الاتزان",
+       "arz": "مكان الاتزان"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The total enthalpy change",
+       "ar": "التغير الكلي في المحتوى الحراري",
+       "arz": "التغير الكلي في المحتوى الحراري"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A catalyst lowers the barrier and leaves the equilibrium position alone.",
+     "ar": "العامل الحفاز يخفض الحاجز ويترك موضع الاتزان كما هو.",
+     "arz": "العامل الحفاز بيوطّي الحاجز وبيسيب مكان الاتزان زي ما هو."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: heating shifts the equilibrium to the right. What is the slip?",
+     "ar": "يكتب طالب: التسخين يزيح الاتزان إلى اليمين. أين الخطأ؟",
+     "arz": "طالب كتب: التسخين بيزيح الاتزان لليمين. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Heat shifts the equilibrium in the endothermic direction, which may be left or right",
+       "ar": "الحرارة تزيح الاتزان في الاتجاه الماص للحرارة، وقد يكون يمينًا أو يسارًا",
+       "arz": "الحرارة بتزيح الاتزان في الاتجاه الماص للحرارة، وممكن يكون يمين أو شمال"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Heat has no effect on equilibrium",
+       "ar": "الحرارة لا تؤثر في الاتزان",
+       "arz": "الحرارة مش بتأثر في الاتزان"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Heat always shifts it left",
+       "ar": "الحرارة تزيحه دائمًا إلى اليسار",
+       "arz": "الحرارة دايمًا بتزيحه للشمال"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The direction depends on which side absorbs heat, not on the word heating.",
+     "ar": "الاتجاه يعتمد على أي طرف يمتص الحرارة لا على كلمة تسخين.",
+     "arz": "الاتجاه بيعتمد على أنهي طرف بيمتص الحرارة مش على كلمة تسخين."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u3.l3.quiz",
+  "lessonId": "chemistry.prep3.u3.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u4.l2.quiz",
-    "lessonId": "chemistry.prep3.u4.l2",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "In the expression for nitrogen plus three hydrogen giving two ammonia, what power does hydrogen take?",
+     "ar": "في تعبير النيتروجين مع ثلاثة هيدروجين لإنتاج جزيئين أمونيا، أي أس يأخذه الهيدروجين؟",
+     "arz": "في تعبير النيتروجين مع تلاتة هيدروجين اللي بيدّوا جزيئين أمونيا، الهيدروجين بياخد أس كام؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why does galvanising protect iron even when the zinc layer is scratched?",
-          "ar": "لماذا تحمي الجلفنة الحديد حتى إذا خُدش طبق�� الزنك؟",
-          "arz": "ليه الجلفنة بتحمي الحديد حتى لو طبقة الزنك اتخدشت؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because zinc is softer",
-              "ar": "لأن الزنك أطرى",
-              "arz": "لأن الزنك أطرى"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because zinc stops oxygen completely",
-              "ar": "لأن الزنك يمنع الأكسجين تمامًا",
-              "arz": "لأن الزنك بيمنع الأكسجين خالص"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because zinc is more active and corrodes in place of the iron",
-              "ar": "لأن الزنك أنشط فيتآكل بدلًا من الحديد",
-              "arz": "لأن الزنك أنشط فبيتآكل بدل الحديد"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "c"
-        ],
-        "explanation": {
-          "en": "The more active metal oxidises first and protects the iron.",
-          "ar": "الفلز الأنشط يتأكسد أولًا فيحمي الحديد.",
-          "arz": "الفلز الأنشط بيتأكسد الأول فيحمي الحديد."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Why does galvanising protect iron even when the zinc layer is scratched?",
-          "ar": "لماذا يحمي الجلفنة الحديد حتى عند خدش طبقة الزنك؟",
-          "arz": "ليه الجلفنة بتحمي الحديد حتى لو طبقة الزنك اتخربشت؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Because zinc is more reactive and oxidises in place of the iron",
-              "ar": "لأن الزنك أكثر نشاطًا فيتأكسد بدلًا من الحديد",
-              "arz": "لأن الزنك أكتر نشاط فبيتأكسد بدل الحديد"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Because zinc is harder than iron",
-              "ar": "لأن الزنك أصلب من الحديد",
-              "arz": "لأن الزنك أصلب من الحديد"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Because the scratch seals itself",
-              "ar": "لأن الخدش يلتحم من نفسه",
-              "arz": "لأن الخربشة بتلتحم لوحدها"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Zinc stands above iron in the activity series, so it loses electrons in preference to the iron and protects it sacrificially. Hardness and self-sealing have nothing to do with it.",
-          "ar": "الزنك أعلى من الحديد في السلسلة النشاطية، فيفقد الإلكترونات بدلًا عنه ويحميه تضحيةً. والصلابة والالتحام الذاتي لا علاقة لهما بذلك.",
-          "arz": "الزنك أعلى من الحديد في السلسلة النشاطية، فبيفقد الإلكترونات بدل عنه وبيحميه تضحية. والصلابة والالتحام الذاتي ملهمش علاقة بكده."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "In electrolysis, what happens at the cathode?",
-          "ar": "في التحليل الكهربائي، ماذا يحدث عند الكاثود؟",
-          "arz": "في التحليل الكهربائي، بيحصل إيه عند الكاثود؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Cations gain electrons and are reduced",
-              "ar": "تكتسب الكاتيونات إلكترونات وتُختزل",
-              "arz": "الكاتيونات بتكسب إلكترونات وبتتختزل"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Anions lose electrons and are oxidised",
-              "ar": "تفقد الأنيونات إلكترونات وتتأكسد",
-              "arz": "الأنيونات بتفقد إلكترونات وبتتأكسد"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "No reaction occurs",
-              "ar": "لا يحدث تفاعل",
-              "arz": "مفيش تفاعل بيحصل"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The cathode supplies electrons, so cations arriving there gain them and are reduced. The anode is where anions lose electrons, and the products depend on which ions are present and how easily they discharge.",
-          "ar": "الكاثود يمد الإلكترونات، فالكاتيونات الواصلة إليه تكسبها وتُختزل. والأنود هو موضع فقد الأنيونات للإلكترونات، وتتوقف النواتج على الأيونات الموجودة وسهولة تفريغها.",
-          "arz": "الكاثود بيمد الإلكترونات، فالكاتيونات اللي بتوصله بتكسبها وبتتختزل. والأنود هو مكان فقد الأنيونات للإلكترونات، والنواتج بتتوقف على الأيونات الموجودة وسهولة تفريغها."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Three",
+       "ar": "ثلاثة",
+       "arz": "تلاتة"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Two",
+       "ar": "اثنان",
+       "arz": "اتنين"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "One",
+       "ar": "واحد",
+       "arz": "واحد"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Each concentration is raised to its coefficient, and hydrogen coefficient is three.",
+     "ar": "كل تركيز يُرفع لمعامله، ومعامل الهيدروجين ثلاثة.",
+     "arz": "كل تركيز بيترفع لمعامله، ومعامل الهيدروجين تلاتة."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A reaction has a very small equilibrium constant at working temperature. What does that mean for the yield?",
+     "ar": "لتفاعل ثابت اتزان صغير جدًا عند حرارة التشغيل. ماذا يعني ذلك للمردود؟",
+     "arz": "تفاعل ثابت اتزانه صغير جدًا عند حرارة التشغيل. ده معناه إيه للمردود؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The reactants dominate, so the yield of product is low",
+       "ar": "تغلب المتفاعلات، فمردود الناتج منخفض",
+       "arz": "المتفاعلات غالبة، فمردود الناتج قليل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The products dominate",
+       "ar": "تغلب النواتج",
+       "arz": "النواتج غالبة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The reaction is fast",
+       "ar": "التفاعل سريع",
+       "arz": "التفاعل سريع"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The size of the constant sets the position, not the speed.",
+     "ar": "حجم الثابت يحدد الموضع لا السرعة.",
+     "arz": "حجم الثابت بيحدد المكان مش السرعة."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student includes the concentration of a solid in the expression. What is the slip?",
+     "ar": "يدخل طالب تركيز مادة صلبة في التعبير. أين الخطأ؟",
+     "arz": "طالب بيدخل تركيز مادة صلبة في التعبير. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "A solid concentration is constant, so it is left out",
+       "ar": "تركيز الصلب ثابت فيُستبعد",
+       "arz": "تركيز الصلب ثابت فبيتشال"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Solids do not react",
+       "ar": "المواد الصلبة لا تتفاعل",
+       "arz": "المواد الصلبة مش بتتفاعل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Solids have no mass",
+       "ar": "المواد الصلبة بلا كتلة",
+       "arz": "المواد الصلبة ملهاش كتلة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A constant factor folds into the constant itself, which is why solids are omitted.",
+     "ar": "العامل الثابت ينطوي في الثابت نفسه، ولهذا تُستبعد المواد الصلبة.",
+     "arz": "العامل الثابت بينطوي في الثابت نفسه، وعشان كده المواد الصلبة بتتشال."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u3.l4.quiz",
+  "lessonId": "chemistry.prep3.u3.l4",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u4.l3.quiz",
-    "lessonId": "chemistry.prep3.u4.l3",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is pH?",
+     "ar": "ما الرقم الهيدروجيني؟",
+     "arz": "الرقم الهيدروجيني إيه؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What quantity of charge does one mole of electrons carry?",
-          "ar": "ما مقدار الشحنة التي يحملها مول واحد من الإلكترونات؟",
-          "arz": "مول واحد من الإلكترونات بيحمل شحنة قد إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "22.4 coulombs",
-              "ar": "22.4 كولوم",
-              "arz": "22.4 كولوم"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "96500 coulombs",
-              "ar": "96500 كولوم",
-              "arz": "96500 كولوم"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "1 coulomb",
-              "ar": "كولوم واحد",
-              "arz": "كولوم واحد"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "b"
-        ],
-        "explanation": {
-          "en": "One faraday is 96500 coulombs per mole of electrons.",
-          "ar": "الفاراداي الواحد يساوي 96500 كولوم لكل مول إلكترونات.",
-          "arz": "الفاراداي الواحد بيساوي 96500 كولوم لكل مول إلكترونات."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "A current of 2 amperes passes for 5 minutes. What quantity of charge has passed?",
-          "ar": "يمر تيار شدته ٢ أمبير لمدة ٥ دقائق. ما كمية الشحنة التي مرت؟",
-          "arz": "تيار شدته ٢ أمبير بيمر لمدة ٥ دقايق. كمية الشحنة اللي عدت كام؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "600 coulombs",
-              "ar": "٦٠٠ كولوم",
-              "arz": "٦٠٠ كولوم"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "10 coulombs",
-              "ar": "١٠ كولوم",
-              "arz": "١٠ كولوم"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "1200 coulombs",
-              "ar": "١٢٠٠ كولوم",
-              "arz": "١٢٠٠ كولوم"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Charge is current times time, and five minutes is 300 seconds, so 2 times 300 is 600 coulombs. Ten uses the minutes without converting them, and 1200 doubles the current.",
-          "ar": "الشحنة هي التيار في الزمن، وخمس دقائق ٣٠٠ ثانية، فـ ٢ × ٣٠٠ = ٦٠٠ كولوم. والإجابة ١٠ تستخدم الدقائق دون تحويل، و١٢٠٠ تضاعف التيار.",
-          "arz": "الشحنة هي التيار في الزمن، وخمس دقايق ٣٠٠ ثانية، فـ ٢ × ٣٠٠ = ٦٠٠ كولوم. والإجابة ١٠ بتستخدم الدقايق من غير تحويل، و١٢٠٠ بتضاعف التيار."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What quantity of charge does one mole of electrons carry?",
-          "ar": "ما كمية الشحنة التي يحملها مول واحد من الإلكترونات؟",
-          "arz": "مول واحد من الإلكترونات شايل كمية شحنة قد إيه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "96500 coulombs",
-              "ar": "٩٦٥٠٠ كولوم",
-              "arz": "٩٦٥٠٠ كولوم"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "One coulomb",
-              "ar": "كولوم واحد",
-              "arz": "كولوم واحد"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "6.02 times 10 to the power 23 coulombs",
-              "ar": "٦٫٠٢ × ١٠ أس ٢٣ كولوم",
-              "arz": "٦٫٠٢ × ١٠ أس ٢٣ كولوم"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "One mole of electrons carries the Faraday constant, about 96500 coulombs, which is the Avogadro number multiplied by the charge on one electron. The Avogadro number alone counts electrons and is not a charge.",
-          "ar": "مول الإلكترونات يحمل ثابت فاراداي، نحو ٩٦٥٠٠ كولوم، وهو عدد أفوجادرو مضروبًا في شحنة الإلكترون الواحد. وعدد أفوجادرو وحده يعد الإلكترونات وليس شحنة.",
-          "arz": "مول الإلكترونات شايل ثابت فاراداي، حوالي ٩٦٥٠٠ كولوم، وهو عدد أفوجادرو مضروب في شحنة الإلكترون الواحد. وعدد أفوجادرو لوحده بيعد الإلكترونات ومش شحنة."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The negative logarithm of the hydrogen ion concentration",
+       "ar": "اللوغاريتم السالب لتركيز أيون الهيدروجين",
+       "arz": "اللوغاريتم السالب لتركيز أيون الهيدروجين"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The hydrogen ion concentration itself",
+       "ar": "تركيز أيون الهيدروجين نفسه",
+       "arz": "تركيز أيون الهيدروجين نفسه"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The mass of acid in a litre",
+       "ar": "كتلة الحمض في لتر",
+       "arz": "كتلة الحمض في لتر"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The definition is a negative logarithm, which is why the scale compresses.",
+     "ar": "التعريف لوغاريتم سالب، ولهذا يُضغط المقياس.",
+     "arz": "التعريف لوغاريتم سالب، وعشان كده المقياس بيتضغط."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Hydrogen ion concentration rises from 0.001 to 0.01 mol per litre. How does pH change?",
+     "ar": "يرتفع تركيز أيون الهيدروجين من 0.001 إلى 0.01 مول لكل لتر. كيف يتغير الرقم الهيدروجيني؟",
+     "arz": "تركيز أيون الهيدروجين بيعلى من 0.001 لـ0.01 مول في اللتر. الرقم الهيدروجيني بيتغير إزاي؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It falls by one unit",
+       "ar": "ينخفض وحدة واحدة",
+       "arz": "بيقل وحدة واحدة"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It rises by one unit",
+       "ar": "يرتفع وحدة واحدة",
+       "arz": "بيزيد وحدة واحدة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It does not change",
+       "ar": "لا يتغير",
+       "arz": "مش بيتغير"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A tenfold rise in hydrogen ions lowers pH by one.",
+     "ar": "زيادة تركيز الهيدروجين عشر مرات تخفض الرقم الهيدروجيني واحدًا.",
+     "arz": "زيادة الهيدروجين عشر مرات بتخفض الرقم الهيدروجيني واحد."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: diluting a weak acid lowers its degree of ionisation. What is the slip?",
+     "ar": "يكتب طالب: تخفيف الحمض الضعيف يخفض درجة تأينه. أين الخطأ؟",
+     "arz": "طالب كتب: تخفيف الحمض الضعيف بيقلل درجة تأينه. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Dilution raises the degree of ionisation",
+       "ar": "التخفيف يرفع درجة التأين",
+       "arz": "التخفيف بيزود درجة التأين"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Weak acids do not ionise",
+       "ar": "الأحماض الضعيفة لا تتأين",
+       "arz": "الأحماض الضعيفة مش بتتأين"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Dilution stops the equilibrium",
+       "ar": "التخفيف يوقف الاتزان",
+       "arz": "التخفيف بيوقف الاتزان"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Ostwald law states the degree rises on dilution, though the total concentration falls.",
+     "ar": "قانون استفالد ينص على ارتفاع الدرجة بالتخفيف وإن انخفض التركيز الكلي.",
+     "arz": "قانون استفالد بينص على إن الدرجة بتعلى بالتخفيف ولو التركيز الكلي قل."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u4.l1.quiz",
+  "lessonId": "chemistry.prep3.u4.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u5.l1.quiz",
-    "lessonId": "chemistry.prep3.u5.l1",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "In a zinc and copper cell, which electrode is the anode?",
+     "ar": "في خلية زنك ونحاس، أي قطب هو المصعد؟",
+     "arz": "في خلية زنك ونحاس، أنهي قطب هو المصعد؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which reaction is typical of an alkene?",
-          "ar": "أي تفاعل نموذجي للألكين؟",
-          "arz": "أنهي تفاعل نموذجي للألكين؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Addition across the double bond",
-              "ar": "الإضافة على الرابطة المزدوجة",
-              "arz": "الإضافة على الرابطة المزدوجة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Substitution of a hydrogen by chlorine in light",
-              "ar": "استبدال الهيدروجين بالكلور في الضوء",
-              "arz": "استبدال الهيدروجين بالكلور في الضوء"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Complete combustion only",
-              "ar": "الاحتراق التام فقط",
-              "arz": "الاحتراق التام بس"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The double bond allows addition, which saturated alkanes cannot do.",
-          "ar": "الرابطة المزدوجة تتيح الإضافة التي لا تفعلها الألكانات المشبعة.",
-          "arz": "الرابطة المزدوجة بتتيح الإضافة اللي الألكانات المشبعة مش بتعملها."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which test shows that a hydrocarbon is unsaturated?",
-          "ar": "أي اختبار يبين أن هيدروكربونًا غير مشبع؟",
-          "arz": "أنهي اختبار بيبين إن هيدروكربون مش مشبع؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Bromine water is decolourised by addition",
-              "ar": "يزيل لون ماء البروم بالإضافة",
-              "arz": "بيشيل لون مية البروم بالإضافة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "It burns with a smoky flame only",
-              "ar": "يحترق بلهب مدخن فقط",
-              "arz": "بيحترق بلهب مدخن بس"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "It reacts with chlorine in the dark",
-              "ar": "يتفاعل مع الكلور في الظلام",
-              "arz": "بيتفاعل مع الكلور في الضلمة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "An unsaturated hydrocarbon adds bromine across its double bond, so the orange colour of bromine water disappears. Alkanes need light for substitution and do not decolourise bromine water in the dark.",
-          "ar": "الهيدروكربون غير المشبع يضيف البروم على رابطته المزدوجة، فيزول لون ماء البروم البرتقالي. والألكانات تحتاج الضوء للاستبدال ولا تزيل لون ماء البروم في الظلام.",
-          "arz": "الهيدروكربون المش مشبع بيضيف البروم على رابطنته المزدوجة، فلون مية البروم البرتقالي بيزول. والألكانات محتاجة ضوء للاستبدال وما بتشيلش لون مية البروم في الضلمة."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What condition is needed for an alkane to react with chlorine?",
-          "ar": "ما الشرط اللازم لتفاعل ألكان مع الكلور؟",
-          "arz": "إيه الشرط اللازم لتفاعل ألكان مع الكلور؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Light, because the reaction is a substitution",
-              "ar": "الضوء، لأن التفاعل استبدال",
-              "arz": "الضوء، لأن التفاعل استبدال"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "A catalyst of iron",
-              "ar": "عامل مساعد من الحديد",
-              "arz": "عامل مساعد من الحديد"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "High pressure alone",
-              "ar": "ضغط عالٍ وحده",
-              "arz": "ضغط عالي لوحده"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Alkanes react by free radical substitution, which the light starts by breaking the halogen molecule. The bonds are single and strong, so no addition is possible.",
-          "ar": "تتفاعل الألكانات بالاستبدال الجذري الحر، ويبدأه الضوء بتفكيك جزيء الهالوجين. وروابطها أحادية قوية فلا إضافة فيها.",
-          "arz": "الألكانات بتتفاعل بالاستبدال الجذري الحر، والضوء بيبدأه بتفكيك جزيء الهالوجين. وروابطها أحادية قوية فمفيش إضافة فيها."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Zinc, because it is oxidised",
+       "ar": "الزنك، لأنه يتأكسد",
+       "arz": "الزنك، لأنه بيتأكسد"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Copper, because it is reduced",
+       "ar": "النحاس، لأنه يُختزل",
+       "arz": "النحاس، لأنه بيتختزل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Copper, because it is heavier",
+       "ar": "النحاس، لأنه أثقل",
+       "arz": "النحاس، لأنه أتقل"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The anode is where oxidation happens, and zinc is the more reactive metal.",
+     "ar": "المصعد موضع الأكسدة، والزنك هو الفلز الأكثر نشاطًا.",
+     "arz": "المصعد مكان الأكسدة، والزنك هو الفلز الأنشط."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Two metals far apart in the series are paired. What follows about the cell voltage?",
+     "ar": "يُقرن فلزان متباعدان كثيرًا في السلسلة. ماذا يتبع ذلك في جهد الخلية؟",
+     "arz": "فلزين متباعدين كتير في السلسلة بيتقرنوا. ده بيتبعه إيه في جهد الخلية؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The voltage is larger than for a pair closer together",
+       "ar": "الجهد أكبر من جهد زوج أقرب",
+       "arz": "الجهد أكبر من جهد زوج أقرب"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The voltage is smaller",
+       "ar": "الجهد أصغر",
+       "arz": "الجهد أصغر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The voltage does not depend on the pair",
+       "ar": "الجهد لا يعتمد على الزوج",
+       "arz": "الجهد مش بيعتمد على الزوج"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The cell voltage is the difference between the two potentials.",
+     "ar": "جهد الخلية فرق الجهدين.",
+     "arz": "جهد الخلية هو فرق الجهدين."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: electrons flow through the salt bridge from cathode to anode. What is the slip?",
+     "ar": "يكتب طالب: تنتقل الإلكترونات عبر قنطرة الملح من المهبط إلى المصعد. أين الخطأ؟",
+     "arz": "طالب كتب: الإلكترونات بتمشي في قنطرة الملح من المهبط للمصعد. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Electrons travel in the wire; the bridge carries ions",
+       "ar": "الإلكترونات تنتقل في السلك، والقنطرة تحمل الأيونات",
+       "arz": "الإلكترونات بتمشي في السلك، والقنطرة شايلة أيونات"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Electrons do not move at all",
+       "ar": "الإلكترونات لا تتحرك أبدًا",
+       "arz": "الإلكترونات مش بتتحرك أصلاً"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The bridge carries electrons the other way",
+       "ar": "القنطرة تحمل الإلكترونات في الاتجاه الآخر",
+       "arz": "القنطرة بتحمل الإلكترونات في الاتجاه التاني"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The external circuit carries electrons and the bridge closes it with ion movement.",
+     "ar": "الدائرة الخارجية تحمل الإلكترونات والقنطرة تغلقها بحركة الأيونات.",
+     "arz": "الدائرة الخارجية شايلة الإلكترونات والقنطرة بتقفلها بحركة الأيونات."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u4.l2.quiz",
+  "lessonId": "chemistry.prep3.u4.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u5.l2.quiz",
-    "lessonId": "chemistry.prep3.u5.l2",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What forms on both plates of a lead accumulator as it discharges?",
+     "ar": "ما الذي يتكون على لوحي مركم الرصاص أثناء التفريغ؟",
+     "arz": "إيه اللي بيتكوّن على لوحي مركم الرصاص وقت التفريغ؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which polymerisation loses a small molecule such as water?",
-          "ar": "أي بلمرة تفقد جزيئًا صغيرًا كالماء؟",
-          "arz": "أنهي بلمرة بتفقد جزيء صغير زي المية؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Addition polymerisation",
-              "ar": "بلمرة الإضافة",
-              "arz": "بلمرة الإضافة"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Neither of them",
-              "ar": "لا هذه ولا تلك",
-              "arz": "ولا دي ولا دي"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Condensation polymerisation",
-              "ar": "بلمرة التكثيف",
-              "arz": "بلمرة التكثيف"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "c"
-        ],
-        "explanation": {
-          "en": "Condensation joins monomers with the loss of a small molecule.",
-          "ar": "التكثيف يضم المونومرات مع فقد جزيء صغير.",
-          "arz": "التكثيف بيضم المونومرات مع فقد جزيء صغير."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which polymerisation loses a small molecule such as water?",
-          "ar": "أي بلمرة تفقد جزيئًا صغيرًا مثل الماء؟",
-          "arz": "أنهي بلمرة بتفقد جزيء صغير زي الميه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Condensation polymerisation",
-              "ar": "البلمرة بالتكاثف",
-              "arz": "البلمرة بالتكاثف"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Addition polymerisation",
-              "ar": "البلمرة بالإضافة",
-              "arz": "البلمرة بالإضافة"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Neither of them",
-              "ar": "لا هذه ولا تلك",
-              "arz": "ولا دي ولا دي"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Condensation joins two monomers and releases a small molecule such as water, while addition opens double bonds and adds the monomers whole. Losing water is the mark of condensation.",
-          "ar": "التكاثف يربط مونومرين ويحرر جزيئًا صغيرًا كالماء، أما الإضافة فتفتح الروابط المزدوجة وتضم المونومرات كاملة. وفقد الماء علامة التكاثف.",
-          "arz": "التكاثف بيربط مونومرين وبيحرر جزيء صغير زي الميه، أما الإضافة فبتفتح الروابط المزدوجة وبتضم المونومرات كاملة. وفقد الميه علامة التكاثف."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which functional group gives an alcohol its chemistry?",
-          "ar": "أي مجموعة وظيفية تمنح الكحول كيمياءه؟",
-          "arz": "أنهي مجموعة وظيفية بتمنح الكحول كيميائه؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The hydroxyl group",
-              "ar": "مجموعة الهيدروكسيل",
-              "arz": "مجموعة الهيدروكسيل"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The carboxyl group",
-              "ar": "مجموعة الكربوكسيل",
-              "arz": "مجموعة الكربوكسيل"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The amino group",
-              "ar": "مجموعة الأمينو",
-              "arz": "مجموعة الأمينو"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The hydroxyl group on a carbon outside a benzene ring is what makes a compound an alcohol. The carboxyl group gives acids and the amino group gives amines.",
-          "ar": "مجموعة الهيدروكسيل على كربون خارج حلقة البنزين هي ما يجعل المركب كحولًا. ومجموعة الكربوكسيل تعطي أحماضًا والأمينو تعطي أمينات.",
-          "arz": "مجموعة الهيدروكسيل على كربون بره حلقة البنزين هي اللي بتخلي المركب كحول. ومجموعة الكربوكسيل بتدي أحماض والأمينو بتدي أمينات."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Lead sulphate",
+       "ar": "كبريتات الرصاص",
+       "arz": "كبريتات الرصاص"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Lead chloride",
+       "ar": "كلوريد الرصاص",
+       "arz": "كلوريد الرصاص"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Lead oxide only",
+       "ar": "أكسيد الرصاص وحده",
+       "arz": "أكسيد الرصاص بس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Both plates move towards the same sulphate, which is what makes the change reversible.",
+     "ar": "يتجه اللوحان إلى الكبريتات نفسها، وهذا ما يجعل التغير قابلًا للعكس.",
+     "arz": "اللوحين بيتجهوا لنفس الكبريتات، وده اللي بيخلي التغير ينفع يتعكس."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A torch cell is left flat and cannot be restored. Why?",
+     "ar": "تُترك خلية مصباح فارغة ولا يمكن إرجاعها. لماذا؟",
+     "arz": "خلية كشّاف بتفضل فاضية ومش بترجع. ليه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Its reaction is not reversible",
+       "ar": "تفاعلها غير قابل للعكس",
+       "arz": "تفاعلها مش بيتعكس"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It has no electrolyte",
+       "ar": "ليس فيها إلكتروليت",
+       "arz": "مفيش فيها إلكتروليت"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Its voltage is too low",
+       "ar": "جهدها منخفض جدًا",
+       "arz": "جهدها واطي أوي"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Primary cells are built around a reaction that runs one way.",
+     "ar": "الخلايا الأولية مبنية على تفاعل يسير في اتجاه واحد.",
+     "arz": "الخلايا الأولية مبنية على تفاعل بيمشي في اتجاه واحد."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: any cell that can be charged is a secondary cell. What is the slip?",
+     "ar": "يكتب طالب: كل خلية يمكن شحنها خلية ثانوية. أين الخطأ؟",
+     "arz": "طالب كتب: أي خلية ينفع تتشحن تبقى ثانوية. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The defining point is a reversible discharge reaction, not the charger",
+       "ar": "النقطة الحاسمة تفاعل تفريغ قابل للعكس لا الشاحن",
+       "arz": "النقطة الحاسمة تفاعل تفريغ بيتعكس مش الشاحن"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Charging is impossible",
+       "ar": "الشحن مستحيل",
+       "arz": "الشحن مستحيل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "All cells are primary",
+       "ar": "كل الخلايا أولية",
+       "arz": "كل الخلايا أولية"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Charging is a consequence; reversibility is the property that allows it.",
+     "ar": "الشحن نتيجة، والعكس هو الخاصية التي تتيحه.",
+     "arz": "الشحن نتيجة، والعكس هو الخاصية اللي بتتيحه."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u4.l3.quiz",
+  "lessonId": "chemistry.prep3.u4.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u5.l3.quiz",
-    "lessonId": "chemistry.prep3.u5.l3",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which three conditions are needed for iron to rust?",
+     "ar": "أي ثلاثة شروط يلزم توفرها لصدأ الحديد؟",
+     "arz": "أنهي تلات شروط لازم يتوفر لصدأ الحديد؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What distinguishes a phenol from an alcohol?",
-          "ar": "ما الذي يميز الفينول عن الكحول؟",
-          "arz": "إيه اللي بيميز الفينول عن الكحول؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "It cannot be oxidised",
-              "ar": "لا يمكن أكسدته",
-              "arz": "مش ممكن يتأكسد"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The hydroxyl is attached directly to an aromatic ring",
-              "ar": "الهيدروكسيل متصل مباشرة بحلقة عطرية",
-              "arz": "الهيدروكسيل متصل على طول بحلقة عطرية"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "It contains no oxygen",
-              "ar": "لا يحتوي أكسجينا",
-              "arz": "مافيهوش أكسجين"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "b"
-        ],
-        "explanation": {
-          "en": "The direct attachment to the ring raises acidity and changes its tests.",
-          "ar": "الاتصال المباشر بالحلقة يرفع الحامضية ويغير اختباراته.",
-          "arz": "الاتصال المباشر بالحلقة بيرفع الحامضية وبيغير اختباراته."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What distinguishes a phenol from an alcohol?",
-          "ar": "ما الذي يفرّق الفينول من الكحول؟",
-          "arz": "إيه اللي بيفرّق الفينول عن الكحول؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "The hydroxyl group sits directly on a benzene ring",
-              "ar": "تقع مجموعة الهيدروكسيل مباشرة على حلقة بنزين",
-              "arz": "مجموعة الهيدروكسيل واقعة على طول على حلقة بنزين"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "The molecule contains more carbon atoms",
-              "ar": "يحتوي الجزيء على ذرات كربون أكثر",
-              "arz": "الجزيء فيه ذرات كربون أكتر"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "The hydroxyl group is on a side chain",
-              "ar": "تقع الهيدروكسيل على سلسلة جانبية",
-              "arz": "الهيدروكسيل واقعة على سلسلة جانبية"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The difference is the position of the hydroxyl group: attached to the ring it is a phenol, attached to a carbon off the ring it is an alcohol. The number of carbons decides nothing here.",
-          "ar": "الفرق في موضع مجموعة الهيدروكسيل: فإن اتصلت بالحلقة فهو فينول، وإن اتصلت بكربون خارج الحلقة فهو كحول. وعدد ذرات الكربون لا يحكم هنا.",
-          "arz": "الفرق في مكان مجموعة الهيدروكسيل: لو اتصلت بالحلقة يبقى فينول، ولو اتصلت بكربون بره الحلقة يبقى كحول. وعدد ذرات الكربون ما بيحكمش هنا."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "How is an alcohol classified as primary, secondary or tertiary?",
-          "ar": "كيف يُصنَّف الكحول إلى أولي أو ثانوي أو ثلاثي؟",
-          "arz": "الكحول بيتصنف أولي أو ثانوي أو تلاتي إزاي؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "By the number of carbon atoms attached to the carbon carrying the hydroxyl group",
-              "ar": "بعدد ذرات الكربون المتصلة بالكربون الحامل لمجموعة الهيدروكسيل",
-              "arz": "بعدد ذرات الكربون المتصلة بالكربون اللي شايل مجموعة الهيدروكسيل"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "By the number of hydroxyl groups in the molecule",
-              "ar": "بعدد مجموعات الهيدروكسيل في الجزيء",
-              "arz": "بعدد مجموعات الهيدروكسيل في الجزيء"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "By the length of the longest chain",
-              "ar": "بطول أطول سلسلة",
-              "arz": "بطول أطول سلسلة"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The classification counts the carbons attached to the carbon that carries the hydroxyl, which is why the same formula can give different classes. The number of hydroxyl groups decides a different naming question.",
-          "ar": "التصنيف يعد الكربونات المتصلة بالكربون الحامل للهيدروكسيل، ولهذا تعطي الصيغة نفسها أصنافًا مختلفة. وعدد مجموعات الهيدروكسيل يحكم مسألة تسمية أخرى.",
-          "arz": "التصنيف بيعد الكربونات المتصلة بالكربون اللي شايل الهيدروكسيل، وعشان كده نفس الصيغة بتدي أصناف مختلفة. وعدد مجموعات الهيدروكسيل بيحكم مسألة تسمية تانية."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Iron, oxygen and water",
+       "ar": "الحديد والأكسجين والماء",
+       "arz": "الحديد والأكسجين والمية"
       }
-    ]
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Iron, nitrogen and heat",
+       "ar": "الحديد والنيتروجين والحرارة",
+       "arz": "الحديد والنيتروجين والحرارة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Iron and acid only",
+       "ar": "الحديد والحمض وحدهما",
+       "arz": "الحديد والحمض بس"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "All three must meet at the surface for the electrochemical loss to start.",
+     "ar": "يجب أن تلتقي الثلاثة عند السطح ليبدأ الفقد الإلكتروكيميائي.",
+     "arz": "التلاتة لازم يتقابلوا عند السطح عشان الفقد الإلكتروكيميائي يبدأ."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A zinc layer on steel is scratched and the steel still does not rust. Why?",
+     "ar": "تُخدش طبقة زنك على فولاذ ولا يصدأ الفولاذ. لماذا؟",
+     "arz": "طبقة زنك على فولاذ اتخدشت والفولاذ مش بيصدأ. ليه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Zinc is more reactive and is oxidised instead of the iron",
+       "ar": "الزنك أنشط فيتأكسد بدل الحديد",
+       "arz": "الزنك أنشط فبيتأكسد بدل الحديد"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Zinc seals the scratch",
+       "ar": "الزنك يسد الخدش",
+       "arz": "الزنك بيسد الخدش"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Steel cannot rust at all",
+       "ar": "الفولاذ لا يصدأ أصلًا",
+       "arz": "الفولاذ مش بيصدأ أصلاً"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The sacrificial metal gives up electrons and leaves the steel intact.",
+     "ar": "الفلز المضحي يفقد إلكتروناته ويترك الفولاذ سليمًا.",
+     "arz": "الفلز المضحي بيفقد إلكتروناته وبيسيب الفولاذ سليم."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: rusting is a simple reaction with oxygen. What is the slip?",
+     "ar": "يكتب طالب: الصدأ تفاعل بسيط مع الأكسجين. أين الخطأ؟",
+     "arz": "طالب كتب: الصدأ تفاعل بسيط مع الأكسجين. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It is electrochemical and needs water, and the metal is lost unevenly",
+       "ar": "إنه إلكتروكيميائي ويحتاج الماء، والمعدن يتآكل على غير انتظام",
+       "arz": "إنه إلكتروكيميائي ومحتاج مية، والمعدن بيتآكل مش بالتساوي"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Oxygen plays no part",
+       "ar": "الأكسجين لا دور له",
+       "arz": "الأكسجين ملوش دور"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Rusting is not a reaction",
+       "ar": "الصدأ ليس تفاعلًا",
+       "arz": "الصدأ مش تفاعل"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Two separate electrode areas make the loss uneven, which a simple combination would not.",
+     "ar": "منطقتان متمايزتان تجعلان الفقد غير منتظم، وهذا لا يفعله اتحاد بسيط.",
+     "arz": "منطقتين مختلفتين بتخليا الفقد مش منتظم، وده مش بيعمله اتحاد بسيط."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u4.l4.quiz",
+  "lessonId": "chemistry.prep3.u4.l4",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
   },
-  {
-    "id": "chemistry.prep3.u5.l4.quiz",
-    "lessonId": "chemistry.prep3.u5.l4",
-    "title": {
-      "en": "Practice check",
-      "ar": "تدريب للتحقق من الفهم",
-      "arz": "جرّب اللي فهمته"
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "In an electrolytic cell, what is the anode?",
+     "ar": "في الخلية الإلكتروليتية، ما المصعد؟",
+     "arz": "في الخلية الإلكتروليتية، المصعد إيه؟"
     },
-    "questions": [
-      {
-        "id": "q1",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which two compounds react to form an ester?",
-          "ar": "أي مركبين يتفاعلان لتكوين إستر؟",
-          "arz": "أنهي مركبين بيتفاعلوا عشان يكونوا إستر؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "A carboxylic acid and an alcohol",
-              "ar": "حمض كربوكسيلي وكحول",
-              "arz": "حمض كربوكسيلي وكحول"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "An aldehyde and a ketone",
-              "ar": "ألدهيد وكيتون",
-              "arz": "ألدهيد وكيتون"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Two alcohols",
-              "ar": "كحولان",
-              "arz": "كحولين"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Esterification joins the acid and the alcohol with the loss of water.",
-          "ar": "الأسترة تضم الحمض والكحول مع فقد الماء.",
-          "arz": "الأسترة بتضم الحمض والكحول مع فقد المية."
-        }
-      },
-      {
-        "id": "q2",
-        "type": "single_choice",
-        "prompt": {
-          "en": "Which two compounds react to give an ester?",
-          "ar": "أي مركبين يتفاعلان ليعطيا إسترًا؟",
-          "arz": "أنهي مركبين بيتفاعلوا عشان يدوا إستر؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "A carboxylic acid and an alcohol",
-              "ar": "حمض كربوكسيلي وكحول",
-              "arz": "حمض كربوكسيلي وكحول"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Two alcohols",
-              "ar": "كحولان",
-              "arz": "كحولين"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "An alcohol and an aldehyde",
-              "ar": "كحول وألدهيد",
-              "arz": "كحول وألدهيد"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "Esterification joins a carboxylic acid and an alcohol in the presence of an acid catalyst and releases water. Two alcohols would give an ether, not an ester.",
-          "ar": "الأسترة تربط حمضًا كربوكسيليًا وكحولًا في وجود عامل مساعد حمضي وتحرر ماء. والكحولان يعطيان إيثرًا لا إسترًا.",
-          "arz": "الأسترة بتربط حمض كربوكسيلي وكحول في وجود عامل مساعد حمضي وبتحرر ميه. والكحولين بيدوا إيثر مش إستر."
-        }
-      },
-      {
-        "id": "q3",
-        "type": "single_choice",
-        "prompt": {
-          "en": "What is released alongside the ester in esterification?",
-          "ar": "ما الذي يتحرر إلى جانب الإستر في الأسترة؟",
-          "arz": "إيه اللي بيتحرر جنب الإستر في الأسترة؟"
-        },
-        "options": [
-          {
-            "id": "a",
-            "text": {
-              "en": "Water",
-              "ar": "الماء",
-              "arz": "الميه"
-            }
-          },
-          {
-            "id": "b",
-            "text": {
-              "en": "Carbon dioxide",
-              "ar": "ثاني أكسيد الكربون",
-              "arz": "ثاني أكسيد الكربون"
-            }
-          },
-          {
-            "id": "c",
-            "text": {
-              "en": "Hydrogen gas",
-              "ar": "غاز الهيدروجين",
-              "arz": "غاز الهيدروجين"
-            }
-          }
-        ],
-        "correctOptionIds": [
-          "a"
-        ],
-        "explanation": {
-          "en": "The hydroxyl of the acid and the hydrogen of the alcohol combine and leave as water, which is why the reaction is a condensation. No gas is evolved.",
-          "ar": "تتحد هيدروكسيل الحمض وهيدروجين الكحول وتخرج ماءً، ولهذا يكون التفاعل تكاثفًا. ولا ينطلق أي غاز.",
-          "arz": "هيدروكسيل الحمض وهيدروجين الكحول بيتحدوا وبيخرجوا ميه، وعشان كده التفاعل تكاثف. ومفيش غاز بينطلق."
-        }
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The positive electrode",
+       "ar": "القطب الموجب",
+       "arz": "القطب الموجب"
       }
-    ]
-  }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The negative electrode",
+       "ar": "القطب السالب",
+       "arz": "القطب السالب"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The electrode that gains mass",
+       "ar": "القطب الذي تزيد كتلته",
+       "arz": "القطب اللي كتلته بتزيد"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The external supply reverses the galvanic arrangement, so the anode is positive.",
+     "ar": "المصدر الخارجي يعكس ترتيب الخلية الجلفانية، فالمصعد موجب.",
+     "arz": "المصدر الخارجي بيعكس ترتيب الخلية الجلفانية، فالمصعد موجب."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Two amperes for ten minutes. What charge passes?",
+     "ar": "أمبيران لمدة عشر دقائق. كم شحنة تمر؟",
+     "arz": "أمبيرين عشر دقايق. شحنة قد إيه بتعدي؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "1200 coulombs",
+       "ar": "1200 كولوم",
+       "arz": "1200 كولوم"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "20 coulombs",
+       "ar": "20 كولوم",
+       "arz": "20 كولوم"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "120 coulombs",
+       "ar": "120 كولوم",
+       "arz": "120 كولوم"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Ten minutes is 600 seconds, and 2 times 600 is 1200.",
+     "ar": "عشر دقائق تساوي 600 ثانية، و2 في 600 تساوي 1200.",
+     "arz": "عشر دقايق بيساووا 600 ثانية، و2 في 600 بيساوي 1200."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: doubling the current doubles the mass deposited in the same time. What does that miss?",
+     "ar": "يكتب طالب: مضاعفة التيار تضاعف الكتلة المترسبة في الزمن نفسه. ما الذي يغفله ذلك؟",
+     "arz": "طالب كتب: مضاعفة التيار بتضاعف الكتلة المترسبة في نفس الوقت. بيسيب إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Nothing about mass, but the metal ion charge still sets the moles per coulomb",
+       "ar": "لا شيء في الكتلة، لكن شحنة أيون المعدن تحدد المولات لكل كولوم",
+       "arz": "ولا حاجة في الكتلة، لكن شحنة أيون المعدن بتحدد المولات لكل كولوم"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "That charge does not matter",
+       "ar": "أن الشحنة لا تهم",
+       "arz": "إن الشحنة مش مهمة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "That time does not matter",
+       "ar": "أن الزمن لا يهم",
+       "arz": "إن الوقت مش مهم"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The proportion holds for one ion, and the ion charge fixes how many moles each coulomb yields.",
+     "ar": "التناسب يصح لأيون واحد، وشحنة الأيون تحدد كم مولًا يعطي كل كولوم.",
+     "arz": "التناسب صح لأيون واحد، وشحنة الأيون بتحدد كام مول بيدي كل كولوم."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u5.l1.quiz",
+  "lessonId": "chemistry.prep3.u5.l1",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is present in every organic compound?",
+     "ar": "ما الموجود في كل مركب عضوي؟",
+     "arz": "إيه الموجود في كل مركب عضوي؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Carbon",
+       "ar": "الكربون",
+       "arz": "الكربون"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Nitrogen",
+       "ar": "النيتروجين",
+       "arz": "النيتروجين"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Sulphur",
+       "ar": "الكبريت",
+       "arz": "الكبريت"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Carbon is the element that defines the field.",
+     "ar": "الكربون هو العنصر الذي يحدد المجال.",
+     "arz": "الكربون هو العنصر اللي بيحدد المجال."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Why are there so many organic compounds?",
+     "ar": "لماذا يوجد هذا العدد الكبير من المركبات العضوية؟",
+     "arz": "ليه فيه العدد الكبير ده من المركبات العضوية؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Carbon bonds to itself in chains and rings",
+       "ar": "الكربون يرتبط بنفسه في سلاسل وحلقات",
+       "arz": "الكربون بيرتبط بنفسه في سلاسل وحلقات"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Carbon is the heaviest element",
+       "ar": "الكربون أثقل العناصر",
+       "arz": "الكربون أتقل العناصر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Organic compounds contain no hydrogen",
+       "ar": "المركبات العضوية لا تحتوي هيدروجينًا",
+       "arz": "المركبات العضوية مفيش فيها هيدروجين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Self-linking with four bonds multiplies the possible structures.",
+     "ar": "الارتباط الذاتي بأربع روابط يضاعف البنى الممكنة.",
+     "arz": "الارتباط الذاتي بأربع روابط بيضاعف البنى الممكنة."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: any compound with carbon is organic. What is the slip?",
+     "ar": "يكتب طالب: كل مركب فيه كربون عضوي. أين الخطأ؟",
+     "arz": "طالب كتب: أي مركب فيه كربون عضوي. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Carbonates and oxides carry carbon without a carbon to carbon bond",
+       "ar": "الكربونات والأكاسيد تحمل كربونًا دون رابطة كربون بكربون",
+       "arz": "الكربونات والأكاسيد فيها كربون من غير رابطة كربون بكربون"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Carbon is not an element",
+       "ar": "الكربون ليس عنصرًا",
+       "arz": "الكربون مش عنصر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Organic compounds have no carbon",
+       "ar": "المركبات العضوية بلا كربون",
+       "arz": "المركبات العضوية مفيش فيها كربون"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The carbon to carbon bond is what separates the two classes.",
+     "ar": "الرابطة بين كربون وكربون هي التي تفصل الصنفين.",
+     "arz": "الرابطة بين كربون وكربون هي اللي بتفصل الصنفين."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u5.l2.quiz",
+  "lessonId": "chemistry.prep3.u5.l2",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What does a structural formula show that a molecular formula does not?",
+     "ar": "ما الذي تظهره الصيغة البنائية ولا تظهره الجزيئية؟",
+     "arz": "الصيغة البنائية بتبيّن إيه والجزيئية مبتقولوش؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Which atom is bonded to which",
+       "ar": "أي ذرة مرتبطة بأي",
+       "arz": "أنهي ذرة مرتبطة بأنهي"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The total number of atoms",
+       "ar": "العدد الكلي للذرات",
+       "arz": "العدد الكلي للذرات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "The molar mass",
+       "ar": "الكتلة المولية",
+       "arz": "الكتلة المولية"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Arrangement is exactly what the molecular formula leaves out.",
+     "ar": "الترتيب هو ما تغفله الصيغة الجزيئية.",
+     "arz": "الترتيب هو اللي الصيغة الجزيئية بتسيبه."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Two compounds share a formula and melt at different temperatures. What are they?",
+     "ar": "مركبان يتشاركان صيغة وينصهران عند حرارتين مختلفتين. ما هما؟",
+     "arz": "مركبين ليهم نفس الصيغة وبيصهروا عند حرارتين مختلفتين. هما إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Isomers",
+       "ar": "متشكلان",
+       "arz": "متشكلين"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The same compound",
+       "ar": "المركب نفسه",
+       "arz": "نفس المركب"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Elements",
+       "ar": "عنصران",
+       "arz": "عنصرين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "A shared formula with different properties is the signature of isomerism.",
+     "ar": "اشتراك الصيغة مع اختلاف الخواص هو علامة التماثل التركيبي.",
+     "arz": "اشتراك الصيغة مع اختلاف الخواص هو علامة التماثل التركيبي."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: isomers have different formulae. What is the slip?",
+     "ar": "يكتب طالب: المتشكلات لها صيغ مختلفة. أين الخطأ؟",
+     "arz": "طالب كتب: المتشكلين ليهم صيغ مختلفة. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Isomers share the molecular formula and differ in arrangement",
+       "ar": "المتشكلات تتشارك الصيغة الجزيئية وتختلف في الترتيب",
+       "arz": "المتشكلين ليهم نفس الصيغة الجزيئية وبيختلفوا في الترتيب"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Isomers are elements",
+       "ar": "المتشكلات عناصر",
+       "arz": "المتشكلين عناصر"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Isomers have no bonds",
+       "ar": "المتشكلات بلا روابط",
+       "arz": "المتشكلين مفيش فيهم روابط"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The shared formula is the definition; the arrangement is the difference.",
+     "ar": "الصيغة المشتركة هي التعريف، والترتيب هو الفرق.",
+     "arz": "الصيغة المشتركة هي التعريف، والترتيب هو الفرق."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u5.l3.quiz",
+  "lessonId": "chemistry.prep3.u5.l3",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What kind of reaction does an alkane undergo with chlorine?",
+     "ar": "أي نوع من التفاعلات يجريه الألكان مع الكلور؟",
+     "arz": "الألكان بيعمل أنهي نوع تفاعل مع الكلور؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Substitution",
+       "ar": "استبدال",
+       "arz": "استبدال"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Addition",
+       "ar": "إضافة",
+       "arz": "إضافة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Neutralisation",
+       "ar": "تعادل",
+       "arz": "تعادل"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "With only single bonds there is nothing to add across, so a hydrogen is replaced.",
+     "ar": "مع الروابط الأحادية لا شيء تُضاف إليه، فيحل الهيدروجين محلها.",
+     "arz": "مع الروابط الأحادية مفيش حاجة تتضاف عليها، فالهيدروجين بيحل محلها."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which alkane has five carbons?",
+     "ar": "أي ألكان له خمس ذرات كربون؟",
+     "arz": "أنهي ألكان عنده خمس ذرات كربون؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Pentane",
+       "ar": "البنتان",
+       "arz": "البنتان"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Butane",
+       "ar": "البيوتان",
+       "arz": "البيوتان"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Hexane",
+       "ar": "الهكسان",
+       "arz": "الهكسان"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The prefix follows the carbon count: pent means five.",
+     "ar": "البادئة تتبع عدد الكربونات: بنت تعني خمسة.",
+     "arz": "البادئة بتتبع عدد الكربونات: بنت معناها خمسة."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: alkanes add chlorine across the bond. What is the slip?",
+     "ar": "يكتب طالب: تضيف الألكانات الكلور عبر الرابطة. أين الخطأ؟",
+     "arz": "طالب كتب: الألكانات بتضيف الكلور على الرابطة. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "There is no multiple bond in an alkane to add across",
+       "ar": "لا توجد رابطة متعددة في الألكان لتُضاف إليها",
+       "arz": "مفيش رابطة متعددة في الألكان يتضاف عليها"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Chlorine does not react",
+       "ar": "الكلور لا يتفاعل",
+       "arz": "الكلور مش بيتفاعل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Alkanes have no hydrogen",
+       "ar": "الألكانات بلا هيدروجين",
+       "arz": "الألكانات مفيش فيها هيدروجين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Addition needs a double or triple bond, which a saturated alkane lacks.",
+     "ar": "الإضافة تحتاج رابطة مزدوجة أو ثلاثية، وهي غائبة في الألكان المشبع.",
+     "arz": "الإضافة محتاجة رابطة مزدوجة أو تلاتية، وهي مش موجودة في الألكان المشبع."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u5.l4.quiz",
+  "lessonId": "chemistry.prep3.u5.l4",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which reagent decolourises with an alkene?",
+     "ar": "أي كاشف يزول لونه مع الألكين؟",
+     "arz": "أنهي كاشف لونه بيزول مع الألكين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Bromine water",
+       "ar": "ماء البروم",
+       "arz": "ماء البروم"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Sodium chloride solution",
+       "ar": "محلول كلوريد الصوديوم",
+       "arz": "محلول كلوريد الصوديوم"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Distilled water",
+       "ar": "الماء المقطر",
+       "arz": "المية المقطرة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Bromine adds across the double bond, and the colour goes with it.",
+     "ar": "البروم يضيف عبر الرابطة المزدوجة، ويذهب اللون معه.",
+     "arz": "البروم بيضيف على الرابطة المزدوجة، واللون بيروح معاه."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Ethene is hydrogenated over nickel. What is the product?",
+     "ar": "تُهدرج الإيثين على النيكل. ما الناتج؟",
+     "arz": "الإيثين بيتهدرج على النيكل. الناتج إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Ethane",
+       "ar": "الإيثان",
+       "arz": "الإيثان"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Ethanol",
+       "ar": "الإيثانول",
+       "arz": "الإيثانول"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Ethanoic acid",
+       "ar": "حمض الإيثانويك",
+       "arz": "حمض الإيثانويك"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Hydrogen adds across the double bond and leaves a saturated alkane.",
+     "ar": "الهيدروجين يضيف عبر الرابطة المزدوجة ويترك ألكانًا مشبعًا.",
+     "arz": "الهيدروجين بيضيف على الرابطة المزدوجة وبيسيب ألكان مشبع."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: alkenes are unreactive because the double bond is strong. What is the slip?",
+     "ar": "يكتب طالب: الألكينات غير نشطة لأن الرابطة المزدوجة قوية. أين الخطأ؟",
+     "arz": "طالب كتب: الألكينات مش نشطة لأن الرابطة المزدوجة قوية. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The double bond is the reactive site, not a shield",
+       "ar": "الرابطة المزدوجة موضع النشاط لا درع",
+       "arz": "الرابطة المزدوجة مكان النشاط مش درع"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Alkenes have single bonds",
+       "ar": "الألكينات فيها روابط أحادية",
+       "arz": "الألكينات فيها روابط أحادية"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Hydrogen cannot add",
+       "ar": "الهيدروجين لا يضيف",
+       "arz": "الهيدروجين مش بيضيف"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "High electron density attracts reagents, which is why addition happens there.",
+     "ar": "الكثافة الإلكترونية العالية تجذب الكواشف، ولهذا تحدث الإضافة هناك.",
+     "arz": "الكثافة الإلكترونية العالية بتجذب الكواشف، وعشان كده الإضافة بتحصل هناك."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u5.l5.quiz",
+  "lessonId": "chemistry.prep3.u5.l5",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "How many molecules of hydrogen does ethyne take to become ethane?",
+     "ar": "كم جزيء هيدروجين يأخذه الإيثاين ليصير إيثانًا؟",
+     "arz": "الإيثاين بياخد كام جزيء هيدروجين عشان يبقى إيثان؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Two",
+       "ar": "اثنان",
+       "arz": "اتنين"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "One",
+       "ar": "واحد",
+       "arz": "واحد"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Three",
+       "ar": "ثلاثة",
+       "arz": "تلاتة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Two of the three bonds open, so two additions are needed.",
+     "ar": "تنفتح رابطتان من الثلاث، فتلزم إضافتان.",
+     "arz": "بتتفتح رابطتين من التلات، فمحتاج إضافتين."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Why is ethyne used in welding?",
+     "ar": "لماذا يُستخدم الإيثاين في اللحام؟",
+     "arz": "ليه الإيثاين بيتستخدم في اللحام؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "It burns in oxygen with a very hot flame",
+       "ar": "يحترق في الأكسجين بلهب شديد الحرارة",
+       "arz": "بيحترق في الأكسجين بلهب حرّارته عالية"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "It does not burn",
+       "ar": "لا يحترق",
+       "arz": "مش بيحترق"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "It is a liquid at room temperature",
+       "ar": "سائل في درجة حرارة الغرفة",
+       "arz": "سايل في حرارة الأوضة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The heat of its combustion with oxygen is what the torch uses.",
+     "ar": "حرارة احتراقه مع الأكسجين هي ما يستخدمه المشعل.",
+     "arz": "حرارة احتراقه مع الأكسجين هي اللي المشعل بيستخدمها."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: an alkyne takes one addition because it has one triple bond. What is the slip?",
+     "ar": "يكتب طالب: يأخذ الألكاين إضافة واحدة لأن له رابطة ثلاثية واحدة. أين الخطأ؟",
+     "arz": "طالب كتب: الألكاين بياخد إضافة واحدة لأن عنده رابطة تلاتية واحدة. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "One triple bond allows two additions",
+       "ar": "الرابطة الثلاثية الواحدة تتيح إضافتين",
+       "arz": "الرابطة التلاتية الواحدة بتتيح إضافتين"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Alkynes take no addition",
+       "ar": "الألكاينات لا تأخذ إضافة",
+       "arz": "الألكاينات مش بتاخد إضافة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A triple bond is three bonds to one atom",
+       "ar": "الرابطة الثلاثية ثلاث روابط بذرة واحدة",
+       "arz": "الرابطة التلاتية تلات روابط بذرة واحدة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The triple bond is two pi bonds, and each can open in an addition.",
+     "ar": "الرابطة الثلاثية رابطتان باي، وكل منهما يمكن أن تنفتح في إضافة.",
+     "arz": "الرابطة التلاتية رابطتين باي، وكل واحدة فيهم تنفع تتفتح في إضافة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u5.l6.quiz",
+  "lessonId": "chemistry.prep3.u5.l6",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "How are the six pi electrons of benzene arranged?",
+     "ar": "كيف تُرتب إلكترونات البنزين الست من النوع باي؟",
+     "arz": "إلكترونات البنزين الست من النوع باي بتيجي إزاي؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Spread over the whole ring",
+       "ar": "موزعة على الحلقة كلها",
+       "arz": "موزعة على الحلقة كلها"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Fixed in three separate double bonds",
+       "ar": "مثبتة في ثلاث روابط مزدوجة منفصلة",
+       "arz": "مثبتة في تلات روابط مزدوجة منفصلة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Held on one carbon",
+       "ar": "محصورة في ذرة كربون واحدة",
+       "arz": "محصورة في ذرة كربون واحدة"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Delocalisation over the ring is what gives benzene its stability.",
+     "ar": "التمركز اللامركزي على الحلقة هو ما يمنح البنزين ثباته.",
+     "arz": "التمركز اللامركزي على الحلقة هو اللي بيدي البنزين ثباته."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Benzene with chlorine in sunlight gives which type of product?",
+     "ar": "يعطي البنزين مع الكلور في ضوء الشمس أي نوع من النواتج؟",
+     "arz": "البنزين مع الكلور في نور الشمس بيدي أنهي نوع نواتج؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "A substitution product",
+       "ar": "ناتج استبدال",
+       "arz": "ناتج استبدال"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "An addition product",
+       "ar": "ناتج إضافة",
+       "arz": "ناتج إضافة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "No product",
+       "ar": "لا ناتج",
+       "arz": "مفيش ناتج"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Keeping the ring intact means a hydrogen leaves and chlorine takes its place.",
+     "ar": "حفظ الحلقة يعني خروج هيدروجين وحلول الكلور مكانه.",
+     "arz": "حفظ الحلقة معناه خروج هيدروجين وحلول الكلور مكانه."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: benzene adds bromine like an alkene. What is the slip?",
+     "ar": "يكتب طالب: يضيف البنزين البروم كالألكين. أين الخطأ؟",
+     "arz": "طالب كتب: البنزين بيضيف بروم زي الألكين. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Addition would break the delocalised ring, so substitution is preferred",
+       "ar": "الإضافة تهدم الحلقة اللامركزية، فيُفضل الاستبدال",
+       "arz": "الإضافة بتهدّ الحلقة اللامركزية، فبيتفضل الاستبدال"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Benzene has no electrons",
+       "ar": "البنزين بلا إلكترونات",
+       "arz": "البنزين مفيش فيه إلكترونات"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Bromine does not react with rings",
+       "ar": "البروم لا يتفاعل مع الحلقات",
+       "arz": "البروم مش بيتفاعل مع الحلقات"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The stability of the ring is lost in addition, which is why it does not happen readily.",
+     "ar": "يضيع ثبات الحلقة في الإضافة، ولهذا لا تحدث بسهولة.",
+     "arz": "ثبات الحلقة بيضيع في الإضافة، وعشان كده مش بتحصل بسهولة."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u5.l7.quiz",
+  "lessonId": "chemistry.prep3.u5.l7",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which compound dissolves in sodium hydroxide because of an acidic hydroxyl?",
+     "ar": "أي مركب يذوب في هيدروكسيد الصوديوم لحموضة الهيدروكسيل فيه؟",
+     "arz": "أنهي مركب بيذوب في هيدروكسيد الصوديوم بسبب حموضة الهيدروكسيل؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Phenol",
+       "ar": "الفينول",
+       "arz": "الفينول"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Ethanol",
+       "ar": "الإيثانول",
+       "arz": "الإيثانول"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Ethane",
+       "ar": "الإيثان",
+       "arz": "الإيثان"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The ring stabilises the ion left after losing a proton, so phenol is acidic enough.",
+     "ar": "الحلقة تثبت الأيون المتبقي بعد فقد البروتون، فالفينول حامضي بما يكفي.",
+     "arz": "الحلقة بتثبت الأيون اللي بيفضل بعد فقد البروتون، فالفينول حامضي كفاية."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Propan-2-ol has two carbons attached to the hydroxyl carbon. What class is it?",
+     "ar": "يحتوي بروبان-2-ول على كربونين متصلين بكربون الهيدروكسيل. ما صنفه؟",
+     "arz": "بروبان-2-ول فيه كربونين على كربون الهيدروكسيل. صنفه إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Secondary",
+       "ar": "ثانوي",
+       "arz": "ثانوي"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Primary",
+       "ar": "أولي",
+       "arz": "أولي"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Tertiary",
+       "ar": "ثلاثي",
+       "arz": "تلاتي"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Two attached carbons make it secondary, and the name marks the position.",
+     "ar": "كربونان متصلان يجعلانه ثانويًا، والاسم يبين الموضع.",
+     "arz": "كربونين متصلين بيخلوه ثانوي، والاسم بيبيّن المكان."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: phenol is an alcohol because it has a hydroxyl group. What is the slip?",
+     "ar": "يكتب طالب: الفينول كحول لأنه يحمل مجموعة هيدروكسيل. أين الخطأ؟",
+     "arz": "طالب كتب: الفينول كحول لأنه فيه مجموعة هيدروكسيل. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The hydroxyl sits on a ring carbon, which makes it a phenol",
+       "ar": "الهيدروكسيل على كربون حلقة، وهذا يجعله فينولًا",
+       "arz": "الهيدروكسيل على كربون حلقة، وده بيخليه فينول"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Phenol has no hydroxyl",
+       "ar": "الفينول بلا هيدروكسيل",
+       "arz": "الفينول مفيش فيه هيدروكسيل"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Alcohols have no hydroxyl",
+       "ar": "الكحولات بلا هيدروكسيل",
+       "arz": "الكحولات مفيش فيها هيدروكسيل"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The carbon that carries the group decides the class.",
+     "ar": "الكربون الحامل للمجموعة هو الذي يحدد الصنف.",
+     "arz": "الكربون اللي شايل المجموعة هو اللي بيحدد الصنف."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u5.l8.quiz",
+  "lessonId": "chemistry.prep3.u5.l8",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Which group defines a carboxylic acid?",
+     "ar": "أي مجموعة تعرّف الحمض الكربوكسيلي؟",
+     "arz": "أنهي مجموعة بتعرّف الحمض الكربوكسيلي؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Carboxyl",
+       "ar": "الكربوكسيل",
+       "arz": "الكربوكسيل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Hydroxyl on a ring",
+       "ar": "هيدروكسيل على حلقة",
+       "arz": "هيدروكسيل على حلقة"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "A carbon to carbon double bond",
+       "ar": "رابطة مزدوجة بين كربونين",
+       "arz": "رابطة مزدوجة بين كربونين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The carboxyl group is the acid group in this family.",
+     "ar": "مجموعة الكربوكسيل هي المجموعة الحامضية في هذه العائلة.",
+     "arz": "مجموعة الكربوكسيل هي المجموعة الحامضية في العيلة دي."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "Ethanoic acid is added to sodium carbonate. What is released?",
+     "ar": "يُضاف حمض الإيثانويك إلى كربونات الصوديوم. ما المنطلق؟",
+     "arz": "حمض الإيثانويك بيتضاف لكربونات الصوديوم. بيطلع إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Carbon dioxide",
+       "ar": "ثاني أكسيد الكربون",
+       "arz": "ثاني أكسيد الكربون"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Hydrogen",
+       "ar": "الهيدروجين",
+       "arz": "الهيدروجين"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Oxygen",
+       "ar": "الأكسجين",
+       "arz": "الأكسجين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "An acid with a carbonate gives carbon dioxide and water.",
+     "ar": "الحمض مع الكربونات يعطي ثاني أكسيد الكربون وماء.",
+     "arz": "الحمض مع الكربونات بيدي ثاني أكسيد الكربون ومية."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: carboxylic acids are weaker than alcohols. What is the slip?",
+     "ar": "يكتب طالب: الأحماض الكربوكسيلية أضعف من الكحولات. أين الخطأ؟",
+     "arz": "طالب كتب: الأحماض الكربوكسيلية أضعف من الكحولات. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "They are stronger acids because the ion spreads charge over two oxygens",
+       "ar": "هي أحماض أقوى لأن الأيون يوزع الشحنة على أكسجينين",
+       "arz": "هي أحماض أقوى لأن الأيون بيوزع الشحنة على أكسجينين"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Alcohols are strong acids",
+       "ar": "الكحولات أحماض قوية",
+       "arz": "الكحولات أحماض قوية"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Neither is acidic",
+       "ar": "لا هذا ولا ذاك حامضي",
+       "arz": "ولا ده ولا ده حامضي"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Delocalisation in the carboxylate ion is what makes the acid stronger.",
+     "ar": "التمركز اللامركزي في أيون الكربوكسيلات هو ما يجعل الحمض أقوى.",
+     "arz": "التمركز اللامركزي في أيون الكربوكسيلات هو اللي بيخلي الحمض أقوى."
+    }
+   }
+  ]
+ },
+ {
+  "id": "chemistry.prep3.u5.l9.quiz",
+  "lessonId": "chemistry.prep3.u5.l9",
+  "title": {
+   "en": "Practice check",
+   "ar": "تدريب للتحقق من الفهم",
+   "arz": "جرّب اللي فهمته"
+  },
+  "questions": [
+   {
+    "id": "q1",
+    "type": "single_choice",
+    "prompt": {
+     "en": "What is lost when an acid and an alcohol form an ester?",
+     "ar": "ما الذي يُفقد عندما يكوّن حمض وكحول أسترًا؟",
+     "arz": "إيه اللي بيتفقد لما حمض وكحول يعملوا أستر؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "Water",
+       "ar": "الماء",
+       "arz": "المية"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Carbon dioxide",
+       "ar": "ثاني أكسيد الكربون",
+       "arz": "ثاني أكسيد الكربون"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Hydrogen",
+       "ar": "الهيدروجين",
+       "arz": "الهيدروجين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "The hydroxyl of the acid and the hydrogen of the alcohol leave as water.",
+     "ar": "هيدروكسيل الحمض وهيدروجين الكحول يخرجان ماءً.",
+     "arz": "هيدروكسيل الحمض وهيدروجين الكحول بيطلعوا مية."
+    }
+   },
+   {
+    "id": "q2",
+    "type": "single_choice",
+    "prompt": {
+     "en": "An ester is boiled with sodium hydroxide. What forms?",
+     "ar": "يُغلى أستر مع هيدروكسيد الصوديوم. ما الذي يتكون؟",
+     "arz": "أستر بيتغلى مع هيدروكسيد الصوديوم. بيتكوّن إيه؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The sodium salt of the acid and the alcohol",
+       "ar": "ملح الصوديوم للحمض والكحول",
+       "arz": "ملح الصوديوم للحمض والكحول"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "The acid and the alcohol only",
+       "ar": "الحمض والكحول فقط",
+       "arz": "الحمض والكحول بس"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "An alkene and water",
+       "ar": "ألكين وماء",
+       "arz": "ألكين ومية"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Alkali hydrolysis gives the salt, which is the soap making reaction.",
+     "ar": "التحلل القلوي يعطي الملح، وهو تفاعل صناعة الصابون.",
+     "arz": "التحلل القلوي بيدي الملح، وهو تفاعل صناعة الصابون."
+    }
+   },
+   {
+    "id": "q3",
+    "type": "single_choice",
+    "prompt": {
+     "en": "A student writes: esters are acids because they come from acids. What is the slip?",
+     "ar": "يكتب طالب: الأسترات أحماض لأنها تأتي من أحماض. أين الخطأ؟",
+     "arz": "طالب كتب: الأسترات أحماض لأنها بتيجي من أحماض. الغلط فين؟"
+    },
+    "options": [
+     {
+      "id": "a",
+      "text": {
+       "en": "The carboxyl hydrogen is gone, so the ester is neutral",
+       "ar": "هيدروجين الكربوكسيل ذهب، فالأستر متعادل",
+       "arz": "هيدروجين الكربوكسيل مشي، فالأستر متعادل"
+      }
+     },
+     {
+      "id": "b",
+      "text": {
+       "en": "Esters are stronger acids",
+       "ar": "الأسترات أحماض أقوى",
+       "arz": "الأسترات أحماض أقوى"
+      }
+     },
+     {
+      "id": "c",
+      "text": {
+       "en": "Esters contain no oxygen",
+       "ar": "الأسترات بلا أكسجين",
+       "arz": "الأسترات مفيش فيها أكسجين"
+      }
+     }
+    ],
+    "correctOptionIds": [
+     "a"
+    ],
+    "explanation": {
+     "en": "Esterification removes the acidic hydrogen, and with it the acidity.",
+     "ar": "الأسترة تزيل الهيدروجين الحامضي ومعها الحموضة.",
+     "arz": "الأسترة بتشيل الهيدروجين الحامضي ومعاه الحموضة."
+    }
+   }
+  ]
+ }
 ]
