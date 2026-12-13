@@ -133,6 +133,10 @@ jobs:
           api-level: 30
           target: default
           arch: x86_64
+          # A real phone's frame. The default AVD is a 320x640dp box, which is not a screen
+          # anyone ships: five nav labels truncate on it and a screenshot of it says nothing
+          # about how the app looks in a hand.
+          profile: pixel_6
           disable-animations: true
           emulator-options: -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect
           script: |
