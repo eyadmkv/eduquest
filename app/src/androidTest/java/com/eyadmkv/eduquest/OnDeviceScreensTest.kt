@@ -177,12 +177,16 @@ class OnDeviceScreensTest {
             // unit's title: a copy change in a topic name is not a defect in the challenge, and
             // waiting on one is what turned this walk into a timeout instead of a capture.
             runCatching { waitForText("Topic mastery") }
-            val startButton = compose.onAllNodesWithText("Start mastery challenge", substring = true)
-            if (startButton.fetchSemanticsNodes().isEmpty()) {
+            // The subject screen's challenge control is labelled "Topic mastery"; "Start mastery
+            // challenge" is the button on the entry screen it opens. The walk looked for the
+            // second on the first screen, found nothing, and timed out before it ever captured
+            // anything, which is why this screen never reached the artifact.
+            val masteryEntry = compose.onAllNodesWithText("Topic mastery", substring = true)
+            if (masteryEntry.fetchSemanticsNodes().isEmpty()) {
                 File(outDir, "07-mastery-entry-tree.txt").writeText(compose.onRoot().printToString())
-                throw AssertionError("no mastery challenge entry on the subject screen")
+                throw AssertionError("no topic mastery control on the subject screen")
             }
-            startButton[0].performClick()
+            masteryEntry[0].performClick()
             compose.waitForIdle()
             // The entry screen, with the app bar as the device draws it. Whether it is the entry
             // or the locked state, the tree is the answer he asked for, so it is written either
