@@ -5,7 +5,8 @@ import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performScrollToIndex
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeUp
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.printToString
@@ -108,11 +109,15 @@ class OnDeviceScreensTest {
      * the last row either clears the bar or does not.
      */
     private fun scrollToEndAndCapture(name: String) {
-        runCatching {
-            compose.onAllNodes(androidx.compose.ui.test.hasScrollAction())[0]
-                .performScrollToIndex(80)
+        // Swipes, not a scroll-to-index: a lazy list's index action needs the item to exist, and
+        // the first attempt silently did nothing, so the "bottom" capture was the top of the page.
+        repeat(8) {
+            runCatching {
+                compose.onAllNodes(androidx.compose.ui.test.hasScrollAction())[0]
+                    .performTouchInput { swipeUp() }
+            }
+            compose.waitForIdle()
         }
-        compose.waitForIdle()
         capture(name)
     }
 
