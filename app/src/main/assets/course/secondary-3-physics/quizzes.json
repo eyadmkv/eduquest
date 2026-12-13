@@ -50,6 +50,92 @@
           "ar": "شدة التيار هي الشحنة لكل وحدة زمن.",
           "arz": "شدة التيار هي الشحنة في وحدة الزمن."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A potential difference of 12 volts drives a current of 3 amperes through a resistor. What is its resistance?",
+          "ar": "فرق جهد ١٢ فولت يمرر تيارًا شدته ٣ أمبير في مقاومة. ما مقاومتها؟",
+          "arz": "فرق جهد ١٢ فولت بيمرر تيار شدته ٣ أمبير في مقاومة. مقاومتها كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "4 ohms",
+              "ar": "٤ أوم",
+              "arz": "٤ أوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "36 ohms",
+              "ar": "٣٦ أوم",
+              "arz": "٣٦ أوم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "0.25 ohm",
+              "ar": "٠٫٢٥ أوم",
+              "arz": "٠٫٢٥ أوم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Resistance is the potential difference divided by the current, so 12 over 3 is 4 ohms. Multiplying gives 36 and dividing the other way gives 0.25.",
+          "ar": "المقاومة هي فرق الجهد مقسومًا على التيار، أي ١٢ ÷ ٣ = ٤ أوم. والضرب يعطي ٣٦ والقسمة بالعكس تعطي ٠٫٢٥.",
+          "arz": "المقاومة هي فرق الجهد مقسوم على التيار، يعني ١٢ ÷ ٣ = ٤ أوم. والضرب بيدي ٣٦ والقسمة بالعكس بتدي ٠٫٢٥."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is potential difference measured in, and what does one unit mean?",
+          "ar": "بماذا يقاس فرق الجهد، وماذا تعني الوحدة الواحدة؟",
+          "arz": "فرق الجهد بيتقاس بإيه، والوحدة الواحدة معناها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "In volts, and one volt is one joule of energy per coulomb of charge",
+              "ar": "بالفولت، والفولت الواحد جول من الطاقة لكل كولوم شحنة",
+              "arz": "بالفولت، والفولت الواحد جول طاقة لكل كولوم شحنة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In volts, and one volt is one coulomb per second",
+              "ar": "بالفولت، والفولت الواحد كولوم لكل ثانية",
+              "arz": "بالفولت، والفولت الواحد كولوم في التانية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "In amperes, and one ampere is one joule per coulomb",
+              "ar": "بالأمبير، والأمبير الواحد جول لكل كولوم",
+              "arz": "بالأمبير، والأمبير الواحد جول لكل كولوم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Potential difference is the energy transferred per unit charge, so the volt is a joule per coulomb. A coulomb per second is the ampere, which is current and not potential difference.",
+          "ar": "فرق الجهد هو الطاقة المنقولة لكل وحدة شحنة، فالفولت جول لكل كولوم. والكولوم لكل ثانية هو الأمبير، أي التيار لا فرق الجهد.",
+          "arz": "فرق الجهد هو الطاقة المنقولة لكل وحدة شحنة، فالفولت جول لكل كولوم. والكولوم في التانية هو الأمبير، يعني التيار مش فرق الجهد."
+        }
       }
     ]
   },
@@ -103,6 +189,92 @@
           "en": "The internal resistance carries the same current, so it takes a share of the voltage.",
           "ar": "المقاومة الداخلية يحملها التيار نفسه فتأخذ نصيبًا من الجهد.",
           "arz": "المقاومة الداخلية بيحملها نفس التيار فبتاخد نصيب من الجهد."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two resistors of 6 ohms each are connected in parallel. What is the combined resistance?",
+          "ar": "مقاومتان كل منهما ٦ أوم موصولتان على التوازي. ما المقاومة المكافئة؟",
+          "arz": "مقاومتين كل واحدة ٦ أوم موصولين على التوازي. المقاومة المكافئة كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "3 ohms",
+              "ar": "٣ أوم",
+              "arz": "٣ أوم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "12 ohms",
+              "ar": "١٢ أوم",
+              "arz": "١٢ أوم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "6 ohms",
+              "ar": "٦ أوم",
+              "arz": "٦ أوم"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "In parallel the reciprocals add, so two equal resistors give half of one of them, which is 3 ohms. Adding them as in series gives 12 ohms.",
+          "ar": "في التوازي تُجمع المقلوبات، فمقاومتان متساويتان تعطيان نصف إحداهما، أي ٣ أوم. وجمعهما كما في التوالي يعطي ١٢ أوم.",
+          "arz": "في التوازي بتتجمع المقلوبات، فمقاومتين متساويتين بيدوا نص واحدة منهم، يعني ٣ أوم. وجمعهم زي التوالي بيدي ١٢ أوم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What stays the same through resistors connected in series?",
+          "ar": "ما الذي يبقى ثابتًا في المقاومات الموصولة على التوالي؟",
+          "arz": "إيه اللي بيفضل ثابت في المقاومات الموصولة على التوالي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The current",
+              "ar": "التيار",
+              "arz": "التيار"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The potential difference",
+              "ar": "فرق الجهد",
+              "arz": "فرق الجهد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The resistance",
+              "ar": "المقاومة",
+              "arz": "المقاومة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "There is one path, so the same current passes through each resistor while the potential difference divides between them. In parallel it is the potential difference that is shared equally.",
+          "ar": "المسار واحد، فالتيار نفسه يمر في كل مقاومة بينما يتوزع فرق الجهد بينها. وفي التوازي يكون فرق الجهد هو المشترك.",
+          "arz": "المسار واحد، فالتيار نفسه بيمر في كل مقاومة بينما فرق الجهد بيتوزع بينهم. وفي التوازي فرق الجهد هو المشترك."
         }
       }
     ]
@@ -158,6 +330,92 @@
           "ar": "الإبهام مع التيار والأصابع الملتوية تعطي المجال.",
           "arz": "الإبهام مع التيار والصوابع الملتوية بتدّي المجال."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens to the flux density at double the distance from a long straight wire?",
+          "ar": "ماذا يحدث لكثافة الفيض عند مضاعفة البعد عن سلك مستقيم طويل؟",
+          "arz": "كثافة الفيض بيحصل لها إيه لو بعدنا ضعف البعد عن سلك مستقيم طويل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It falls, because the field weakens with distance",
+              "ar": "تقل، لأن المجال يضعف بالبعد",
+              "arz": "بتقل، لأن المجال بيضعف بالبعد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It stays the same, because the current is unchanged",
+              "ar": "تبقى كما هي، لأن التيار لم يتغير",
+              "arz": "بتفضل زي ما هي، لأن التيار ما اتغيرش"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It doubles, because the distance doubled",
+              "ar": "تتضاعف، لأن البعد تضاعف",
+              "arz": "بتتضاعف، لأن البعد اتضاعف"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The field of a long straight wire weakens as the distance from it grows, which is why the field lines spread out. The current sets the strength at a given distance, not at every distance.",
+          "ar": "مجال السلك المستقيم الطويل يضعف بزيادة البعد عنه، ولهذا تتباعد خطوط المجال. والتيار يحدد الشدة عند بعد معين لا عند كل بعد.",
+          "arz": "مجال السلك المستقيم الطويل بيضعف بزيادة البعد عنه، وعشان كده خطوط المجال بتتباعد. والتيار بيحدد الشدة عند بعد معين مش عند كل بعد."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What shape do the magnetic field lines around a straight current take?",
+          "ar": "ما شكل خطوط المجال المغناطيسي حول تيار مستقيم؟",
+          "arz": "خطوط المجال المغناطيسي حول تيار مستقيم شكلها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Circles around the wire",
+              "ar": "دوائر حول السلك",
+              "arz": "دواير حوالين السلك"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Straight lines parallel to the wire",
+              "ar": "خطوط مستقيمة موازية للسلك",
+              "arz": "خطوط مستقيمة موازية للسلك"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Lines radiating away from the wire",
+              "ar": "خطوط تشع بعيدًا عن السلك",
+              "arz": "خطوط بتشع بعيد عن السلك"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The field lines close on themselves in circles whose plane is perpendicular to the wire, and the right hand rule gives their direction. Radiating lines would describe a point charge, not a current.",
+          "ar": "خطوط المجال تغلق على نفسها في دوائر مستواها عمودي على السلك، وتعطي قاعدة اليد اليمنى اتجاهها. والخطوط المشعة تصف شحنة نقطية لا تيارًا.",
+          "arz": "خطوط المجال بتقفل على نفسها في دواير مستواها عمودي على السلك، وقاعدة اليد اليمنى بتدي اتجاهها. والخطوط المشعة بتوصف شحنة نقطية مش تيار."
+        }
       }
     ]
   },
@@ -211,6 +469,92 @@
           "en": "The shunt keeps the coil current small while the circuit current is large.",
           "ar": "المجزئ يبقي تيار الملف صغيرًا والتيار الكلي كبيرًا.",
           "arz": "المجزئ بيخلّي تيار الملف صغير والتيار الكلي كبير."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the shunt in an ammeter do?",
+          "ar": "ماذا يفعل المجزئ في الأميتر؟",
+          "arz": "المجزئ في الأميتر بيعمل إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It carries most of the current so that only a small part passes through the galvanometer",
+              "ar": "يحمل معظم التيار فيمر جزء صغير في الجلفانومتر",
+              "arz": "بيشيل معظم التيار فبيمر جزء صغير في الجلفانومتر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It increases the resistance of the instrument",
+              "ar": "يزيد مقاومة الجهاز",
+              "arz": "بيزيد مقاومة الجهاز"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It converts the ammeter into a voltmeter",
+              "ar": "يحول الأميتر إلى فولتميتر",
+              "arz": "بيحول الأميتر لفولتميتر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The galvanometer takes only a small full scale current, so a low resistance in parallel diverts the rest and the instrument reads larger currents. Adding resistance in series would make a voltmeter.",
+          "ar": "الجلفانومتر يتحمل تيارًا صغيرًا عند الانحراف الكامل، فمقاومة صغيرة على التوازي تحول الباقي ويقرأ الجهاز تيارات أكبر. وإضافة مقاومة على التوالي تصنع فولتميتر.",
+          "arz": "الجلفانومتر بيتحمل تيار صغير عند الانحراف الكامل، فمقاومة صغيرة على التوازي بتحول الباقي والجهاز بيقرا تيارات أكبر. وإضافة مقاومة على التوالي بتعمل فولتميتر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How is a voltmeter connected, and why?",
+          "ar": "كيف يوصل الفولتميتر، ولماذا؟",
+          "arz": "الفولتميتر بيتوصل إزاي، وليه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "In parallel with the component, with a high resistance so that it takes little current",
+              "ar": "على التوازي مع المكوّن، بمقاومة عالية حتى يسحب تيارًا قليلًا",
+              "arz": "على التوازي مع المكوّن، بمقاومة عالية عشان يسحب تيار قليل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "In series with the component, with a low resistance",
+              "ar": "على التوالي مع المكوّن، بمقاومة منخفضة",
+              "arz": "على التوالي مع المكوّن، بمقاومة منخفضة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "In parallel with a low resistance so that it reads accurately",
+              "ar": "على التوازي بمقاومة منخفضة حتى يقرأ بدقة",
+              "arz": "على التوازي بمقاومة منخفضة عشان يقرا بدقة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A voltmeter measures the potential difference across a component, so it sits in parallel, and a high resistance keeps it from drawing a current that would change the circuit. A low resistance in parallel would short the component.",
+          "ar": "الفولتميتر يقيس فرق الجهد على مكوّن، فيوصل على التوازي، والمقاومة العالية تمنعه من سحب تيار يغير الدائرة. والمقاومة المنخفضة على التوازي تقصر المكوّن.",
+          "arz": "الفولتميتر بيقيس فرق الجهد على مكوّن، فبيتوصل على التوازي، والمقاومة العالية بتمنعه يسحب تيار يغير الدائرة. والمقاومة المنخفضة على التوازي بتقصر المكوّن."
         }
       }
     ]
@@ -266,6 +610,92 @@
           "ar": "التأثير المستحث يعارض التغير دائمًا، وهو ما يحفظ الطاقة.",
           "arz": "التأثير المستحث بيعارض التغير دايمًا، وده اللي بيحفظ الطاقة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "The number of turns in a coil is doubled while the rate of change of flux stays the same. What happens to the induced emf?",
+          "ar": "يُضاعف عدد لفات ملف مع بقاء معدل تغير الفيض كما هو. ماذا يحدث للقوة الدافعة المستحثة؟",
+          "arz": "عدد لفات ملف بيتضاعف ومعدل تغير الفيض زي ما هو. القوة الدافعة المستحثة بيحصل لها إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It doubles",
+              "ar": "تتضاعف",
+              "arz": "بتتضاعف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It halves",
+              "ar": "تنخفض إلى النصف",
+              "arz": "بتنزل للنص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays the same",
+              "ar": "تبقى كما هي",
+              "arz": "بتفضل زي ما هي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The induced emf is proportional to the rate of change of flux and to the number of turns, so doubling the turns doubles the emf. Halving would need half the turns.",
+          "ar": "القوة الدافعة المستحثة تتناسب مع معدل تغير الفيض ومع عدد اللفات، فمضاعفة اللفات تضاعف القوة الدافعة. والنصف يحتاج نصف اللفات.",
+          "arz": "القوة الدافعة المستحثة بتتناسب مع معدل تغير الفيض ومع عدد اللفات، فمضاعفة اللفات بتضاعف القوة الدافعة. والنص محتاج نص اللفات."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does Lenz law say about the direction of an induced current?",
+          "ar": "ماذا تقول قاعدة لنز عن اتجاه التيار المستحث؟",
+          "arz": "قاعدة لنز بتقول إيه عن اتجاه التيار المستحث؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It opposes the change in flux that produced it",
+              "ar": "يعارض تغير الفيض الذي أنتجه",
+              "arz": "بيعارض تغير الفيض اللي أنتجه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is always in the same direction as the change",
+              "ar": "يكون دائمًا في اتجاه التغير نفسه",
+              "arz": "بيبقى دايمًا في نفس اتجاه التغير"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is always clockwise",
+              "ar": "يكون دائمًا في اتجاه عقارب الساعة",
+              "arz": "بيبقى دايمًا في اتجاه عقارب الساعة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The induced current sets up a field that acts against the change in flux, which is a statement of conservation of energy. A current in the direction of the change would reinforce it without any work being done.",
+          "ar": "التيار المستحث ينشئ مجالًا يعمل ضد تغير الفيض، وهذا تعبير عن حفظ الطاقة. والتيار في اتجاه التغير يعززه دون بذل شغل.",
+          "arz": "التيار المستحث بيعمل مجال بيعمل ضد تغير الفيض، وده تعبير عن حفظ الطاقة. والتيار في اتجاه التغير بيعززه من غير بذل شغل."
+        }
       }
     ]
   },
@@ -319,6 +749,92 @@
           "en": "Loss falls with the square of the current, so a lower current saves energy.",
           "ar": "الفقد يتناسب مع مربع التيار، فتيار أقل يوفر الطاقة.",
           "arz": "الفقد بيتناسب مع مربع التيار، فتيار أقل بيوفر الطاقة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A transformer has 200 turns in the primary and 1000 in the secondary, and the primary is connected to 20 volts. What is the secondary voltage?",
+          "ar": "لمحول ٢٠٠ لفة في الملف الابتدائي و١٠٠٠ لفة في الثانوي، والابتدائي موصول بـ ٢٠ فولت. ما جهد الثانوي؟",
+          "arz": "لمحول ٢٠٠ لفة في الملف الابتدائي و١٠٠٠ لفة في الثانوي، والابتدائي موصول بـ ٢٠ فولت. جهد الثانوي كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "100 volts",
+              "ar": "١٠٠ فولت",
+              "arz": "١٠٠ فولت"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "4 volts",
+              "ar": "٤ فولت",
+              "arz": "٤ فولت"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "20 volts",
+              "ar": "٢٠ فولت",
+              "arz": "٢٠ فولت"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The voltage ratio equals the turns ratio, and 1000 over 200 is five, so 20 volts becomes 100 volts. Four volts inverts the ratio and makes it a step-down transformer.",
+          "ar": "نسبة الجهد تساوي نسبة اللفات، و١٠٠٠ ÷ ٢٠٠ = ٥، فـ ٢٠ فولت تصير ١٠٠ فولت. و٤ فولت تقلب النسبة فتجعل المحول خافضًا.",
+          "arz": "نسبة الجهد بتساوي نسبة اللفات، و١٠٠٠ ÷ ٢٠٠ = ٥، فـ ٢٠ فولت تبقى ١٠٠ فولت. و٤ فولت بتقلب النسبة فبتخلي المحول خافض."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is electrical power transmitted at high voltage?",
+          "ar": "لماذا تُنقل القدرة الكهربائية عند جهد عالٍ؟",
+          "arz": "ليه القدرة الكهربائية بتتنقل عند جهد عالي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because the current is smaller for the same power, so less energy is lost as heat in the cables",
+              "ar": "لأن التيار أصغر عند القدرة نفسها، فتقل الطاقة المفقودة حرارةً في الكابلات",
+              "arz": "لأن التيار أصغر عند نفس القدرة، فالطاقة المفقودة حرارة في الكابلات بتقل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because high voltage travels faster through the cable",
+              "ar": "لأن الجهد العالي ينتقل أسرع في الكابل",
+              "arz": "لأن الجهد العالي بيتنقل أسرع في الكابل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because the cables then need no insulation",
+              "ar": "لأن الكابلات تصير بلا حاجة إلى عزل",
+              "arz": "لأن الكابلات بتبقى مش محتاجة عزل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "For a fixed power, raising the voltage lowers the current, and the heat lost in the cable depends on the square of the current. High voltage therefore wastes less, which is why transmission lines run at high voltage and low current.",
+          "ar": "عند قدرة ثابتة، رفع الجهد يخفض التيار، والحرارة المفقودة في الكابل تعتمد على مربع التيار. فالجهد العالي يهدر أقل، ولهذا تعمل خطوط النقل بجهد عالٍ وتيار صغير.",
+          "arz": "عند قدرة ثابتة، رفع الجهد بيخفض التيار، والحرارة المفقودة في الكابل بتعتمد على مربع التيار. فالجهد العالي بيهدر أقل، وعشان كده خطوط النقل بتشتغل بجهد عالي وتيار صغير."
         }
       }
     ]
@@ -374,6 +890,92 @@
           "ar": "المكثف يشحن قبل الجهد المطبق فيتقدم التيار.",
           "arz": "المكثف بيشحن قبل الجهد المطبق فالتيار بيتقدم."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "In which component does the current lead the potential difference by a quarter of a cycle?",
+          "ar": "في أي مكوّن يسبق التيار فرق الجهد بربع دورة؟",
+          "arz": "في أنهي مكوّن التيار بيسبق فرق الجهد بربع دورة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The capacitor",
+              "ar": "المكثف",
+              "arz": "المكثف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The inductor",
+              "ar": "الملف",
+              "arz": "الملف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The resistor",
+              "ar": "المقاومة",
+              "arz": "المقاومة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "In a capacitor the current leads by a quarter of a cycle, while in an inductor the current lags by the same amount. In a resistor the two are in phase.",
+          "ar": "في المكثف يسبق التيار بربع دورة، وفي الملف يتأخر التيار بالمقدار نفسه. وفي المقاومة يكونان في الطور نفسه.",
+          "arz": "في المكثف التيار بيسبق بربع دورة، وفي الملف التيار بيتأخر بنفس المقدار. وفي المقاومة الاتنين في نفس الطور."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the phase relation between current and potential difference in a pure resistor?",
+          "ar": "ما علاقة الطور بين التيار وفرق الجهد في مقاومة صرف؟",
+          "arz": "علاقة الطور بين التيار وفرق الجهد في مقاومة صرف إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They are in phase",
+              "ar": "في الطور نفسه",
+              "arz": "في نفس الطور"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The current leads by a quarter of a cycle",
+              "ar": "التيار يسبق بربع دورة",
+              "arz": "التيار بيسبق بربع دورة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The current lags by a quarter of a cycle",
+              "ar": "التيار يتأخر بربع دورة",
+              "arz": "التيار بيتأخر بربع دورة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A resistor has no reactance, so the current follows the potential difference exactly and the two reach their peaks together. The quarter cycle shift belongs to capacitors and inductors.",
+          "ar": "المقاومة بلا مفاعلة، فالتيار يتبع فرق الجهد تمامًا ويبلغان قمتيهما معًا. وإزاحة ربع الدورة تخص المكثفات والملفات.",
+          "arz": "المقاومة من غير مفاعلة، فالتيار بيتبع فرق الجهد بالظبط وبيوصلوا قمتهم مع بعض. وإزاحة ربع الدورة بتخص المكثفات والملفات."
+        }
       }
     ]
   },
@@ -427,6 +1029,92 @@
           "en": "The reactances cancel, leaving only resistance in the circuit.",
           "ar": "تلغي المفاعلتان إحداهما الأخرى فتبقى المقاومة وحدها.",
           "arz": "المفاعلتين بيلغوا بعض فبتفضل المقاومة لوحدها."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the impedance of a series circuit at resonance?",
+          "ar": "ما معاوقة دائرة على التوالي عند الرنين؟",
+          "arz": "معاوقة دايرة على التوالي عند الرنين كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It equals the resistance, because the two reactances cancel",
+              "ar": "تساوي المقاومة، لأن المفاعلتين تتلاشيان",
+              "arz": "بتساوي المقاومة، لأن المفاعلتين بيتلاشوا"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It is zero, because the circuit is in tune",
+              "ar": "تساوي صفرًا، لأن الدائرة في رنين",
+              "arz": "بتساوي صفر، لأن الدايرة في رنين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It is infinite, because the reactances add",
+              "ar": "لا نهائية، لأن المفاعلتين تتجمعان",
+              "arz": "لا نهائية، لأن المفاعلتين بتتجمعوا"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "At resonance the inductive and capacitive reactances are equal and opposite, so they cancel and the impedance falls to the resistance. Zero impedance would need zero resistance, which no real circuit has.",
+          "ar": "عند الرنين تتساوى المفاعلة الحثية والسعوية وتتعاكسان، فتتلاشيان وتنزل المعاوقة إلى المقاومة. والمعاوقة الصفرية تحتاج مقاومة صفرية لا توجد في دائرة حقيقية.",
+          "arz": "عند الرنين المفاعلة الحثية والسعوية بتتساوى وتتعاكس، فبيتلاشوا والمعاوقة بتنزل للمقاومة. والمعاوقة الصفرية محتاجة مقاومة صفرية مش موجودة في دايرة حقيقية."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the value of the power factor at resonance?",
+          "ar": "ما قيمة معامل القدرة عند الرنين؟",
+          "arz": "قيمة معامل القدرة عند الرنين كام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "One, because the current and the voltage are in phase",
+              "ar": "الواحد، لأن التيار وفرق الجهد في الطور نفسه",
+              "arz": "الواحد، لأن التيار وفرق الجهد في نفس الطور"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Zero, because the reactances cancel",
+              "ar": "صفر، لأن المفاعلتين تتلاشيان",
+              "arz": "صفر، لأن المفاعلتين بيتلاشوا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Half, because the circuit is at its natural frequency",
+              "ar": "النصف، لأن الدائرة عند ترددها الطبيعي",
+              "arz": "النص، لأن الدايرة عند ترددها الطبيعي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The power factor is the cosine of the phase angle, and at resonance the angle is zero, so the factor is one and the circuit takes the full power. A zero factor belongs to a purely reactive circuit.",
+          "ar": "معامل القدرة هو جيب تمام زاوية الطور، وعند الرنين تكون الزاوية صفرًا فيكون المعامل واحدًا وتأخذ الدائرة القدرة كاملة. والمعامل الصفري يخص دائرة مفاعلة صرفة.",
+          "arz": "معامل القدرة هو جيب تمام زاوية الطور، وعند الرنين الزاوية صفر فيبقى المعامل واحد والدايرة بتاخد القدرة كاملة. والمعامل الصفري بيخص دايرة مفاعلة صرف."
         }
       }
     ]
@@ -482,6 +1170,92 @@
           "ar": "الانبعاث يتوقف على طاقة الفوتون الواحد لا على عدد الفوتونات.",
           "arz": "الانبعاث بيتوقف على طاقة الفوتون الواحد مش على عدد الفوتونات."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What happens to the energy of a photon when its frequency is doubled?",
+          "ar": "ماذا يحدث لطاقة الفوتون إذا تضاعف تردده؟",
+          "arz": "طاقة الفوتون بيحصل لها إيه لو تردده اتضاعف؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It doubles, because the energy is proportional to the frequency",
+              "ar": "تتضاعف، لأن الطاقة تتناسب مع التردد",
+              "arz": "بتتضاعف، لأن الطاقة بتتناسب مع التردد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It halves",
+              "ar": "تنخفض إلى النصف",
+              "arz": "بتنزل للنص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It stays the same, because the speed of light is constant",
+              "ar": "تبقى كما هي، لأن سرعة الضوء ثابتة",
+              "arz": "بتفضل زي ما هي، لأن سرعة الضوء ثابتة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The quantum energy is the Planck constant multiplied by the frequency, so doubling the frequency doubles the energy. The constant speed of light links frequency and wavelength, not frequency and energy.",
+          "ar": "طاقة الكم هي ثابت بلانك مضروبًا في التردد، فمضاعفة التردد تضاعف الطاقة. وثبات سرعة الضوء يربط التردد بالطول الموجي لا التردد بالطاقة.",
+          "arz": "طاقة الكم هي ثابت بلانك مضروب في التردد، فمضاعفة التردد بتضاعف الطاقة. وثبات سرعة الضوء بيربط التردد بالطول الموجي مش التردد بالطاقة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does increasing the intensity of light above the threshold frequency change?",
+          "ar": "ماذا يغيّر زيادة شدة الضوء فوق التردد الحدي؟",
+          "arz": "زيادة شدة الضوء فوق التردد الحدي بتغير إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The number of photoelectrons, not their maximum kinetic energy",
+              "ar": "عدد الإلكترونات الضوئية، لا طاقتها الحركية العظمى",
+              "arz": "عدد الإلكترونات الضوئية، مش طاقتها الحركية العظمى"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The maximum kinetic energy of each photoelectron",
+              "ar": "الطاقة الحركية العظمى لكل إلكترون",
+              "arz": "الطاقة الحركية العظمى لكل إلكترون"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The threshold frequency itself",
+              "ar": "التردد الحدي نفسه",
+              "arz": "التردد الحدي نفسه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "More intensity means more photons, so more electrons are released, while the energy of each electron is set by the frequency. The threshold frequency is a property of the metal.",
+          "ar": "الشدة الأكبر تعني فوتونات أكثر، فيتحرر إلكترونات أكثر، أما طاقة كل إلكترون فتحددها الترددات. والتردد الحدي خاصية للمعدن.",
+          "arz": "الشدة الأكبر معناها فوتونات أكتر، فبيتحرر إلكترونات أكتر، أما طاقة كل إلكترون فالتردد هو اللي بيحددها. والتردد الحدي خاصية للمعدن."
+        }
       }
     ]
   },
@@ -535,6 +1309,92 @@
           "en": "Wavelength is Planck constant over momentum, so the lighter particle has the longer wave.",
           "ar": "الطول الموجي يساوي ثابت بلانك على كمية الحركة، فالأخف أطول موجيًا.",
           "arz": "الطول الموجي = ثابت بلانك ÷ كمية الحركة، فالأخف أطول موجيًا."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Two particles move at the same speed, one heavier than the other. Which has the longer de Broglie wavelength?",
+          "ar": "يتحرك جسيمان بالسرعة نفسها وأحدهما أثقل. أيهما له طول موجة دي برولي الأطول؟",
+          "arz": "جسيمين بيتحركوا بنفس السرعة وواحد فيهم أتقل. مين فيهم طول موجة دي برولي بتاعه أطول؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The lighter one, because the wavelength is inversely proportional to momentum",
+              "ar": "الأخف، لأن الطول الموجي يتناسب عكسيًا مع كمية الحركة",
+              "arz": "الأخف، لأن الطول الموجي بيتناسب عكسيًا مع كمية الحركة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The heavier one, because it has more momentum",
+              "ar": "الأثقل، لأن كمية حركته أكبر",
+              "arz": "الأتقل، لأن كمية حركته أكبر"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They have the same wavelength, because the speeds are equal",
+              "ar": "لهما الطول نفسه، لأن السرعتين متساويتان",
+              "arz": "لهم نفس الطول، لأن السرعتين متساويتين"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The de Broglie wavelength is the Planck constant divided by the momentum, so the heavier particle, with the larger momentum, has the shorter wave. Equal speed does not mean equal momentum when the masses differ.",
+          "ar": "طول موجة دي برولي هو ثابت بلانك مقسومًا على كمية الحركة، فالجسيم الأثقل ذو كمية الحركة الأكبر له الموجة الأقصر. وتكافؤ السرعة لا يعني تكافؤ كمية الحركة عند اختلاف الكتلة.",
+          "arz": "طول موجة دي برولي هو ثابت بلانك مقسوم على كمية الحركة، فالجسيم الأتقل اللي كمية حركته أكبر موجته أقصر. وتكافؤ السرعة مش معناه تكافؤ كمية الحركة لما الكتلة تختلف."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the Compton effect show about light?",
+          "ar": "ماذا يبين تأثير كومبتون عن الضوء؟",
+          "arz": "تأثير كومبتون بيبين إيه عن الضوء؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That a photon carries momentum and behaves as a particle in the collision",
+              "ar": "أن الفوتون يحمل كمية حركة ويسلك كجسيم في التصادم",
+              "arz": "إن الفوتون شايل كمية حركة وبيسلك كجسيم في التصادم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That light is only a wave",
+              "ar": "أن الضوء موجة فقط",
+              "arz": "إن الضوء موجة بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That light has no energy",
+              "ar": "أن الضوء بلا طاقة",
+              "arz": "إن الضوء من غير طاقة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The scattered X-rays have a longer wavelength, which is explained only if the photon gives part of its momentum to an electron. That particle behaviour comes on top of the wave behaviour, not instead of it.",
+          "ar": "للأشعة السينية المتشتتة طول موجي أطول، ولا يفسر ذلك إلا إذا أعطى الفوتون جزءًا من كمية حركته لإلكترون. وهذا السلوك الجسيمي يضاف إلى السلوك الموجي لا يحل محله.",
+          "arz": "للأشعة السينية المتشتتة طول موجي أطول، وده ما يتفسرش إلا لو الفوتون إدا جزء من كمية حركته لإلكترون. والسلوك الجسيمي ده بيضاف للسلوك الموجي مش بيحل محله."
         }
       }
     ]
@@ -590,6 +1450,92 @@
           "ar": "المدارات المسموحة تعني فروق طاقة محددة، فلا تظهر إلا طاقات فوتون محددة.",
           "arz": "المدارات المسموحة معناها فروق طاقة محددة، فمابيظهرش غير طاقات فوتون محددة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "An electron falls from a higher level to a lower one. What determines the energy of the emitted photon?",
+          "ar": "يهبط إلكترون من مستوى أعلى إلى مستوى أدنى. ما الذي يحدد طاقة الفوتون المنبعث؟",
+          "arz": "إلكترون بيهبط من مستوى أعلى لمستوى أدنى. طاقة الفوتون المنبعث بتتحدد بإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The difference between the two levels",
+              "ar": "الفرق بين المستويين",
+              "arz": "الفرق بين المستويين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The energy of the lower level alone",
+              "ar": "طاقة المستوى الأدنى وحدها",
+              "arz": "طاقة المستوى الأدنى لوحدها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The speed of the electron in the lower orbit",
+              "ar": "سرعة الإلكترون في المدار الأدنى",
+              "arz": "سرعة الإلكترون في المدار الأدنى"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The photon carries exactly the energy lost by the electron, which is the difference between the two levels. Each transition therefore gives one fixed line, which is why the spectrum is a set of lines.",
+          "ar": "يحمل الفوتون الطاقة التي فقدها الإلكترون بالضبط، وهي الفرق بين المستويين. فكل انتقال يعطي خطًا ثابتًا، ولهذا يكون الطيف مجموعة خطوط.",
+          "arz": "الفوتون بيشيل الطاقة اللي الإلكترون خسرها بالظبط، وهي الفرق بين المستويين. فكل انتقال بيدي خط ثابت، وعشان كده الطيف مجموعة خطوط."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does hydrogen give a line spectrum rather than a continuous one?",
+          "ar": "لماذا يعطي الهيدروجين طيفًا خطيًا لا متصلًا؟",
+          "arz": "ليه الهيدروجين بيدي طيف خطي مش متصل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because its energy levels are discrete, so only fixed energy differences are possible",
+              "ar": "لأن مستويات طاقته منفصلة، فلا يمكن إلا فروق طاقة ثابتة",
+              "arz": "لأن مستويات طاقته منفصلة، فمفيش غير فروق طاقة ثابتة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it contains only one electron",
+              "ar": "لأنه يحتوي إلكترونًا واحدًا",
+              "arz": "لأنه فيه إلكترون واحد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it is a gas at room temperature",
+              "ar": "لأنه غاز في درجة حرارة الغرفة",
+              "arz": "لأنه غاز في درجة حرارة الغرفة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Allowed orbits mean allowed energies, so the photons carry only the differences between them and appear as separate lines. A continuous spectrum would need a continuous range of possible energies.",
+          "ar": "المدارات المسموحة تعني طاقات مسموحة، فيحمل الفوتون الفروق بينها فقط ويظهر خطوطًا منفصلة. والطيف المتصل يحتاج مدى متصلًا من الطاقات الممكنة.",
+          "arz": "المدارات المسموحة معناها طاقات مسموحة، فالفوتون بيشيل الفروق بينها بس وبيظهر خطوط منفصلة. والطيف المتصل محتاج مدى متصل من الطاقات الممكنة."
+        }
       }
     ]
   },
@@ -643,6 +1589,92 @@
           "en": "They come from inner shell gaps, which are fixed for each element.",
           "ar": "تأتي من فراغات الأغلفة الداخلية وهي محددة لكل عنصر.",
           "arz": "بتيجي من فراغات الأغلفة الداخلية وهي محددة لكل عنصر."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the shortest wavelength of the continuous X-ray spectrum depend on?",
+          "ar": "على أي شيء يعتمد أقصر طول موجي في طيف الأشعة السينية المتصل؟",
+          "arz": "أقصر طول موجي في طيف الأشعة السينية المتصل بيعتمد على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The accelerating voltage",
+              "ar": "جهد التعجيل",
+              "arz": "جهد التعجيل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The element of the target",
+              "ar": "عنصر الهدف",
+              "arz": "عنصر الهدف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The temperature of the tube",
+              "ar": "درجة حرارة الأنبوبة",
+              "arz": "درجة حرارة الأنبوبة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The continuous part comes from the deceleration of the electrons, and its shortest wavelength is set by the energy they gained from the accelerating voltage. The target element fixes the characteristic lines instead.",
+          "ar": "الجزء المتصل يأتي من تباطؤ الإلكترونات، ويحدد أقصر طول موجي فيه الطاقة التي كسبتها من جهد التعجيل. أما عنصر الهدف فيحدد الخطوط المميزة.",
+          "arz": "الجزء المتصل بييجي من تباطؤ الإلكترونات، وأقصر طول موجي فيه بتحدده الطاقة اللي كسبوها من جهد التعجيل. أما عنصر الهدف فبيحدد الخطوط المميزة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What do the characteristic X-ray lines depend on?",
+          "ar": "على أي شيء تعتمد خطوط الأشعة السينية المميزة؟",
+          "arz": "خطوط الأشعة السينية المميزة بتعتمد على إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The atomic number of the target element",
+              "ar": "العدد الذري لعنصر الهدف",
+              "arz": "العدد الذري لعنصر الهدف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The accelerating voltage only",
+              "ar": "جهد التعجيل وحده",
+              "arz": "جهد التعجيل لوحده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The size of the tube",
+              "ar": "حجم الأنبوبة",
+              "arz": "حجم الأنبوبة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The characteristic lines come from transitions between the inner levels of the target atoms, so they depend on the element, which is the basis of Moseley law. The voltage moves the continuous spectrum, not these lines.",
+          "ar": "الخطوط المميزة تأتي من انتقالات بين المستويات الداخلية لذرات الهدف، فتتوقف على العنصر، وهذا أساس قانون موزلي. والجهد يحرك الطيف المتصل لا هذه الخطوط.",
+          "arz": "الخطوط المميزة بتيجي من انتقالات بين المستويات الداخلية لذرات الهدف، فبتتوقف على العنصر، وده أساس قانون موزلي. والجهد بيحرك الطيف المتصل مش الخطوط دي."
         }
       }
     ]
@@ -698,6 +1730,92 @@
           "ar": "التضخيم يحتاج أن تزيد الذرات المثارة على الأرضية.",
           "arz": "التضخيم محتاج الذرات المثارة تزيد على الأرضية."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why is a population inversion needed for a laser?",
+          "ar": "لماذا يلزم انقلاب التوزيع السكاني في الليزر؟",
+          "arz": "ليه انقلاب التوزيع السكاني لازم في الليزر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "So that stimulated emission outnumbers absorption and the light is amplified",
+              "ar": "حتى يزيد الانبعاث المستحث على الامتصاص فيتضخم الضوء",
+              "arz": "عشان الانبعاث المستحث يزيد على الامتصاص فالضوء يتضخم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "So that the atoms stop emitting light",
+              "ar": "حتى تكف الذرات عن إصدار الضوء",
+              "arz": "عشان الذرات تبطّل تصدر ضوء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "So that the light becomes white",
+              "ar": "حتى يصير الضوء أبيض",
+              "arz": "عشان الضوء يبقى أبيض"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "With more atoms in the excited state than in the lower one, a passing photon is more likely to stimulate emission than to be absorbed, so the beam grows. That is the condition for amplification rather than absorption.",
+          "ar": "بوجود ذرات أكثر في الحالة المثارة منها في الأدنى، يكون احتمال أن يحفز الفوتون المار انبعاثًا أكبر من احتمال امتصاصه، فيتضخم الشعاع. وهذا شرط التضخيم لا الامتصاص.",
+          "arz": "بوجود ذرات أكتر في الحالة المثارة منها في الأدنى، احتمال إن الفوتون المار يحفز انبعاث أكبر من احتمال امتصاصه، فالشعاع بيتضخم. وده شرط التضخيم مش الامتصاص."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does spontaneous emission differ from stimulated emission?",
+          "ar": "كيف يختلف الانبعاث التلقائي عن الانبعاث المستحث؟",
+          "arz": "الانبعاث التلقائي بيختلف عن المستحث إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It happens without a passing photon and the light goes in a random direction",
+              "ar": "يحدث دون فوتون مار وينطلق الضوء في اتجاه عشوائي",
+              "arz": "بيحصل من غير فوتون مار والضوء بينطلق في اتجاه عشوائي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It always goes in the same direction as the beam",
+              "ar": "ينطلق دائمًا في اتجاه الشعاع نفسه",
+              "arz": "بينطلق دايمًا في نفس اتجاه الشعاع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It produces no photon at all",
+              "ar": "لا ينتج فوتونًا أصلًا",
+              "arz": "ما بينتجش فوتون خالص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Spontaneous emission occurs after the short lifetime of the excited state and sends the photon in a random direction, so it does not build a beam. Stimulated emission copies the passing photon in direction and phase, which is what coherence needs.",
+          "ar": "الانبعاث التلقائي يحدث بعد العمر القصير للحالة المثارة ويرسل الفوتون في اتجاه عشوائي، فلا يبني شعاعًا. والانبعاث المستحث ينسخ الفوتون المار في الاتجاه والطور، وهو ما يحتاجه التماسك.",
+          "arz": "الانبعاث التلقائي بيحصل بعد العمر القصير للحالة المثارة وبيبعت الفوتون في اتجاه عشوائي، فمش بيبني شعاع. والانبعاث المستحث بينسخ الفوتون المار في الاتجاه والطور، وده اللي التماسك محتاجه."
+        }
       }
     ]
   },
@@ -751,6 +1869,92 @@
           "en": "Coherence keeps the waves in step so they focus together.",
           "ar": "الترابط يبقي الموجات متوافقة فتتركز معًا.",
           "arz": "الترابط بيخلّي الموجات متوافقة فتتركز مع بعض."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why can laser light be focused to a very small spot?",
+          "ar": "لماذا يمكن تركيز ضوء الليزر في بقعة صغيرة جدًا؟",
+          "arz": "ليه ضوء الليزر بيتجمع في بقعة صغيرة أوي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it is coherent and travels as a narrow beam",
+              "ar": "لأنه متماسك وينتقل شعاعًا ضيقًا",
+              "arz": "لأنه متماسك وبينتقل شعاع ضيق"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because it has many wavelengths at once",
+              "ar": "لأنه يحتوي أطوالًا موجية كثيرة معًا",
+              "arz": "لأنه فيه أطوال موجية كتير مع بعض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because it carries no energy",
+              "ar": "لأنه لا يحمل طاقة",
+              "arz": "لأنه مش شايل طاقة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The waves stay in step and the beam stays narrow, so the energy can be concentrated into a tiny area. A mixture of wavelengths would spread out and could not be focused as tightly.",
+          "ar": "تبقى الموجات متوافقة في الطور ويبقى الشعاع ضيقًا، فتتركز الطاقة في مساحة ضئيلة. وخليط الأطوال الموجية ينتشر ولا يمكن تركيزه بهذه الدقة.",
+          "arz": "الموجات بتفضل متوافقة في الطور والشعاع بيفضل ضيق، فالطاقة بتتركز في مساحة ضئيلة. وخليط الأطوال الموجية بينتشر وما ينفعش يتركز بالدقة دي."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which property is characteristic of laser light?",
+          "ar": "أي خاصية تميز ضوء الليزر؟",
+          "arz": "أنهي خاصية بتميز ضوء الليزر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It is coherent, nearly monochromatic and directional",
+              "ar": "متماسك وشبه أحادي اللون واتجاهي",
+              "arz": "متماسك وشبه أحادي اللون واتجاهي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It contains all visible wavelengths equally",
+              "ar": "يحتوي كل الأطوال الموجية المرئية بالتساوي",
+              "arz": "فيه كل الأطوال الموجية المرئية بالتساوي"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It spreads out in every direction",
+              "ar": "ينتشر في كل اتجاه",
+              "arz": "بينتشر في كل اتجاه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The three properties go together: the waves are in step, the colour is nearly single and the beam is narrow. White light and spreading light are the opposite of these.",
+          "ar": "الخصائص الثلاث متلازمة: الموجات متوافقة واللون شبه واحد والشعاع ضيق. والضوء الأبيض والضوء المنتشر نقيضان لذلك.",
+          "arz": "الخصايص التلاتة متلازمة: الموجات متوافقة واللون شبه واحد والشعاع ضيق. والضوء الأبيض والضوء المنتشر عكس كده."
         }
       }
     ]
@@ -806,6 +2010,92 @@
           "ar": "عناصر التشويب توفر إلكترونات أو فراغات زائدة تحمل التيار.",
           "arz": "عناصر التشويب بتوفر إلكترونات أو فراغات زيادة بتحمل التيار."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A semiconductor is doped with a pentavalent element. What kind of material results?",
+          "ar": "يُشاب شبه موصل بعنصر خماسي التكافؤ. أي نوع من المواد ينتج؟",
+          "arz": "شبه موصل اتشاب بعنصر خماسي التكافؤ. بيطلع نوع إيه من المواد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An n type material, because the extra electrons are the majority carriers",
+              "ar": "مادة من النوع السالب، لأن الإلكترونات الزائدة هي الحاملات الأغلبية",
+              "arz": "مادة من النوع السالب، لأن الإلكترونات الزيادة هي الحاملات الأغلبية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A p type material, because holes are created",
+              "ar": "مادة من النوع الموجب، لأن الفجوات تتكون",
+              "arz": "مادة من النوع الموجب، لأن الفجوات بتتكون"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "An insulator, because the structure is broken",
+              "ar": "عازل، لأن البناء ينكسر",
+              "arz": "عازل، لأن البناء بيتكسر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A pentavalent atom brings one electron more than the lattice needs, so electrons become the majority carriers and the material is n type. A trivalent element would leave holes and give p type.",
+          "ar": "الذرة الخماسية التكافؤ تجلب إلكترونًا أكثر مما يحتاجه البناء، فتصير الإلكترونات الحاملات الأغلبية وتكون المادة من النوع السالب. والعنصر الثلاثي التكافؤ يترك فجوات فيعطي النوع الموجب.",
+          "arz": "الذرة الخماسية التكافؤ بتجيب إلكترون أكتر من اللي البناء محتاجه، فالإلكترونات بتبقى الحاملات الأغلبية والمادة تبقى من النوع السالب. والعنصر التلاتي التكافؤ بيسيب فجوات فبيدي النوع الموجب."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does the conductivity of a semiconductor change with temperature?",
+          "ar": "كيف تتغير موصلية شبه الموصل مع درجة الحرارة؟",
+          "arz": "موصلية شبه الموصل بتتغير إزاي مع درجة الحرارة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It rises, because more charge carriers are freed",
+              "ar": "تزيد، لأن مزيدًا من حاملات الشحنة يتحرر",
+              "arz": "بتزيد، لأن حاملات شحنة أكتر بتتحرر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It falls, because the atoms move faster",
+              "ar": "تقل، لأن الذرات تتحرك أسرع",
+              "arz": "بتقل، لأن الذرات بتتحرك أسرع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It does not change at all",
+              "ar": "لا تتغير أبدًا",
+              "arz": "ما بتتغيرش خالص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Heat frees more electrons, so the conductivity of a semiconductor rises with temperature, which is the opposite of a metal. That difference is one of the marks that separates the two.",
+          "ar": "الحرارة تحرر إلكترونات أكثر، فترتفع موصلية شبه الموصل مع درجة الحرارة، وهو عكس المعدن. وهذا الفرق من العلامات التي تميز الاثنين.",
+          "arz": "الحرارة بتحرر إلكترونات أكتر، فموصلية شبه الموصل بتزيد مع درجة الحرارة، وده عكس المعدن. والفرق ده من العلامات اللي بتميز الاتنين."
+        }
       }
     ]
   },
@@ -859,6 +2149,92 @@
           "en": "Base current controls collector current, which is amplification.",
           "ar": "تيار القاعدة يتحكم في تيار المجمع، وهذا هو التضخيم.",
           "arz": "تيار القاعدة بيتحكم في تيار المجمع، وده التضخيم."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a small current into the base of a transistor control?",
+          "ar": "ماذا يتحكم فيه تيار صغير يدخل قاعدة الترانزستور؟",
+          "arz": "تيار صغير بيدخل قاعدة الترانزستور بيتحكم في إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "A much larger current in the collector",
+              "ar": "تيار أكبر بكثير في المجمع",
+              "arz": "تيار أكبر بكتير في المجمع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The temperature of the device",
+              "ar": "درجة حرارة الجهاز",
+              "arz": "درجة حرارة الجهاز"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The supply voltage directly",
+              "ar": "جهد المصدر مباشرة",
+              "arz": "جهد المصدر على طول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The base current sets the collector current, and the ratio is large, which is what makes a transistor amplify. It does not generate the large current, it controls a larger current already supplied.",
+          "ar": "تيار القاعدة يحدد تيار المجمع، والنسبة كبيرة، وهذا ما يجعل الترانزستور يضخم. وهو لا يولد التيار الكبير بل يتحكم في تيار أكبر مورَّد أصلًا.",
+          "arz": "تيار القاعدة بيحدد تيار المجمع، والنسبة كبيرة، وده اللي بيخلي الترانزستور يضخم. وهو ما بيولدش التيار الكبير، هو بيتحكم في تيار أكبر متوفر أصلًا."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What is the order of the three regions in an npn transistor?",
+          "ar": "ما ترتيب المناطق الثلاث في ترانزستور من النوع السالب الموجب السالب؟",
+          "arz": "ترتيب المناطق التلاتة في ترانزستور سالب موجب سالب إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Emitter, then base, then collector, with the base the thin middle region",
+              "ar": "الباعث ثم القاعدة ثم المجمع، والقاعدة هي المنطقة الوسطى الرقيقة",
+              "arz": "الباعث وبعدين القاعدة وبعدين المجمع، والقاعدة هي المنطقة الوسطى الرقيقة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Collector, then emitter, then base",
+              "ar": "المجمع ثم الباعث ثم القاعدة",
+              "arz": "المجمع وبعدين الباعث وبعدين القاعدة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Base, then collector, then emitter, all of equal thickness",
+              "ar": "القاعدة ثم المجمع ثم الباعث، وكلها بالسماكة نفسها",
+              "arz": "القاعدة وبعدين المجمع وبعدين الباعث، وكلهم بنفس التخانة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The three doped regions are the emitter, the thin base and the collector, and the thin base is what lets the small base current control the collector current. Equal thicknesses would remove that control.",
+          "ar": "المناطق الثلاث المشابة هي الباعث والقاعدة الرقيقة والمجمع، والقاعدة الرقيقة هي ما يجعل تيار القاعدة الصغير يتحكم في تيار المجمع. وتساوي السماكات يزيل هذا التحكم.",
+          "arz": "المناطق التلاتة المشابة هي الباعث والقاعدة الرقيقة والمجمع، والقاعدة الرقيقة هي اللي بتخلي تيار القاعدة الصغير يتحكم في تيار المجمع. وتساوي التخانات بيشيل التحكم ده."
         }
       }
     ]
