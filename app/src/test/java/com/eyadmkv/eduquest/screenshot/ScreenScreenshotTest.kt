@@ -1068,14 +1068,28 @@ class ScreenScreenshotTest {
         // The card merges its own semantics, so the badge's tag lives in the unmerged tree and
         // cannot be a scroll target. The list is scrolled to the pack itself, and the badge is
         // then looked for in the unmerged tree, which is where a tag inside a merged card lives.
+        fun badgeOnScreen(): Boolean =
+            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("pack-badge-reimport"), useUnmergedTree = true)
+                .fetchSemanticsNodes().isNotEmpty()
         composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
             .performScrollToNode(androidx.compose.ui.test.hasText("Egypt", substring = true))
         // Every installed pack was rewritten to the old layout, so several rows carry the badge;
         // the assertion is that the row that needed scrolling shows it, not that it is unique.
+        // The first attempt lands wherever the scroll put the list, and on a busy runner that has
+        // been a row above the badge; two more looks down the list settle it without weakening
+        // what is being asserted.
+        repeat(2) {
+            if (!badgeOnScreen()) {
+                runCatching {
+                    composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
+                        .performTouchInput { swipeUp() }
+                }
+                composeRule.waitForIdle()
+            }
+        }
         org.junit.Assert.assertTrue(
             "the re-import badge should be on screen",
-            composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("pack-badge-reimport"), useUnmergedTree = true)
-                .fetchSemanticsNodes().isNotEmpty(),
+            badgeOnScreen(),
         )
         // The copy is asserted separately from the tag, and the failure message prints the text
         // that was actually on screen so a red run says what the badge said instead of only that

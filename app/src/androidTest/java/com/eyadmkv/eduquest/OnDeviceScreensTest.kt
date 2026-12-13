@@ -270,6 +270,7 @@ class OnDeviceScreensTest {
         writeContentCounts()
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             ensureShell(scenario)
+            forceEnglish(scenario)
             // The home composes after the content is installed. With thirty packs that install
             // takes a while on an emulator, and the first picture was taken during the skeleton
             // twice; the wait is generous and it is not swallowed, because a skeleton filed as the
@@ -372,10 +373,34 @@ class OnDeviceScreensTest {
      */
     private fun ensureShell(scenario: ActivityScenario<MainActivity>) {
         repeat(3) {
-            if (compose.onAllNodesWithText("Home").fetchSemanticsNodes().isNotEmpty()) return
-            runCatching { waitForText("Home", timeoutMs = 6_000) }
-            if (compose.onAllNodesWithText("Home").fetchSemanticsNodes().isEmpty()) pressBack(scenario)
+            if (navBarVisible()) return
+            runCatching { compose.waitUntil(6_000) { navBarVisible() } }
+            if (!navBarVisible()) pressBack(scenario)
         }
+        compose.waitUntil(30_000) { navBarVisible() }
+    }
+
+    /** The bottom bar in either language, so a walk can find its way back whatever the interface. */
+    private fun navBarVisible(): Boolean =
+        compose.onAllNodesWithText("Home").fetchSemanticsNodes().isNotEmpty() ||
+            compose.onAllNodesWithText("الرئيسية").fetchSemanticsNodes().isNotEmpty()
+
+    /**
+     * Puts the interface back in English through Settings.
+     *
+     * The walks share one app on one device, and the Arabic walk leaves the interface in Arabic
+     * when it stops partway. Without this the English walk waits for labels that are not there,
+     * which is how it failed twice after the Arabic walk came first.
+     */
+    private fun forceEnglish(scenario: ActivityScenario<MainActivity>) {
+        if (compose.onAllNodesWithText("Home").fetchSemanticsNodes().isNotEmpty()) return
+        tapText("الإعدادات", exact = true)
+        scrollToTop()
+        waitForText("اللغة")
+        tapText("English", exact = true)
+        scrollToTop()
+        waitForText("Language")
+        tapText("Home", exact = true)
         waitForText("Home")
     }
 
@@ -464,14 +489,15 @@ class OnDeviceScreensTest {
                 tapText("تحقق من الإجابة")
                 if (index < 2) tapText("السؤال التالي") else tapText("اعرض النتيجة")
             }
-            waitForText("رجوع إلى الدرس", timeoutMs = 60_000)
+            // The result screen's way out is "رجوع إلى المادة", back to the subject, not to the
+            // lesson: the lesson was the way in, and the practice is where the work was done.
+            waitForText("رجوع إلى المادة", timeoutMs = 60_000)
 
             // The five pictures. The subject and Learn are captured on the way back out of the
-            // lesson, because the lesson and the practice are full-screen routes with no bottom
+            // practice, because the lesson and the practice are full-screen routes with no bottom
             // bar, so the walk leaves them the way a learner does.
-            tapText("رجوع إلى الدرس")
+            tapText("رجوع إلى المادة")
             Thread.sleep(700)
-            pressBack(scenario)
             waitForText(lessonTitle)
             capture("pf-03-subject")
             pressBack(scenario)
