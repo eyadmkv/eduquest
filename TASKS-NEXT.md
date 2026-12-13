@@ -63,6 +63,16 @@ queue is continuous with no pause for approval between batches, and it ends in a
 - The device walk now captures 01 to 11 including 07-mastery-entry, 08-mastery-question,
   10-quests-bottom and 11-settings-bottom; keep those names stable.
 
+
+## Open for his decision
+
+- `verify/grade12-packs` (8aabc57): content/grade12-packs merged into a branch off main, clean,
+  purely additive. 29 course packs, 164 units, 785 lessons, 2063 questions, plus the untouched
+  sample pack. Suite green. Nothing on main, no tag. Two thin packs flagged: secondary-3-physics
+  (2 units, 8 lessons) and secondary-3-applied-mathematics (2 units, 6 lessons).
+- The Robolectric fix (9058f9d) is green on the branch but not on main. It is test infrastructure
+  only: one Gradle configuration per runtime jar, offline tests, CI cache.
+
 ## Standing constraints
 
 - Nothing to `main` without his explicit go-ahead; `main` means shippable to him.
