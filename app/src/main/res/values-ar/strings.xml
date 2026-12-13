@@ -275,7 +275,7 @@
         <item quantity="other">%1$s من %2$s درس مكتمل</item>
     </plurals>
     <plurals name="noun_lessons_completed">
-        <item quantity="zero">درس مكتمل</item>
+        <item quantity="zero">لا دروس مكتملة</item>
         <item quantity="one">درس مكتمل</item>
         <item quantity="two">درسان مكتملان</item>
         <item quantity="few">دروس مكتملة</item>
@@ -283,7 +283,7 @@
         <item quantity="other">درس مكتمل</item>
     </plurals>
     <plurals name="noun_questions_answered">
-        <item quantity="zero">سؤال تمت الإجابة عنه</item>
+        <item quantity="zero">لا أسئلة تمت الإجابة عنها</item>
         <item quantity="one">سؤال تمت الإجابة عنه</item>
         <item quantity="two">سؤالان تمت الإجابة عنهما</item>
         <item quantity="few">أسئلة تمت الإجابة عنها</item>
@@ -291,7 +291,7 @@
         <item quantity="other">سؤال تمت الإجابة عنه</item>
     </plurals>
     <plurals name="noun_days_active">
-        <item quantity="zero">يوم نشاط</item>
+        <item quantity="zero">لا أيام نشاط</item>
         <item quantity="one">يوم نشاط</item>
         <item quantity="two">يوما نشاط</item>
         <item quantity="few">أيام نشاط</item>
@@ -517,4 +517,7 @@
     <string name="home_today_mastery_locked">يفتح بعد %1$s سؤالًا مُراجعًا</string>
     <string name="home_today_open">افتح</string>
     <string name="home_today_start">ابدأ</string>
+    <string name="noun_lessons_completed_arz_zero">لا دروس مكتملة</string>
+    <string name="noun_questions_answered_arz_zero">لا أسئلة تمت الإجابة عنها</string>
+    <string name="noun_days_active_arz_zero">لا أيام نشاط</string>
 </resources>

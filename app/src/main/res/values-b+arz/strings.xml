@@ -276,7 +276,7 @@
         <item quantity="other">%1$s من %2$s درس خلص</item>
     </plurals>
     <plurals name="noun_lessons_completed">
-        <item quantity="zero">درس خلص</item>
+        <item quantity="zero">مفيش دروس خلصت</item>
         <item quantity="one">درس خلص</item>
         <item quantity="two">درسين خلصوا</item>
         <item quantity="few">دروس خلصت</item>
@@ -284,7 +284,7 @@
         <item quantity="other">درس خلص</item>
     </plurals>
     <plurals name="noun_questions_answered">
-        <item quantity="zero">سؤال اتجاوب</item>
+        <item quantity="zero">مفيش أسئلة اتجاوبت</item>
         <item quantity="one">سؤال اتجاوب</item>
         <item quantity="two">سؤالين اتجاوبوا</item>
         <item quantity="few">أسئلة اتجاوبت</item>
@@ -292,7 +292,7 @@
         <item quantity="other">سؤال اتجاوب</item>
     </plurals>
     <plurals name="noun_days_active">
-        <item quantity="zero">يوم نشاط</item>
+        <item quantity="zero">مفيش أيام نشاط</item>
         <item quantity="one">يوم نشاط</item>
         <item quantity="two">يومين نشاط</item>
         <item quantity="few">أيام نشاط</item>
@@ -520,4 +520,7 @@
     <string name="home_today_mastery_locked">يفتح بعد %1$s سؤال مراجَع</string>
     <string name="home_today_open">افتح</string>
     <string name="home_today_start">ابدأ</string>
+    <string name="noun_lessons_completed_arz_zero">مفيش دروس خلصت</string>
+    <string name="noun_questions_answered_arz_zero">مفيش أسئلة اتجاوبت</string>
+    <string name="noun_days_active_arz_zero">مفيش أيام نشاط</string>
 </resources>

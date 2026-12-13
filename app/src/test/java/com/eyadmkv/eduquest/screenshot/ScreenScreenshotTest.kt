@@ -543,13 +543,24 @@ class ScreenScreenshotTest {
             }
         }
         composeRule.waitForIdle()
-        // The flow restores the step it last persisted, so a test that runs after another one can
-        // land somewhere else and a single goTo() can arrive before the state is collected. Asking
-        // for the step until it is the one on screen is the same screen, without the flake.
-        composeRule.waitUntil(180_000) {
-            runCatching { vm.goTo(step) }
-            composeRule.onAllNodesWithText(marker, substring = true).fetchSemanticsNodes().isNotEmpty()
+        // The flow restores the step it last persisted, so a single goTo() can arrive before the
+        // composition collects the state and the screen never moves. The step is asked for again
+        // every half second, at most twenty times: the retry is what makes it land, and the cap is
+        // what keeps a miss to ten seconds instead of a suite that runs for half an hour.
+        var arrived = false
+        repeat(20) {
+            if (!arrived) {
+                runCatching { vm.goTo(step) }
+                arrived = runCatching {
+                    composeRule.waitUntil(500) {
+                        composeRule.onAllNodesWithText(marker, substring = true)
+                            .fetchSemanticsNodes().isNotEmpty()
+                    }
+                    true
+                }.getOrDefault(false)
+            }
         }
+        assertTrue("the onboarding step should show its heading: $marker", arrived)
         capture(name)
     }
 

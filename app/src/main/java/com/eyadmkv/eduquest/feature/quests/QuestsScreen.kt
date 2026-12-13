@@ -315,17 +315,20 @@ fun QuestsScreen(
                 Spacer(Modifier.height(Space.md))
                 StatRow(
                     items = listOf(
+                        // The label follows the number: a count of one takes the singular, two
+                        // takes the dual, and eleven takes the form Arabic uses for many. A plain
+                        // string said "١ دروس مكتملة", which is wrong in every Arabic dialect.
                         StatItem(
                             value = EduQuestTheme.number(summary?.lessonsCompleted ?: 0),
-                            label = stringResource(R.string.stat_lessons_completed),
+                            label = quantityText(R.plurals.noun_lessons_completed, summary?.lessonsCompleted ?: 0),
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary?.questionsAnswered ?: 0),
-                            label = stringResource(R.string.stat_questions_answered),
+                            label = quantityText(R.plurals.noun_questions_answered, summary?.questionsAnswered ?: 0),
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary?.activeDays ?: 0),
-                            label = stringResource(R.string.stat_days_active),
+                            label = quantityText(R.plurals.noun_days_active, summary?.activeDays ?: 0),
                             tint = MaterialTheme.colorScheme.secondary,
                         ),
                     ),

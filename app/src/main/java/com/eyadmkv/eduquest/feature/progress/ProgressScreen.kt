@@ -191,13 +191,15 @@ fun ProgressScreen(
                 // cell sized by its own label.
                 StatRow(
                     items = listOf(
+                        // Counted nouns, not fixed labels: one lesson completed is a different
+                        // shape from three in Arabic, and eleven is a different shape again.
                         StatItem(
                             value = EduQuestTheme.number(summary.lessonsCompleted),
-                            label = stringResource(R.string.stat_lessons_completed),
+                            label = quantityText(R.plurals.noun_lessons_completed, summary.lessonsCompleted),
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary.questionsAnswered),
-                            label = stringResource(R.string.stat_questions_answered),
+                            label = quantityText(R.plurals.noun_questions_answered, summary.questionsAnswered),
                         ),
                     ),
                 )
@@ -211,7 +213,7 @@ fun ProgressScreen(
                         ),
                         StatItem(
                             value = EduQuestTheme.number(summary.activeDays),
-                            label = stringResource(R.string.stat_days_active),
+                            label = quantityText(R.plurals.noun_days_active, summary.activeDays),
                             tint = MaterialTheme.colorScheme.secondary,
                         ),
                     ),
