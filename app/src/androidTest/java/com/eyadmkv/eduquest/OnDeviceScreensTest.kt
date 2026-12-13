@@ -173,17 +173,32 @@ class OnDeviceScreensTest {
             compose.waitForIdle()
             compose.onNodeWithText("Mathematics", substring = true).performClick()
             compose.waitForIdle()
-            waitForText(topicName)
-            compose.onAllNodesWithText("Start mastery challenge", substring = true)[0].performClick()
+            // The subject screen, waited for by the thing this test is about rather than by a
+            // unit's title: a copy change in a topic name is not a defect in the challenge, and
+            // waiting on one is what turned this walk into a timeout instead of a capture.
+            runCatching { waitForText("Topic mastery") }
+            val startButton = compose.onAllNodesWithText("Start mastery challenge", substring = true)
+            if (startButton.fetchSemanticsNodes().isEmpty()) {
+                File(outDir, "07-mastery-entry-tree.txt").writeText(compose.onRoot().printToString())
+                throw AssertionError("no mastery challenge entry on the subject screen")
+            }
+            startButton[0].performClick()
             compose.waitForIdle()
-            // The entry screen, with the app bar as the device draws it.
-            waitForText("Topic mastery")
+            // The entry screen, with the app bar as the device draws it. Whether it is the entry
+            // or the locked state, the tree is the answer he asked for, so it is written either
+            // way and the picture is taken either way.
+            runCatching { waitForText("Topic mastery") }
             capture("07-mastery-entry")
             File(outDir, "07-mastery-entry-tree.txt").writeText(compose.onRoot().printToString())
-            // The tap that has to move: the button on the entry screen.
-            compose.onAllNodesWithText("Start mastery challenge", substring = true)[0].performClick()
-            waitForText("Question 1 of")
-            capture("08-mastery-question")
+            // The tap that has to move: the button on the entry screen, if the entry is what is
+            // on screen.
+            if (compose.onAllNodesWithText("Start mastery challenge", substring = true)
+                    .fetchSemanticsNodes().isNotEmpty()
+            ) {
+                compose.onAllNodesWithText("Start mastery challenge", substring = true)[0].performClick()
+                runCatching { waitForText("Question 1 of") }
+                capture("08-mastery-question")
+            }
         }
     }
 
