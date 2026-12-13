@@ -50,6 +50,92 @@
           "ar": "النص كله في خدمة رأي تحمله الأسباب والأدلة.",
           "arz": "النص كله في خدمة رأي بيحملوه الأسباب والأدلة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A writer says that reading builds judgement and adds that anyone who disagrees is ignorant. Which part is evidence?",
+          "ar": "يقول كاتب إن القراءة تبني الحكم ثم يضيف أن من يخالفه جاهل. أي جزء من هذا دليل؟",
+          "arz": "كاتب بيقول إن القراءة بتبني الحكم وبعدين بيضيف إن اللي يخالفه جاهل. أنهي جزء من ده دليل؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The statement that reading builds judgement, when it is supported by a reason or an example",
+              "ar": "قول إن القراءة تبني الحكم إذا دُعم بسبب أو مثال",
+              "arz": "قول إن القراءة بتبني الحكم لو اتدعم بسبب أو مثال"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The description of the opponent as ignorant",
+              "ar": "وصف المخالف بالجهل",
+              "arz": "وصف اللي بيخالفه بالجهل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The strength of the writer tone",
+              "ar": "قوة نبرة الكاتب",
+              "arz": "قوة نبرة الكاتب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Evidence is what can be checked: a reason, an example or a fact. Calling an opponent ignorant is an emotional move that persuades without proving anything.",
+          "ar": "الدليل ما يمكن التحقق منه: سبب أو مثال أو واقعة. ووصف المخالف بالجهل إقناع عاطفي لا يثبت شيئًا.",
+          "arz": "الدليل هو اللي ينفع نتأكد منه: سبب أو مثال أو واقعة. ووصف اللي بيخالفك بالجهل إقناع عاطفي مش بيثبت حاجة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Where should a reader look first in an argumentative text?",
+          "ar": "أين ينظر القارئ أولًا في النص الحجاجي؟",
+          "arz": "القارئ يبص فين الأول في النص الحجاجي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "At the sentence that states the writer opinion",
+              "ar": "إلى الجملة التي تحمل رأي الكاتب",
+              "arz": "للجملة اللي فيها رأي الكاتب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "At the longest sentence",
+              "ar": "إلى أطول جملة",
+              "arz": "لأطول جملة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "At the last word of the text",
+              "ar": "إلى آخر كلمة في النص",
+              "arz": "لآخر كلمة في النص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The argument is built around the opinion, so the reader finds that sentence first and then weighs the reasons and examples against it. Length and position say nothing about the claim.",
+          "ar": "الحجة تُبنى حول الرأي، فيحدد القارئ تلك الجملة أولًا ثم يزن الأسباب والأمثلة بها. والطول والموضع لا يقولان شيئًا عن الدعوى.",
+          "arz": "الحجة بتتبني حوالين الرأي، فالقارئ بيحدد الجملة دي الأول وبعدين بيوزن الأسباب والأمثلة بيها. والطول والمكان ما بيقولوش حاجة عن الدعوى."
+        }
       }
     ]
   },
@@ -103,6 +189,92 @@
           "en": "Deeds and method carry the qualities; praise alone proves nothing.",
           "ar": "الأفعال والمنهج تحمل الصفات، والمدح وحده لا يثبت شيئًا.",
           "arz": "الأفعال والمنهج بيحملوا الصفات، والمدح لوحده مايثبتش حاجة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which sentence draws a quality of the person from an action rather than from a title?",
+          "ar": "أي جملة تستخرج صفة الشخص من عمله لا من لقبه؟",
+          "arz": "أنهي جملة بتستخرج صفة الشخص من عمله مش من لقبه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "He measured the circumference of the earth by observation and calculation",
+              "ar": "قاس محيط الأرض بالرصد والحساب",
+              "arz": "قاس محيط الأرض بالرصد والحساب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "He was the greatest scholar of his age",
+              "ar": "كان أعظم علماء عصره",
+              "arz": "كان أعظم علماء عصره"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "He is known as a man of great intelligence",
+              "ar": "يُعرف بأنه رجل عظيم الذكاء",
+              "arz": "معروف إنه رجل عظيم الذكاء"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A quality is supported when it is read off a described action, and measuring the earth shows method and precision. The other two are general praise that any reader must take on trust.",
+          "ar": "تُدعم الصفة عندما تُقرأ من عمل موصوف، وقياس محيط الأرض يظهر المنهج والدقة. والجملتان الأخريان ثناء عام على القارئ أن يقبله بلا دليل.",
+          "arz": "الصفة بتتدعم لما تتقرا من عمل موصوف، وقياس محيط الأرض بيبين المنهج والدقة. والجملتين التانيين ثناء عام على القارئ إنه يقبله من غير دليل."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should a reader of a biography text do with a claim of greatness?",
+          "ar": "ماذا يفعل قارئ نص الترجمة بدعوى العظمة؟",
+          "arz": "قارئ نص الترجمة يعمل إيه في دعوى العظمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Look for the work that supports it",
+              "ar": "يبحث عن العمل الذي يدعمها",
+              "arz": "يدور على العمل اللي بيدعمها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Accept it because the writer said it",
+              "ar": "يقبلها لأن الكاتب قالها",
+              "arz": "يقبلها لأن الكاتب قالها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Ignore the whole text",
+              "ar": "يتجاهل النص كله",
+              "arz": "يتجاهل النص كله"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit says the qualities are gathered from the works and not from the adjectives, so the reader asks which work stands behind the claim. Accepting it on the writer authority is exactly what the unit warns against.",
+          "ar": "تقول الوحدة إن الصفات تُجمع من الأعمال لا من النعوت، فيسأل القارئ عن العمل الذي تقف خلفه الدعوى. وقبولها بسلطة الكاتب هو ما تحذر منه الوحدة.",
+          "arz": "الوحدة بتقول إن الصفات بتتجمع من الأعمال مش من النعوت، فالقارئ بيسأل عن العمل اللي واقف ورا الدعوى. وقبولها بسلطة الكاتب هو اللي الوحدة بتحذر منه."
         }
       }
     ]
@@ -158,6 +330,92 @@
           "ar": "النقش المؤرخ يمكن التحقق منه، والمدح لا.",
           "arz": "النقش المتأرّخ ينفع نتأكد منه، والمدح لأ."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these sentences is a verifiable fact rather than an evaluation?",
+          "ar": "أي هذه الجمل واقعة يمكن التحقق منها لا تقويمًا؟",
+          "arz": "أنهي جملة من دول واقعة ينفع نتأكد منها مش تقويم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The walls of the old city were built in a named century",
+              "ar": "بُنيت أسوار المدينة القديمة في قرن محدد",
+              "arz": "أسوار المدينة القديمة اتبنت في قرن معين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The city is the most beautiful in the world",
+              "ar": "المدينة أجمل مدينة في العالم",
+              "arz": "المدينة أجمل مدينة في العالم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its people are the most generous of peoples",
+              "ar": "أهلها أكرم الشعوب",
+              "arz": "أهلها أكرم الشعوب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "A date attached to a building can be checked against documents and remains. The other two are evaluations that a reader may share or reject but cannot verify.",
+          "ar": "التاريخ المنسوب إلى بناء يمكن التحقق منه بالوثائق والآثار. والجملتان الأخريان تقويم قد يوافق عليه القارئ أو يرفضه ولا يستطيع التحقق منه.",
+          "arz": "التاريخ المنسوب لبناء ينفع نتأكد منه بالوثائق والآثار. والجملتين التانيين تقويم ممكن القارئ يوافق عليه أو يرفضه وما يقدرش يتأكد منه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does the reader separate the writer evaluation from the facts in a text about a city?",
+          "ar": "لماذا يفصل القارئ تقويم الكاتب عن الوقائع في نص عن مدينة؟",
+          "arz": "ليه القارئ بيفصل تقويم الكاتب عن الوقائع في نص عن مدينة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because the facts can be checked while the evaluation belongs to the writer",
+              "ar": "لأن الوقائع يمكن التحقق منها أما التقويم فيخص الكاتب",
+              "arz": "لأن الوقائع ينفع نتأكد منها أما التقويم فبيخص الكاتب"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because evaluations are always false",
+              "ar": "لأن التقويمات باطلة دائمًا",
+              "arz": "لأن التقويمات باطلة دايمًا"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because facts are shorter to write",
+              "ar": "لأن الوقائع أقصر في الكتابة",
+              "arz": "لأن الوقائع أقصر في الكتابة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The separation lets the reader test the evidence and see where the writer has moved from proof to opinion. An evaluation is not necessarily false; it simply is not evidence.",
+          "ar": "الفصل يتيح للقارئ اختبار الدليل وبيان موضع انتقال الكاتب من البرهان إلى الرأي. والتقويم ليس باطلًا بالضرورة، لكنه ليس دليلًا.",
+          "arz": "الفصل بيسمح للقارئ يختبر الدليل ويشوف الكاتب انتقل من البرهان للرأي فين. والتقويم مش باطل بالضرورة، بس هو مش دليل."
+        }
       }
     ]
   },
@@ -211,6 +469,92 @@
           "en": "Explanation advances by stated causal links.",
           "ar": "التفسير يتقدم بروابط سببية معلنة.",
           "arz": "التفسير بيمشي بروابط سببية معلنة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which connector marks a cause in an explanatory text?",
+          "ar": "أي رابط يدل على السبب في النص التفسيري؟",
+          "arz": "أنهي رابط بيدل على السبب في النص التفسيري؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because",
+              "ar": "لأن",
+              "arz": "عشان"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Then",
+              "ar": "ثم",
+              "arz": "بعدين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "But",
+              "ar": "لكن",
+              "arz": "بس"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The connector of cause is the one that introduces the reason for what was stated, and the unit names it among the links that hold an explanatory text together. Then orders events and but contrasts them.",
+          "ar": "رابط السبب هو الذي يعرض علة ما ذُكر، وتسميه الوحدة من الروابط التي تحمل النص التفسيري. وثم ترتب الأحداث ولكن تعارض بينها.",
+          "arz": "رابط السبب هو اللي بيعرض علة اللي اتقال، والوحدة بتسميه من الروابط اللي بتحمل النص التفسيري. وثم بترتب الأحداث و لكن بتعارض بينهم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does an explanatory text do that a narrative text does not?",
+          "ar": "ماذا يفعل النص التفسيري ولا يفعله النص السردي؟",
+          "arz": "النص التفسيري بيعمل إيه والنص السردي ما بيعملوش؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It shows why one thing follows from another",
+              "ar": "يبين لماذا ينتج شيء من آخر",
+              "arz": "بيبين ليه حاجة بتنتج من حاجة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It tells events in order only",
+              "ar": "يسرد الأحداث بالترتيب فقط",
+              "arz": "بيسرد الأحداث بالترتيب بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It describes a place in detail",
+              "ar": "يصف مكانًا بتفصيل",
+              "arz": "بيوصف مكان بتفصيل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Explanation answers why, so it joins a cause to a result, while narrative moves through events in time. Description of a place serves neither purpose by itself.",
+          "ar": "التفسير يجيب عن السؤال لماذا، فيربط السبب بالنتيجة، أما السرد فينتقل في الأحداث بالزمن. ووصف المكان لا يحقق أي الغرضين وحده.",
+          "arz": "التفسير بيجاوب على سؤال ليه، فبيربط السبب بالنتيجة، أما السرد فبينتقل في الأحداث بالزمن. ووصف المكان ما بيحققش ولا واحد من الغرضين لوحده."
         }
       }
     ]
@@ -266,6 +610,92 @@
           "ar": "القيم المطلقة تحتاج شروطًا معلنة واستثناءات مسماة.",
           "arz": "القيم المطلقة محتاجة شروط معلنة واستثناءات مسمّاة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "A text states that giving is always right, then gives an example where giving ruined a family. What should the reader notice?",
+          "ar": "ينص نص على أن العطاء صواب دائمًا ثم يعطي مثالًا أفسد فيه العطاء أسرة. ماذا يلاحظ القارئ؟",
+          "arz": "نص بيقول إن العطاء صح دايمًا وبعدين بيدي مثال العطاء فيه خرّب أسرة. القارئ يلاحظ إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That the example does not follow the principle, so the principle needs a limit",
+              "ar": "أن المثال لا يتبع المبدأ، فالمبدأ يحتاج تحديدًا",
+              "arz": "إن المثال مش ماشي على المبدأ، فالمبدأ محتاج تحديد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That the example should be deleted",
+              "ar": "أن المثال يجب حذفه",
+              "arz": "إن المثال لازم يتشال"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That the principle is proved by the example",
+              "ar": "أن المبدأ ثبت بالمثال",
+              "arz": "إن المبدأ ثبت بالمثال"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The reader tests whether the examples actually follow from the principle, and here they do not, which shows the absolute claim needs a condition. Removing the example would hide the gap instead of finding it.",
+          "ar": "يختبر القارئ هل تتبع الأمثلة المبدأ فعلًا، وهي هنا لا تتبعه، فيظهر أن الدعوى المطلقة تحتاج شرطًا. وحذف المثال يخفي الفجوة بدل أن يكشفها.",
+          "arz": "القارئ بيختبر هل الأمثلة ماشية على المبدأ فعلًا، وهي هنا مش ماشية، فبيبان إن الدعوى المطلقة محتاجة شرط. وشيل المثال بيخفي الفجوة بدل ما يكشفها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should a reader ask about a text that declares an absolute value?",
+          "ar": "ماذا يسأل القارئ نصًا يقرر قيمة مطلقة؟",
+          "arz": "القارئ يسأل إيه نص بيقرر قيمة مطلقة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "What the text is silent about, and whether a limit is needed",
+              "ar": "عما يسكت عنه النص، وهل يلزم تحديد",
+              "arz": "عن اللي النص بيسكت عنه، وهل لازم تحديد"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "How long the text is",
+              "ar": "عن طول النص",
+              "arz": "عن طول النص"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Who wrote it first",
+              "ar": "عن أول من كتبه",
+              "arz": "عن أول من كتبه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit says a strong reading asks what the text leaves out, because an absolute value usually needs a limit to stay true. Length and authorship do not test the claim.",
+          "ar": "تقول الوحدة إن القراءة القوية تسأل عما يسكت عنه النص، لأن القيمة المطلقة تحتاج عادة تحديدًا لتصح. والطول والمؤلف لا يختبران الدعوى.",
+          "arz": "الوحدة بتقول إن القراءة القوية بتسأل عن اللي النص بيسكت عنه، لأن القيمة المطلقة عادة محتاجة تحديد عشان تصح. والطول والمؤلف ما بيختبروش الدعوى."
+        }
       }
     ]
   },
@@ -319,6 +749,92 @@
           "en": "It restored the classical form and kept the single rhyme.",
           "ar": "أعادت الشكل القديم وحافظت على القافية الواحدة.",
           "arz": "رجّعت الشكل القديم وحافظت على القافية الواحدة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which feature did the revival school keep from the old poem?",
+          "ar": "أي سمة حافظت عليها مدرسة الإحياء من القصيدة القديمة؟",
+          "arz": "أنهي سمة مدرسة الإحياء حافظت عليها من القصيدة القديمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The single weight, the single rhyme and the traditional purpose",
+              "ar": "الوزن الواحد والقافية الواحدة والغرض التقليدي",
+              "arz": "الوزن الواحد والقافية الواحدة والغرض التقليدي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The free line without rhyme",
+              "ar": "السطر الحر بلا قافية",
+              "arz": "السطر الحر من غير قافية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The language of everyday speech",
+              "ar": "لغة الكلام اليومي",
+              "arz": "لغة الكلام اليومي"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The revival school returned to the old model in form and language, so weight, rhyme and purpose were kept. Free lines and everyday language belong to the new poetry that came later.",
+          "ar": "عادت مدرسة الإحياء إلى النموذج القديم شكلًا ولغة، فحافظت على الوزن والقافية والغرض. والسطر الحر ولغة الناس يخصان الشعر الجديد الذي جاء بعدها.",
+          "arz": "مدرسة الإحياء رجعت للنموذج القديم شكل ولغة، فحافظت على الوزن والقافية والغرض. والسطر الحر ولغة الناس بيخصوا الشعر الجديد اللي جه بعدها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did the revival poets do with their poetry?",
+          "ar": "ماذا فعل شعراء الإحياء بشعرهم؟",
+          "arz": "شعراء الإحياء عملوا إيه في شعرهم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They put it in the service of the nation",
+              "ar": "جعلوه في خدمة الأمة",
+              "arz": "خلوه في خدمة الأمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They made it a record of private feeling only",
+              "ar": "جعلوه سجلًا للشعور الخاص وحده",
+              "arz": "خلوه سجل للشعور الخاص بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They wrote it in prose",
+              "ar": "كتبوه نثرًا",
+              "arz": "كتبوه نثر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit says the revival school made poetry serve the nation, which is why its subjects were public. Private feeling as the whole subject belongs to the romantic direction that followed.",
+          "ar": "تقول الوحدة إن مدرسة الإحياء جعلت الشعر في خدمة الأمة، ولهذا كانت موضوعاتها عامة. أما الشعور الخاص موضوعًا كاملًا فيخص الاتجاه الرومانتيكي الذي جاء بعدها.",
+          "arz": "الوحدة بتقول إن مدرسة الإحياء خلت الشعر في خدمة الأمة، وعشان كده موضوعاتها كانت عامة. أما الشعور الخاص موضوع كامل فبيخص الاتجاه الرومانتيكي اللي جه بعدها."
         }
       }
     ]
@@ -374,6 +890,92 @@
           "ar": "مدرسة الديوان جعلت وحدة التجربة علامتها.",
           "arz": "مدرسة الديوان خلّت وحدة التجربة علامتها."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which school held that the poem is one lived experience with a single subject?",
+          "ar": "أي مدرسة رأت أن القصيدة تجربة معيشة واحدة ذات موضوع واحد؟",
+          "arz": "أنهي مدرسة شافت إن القصيدة تجربة معيشة واحدة بموضوع واحد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The diwan school",
+              "ar": "مدرسة الديوان",
+              "arz": "مدرسة الديوان"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The revival school",
+              "ar": "مدرسة الإحياء",
+              "arz": "مدرسة الإحياء"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The new poetry",
+              "ar": "الشعر الجديد",
+              "arz": "الشعر الجديد"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit attributes the insistence on one lived experience with a single subject to the diwan school, which went further than the emotional direction in rejecting imitation. The revival school kept the traditional multi-subject poem.",
+          "ar": "تنسب الوحدة الإصرار على تجربة معيشة واحدة ذات موضوع واحد إلى مدرسة الديوان، التي زادت على الاتجاه الوجداني في رفض المحاكاة. ومدرسة الإحياء أبقَت القصيدة التقليدية متعددة الموضوعات.",
+          "arz": "الوحدة بتنسب الإصرار على تجربة معيشة واحدة بموضوع واحد لمدرسة الديوان، اللي زادت على الاتجاه الوجداني في رفض المحاكاة. ومدرسة الإحياء سابت القصيدة التقليدية متعددة الموضوعات."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How did the emotional direction look at nature?",
+          "ar": "كيف نظر الاتجاه الوجداني إلى الطبيعة؟",
+          "arz": "الاتجاه الوجداني بص للطبيعة إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "As a companion sharing the poet feeling",
+              "ar": "رفيقة تشارك الشاعر شعوره",
+              "arz": "رفيقة بتشارك الشاعر شعوره"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "As a subject for description only",
+              "ar": "موضوعًا للوصف وحده",
+              "arz": "موضوع للوصف بس"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "As an enemy of the poet",
+              "ar": "عدوًا للشاعر",
+              "arz": "عدو للشاعر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit says the emotional direction made nature a companion to the inner feeling, not a painted backdrop. Description for its own sake belongs to the older imitation.",
+          "ar": "تقول الوحدة إن الاتجاه الوجداني جعل الطبيعة رفيقة للشعور الداخلي لا خلفية مرسومة. والوصف لغرضه يخص المحاكاة الأقدم.",
+          "arz": "الوحدة بتقول إن الاتجاه الوجداني خلى الطبيعة رفيقة للشعور الداخلي مش خلفية مرسومة. والوصف لغرضه بيخص المحاكاة الأقدم."
+        }
       }
     ]
   },
@@ -427,6 +1029,92 @@
           "en": "The new poetry freed the line from a single rhyme.",
           "ar": "الشعر الجديد حرر السطر من القافية الواحدة.",
           "arz": "الشعر الجديد حرّر السطر من القافية الواحدة."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What replaced the single rhyme in the new poetry?",
+          "ar": "ما الذي حل محل القافية الواحدة في الشعر الجديد؟",
+          "arz": "إيه اللي حل محل القافية الواحدة في الشعر الجديد؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The free line",
+              "ar": "السطر الحر",
+              "arz": "السطر الحر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The single weight with many rhymes",
+              "ar": "الوزن الواحد مع قوافٍ كثيرة",
+              "arz": "الوزن الواحد مع قوافي كتير"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Prose with no rhythm at all",
+              "ar": "النثر بلا إيقاع أصلًا",
+              "arz": "النثر من غير إيقاع خالص"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The new poetry moved from the single weight and single rhyme to the free line. Prose without rhythm is a different form, not the new poem.",
+          "ar": "انتقل الشعر الجديد من الوزن الواحد والقافية الواحدة إلى السطر الحر. والنثر بلا إيقاع شكل آخر لا القصيدة الجديدة.",
+          "arz": "الشعر الجديد انتقل من الوزن الواحد والقافية الواحدة للسطر الحر. والنثر من غير إيقاع شكل تاني مش القصيدة الجديدة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What did the new poetry turn to instead of general feeling?",
+          "ar": "إلى ماذا تحول الشعر الجديد بدلًا من الشعور العام؟",
+          "arz": "الشعر الجديد اتحول لإيه بدل الشعور العام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Concrete detail in daily life",
+              "ar": "التفصيل الملموس في الحياة اليومية",
+              "arz": "التفصيل الملموس في الحياة اليومية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Historical events of the distant past",
+              "ar": "أحداث الماضي البعيد",
+              "arz": "أحداث الماضي البعيد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Praise of rulers",
+              "ar": "مدح الحكام",
+              "arz": "مدح الحكام"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit describes the shift from general feeling to the tangible detail of ordinary life, along with the move to the language people speak. The other two subjects belong to older purposes.",
+          "ar": "تصف الوحدة التحول من الشعور العام إلى التفصيل الملموس في الحياة العادية، مع الانتقال إلى لغة الناس. والموضوعان الآخران يخصان أغراضًا أقدم.",
+          "arz": "الوحدة بتوصف التحول من الشعور العام للتفصيل الملموس في الحياة العادية، مع الانتقال للغة الناس. والموضوعين التانيين بيخصوا أغراض أقدم."
         }
       }
     ]
@@ -482,6 +1170,92 @@
           "ar": "المعنى يظهر من العالم المبني لا من عبرة معلنة.",
           "arz": "المعنى بيظهر من العالم المبني مش من عبرة معلنة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What are the three parts of an article?",
+          "ar": "ما أجزاء المقال الثلاثة؟",
+          "arz": "أجزاء المقال التلاتة إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "An opening that raises the subject, a body that argues for it and a conclusion that settles it",
+              "ar": "افتتاح يطرح الموضوع وجسم يحتج له وخاتمة تحسمه",
+              "arz": "افتتاح بيطرح الموضوع وجسم بيحتج له وخاتمة بتحسمه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "A title, a list and a footnote",
+              "ar": "عنوان وقائمة وحاشية",
+              "arz": "عنوان وقايمة وحاشية"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Characters, place and time",
+              "ar": "شخصيات ومكان وزمان",
+              "arz": "شخصيات ومكان وزمان"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The article carries one idea in a direct voice, so it opens the subject, argues for it and closes. Characters, place and time are the building material of a novel.",
+          "ar": "المقال يعالج فكرة واحدة بصوت مباشر، فيفتتح الموضوع ويحتج له ويختم. والشخصيات والمكان والزمان مادة بناء الرواية.",
+          "arz": "المقال بيعالج فكرة واحدة بصوت مباشر، فبيفتتح الموضوع وبيحتج له وبيختم. والشخصيات والمكان والزمان مادة بناء الرواية."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How does a novel carry its meaning?",
+          "ar": "كيف تحمل الرواية معناها؟",
+          "arz": "الرواية بتحمل معناها إزاي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Through characters, place and time rather than direct statement",
+              "ar": "بالشخصيات والمكان والزمان لا بالتصريح المباشر",
+              "arz": "بالشخصيات والمكان والزمان مش بالتصريح المباشر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Through a direct argument in the first line",
+              "ar": "بحجة مباشرة في السطر الأول",
+              "arz": "بحجة مباشرة في السطر الأول"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Through a list of events with no characters",
+              "ar": "بقائمة أحداث بلا شخصيات",
+              "arz": "بقايمة أحداث من غير شخصيات"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The novel builds a world and lets the meaning appear through it, which is the difference the unit draws between the novel and the article. Direct argument is the article way.",
+          "ar": "الرواية تبني عالمًا ويظهر المعنى من خلاله، وهذا هو الفرق الذي ترسمه الوحدة بين الرواية والمقال. والحجة المباشرة طريق المقال.",
+          "arz": "الرواية بتبني عالم والمعنى بيظهر من خلاله، وده الفرق اللي الوحدة بترسمه بين الرواية والمقال. والحجة المباشرة طريق المقال."
+        }
       }
     ]
   },
@@ -535,6 +1309,92 @@
           "en": "Compression puts the limited space where the change happens.",
           "ar": "التكثيف يضع المساحة المحدودة حيث يحدث التغير.",
           "arz": "التكثيف بيحط المساحة المحدودة حيث بيحصل التغير."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Why does a short story begin near the moment of change?",
+          "ar": "لماذا تبدأ القصة القصيرة قريبًا من لحظة التغير؟",
+          "arz": "ليه القصة القصيرة بتبدأ قريب من لحظة التغير؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Because it is built on one incident, so the space cannot go to background",
+              "ar": "لأنها مبنية على حادثة واحدة، فلا تتسع المساحة للخلفية",
+              "arz": "لأنها مبنية على حادثة واحدة، فالمساحة ما تتسعش للخلفية"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Because the reader knows the background already",
+              "ar": "لأن القارئ يعرف الخلفية سلفًا",
+              "arz": "لأن القارئ عارف الخلفية قبل كده"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Because the ending must come first",
+              "ar": "لأن النهاية يجب أن تأتي أولًا",
+              "arz": "لأن النهاية لازم تيجي الأول"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The short story concentrates on a single incident that changes something in a character, so it enters close to that incident. Background belongs to the longer forms, where there is room for it.",
+          "ar": "تتركز القصة القصيرة على حادثة واحدة تغير شيئًا في شخصية، فتدخل قريبًا منها. والخلفية تخص الأشكال الأطول التي تتسع لها.",
+          "arz": "القصة القصيرة بتركز على حادثة واحدة بتغير حاجة في شخصية، فبتدخل قريب منها. والخلفية بتخص الأشكال الأطول اللي بتتسع لها."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does a play work with?",
+          "ar": "بماذا تعمل المسرحية؟",
+          "arz": "المسرحية بتشتغل بإيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Dramatic conflict",
+              "ar": "الصراع الدرامي",
+              "arz": "الصراع الدرامي"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Long descriptive passages",
+              "ar": "مقاطع وصفية طويلة",
+              "arz": "مقاطع وصفية طويلة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The writer commentary",
+              "ar": "تعليق الكاتب",
+              "arz": "تعليق الكاتب"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The play moves by conflict between forces that face each other, which is what the audience watches. Long description and the writer voice belong to narrative forms.",
+          "ar": "تسير المسرحية بالصراع بين قوى متقابلة، وهذا ما يشاهده الجمهور. والوصف الطويل وصوت الكاتب يخصان الأشكال السردية.",
+          "arz": "المسرحية بتمشي بالصراع بين قوى متقابلة، وده اللي الجمهور بيشوفه. والوصف الطويل وصوت الكاتب بيخصوا الأشكال السردية."
         }
       }
     ]
@@ -590,6 +1450,92 @@
           "ar": "تتحقق الوحدة عندما يعمل كل جزء نحو أثر واحد.",
           "arz": "الوحدة بتتحقق لما كل جزء يشتغل نحو أثر واحد."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does artistic unity require of every element of the poem?",
+          "ar": "ماذا تشترط الوحدة الفنية في كل عنصر من عناصر القصيدة؟",
+          "arz": "الوحدة الفنية بتشترط إيه في كل عنصر من عناصر القصيدة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "That it serves the lived experience the poem carries",
+              "ar": "أن يخدم الحالة المعيشة التي تحملها القصيدة",
+              "arz": "إنه يخدم الحالة المعيشة اللي القصيدة بتحملها"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "That it be as long as possible",
+              "ar": "أن يكون أطول ما يمكن",
+              "arz": "إنه يبقى أطول ما يمكن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "That it repeat the opening",
+              "ar": "أن يكرر الافتتاح",
+              "arz": "إنه يكرر الافتتاح"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Unity is judged by whether the parts serve the one experience, so an element that does not serve it weakens the poem. Length and repetition are not the test.",
+          "ar": "تُحكم الوحدة بخدمة الأجزاء للحالة الواحدة، فالعنصر الذي لا يخدمها يضعف القصيدة. والطول والتكرار ليسا الاختبار.",
+          "arz": "الوحدة بتتحكم بخدمة الأجزاء للحالة الواحدة، فالعنصر اللي ما بيخدمهاش بيضعف القصيدة. والطول والتكرار مش الاختبار."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What makes up the poetic experience?",
+          "ar": "مم تتكون التجربة الشعرية؟",
+          "arz": "التجربة الشعرية بتتكون من إيه؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Feeling, thought and image together",
+              "ar": "الشعور والفكر والصورة معًا",
+              "arz": "الشعور والفكر والصورة مع بعض"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Weight and rhyme only",
+              "ar": "الوزن والقافية وحدهما",
+              "arz": "الوزن والقافية لوحدهم"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The length of the poem",
+              "ar": "طول القصيدة",
+              "arz": "طول القصيدة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit builds the experience from feeling, thought and image together, and an image with no feeling behind it is not yet an experience. Weight and rhyme belong to form, not to the experience itself.",
+          "ar": "تبني الوحدة التجربة من الشعور والفكر والصورة معًا، والصورة بلا شعور وراءها ليست تجربة بعد. والوزن والقافية يخصان الشكل لا التجربة نفسها.",
+          "arz": "الوحدة بتبني التجربة من الشعور والفكر والصورة مع بعض، والصورة من غير شعور وراها مش تجربة لسه. والوزن والقافية بيخصوا الشكل مش التجربة نفسها."
+        }
       }
     ]
   },
@@ -643,6 +1589,92 @@
           "en": "Hamzat al wasl is pronounced only at the start.",
           "ar": "همزة الوصل تُنطق في البداية فقط.",
           "arz": "همزة الوصل بتتنطق في الأول بس."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which word begins with a hamza that is pronounced at the start and dropped in the middle of speech?",
+          "ar": "أي كلمة تبدأ بهمزة تُنطق في البدء وتسقط في وسط الكلام؟",
+          "arz": "أنهي كلمة بتبدأ بهمزة بتتنطق في الأول وبتسقط في وسط الكلام؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The command form of listening",
+              "ar": "صيغة الأمر من الاستماع",
+              "arz": "صيغة الأمر من الاستماع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The name Ahmad",
+              "ar": "الاسم أحمد",
+              "arz": "الاسم أحمد"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The word for taking",
+              "ar": "كلمة الأخذ",
+              "arz": "كلمة الأخذ"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The command form of listening carries the connecting hamza, which appears at the start and disappears inside speech. A name such as Ahmad carries the cutting hamza, which is pronounced in both positions.",
+          "ar": "صيغة الأمر من الاستماع تحمل همزة الوصل التي تظهر في البدء وتسقط في وسط الكلام. والاسم أحمد يحمل همزة القطع التي تُنطق في الحالين.",
+          "arz": "صيغة الأمر من الاستماع شايلة همزة الوصل اللي بتظهر في الأول وبتسقط في وسط الكلام. والاسم أحمد شايل همزة القطع اللي بتتنطق في الحالتين."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What decides how the soft alif at the end of a word is written?",
+          "ar": "ما الذي يحدد كتابة الألف اللينة في آخر الكلمة؟",
+          "arz": "إيه اللي بيحدد كتابة الألف اللينة في آخر الكلمة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The origin of the sound in the word",
+              "ar": "أصل الصوت في الكلمة",
+              "arz": "أصل الصوت في الكلمة"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The length of the word",
+              "ar": "طول الكلمة",
+              "arz": "طول الكلمة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The number of letters before it",
+              "ar": "عدد الحروف قبلها",
+              "arz": "عدد الحروف قبلها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The soft alif is written as an alif or as a ya according to the origin of the sound, which the unit sets out. Length and letter count do not decide it.",
+          "ar": "تُكتب الألف اللينة ألفًا أو ياءً بحسب أصل الصوت، وهو ما تبيّنه الوحدة. والطول وعدد الحروف لا يحكمان ذلك.",
+          "arz": "الألف اللينة بتتكتب ألف أو ياء حسب أصل الصوت، وده اللي الوحدة بتبينه. والطول وعدد الحروف ما بيحكموش في ده."
         }
       }
     ]
@@ -698,6 +1730,92 @@
           "ar": "الأوزان تحمل معاني ثابتة فوق الجذر.",
           "arz": "الأوزان بتحمل معاني ثابتة فوق الجذر."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the pattern of the active participle add to the root?",
+          "ar": "ماذا يضيف وزن اسم الفاعل إلى الجذر؟",
+          "arz": "وزن اسم الفاعل بيضيف إيه للجذر؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The meaning of the one who does the action",
+              "ar": "معنى من يفعل الفعل",
+              "arz": "معنى اللي بيعمل الفعل"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The meaning of the one on whom the action falls",
+              "ar": "معنى من وقع عليه الفعل",
+              "arz": "معنى اللي وقع عليه الفعل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The meaning of the place of the action",
+              "ar": "معنى مكان الفعل",
+              "arz": "معنى مكان الفعل"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The active participle names the doer, while the passive participle names the one on whom the action falls. The pattern carries that meaning on top of the root.",
+          "ar": "اسم الفاعل يدل على من يفعل، واسم المفعول على من وقع عليه الفعل. والوزن يحمل هذا المعنى فوق الجذر.",
+          "arz": "اسم الفاعل بيدل على اللي بيعمل، واسم المفعول على اللي وقع عليه الفعل. والوزن بيشيل المعنى ده فوق الجذر."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which pattern gives the passive participle of a three letter root?",
+          "ar": "أي وزن يعطي اسم المفعول من جذر ثلاثي؟",
+          "arz": "أنهي وزن بيدي اسم المفعول من جذر تلاتي؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The pattern with a prefixed m and a vowel before the last letter",
+              "ar": "الوزن المبدوء بميم مضمومة مع فتح ما قبل الآخر",
+              "arz": "الوزن المبدوء بميم مضمومة مع فتح اللي قبل الآخر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The pattern of the active participle",
+              "ar": "وزن اسم الفاعل",
+              "arz": "وزن اسم الفاعل"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The pattern of the plural",
+              "ar": "وزن الجمع",
+              "arz": "وزن الجمع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The passive participle is formed with a prefixed m and the vowel before the last letter opened, which is what separates it from the active participle. The plural pattern changes number, not the meaning of the doer.",
+          "ar": "يُصاغ اسم المفعول بميم مفتوحة أوله وفتح ما قبل آخره، وهذا ما يفصله عن اسم الفاعل. ووزن الجمع يغير العدد لا معنى الفاعل.",
+          "arz": "اسم المفعول بيتصاغ بميم في أوله وفتح اللي قبل الآخر، وده اللي بيفصله عن اسم الفاعل. ووزن الجمع بيغير العدد مش معنى الفاعل."
+        }
       }
     ]
   },
@@ -751,6 +1869,92 @@
           "en": "إن is a verb like particle that works on the subject.",
           "ar": "إن عامل يعمل عمل الفعل في المبتدأ.",
           "arz": "إن عامل بيعمل عمل الفعل في المبتدأ."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What do the particles of the family of inna do to a nominal sentence?",
+          "ar": "ماذا تفعل إن وأخواتها بالجملة الاسمية؟",
+          "arz": "إن وأخواتها بتعمل إيه في الجملة الاسمية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They make the subject accusative and leave the predicate nominative",
+              "ar": "تنصب المبتدأ وتبقي الخبر مرفوعًا",
+              "arz": "بتنصب المبتدأ وبتسيب الخبر مرفوع"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They make the predicate accusative and leave the subject nominative",
+              "ar": "تنصب الخبر وتبقي المبتدأ مرفوعًا",
+              "arz": "بتنصب الخبر وبتسيب المبتدأ مرفوع"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They change nothing in the sentence",
+              "ar": "لا تغير شيئًا في الجملة",
+              "arz": "ما بتغيرش حاجة في الجملة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The family of inna works on the subject and leaves the predicate nominative, which is the reverse of the family of kana. Mixing the two is the usual error in this lesson.",
+          "ar": "إن وأخواتها تعمل في المبتدأ وتترك الخبر مرفوعًا، وهو عكس عمل كان وأخواتها. والخلط بينهما هو الخطأ المعتاد في هذا الدرس.",
+          "arz": "إن وأخواتها بتعمل في المبتدأ وبتسيب الخبر مرفوع، وده عكس عمل كان وأخواتها. والخلط بينهم هو الغلط المعتاد في الدرس ده."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the family of kana do to a nominal sentence?",
+          "ar": "ماذا تفعل كان وأخواتها بالجملة الاسمية؟",
+          "arz": "كان وأخواتها بتعمل إيه في الجملة الاسمية؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "They leave the subject nominative and make the predicate accusative",
+              "ar": "تبقي المبتدأ مرفوعًا وتنصب الخبر",
+              "arz": "بتسيب المبتدأ مرفوع وبتنصب الخبر"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "They make both parts accusative",
+              "ar": "تنصب الجزأين معًا",
+              "arz": "بتنصب الجزأين مع بعض"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "They make both parts nominative",
+              "ar": "ترفع الجزأين معًا",
+              "arz": "بترفع الجزأين مع بعض"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Kana and its sisters keep the subject nominative and put the predicate in the accusative, which is the opposite of the family of inna. Neither family changes both parts in the same direction.",
+          "ar": "كان وأخواتها تبقي المبتدأ مرفوعًا وتنصب الخبر، وهو عكس عمل إن وأخواتها. ولا تغير أي من العائلتين الجزأين في الاتجاه نفسه.",
+          "arz": "كان وأخواتها بتسيب المبتدأ مرفوع وبتنصب الخبر، وده عكس عمل إن وأخواتها. ولا عائلة منهم بتغير الجزأين في نفس الاتجاه."
         }
       }
     ]
@@ -806,6 +2010,92 @@
           "ar": "الموقع يحدد الحالة والنوع يحدد العلامة.",
           "arz": "الموقع بيحدد الحالة والنوع بيحدد العلامة."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How is a dual noun marked when it is accusative?",
+          "ar": "كيف يُعلم المثنى عندما يكون منصوبًا؟",
+          "arz": "المثنى بيتعلم إزاي لما يبقى منصوب؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "With the ya",
+              "ar": "بالياء",
+              "arz": "بالياء"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "With the alif",
+              "ar": "بالألف",
+              "arz": "بالألف"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "With the fatha",
+              "ar": "بالفتحة",
+              "arz": "بالفتحة"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The dual is nominative with the alif and accusative or genitive with the ya, so the accusative takes the ya. The fatha marks the accusative of a singular noun, not of a dual.",
+          "ar": "المثنى يُرفع بالألف ويُنصب ويُجر بالياء، فالمنصوب يأخذ الياء. والفتحة علامة نصب المفرد لا المثنى.",
+          "arz": "المثنى بيترفع بالألف وبيتنصب وبيتجر بالياء، فالمنصوب بياخد الياء. والفتحة علامة نصب المفرد مش المثنى."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What decides the case ending a noun takes?",
+          "ar": "ما الذي يحدد علامة الإعراب التي يأخذها الاسم؟",
+          "arz": "إيه اللي بيحدد علامة الإعراب اللي الاسم بياخدها؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its position in the sentence together with its type",
+              "ar": "موقعه في الجملة مع نوعه",
+              "arz": "مكانه في الجملة مع نوعه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its length",
+              "ar": "طوله",
+              "arz": "طوله"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The number of letters in it",
+              "ar": "عدد حروفه",
+              "arz": "عدد حروفه"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The position decides whether the noun is nominative, accusative or genitive, and the type decides which sign marks it. Both are needed to read the ending correctly.",
+          "ar": "الموقع يحدد رفع الاسم أو نصبه أو جره، والنوع يحدد العلامة التي تدل عليه. ويحتاج الأمران لقراءة العلامة قراءة صحيحة.",
+          "arz": "المكان بيحدد رفع الاسم أو نصبه أو جره، والنوع بيحدد العلامة اللي بتدل عليه. والاتنين مطلوبين عشان نقرا العلامة صح."
+        }
       }
     ]
   },
@@ -859,6 +2149,92 @@
           "en": "The jussive follows لم and the prohibitive la.",
           "ar": "الجزم بعد لم ولا الناهية.",
           "arz": "الجزم بعد لم ولا الناهية."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which particle makes the present verb jussive?",
+          "ar": "أي أداة تجزم الفعل المضارع؟",
+          "arz": "أنهي أداة بتجزم الفعل المضارع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The negative lam",
+              "ar": "لم",
+              "arz": "لم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The negative lan",
+              "ar": "لن",
+              "arz": "لن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The particle an",
+              "ar": "أن",
+              "arz": "أن"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The negative lam is one of the jussive particles, so it gives the present verb its jussive ending. Lan and an are accusative particles and give the fatha instead.",
+          "ar": "لم من أدوات الجزم، فتعطي الفعل المضارع علامة الجزم. ولن وأن من أدوات النصب وتعطيان الفتحة.",
+          "arz": "لم من أدوات الجزم، فبتدي الفعل المضارع علامة الجزم. ولن وأن من أدوات النصب وبتديوا الفتحة."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What does the particle lan do to a present verb?",
+          "ar": "ماذا تفعل الأداة لن بالفعل المضارع؟",
+          "arz": "الأداة لن بتعمل إيه في الفعل المضارع؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "It makes it accusative",
+              "ar": "تنصبه",
+              "arz": "بتنصبه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "It makes it jussive",
+              "ar": "تجزمه",
+              "arz": "بتجزمه"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It leaves it nominative",
+              "ar": "تبقيه مرفوعًا",
+              "arz": "بتسيبه مرفوع"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Lan is an accusative particle, so the present verb after it takes the fatha. Jussive belongs to the particles of jussive such as the negative lam.",
+          "ar": "لن أداة نصب، فالفعل المضارع بعدها يأخذ الفتحة. والجزم يخص أدوات الجزم مثل لم.",
+          "arz": "لن أداة نصب، فالفعل المضارع بعدها بياخد الفتحة. والجزم بيخص أدوات الجزم زي لم."
         }
       }
     ]
@@ -914,6 +2290,92 @@
           "ar": "المجموعة أولًا ثم العمل هو الترتيب الذي يمنع الخطأ.",
           "arz": "المجموعة الأول وبعدين العمل هو الترتيب اللي بيمنع الغلط."
         }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "Which of these particles works on a verb rather than on a noun?",
+          "ar": "أي هذه الأدوات تعمل في الفعل لا في الاسم؟",
+          "arz": "أنهي أداة من دول بتعمل في الفعل مش في الاسم؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The negative lam",
+              "ar": "لم",
+              "arz": "لم"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The particle inna",
+              "ar": "إن",
+              "arz": "إن"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "The preposition fi",
+              "ar": "في",
+              "arz": "في"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit groups the particles by what they work on, and the negative lam works on the present verb. Inna works on a nominal sentence and the preposition works on a noun.",
+          "ar": "تجمع الوحدة الأدوات بحسب ما تعمل فيه، ولم تعمل في الفعل المضارع. وإن تعمل في الجملة الاسمية وحرف الجر يعمل في الاسم.",
+          "arz": "الوحدة بتجمع الأدوات حسب اللي بتعمل فيه، و لم بتعمل في الفعل المضارع. وإن بتعمل في الجملة الاسمية وحرف الجر بيعمل في الاسم."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "What should a reader name first when meeting a particle?",
+          "ar": "ما الذي ينبغي أن يسميه القارئ أولًا عند لقاء أداة؟",
+          "arz": "القارئ يسمي إيه الأول لما يقابل أداة؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Its function, meaning what it works on and what it changes",
+              "ar": "وظيفتها، أي ما تعمل فيه وما تغيره",
+              "arz": "وظيفتها، يعني بتعمل في إيه وبتغير إيه"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Its number of letters",
+              "ar": "عدد حروفها",
+              "arz": "عدد حروفها"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Its position in the line",
+              "ar": "موضعها في السطر",
+              "arz": "مكانها في السطر"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The unit groups the particles by function, so the function is the first thing to name. Letter count and position tell the reader nothing about the work the particle does.",
+          "ar": "تجمع الوحدة الأدوات بحسب الوظيفة، فالوظيفة أول ما يُسمى. وعدد الحروف والموضع لا يقولان للقارئ شيئًا عن عمل الأداة.",
+          "arz": "الوحدة بتجمع الأدوات حسب الوظيفة، فالوظيفة أول حاجة تتسمى. وعدد الحروف والمكان ما بيقولوش للقارئ حاجة عن عمل الأداة."
+        }
       }
     ]
   },
@@ -967,6 +2429,92 @@
           "en": "A diptote takes a fatha in the genitive and no tanwin.",
           "ar": "الممنوع من الصرف يأخذ الفتحة في الجر ولا ينون.",
           "arz": "الممنوع من الصرف بياخد الفتحة في الجر ومابيتنوّنش."
+        }
+      },
+      {
+        "id": "q2",
+        "type": "single_choice",
+        "prompt": {
+          "en": "How is a noun that is prevented from taking the full endings marked when it is genitive?",
+          "ar": "كيف يُعلم الاسم الممنوع من الصرف عندما يكون مجرورًا؟",
+          "arz": "الاسم الممنوع من الصرف بيتعلم إزاي لما يبقى مجرور؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "With a fatha and without tanwin",
+              "ar": "بالفتحة ومن غير تنوين",
+              "arz": "بالفتحة ومن غير تنوين"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "With a kasra and with tanwin",
+              "ar": "بالكسرة ومع تنوين",
+              "arz": "بالكسرة ومع تنوين"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "With a sukun",
+              "ar": "بالسكون",
+              "arz": "بالسكون"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "The prevented noun takes a fatha in place of the kasra and loses its tanwin. A kasra with tanwin is exactly the full ending that the noun is prevented from taking.",
+          "ar": "الممنوع من الصرف يأخذ الفتحة مكان الكسرة ويفقد تنوينه. والكسرة مع التنوين هي الإعراب الكامل الذي يُمنع منه الاسم.",
+          "arz": "الممنوع من الصرف بياخد الفتحة مكان الكسرة وبيخسر تنوينه. والكسرة مع التنوين هي الإعراب الكامل اللي الاسم ممنوع منه."
+        }
+      },
+      {
+        "id": "q3",
+        "type": "single_choice",
+        "prompt": {
+          "en": "When does a prevented noun return to the full endings?",
+          "ar": "متى يعود الاسم الممنوع من الصرف إلى الإعراب الكامل؟",
+          "arz": "الاسم الممنوع من الصرف بيرجع للإعراب الكامل إمتى؟"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "When it takes the definite article or is annexed to another word",
+              "ar": "عندما تدخله أداة التعريف أو يُضاف",
+              "arz": "لما تدخله أداة التعريف أو يتضاف"
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "When it comes at the end of the sentence",
+              "ar": "عندما يأتي في آخر الجملة",
+              "arz": "لما ييجي في آخر الجملة"
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "It never returns to them",
+              "ar": "لا يعود إليها أبدًا",
+              "arz": "عمره ما بيرجع ليها"
+            }
+          }
+        ],
+        "correctOptionIds": [
+          "a"
+        ],
+        "explanation": {
+          "en": "Definition and annexation both bring the noun back to full inflection, which the unit states beside the nine reasons for prevention. Position in the sentence does not change the matter.",
+          "ar": "التعريف والإضافة يعيدان الاسم إلى الإعراب الكامل، وهذا ما تذكره الوحدة بجوار الأسباب التسعة للمنع. وموضعه في الجملة لا يغير الأمر.",
+          "arz": "التعريف والإضافة بيرجعوا الاسم للإعراب الكامل، وده اللي الوحدة بتذكره جنب الأسباب التسعة للمنع. ومكانه في الجملة ما بيغيرش الأمر."
         }
       }
     ]
