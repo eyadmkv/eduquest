@@ -66,6 +66,29 @@ class OnDeviceScreensTest {
         }
     }
 
+
+    /**
+     * What the app actually installed, counted from its own database on the device.
+     *
+     * A test can validate the pack files all it likes; this is the only place that says what the
+     * shipped app loaded after installing them, which is the number a document can be checked
+     * against.
+     */
+    private fun writeContentCounts() = runBlocking {
+        val db = container.database.openHelper.readableDatabase
+        fun count(table: String): Int = db.query("SELECT count(*) FROM $table").use { cursor ->
+            if (cursor.moveToFirst()) cursor.getInt(0) else 0
+        }
+        val text = buildString {
+            appendLine("packs=" + count("content_pack"))
+            appendLine("subjects=" + count("subject"))
+            appendLine("units=" + count("unit"))
+            appendLine("lessons=" + count("lesson"))
+            appendLine("questions=" + count("question"))
+        }
+        File(outDir, "00-content-counts.txt").writeText(text)
+    }
+
     /** Answers a lesson's practice questions so its questions count as reviewed. */
     private suspend fun answerEveryQuestion(lessonId: String) {
         val detail = container.contentRepository.lessonDetail(lessonId).first() ?: return
@@ -209,6 +232,7 @@ class OnDeviceScreensTest {
     @Test
     fun everyScreenCanBeOpenedAndCaptured() {
         awaitContent()
+        writeContentCounts()
         ActivityScenario.launch(MainActivity::class.java).use {
             waitForText("Home")
             // The home composes after the content is installed, and the first picture was taken
