@@ -67,8 +67,16 @@ class OnDeviceScreensTest {
     }
 
     private fun waitForText(text: String, timeoutMs: Long = 30_000) {
-        compose.waitUntil(timeoutMs) {
-            compose.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty()
+        try {
+            compose.waitUntil(timeoutMs) {
+                compose.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty()
+            }
+        } catch (failure: Throwable) {
+            // What the device was showing when the wait gave up, pulled with the screenshots. A
+            // timeout on its own says a screen did not arrive; the tree says which screen did.
+            val name = "timeout-" + text.take(24).replace(Regex("[^A-Za-z0-9]+"), "-") + ".txt"
+            runCatching { File(outDir, name).writeText(compose.onRoot().printToString()) }
+            throw failure
         }
     }
 

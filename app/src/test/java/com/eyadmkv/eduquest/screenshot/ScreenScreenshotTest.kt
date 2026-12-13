@@ -20,6 +20,7 @@ import androidx.compose.ui.test.swipeUp
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.printToString
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.unit.dp
 import androidx.test.core.app.ApplicationProvider
@@ -141,8 +142,16 @@ class ScreenScreenshotTest {
     // pack count grew to thirty, so the budget is three minutes: a slow pass is honest and a
     // flaky red is not.
     private fun waitForText(text: String, timeoutMs: Long = 180_000) {
-        composeRule.waitUntil(timeoutMs) {
-            composeRule.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty()
+        try {
+            composeRule.waitUntil(timeoutMs) {
+                composeRule.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty()
+            }
+        } catch (failure: Throwable) {
+            // What was on screen when the wait gave up. A timeout with no tree is a number; with
+            // the tree it says which screen the app was actually showing.
+            println("waitForText(\"$text\") timed out. Tree follows:")
+            println(runCatching { composeRule.onRoot().printToString() }.getOrElse { "tree unavailable: $it" })
+            throw failure
         }
     }
 
@@ -533,8 +542,13 @@ class ScreenScreenshotTest {
             }
         }
         composeRule.waitForIdle()
-        vm.goTo(step)
-        waitForText(marker)
+        // The flow restores the step it last persisted, so a test that runs after another one can
+        // land somewhere else and a single goTo() can arrive before the state is collected. Asking
+        // for the step until it is the one on screen is the same screen, without the flake.
+        composeRule.waitUntil(180_000) {
+            runCatching { vm.goTo(step) }
+            composeRule.onAllNodesWithText(marker, substring = true).fetchSemanticsNodes().isNotEmpty()
+        }
         capture(name)
     }
 
