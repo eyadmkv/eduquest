@@ -544,12 +544,22 @@ class ScreenScreenshotTest {
         }
         composeRule.waitForIdle()
         // The flow restores the step it last persisted, so a test that runs after another one can
-        // land somewhere else and a single goTo() can arrive before the state is collected. Asking
-        // for the step until it is the one on screen is the same screen, without the flake.
-        composeRule.waitUntil(180_000) {
-            runCatching { vm.goTo(step) }
-            composeRule.onAllNodesWithText(marker, substring = true).fetchSemanticsNodes().isNotEmpty()
+        // land somewhere else. Ask for the step, wait, and ask once more if it did not arrive:
+        // calling goTo on every poll of one long wait made the whole suite crawl.
+        var arrived = false
+        repeat(2) {
+            if (!arrived) {
+                runCatching { vm.goTo(step) }
+                arrived = runCatching {
+                    composeRule.waitUntil(45_000) {
+                        composeRule.onAllNodesWithText(marker, substring = true)
+                            .fetchSemanticsNodes().isNotEmpty()
+                    }
+                    true
+                }.getOrDefault(false)
+            }
         }
+        assertTrue("the onboarding step should show its heading: $marker", arrived)
         capture(name)
     }
 
@@ -1138,34 +1148,30 @@ class ScreenScreenshotTest {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("packs-list"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
-        // With thirty packs the row can sit a swipe or two away and the first tap can land on a
-        // row whose toggle is off screen. Three tries, and the assertion still has to hold.
+        // With thirty packs the toggle can be composed but off screen, and a tap on a node that is
+        // not on screen does nothing. Two tries, each scrolling the toggle into view first, with a
+        // short wait: the earlier version waited ten seconds per candidate and could burn minutes.
         var opened = false
-        repeat(3) {
+        repeat(2) {
             if (!opened) {
                 runCatching {
-                    composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
-                        .performScrollToNode(hasText("Details", substring = true))
+                    composeRule.onAllNodesWithText("Details", substring = true)[0]
+                        .performScrollTo()
+                        .performClick()
                 }
-                composeRule.waitForIdle()
-                val toggles = composeRule.onAllNodesWithText("Details", substring = true)
-                    .fetchSemanticsNodes().size
-                for (index in 0 until toggles) {
-                    // performScrollTo first: a toggle that is composed but off screen takes the
-                    // tap and does nothing, which is why the retry alone did not help.
-                    runCatching {
-                        composeRule.onAllNodesWithText("Details", substring = true)[index]
-                            .performScrollTo()
-                            .performClick()
+                opened = runCatching {
+                    composeRule.waitUntil(6_000) {
+                        composeRule.onAllNodesWithText("Hide details", substring = true)
+                            .fetchSemanticsNodes().isNotEmpty()
                     }
-                    opened = runCatching {
-                        composeRule.waitUntil(10_000) {
-                            composeRule.onAllNodesWithText("Hide details", substring = true)
-                                .fetchSemanticsNodes().isNotEmpty()
-                        }
-                        true
-                    }.getOrDefault(false)
-                    if (opened) return@repeat
+                    true
+                }.getOrDefault(false)
+                if (!opened) {
+                    runCatching {
+                        composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
+                            .performTouchInput { swipeUp() }
+                    }
+                    composeRule.waitForIdle()
                 }
             }
         }
