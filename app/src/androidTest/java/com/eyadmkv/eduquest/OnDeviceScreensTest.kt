@@ -264,6 +264,9 @@ class OnDeviceScreensTest {
     @Test
     fun everyScreenCanBeOpenedAndCaptured() {
         awaitContent()
+        // The demo walk is English: a previous walk that leaves the interface in Arabic would
+        // otherwise leave this one waiting for labels that are not on screen.
+        runBlocking { container.preferencesRepository.setLocaleTag(null) }
         writeContentCounts()
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             ensureShell(scenario)
@@ -407,6 +410,15 @@ class OnDeviceScreensTest {
         // while the test writes "onboarding done" behind it, and the walk then waits for a screen
         // that never arrives. This is the order the other walks in this class already use.
         awaitContent()
+        // Third secondary, the grade the twelve new packs belong to, set with the rest of the
+        // fixture rather than through the picker: the picker's grade rows carry short titles that
+        // are identical across stages, so a tap on "الصف الثالث" can land on the preparatory one
+        // while the list is still recomposing, which is exactly what happened. The language and
+        // every answer in these pictures are still done in the UI.
+        runBlocking {
+            container.preferencesRepository.updateStageAndGrade("secondary", "secondary-3")
+            container.preferencesRepository.resetLearningData()
+        }
         ActivityScenario.launch(MainActivity::class.java).use { scenario ->
             ensureShell(scenario)
 
@@ -425,19 +437,6 @@ class OnDeviceScreensTest {
             waitForText("حذف سجل تعلّمك؟")
             tapText("حذف", exact = true, last = true)
             Thread.sleep(600)
-
-            // Third secondary: the grade the twelve new packs belong to.
-            scrollToTop()
-            tapText("المرحلة", exact = true)
-            waitForText("المرحلة الثانوية")
-            tapText("المرحلة الثانوية", last = true)
-            // The sheet's grade rows carry the short title ("الصف الثالث"), not the full one, and
-            // the stage's three grades are listed below the stages, so the sheet is scrolled to
-            // reach them.
-            scrollUntilText("الصف الثالث", fromEnd = true)
-            waitForText("الصف الثالث")
-            tapText("الصف الثالث", exact = true, last = true)
-            Thread.sleep(1200)
 
             // The lesson the pictures are about, and its own practice.
             val lesson = runBlocking {
