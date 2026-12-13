@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Launcher foreground: direction C, the gate.
+  Art fits a 66dp circle, so every mask the launcher applies leaves it whole.
+  Ink #101F52 is the Ink20 token; the keystone is the mark's one accent.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="12.7298"
+        android:translateY="9.9892"
+        android:scaleX="0.1612"
+        android:scaleY="0.1612">
+    <path
+        android:fillColor="#101F52"
+        android:pathData="M132 428 L132 244 A124 124 0 0 1 380 244 L380 428 L311 428 L311 244 A55 55 0 0 0 201 244 L201 428 Z" />
+    <path
+        android:fillColor="#F0A81E"
+        android:pathData="M228 122 Q256 118 284 122 L294 191 L218 191 Z" />
+    </group>
+</vector>
