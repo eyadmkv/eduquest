@@ -58,6 +58,9 @@ jobs:
             adb shell am broadcast -a com.android.systemui.demo -e command battery -e level 100 -e plugged false || true
             adb shell am broadcast -a com.android.systemui.demo -e command network -e wifi show -e level 4 || true
             adb shell am broadcast -a com.android.systemui.demo -e command notifications -e visible false || true
+            # And the bar itself out of the way: the clock, the wifi and the battery are the
+            # system's, not the app's, and a picture of the app should not carry them.
+            adb shell settings put global policy_control immersive.status=* || true
             python3 tools/capture_portfolio.py captures
 
       - name: Upload the captures
