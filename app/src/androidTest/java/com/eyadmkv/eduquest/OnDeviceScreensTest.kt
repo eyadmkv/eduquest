@@ -319,7 +319,12 @@ class OnDeviceScreensTest {
             }
             questions.forEachIndexed { index, question ->
                 val option = question.options.first().text.resolve("en")
-                compose.onAllNodesWithText(option, substring = true)[0].performClick()
+                // The app isolates fractions with bidi control characters, so the option's own
+                // string is not a substring of what the screen holds. A run of letters from it is.
+                val fragment = Regex("[\\p{L} ]{8,}").findAll(option)
+                    .map { it.value.trim() }
+                    .maxByOrNull { it.length } ?: option
+                compose.onAllNodesWithText(fragment, substring = true)[0].performClick()
                 compose.waitForIdle()
                 compose.onAllNodesWithText("Check answer", substring = true)[0].performClick()
                 compose.waitForIdle()
@@ -389,9 +394,12 @@ class OnDeviceScreensTest {
                 assertTrue("the review step does not show the subjects as unchosen", saysNone)
             }
         } finally {
-            // Put the profile back so the other walks in this class still start on Home.
+            // Put the profile back exactly as the other walks expect it: finished, and with the
+            // grade's subjects chosen. An empty subject set leaves Home in an empty state that the
+            // portfolio walk then waits out.
             runBlocking {
-                container.preferencesRepository.completeOnboarding(stageId, gradeId, emptySet())
+                val subjects = container.contentRepository.subjectsOnce(gradeId).map { it.id }.toSet()
+                container.preferencesRepository.completeOnboarding(stageId, gradeId, subjects)
             }
         }
     }
