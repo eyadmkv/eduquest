@@ -261,6 +261,133 @@ class OnDeviceScreensTest {
         }
     }
 
+    /**
+     * Item 2 of the audit: "Back to subject" on a practice result must land on the subject of the
+     * lesson just practised, not on Home.
+     *
+     * The walk is the learner's own route - Learn, a subject, a lesson, its practice, the result -
+     * and then the button. What proves it is the screen after the tap: the subject detail, whose
+     * own control is "Topic mastery", with Home's "Today" list gone.
+     */
+    @Test
+    fun backToSubjectFromAPracticeResultLandsOnTheSubject() {
+        awaitContent()
+        runBlocking { container.preferencesRepository.setLocaleTag(null) }
+        ActivityScenario.launch(MainActivity::class.java).use {
+            waitForText("Home")
+            compose.onNodeWithText("Learn").performClick()
+            compose.waitForIdle()
+            compose.onAllNodesWithText("Mathematics", substring = true)[0].performClick()
+            compose.waitForIdle()
+            waitForText("Topic mastery")
+
+            // The first lesson on the subject screen, opened by its own title.
+            val lesson = runBlocking {
+                val subject = container.contentRepository.subjectsOnce("prep-1")
+                    .first { it.title.resolve("en").contains("Mathematics", ignoreCase = true) }
+                val units = container.contentRepository.unitsForGrade("prep-1").first()
+                    .filter { it.subjectId == subject.id }
+                container.contentRepository.lessonsForUnit(units.first().id).first().first()
+            }
+            val lessonTitle = lesson.title.resolve("en")
+            compose.onAllNodesWithText(lessonTitle, substring = true)[0].performClick()
+            compose.waitForIdle()
+            waitForText("Start practice")
+
+            compose.onAllNodesWithText("Start practice", substring = true)[0].performClick()
+            waitForText("Question 1 of")
+
+            // Answer through to the result, tapping each option by the text the lesson's own quiz
+            // gives it: the first option every time, then the button that moves on.
+            val questions = runBlocking {
+                container.contentRepository.lessonDetail(lesson.id).first()?.quiz?.questions.orEmpty()
+            }
+            questions.forEachIndexed { index, question ->
+                val option = question.options.first().text.resolve("en")
+                compose.onAllNodesWithText(option, substring = true)[0].performClick()
+                compose.waitForIdle()
+                compose.onAllNodesWithText("Check answer", substring = true)[0].performClick()
+                compose.waitForIdle()
+                if (index < questions.size - 1) {
+                    compose.onAllNodesWithText("Next question", substring = true)[0].performClick()
+                    compose.waitForIdle()
+                }
+            }
+            compose.onAllNodesWithText("See results", substring = true)[0].performClick()
+            waitForText("Back to subject", 60_000)
+            capture("93-practice-result")
+
+            compose.onAllNodesWithText("Back to subject", substring = true)[0].performClick()
+            compose.waitForIdle()
+
+            // The subject detail, waited for by its own control rather than by a title.
+            waitForText("Topic mastery", 60_000)
+            capture("94-back-to-subject")
+            val onHome = compose.onAllNodesWithText("Today", substring = false).fetchSemanticsNodes().isNotEmpty()
+            File(outDir, "94-back-to-subject-tree.txt").writeText(compose.onRoot().printToString())
+            assertTrue("Back to subject landed on Home, not on the subject", !onHome)
+        }
+    }
+
+    /**
+     * Item 6 of the audit: "Skip for now" on the subject step must move past it with nothing
+     * chosen, not clear the ticks and stay.
+     *
+     * The walk runs the real onboarding from a profile that has not finished it, reaches the
+     * subject step, and taps Skip. What proves it is the step after: the review step, with the
+     * subject answer reading "None yet".
+     */
+    @Test
+    fun skipOnTheSubjectStepMovesPastItWithNothingChosen() {
+        awaitContent()
+        runBlocking {
+            val dao = container.database.learnerDao()
+            val profile = dao.profileOnce() ?: com.eyadmkv.eduquest.data.db.LearnerProfileEntity()
+            dao.upsertProfile(
+                profile.copy(
+                    localeTag = "en",
+                    onboardingCompleted = false,
+                    onboardingStep = 0,
+                    stageId = null,
+                    gradeId = null,
+                ),
+            )
+            dao.clearPreferences()
+        }
+        ActivityScenario.launch(MainActivity::class.java).use {
+            waitForText("Choose your language")
+            compose.onAllNodesWithText("Continue", substring = true)[0].performClick()
+            compose.waitForIdle()
+
+            // Stage and grade, tapped by the catalogue's own titles rather than by position.
+            val stageTitle = com.eyadmkv.eduquest.domain.model.GradeCatalogue.stages.first().title.resolve("en")
+            val gradeTitle = com.eyadmkv.eduquest.domain.model.GradeCatalogue
+                .gradesFor(com.eyadmkv.eduquest.domain.model.GradeCatalogue.stages.first().id)
+                .first().title.resolve("en")
+            waitForText("Which stage", 30_000)
+            compose.onAllNodesWithText(stageTitle, substring = true)[0].performClick()
+            compose.waitForIdle()
+            compose.onAllNodesWithText("Continue", substring = true)[0].performClick()
+            compose.waitForIdle()
+            waitForText("Which grade", 30_000)
+            compose.onAllNodesWithText(gradeTitle, substring = true)[0].performClick()
+            compose.waitForIdle()
+            compose.onAllNodesWithText("Continue", substring = true)[0].performClick()
+            compose.waitForIdle()
+
+            waitForText("Anything you want to focus on", 30_000)
+            capture("95-onboarding-subjects-before-skip")
+            compose.onAllNodesWithText("Skip for now", substring = true)[0].performClick()
+            compose.waitForIdle()
+
+            waitForText("Ready to begin", 30_000)
+            capture("96-onboarding-after-skip")
+            File(outDir, "96-onboarding-after-skip-tree.txt").writeText(compose.onRoot().printToString())
+            val saysNone = compose.onAllNodesWithText("None yet", substring = true).fetchSemanticsNodes().isNotEmpty()
+            assertTrue("the review step does not show the subjects as unchosen", saysNone)
+        }
+    }
+
     @Test
     fun everyScreenCanBeOpenedAndCaptured() {
         awaitContent()
