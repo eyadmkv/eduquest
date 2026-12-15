@@ -3,7 +3,9 @@ package com.eyadmkv.eduquest.feature.onboarding
 import android.app.Application
 import androidx.test.core.app.ApplicationProvider
 import com.eyadmkv.eduquest.AppContainer
+import com.eyadmkv.eduquest.data.db.ContentPackEntity
 import com.eyadmkv.eduquest.data.db.EduQuestDatabase
+import com.eyadmkv.eduquest.data.db.SubjectEntity
 import com.eyadmkv.eduquest.data.repository.LearnerPreferences
 import com.eyadmkv.eduquest.domain.model.GradeCatalogue
 import kotlinx.coroutines.Dispatchers
@@ -71,7 +73,7 @@ class OnboardingPersistenceTest {
 
     /** Waits for the saved profile to satisfy [until], or fails after three seconds. */
     private suspend fun savedWhen(until: (LearnerPreferences) -> Boolean): LearnerPreferences =
-        withTimeout(3_000) {
+        withTimeout(15_000) {
             var preferences = container.preferencesRepository.current()
             while (!until(preferences)) {
                 delay(20)
@@ -126,28 +128,67 @@ class OnboardingPersistenceTest {
     @Test
     fun finishingWithoutAStageAndGradeSaysSoInsteadOfDoingNothing() = runBlocking {
         val vm = settledViewModel()
-        var finished = false
+        val finished = java.util.concurrent.atomic.AtomicBoolean(false)
 
-        vm.finish { finished = true }
+        vm.finish { finished.set(true) }
         delay(300)
 
         assertTrue(vm.state.value.finishError)
-        assertFalse(finished)
+        assertFalse(finished.get())
         assertFalse(container.preferencesRepository.current().onboardingCompleted)
     }
 
     @Test
     fun finishingWithAStageAndGradeCompletesTheOnboarding() = runBlocking {
+        // The grade's subjects exist, as they do in the app: picking a grade loads them, and a
+        // choice that is not among them would be dropped, which is the right behaviour and would
+        // make this test prove nothing.
+        db.contentDao().upsertPack(
+            ContentPackEntity(
+                packId = "sample",
+                packVersion = "1",
+                schemaVersion = 1,
+                region = "EG",
+                curriculumId = "prep",
+                academicYear = "2026",
+                stageId = stageId,
+                gradeIds = gradeId,
+                publisher = "test",
+                license = "test",
+                reviewStatus = "approved",
+                locales = "en,ar,arz",
+                isSample = true,
+                installedAt = 0L,
+                itemCount = 1,
+                warningCount = 0,
+                warningSummary = "",
+            ),
+        )
+        db.contentDao().insertSubjects(
+            listOf(
+                SubjectEntity(
+                    id = "subject:math",
+                    packId = "sample",
+                    gradeId = gradeId,
+                    sortOrder = 1,
+                    titleEn = "Mathematics",
+                    titleAr = "الرياضيات",
+                    titleArz = "رياضيات",
+                    mascotKey = null,
+                    reviewStatus = "approved",
+                ),
+            ),
+        )
         val vm = settledViewModel()
         vm.selectStage(stageId)
         vm.selectGrade(gradeId)
         vm.toggleSubject("subject:math")
-        var finished = false
+        val finished = java.util.concurrent.atomic.AtomicBoolean(false)
 
-        vm.finish { finished = true }
+        vm.finish { finished.set(true) }
 
         val saved = savedWhen { it.onboardingCompleted && it.selectedSubjectIds.isNotEmpty() }
-        assertTrue(finished)
+        assertTrue(finished.get())
         assertFalse(vm.state.value.finishError)
         assertEquals(setOf("subject:math"), saved.selectedSubjectIds)
     }

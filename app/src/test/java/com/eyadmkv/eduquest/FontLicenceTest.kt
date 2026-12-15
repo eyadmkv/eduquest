@@ -43,7 +43,9 @@ class FontLicenceTest {
 
     @Test
     fun theNoticesFileNamesEveryFontItShips() {
-        val notices = repoFile("NOTICES.md")
+        // The root documentation moved into DOCS, and the notices moved with it. Both places are
+        // checked so the test survives the file being moved again rather than failing on a path.
+        val notices = repoFile("DOCS/NOTICES.md").takeIf { it.exists() } ?: repoFile("NOTICES.md")
         assertTrue("NOTICES.md is missing", notices.exists())
         val text = notices.readText()
         listOf("Inter", "Fraunces", "IBM Plex Sans Arabic").forEach { family ->
