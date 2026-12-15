@@ -292,6 +292,18 @@ class OnDeviceScreensTest {
             val lessonTitle = lesson.title.resolve("en")
             compose.onAllNodesWithText(lessonTitle, substring = true)[0].performClick()
             compose.waitForIdle()
+            waitForText("What you will learn")
+            // The lesson is a list, and its practice button is at the foot of it: an unscrolled
+            // screen does not compose the button at all, which is why the first walk waited for a
+            // control that was not on screen rather than one that was missing.
+            repeat(3) {
+                if (compose.onAllNodesWithText("Start practice", substring = true)
+                        .fetchSemanticsNodes().isEmpty()
+                ) {
+                    compose.onRoot().performTouchInput { swipeUp() }
+                    compose.waitForIdle()
+                }
+            }
             waitForText("Start practice")
 
             compose.onAllNodesWithText("Start practice", substring = true)[0].performClick()
@@ -356,6 +368,10 @@ class OnDeviceScreensTest {
         }
         ActivityScenario.launch(MainActivity::class.java).use {
             waitForText("Choose your language")
+            compose.onAllNodesWithText("Continue", substring = true)[0].performClick()
+            compose.waitForIdle()
+            // The welcome step comes next and has nothing to answer, only Continue.
+            waitForText("Study with a plan", 30_000)
             compose.onAllNodesWithText("Continue", substring = true)[0].performClick()
             compose.waitForIdle()
 
