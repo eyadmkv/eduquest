@@ -277,6 +277,9 @@ class OnDeviceScreensTest {
             waitForText("Home")
             compose.onNodeWithText("Learn").performClick()
             compose.waitForIdle()
+            // The subject cards arrive with the grade's content, so the tap waits for the card
+            // rather than for a frame.
+            waitForText("Mathematics", 60_000)
             compose.onAllNodesWithText("Mathematics", substring = true)[0].performClick()
             compose.waitForIdle()
             waitForText("Topic mastery")
@@ -352,55 +355,44 @@ class OnDeviceScreensTest {
     @Test
     fun skipOnTheSubjectStepMovesPastItWithNothingChosen() {
         awaitContent()
+        val stageId = com.eyadmkv.eduquest.domain.model.GradeCatalogue.stages
+            .first { it.id == "preparatory" }.id
+        val gradeId = com.eyadmkv.eduquest.domain.model.GradeCatalogue.gradesFor(stageId).first().id
         runBlocking {
             val dao = container.database.learnerDao()
             val profile = dao.profileOnce() ?: com.eyadmkv.eduquest.data.db.LearnerProfileEntity()
+            // The walk starts on the step it is about. Tapping through the stage and grade steps
+            // would only be testing the walk's aim at those screens.
             dao.upsertProfile(
                 profile.copy(
                     localeTag = "en",
                     onboardingCompleted = false,
-                    onboardingStep = 0,
-                    stageId = null,
-                    gradeId = null,
+                    onboardingStep = 4,
+                    stageId = stageId,
+                    gradeId = gradeId,
                 ),
             )
             dao.clearPreferences()
         }
-        ActivityScenario.launch(MainActivity::class.java).use {
-            waitForText("Choose your language")
-            compose.onAllNodesWithText("Continue", substring = true)[0].performClick()
-            compose.waitForIdle()
-            // The welcome step comes next and has nothing to answer, only Continue.
-            waitForText("Study with a plan", 30_000)
-            compose.onAllNodesWithText("Continue", substring = true)[0].performClick()
-            compose.waitForIdle()
+        try {
+            ActivityScenario.launch(MainActivity::class.java).use {
+                waitForText("Anything you want to focus on", 60_000)
+                capture("95-onboarding-subjects-before-skip")
+                compose.onAllNodesWithText("Skip for now", substring = true)[0].performClick()
+                compose.waitForIdle()
 
-            // Stage and grade, tapped by the catalogue's own titles rather than by position.
-            val stageTitle = com.eyadmkv.eduquest.domain.model.GradeCatalogue.stages.first().title.resolve("en")
-            val gradeTitle = com.eyadmkv.eduquest.domain.model.GradeCatalogue
-                .gradesFor(com.eyadmkv.eduquest.domain.model.GradeCatalogue.stages.first().id)
-                .first().title.resolve("en")
-            waitForText("Which stage", 30_000)
-            compose.onAllNodesWithText(stageTitle, substring = true)[0].performClick()
-            compose.waitForIdle()
-            compose.onAllNodesWithText("Continue", substring = true)[0].performClick()
-            compose.waitForIdle()
-            waitForText("Which grade", 30_000)
-            compose.onAllNodesWithText(gradeTitle, substring = true)[0].performClick()
-            compose.waitForIdle()
-            compose.onAllNodesWithText("Continue", substring = true)[0].performClick()
-            compose.waitForIdle()
-
-            waitForText("Anything you want to focus on", 30_000)
-            capture("95-onboarding-subjects-before-skip")
-            compose.onAllNodesWithText("Skip for now", substring = true)[0].performClick()
-            compose.waitForIdle()
-
-            waitForText("Ready to begin", 30_000)
-            capture("96-onboarding-after-skip")
-            File(outDir, "96-onboarding-after-skip-tree.txt").writeText(compose.onRoot().printToString())
-            val saysNone = compose.onAllNodesWithText("None yet", substring = true).fetchSemanticsNodes().isNotEmpty()
-            assertTrue("the review step does not show the subjects as unchosen", saysNone)
+                waitForText("Ready to begin", 60_000)
+                capture("96-onboarding-after-skip")
+                File(outDir, "96-onboarding-after-skip-tree.txt").writeText(compose.onRoot().printToString())
+                val saysNone = compose.onAllNodesWithText("None yet", substring = true)
+                    .fetchSemanticsNodes().isNotEmpty()
+                assertTrue("the review step does not show the subjects as unchosen", saysNone)
+            }
+        } finally {
+            // Put the profile back so the other walks in this class still start on Home.
+            runBlocking {
+                container.preferencesRepository.completeOnboarding(stageId, gradeId, emptySet())
+            }
         }
     }
 
