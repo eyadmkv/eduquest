@@ -14,6 +14,8 @@ import com.eyadmkv.eduquest.feature.challenge.ChallengeLockedScreen
 import com.eyadmkv.eduquest.feature.challenge.ChallengeOptionUi
 import com.eyadmkv.eduquest.feature.challenge.ChallengeProgressScreen
 import com.eyadmkv.eduquest.feature.challenge.ChallengeResultScreen
+import com.eyadmkv.eduquest.feature.challenge.ChallengeReviewItem
+import com.eyadmkv.eduquest.feature.challenge.ChallengeReviewScreen
 import com.eyadmkv.eduquest.feature.challenge.ChallengeUiState
 import com.github.takahirom.roborazzi.captureRoboImage
 import org.junit.Rule
@@ -118,6 +120,40 @@ class ChallengeScreenshotTest {
 
     @Test fun timedResultScreen() = render("72-challenge-timed-result") {
         ChallengeResultScreen(timedResult, onReview = {}, onAgain = {}, onDone = {}, onBack = {})
+    }
+
+    @Test fun timedReview() = render("90-challenge-timed-review") {
+        ChallengeReviewScreen(
+            state = timedResult.copy(
+                review = listOf(
+                    ChallengeReviewItem(
+                        questionNumber = 1,
+                        prompt = "Which fraction is equivalent to 3/4?",
+                        givenLabel = "6/8",
+                        correctLabel = "6/8",
+                        isCorrect = true,
+                        explanation = "Multiply the top and the bottom by the same number.",
+                    ),
+                    ChallengeReviewItem(
+                        questionNumber = 2,
+                        prompt = "What is 1/2 + 1/4?",
+                        givenLabel = "2/6",
+                        correctLabel = "3/4",
+                        isCorrect = false,
+                        explanation = "Halves and quarters meet at quarters, not sixths.",
+                    ),
+                    ChallengeReviewItem(
+                        questionNumber = 3,
+                        prompt = "Which is larger, 2/3 or 3/5?",
+                        givenLabel = null,
+                        correctLabel = "2/3",
+                        isCorrect = false,
+                        explanation = null,
+                    ),
+                ),
+            ),
+            onBack = {},
+        )
     }
 
     @Test fun timedLocked() = render("73-challenge-timed-locked") {
