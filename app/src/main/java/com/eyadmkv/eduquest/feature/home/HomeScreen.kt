@@ -80,6 +80,7 @@ fun HomeScreen(
     onSeeAllSubjects: () -> Unit,
     onOpenSettings: () -> Unit,
     onStartPractice: (String) -> Unit,
+    onStartMastery: (String) -> Unit,
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val contentLocale = com.eyadmkv.eduquest.core.localization.AppLanguage.current().contentLocale
@@ -159,6 +160,7 @@ fun HomeScreen(
                     nextLesson = nextLesson,
                     onOpenLesson = onOpenLesson,
                     onStartPractice = onStartPractice,
+                    onStartMastery = onStartMastery,
                 )
             }
         }
@@ -442,12 +444,13 @@ private fun RailProgress(fraction: Float, color: Color) {
  * quotes the unit's real gate out of the challenge rules rather than a number chosen to look good.
  */
 @Composable
-private fun TodaySection(
+internal fun TodaySection(
     state: HomeState,
     contentLocale: String,
     nextLesson: Lesson?,
     onOpenLesson: (String) -> Unit,
     onStartPractice: (String) -> Unit,
+    onStartMastery: (String) -> Unit,
 ) {
     val rows = buildList {
         state.lastFinishedLesson?.let { lesson ->
@@ -472,16 +475,21 @@ private fun TodaySection(
             add(
                 TodayRow(
                     title = stringResource(R.string.home_today_practice_title),
-                    supporting = stringResource(R.string.home_today_questions, EduQuestTheme.number(6)),
+                    supporting = stringResource(
+                        R.string.home_today_questions,
+                        EduQuestTheme.number(state.nextLessonQuestionCount),
+                    ),
                     action = stringResource(R.string.home_today_start),
                     onClick = { onStartPractice(lesson.id) },
                 ),
             )
             val needed = com.eyadmkv.eduquest.domain.rules.ChallengeRules.UNLOCK_REVIEWED_QUESTIONS
+            val ready = state.reviewedInUnit >= needed
+            val unitId = state.nextUnitId
             add(
                 TodayRow(
                     title = stringResource(R.string.home_today_mastery),
-                    supporting = if (state.reviewedInUnit >= needed) {
+                    supporting = if (ready) {
                         stringResource(R.string.home_today_mastery_ready)
                     } else {
                         stringResource(
@@ -489,7 +497,10 @@ private fun TodaySection(
                             EduQuestTheme.number(needed - state.reviewedInUnit),
                         )
                     },
-                    action = null,
+                    // The row is a way in once the gate is open, and a status line until then: it
+                    // never says "ready when you are" and then does nothing when tapped.
+                    action = if (ready && unitId != null) stringResource(R.string.home_today_start) else null,
+                    onClick = if (ready && unitId != null) ({ onStartMastery(unitId) }) else null,
                 ),
             )
         }

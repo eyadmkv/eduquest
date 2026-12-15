@@ -372,7 +372,7 @@ fun ResultScreen(
     sessionId: String,
     viewModel: QuizViewModel,
     onRetry: (String) -> Unit,
-    onBackToSubject: () -> Unit,
+    onBackToSubject: (String?) -> Unit,
 ) {
     LaunchedEffect(sessionId) { viewModel.loadResult(sessionId) }
     val state by viewModel.result.collectAsStateWithLifecycle()
@@ -551,7 +551,7 @@ fun ResultScreen(
     ) {
         EduPrimaryButton(
             text = stringResource(R.string.result_back_to_subject),
-            onClick = onBackToSubject,
+            onClick = { onBackToSubject(state.subjectId) },
             modifier = Modifier.fillMaxWidth(),
         )
         Spacer(Modifier.height(Space.sm))

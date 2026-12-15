@@ -20,7 +20,7 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 /** Which of the four screens the challenge is showing. */
-enum class ChallengePhase { LOADING, ENTRY, IN_PROGRESS, RESULT, LOCKED, UNAVAILABLE }
+enum class ChallengePhase { LOADING, ENTRY, IN_PROGRESS, RESULT, REVIEW, LOCKED, UNAVAILABLE }
 
 data class ChallengeScreenState(
     val phase: ChallengePhase = ChallengePhase.LOADING,
@@ -237,6 +237,32 @@ class ChallengeViewModel(private val container: AppContainer) : ViewModel() {
                 ),
             )
         }
+    }
+
+    /**
+     * The attempt, question by question: what the learner picked and what the right answer was.
+     *
+     * The result screen's own list is a score; this is the review behind it, built from the
+     * session's own answers so it cannot disagree with the result it came from.
+     */
+    fun review() {
+        val ended = session ?: return
+        _state.value = _state.value.copy(
+            phase = ChallengePhase.REVIEW,
+            ui = _state.value.ui.copy(
+                review = challengeReview(
+                    session = ended,
+                    questions = questions,
+                    contentLocale = com.eyadmkv.eduquest.core.localization.AppLanguage.current().contentLocale,
+                ),
+            ),
+        )
+    }
+
+    /** Back to the result the review was opened from, with the attempt still in hand. */
+    fun backToResult() {
+        if (_state.value.phase != ChallengePhase.REVIEW) return
+        _state.value = _state.value.copy(phase = ChallengePhase.RESULT)
     }
 
     /** Back to the entry screen for a fresh attempt, with the same gate and the same pool. */

@@ -61,6 +61,11 @@ class LessonViewModel(private val container: AppContainer) : ViewModel() {
                     val marking = container.contentRepository.packMarkings().first()[
                         detail.lesson.id.substringBefore(':'),
                     ]
+                    // A lesson finished on an earlier visit is finished now: without this the
+                    // screen offers "Mark as read" again and pressing it records the same
+                    // completion a second time.
+                    val completed = container.progressRepository.lessonProgress().first()[detail.lesson.id]
+                        ?.status == com.eyadmkv.eduquest.domain.model.LessonStatus.COMPLETED
                     _state.value = LessonState(
                         isLoading = false,
                         lesson = detail.lesson,
@@ -68,6 +73,7 @@ class LessonViewModel(private val container: AppContainer) : ViewModel() {
                         subjectTitle = subject?.title?.resolve(AppLanguage.current().contentLocale).orEmpty(),
                         contentLocale = AppLanguage.current().contentLocale,
                         marking = marking,
+                        completed = completed,
                     )
                 }
             }

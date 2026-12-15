@@ -62,8 +62,18 @@ class PreferencesRepository(
         learnerDao.upsertProfile(profile.copy(localeTag = tag, updatedAt = clock.nowMillis()))
     }
 
-    /** Persists onboarding position so an interrupted first run resumes at the same step. */
-    suspend fun saveOnboardingProgress(step: Int, stageId: String? = null, gradeId: String? = null) {
+    /**
+     * Persists onboarding position so an interrupted first run resumes at the same step.
+     *
+     * [subjectIds] is written the same way the rest is: an empty set is a real answer, meaning the
+     * learner has chosen none so far, and null means "leave the choices alone".
+     */
+    suspend fun saveOnboardingProgress(
+        step: Int,
+        stageId: String? = null,
+        gradeId: String? = null,
+        subjectIds: Set<String>? = null,
+    ) {
         val profile = learnerDao.profileOnce() ?: LearnerProfileEntity()
         learnerDao.upsertProfile(
             profile.copy(
@@ -73,6 +83,7 @@ class PreferencesRepository(
                 updatedAt = clock.nowMillis(),
             ),
         )
+        if (subjectIds != null) setSelectedSubjects(subjectIds)
     }
 
     suspend fun completeOnboarding(stageId: String, gradeId: String, subjectIds: Set<String>) {

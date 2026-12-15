@@ -155,6 +155,11 @@ fun EduQuestApp(container: AppContainer) {
                         onSeeAllSubjects = { navController.navigateMain(Routes.LEARN) },
                         onOpenSettings = { navController.navigate(Routes.SETTINGS) },
                         onStartPractice = { lessonId -> navController.navigate(Routes.quiz(lessonId)) },
+                        onStartMastery = { unitId ->
+                            navController.navigate(
+                                Routes.challenge(unitId, com.eyadmkv.eduquest.domain.model.ChallengeKind.MASTERY.name),
+                            )
+                        },
                     )
                 }
             }
@@ -240,7 +245,20 @@ fun EduQuestApp(container: AppContainer) {
                             popUpTo(Routes.RESULT) { inclusive = true }
                         }
                     },
-                    onBackToSubject = { navController.popBackStack(Routes.HOME, inclusive = false) },
+                    onBackToSubject = { subjectId ->
+                        val target = Routes.resultBackTarget(subjectId)
+                        if (target == null) {
+                            navController.popBackStack(Routes.HOME, inclusive = false)
+                        } else {
+                            // Unwind to Home first: the subject sits under the lesson, the quiz and
+                            // this result, so popping to Home and pushing the subject lands on the
+                            // subject itself rather than stacking a second copy on the back stack.
+                            navController.navigate(target) {
+                                popUpTo(Routes.HOME) { inclusive = false }
+                                launchSingleTop = true
+                            }
+                        }
+                    },
                 )
             }
 
@@ -283,10 +301,15 @@ fun EduQuestApp(container: AppContainer) {
                     com.eyadmkv.eduquest.feature.challenge.ChallengePhase.RESULT ->
                         com.eyadmkv.eduquest.feature.challenge.ChallengeResultScreen(
                             state = state.ui,
-                            onReview = back,
+                            onReview = vm::review,
                             onAgain = vm::again,
                             onDone = back,
                             onBack = back,
+                        )
+                    com.eyadmkv.eduquest.feature.challenge.ChallengePhase.REVIEW ->
+                        com.eyadmkv.eduquest.feature.challenge.ChallengeReviewScreen(
+                            state = state.ui,
+                            onBack = vm::backToResult,
                         )
                     com.eyadmkv.eduquest.feature.challenge.ChallengePhase.LOCKED ->
                         com.eyadmkv.eduquest.feature.challenge.ChallengeLockedScreen(

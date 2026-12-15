@@ -23,6 +23,8 @@ data class OnboardingState(
     val selectedSubjects: Set<String> = emptySet(),
     val availableSubjects: List<Subject> = emptyList(),
     val isSaving: Boolean = false,
+    /** Set when Finish was pressed with no usable stage or grade, so the screen can say why. */
+    val finishError: Boolean = false,
 ) {
     val stages: List<Stage> = GradeCatalogue.stages
     val grades: List<Grade> = GradeCatalogue.gradesFor(stageId)
@@ -64,7 +66,11 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
     }
 
     fun goTo(step: Int) {
-        _state.update { it.copy(step = step.coerceIn(0, TOTAL_STEPS - 1)) }
+        val target = step.coerceIn(0, TOTAL_STEPS - 1)
+        _state.update { it.copy(step = target, finishError = false) }
+        // Changing an answer from the review step is still a move through onboarding: without
+        // saving it, closing the app there reopens the review the learner was trying to leave.
+        viewModelScope.launch { container.preferencesRepository.saveOnboardingProgress(step = target) }
     }
 
     fun next() {
@@ -77,6 +83,7 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
                 step = nextStep,
                 stageId = current.stageId,
                 gradeId = current.gradeId,
+                subjectIds = current.selectedSubjects,
             )
         }
     }
@@ -124,8 +131,25 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
         }
     }
 
-    fun clearSubjects() {
-        _state.update { it.copy(selectedSubjects = emptySet()) }
+    /**
+     * "Skip for now": moves past the subject step with nothing chosen.
+     *
+     * The empty choice is saved like any other answer, so an interrupted run does not reopen a
+     * step the learner deliberately left, and nothing they ticked comes back later as if they had
+     * chosen it.
+     */
+    fun skipSubjects() {
+        val current = _state.value
+        val nextStep = (current.step + 1).coerceAtMost(TOTAL_STEPS - 1)
+        _state.update { it.copy(step = nextStep, selectedSubjects = emptySet()) }
+        viewModelScope.launch {
+            container.preferencesRepository.saveOnboardingProgress(
+                step = nextStep,
+                stageId = current.stageId,
+                gradeId = current.gradeId,
+                subjectIds = emptySet(),
+            )
+        }
     }
 
     private fun loadSubjects() {
@@ -145,8 +169,12 @@ class OnboardingViewModel(private val container: AppContainer) : ViewModel() {
         val current = _state.value
         val stageId = current.stageId
         val gradeId = current.gradeId
-        if (!GradeCatalogue.isValid(stageId, gradeId) || stageId == null || gradeId == null) return
-        _state.update { it.copy(isSaving = true) }
+        if (!GradeCatalogue.isValid(stageId, gradeId) || stageId == null || gradeId == null) {
+            // A button that does nothing reads as a broken app: say what is missing instead.
+            _state.update { it.copy(finishError = true) }
+            return
+        }
+        _state.update { it.copy(isSaving = true, finishError = false) }
         viewModelScope.launch {
             container.preferencesRepository.completeOnboarding(stageId, gradeId, current.selectedSubjects)
             _state.update { it.copy(isSaving = false) }

@@ -628,7 +628,7 @@ private fun SubjectStep(state: OnboardingState, viewModel: OnboardingViewModel) 
                 Spacer(Modifier.height(Space.sm))
             }
             Spacer(Modifier.height(Space.sm))
-            EduTextButton(stringResource(R.string.ob_subjects_skip), viewModel::clearSubjects)
+            EduTextButton(stringResource(R.string.ob_subjects_skip), viewModel::skipSubjects)
         }
     }
 }
@@ -666,6 +666,14 @@ private fun ReviewStep(state: OnboardingState, viewModel: OnboardingViewModel) {
             },
             onEdit = { viewModel.goTo(4) },
         )
+        if (state.finishError) {
+            Spacer(Modifier.height(Space.md))
+            Text(
+                stringResource(R.string.ob_finish_needs_stage_grade),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.error,
+            )
+        }
     }
 }
 

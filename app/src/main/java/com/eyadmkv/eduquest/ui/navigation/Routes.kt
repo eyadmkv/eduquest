@@ -36,6 +36,14 @@ object Routes {
     fun lesson(lessonId: String) = "lesson/$lessonId"
     fun quiz(lessonId: String) = "quiz/$lessonId"
     fun result(sessionId: String) = "result/$sessionId"
+
+    /**
+     * Where "Back to subject" goes from a practice result.
+     *
+     * The result knows the lesson it came from and, through it, the subject: the subject's own
+     * route when that is known, and null when it is not, which the caller answers with Home.
+     */
+    fun resultBackTarget(subjectId: String?): String? = subjectId?.let { subject(it) }
     fun challenge(unitId: String, kind: String) = "challenge/$unitId/$kind"
 }
 

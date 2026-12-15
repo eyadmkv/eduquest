@@ -28,8 +28,13 @@ import kotlinx.coroutines.launch
 class AppContainer(
     private val application: Application,
     val clock: AppClock = SystemAppClock(),
+    /**
+     * A database to use instead of the app's own file. Tests pass an in-memory one so a view
+     * model can be exercised against real repositories without touching the device's data.
+     */
+    databaseOverride: EduQuestDatabase? = null,
 ) {
-    val database: EduQuestDatabase by lazy { EduQuestDatabase.create(application) }
+    val database: EduQuestDatabase by lazy { databaseOverride ?: EduQuestDatabase.create(application) }
 
     /** App-private storage, where imported packs keep their images. */
     val filesDir: java.io.File get() = application.filesDir

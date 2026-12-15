@@ -76,7 +76,54 @@ data class ChallengeUiState(
     val finishedLessons: Int = 0,
     val totalLessons: Int = 0,
     val lessonTitles: List<String> = emptyList(),
+    /** The attempt question by question, filled when the learner asks to review it. */
+    val review: List<ChallengeReviewItem> = emptyList(),
 )
+
+/**
+ * One question of a finished attempt, as the review shows it.
+ *
+ * [givenLabel] is null when the learner never answered that question, which is what a timed
+ * attempt leaves behind when the clock ran out: there is no answer to report, and inventing one
+ * would be a lie about what happened.
+ */
+data class ChallengeReviewItem(
+    val questionNumber: Int,
+    val prompt: String,
+    val givenLabel: String?,
+    val correctLabel: String,
+    val isCorrect: Boolean,
+    val explanation: String?,
+)
+
+/**
+ * Builds the review of a finished attempt from the session's own answers.
+ *
+ * Questions the learner never reached stay in the list with no given answer, so the count in the
+ * review always matches the count the result screen quoted.
+ */
+fun challengeReview(
+    session: com.eyadmkv.eduquest.domain.model.ChallengeSession,
+    questions: Map<String, com.eyadmkv.eduquest.domain.model.Question>,
+    contentLocale: String,
+): List<ChallengeReviewItem> = session.questionIds.mapIndexedNotNull { index, questionId ->
+    val question = questions[questionId] ?: return@mapIndexedNotNull null
+    val answer = session.answers.firstOrNull { it.questionId == questionId }
+    val given = answer?.let { a ->
+        question.options.firstOrNull { it.id == a.selectedOptionId }
+            ?.text?.resolve(contentLocale).orEmpty()
+    }
+    val correct = question.options.firstOrNull { it.id in question.correctOptionIds }
+        ?.text?.resolve(contentLocale).orEmpty()
+    ChallengeReviewItem(
+        questionNumber = index + 1,
+        prompt = question.prompt.resolve(contentLocale),
+        givenLabel = given?.takeIf { it.isNotBlank() },
+        correctLabel = correct,
+        isCorrect = answer?.isCorrect == true,
+        explanation = question.explanation?.resolve(contentLocale),
+    )
+}
 
 data class ChallengeOptionUi(val id: String, val label: String)
 
@@ -349,6 +396,73 @@ fun ChallengeResultScreen(
             )
             EduTextButton(stringResource(R.string.challenge_done), onDone)
         }
+    }
+}
+
+/**
+ * The attempt behind the result, question by question.
+ *
+ * It shows what the learner picked and what the right answer was, from the same session the result
+ * was counted from. A question the clock ran past is here with no given answer rather than a blank
+ * or a guess, and the review says so by leaving that line out.
+ */
+@Composable
+fun ChallengeReviewScreen(
+    state: ChallengeUiState,
+    onBack: () -> Unit,
+) {
+    ChallengeScaffold(title = stringResource(R.string.challenge_result_review), onBack = onBack) {
+        if (state.review.isEmpty()) {
+            Text(
+                text = stringResource(R.string.challenge_review_empty),
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        state.review.forEach { item ->
+            EduCard {
+                Text(
+                    text = stringResource(R.string.challenge_question_of, item.questionNumber, state.review.size),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                Spacer(Modifier.height(Space.xs))
+                Text(
+                    text = com.eyadmkv.eduquest.core.localization.BidiText.isolateFractions(item.prompt),
+                    style = MaterialTheme.typography.titleSmall,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+                Spacer(Modifier.height(Space.sm))
+                item.givenLabel?.let { given ->
+                    Text(
+                        text = stringResource(R.string.result_answer_given, given),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = if (item.isCorrect) EduQuestTheme.colors.success
+                        else MaterialTheme.colorScheme.error,
+                    )
+                }
+                Text(
+                    text = stringResource(R.string.result_answer_correct, item.correctLabel),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = EduQuestTheme.colors.success,
+                )
+                item.explanation?.let { explanation ->
+                    Spacer(Modifier.height(Space.sm))
+                    Text(
+                        text = explanation,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurface,
+                    )
+                }
+            }
+            Spacer(Modifier.height(Space.md))
+        }
+        Spacer(Modifier.weight(1f))
+        EduPrimaryButton(
+            text = stringResource(R.string.challenge_done),
+            onClick = onBack,
+            modifier = Modifier.fillMaxWidth(),
+        )
     }
 }
 

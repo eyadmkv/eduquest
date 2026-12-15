@@ -184,6 +184,7 @@ class QuizViewModel(private val container: AppContainer) : ViewModel() {
             _result.value = ResultState(
                 isLoading = false,
                 lessonId = session.lessonId,
+                subjectId = detail?.lesson?.subjectId,
                 score = Score(session.correctCount, session.questionCount),
                 attempts = attempts,
                 questions = detail?.quiz?.questions.orEmpty(),
@@ -204,6 +205,8 @@ class QuizViewModel(private val container: AppContainer) : ViewModel() {
 data class ResultState(
     val isLoading: Boolean = true,
     val lessonId: String? = null,
+    /** The subject the practised lesson belongs to, so "back" can land on it. */
+    val subjectId: String? = null,
     val lessonTitle: String = "",
     val score: Score = Score(0, 0),
     val attempts: List<Attempt> = emptyList(),
