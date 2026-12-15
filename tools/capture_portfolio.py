@@ -28,6 +28,9 @@ AR_CHECK = "تحقق من الإجابة"
 AR_OBJECTIVES = "ما ستتعلمه"
 AR_WHY = "لماذا"
 AR_ARABIC = "العربية"
+AR_LANGUAGE_TITLE = "اختر لغتك"
+AR_STAGE_TITLE = "في أي مرحلة أنت؟"
+AR_GRADE_TITLE = "أي صف؟"
 
 
 def adb(*args, timeout=120):
@@ -60,6 +63,7 @@ def dump():
                 "desc": desc,
                 "clickable": node.get("clickable") == "true",
                 "centre": ((x1 + x2) // 2, (y1 + y2) // 2),
+                "bounds": (x1, y1, x2, y2),
             }
         )
     return nodes
@@ -96,6 +100,27 @@ def tap_text(text, what=None, timeout=45, exact=True):
     return node
 
 
+def tap_row_of(text, timeout=30):
+    """Taps the clickable row that holds this label.
+
+    A label inside a selectable row is not itself clickable: the row around it is. Tapping the
+    label's own centre usually works, but finding the smallest clickable box that contains that
+    point is what the screen means, so that is what this does.
+    """
+    label = wait_for(lambda n: n["text"] == text, text, timeout)
+    x, y = label["centre"]
+    containing = [
+        n for n in dump()
+        if n["clickable"] and n["bounds"][0] <= x <= n["bounds"][2] and n["bounds"][1] <= y <= n["bounds"][3]
+    ]
+    if containing:
+        containing.sort(key=lambda n: (n["bounds"][2] - n["bounds"][0]) * (n["bounds"][3] - n["bounds"][1]))
+        tap(*containing[0]["centre"])
+    else:
+        tap(x, y)
+    return label
+
+
 def tap_first_option():
     """The first row a step offers: stage, grade, or an answer option."""
     for node in dump():
@@ -121,31 +146,30 @@ def main():
     time.sleep(6)
     log_screen("launch")
 
-    # Onboarding, in Arabic: the language step is the app's own setting.
-    if any(n["text"] == AR_ARABIC for n in dump()):
-        tap_text(AR_ARABIC, "Arabic language option")
+    # Onboarding, in Arabic: the language step is the app's own setting, and the rest is the
+    # flow's own buttons, matched by the words the app puts on them.
+    if any(n["text"] == AR_LANGUAGE_TITLE for n in dump()):
+        tap_row_of(AR_ARABIC)
+        time.sleep(1)
+        tap_text(AR_CONTINUE, "continue past the language step", exact=False)
         time.sleep(2)
         log_screen("after choosing Arabic")
 
-    for step in range(8):
+    for _ in range(10):
         nodes = dump()
         texts = {n["text"] for n in nodes}
         if AR_FINISH in texts:
-            tap_text(AR_FINISH, "finish")
+            tap_text(AR_FINISH, "finish onboarding", exact=False)
             break
-        if AR_SKIP in texts:
-            tap_text(AR_SKIP, "skip subjects")
-            continue
-        # A step that asks for a stage or a grade has options and a Continue button; a step with
-        # nothing to answer only has Continue.
-        has_options = sum(1 for n in nodes if n["clickable"] and n["text"]) > 1
-        if has_options and AR_CONTINUE in texts:
+        if AR_STAGE_TITLE in texts or AR_GRADE_TITLE in texts:
             picked = tap_first_option()
-            print(f"picked option: {picked}", flush=True)
-            time.sleep(0.6)
-            tap_text(AR_CONTINUE, "continue")
+            print(f"picked: {picked}", flush=True)
+            time.sleep(1)
+            tap_text(AR_CONTINUE, "continue", exact=False)
+        elif AR_SKIP in texts:
+            tap_text(AR_SKIP, "skip the subject step", exact=False)
         elif AR_CONTINUE in texts:
-            tap_text(AR_CONTINUE, "continue")
+            tap_text(AR_CONTINUE, "continue", exact=False)
         else:
             time.sleep(1)
     time.sleep(4)
