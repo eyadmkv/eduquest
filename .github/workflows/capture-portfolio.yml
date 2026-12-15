@@ -6,6 +6,10 @@ name: Portfolio captures
 # artifact a person downloads. Run it by hand; nothing here runs on a push.
 on:
   workflow_dispatch:
+  # A workflow file that has never run cannot be dispatched by name, so the branch that carries it
+  # runs it on its own push.
+  push:
+    branches: [capture/portfolio-1.0.6]
 
 permissions:
   contents: read
