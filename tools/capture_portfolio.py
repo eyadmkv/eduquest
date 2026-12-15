@@ -70,8 +70,11 @@ def dump():
 
 
 def log_screen(label):
-    texts = [n["text"] for n in dump() if n["text"]]
-    print(f"[{label}] on screen: {texts[:14]}", flush=True)
+    nodes = dump()
+    texts = [n["text"] for n in nodes if n["text"]]
+    clickable = [n["text"] for n in nodes if n["clickable"] and n["text"]]
+    print(f"[{label}] texts: {texts}", flush=True)
+    print(f"[{label}] clickable: {clickable}", flush=True)
 
 
 def tap(x, y, pause=0.8):
@@ -139,59 +142,102 @@ def shot(name):
     print(f"wrote {path} ({os.path.getsize(path)} bytes)", flush=True)
 
 
+def shell(cmd, timeout=60):
+    return adb("shell", cmd, timeout=timeout)
+
+
+def app_uid():
+    out = shell("dumpsys package %s | grep userId=" % PKG).stdout
+    match = re.search(r"userId=(\d+)", out)
+    if not match:
+        raise SystemExit("could not read the app's uid")
+    return match.group(1)
+
+
+def seed_learner(db_path, subjects):
+    """Completes onboarding in the app's own database, in Arabic.
+
+    Tapping six onboarding steps through uiautomator is six chances to tap the wrong thing on a
+    screen that reflows with the language. The app keeps the answers in one table, so the same
+    state a learner would produce is written there directly, and the captures start from Home.
+    """
+    import sqlite3
+
+    connection = sqlite3.connect(db_path)
+    connection.execute(
+        "UPDATE learner_profile SET localeTag=?, stageId=?, gradeId=?, onboardingCompleted=1, onboardingStep=0",
+        ("ar", "preparatory", "prep-1"),
+    )
+    connection.execute("DELETE FROM learner_subject_preference")
+    for subject_id in subjects:
+        connection.execute(
+            "INSERT INTO learner_subject_preference (subjectId, selected, updatedAt) VALUES (?, 1, 0)",
+            (subject_id,),
+        )
+    connection.commit()
+    connection.close()
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     adb("shell", "am", "force-stop", PKG)
     adb("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
-    time.sleep(6)
-    log_screen("launch")
+    # First launch creates the database and installs the bundled packs.
+    time.sleep(25)
+    log_screen("first launch")
+    adb("shell", "am", "force-stop", PKG)
+    time.sleep(2)
 
-    # Onboarding, in Arabic: the language step is the app's own setting, and the rest is the
-    # flow's own buttons, matched by the words the app puts on them.
-    if any(n["text"] == AR_LANGUAGE_TITLE for n in dump()):
-        tap_row_of(AR_ARABIC)
-        time.sleep(1)
-        tap_text(AR_CONTINUE, "continue past the language step", exact=False)
-        time.sleep(2)
-        log_screen("after choosing Arabic")
+    adb("root")
+    time.sleep(3)
+    adb("wait-for-device")
+    uid = app_uid()
+    db_dir = "/data/data/%s/databases" % PKG
+    print("app uid", uid, flush=True)
+    listing = shell("ls %s" % db_dir).stdout
+    print("databases:", listing.replace("\n", " "), flush=True)
 
-    for _ in range(10):
-        nodes = dump()
-        texts = {n["text"] for n in nodes}
-        if AR_FINISH in texts:
-            tap_text(AR_FINISH, "finish onboarding", exact=False)
-            break
-        if AR_STAGE_TITLE in texts or AR_GRADE_TITLE in texts:
-            picked = tap_first_option()
-            print(f"picked: {picked}", flush=True)
-            time.sleep(1)
-            tap_text(AR_CONTINUE, "continue", exact=False)
-        elif AR_SKIP in texts:
-            tap_text(AR_SKIP, "skip the subject step", exact=False)
-        elif AR_CONTINUE in texts:
-            tap_text(AR_CONTINUE, "continue", exact=False)
-        else:
-            time.sleep(1)
-    time.sleep(4)
-    log_screen("home")
+    local_db = "/tmp/eduquest.db"
+    subprocess.run(["adb", "pull", "%s/eduquest.db" % db_dir, local_db], check=True)
+    subjects = []
+    import sqlite3
+
+    connection = sqlite3.connect(local_db)
+    rows = connection.execute("SELECT id FROM subject WHERE gradeId='prep-1' LIMIT 4").fetchall()
+    subjects = [row[0] for row in rows]
+    connection.close()
+    print("subjects chosen:", subjects, flush=True)
+    if not subjects:
+        raise SystemExit("the sample pack has no subjects for prep-1; the database was not seeded")
+    seed_learner(local_db, subjects)
+
+    subprocess.run(["adb", "push", local_db, "/data/local/tmp/eduquest.db"], check=True)
+    # cat keeps the destination file's own SELinux label and ownership; a plain push does not.
+    shell("cat /data/local/tmp/eduquest.db > %s/eduquest.db" % db_dir)
+    shell("rm -f %s/eduquest.db-wal %s/eduquest.db-shm" % (db_dir, db_dir))
+    shell("chown %s:%s %s/eduquest.db" % (uid, uid, db_dir))
+
+    adb("shell", "monkey", "-p", PKG, "-c", "android.intent.category.LAUNCHER", "1")
+    time.sleep(10)
+    log_screen("home after seeding")
 
     # 1. A lesson: reading time and objectives.
     tap_text(AR_OPEN, "open the next lesson", exact=False)
     wait_for(lambda n: AR_OBJECTIVES in (n["text"] or ""), "the objectives heading")
-    time.sleep(1.5)
+    time.sleep(2)
     log_screen("lesson")
     shot("lesson-ar-1080x2400.png")
 
     # 2. A question, answered, with the explanation showing.
     tap_text(AR_START_PRACTICE, "start practice", exact=False)
-    time.sleep(2)
+    time.sleep(3)
     log_screen("quiz")
     answered = tap_first_option()
-    print(f"answered with: {answered}", flush=True)
-    time.sleep(0.6)
+    print("answered with:", answered, flush=True)
+    time.sleep(1)
     tap_text(AR_CHECK, "check answer", exact=False)
     wait_for(lambda n: AR_WHY in (n["text"] or ""), "the explanation heading")
-    time.sleep(1.2)
+    time.sleep(1.5)
     log_screen("answered")
     shot("question-answered-ar-1080x2400.png")
 
