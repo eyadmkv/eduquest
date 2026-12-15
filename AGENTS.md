@@ -1,6 +1,6 @@
 # Coding Agent Instructions
 
-Read README.md, PRD.md, DESIGN.md, DECISIONS.md, TASKS.md, TESTPLAN.md, and SECURITY.md before changing the project.
+Read README.md, DOCS/PRD.md, DOCS/DESIGN.md, DOCS/DECISIONS.md, DOCS/TASKS.md, DOCS/TESTPLAN.md, and DOCS/SECURITY.md before changing the project.
 
 ## Product guardrails
 - Native Android; Kotlin; Jetpack Compose; Material 3 / Material You expressive.
@@ -38,7 +38,7 @@ Read README.md, PRD.md, DESIGN.md, DECISIONS.md, TASKS.md, TESTPLAN.md, and SECU
 - Never commit secrets, signing keys, or private learner data.
 
 ## Change discipline
-Work in small, reviewable increments. Tie implementation to a TASKS.md item and acceptance criteria. Update TASKS.md when scope/status changes; DECISIONS.md for lasting trade-offs; TESTPLAN.md for behaviour/coverage changes; SECURITY.md for new data flows, permissions, dependencies, or trust boundaries. Do not silently broaden scope.
+Work in small, reviewable increments. Tie implementation to a DOCS/TASKS.md item and acceptance criteria. Update DOCS/TASKS.md when scope/status changes; DOCS/DECISIONS.md for lasting trade-offs; DOCS/TESTPLAN.md for behaviour/coverage changes; DOCS/SECURITY.md for new data flows, permissions, dependencies, or trust boundaries. Do not silently broaden scope.
 
 ## Autonomous problem-solving
 - Fix routine implementation, compilation, lint, test, formatting, and documentation issues autonomously. Diagnose the cause, make the smallest sound fix, rerun the relevant checks, and continue.

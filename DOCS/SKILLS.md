@@ -1,6 +1,6 @@
 # EDUQUEST Engineering Skills and Practices
 
-This is the short, project-specific engineering baseline. The specialist agent references and complete skill guides live in [`skills/`](skills/README.md).
+This is the short, project-specific engineering baseline. The specialist agent references and complete skill guides live in [`skills/`](../skills/README.md).
 
 ## Android and Kotlin
 Kotlin, null safety, sealed types, coroutines, Android lifecycle, process recreation, Gradle Kotlin DSL, build variants, API 30 compatibility, and reproducible builds.

@@ -17,8 +17,8 @@ authoritative count and the only one worth quoting.
 Content: the app ships draft course packs, written from the textbooks named inside each pack, and a
 demonstration pack that shows the shape of the product. No pack has been reviewed by a qualified
 teacher, licence status is unconfirmed, and nothing claims ministry approval. See each pack's
-manifest and [CONTENT_SCHEMA](CONTENT_SCHEMA.md). The reward rules and the remaining product
-decisions are in [DECISIONS](DECISIONS.md).
+manifest and [CONTENT_SCHEMA](DOCS/CONTENT_SCHEMA.md). The reward rules and the remaining product
+decisions are in [DECISIONS](DOCS/DECISIONS.md).
 
 Verified locally: debug and release builds succeed and lint reports no errors. The release APK
 builds with R8 in full mode and resource shrinking. Not run: instrumented tests (Room migration and
@@ -42,7 +42,7 @@ Screenshots are written to `app/build/screenshots/` by the test run.
 - `Release` runs when the version in `app/build.gradle.kts` changes and publishes an installable
   APK as a GitHub release asset.
 - Release APKs are signed with the Android debug key: they install on a phone and they are not a
-  Play upload. RELEASE.md has the keystore step for when that changes.
+  Play upload. DOCS/RELEASE.md has the keystore step for when that changes.
 
 ## Stack
 - Kotlin, Jetpack Compose, Material 3 / Material You expressive
@@ -56,19 +56,19 @@ Screenshots are written to `app/build/screenshots/` by the test run.
 Onboarding, grade-aware subjects, lessons, quizzes, quests, XP, levels, badges, streaks, progress analytics, and transparent rule-based review suggestions.
 
 ## Documentation
-- [PRD](PRD.md) — product requirements and scope
-- [DESIGN](DESIGN.md) — UX and design system
+- [PRD](DOCS/PRD.md) — product requirements and scope
+- [DESIGN](DOCS/DESIGN.md) — UX and design system
 - [AGENTS](AGENTS.md) — contributor and coding-agent rules
-- [SKILLS](SKILLS.md) — project engineering practices
+- [SKILLS](DOCS/SKILLS.md) — project engineering practices
 - [Agent skill library](skills/README.md) — imported specialist skills, references, provenance, and licences
-- [Agent execution prompt](AGENT_EXECUTION_PROMPT.md) — detailed autonomous implementation brief
-- [TASKS](TASKS.md) — full-product roadmap
-- [DECISIONS](DECISIONS.md) — decision log
-- [TESTPLAN](TESTPLAN.md) — test strategy
-- [SECURITY](SECURITY.md) — privacy and security baseline
-- [Content schema](CONTENT_SCHEMA.md) — proposed content-pack contract and validation
-- [Gamification](GAMIFICATION.md) — XP, levels, streaks, and badge rules
-- [Release](RELEASE.md) — build, signing, CI, and release checklist
+- [Agent execution prompt](DOCS/AGENT_EXECUTION_PROMPT.md) — detailed autonomous implementation brief
+- [TASKS](DOCS/TASKS.md) — full-product roadmap
+- [DECISIONS](DOCS/DECISIONS.md) — decision log
+- [TESTPLAN](DOCS/TESTPLAN.md) — test strategy
+- [SECURITY](DOCS/SECURITY.md) — privacy and security baseline
+- [Content schema](DOCS/CONTENT_SCHEMA.md) — proposed content-pack contract and validation
+- [Gamification](DOCS/GAMIFICATION.md) — XP, levels, streaks, and badge rules
+- [Release](DOCS/RELEASE.md) — build, signing, CI, and release checklist
 - [Architecture](docs/ARCHITECTURE.md) — proposed structure
 - [Mascot family](docs/mascots/README.md) — subject mascot concepts and integration rules
 

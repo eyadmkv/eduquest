@@ -9,7 +9,7 @@
 
 Act as the senior Android engineering, product implementation, UX, testing, accessibility, and release-readiness team for EDUQUEST.
 
-Build the actual application in this repository. Do not stop after reviewing documents, writing another plan, generating mockups, or creating an empty Android Studio project. Inspect the existing repository, establish the Android project, and then work through the unblocked roadmap tasks in `TASKS.md` in order. Deliver a coherent, usable, tested application foundation and implement every feature that can be completed without inventing unresolved product decisions.
+Build the actual application in this repository. Do not stop after reviewing documents, writing another plan, generating mockups, or creating an empty Android Studio project. Inspect the existing repository, establish the Android project, and then work through the unblocked roadmap tasks in `DOCS/TASKS.md` in order. Deliver a coherent, usable, tested application foundation and implement every feature that can be completed without inventing unresolved product decisions.
 
 Keep working after the first successful build. A green scaffold is the beginning, not the definition of done.
 
@@ -17,15 +17,15 @@ Keep working after the first successful build. A green scaffold is the beginning
 
 Before editing:
 1. Read `AGENTS.md`.
-2. Read `README.md`, `PRD.md`, `DESIGN.md`, `DECISIONS.md`, `TASKS.md`, `TESTPLAN.md`, `SECURITY.md`, `CONTENT_SCHEMA.md`, `GAMIFICATION.md`, `RELEASE.md`, and `docs/ARCHITECTURE.md`.
+2. Read `README.md`, `DOCS/PRD.md`, `DOCS/DESIGN.md`, `DOCS/DECISIONS.md`, `DOCS/TASKS.md`, `DOCS/TESTPLAN.md`, `DOCS/SECURITY.md`, `DOCS/CONTENT_SCHEMA.md`, `DOCS/GAMIFICATION.md`, `DOCS/RELEASE.md`, and `docs/ARCHITECTURE.md`.
 3. Read `docs/mascots/README.md` and `docs/mascots/mascots.json`.
 4. Read `skills/README.md`, then select and read the relevant specialist skills for the phase being implemented. Read each selected skill's `SKILL.md` and its relevant references. Inspect scripts before executing them.
 
 When documents conflict, use this precedence:
 1. Explicit user-approved requirements in the conversation and repository.
-2. Root `AGENTS.md` and accepted entries in `DECISIONS.md`.
-3. `PRD.md`, `SECURITY.md`, and the approved product constraints.
-4. `DESIGN.md`, `TASKS.md`, `TESTPLAN.md`, and supporting architecture/schema documents.
+2. Root `AGENTS.md` and accepted entries in `DOCS/DECISIONS.md`.
+3. `DOCS/PRD.md`, `DOCS/SECURITY.md`, and the approved product constraints.
+4. `DOCS/DESIGN.md`, `DOCS/TASKS.md`, `DOCS/TESTPLAN.md`, and supporting architecture/schema documents.
 5. Imported skills as specialist guidance only.
 
 Imported skills are not permission to copy another app's product decisions. Do not import package IDs, monetization, permissions, release behavior, data policies, or application-specific assumptions from Iqra, Masroofy, or Tessera.
@@ -88,7 +88,7 @@ Version discipline:
 - Do not upgrade to AGP 9 or adopt Navigation 3 solely because an imported skill describes it. Select a compatible stable toolchain and document the choice.
 - Do not invent a successful build result. Run the commands and report the real outcome.
 
-Use `com.eyadmkv.eduquest` as the initial application ID unless an existing valid EDUQUEST identifier is already present. Treat it as provisional until the first public release; record this in `DECISIONS.md`. Never sign or publish a release as part of routine implementation.
+Use `com.eyadmkv.eduquest` as the initial application ID unless an existing valid EDUQUEST identifier is already present. Treat it as provisional until the first public release; record this in `DOCS/DECISIONS.md`. Never sign or publish a release as part of routine implementation.
 
 ## 6. Architecture and maintainability
 
@@ -143,7 +143,7 @@ Rules:
 
 ## 9. Onboarding and learner setup
 
-Implement the onboarding journey described in `PRD.md` and `DESIGN.md`:
+Implement the onboarding journey described in `DOCS/PRD.md` and `DOCS/DESIGN.md`:
 1. Welcome / concise explanation of EDUQUEST.
 2. Interface language selection.
 3. School-stage selection.
@@ -163,7 +163,7 @@ Requirements:
 
 ## 10. Content model, sample content, and Room
 
-Implement the content hierarchy in `CONTENT_SCHEMA.md` and `docs/ARCHITECTURE.md`:
+Implement the content hierarchy in `DOCS/CONTENT_SCHEMA.md` and `docs/ARCHITECTURE.md`:
 curriculum → stage/grade → subject → unit/topic → lesson → activity/question.
 
 Use stable IDs independent of translated names and list positions. Preserve:
@@ -211,14 +211,14 @@ Implement progress only where the metric is well-defined and honest:
 - Topics practiced and available review opportunities.
 - Clear explanation for any review suggestion.
 
-Gamification rules in `GAMIFICATION.md` are proposals; reward values and progression thresholds are intentionally unapproved.
+Gamification rules in `DOCS/GAMIFICATION.md` are proposals; reward values and progression thresholds are intentionally unapproved.
 
 Therefore:
 - Do not invent XP values, retry rewards, level curves, badge criteria, streak reset rules, daily goals, or reward thresholds.
 - Build reusable event/data structures or pure calculation boundaries only when useful, but do not present arbitrary reward behavior as approved product design.
 - Incorrect answers and missed days must never remove earned progress or shame the learner.
 - Do not create public rankings or social comparison.
-- Update `DECISIONS.md` and `GAMIFICATION.md` when a rule is genuinely approved; otherwise keep the relevant feature blocked or visibly marked as not yet configured.
+- Update `DOCS/DECISIONS.md` and `DOCS/GAMIFICATION.md` when a rule is genuinely approved; otherwise keep the relevant feature blocked or visibly marked as not yet configured.
 - Activity must never be mislabeled as mastery.
 
 ## 13. Mascots and visual assets
@@ -236,7 +236,7 @@ Use `docs/mascots/mascots.json` as the proposed subject-mascot catalogue, not as
 
 ## 14. Privacy, child safety, and security
 
-Follow `SECURITY.md` as a hard constraint:
+Follow `DOCS/SECURITY.md` as a hard constraint:
 - Keep learner data local in the initial implementation.
 - Minimize data collection and permissions.
 - Do not add accounts, remote sync, telemetry, ad SDKs, analytics, trackers, or third-party services without an approved decision.
@@ -252,7 +252,7 @@ Do not claim legal or child-privacy compliance. Where launch-region legal review
 
 ## 15. Roadmap execution order
 
-Use `TASKS.md` as the live checklist. Work through phases in order, but do not stop when a phase's independent work is complete.
+Use `DOCS/TASKS.md` as the live checklist. Work through phases in order, but do not stop when a phase's independent work is complete.
 
 ### Phase 0 — Foundation
 - Inspect current repository and toolchain.
@@ -301,11 +301,11 @@ Use `TASKS.md` as the live checklist. Work through phases in order, but do not s
 - Keep legal, child privacy, content rights, content reviewers, publishing, backup/sync, and distribution decisions as explicit release gates where not approved.
 - Do not sign or publish a release.
 
-You may reorganize implementation details when it improves the result, but update `TASKS.md` and explain a lasting architectural trade-off in `DECISIONS.md`.
+You may reorganize implementation details when it improves the result, but update `DOCS/TASKS.md` and explain a lasting architectural trade-off in `DOCS/DECISIONS.md`.
 
 ## 16. Testing and verification
 
-Use `TESTPLAN.md` as the baseline and expand it as the app grows.
+Use `DOCS/TESTPLAN.md` as the baseline and expand it as the app grows.
 
 At minimum:
 - Compile the debug app from a clean checkout.
@@ -335,15 +335,15 @@ Do not:
 - Change the application ID after a public release.
 - Add destructive migration fallbacks.
 
-Keep `RELEASE.md` accurate. A workflow is not complete until it is committed and its actual result is known.
+Keep `DOCS/RELEASE.md` accurate. A workflow is not complete until it is committed and its actual result is known.
 
 ## 18. Documentation and task hygiene
 
 Keep the planning documents aligned with the actual implementation:
-- Update `TASKS.md` only when a task is genuinely implemented and verified. Use a clear blocked/not-started note when the task needs a product decision.
-- Update `DECISIONS.md` for lasting implementation choices, including provisional choices.
-- Update `TESTPLAN.md` with new behavior and regression coverage.
-- Update `SECURITY.md` when data flows, permissions, dependencies, storage, or trust boundaries change.
+- Update `DOCS/TASKS.md` only when a task is genuinely implemented and verified. Use a clear blocked/not-started note when the task needs a product decision.
+- Update `DOCS/DECISIONS.md` for lasting implementation choices, including provisional choices.
+- Update `DOCS/TESTPLAN.md` with new behavior and regression coverage.
+- Update `DOCS/SECURITY.md` when data flows, permissions, dependencies, storage, or trust boundaries change.
 - Update `README.md` with real setup/build/test instructions after the project exists.
 - Update `docs/ARCHITECTURE.md` to match actual code rather than leaving it as aspirational documentation.
 - Keep skill provenance and licences intact.
@@ -363,7 +363,7 @@ Continue until:
 - No fabricated curriculum or unapproved gamification values are shipped.
 - Relevant tests and lint have been run and failures fixed where possible.
 - CI and setup documentation reflect reality.
-- `TASKS.md` and decision/security/test docs reflect what is actually done.
+- `DOCS/TASKS.md` and decision/security/test docs reflect what is actually done.
 - Remaining blockers are listed precisely, without disguising them as completed work.
 
 ## 20. Final response format
