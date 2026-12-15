@@ -164,8 +164,13 @@ def seed_learner(db_path, subjects):
     import sqlite3
 
     connection = sqlite3.connect(db_path)
+    # The row may not exist yet: a first launch that has not saved anything writes no profile, so
+    # an UPDATE would quietly match nothing and the app would open on onboarding again.
     connection.execute(
-        "UPDATE learner_profile SET localeTag=?, stageId=?, gradeId=?, onboardingCompleted=1, onboardingStep=0",
+        "INSERT INTO learner_profile (id, localeTag, stageId, gradeId, onboardingCompleted, onboardingStep, updatedAt) "
+        "VALUES (1, ?, ?, ?, 1, 0, 0) "
+        "ON CONFLICT(id) DO UPDATE SET localeTag=excluded.localeTag, stageId=excluded.stageId, "
+        "gradeId=excluded.gradeId, onboardingCompleted=1, onboardingStep=0",
         ("ar", "preparatory", "prep-1"),
     )
     connection.execute("DELETE FROM learner_subject_preference")
