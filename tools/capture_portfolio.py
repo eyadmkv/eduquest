@@ -27,6 +27,7 @@ AR_START_PRACTICE = "ابدأ التدريب"
 AR_CHECK = "تحقق من الإجابة"
 AR_OBJECTIVES = "ما ستتعلمه"
 AR_WHY = "لماذا"
+AR_QUESTION_LABEL = "السؤال"
 AR_ARABIC = "العربية"
 AR_LANGUAGE_TITLE = "اختر لغتك"
 AR_STAGE_TITLE = "في أي مرحلة أنت؟"
@@ -125,12 +126,33 @@ def tap_row_of(text, timeout=30):
 
 
 def tap_first_option():
-    """The first row a step offers: stage, grade, or an answer option."""
+    """The first row a step offers, by its position rather than its clickable flag.
+
+    Compose reports these rows with clickable=false in the uiautomator dump even though they take
+    a tap, so the flag is not usable here; a tap at the row's own centre is what works.
+    """
     for node in dump():
         if node["clickable"] and node["text"]:
             tap(*node["centre"])
             return node["text"]
     raise SystemExit("no clickable row on this step")
+
+
+def tap_first_answer(question_label):
+    """The first answer option on a quiz screen, found by its place under the question.
+
+    Order is the app's own: the "question 1 of 4" label, then the prompt, then the options. The
+    options carry no marker of their own, so position is the honest way to pick one.
+    """
+    nodes = [n for n in dump() if n["text"]]
+    for index, node in enumerate(nodes):
+        if node["text"].startswith(question_label):
+            option = nodes[index + 2] if len(nodes) > index + 2 else None
+            if option is None:
+                raise SystemExit("the quiz screen had no options under its prompt")
+            tap(*option["centre"])
+            return option["text"]
+    raise SystemExit("no question label on this screen")
 
 
 def shot(name):
@@ -237,7 +259,7 @@ def main():
     tap_text(AR_START_PRACTICE, "start practice", exact=False)
     time.sleep(3)
     log_screen("quiz")
-    answered = tap_first_option()
+    answered = tap_first_answer(AR_QUESTION_LABEL)
     print("answered with:", answered, flush=True)
     time.sleep(1)
     tap_text(AR_CHECK, "check answer", exact=False)
