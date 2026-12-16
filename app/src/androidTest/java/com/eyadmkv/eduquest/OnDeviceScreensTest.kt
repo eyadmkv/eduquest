@@ -273,72 +273,43 @@ class OnDeviceScreensTest {
     fun backToSubjectFromAPracticeResultLandsOnTheSubject() {
         awaitContent()
         runBlocking { container.preferencesRepository.setLocaleTag(null) }
+        val lesson = runBlocking {
+            val subject = container.contentRepository.subjectsOnce("prep-1")
+                .first { it.title.resolve("en").contains("Mathematics", ignoreCase = true) }
+            val units = container.contentRepository.unitsForGrade("prep-1").first()
+                .filter { it.subjectId == subject.id }
+            container.contentRepository.lessonsForUnit(units.first().id).first().first()
+        }
+        val questions = runBlocking {
+            container.contentRepository.lessonDetail(lesson.id).first()?.quiz?.questions.orEmpty()
+        }
         ActivityScenario.launch(MainActivity::class.java).use {
-            waitForText("Home")
-            compose.onNodeWithText("Learn").performClick()
-            compose.waitForIdle()
-            // The subject cards arrive with the grade's content, so the tap waits for the card
-            // rather than for a frame.
-            waitForText("Mathematics", 60_000)
-            compose.onAllNodesWithText("Mathematics", substring = true)[0].performClick()
-            compose.waitForIdle()
-            waitForText("Topic mastery")
-
-            // The first lesson on the subject screen, opened by its own title.
-            val lesson = runBlocking {
-                val subject = container.contentRepository.subjectsOnce("prep-1")
-                    .first { it.title.resolve("en").contains("Mathematics", ignoreCase = true) }
-                val units = container.contentRepository.unitsForGrade("prep-1").first()
-                    .filter { it.subjectId == subject.id }
-                container.contentRepository.lessonsForUnit(units.first().id).first().first()
-            }
-            val lessonTitle = lesson.title.resolve("en")
-            compose.onAllNodesWithText(lessonTitle, substring = true)[0].performClick()
-            compose.waitForIdle()
-            waitForText("What you will learn")
-            // The lesson is a list, and its practice button is at the foot of it: an unscrolled
-            // screen does not compose the button at all, which is why the first walk waited for a
-            // control that was not on screen rather than one that was missing.
-            repeat(3) {
-                if (compose.onAllNodesWithText("Start practice", substring = true)
-                        .fetchSemanticsNodes().isEmpty()
-                ) {
-                    compose.onRoot().performTouchInput { swipeUp() }
-                    compose.waitForIdle()
-                }
-            }
-            waitForText("Start practice")
-
-            compose.onAllNodesWithText("Start practice", substring = true)[0].performClick()
+            // Every tap goes through tapText, which waits for the control and then taps it: a
+            // bare performClick throws the moment a screen is a frame late, and that is how this
+            // walk failed once after passing once.
+            tapText("Learn", exact = true)
+            tapText("Mathematics")
+            tapText(lesson.title.resolve("en"))
+            scrollUntilText("Start practice")
+            tapText("Start practice")
             waitForText("Question 1 of")
 
-            // Answer through to the result, tapping each option by the text the lesson's own quiz
-            // gives it: the first option every time, then the button that moves on.
-            val questions = runBlocking {
-                container.contentRepository.lessonDetail(lesson.id).first()?.quiz?.questions.orEmpty()
-            }
+            // Answer through to the result, tapping each option by a run of letters from it: the
+            // app isolates fractions with bidi control characters, so the option's own string is
+            // not a substring of what the screen holds.
             questions.forEachIndexed { index, question ->
                 val option = question.options.first().text.resolve("en")
-                // The app isolates fractions with bidi control characters, so the option's own
-                // string is not a substring of what the screen holds. A run of letters from it is.
                 val fragment = Regex("[\\p{L} ]{8,}").findAll(option)
                     .map { it.value.trim() }
                     .maxByOrNull { it.length } ?: option
-                compose.onAllNodesWithText(fragment, substring = true)[0].performClick()
-                compose.waitForIdle()
-                compose.onAllNodesWithText("Check answer", substring = true)[0].performClick()
-                compose.waitForIdle()
-                if (index < questions.size - 1) {
-                    compose.onAllNodesWithText("Next question", substring = true)[0].performClick()
-                    compose.waitForIdle()
-                }
+                tapText(fragment)
+                tapText("Check answer")
+                if (index < questions.size - 1) tapText("Next question") else tapText("See results")
             }
-            compose.onAllNodesWithText("See results", substring = true)[0].performClick()
             waitForText("Back to subject", 60_000)
             capture("93-practice-result")
 
-            compose.onAllNodesWithText("Back to subject", substring = true)[0].performClick()
-            compose.waitForIdle()
+            tapText("Back to subject")
 
             // The subject detail, waited for by its own control rather than by a title.
             waitForText("Topic mastery", 60_000)

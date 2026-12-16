@@ -191,11 +191,16 @@ jobs:
             # `|| true` is deliberately gone: a red run must not hide behind a green tick.
             adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner > walk-ondevice.txt 2>&1 || true
             grep -qE "FAILURES!!!|INSTRUMENTATION_FAILED|Process crashed" walk-ondevice.txt && touch /tmp/instrumented-failed || true
+            # The instrumented logs travel with the pictures, so a red run can be read from the
+            # artifact instead of guessed at from a one-line summary.
+            mkdir -p device-screens
+            cp walk-ondevice.txt device-screens/walk-ondevice.txt || true
             # The brand assets: the installed icon as the PackageManager hands it to the launcher.
             # Separate class, so a failure in the walk does not cost these, and its failure does
             # not cost the walk's pictures.
             adb shell am instrument -w -e class com.eyadmkv.eduquest.BrandAssetsOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner > brand-ondevice.txt 2>&1 || true
             grep -qE "FAILURES!!!|INSTRUMENTATION_FAILED|Process crashed" brand-ondevice.txt && touch /tmp/instrumented-failed || true
+            cp brand-ondevice.txt device-screens/brand-ondevice.txt || true
             # The cold start, from the host. The system splash window is drawn before the app's
             # first frame exists, so a screenshot taken from inside the app always arrives after it
             # has gone: the app is force-stopped and started here, and the screen is shot in a loop
@@ -239,6 +244,7 @@ jobs:
             test -n "$(find device-screens -name '*.png' -print -quit)" || { echo "no screenshots were pulled"; exit 1; }
             adb shell am instrument -w -e class com.eyadmkv.eduquest.AppOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner > app-ondevice.txt 2>&1 || true
             grep -qE "FAILURES!!!|INSTRUMENTATION_FAILED|Process crashed" app-ondevice.txt && touch /tmp/instrumented-failed || true
+            cp app-ondevice.txt device-screens/app-ondevice.txt || true
             # The pictures are already pulled above. Now the colour: any instrumented failure fails
             # the job, and the log names the class that failed.
             if [ -f /tmp/instrumented-failed ]; then echo "Instrumented tests failed on the device:"; grep -hE "^[0-9]+\) |^Error in |FAILURES!!!" walk-ondevice.txt brand-ondevice.txt app-ondevice.txt || true; exit 1; fi
