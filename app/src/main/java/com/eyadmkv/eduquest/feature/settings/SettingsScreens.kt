@@ -547,7 +547,10 @@ private fun PackCard(
             TextButton(
                 onClick = { detailsShown = !detailsShown },
                 contentPadding = PaddingValues(horizontal = Space.sm, vertical = Space.xs),
-                modifier = Modifier.heightIn(min = 40.dp),
+                // Tagged with its own pack id so a test can open one pack's details by identity
+                // rather than by position: the list's length and order depend on what is
+                // installed, and "the first Details button" is a different row from run to run.
+                modifier = Modifier.heightIn(min = 40.dp).testTag("pack-details-${pack.packId}"),
             ) {
                 Text(
                     stringResource(if (detailsShown) R.string.packs_details_hide else R.string.packs_details_show),

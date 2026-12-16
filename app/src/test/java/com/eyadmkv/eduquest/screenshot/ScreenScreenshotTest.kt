@@ -1135,43 +1135,31 @@ class ScreenScreenshotTest {
                 ContentPacksScreen(viewModel = vm, onBack = {})
             }
         }
-        // With twenty-nine packs installed the first card is no longer the first thing on screen,
-        // so the list is scrolled to the toggle instead of assuming it is composed.
+        // The pack is chosen by identity, not by position. The list's length and order depend on
+        // which packs the tests before this one installed - they share the app's database - so
+        // "the first Details button" is a different row from run to run, and tapping it by
+        // position is what failed run 49856391382 after passing the run before it. The id comes
+        // from the row itself, so the toggle this test opens is the bundled pack's every time.
+        val packId = runBlocking {
+            container.database.openHelper.readableDatabase
+                .query("SELECT packId FROM content_pack WHERE isSample = 1 LIMIT 1")
+                .use { cursor -> if (cursor.moveToFirst()) cursor.getString(0) else null }
+        } ?: throw AssertionError("the seed's sample pack is not installed, so there is no row to open")
         composeRule.waitUntil(45_000) {
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("packs-list"))
                 .fetchSemanticsNodes().isNotEmpty()
         }
-        // With thirty packs the row can sit a swipe or two away and the first tap can land on a
-        // row whose toggle is off screen. Three tries, and the assertion still has to hold.
-        var opened = false
-        repeat(3) {
-            if (!opened) {
-                runCatching {
-                    composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
-                        .performScrollToNode(hasText("Details", substring = true))
-                }
-                composeRule.waitForIdle()
-                val toggles = composeRule.onAllNodesWithText("Details", substring = true)
-                    .fetchSemanticsNodes().size
-                for (index in 0 until toggles) {
-                    // performScrollTo first: a toggle that is composed but off screen takes the
-                    // tap and does nothing, which is why the retry alone did not help.
-                    runCatching {
-                        composeRule.onAllNodesWithText("Details", substring = true)[index]
-                            .performScrollTo()
-                            .performClick()
-                    }
-                    opened = runCatching {
-                        composeRule.waitUntil(10_000) {
-                            composeRule.onAllNodesWithText("Hide details", substring = true)
-                                .fetchSemanticsNodes().isNotEmpty()
-                        }
-                        true
-                    }.getOrDefault(false)
-                    if (opened) return@repeat
-                }
+        val toggle = androidx.compose.ui.test.hasTestTag("pack-details-$packId")
+        composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
+            .performScrollToNode(toggle)
+        composeRule.onNode(toggle).performClick()
+        val opened = runCatching {
+            composeRule.waitUntil(10_000) {
+                composeRule.onAllNodesWithText("Hide details", substring = true)
+                    .fetchSemanticsNodes().isNotEmpty()
             }
-        }
+            true
+        }.getOrDefault(false)
         org.junit.Assert.assertTrue("the pack's details should open", opened)
         capture("13c-pack-details")
     }
