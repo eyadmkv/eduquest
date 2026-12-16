@@ -473,6 +473,34 @@ class OnDeviceScreensTest {
         }
     }
 
+    /**
+     * Gets back to a screen that has the bottom bar, then presses Home on it.
+     *
+     * Where the lesson's back arrow lands depends on how the lesson was reached, and the subject
+     * screen has no bottom bar at all, so tapping "الرئيسية" straight after it waited 90 seconds
+     * for a control that screen does not draw. This walks back until the bar is there.
+     */
+    private fun pressHomeTab() {
+        val home = androidx.compose.ui.test.hasText("الرئيسية", substring = false)
+        repeat(4) {
+            if (compose.onAllNodes(home).fetchSemanticsNodes().isNotEmpty()) {
+                compose.onAllNodes(home)[0].performClick()
+                compose.waitForIdle()
+                return
+            }
+            val backArrow = androidx.compose.ui.test.hasContentDescription("رجوع")
+            if (compose.onAllNodes(backArrow).fetchSemanticsNodes().isNotEmpty()) {
+                compose.onAllNodes(backArrow)[0].performClick()
+            } else {
+                InstrumentationRegistry.getInstrumentation().uiAutomation
+                    .performGlobalAction(android.accessibilityservice.AccessibilityService.GLOBAL_ACTION_BACK)
+            }
+            compose.waitForIdle()
+            Thread.sleep(500)
+        }
+        throw AssertionError("no screen with the bottom bar was reachable from the lesson")
+    }
+
     /** Waits for a label, then taps the node that carries it. */
     private fun tapText(text: String, exact: Boolean = false, last: Boolean = false, timeoutMs: Long = 90_000) {
         val matcher = hasText(text, substring = !exact)
@@ -658,10 +686,10 @@ class OnDeviceScreensTest {
             runCatching { waitForText("اكتمل الدرس", timeoutMs = 20_000) }
             tapContentDescription("رجوع")
 
-            // The five pictures, each from the bar, in the order the page will show them. The
-            // result screen's way out lands on the home, so the walk starts the set there rather
-            // than assuming which screen it came back to.
-            tapText("الرئيسية", exact = true)
+            // The five pictures, each from the bar, in the order the page will show them. Where
+            // the back arrow lands is not fixed, so the walk walks back to the bar before it
+            // presses Home rather than assuming which screen it came back to.
+            pressHomeTab()
             waitForText("اليوم")
             capture("pf-01-home")
             tapText("تعلّم", exact = true)
