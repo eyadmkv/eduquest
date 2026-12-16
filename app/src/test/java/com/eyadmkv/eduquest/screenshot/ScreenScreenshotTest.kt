@@ -928,13 +928,16 @@ class ScreenScreenshotTest {
         }
         composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("subject-row"))[0].performClick()
         composeRule.waitForIdle()
-        composeRule.mainClock.autoAdvance = false
-        // The back control is asserted present before it is clicked: the failure this replaces was
-        // an index into an empty list, which is a race rather than a real state.
+        // The destination has to be on screen before the clock is stopped. With autoAdvance off
+        // nothing drives the navigation or the screen's own load, so a wait placed after the freeze
+        // could only ever time out: that is run 49863131817, where this test sat for its full 45
+        // seconds on a screen that was still arriving. The back control is what proves the subject
+        // screen is there, and it is asserted before it is clicked.
         composeRule.waitUntil(45_000) {
             composeRule.onAllNodesWithContentDescription(app.getString(com.eyadmkv.eduquest.R.string.cd_back))
                 .fetchSemanticsNodes().isNotEmpty()
         }
+        composeRule.mainClock.autoAdvance = false
         composeRule.onAllNodesWithContentDescription(app.getString(com.eyadmkv.eduquest.R.string.cd_back))[0].performClick()
         repeat(4) { composeRule.mainClock.advanceTimeByFrame() }
         composeRule.mainClock.advanceTimeBy(150)
