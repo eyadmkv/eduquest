@@ -15,6 +15,7 @@ import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performScrollToIndex
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeUp
@@ -1078,29 +1079,20 @@ class ScreenScreenshotTest {
                 .fetchSemanticsNodes().isNotEmpty()
         }
         // The card merges its own semantics, so the badge's tag lives in the unmerged tree and
-        // cannot be a scroll target. The list is scrolled to the pack itself, and the badge is
-        // then looked for in the unmerged tree, which is where a tag inside a merged card lives.
+        // cannot be a scroll target.
         fun badgeOnScreen(): Boolean =
             composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("pack-badge-reimport"), useUnmergedTree = true)
                 .fetchSemanticsNodes().isNotEmpty()
+        // Every installed pack was rewritten to the old layout, so the first card carries the
+        // badge. Scrolling to that card by index is what makes this deterministic: the earlier
+        // version scrolled to a pack by its heading and then swiped, and where the badge ended up
+        // after the swipe depended on how many rows the drafts line had pushed down, which is how
+        // the same code passed one run and failed the next.
         composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
-            .performScrollToNode(androidx.compose.ui.test.hasText("Egypt", substring = true))
-        // Every installed pack was rewritten to the old layout, so several rows carry the badge;
-        // the assertion is that the row that needed scrolling shows it, not that it is unique.
-        // The first attempt lands wherever the scroll put the list, and on a busy runner that has
-        // been a row above the badge; two more looks down the list settle it without weakening
-        // what is being asserted.
-        repeat(2) {
-            if (!badgeOnScreen()) {
-                runCatching {
-                    composeRule.onNode(androidx.compose.ui.test.hasTestTag("packs-list"))
-                        .performTouchInput { swipeUp() }
-                }
-                composeRule.waitForIdle()
-            }
-        }
+            .performScrollToIndex(0)
+        composeRule.waitForIdle()
         org.junit.Assert.assertTrue(
-            "the re-import badge should be on screen",
+            "the re-import badge should be on the first pack's card, and the first pack should need re-import",
             badgeOnScreen(),
         )
         // The copy is asserted separately from the tag, and the failure message prints the text

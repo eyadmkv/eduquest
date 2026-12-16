@@ -170,8 +170,8 @@ jobs:
           emulator-options: -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect
           script: |
             # The screenshot walk runs first and on its own, so the pictures are taken even when
-            # another instrumented test fails: the screens are the deliverable, the colour of the
-            # run is not.
+            # another instrumented test fails. The pictures are pulled before the run is called
+            # red, so a failure costs neither the screens nor the truth about the run.
             # The walk is installed and run with adb rather than through connectedDebugAndroidTest,
             # because that task uninstalls the app when it finishes and takes the app's external
             # files directory with it: the screenshots were being written and then deleted before
@@ -185,11 +185,17 @@ jobs:
             adb shell wm density 440
             # One line per command: the emulator runner executes each line with its own sh -c, so a
             # trailing backslash leaves an incomplete command behind.
-            adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || echo "screenshot walk reported a failure; pulling whatever it captured"
+            # Each instrumented run writes its own log, and a failure in any of them is carried to
+            # the end of the script in a file: each line here runs in its own shell, so a variable
+            # would not survive, and the pictures have to be pulled before the run is called red.
+            # `|| true` is deliberately gone: a red run must not hide behind a green tick.
+            adb shell am instrument -w -e class com.eyadmkv.eduquest.OnDeviceScreensTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner > walk-ondevice.txt 2>&1 || true
+            grep -qE "FAILURES!!!|INSTRUMENTATION_FAILED|Process crashed" walk-ondevice.txt && touch /tmp/instrumented-failed || true
             # The brand assets: the installed icon as the PackageManager hands it to the launcher.
             # Separate class, so a failure in the walk does not cost these, and its failure does
             # not cost the walk's pictures.
-            adb shell am instrument -w -e class com.eyadmkv.eduquest.BrandAssetsOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || echo "brand capture reported a failure; pulling whatever it captured"
+            adb shell am instrument -w -e class com.eyadmkv.eduquest.BrandAssetsOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner > brand-ondevice.txt 2>&1 || true
+            grep -qE "FAILURES!!!|INSTRUMENTATION_FAILED|Process crashed" brand-ondevice.txt && touch /tmp/instrumented-failed || true
             # The cold start, from the host. The system splash window is drawn before the app's
             # first frame exists, so a screenshot taken from inside the app always arrives after it
             # has gone: the app is force-stopped and started here, and the screen is shot in a loop
@@ -231,7 +237,11 @@ jobs:
             adb pull /sdcard/launcher.png device-screens/launcher.png || true
             find device-screens -type f | head -40
             test -n "$(find device-screens -name '*.png' -print -quit)" || { echo "no screenshots were pulled"; exit 1; }
-            adb shell am instrument -w -e class com.eyadmkv.eduquest.AppOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner || true
+            adb shell am instrument -w -e class com.eyadmkv.eduquest.AppOnDeviceTest com.eyadmkv.eduquest.debug.test/androidx.test.runner.AndroidJUnitRunner > app-ondevice.txt 2>&1 || true
+            grep -qE "FAILURES!!!|INSTRUMENTATION_FAILED|Process crashed" app-ondevice.txt && touch /tmp/instrumented-failed || true
+            # The pictures are already pulled above. Now the colour: any instrumented failure fails
+            # the job, and the log names the class that failed.
+            if [ -f /tmp/instrumented-failed ]; then echo "Instrumented tests failed on the device:"; grep -hE "^[0-9]+\) |^Error in |FAILURES!!!" walk-ondevice.txt brand-ondevice.txt app-ondevice.txt || true; exit 1; fi
 
       - name: Upload device screenshots
         if: always()
