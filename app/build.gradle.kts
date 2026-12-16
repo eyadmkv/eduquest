@@ -1,4 +1,5 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import java.time.Duration
 
 plugins {
     alias(libs.plugins.android.application)
@@ -156,6 +157,13 @@ android {
                     robolectricRuntimeDir.get().asFile.absolutePath,
                 )
                 test.dependsOn(prepareRobolectricRuntime)
+                // A hung test used to take the whole job's 30 minutes and leave no record of
+                // which one it was. The log now names each test as it starts, and a test that
+                // never finishes fails the task instead of hanging the runner.
+                test.testLogging {
+                    events("started", "failed")
+                }
+                test.timeout.set(Duration.ofMinutes(12))
             }
         }
     }
