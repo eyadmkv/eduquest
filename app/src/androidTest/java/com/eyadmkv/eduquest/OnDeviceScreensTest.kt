@@ -209,10 +209,9 @@ class OnDeviceScreensTest {
         val topicName = runBlocking {
             val units = container.contentRepository.unitsForGrade("prep-1").first()
             val first = units.first()
-            // Finishing the lessons is not enough: a mastery challenge opens on reviewed
-            // questions, and a question is reviewed by answering it. Without this the challenge
-            // route lands on the locked screen, the entry screen never appears, and the walk
-            // waits out its timeout, which is exactly how this test failed on every device run.
+            // The mastery gate opens on finished lessons, and the question pool is what the run
+            // then draws from, so both are seeded: every lesson finished, and every question in
+            // the topic answered so the pool is not empty.
             units.forEach { unit ->
                 container.contentRepository.lessonsForUnit(unit.id).first()
                     .forEach { container.progressRepository.markLessonCompleted(it.id) }
@@ -220,44 +219,52 @@ class OnDeviceScreensTest {
             container.contentRepository.lessonsForUnit(first.id).first().forEach { lesson ->
                 answerEveryQuestion(lesson.id)
             }
+            // The mastery gate is the topic's lesson count, not its reviewed questions: finishing
+            // every lesson is what opens it. Checked here, through the same repository the screen
+            // reads, so a seed that did not land names itself instead of turning into a wait on a
+            // screen that was never going to draw.
+            val seededLessons = container.contentRepository.lessonsForUnit(first.id).first()
+            val gate = container.progressRepository.masteryGate(first.id, seededLessons.size).first()
+            check(gate.unlocked) {
+                "mastery gate still shut after seeding: " +
+                    "${gate.finishedLessons} of ${gate.totalLessons} lessons finished in ${first.id}"
+            }
             first.title.resolve("en")
         }
         ActivityScenario.launch(MainActivity::class.java).use {
             waitForText("Home")
-            compose.onNodeWithText("Learn").performClick()
-            compose.waitForIdle()
-            compose.onNodeWithText("Mathematics", substring = true).performClick()
-            compose.waitForIdle()
-            // The subject screen, waited for by the thing this test is about rather than by a
-            // unit's title: a copy change in a topic name is not a defect in the challenge, and
-            // waiting on one is what turned this walk into a timeout instead of a capture.
-            runCatching { waitForText("Topic mastery") }
-            // The subject screen's challenge control is labelled "Topic mastery"; "Start mastery
-            // challenge" is the button on the entry screen it opens. The walk looked for the
-            // second on the first screen, found nothing, and timed out before it ever captured
-            // anything, which is why this screen never reached the artifact.
-            val masteryEntry = compose.onAllNodesWithText("Topic mastery", substring = true)
-            if (masteryEntry.fetchSemanticsNodes().isEmpty()) {
-                File(outDir, "07-mastery-entry-tree.txt").writeText(compose.onRoot().printToString())
-                throw AssertionError("no topic mastery control on the subject screen")
+            tapText("Learn", exact = true)
+            // The Learn screen's subject card carries its label in a child the merged tree does
+            // not expose, so a merged finder sees an empty screen and the walk dies on a card
+            // that is plainly drawn. Run 49851559165 failed exactly there, one tap before the
+            // challenge this test is about.
+            tapUnmerged("Mathematics")
+            // The subject screen draws two challenge controls per topic: "Topic mastery", which
+            // is the mastery check, and "Timed challenge". This walk is about the first, and
+            // tapping the second is how an earlier version ended up photographing the timed gate
+            // instead of the mastery one.
+            tapUnmerged("Topic mastery")
+            // The entry screen reads the topic's lessons and question pool before it draws, so the
+            // walk waits for what that screen actually shows - its start button, or the locked
+            // screen when the gate is shut - rather than for a title the screen behind it also
+            // carries, which is what made the old wait return before the tap had landed.
+            val start = hasText("Start mastery challenge", substring = true)
+            val locked = hasText("This challenge is locked", substring = true)
+            compose.waitUntil(30_000) {
+                compose.onAllNodes(start, useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty() ||
+                    compose.onAllNodes(locked, useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty()
             }
-            masteryEntry[0].performClick()
-            compose.waitForIdle()
-            // The entry screen, with the app bar as the device draws it. Whether it is the entry
-            // or the locked state, the tree is the answer he asked for, so it is written either
-            // way and the picture is taken either way.
-            runCatching { waitForText("Topic mastery") }
-            capture("07-mastery-entry")
             File(outDir, "07-mastery-entry-tree.txt").writeText(compose.onRoot().printToString())
-            // The tap that has to move: the button on the entry screen, if the entry is what is
-            // on screen.
-            if (compose.onAllNodesWithText("Start mastery challenge", substring = true)
-                    .fetchSemanticsNodes().isNotEmpty()
-            ) {
-                compose.onAllNodesWithText("Start mastery challenge", substring = true)[0].performClick()
-                runCatching { waitForText("Question 1 of") }
-                capture("08-mastery-question")
+            // A shut gate here is a defect, not a picture: the seed above finishes every lesson in
+            // the topic, which is what opens mastery. The run goes red and the tree says why.
+            if (compose.onAllNodes(start, useUnmergedTree = true).fetchSemanticsNodes().isEmpty()) {
+                capture("07-mastery-locked")
+                throw AssertionError("mastery stayed locked with every lesson in $topicName finished")
             }
+            capture("07-mastery-entry")
+            tapUnmerged("Start mastery challenge")
+            waitForText("Question 1 of")
+            capture("08-mastery-question")
         }
     }
 
@@ -488,6 +495,23 @@ class OnDeviceScreensTest {
             val all = compose.onAllNodes(matcher)
             if (last) all[plain.size - 1].performClick() else all[0].performClick()
         }
+        compose.waitForIdle()
+    }
+
+    /**
+     * Taps the first node holding [text] in the unmerged tree.
+     *
+     * Some rows - the Learn screen's subject card is one - draw their label in a child the merged
+     * tree does not carry, so a merged finder reports an empty screen and the walk dies on a card
+     * that is plainly on it. The unmerged tree is a superset, and a touch at a label's centre lands
+     * inside the row that owns the label.
+     */
+    private fun tapUnmerged(text: String, timeoutMs: Long = 60_000) {
+        val matcher = hasText(text, substring = true)
+        compose.waitUntil(timeoutMs) {
+            compose.onAllNodes(matcher, useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onAllNodes(matcher, useUnmergedTree = true)[0].performClick()
         compose.waitForIdle()
     }
 
