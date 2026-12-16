@@ -404,12 +404,6 @@ class OnDeviceScreensTest {
         }
     }
 
-    /** Temporary: proves the workflow turns red when an instrumented test fails. */
-    @Test
-    fun temporaryProofThatARedDeviceRunFailsTheJob() {
-        org.junit.Assert.assertTrue("this failure is deliberate", false)
-    }
-
     @Test
     fun everyScreenCanBeOpenedAndCaptured() {
         awaitContent()
